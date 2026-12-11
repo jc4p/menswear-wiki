@@ -142,7 +142,9 @@ type GarmentFile = {
   notable_makers: string[];
   new_components: Component[];
   editorial: Editorial;
+  sources: Source[];
 };
+export type Source = { key: string; kind: string; title: string; url: string };
 export type Garment = GarmentFile & {
   section: Section;
   typeLabel: string;
@@ -219,6 +221,9 @@ for (const g of garments) for (const c of g.new_components) if (!components.has(
 
 // ---------- urls ----------
 
+export const SITE = "https://menswear.wiki";
+/** "/outerwear/ma-1/" -> "https://menswear.wiki/outerwear/ma-1/" */
+export const absUrl = (path: string) => new URL(path, SITE).href;
 export const sectionUrl = (s: Section) => `/${s}/`;
 export const typeUrl = (s: Section, type: string) => `/${s}/#${type}`;
 export const garmentUrl = (g: Garment) => `/${g.section}/${g.id}/`;
@@ -392,6 +397,20 @@ export function md(text: string, opts: { links?: boolean; missing?: "throw" | "t
       return links ? `<a href="${garmentUrl(g)}">${escapeHtml(name)}</a>` : escapeHtml(name);
     })
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+}
+
+/** Page copy to Markdown for the .md version of a page: [[garment-id]] -> [Name](absolute URL); **bold** stays.
+ * Same rules as md(): an unknown id throws unless `missing: "text"`. */
+export function markdown(text: string, opts: { missing?: "throw" | "text" } = {}): string {
+  return stripCites(text).replace(/\[\[([a-z0-9-]+)\]\](s\b)?/g, (_, id: string, s = "") => {
+    const g = garmentById.get(id);
+    if (!g) {
+      if (opts.missing === "text") return nameFromId(id) + s;
+      throw new Error(`unresolved link [[${id}]] in: ${text}`);
+    }
+    const name = s ? g.name.replace(/\s*\([^)]*\)$/, "") + s : g.name;
+    return `[${name}](${absUrl(garmentUrl(g))})`;
+  });
 }
 
 /** Plain text: no links, no bold marks, no citations. */

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "include": [
+    "/*"
+  ],
+  "exclude": [
+    "/_astro/*",
+    "/pagefind/*",
+    "/og/*",
+    "/search/*",
+    "/favicon.ico",
+    "/favicon.svg",
+    "/nav.json",
+    "/llms.txt",
+    "/index.md",
+    "/*/index.md",
+    "/404.html"
+  ]
+}

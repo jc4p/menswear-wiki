@@ -1,7 +1,9 @@
 // Checks the built site, before r2-sync moves the drawings out: every <img>/srcset file exists (also those
 // in the search JSON; https://assets.menswear.wiki/_astro/... counts as dist/_astro/...), every internal link and #anchor resolves,
 // every page's og/twitter share image exists at its declared size (garments: with .square/.vertical siblings),
-// and no [[link]] or **bold** markup leaked into a page. Pages other agents haven't built yet are reported, not failed.
+// and no [[link]] or **bold** markup leaked into a page. Every content page (all but search and 404) has its Markdown
+// version (index.md, linked from its head) with no HTML tags or [[links]] left in it, and the links in the .md files
+// and llms.txt resolve. Pages other agents haven't built yet are reported, not failed.
 // Usage: bun scripts/check-dist.ts [--strict] [--dist <dir>]   (--strict fails on missing pages too)
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -98,12 +100,39 @@ for (const file of jsons)
     if (f && !existsSync(f)) missingImages.add(m[0]);
   }
 
-console.log(`${pages.length} pages and ${jsons.length} JSON files checked`);
+// Markdown versions: one beside every content page, linked from its head, clean, with links that resolve
+const NO_MD = new Set(["/search/", "/404.html"]);
+const badMarkdown: string[] = [];
+const mdFiles: string[] = [];
+for (const file of pages) {
+  const here = pathOf(file);
+  if (NO_MD.has(here)) continue;
+  const md = join(DIST, here, "index.md");
+  if (!existsSync(md)) badMarkdown.push(`${here}: no index.md`);
+  else mdFiles.push(md);
+  if (!readFileSync(file, "utf8").includes(`<link rel="alternate" type="text/markdown" href="${SITE}${here}index.md">`)) badMarkdown.push(`${here}: no alternate link`);
+}
+const llms = join(DIST, "llms.txt");
+if (!existsSync(llms)) badMarkdown.push("no llms.txt");
+for (const file of [...mdFiles, ...(existsSync(llms) ? [llms] : [])]) {
+  const text = readFileSync(file, "utf8");
+  const where = "/" + file.slice(DIST.length + 1);
+  for (const m of text.matchAll(/<\/?[a-z][a-z0-9]*(?:\s[^>]*)?>|\[\[[^\]]*\]\]|\[\^[a-z0-9-]+\]/gi)) badMarkdown.push(`${where}: leftover ${m[0]}`);
+  for (const m of text.matchAll(/\]\((https:\/\/menswear\.wiki\/[^)\s]*)\)/g)) {
+    const [path, hash] = m[1].slice(SITE.length).split("#");
+    const ok = path.endsWith(".md") || path.endsWith(".txt") ? existsSync(join(DIST, path)) : existsSync(join(DIST, path, "index.html"));
+    if (!ok) badMarkdown.push(`${where}: link to missing ${m[1]}`);
+    else if (hash && ids.has(path) && !ids.get(path)!.has(hash)) badMarkdown.push(`${where}: broken anchor ${m[1]}`);
+  }
+}
+
+console.log(`${pages.length} pages, ${jsons.length} JSON files and ${mdFiles.length} Markdown files checked`);
 console.log(`missing images: ${missingImages.size}`, [...missingImages].slice(0, 10));
 console.log(`broken anchors: ${badAnchors.length}`, badAnchors.slice(0, 10));
 console.log(`markup leaks: ${leaks.length}`, leaks.slice(0, 10));
 console.log(`share image problems: ${badShare.length}`, badShare.slice(0, 10));
+console.log(`markdown problems: ${badMarkdown.length}`, badMarkdown.slice(0, 10));
 console.log(`links to pages not built yet: ${missingPages.size}`);
 for (const [p, n] of [...missingPages].sort((a, b) => b[1] - a[1])) console.log(`  ${p}  (${n} links)`);
-const fail = missingImages.size || badAnchors.length || leaks.length || badShare.length || (strict && missingPages.size);
+const fail = missingImages.size || badAnchors.length || leaks.length || badShare.length || badMarkdown.length || (strict && missingPages.size);
 process.exit(fail ? 1 : 0);

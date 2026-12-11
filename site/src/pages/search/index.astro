@@ -11,7 +11,7 @@ const TRY = ["bomber", "trucker jacket", "Gucci loafer", "cords"];
 const details = SECTIONS.flatMap((s) => guidesOf(s)).slice(0, 4);
 ---
 
-<Base search={false} title="Search" description="Find a garment in menswear.wiki by its name or nickname.">
+<Base markdown={false} search={false} title="Search" description="Find a garment in menswear.wiki by its name or nickname.">
   <SearchBox title="Search">
     <span data-try>
       Try {

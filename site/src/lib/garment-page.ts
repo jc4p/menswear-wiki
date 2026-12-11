@@ -17,6 +17,7 @@ import {
   guideLabel,
   guideUrl,
   illustration,
+  markdown,
   md,
   nameFromId,
   num,
@@ -55,7 +56,7 @@ function stopsScale(stops: string[], i: number): Scale {
   return { kind: "segments", n: stops.length, active: [i], labels: ends, bold: i === 0 ? 0 : i === last ? 2 : 1 };
 }
 
-function facts(g: Garment): Fact[] {
+export function facts(g: Garment): Fact[] {
   const p = g.page;
   const f = g.formality;
   const formality: Fact = {
@@ -177,7 +178,10 @@ const temps = (s: string) => s.replace(/(\d)\s*-\s*(\d)/g, "$1–$2").replace(/(
 const MAX_RINGS = 5;
 const INSIDE_KINDS = new Set(["lining"]);
 
-export function garmentPage(g: Garment) {
+/** `format` "markdown" writes the copy as Markdown with absolute links, for the page's .md version. */
+export function garmentPage(g: Garment, format: "html" | "markdown" = "html") {
+  const M = (t: string, o: { links?: boolean; missing?: "throw" | "text" } = {}) => (format === "html" ? md(t, o) : markdown(t, o));
+  const bold = (t: string) => (format === "html" ? `<strong>${t}</strong>` : `**${t}**`);
   const p = g.page;
   const ill = illustration(g.id);
   const rules = rulesFor(g);
@@ -246,9 +250,9 @@ export function garmentPage(g: Garment) {
   const bigLine = firstPara[0];
   const rest = [firstPara.slice(1).join(" "), ...lede.slice(1)].filter(Boolean);
   const storyParas = rest.map((para, i) => {
-    if (i > 0) return md(para);
+    if (i > 0) return M(para);
     const [lead, ...more] = sentences(para);
-    return `<strong>${md(lead)}</strong> ${md(more.join(" "))}`.trim();
+    return `${bold(M(lead))} ${M(more.join(" "))}`.trim();
   });
 
   const to = g.page.timeline_origin;
@@ -271,7 +275,7 @@ export function garmentPage(g: Garment) {
     name: v.short_name ?? v.name,
     years: v.years.replace(/\s*-\s*/, " to ").replace(/present/i, "today"),
     swatches: v.swatch ?? [],
-    text: md(v.differences),
+    text: M(v.differences),
   }));
 
   // lookalikes: line art for all, a circle on the part that tells them apart
@@ -284,11 +288,11 @@ export function garmentPage(g: Garment) {
       }
   const ownTell = [...tellCount.values()].sort((a, b) => b.n - a.n)[0];
   const lookalikes: Lookalike[] = [
-    { name: g.name, href: null, tag: "This page", this: true, image: ill.line, ellipse: ownTell ? boxOnLine(ill, ownTell.box) : null, tell: md(p.signature) },
+    { name: g.name, href: null, tag: "This page", this: true, image: ill.line, ellipse: ownTell ? boxOnLine(ill, ownTell.box) : null, tell: M(p.signature) },
   ];
   const shortLookalikes: ShortLookalike[] = [];
   for (const oc of g.often_confused_with) {
-    const tell = md(oc.tell_short ?? oc.how_to_tell_apart);
+    const tell = M(oc.tell_short ?? oc.how_to_tell_apart);
     const other = garmentById.get(oc.garment_id);
     if (!other) {
       const nm = nameFromId(oc.garment_id);
@@ -327,34 +331,34 @@ export function garmentPage(g: Garment) {
     aka: alsoCalled(g.name, g.aka),
     verdict: p.verdict?.trim() || null,
     dek: sentences(g.summary)[0],
-    signature: md(p.signature, { links: false }),
+    signature: M(p.signature, { links: false }),
     hero: { image: ill.hero, top: ill.top, rings },
     openers: [
-      { title: "Where it came from", text: md(p.origin_short), href: "#story", more: "The full story" },
-      { title: "How to wear it", text: md(p.wear_short), href: "#wear", more: "Fit and outfits" },
+      { title: "Where it came from", text: M(p.origin_short), href: "#story", more: "The full story" },
+      { title: "How to wear it", text: M(p.wear_short), href: "#wear", more: "Fit and outfits" },
     ],
     facts: facts(g),
     contents,
     anatomy: { tiles, inside },
     fit: {
-      rule: md(p.fit_rule),
-      paras: paragraphs(g.editorial.fit).map((t) => md(t)),
+      rule: M(p.fit_rule),
+      paras: paragraphs(g.editorial.fit).map((t) => M(t)),
       image: ill.line,
       callouts,
       freePoints,
       checks: rules.checks.map((c) => c.instruction),
     },
     wear: {
-      rule: md(p.wearing_rule),
+      rule: M(p.wearing_rule),
       outfit,
-      slots: p.wearing_slots.map((s) => ({ slot: s.slot, works: md(s.works), avoid: s.avoid ? md(s.avoid) : null })),
+      slots: p.wearing_slots.map((s) => ({ slot: s.slot, works: M(s.works), avoid: s.avoid ? M(s.avoid) : null })),
       practice: rules.etiquette.map((e) => e.rule),
     },
     buying: {
-      rule: md(p.buying_rule),
-      keep: g.editorial.keep.map((t) => md(t, { missing: "text" })),
-      change: g.editorial.fine_to_change.map((t) => md(t, { missing: "text" })),
-      avoid: g.editorial.no_longer.map((t) => md(t, { missing: "text" })),
+      rule: M(p.buying_rule),
+      keep: g.editorial.keep.map((t) => M(t, { missing: "text" })),
+      change: g.editorial.fine_to_change.map((t) => M(t, { missing: "text" })),
+      avoid: g.editorial.no_longer.map((t) => M(t, { missing: "text" })),
       fixTitle: g.section === "footwear" ? "What a cobbler can fix" : "What a tailor can fix",
       fixes: (
         [
@@ -368,7 +372,7 @@ export function garmentPage(g: Garment) {
       weather: g.temp_practical.note,
     },
     story: {
-      bigLine: md(bigLine),
+      bigLine: M(bigLine),
       bigSize: bigLine.length <= 64 ? "xl" : bigLine.length <= 120 ? "l" : "m",
       paras: storyParas,
       timeline,

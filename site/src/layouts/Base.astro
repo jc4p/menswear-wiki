@@ -13,8 +13,10 @@ interface Props {
   imageAlt?: string;
   /** masthead search link; off on pages that carry the search field themselves */
   search?: boolean;
+  /** the page has a Markdown version beside it (index.md); off for search and the 404 page */
+  markdown?: boolean;
 }
-const { title, description, section, index = false, imageAlt, search = true } = Astro.props;
+const { title, description, section, index = false, imageAlt, search = true, markdown = true } = Astro.props;
 const path = Astro.url.pathname;
 const fullTitle = title === "menswear.wiki" ? title : `${title} · menswear.wiki`;
 const canonical = new URL(path, Astro.site);
@@ -29,6 +31,7 @@ const ogImage = new URL(ogImagePath(path), Astro.site);
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {markdown && <link rel="alternate" type="text/markdown" href={new URL(`${path}index.md`, Astro.site)} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="theme-color" content="#F5F4F0" />
     <meta property="og:site_name" content="menswear.wiki" />
