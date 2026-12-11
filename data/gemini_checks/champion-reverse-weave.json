@@ -1,0 +1,139 @@
+{
+  "garment_id": "champion-reverse-weave",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:49:32+00:00",
+  "seconds": 70.3,
+  "usage": {
+    "prompt": 1063,
+    "output": 2553,
+    "thinking": 4727
+  },
+  "search_queries": [
+    "\"Reverse Weave\" \"1934\" trademark OR catalog OR newspaper OR museum",
+    "site:champion.com \"Notre Dame\" OR \"left sleeve\" OR \"Reverse Weave\" \"1938\"",
+    "site:patents.google.com \"US2126186A\" OR \"2126186\" \"Friedland\"",
+    "site:patents.google.com \"US2613360A\" OR \"2613360\" \"Friedland\"",
+    "\"Champion\" \"Reverse Weave\" \"C\" logo sleeve history OR vintage \"blank\" OR \"eyeless\" OR \"no C\"",
+    "\"Reverse Weave\" \"eyeless\" OR \"目無し\" OR \"no C\" 1980s OR 1984 OR 1985",
+    "\"Champion\" \"C\" logo trademark \"first use\" OR \"1956\" OR \"1978\" OR \"1984\" OR \"1985\"",
+    "\"Champion\" \"Reverse Weave\" \"left sleeve\" \"1984\" OR \"1985\" OR \"1978\" OR \"1956\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US2126186A/en"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US2126186A/en"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US2613360A/en"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US2613360A/en"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US2613360A/en"
+    },
+    {
+      "title": "champion.com",
+      "url": "https://www.champion.com/pages/sweats-hq"
+    },
+    {
+      "title": "champion.com",
+      "url": "https://www.champion.com/pages/about-champion"
+    },
+    {
+      "title": "champion.com",
+      "url": "https://www.champion.com/pages/about-champion"
+    },
+    {
+      "title": "championstore.com",
+      "url": "https://www.championstore.com/pages/about"
+    },
+    {
+      "title": "champion.com",
+      "url": "https://www.champion.com/pages/about-champion"
+    },
+    {
+      "title": "championstore.com",
+      "url": "https://www.championstore.com/en-eu/pages/about"
+    },
+    {
+      "title": "ebay.com",
+      "url": "https://www.ebay.com/itm/317453149021"
+    },
+    {
+      "title": "matin.jp",
+      "url": "https://vintage.matin.jp/?pid=193285351"
+    },
+    {
+      "title": "thedenimworld.com",
+      "url": "https://thedenimworld.com/en/tools/champion-tag/"
+    },
+    {
+      "title": "otokomaeken.com",
+      "url": "https://en.otokomaeken.com/masterpiece/162781/2"
+    }
+  ],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Primary US patent records directly confirm both dates: US Patent 2,126,186 for a horizontally knitted athletic shirt was filed on 20 January 1938 and granted on 9 August 1938, and US Patent 2,613,360 for adding vertical expansion gussets/side panels to that construction was filed on 13 August 1951 and granted on 14 October 1952. Champion's US heritage page matches these two patent dates and confirms Reverse Weave sweatshirts and hoodies remain in production; although Champion's UK/Europe heritage page mentions a 1934 origin and conflates the two patents into a single 1938-to-1952 filing, no 1934 primary document was found, so the claim's patent-based text is accurate.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "US2126186A - Athletic shirt and method of making the same (Samuel N. Friedland, assignor to Champion Knitwear Company, Inc.)",
+          "url": "https://patents.google.com/patent/US2126186A/en",
+          "kind": "archive",
+          "says": "Filed Jan. 20, 1938; patented Aug. 9, 1938. Describes a one-piece sweatshirt/athletic shirt construction in which the knitted wales or courses run substantially horizontally throughout."
+        },
+        {
+          "title": "US2613360A - Athletic garment or the like (Samuel N. Friedland and William F. Feinbloom, assignor to Champion Knitwear Co. Inc.)",
+          "url": "https://patents.google.com/patent/US2613360A/en",
+          "kind": "archive",
+          "says": "Filed Aug. 13, 1951; patented Oct. 14, 1952. Cites US 2,126,186 and adds vertically extending expansion gussets/side panels incorporated along each side to compensate for width shrinkage and allow movement."
+        },
+        {
+          "title": "Inventor of the Hoodie | Champion Heritage",
+          "url": "https://www.champion.com/pages/about-champion",
+          "kind": "maker",
+          "says": "Dates the first Reverse Weave patent to 1938 and the second patent for stretch side panels to 1952, noting Reverse Weave hoodies and sweatshirts are still made today."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] College print vs. blank",
+      "verdict": "disputed",
+      "finding": "The timeline and universality of the exterior 'C' logo are disputed even across Champion's own archives: Champion's US heritage page states the 'C' first appeared on a Notre Dame basketball uniform in 1978 and 'from then on' on the left sleeve of every sweatshirt, whereas Champion's UK/Europe heritage page dates the left-sleeve 'C' to 1956. Meanwhile, surviving vintage Reverse Weave garments and collector documentation show that the sleeve 'C' became standard around the mid-1980s (often cited as 1984) and that early-1980s blanks exist with no 'C' on either the chest or sleeve; no canonical source supports the specific 'nine in ten' heather grey ratio.",
+      "suggested_text": "Most vintage examples carry a school name or crest from bookstore and team orders; prints include flocked (pioneered by Champion's 1934 Champacraft process), water-based, and, especially from the 1980s, rubber ink that cracks with age. Plain blanks from the mid-1980s onward typically carry an embroidered 'C' on the chest and a small 'C' patch on the left sleeve, though earlier and early-1980s blanks can lack any exterior 'C' (Champion's own heritage pages conflict on when the sleeve 'C' began, citing 1956 in Europe and 1978 in the US). Heather grey is by far the most common vintage colour, while black is rare and commands a premium.",
+      "evidence": [
+        {
+          "title": "Inventor of the Hoodie | Champion Heritage (US)",
+          "url": "https://www.champion.com/pages/about-champion",
+          "kind": "maker",
+          "says": "Dates the Champacraft flocking process and University of Michigan collegiate partnership to 1934, and states the 'C' logo first appeared on a Notre Dame basketball uniform in 1978 and 'from then on appeared on the left sleeve of every sweatshirt and t-shirt.'"
+        },
+        {
+          "title": "About Us | Our Heritage | Champion UK",
+          "url": "https://www.championstore.com/pages/about",
+          "kind": "maker",
+          "says": "Contradicts the US heritage timeline by dating the signature 'C' on the left sleeve of every sweatshirt to 1956."
+        },
+        {
+          "title": "Champion Tag Timeline — Dating Reverse Weave Sweatshirts by Their Tags | DENIM WORLD",
+          "url": "https://thedenimworld.com/en/tools/champion-tag/",
+          "kind": "writeup",
+          "says": "Notes that while 1978 is sometimes cited, most collectors date the left-sleeve 'C' on Reverse Weave to the mid-1980s, and older 'menashi' (no-eye) pieces lack a 'C' on both chest and sleeve."
+        }
+      ]
+    }
+  ]
+}

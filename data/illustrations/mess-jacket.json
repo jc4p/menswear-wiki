@@ -1,0 +1,719 @@
+{
+  "garment_id": "mess-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Add a small vertical row of three small buttons near the hem of each sleeve on the outer side, in both the front and back views. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "Version drawn: civilian/infantry shawl-lapel mess jacket, SB, worn open with link-button closure. checked: shawl lapels, link buttons, epaulets with metal buttons, waist length, no pockets, pointed back hem, ventless back. Edit: added 3 sleeve buttons each cuff.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9953
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          56,
+          82,
+          468,
+          918
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          532,
+          82,
+          944,
+          918
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket has shawl lapels rather than a stand collar",
+        "placements": []
+      },
+      {
+        "id": "link-button-front",
+        "kind": "closure",
+        "label": "Link-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "two waist buttons joined by a short link chain across the open centre front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              227,
+              620,
+              297,
+              650
+            ],
+            "marker": [
+              262,
+              635
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              521,
+              342,
+              749
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "single-breasted open front with a single link-button closure",
+        "placements": []
+      },
+      {
+        "id": "wool-barathea",
+        "kind": "fabric",
+        "label": "Wool barathea",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / linen / wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              332,
+              280,
+              382,
+              440
+            ],
+            "marker": [
+              357,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              277,
+              246,
+              437,
+              474
+            ],
+            "crop_garment": 0.971,
+            "crop_shared_with": [
+              "worsted-wool",
+              "cotton-drill",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-drill",
+          "linen",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / linen / wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              332,
+              280,
+              382,
+              440
+            ],
+            "marker": [
+              357,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              277,
+              246,
+              437,
+              474
+            ],
+            "crop_garment": 0.971,
+            "crop_shared_with": [
+              "wool-barathea",
+              "cotton-drill",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-drill",
+          "linen",
+          "wool-barathea"
+        ]
+      },
+      {
+        "id": "cotton-drill",
+        "kind": "fabric",
+        "label": "Cotton drill/twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / linen / wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              332,
+              280,
+              382,
+              440
+            ],
+            "marker": [
+              357,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              277,
+              246,
+              437,
+              474
+            ],
+            "crop_garment": 0.971,
+            "crop_shared_with": [
+              "wool-barathea",
+              "worsted-wool",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen",
+          "wool-barathea",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / linen / wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              332,
+              280,
+              382,
+              440
+            ],
+            "marker": [
+              357,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              277,
+              246,
+              437,
+              474
+            ],
+            "crop_garment": 0.971,
+            "crop_shared_with": [
+              "wool-barathea",
+              "worsted-wool",
+              "cotton-drill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-drill",
+          "wool-barathea",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "pointed-back-hem",
+        "kind": "hem",
+        "label": "Pointed back hem",
+        "visible": true,
+        "status": "local",
+        "reason": "waist-length back hem dipping to a sharp point at centre back",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              619,
+              744,
+              857,
+              822
+            ],
+            "marker": [
+              738,
+              812
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              658,
+              659,
+              818,
+              886
+            ],
+            "crop_garment": 0.605
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              688,
+              776,
+              788,
+              824
+            ],
+            "marker": [
+              738,
+              815
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              658,
+              655,
+              818,
+              883
+            ],
+            "crop_garment": 0.619
+          }
+        ]
+      },
+      {
+        "id": "shawl-lapels",
+        "kind": "lapel",
+        "label": "Shawl lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "continuous rounded roll collar and lapels with no notch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              105,
+              258,
+              642
+            ],
+            "marker": [
+              208,
+              340
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              187,
+              100,
+              259,
+              628
+            ],
+            "refined": true,
+            "crop": [
+              127,
+              242,
+              316,
+              512
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket has rounded shawl lapels rather than peak lapels",
+        "placements": []
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": true,
+        "status": "local",
+        "reason": "closed centre-back seam running straight to the pointed hem with no vent",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              695,
+              620,
+              781,
+              819
+            ],
+            "marker": [
+              738,
+              725
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              647,
+              590,
+              829,
+              849
+            ],
+            "crop_garment": 0.787
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              610,
+              235,
+              866,
+              818
+            ],
+            "marker": [
+              738,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              509,
+              204,
+              962,
+              849
+            ],
+            "crop_garment": 0.736,
+            "primary_reason": "anatomy close-up distinct from link-button-front, pointed-back-hem, shawl-lapels, epaulets, metal-blazer-buttons"
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "buttoned shoulder straps along both shoulders",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              114,
+              158,
+              187,
+              229
+            ],
+            "marker": [
+              150,
+              190
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              83,
+              90,
+              243,
+              318
+            ],
+            "crop_garment": 0.609
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              590,
+              157,
+              663,
+              229
+            ],
+            "marker": [
+              626,
+              190
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              559,
+              90,
+              719,
+              317
+            ],
+            "crop_garment": 0.607
+          }
+        ]
+      },
+      {
+        "id": "metal-blazer-buttons",
+        "kind": "detail",
+        "label": "Metal blazer buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical row of three metallic buttons near each sleeve cuff, plus epaulet and link buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              67,
+              788,
+              87,
+              860
+            ],
+            "marker": [
+              74,
+              824
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              41,
+              666,
+              201,
+              894
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              545,
+              790,
+              565,
+              862
+            ],
+            "marker": [
+              556,
+              826
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              519,
+              658,
+              679,
+              886
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "white-dinner-jacket",
+        "tells": [
+          {
+            "feature": "waist-length pointed back hem rather than a hip-length jacket skirt",
+            "component_id": "pointed-back-hem",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              619,
+              744,
+              857,
+              822
+            ],
+            "marker": [
+              738,
+              812
+            ],
+            "crop": [
+              658,
+              659,
+              818,
+              886
+            ],
+            "crop_garment": 0.605,
+            "crop_shared_with": [
+              "dinner-jacket/cropped waist-length hem with no skirt instead of covering the seat"
+            ]
+          },
+          {
+            "feature": "linked front closure at the waist",
+            "component_id": "link-button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              227,
+              620,
+              297,
+              650
+            ],
+            "marker": [
+              262,
+              635
+            ],
+            "crop": [
+              182,
+              521,
+              342,
+              749
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "shoulder boards or epaulets on the shoulders",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              114,
+              158,
+              187,
+              229
+            ],
+            "marker": [
+              150,
+              190
+            ],
+            "crop": [
+              83,
+              90,
+              243,
+              318
+            ],
+            "crop_garment": 0.609,
+            "crop_shared_with": [
+              "dinner-jacket/epaulets on the shoulders"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "dinner-jacket",
+        "tells": [
+          {
+            "feature": "cropped waist-length hem with no skirt instead of covering the seat",
+            "component_id": "pointed-back-hem",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              619,
+              744,
+              857,
+              822
+            ],
+            "marker": [
+              738,
+              812
+            ],
+            "crop": [
+              658,
+              659,
+              818,
+              886
+            ],
+            "crop_garment": 0.605,
+            "crop_shared_with": [
+              "white-dinner-jacket/waist-length pointed back hem rather than a hip-length jacket skirt"
+            ]
+          },
+          {
+            "feature": "epaulets on the shoulders",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              114,
+              158,
+              187,
+              229
+            ],
+            "marker": [
+              150,
+              190
+            ],
+            "crop": [
+              83,
+              90,
+              243,
+              318
+            ],
+            "crop_garment": 0.609,
+            "crop_shared_with": [
+              "white-dinner-jacket/shoulder boards or epaulets on the shoulders"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 73.0,
+      "usage": {
+        "prompt": 4427,
+        "output": 1168,
+        "thinking": 9559
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White linen jacket throughout: body, shawl collar (self-faced in the same white cloth), shoulder straps, sleeves and pointed back all white. The linked front buttons and cuff buttons self-covered in the same white cloth; the small link between the front buttons as drawn, neutral. No brass or gilt anywhere.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with white, in a crisp linen or tropical worsted, with a shawl collar and a link-button front."
+      },
+      {
+        "field": "summary",
+        "quote": "the one worth wearing is the white shawl-collar version"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "self-covered or mother-of-pearl buttons, no brass, no epaulets"
+      },
+      {
+        "field": "editorial.fine_to_change[3]",
+        "quote": "Plain self-covered buttons"
+      }
+    ]
+  }
+}

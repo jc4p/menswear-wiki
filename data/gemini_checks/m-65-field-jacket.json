@@ -1,0 +1,89 @@
+{
+  "garment_id": "m-65-field-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:42:37+00:00",
+  "seconds": 96.3,
+  "usage": {
+    "prompt": 1232,
+    "output": 3206,
+    "thinking": 7101
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Military specification records (MIL-C-43455, first issued September 27, 1966, superseded by MIL-DTL-43455K in August 2007 and formally canceled by the DLA on January 12, 2020) and CIE Hub confirm the M-65's progression through OG-107, Woodland, 6-color and 3-color desert, and Class 5 UCP versions, as well as later NSN procurement for Afghan National Army and police forces. Soldier Systems Daily (May 2008) confirms the U.S. Army planned to stop fielding the M-65 starting in FY09 in favor of the UCP Gen II ECWCS parka.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "MIL-DTL-43455K: Detail Specification, Coat, Cold Weather, Field (EverySpec)",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-DTL/download.php?spec=MIL-DTL-43455K.043130.pdf",
+          "kind": "spec",
+          "says": "Active military detail specification dated August 2, 2007, superseding MIL-C-43455J for the straight-front, water-repellent cold weather field coat."
+        },
+        {
+          "title": "M-65 Cold Weather Field Coat (CIE Hub)",
+          "url": "https://ciehub.info/clothing/CW/M65/CoatCWField.html",
+          "kind": "archive",
+          "says": "Documents UCP (Class 5) NSNs alongside later contract classes for the Afghan National Army and Afghan police forces."
+        },
+        {
+          "title": "Field Jacket - a Eulogy (Soldier Systems Daily, May 29, 2008)",
+          "url": "https://soldiersystems.net/2008/05/29/field-jacket-a-eulogy/",
+          "kind": "writeup",
+          "says": "Reports that starting in FY09 the U.S. Army would cease fielding the M-65 and instead issue the Gen II ECWCS parka in UCP."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1980s-1990s Army surplus and hip-hop",
+      "verdict": "supported",
+      "finding": "Tim Newark's Camouflage (published with the Imperial War Museum, 2007) and Heddels confirm that inexpensive army surplus camouflage and military fatigue/field jackets became everyday street wear and were adopted by American hip-hop artists—such as Public Enemy—beginning in the mid-to-late 1980s. These sources describe military surplus and camouflage broadly rather than singling out the M-65 exclusively, which matches the claim's cautious wording.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Tim Walz loves camo. Now Democrats do, too (Fast Company, citing Tim Newark, Camouflage, 2007)",
+          "url": "https://www.fastcompany.com/91170630/tim-walz-loves-camo-now-democrats-do-too",
+          "kind": "writeup",
+          "says": "Quotes Tim Newark's Imperial War Museum book Camouflage on military surplus moving from anti-war protesters to mid-1980s hip-hop artists such as Public Enemy."
+        },
+        {
+          "title": "The Discernable History of Camouflage (Heddels)",
+          "url": "https://www.heddels.com/2020/08/discernable-history-camouflage/",
+          "kind": "writeup",
+          "says": "Notes that readily available, inexpensive army surplus cargo pants and jackets drew the U.S. hip-hop crowd to camouflage and became a symbol of the culture."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[4] 2000s-2010s Designer versions (Marc Jacobs, Saint Laurent, Valentino)",
+      "verdict": "no_better_source",
+      "finding": "Contemporary press (The Guardian, 2003; The Independent, 2011) confirms that Marc by Marc Jacobs, launched in 2001, made military-inspired army jackets a major commercial hit, and archival fashion coverage confirms houses like Valentino and Saint Laurent regularly produced military/camouflage field jackets. However, no canonical independent source verifies the specific claim of 'belted army jackets in its first collection in 2001' (which traces to Alpha Industries' brand blog) or confirms that all four named brands—including Alexander Wang—specifically made slimmer M-65-style jackets.",
+      "suggested_text": "In the 2000s and 2010s, contemporary and luxury labels regularly adapted military field jackets for the runway. Marc by Marc Jacobs, launched in 2001, made military-inspired army jackets one of its signature commercial hits, while houses such as Saint Laurent and Valentino—alongside streetwear-influenced labels like Off-White—produced tailored or camouflaged field-jacket variations.",
+      "evidence": [
+        {
+          "title": "Fashion's power 30 (part one) (The Guardian, Feb 9, 2003)",
+          "url": "https://www.theguardian.com/theobserver/2003/feb/09/features.magazine147",
+          "kind": "archive",
+          "says": "Notes that Jacobs's army jacket for his diffusion label Marc by Marc Jacobs was 'the sell-out of the high street,' without specifying belted M-65s."
+        },
+        {
+          "title": "Marc Jacobs: Now we are ten (The Independent, Mar 28, 2011)",
+          "url": "https://www.the-independent.com/life-style/fashion/features/marc-jacobs-now-we-are-ten-2254553.html",
+          "kind": "archive",
+          "says": "Recalls Marc by Marc Jacobs's 2001 launch and cites 'military-inspired jackets' among the label's iconic pieces."
+        },
+        {
+          "title": "How the Army Jacket Became a Staple of Civilian Garb (The New York Times Magazine, Mar 5, 2015)",
+          "url": "https://www.nytimes.com/2015/03/08/magazine/how-the-army-jacket-became-a-staple-of-civilian-garb.html",
+          "kind": "archive",
+          "says": "Traces how M-65-evoking army jackets moved from Vietnam-era military issue and counterculture into enduring civilian and designer fashion."
+        }
+      ]
+    }
+  ]
+}

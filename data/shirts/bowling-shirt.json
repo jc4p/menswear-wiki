@@ -1,0 +1,533 @@
+{
+  "id": "bowling-shirt",
+  "name": "Bowling Shirt",
+  "aka": [
+    "bowler shirt",
+    "league shirt"
+  ],
+  "category": "shirt",
+  "type": "resort-shirts",
+  "lineage": [
+    "sport",
+    "bowling"
+  ],
+  "style_tags": [
+    "rockabilly",
+    "americana",
+    "sportswear",
+    "streetwear"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "A boxy, short-sleeved league shirt with a flat open collar, contrast colour panels down the front and, on the originals, a team name chain-stitched across the back. Worn well it is a camp shirt with some swagger; keep the rockabilly extras to one.",
+  "era": {
+    "start_year": 1946,
+    "end_year": null,
+    "text": "Bowling-specific shirts were sold by 1940 (the long-sleeved 'Skipper', which ads showed worn with a tie), but the familiar short-sleeved, open-collar shirt took shape in the postwar bowling boom. Nat Nast founded his Kansas City shirt company in 1946, and the Lerner brothers' firm, later King Louie, incorporated the same year. The style peaked with league bowling in the 1950s and early 60s. Pro bowlers later moved to zip jerseys and polos, but the shirt is still made, mostly as fashion.",
+    "sources": [
+      "smithsonian-bullard",
+      "latimes-2002-nast",
+      "moodys-1962-king-louie",
+      "bullard-substack"
+    ],
+    "confidence": "secondary",
+    "note": "The 1940 Skipper and the postwar timing are from Smithsonian (Bullard, 2024); Nast's 1946 founding from the LA Times (2002). Moody's (1962) says King Louie was established 1937 and incorporated in Kansas in 1946 as Lerner Brothers Mfg. Co., renamed King Louie International in 1962."
+  },
+  "origin": {
+    "text": "No single inventor. As bowling dress codes relaxed after the war, shirtmakers adapted the casual sport and camp shirt for the alleys. Two Kansas City firms led. Nat Nast, a Second World War Navy veteran, built his company from 1946 on a washable rayon shirt with inverted 'action back' pleats. King Louie, run by the Lerner brothers, grew out of a sportswear business started in 1937 and made shirts 'exclusively for bowling' by the 1960s. Hilton was the other big name, advertising its bowling shirts in LIFE alongside King Louie.",
+    "sources": [
+      "latimes-2002-nast",
+      "apparel-arts-1953-nast",
+      "moodys-1962-king-louie",
+      "life-1962-king-louie",
+      "life-1964-hilton",
+      "smithsonian-bullard",
+      "bullard-substack"
+    ],
+    "confidence": "disputed",
+    "note": "The LA Times (2002) calls Nast the 'King of the Bowling Shirts' and says his shirts had inverted back pleats for bowling; Smithsonian says only that 'some credit' him, and Bullard (2024) says it's 'not so clear that the shirt itself was designed for the sport'. King Louie was founded the same year, so priority is unclear."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "A team uniform for league bowling. It had to let the arm swing freely (pleats behind the shoulders, a roomy body), stay tucked in during the delivery (extra-long tails on early shirts), be worn without a tie, survive repeated washing without fading, and come in bright colours so teams could be told apart and sponsors' names shown off. It also had to look smart enough for a drink in the alley's lounge afterwards.",
+    "sources": [
+      "smithsonian-bullard",
+      "apparel-arts-1953-nast",
+      "life-1962-king-louie",
+      "bullard-substack"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 65,
+    "max_f": 95,
+    "note": "Short sleeves and drapey rayon make it a hot-weather shirt; rayon breathes reasonably but clings when you sweat. Below about 70 °F wear it open over a white T-shirt, and in the mid-60s add a light jacket such as a Harrington or souvenir jacket."
+  },
+  "components": {
+    "collar": [
+      "camp-collar"
+    ],
+    "closure": [
+      "button-front"
+    ],
+    "pocket": [
+      "patch-pocket"
+    ],
+    "fabric": [
+      "rayon"
+    ],
+    "hem": [
+      "straight-hem"
+    ],
+    "detail": [
+      "bi-swing-back",
+      "contrast-color-panels",
+      "chain-stitch-embroidery"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Vintage rayon or rayon gabardine (1940s-1960s)",
+      "years": "1940s-1960s",
+      "differences": "The original league shirt: soft, slightly shiny rayon or rayon gabardine, often with team and sponsor names chain-stitched across the back and the bowler's name on the chest. King Louie sold Courtaulds' solution-dyed 'Coloray' rayon on colours that wouldn't fade. Early ones may have longer tails made for tucking in.",
+      "sources": [
+        "life-1962-king-louie",
+        "apparel-arts-1953-nast",
+        "smithsonian-bullard"
+      ],
+      "confidence": "primary",
+      "short_name": "Vintage rayon",
+      "swatch": []
+    },
+    {
+      "name": "Two-tone ('tu-tone') panel shirt",
+      "years": "1950s-present",
+      "differences": "The front is split into contrasting colour panels, usually vertical stripes running down each side of the placket or a contrasting yoke and sleeves. Nat Nast sold 'tu-tones' alongside solids and knits by 1960. This is the look most people picture, and the one rockabilly reproductions copy.",
+      "sources": [
+        "sgd-1960-nast"
+      ],
+      "confidence": "primary",
+      "short_name": "Two-tone panel",
+      "swatch": []
+    },
+    {
+      "name": "Rayon-cotton and polyester blends",
+      "years": "1960s-1980s",
+      "differences": "From the 1960s makers moved to blends such as Avril rayon and cotton, easier to wash and iron. Later league shirts are often polyester, like the 1968 'Medina Sod' shirt the Dude wears in The Big Lebowski.",
+      "sources": [
+        "life-1964-hilton",
+        "bamf-medina-sod"
+      ],
+      "confidence": "secondary",
+      "short_name": "Rayon-cotton, polyester blends",
+      "swatch": []
+    },
+    {
+      "name": "Modern reproductions and designer versions",
+      "years": "1980s-present",
+      "differences": "Retro makers sell reproduction bowling shirts to the modern rockabilly crowd, which favours flame and cherry motifs. Designer versions come in printed cotton, linen or silk, often beaded or printed instead of lettered: Prada's flame and banana prints, Bode's beaded linen, Gucci's icon-print cotton, and the relaunched Nat Nast label's embroidered, colour-blocked silk shirts.",
+      "sources": [
+        "collectors-weekly-rockabilly",
+        "bloomberg-2018-prada",
+        "ssense-bowl-me-over",
+        "latimes-2002-nast"
+      ],
+      "confidence": "secondary",
+      "short_name": "Repro and designer",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1950s-1960s",
+      "scene": "The league bowling boom",
+      "text": "Automatic pinsetters and new suburbs set off a bowling boom: at least 20,000 new lanes opened between 1945 and 1957, and American Bowling Congress membership tripled between 1940 and 1958. Bowling alleys became 'the poor man's country club', and the bright, embroidered team shirt was worn from the lanes straight to the alley's cocktail lounge. Makers advertised bowling shirts in LIFE every autumn.",
+      "sources": [
+        "smithsonian-bullard",
+        "bullard-substack",
+        "life-1962-king-louie"
+      ],
+      "confidence": "secondary",
+      "who": "League bowling boom",
+      "short": "At least 20,000 new lanes, 1945-1957; worn from the lanes to the cocktail lounge."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Rockabilly revival",
+      "text": "League bowling fell out of fashion with younger players in the 1980s, leaving closets full of old team shirts, and teens chasing vintage looks took them up as 'a symbol of alternative, sometimes kitschy, cool'. When the Stray Cats broke through in 1982, fans turned up to their shows in 'cat clothes — puff skirts, bowling shirts'.",
+      "sources": [
+        "smithsonian-bullard",
+        "rolling-stone-stray-cats",
+        "collectors-weekly-rockabilly"
+      ],
+      "confidence": "secondary",
+      "who": "Rockabilly revival",
+      "short": "Teens took up old team shirts; Stray Cats fans wore them to shows in 1982."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Thrift-store irony and The Big Lebowski",
+      "text": "A secondhand bowling shirt became a sign of kitsch and irony. In The Big Lebowski (1998) the Dude wears a real 1960s 'Medina Sod' league shirt with another man's name, 'Art', on the chest.",
+      "sources": [
+        "bullard-substack",
+        "bamf-medina-sod"
+      ],
+      "confidence": "secondary",
+      "who": "Thrift-store irony, Big Lebowski",
+      "short": "The Dude wears a real 1960s 'Medina Sod' league shirt with 'Art' on the chest."
+    },
+    {
+      "decades": "2000s-2010s",
+      "scene": "Guy Fieri and the 'creepy uncle' image",
+      "text": "The shirt slid from hip to middle-aged, tied to hot-rod dad culture and to Guy Fieri's flame-print bowling-style shirt (actually his restaurant's uniform). When designers took it up again, Vogue advised wearing one without 'looking like someone's creepy uncle'.",
+      "sources": [
+        "bullard-substack"
+      ],
+      "confidence": "secondary",
+      "who": "Guy Fieri, 'creepy uncle'",
+      "short": "Slid to middle-aged hot-rod dad culture; Vogue advised against 'looking like someone's creepy uncle'."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Designer and streetwear versions",
+      "text": "Luxury and streetwear labels took up the bowling shirt as a summer piece, keeping the boxy cut and open collar but swapping team lettering for prints, beading or logos, from Palm Angels and Gucci to Bode. Prada's flame- and banana-print versions were called 'the shirt of the summer' in 2018. Vintage originals are now kept as 'nostalgic treasures'.",
+      "sources": [
+        "bloomberg-2018-prada",
+        "ssense-bowl-me-over",
+        "smithsonian-bullard"
+      ],
+      "confidence": "secondary",
+      "note": "Prada 2018 from Bloomberg (via Fortune); Palm Angels, Gucci and Bode from SSENSE; 'nostalgic treasures' from Smithsonian.",
+      "who": "Designer and streetwear",
+      "short": "Prints and beading replace lettering; Prada's was 'the shirt of the summer' in 2018."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "camp-collar-shirt",
+      "relation": "derived_from",
+      "note": "The bowling shirt is essentially a camp shirt cut fuller and fitted out for a team: same flat open collar, short sleeves and straight hem.",
+      "sources": [
+        "bullard-substack",
+        "smithsonian-bullard"
+      ]
+    },
+    {
+      "garment_id": "aloha-shirt",
+      "relation": "sibling",
+      "note": "A postwar rayon leisure shirt with the same open collar and boxy cut; Bullard calls the bowling shirt a 'close cousin' of the camp, aloha and guayabera shirts.",
+      "sources": [
+        "bullard-substack"
+      ]
+    },
+    {
+      "garment_id": "guayabera",
+      "relation": "sibling",
+      "note": "Another short-sleeved, open-collar warm-weather shirt in the same family.",
+      "sources": [
+        "bullard-substack"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "camp-collar-shirt",
+      "how_to_tell_apart": "Same collar, short sleeves and boxy cut, so look at the decoration and the back. A bowling shirt usually has colour-block stripes or contrast piping, a name embroidered on the chest, often lettering across the back, and pleats behind the shoulders. A plain camp shirt has none of these.",
+      "sources": [
+        "bullard-substack",
+        "bamf-medina-sod",
+        "smithsonian-bullard"
+      ],
+      "tell_short": "**No panels, names or back pleats**: the same collar and boxy cut, plain."
+    },
+    {
+      "garment_id": "aloha-shirt",
+      "how_to_tell_apart": "An aloha shirt is cut from colourful printed cloth and carries no team decoration. A bowling shirt is usually solid colours set off by colour-block stripes or contrast piping, with embroidered names.",
+      "sources": [
+        "bullard-substack"
+      ],
+      "tell_short": "**One printed cloth all over**, with no team decoration."
+    },
+    {
+      "garment_id": "rockmount-snap-shirt",
+      "how_to_tell_apart": "Western shirts also use contrast piping and contrasting yokes, but the yoke is shaped and runs across front and back, they close with snap fasteners and usually have long sleeves. A bowling shirt has ordinary buttons, a flat open collar and short sleeves.",
+      "sources": [
+        "wikipedia-western-wear",
+        "bullard-substack",
+        "smithsonian-bullard"
+      ],
+      "tell_short": "**Snaps and a shaped yoke** front and back, usually long sleeves.",
+      "tell_component": "western-yoke"
+    }
+  ],
+  "notable_makers": [
+    "Nat Nast",
+    "King Louie",
+    "Hilton",
+    "Prada",
+    "Gucci",
+    "Bode"
+  ],
+  "sources": [
+    {
+      "key": "smithsonian-bullard",
+      "kind": "writeup",
+      "title": "How a Questionably Fashionable Shirt Bowled America Over, Gabe Bullard (Smithsonian, July/August 2024)",
+      "url": "https://www.smithsonianmag.com/arts-culture/questionably-fashionable-bowling-shirt-swept-the-nation-180984503/"
+    },
+    {
+      "key": "bullard-substack",
+      "kind": "writeup",
+      "title": "What Happened to the Bowling Shirt?, Gabe Bullard (research notes for the Smithsonian piece, Substack)",
+      "url": "https://gabebullard.substack.com/p/what-happened-to-the-bowling-shirt"
+    },
+    {
+      "key": "apparel-arts-1953-nast",
+      "kind": "archive",
+      "title": "Nat Nast 'Action-Back Bowling Shirts' advertisement, Esquire's Apparel Arts vol. 23 (1953), p. 110",
+      "url": "https://books.google.com/books?id=ysoRAQAAMAAJ&q=%22Nat+Nast%22+bowling+shirt"
+    },
+    {
+      "key": "sgd-1960-nast",
+      "kind": "archive",
+      "title": "Nat Nast advertisement ('new knits, to tu-tones, to solid colors'), The Sporting Goods Directory vol. 122 (1960), p. 45",
+      "url": "https://books.google.com/books?id=HxUui2ZLW9kC&q=%22Nat+Nast%22+bowling+shirt"
+    },
+    {
+      "key": "life-1962-king-louie",
+      "kind": "archive",
+      "title": "King Louie bowling shirts advertisement (Coloray solution-dyed rayon), LIFE, 14 Sep 1962, p. 99",
+      "url": "https://books.google.com/books?id=z00EAAAAMBAJ&pg=PA99"
+    },
+    {
+      "key": "life-1964-hilton",
+      "kind": "archive",
+      "title": "Hilton Premier bowling shirts in Avril rayon and cotton, advertisement, LIFE, 11 Sep 1964, p. 107",
+      "url": "https://books.google.com/books?id=9EgEAAAAMBAJ&pg=PA107"
+    },
+    {
+      "key": "rolling-stone-stray-cats",
+      "kind": "writeup",
+      "title": "The Stray Cats' Vintage Rock (Rolling Stone, c. 1983)",
+      "url": "https://www.rollingstone.com/music/music-news/the-stray-cats-vintage-rock-76796/"
+    },
+    {
+      "key": "collectors-weekly-rockabilly",
+      "kind": "writeup",
+      "title": "Good Girls and Bad Boys: How to Achieve That Cool '50s Rockabilly Look, interview with Kim Casamassima (Collectors Weekly)",
+      "url": "https://collectorsweekly.com/articles/?p=10371"
+    },
+    {
+      "key": "bamf-medina-sod",
+      "kind": "writeup",
+      "title": "The Big Lebowski: The Dude's Medina Sod Bowling Shirt (BAMF Style, 2019)",
+      "url": "https://bamfstyle.com/2019/04/20/medina-sod/"
+    },
+    {
+      "key": "latimes-2002-nast",
+      "kind": "writeup",
+      "title": "Enthusiasm can't be curbed (on the Nat Nast label), Los Angeles Times, 3 Dec 2002",
+      "url": "https://www.latimes.com/archives/la-xpm-2002-dec-03-et-quintanilla3-story.html"
+    },
+    {
+      "key": "moodys-1962-king-louie",
+      "kind": "archive",
+      "title": "King Louie International, Inc., company history, Moody's Industrial Manual (1962), p. 2258",
+      "url": "https://books.google.com/books?id=V6RkGbKC618C&q=%22King+Louie%22+Lerner+1937+brothers"
+    },
+    {
+      "key": "bloomberg-2018-prada",
+      "kind": "writeup",
+      "title": "Why Prada Can Charge $1,700 for a Banana Bowling Shirt, Bloomberg (via Fortune), 7 Aug 2018",
+      "url": "https://fortune.com/2018/08/07/prada-banana-bowling-shirt/"
+    },
+    {
+      "key": "ssense-bowl-me-over",
+      "kind": "retailer",
+      "title": "Bowl Me Over (SSENSE editorial: Palm Angels, Bode, Gucci and other designer bowling shirts)",
+      "url": "https://www.ssense.com/en-us/editorial/market/bowl-me-over"
+    },
+    {
+      "key": "catslikeus-bowling-shirt",
+      "kind": "retailer",
+      "title": "Mens Retro Style: What To Wear With A Bowling Shirt (Cats Like Us, Buffalo NY retro shop)",
+      "url": "https://catslikeus.com/blogs/blog/116941956-mens-retro-style-what-to-wear-with-a-bowling-shirt"
+    },
+    {
+      "key": "wikipedia-western-wear",
+      "kind": "writeup",
+      "title": "Western wear (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Western_wear"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "After the war, America went bowling. Automatic pinsetters and new suburbs brought at least 20,000 new lanes between 1945 and 1957, and the alley became 'the poor man's country club'[^smithsonian-bullard][^bullard-substack]. League teams needed a shirt that let the arm swing, washed without fading, needed no tie and carried a sponsor's name in bright colours[^smithsonian-bullard][^apparel-arts-1953-nast][^life-1962-king-louie]. Two Kansas City firms led. Nat Nast, a Navy veteran, started in 1946 with a washable rayon shirt with 'action back' pleats, and the Lerner brothers' King Louie incorporated the same year[^latimes-2002-nast][^apparel-arts-1953-nast][^moodys-1962-king-louie]. Who designed it first is disputed. Some credit Nast; others doubt it was even made for the sport[^smithsonian-bullard][^bullard-substack].\n\nAs league bowling faded in the 1980s, closets were full of old team shirts, and teens chasing vintage looks took them up[^smithsonian-bullard]. Rockabilly fans wore them to Stray Cats shows in 1982[^rolling-stone-stray-cats][^collectors-weekly-rockabilly], and by the 1990s a secondhand one was a sign of kitsch and irony. In The Big Lebowski the Dude wore a real 1960s 'Medina Sod' league shirt with another man's name on the chest[^bullard-substack][^bamf-medina-sod].\n\nIt then slid toward the middle-aged hot-rod dad[^bullard-substack], until luxury labels made it a summer shirt again and Prada's prints were called 'the shirt of the summer' in 2018[^bloomberg-2018-prada]. The old league originals are kept now as 'nostalgic treasures'[^smithsonian-bullard].",
+    "fit": "Buy it square, straight and a little loose, ending at mid-fly so it hangs over the waistband. Shoulders sit on the bone or just past it, sleeves stop mid-bicep and stand off the arm, and the body drops straight from the chest with no waist at all. Too tight is the worse mistake. The contrast panels down the front show every pull, and a bowling shirt straining across the stomach is the uncle look in one move.\n\nA slimmer, shorter modern version works if it stays square; lose the boxiness and it is just a striped shirt. A vintage original will look big, and in soft rayon that drape is the best thing about it. In stiff polyester the same fullness hangs like a tarp, so size down or buy rayon.",
+    "wearing": "Keep the two tones quiet and close: cream with brown, black with charcoal, navy with sky. Bright primaries and fire-engine reds are harder, and flames and dice belong to the scene that invented them. Put it over straight, plain trousers with some width: pale [[army-khaki-chinos]], pleated [[hollywood-waist-trousers]] or straight [[levis-501xx]] in mid or dark blue. Skinny jeans under a boxy top make an upside-down triangle. On the feet, a [[penny-loafer]] or plain white [[canvas-high-top]] is right; chunky trainers fight the clean lines.\n\nOne retro signal is enough. The shirt plus cuffed jeans is a look; add [[creeper]] soles, a quiff and someone else's name on the chest and it only works at a rockabilly weekender. Wear it untucked, never with a tie, and never under a tailored jacket: the collar lies flat over the lapels and looks borrowed. When it turns cool, wear it open over a white [[pocket-tee]] or put a [[harrington-jacket]] on top.",
+    "keep": [
+      "A flat, open collar that lies on the chest, no stand",
+      "A boxy, straight body worn untucked",
+      "Short sleeves that stand off the arm",
+      "Contrast colour panels or piping on the front, which set it apart from a plain camp shirt"
+    ],
+    "fine_to_change": [
+      "Rayon swapped for cotton, linen or silk, as long as it drapes",
+      "No lettering at all, which is the easiest way to wear it now",
+      "A slimmer or shorter body, kept square",
+      "Muted, tonal panels instead of bright team colours",
+      "A plain back without the action pleats"
+    ],
+    "no_longer": [
+      "One colour with no panels or piping makes it a plain [[camp-collar-shirt]]",
+      "An all-over Hawaiian print with no colour blocking makes it an [[aloha-shirt]]",
+      "A pointed yoke, snaps and a collar with a stand make it a western shirt like the [[rockmount-snap-shirt]]",
+      "A knit body with a short placket makes it a polo, such as a [[vintage-knit-polo]]"
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Bowling Shirt",
+      "card_line": "Boxy short-sleeved league shirt with contrast colour panels down the front.",
+      "hero_mode": "rings",
+      "origin_short": "No single inventor: after the war, shirtmakers adapted the camp shirt for league bowling. Two Kansas City firms led, Nat Nast from 1946 and the Lerner brothers' King Louie.",
+      "wear_short": "A camp shirt with some swagger: boxy, untucked, in a quiet two-tone. Wear it with straight, plain trousers; one retro signal is enough.",
+      "formality_note": "Casual. No tie, and no tailored jacket over it.",
+      "weather_note": "Hot weather; open over a white T-shirt below about 70°F.",
+      "third_fact_note": "Flat and open with no stand; it lies on the chest.",
+      "era_note": "Begun by Kansas City firms in 1946, kept going by retro makers.",
+      "fit_rule": "Square, straight and a little loose, ending at mid-fly. Too tight is the worse mistake.",
+      "wearing_rule": "One retro signal is enough: wear it with cuffed jeans, but skip creepers and a quiff on top.",
+      "buying_rule": "It needs a flat open collar, a boxy untucked body, short sleeves and contrast panels. Cloth and lettering are optional.",
+      "signature": "**Contrast colour panels** down the front of a boxy camp shirt.",
+      "anatomy": [
+        {
+          "component_id": "contrast-color-panels",
+          "label": "Two-tone front panels",
+          "note": "Usually stripes down each side of the placket, the bowling shirt's mark."
+        },
+        {
+          "component_id": "camp-collar",
+          "label": "Flat camp collar",
+          "note": "Lies on the chest with no stand. Never with a tie."
+        },
+        {
+          "component_id": "bi-swing-back",
+          "label": "Action-back pleats",
+          "note": "Behind each shoulder, so the arm can swing. A plain back is fine."
+        },
+        {
+          "component_id": "straight-hem",
+          "label": "Straight hem",
+          "note": "Ends at mid-fly and hangs over the waistband, untucked."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Ends at mid-fly",
+          "component_id": "straight-hem"
+        },
+        {
+          "label": "Sleeves stop mid-bicep",
+          "at": {
+            "view": 0,
+            "point": [
+              70,
+              493
+            ]
+          }
+        },
+        {
+          "label": "No waist at all",
+          "at": {
+            "view": 0,
+            "point": [
+              180,
+              620
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "Straight and plain, with some width: pale [[army-khaki-chinos]], pleated [[hollywood-waist-trousers]] or mid-to-dark [[levis-501xx]].",
+          "avoid": "Skinny jeans: an upside-down triangle under a boxy top."
+        },
+        {
+          "slot": "Shoes",
+          "works": "A [[penny-loafer]] or plain white [[canvas-high-top]].",
+          "avoid": "Chunky trainers; [[creeper]] soles and a quiff, except at a rockabilly weekender."
+        },
+        {
+          "slot": "Colour",
+          "works": "A quiet two-tone in close colours: cream with brown, black with charcoal, navy with sky.",
+          "avoid": "Flames and dice, which belong to the scene that invented them."
+        },
+        {
+          "slot": "Over it",
+          "works": "Open over a white [[pocket-tee]], or a [[harrington-jacket]] on top when it turns cool.",
+          "avoid": "A tailored jacket: the collar lies over the lapels and it looks borrowed."
+        },
+        {
+          "slot": "Tucked or not",
+          "works": "Untucked, hanging over the waistband."
+        }
+      ],
+      "outfit": [
+        "levis-501xx",
+        "canvas-high-top"
+      ],
+      "variants_tell": "Rayon came first, two-tone panels in the 1950s, easy-wash blends from the 1960s.",
+      "timeline_origin": {
+        "who": "Nat Nast, Kansas City",
+        "short": "A Navy veteran starts with a washable rayon shirt with 'action back' pleats."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Plain, straight trousers under it, never skinny jeans."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "levis-501xx",
+      "note": "Cuffed Levi's are what the rockabilly scene wears, and the modern rockabilly crowd from the 1980s on pairs them with reproduction bowling shirts; retro shops still sell the shirt to go with jeans.",
+      "sources": [
+        "collectors-weekly-rockabilly",
+        "catslikeus-bowling-shirt"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "canvas-high-top",
+      "note": "Converse sneakers complete the modern rockabilly look that goes with a bowling shirt, from the 1980s revival to today.",
+      "sources": [
+        "collectors-weekly-rockabilly",
+        "catslikeus-bowling-shirt"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "double-rider-jacket",
+      "note": "A black leather jacket over cuffed jeans is the modern rockabilly uniform, the scene that buys repro bowling shirts; Rolling Stone found the Stray Cats' singer in one in 1983.",
+      "sources": [
+        "collectors-weekly-rockabilly",
+        "rolling-stone-stray-cats"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "creeper",
+      "note": "Rockabilly and retro shops pair bowling shirts with crepe-soled creepers for everyday wear.",
+      "sources": [
+        "catslikeus-bowling-shirt"
+      ],
+      "confidence": "anecdotal"
+    }
+  ]
+}

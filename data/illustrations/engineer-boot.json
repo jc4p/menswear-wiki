@@ -1,0 +1,891 @@
+{
+  "garment_id": "engineer-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the top view only, mirror the boot left-to-right so both buckles sit on the viewer's left side (the outer side of this left boot, matching the side view). Keep the side view unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: tall stovepipe pull-on shaft, buckled instep strap and top-of-shaft strap on the outside (top view fixed to match), plain toe, welted lug sole, stacked heel. Note: drawing keeps the V-notch at the shaft top under the top strap, as on real engineer boots, though the entry calls the shaft plain.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          125,
+          79,
+          568,
+          922
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          644,
+          54,
+          822,
+          946
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "steerhide-leather",
+        "kind": "fabric",
+        "label": "Steerhide/cowhide leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell horsehide-leather / oil-tanned-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              240,
+              645,
+              370,
+              815
+            ],
+            "marker": [
+              305,
+              735
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              220,
+              610,
+              390,
+              850
+            ],
+            "crop_garment": 0.799,
+            "crop_shared_with": [
+              "oil-tanned-leather",
+              "horsehide-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "horsehide-leather",
+          "oil-tanned-leather"
+        ]
+      },
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell horsehide-leather / oil-tanned-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              240,
+              645,
+              370,
+              815
+            ],
+            "marker": [
+              305,
+              735
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              220,
+              610,
+              390,
+              850
+            ],
+            "crop_garment": 0.799,
+            "crop_shared_with": [
+              "steerhide-leather",
+              "horsehide-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "horsehide-leather",
+          "steerhide-leather"
+        ]
+      },
+      {
+        "id": "horsehide-leather",
+        "kind": "fabric",
+        "label": "Horsehide leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell horsehide-leather / oil-tanned-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              240,
+              645,
+              370,
+              815
+            ],
+            "marker": [
+              305,
+              735
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              220,
+              610,
+              390,
+              850
+            ],
+            "crop_garment": 0.799,
+            "crop_shared_with": [
+              "steerhide-leather",
+              "oil-tanned-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "oil-tanned-leather",
+          "steerhide-leather"
+        ]
+      },
+      {
+        "id": "roughout-leather",
+        "kind": "fabric",
+        "label": "Roughout leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth grain-out leather shown, not textured roughout",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched leather welt strip running along the sole perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              322,
+              808,
+              408,
+              860
+            ],
+            "marker": [
+              365,
+              834
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              136,
+              772,
+              558,
+              878
+            ],
+            "refined": true,
+            "crop": [
+              285,
+              719,
+              445,
+              946
+            ],
+            "crop_garment": 0.716
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              878,
+              776,
+              931
+            ],
+            "marker": [
+              738,
+              915
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              595,
+              811,
+              929
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              737,
+              818,
+              965
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      },
+      {
+        "id": "stitchdown",
+        "kind": "construction",
+        "label": "Stitchdown",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "uses a stitched welt strip rather than an out-turned stitchdown upper",
+        "placements": []
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick rubber outsole and heel lift with deep tread lugs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              133,
+              826,
+              557,
+              908
+            ],
+            "marker": [
+              260,
+              888
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              134,
+              818,
+              556,
+              907
+            ],
+            "refined": true,
+            "crop": [
+              231,
+              753,
+              391,
+              980
+            ],
+            "crop_garment": 0.623
+          }
+        ]
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "rubber lug sole shown instead of smooth leather sole",
+        "placements": []
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "layered leather heel block with rubber top lift",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              425,
+              786,
+              558,
+              906
+            ],
+            "marker": [
+              495,
+              838
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              405,
+              721,
+              578,
+              966
+            ],
+            "crop_garment": 0.614
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded toe with no cap seam or decoration",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              146,
+              715,
+              270,
+              845
+            ],
+            "marker": [
+              200,
+              775
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              127,
+              665,
+              289,
+              895
+            ],
+            "crop_garment": 0.65
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              670,
+              715,
+              804,
+              912
+            ],
+            "marker": [
+              738,
+              815
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              647,
+              685,
+              827,
+              942
+            ],
+            "crop_garment": 0.632
+          }
+        ]
+      },
+      {
+        "id": "steel-toe",
+        "kind": "toe",
+        "label": "Steel toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal safety toe cap cannot be seen from outside",
+        "placements": []
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "laceless pull-on design with smooth front instep and open shaft",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              340,
+              430,
+              440,
+              575
+            ],
+            "marker": [
+              390,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              310,
+              389,
+              470,
+              616
+            ],
+            "crop_garment": 0.755
+          }
+        ]
+      },
+      {
+        "id": "stovepipe-shaft",
+        "kind": "upper",
+        "label": "Stovepipe shaft",
+        "visible": true,
+        "status": "local",
+        "reason": "tall plain cylindrical shaft with backstay seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              342,
+              94,
+              558,
+              650
+            ],
+            "marker": [
+              455,
+              375
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              259,
+              67,
+              767,
+              790
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              664,
+              70,
+              813,
+              525
+            ],
+            "marker": [
+              740,
+              448
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              439,
+              65,
+              826,
+              616
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "buckle-straps",
+        "kind": "upper",
+        "label": "Buckle straps",
+        "visible": true,
+        "status": "local",
+        "reason": "leather straps with metal buckles at the instep and top of shaft",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              553,
+              467,
+              711
+            ],
+            "marker": [
+              395,
+              638
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              305,
+              502,
+              488,
+              762
+            ],
+            "crop_garment": 0.898
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              670,
+              436,
+              802,
+              585
+            ],
+            "marker": [
+              684,
+              505
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              650,
+              388,
+              822,
+              633
+            ],
+            "crop_garment": 0.722
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "harness-boot",
+        "tells": [
+          {
+            "feature": "buckled strap across the instep instead of harness metal rings",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              553,
+              467,
+              711
+            ],
+            "marker": [
+              395,
+              638
+            ],
+            "crop": [
+              305,
+              502,
+              488,
+              762
+            ],
+            "crop_garment": 0.898,
+            "crop_shared_with": [
+              "tanker-boot/single buckle strap over the instep",
+              "cowboy-boot/buckled strap across the instep"
+            ]
+          },
+          {
+            "feature": "buckled strap at the top of the shaft",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              395,
+              160,
+              536,
+              227
+            ],
+            "marker": [
+              476,
+              193
+            ],
+            "crop": [
+              386,
+              80,
+              546,
+              307
+            ],
+            "crop_garment": 0.898,
+            "crop_shared_with": [
+              "tanker-boot/single buckle strap at the top of the shaft"
+            ]
+          },
+          {
+            "feature": "rounded plain toe",
+            "component_id": "plain-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              146,
+              715,
+              270,
+              845
+            ],
+            "marker": [
+              200,
+              775
+            ],
+            "crop": [
+              127,
+              665,
+              289,
+              895
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "cowboy-boot/rounded plain toe instead of a pointed or narrow toe"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "tanker-boot",
+        "tells": [
+          {
+            "feature": "plain stovepipe shaft without a wraparound shaft strap",
+            "component_id": "stovepipe-shaft",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              342,
+              94,
+              558,
+              650
+            ],
+            "marker": [
+              455,
+              375
+            ],
+            "crop": [
+              259,
+              67,
+              767,
+              790
+            ],
+            "crop_garment": 0.587,
+            "crop_shared_with": [
+              "cowboy-boot/plain straight shaft without scalloped top or decorative stitching",
+              "double-buckle-boot/one-piece stovepipe shaft up to the calf"
+            ]
+          },
+          {
+            "feature": "single buckle strap at the top of the shaft",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              395,
+              160,
+              536,
+              227
+            ],
+            "marker": [
+              476,
+              193
+            ],
+            "crop": [
+              386,
+              80,
+              546,
+              307
+            ],
+            "crop_garment": 0.898,
+            "crop_shared_with": [
+              "harness-boot/buckled strap at the top of the shaft"
+            ]
+          },
+          {
+            "feature": "single buckle strap over the instep",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              553,
+              467,
+              711
+            ],
+            "marker": [
+              395,
+              638
+            ],
+            "crop": [
+              305,
+              502,
+              488,
+              762
+            ],
+            "crop_garment": 0.898,
+            "crop_shared_with": [
+              "harness-boot/buckled strap across the instep instead of harness metal rings",
+              "cowboy-boot/buckled strap across the instep"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "cowboy-boot",
+        "tells": [
+          {
+            "feature": "plain straight shaft without scalloped top or decorative stitching",
+            "component_id": "stovepipe-shaft",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              342,
+              94,
+              558,
+              650
+            ],
+            "marker": [
+              455,
+              375
+            ],
+            "crop": [
+              259,
+              67,
+              767,
+              790
+            ],
+            "crop_garment": 0.587,
+            "crop_shared_with": [
+              "tanker-boot/plain stovepipe shaft without a wraparound shaft strap",
+              "double-buckle-boot/one-piece stovepipe shaft up to the calf"
+            ]
+          },
+          {
+            "feature": "buckled strap across the instep",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              553,
+              467,
+              711
+            ],
+            "marker": [
+              395,
+              638
+            ],
+            "crop": [
+              305,
+              502,
+              488,
+              762
+            ],
+            "crop_garment": 0.898,
+            "crop_shared_with": [
+              "harness-boot/buckled strap across the instep instead of harness metal rings",
+              "tanker-boot/single buckle strap over the instep"
+            ]
+          },
+          {
+            "feature": "rounded plain toe instead of a pointed or narrow toe",
+            "component_id": "plain-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              146,
+              715,
+              270,
+              845
+            ],
+            "marker": [
+              200,
+              775
+            ],
+            "crop": [
+              127,
+              665,
+              289,
+              895
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "harness-boot/rounded plain toe"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "double-buckle-boot",
+        "tells": [
+          {
+            "feature": "laceless pull-on instep with no laces at all",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              340,
+              430,
+              440,
+              575
+            ],
+            "marker": [
+              390,
+              500
+            ],
+            "crop": [
+              310,
+              389,
+              470,
+              616
+            ],
+            "crop_garment": 0.755
+          },
+          {
+            "feature": "one-piece stovepipe shaft up to the calf",
+            "component_id": "stovepipe-shaft",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              342,
+              94,
+              558,
+              650
+            ],
+            "marker": [
+              455,
+              375
+            ],
+            "crop": [
+              259,
+              67,
+              767,
+              790
+            ],
+            "crop_garment": 0.587,
+            "crop_shared_with": [
+              "tanker-boot/plain stovepipe shaft without a wraparound shaft strap",
+              "cowboy-boot/plain straight shaft without scalloped top or decorative stitching"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 84.2,
+      "usage": {
+        "prompt": 4709,
+        "output": 1687,
+        "thinking": 11084
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Smooth black leather for the whole boot: vamp, counter, stovepipe shaft, and the instep and top straps. Buckles as drawn, neutral metal. Lug sole and heel as drawn, neutral. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with smooth black leather"
+      },
+      {
+        "field": "summary",
+        "quote": "Buy it in black"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Nearly always black."
+      }
+    ]
+  }
+}

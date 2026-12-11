@@ -1,0 +1,702 @@
+{
+  "garment_id": "mod-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Layout: three items side by side: the jacket front view, the jacket back view, and the trousers front view (trousers drawn separately, not under the jacket; no trousers back view). Jacket: short, slim, waisted single-breasted three-button front with the buttons set high, narrow notch lapels, welt breast pocket, slanted hacking flap pockets on both hips with a small slanted ticket flap pocket above the wearer's right hip pocket, front darts, side vents at the back hem, centre-back seam. Trousers: slim, flat front, tapered narrowing from thigh to a narrow plain hem.",
+  "edits": [
+    "Make the hip pockets hacking pockets: tilt both hip pocket flaps and the small ticket pocket flap to a steep slant, each sloping downward from the front edge toward the side seam."
+  ],
+  "status": "approved",
+  "notes": "redo as jacket front/jacket back/trousers front. checked: short slim SB 3-button set high, narrow notch lapels, welt breast, slanted hacking flap pockets with ticket pocket above wearer's right, darts, side vents, CB seam; slim tapered flat-front trousers. 1 edit (slant pockets). Minor: small pocket-flap stubs visible at the back side seams.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9959
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "jacket front",
+        "box": [
+          44,
+          114,
+          342,
+          798
+        ]
+      },
+      {
+        "index": 1,
+        "name": "jacket back",
+        "box": [
+          350,
+          114,
+          650,
+          796
+        ]
+      },
+      {
+        "index": 2,
+        "name": "trousers front",
+        "box": [
+          720,
+          114,
+          920,
+          918
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "three-button-front",
+        "kind": "closure",
+        "label": "Three-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-breasted front fastening high with three buttons and buttonholes.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              180,
+              408,
+              210,
+              600
+            ],
+            "marker": [
+              195,
+              503
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              115,
+              390,
+              275,
+              618
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      },
+      {
+        "id": "two-button-front",
+        "kind": "closure",
+        "label": "Two-button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket shows a three-button front rather than a two-button closure.",
+        "placements": []
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Hip pockets are steeply slanted hacking pockets rather than standard straight flap pockets.",
+        "placements": []
+      },
+      {
+        "id": "hacking-pockets",
+        "kind": "pocket",
+        "label": "Hacking pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of hip flap pockets set at a steep downward slant toward the side seams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              232,
+              551,
+              283,
+              642
+            ],
+            "marker": [
+              257,
+              595
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              178,
+              483,
+              338,
+              710
+            ],
+            "crop_garment": 0.911
+          },
+          {
+            "view": 1,
+            "view_name": "jacket back",
+            "box": [
+              578,
+              574,
+              589,
+              624
+            ],
+            "marker": [
+              583,
+              598
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              504,
+              485,
+              664,
+              713
+            ],
+            "crop_garment": 0.791
+          }
+        ]
+      },
+      {
+        "id": "ticket-pocket",
+        "kind": "pocket",
+        "label": "Ticket pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small slanted flap pocket positioned directly above the wearer's right hip pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              114,
+              497,
+              153,
+              568
+            ],
+            "marker": [
+              134,
+              532
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              54,
+              429,
+              214,
+              657
+            ],
+            "crop_garment": 0.934
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched welt pocket on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              221,
+              314,
+              271,
+              351
+            ],
+            "marker": [
+              246,
+              332
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              166,
+              219,
+              326,
+              446
+            ],
+            "crop_garment": 0.933
+          }
+        ]
+      },
+      {
+        "id": "mohair-suiting",
+        "kind": "fabric",
+        "label": "Mohair suiting",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell mohair-suiting / tonic-cloth / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              114,
+              280,
+              168,
+              385
+            ],
+            "marker": [
+              141,
+              332
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              61,
+              219,
+              221,
+              446
+            ],
+            "crop_garment": 0.93,
+            "crop_shared_with": [
+              "tonic-cloth",
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "tonic-cloth",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "tonic-cloth",
+        "kind": "fabric",
+        "label": "Tonic cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell mohair-suiting / tonic-cloth / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              114,
+              280,
+              168,
+              385
+            ],
+            "marker": [
+              141,
+              332
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              61,
+              219,
+              221,
+              446
+            ],
+            "crop_garment": 0.93,
+            "crop_shared_with": [
+              "mohair-suiting",
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "mohair-suiting",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell mohair-suiting / tonic-cloth / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              114,
+              280,
+              168,
+              385
+            ],
+            "marker": [
+              141,
+              332
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              61,
+              219,
+              221,
+              446
+            ],
+            "crop_garment": 0.93,
+            "crop_shared_with": [
+              "mohair-suiting",
+              "tonic-cloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "mohair-suiting",
+          "tonic-cloth"
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Slim trouser legs narrow steadily from thigh to narrow plain hems.",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              822,
+              400,
+              911,
+              902
+            ],
+            "marker": [
+              870,
+              650
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              737,
+              485,
+              968,
+              815
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow collar and lapels meeting at a crisp V-shaped notch above the high top button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              184,
+              182,
+              252,
+              422
+            ],
+            "marker": [
+              229,
+              242
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              187,
+              132,
+              251,
+              407
+            ],
+            "refined": true,
+            "crop": [
+              130,
+              176,
+              306,
+              428
+            ],
+            "crop_garment": 0.974
+          }
+        ]
+      },
+      {
+        "id": "side-vents",
+        "kind": "vent",
+        "label": "Side vents",
+        "visible": true,
+        "status": "local",
+        "reason": "Two vertical slits at the back hem positioned over each hip.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "jacket back",
+            "box": [
+              421,
+              590,
+              446,
+              779
+            ],
+            "marker": [
+              427,
+              685
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              354,
+              571,
+              514,
+              798
+            ],
+            "crop_garment": 0.783
+          }
+        ]
+      },
+      {
+        "id": "darted-front",
+        "kind": "detail",
+        "label": "Darted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical front darts run from the chest to the hip pockets to suppress the waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              236,
+              388,
+              250,
+              562
+            ],
+            "marker": [
+              243,
+              470
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              170,
+              350,
+              330,
+              577
+            ],
+            "crop_garment": 0.946
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "sack-suit",
+        "tells": [
+          {
+            "feature": "vertical front darts suppressing the waist",
+            "component_id": "darted-front",
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              236,
+              388,
+              250,
+              562
+            ],
+            "marker": [
+              243,
+              470
+            ],
+            "crop": [
+              163,
+              361,
+              323,
+              589
+            ],
+            "crop_garment": 0.964
+          },
+          {
+            "feature": "side vents at the back hem instead of a centre vent",
+            "component_id": "side-vents",
+            "view": 1,
+            "view_name": "jacket back",
+            "box": [
+              421,
+              590,
+              446,
+              779
+            ],
+            "marker": [
+              427,
+              685
+            ],
+            "crop": [
+              354,
+              571,
+              514,
+              798
+            ],
+            "crop_garment": 0.783,
+            "crop_shared_with": [
+              "zoot-suit/side vents at the back hem"
+            ]
+          },
+          {
+            "feature": "three buttons fastening high below a high notch",
+            "component_id": "three-button-front",
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              180,
+              408,
+              210,
+              600
+            ],
+            "marker": [
+              195,
+              503
+            ],
+            "crop": [
+              115,
+              390,
+              275,
+              618
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      },
+      {
+        "garment_id": "teddy-boy-suit",
+        "tells": [
+          {
+            "feature": "short jacket length ending around the hip",
+            "component_id": null,
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              98,
+              660,
+              289,
+              786
+            ],
+            "marker": [
+              240,
+              755
+            ],
+            "crop": [
+              78,
+              559,
+              309,
+              887
+            ],
+            "crop_garment": 0.599
+          },
+          {
+            "feature": "narrow tapered trouser leg with plain hem and no turn-ups",
+            "component_id": "tapered-leg",
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              836,
+              650,
+              905,
+              903
+            ],
+            "marker": [
+              871,
+              860
+            ],
+            "crop": [
+              753,
+              649,
+              932,
+              904
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "garment_id": "zoot-suit",
+        "tells": [
+          {
+            "feature": "side vents at the back hem",
+            "component_id": "side-vents",
+            "view": 1,
+            "view_name": "jacket back",
+            "box": [
+              421,
+              590,
+              446,
+              779
+            ],
+            "marker": [
+              427,
+              685
+            ],
+            "crop": [
+              354,
+              571,
+              514,
+              798
+            ],
+            "crop_garment": 0.783,
+            "crop_shared_with": [
+              "sack-suit/side vents at the back hem instead of a centre vent"
+            ]
+          },
+          {
+            "feature": "short slim waisted mod jacket cut",
+            "component_id": null,
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              100,
+              390,
+              288,
+              784
+            ],
+            "marker": [
+              145,
+              670
+            ],
+            "crop": [
+              14,
+              331,
+              374,
+              843
+            ],
+            "crop_garment": 0.626
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 81.1,
+      "usage": {
+        "prompt": 4624,
+        "output": 1357,
+        "thinking": 10858
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy mohair-blend suit: jacket body, lapels, collar, slanted flap pockets and ticket pocket, sleeves and back, and matching navy trousers with waistband and belt loops, all plain navy with a subtle sheen. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy, charcoal or dark grey in a mohair blend, which gives the sheen without shouting."
+      },
+      {
+        "field": "summary",
+        "quote": "it looks mod in plain navy worsted"
+      }
+    ]
+  }
+}

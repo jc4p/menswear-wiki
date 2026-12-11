@@ -1,0 +1,542 @@
+{
+  "garment_id": "norfolk-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) In the back view, remove the small stray diagonal mark near the lower centre. 2) In the back view, add a bi-swing action pleat at each back armhole: a short vertical fold line just behind each shoulder, running down from the yoke seam to about shoulder-blade level. Change nothing else.",
+    "In the back view only: directly below the yoke seam, where each sleeve meets the back body, draw a bi-swing pleat: a short curved fold (two close parallel black lines forming a tucked pleat) about one-fifth of the back length long, following the back armhole seam on each side. Also remove the light grey shading along the back side seams. Change nothing else.",
+    "In the back view, add two vertical box pleats (flat strips with topstitching on both edges, same as the front pleats) running from the yoke seam straight down to the belt, lined up with the two back belt loops, continuing below the belt to the hem. Keep the curved pleats at the armholes. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: notched lapels, SB 4-button front, front box pleats yoke to belt, 2 back box pleats, bi-swing pleats at back armholes, 2 bellows flap hip pockets, full self-fabric belt with buckle, buttoned cuff tabs. Entry lists both full belt and half belt; drew full belt. No separate flap patch (chest) pockets drawn",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9972
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          54,
+          62,
+          487,
+          942
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          516,
+          61,
+          943,
+          939
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "three-button single-breasted center-front closure visible on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              405,
+              287,
+              745
+            ],
+            "marker": [
+              271,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              191,
+              463,
+              351,
+              691
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "bellows-flap-pocket",
+        "kind": "pocket",
+        "label": "Bellows flap pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of large lower hip pockets with side gussets, center pleats, and buttoned flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              653,
+              230,
+              876
+            ],
+            "marker": [
+              196,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              83,
+              620,
+              287,
+              909
+            ],
+            "crop_garment": 0.892
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows expandable bellows flap pockets with side gussets rather than flat patch pockets",
+        "placements": []
+      },
+      {
+        "id": "cotton-lining",
+        "kind": "lining",
+        "label": "Cotton lining",
+        "visible": true,
+        "status": "global",
+        "reason": "unquilted light cream woven lining visible inside the open front neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              233,
+              122,
+              306,
+              360
+            ],
+            "marker": [
+              255,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              175,
+              106,
+              364,
+              376
+            ],
+            "crop_garment": 0.949
+          }
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": true,
+        "status": "global",
+        "reason": "brown herringbone wool tweed texture visible throughout the coloured drawing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              94,
+              330,
+              145,
+              490
+            ],
+            "marker": [
+              118,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              39,
+              296,
+              199,
+              524
+            ],
+            "crop_garment": 0.646
+          }
+        ]
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "garment is rendered in herringbone wool tweed rather than ribbed corduroy",
+        "placements": []
+      },
+      {
+        "id": "button-sleeve-tab",
+        "kind": "cuff",
+        "label": "Buttoned sleeve tab",
+        "visible": true,
+        "status": "local",
+        "reason": "pointed buttoned adjuster tabs sewn at both sleeve cuffs in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              62,
+              748,
+              123,
+              799
+            ],
+            "marker": [
+              88,
+              773
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              22,
+              649,
+              182,
+              877
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              524,
+              748,
+              557,
+              801
+            ],
+            "marker": [
+              543,
+              775
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              482,
+              640,
+              642,
+              867
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "self-belt",
+        "kind": "hem",
+        "label": "Self-fabric belt",
+        "visible": true,
+        "status": "local",
+        "reason": "matching fabric waist belt threaded through belt loops and fastened with a rectangular buckle in front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              157,
+              569,
+              382,
+              647
+            ],
+            "marker": [
+              232,
+              608
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              189,
+              494,
+              349,
+              722
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              617,
+              569,
+              842,
+              643
+            ],
+            "marker": [
+              710,
+              606
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              652,
+              492,
+              812,
+              720
+            ],
+            "crop_garment": 1.0,
+            "primary_reason": "anatomy close-up distinct from button-front, bellows-flap-pocket, notch-lapels, norfolk-pleats"
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "tailored collar and lapels meeting at a V-shaped notch with a lapel buttonhole on the left lapel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              162,
+              346,
+              428
+            ],
+            "marker": [
+              310,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              260,
+              78,
+              344,
+              405
+            ],
+            "refined": true,
+            "crop": [
+              182,
+              127,
+              419,
+              463
+            ],
+            "crop_garment": 0.954
+          }
+        ]
+      },
+      {
+        "id": "norfolk-pleats",
+        "kind": "detail",
+        "label": "Norfolk box pleats",
+        "visible": true,
+        "status": "local",
+        "reason": "paired topstitched vertical box pleats running from the shoulder yoke through the belt loops on both front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              180,
+              297,
+              213,
+              666
+            ],
+            "marker": [
+              197,
+              450
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              116,
+              367,
+              276,
+              595
+            ],
+            "crop_garment": 0.973
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              641,
+              263,
+              675,
+              916
+            ],
+            "marker": [
+              658,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              578,
+              409,
+              738,
+              637
+            ],
+            "crop_garment": 0.957
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "sport-coat",
+        "tells": [
+          {
+            "feature": "Vertical box pleats running down the back",
+            "component_id": "norfolk-pleats",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              641,
+              263,
+              675,
+              916
+            ],
+            "marker": [
+              658,
+              450
+            ],
+            "crop": [
+              578,
+              409,
+              738,
+              637
+            ],
+            "crop_garment": 0.957
+          },
+          {
+            "feature": "Buckled self-fabric belt at the waist",
+            "component_id": "self-belt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              157,
+              569,
+              382,
+              647
+            ],
+            "marker": [
+              232,
+              608
+            ],
+            "crop": [
+              189,
+              494,
+              349,
+              722
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "safari-jacket",
+        "tells": [
+          {
+            "feature": "Front box pleats running from the shoulder yoke into the belt",
+            "component_id": "norfolk-pleats",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              180,
+              297,
+              213,
+              666
+            ],
+            "marker": [
+              197,
+              450
+            ],
+            "crop": [
+              116,
+              367,
+              276,
+              595
+            ],
+            "crop_garment": 0.973
+          },
+          {
+            "feature": "Two lower bellows pockets only, with no chest pockets",
+            "component_id": "bellows-flap-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              653,
+              230,
+              876
+            ],
+            "marker": [
+              196,
+              765
+            ],
+            "crop": [
+              83,
+              620,
+              287,
+              909
+            ],
+            "crop_garment": 0.892
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 84.0,
+      "usage": {
+        "prompt": 4500,
+        "output": 1147,
+        "thinking": 11247
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-brown wool tweed in a fine herringbone weave over the whole jacket: body, box pleats front and back, yoke, sleeves, collar and lapels, flapped patch pockets, cuff tabs and the self-fabric belt. Keep the herringbone small, even and tonal; no check lines. Buttons and belt buckle as drawn, neutral. The cotton lining showing inside the neck opening: colour not named; it shows only on the inside, never on the outside. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a mid-brown or brown-green tweed in herringbone or a small check"
+      },
+      {
+        "field": "summary",
+        "quote": "Wear it in brown or green tweed"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "a self-fabric belt that goes all the way round the waist"
+      }
+    ]
+  }
+}

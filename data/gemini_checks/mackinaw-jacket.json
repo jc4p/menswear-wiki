@@ -1,0 +1,147 @@
+{
+  "garment_id": "mackinaw-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:28:16+00:00",
+  "seconds": 103.7,
+  "usage": {
+    "prompt": 1628,
+    "output": 5280,
+    "thinking": 5559
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 5,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Parks Canada (Fort St. Joseph National Historic Site), Sherry Farrell Racette's University of Manitoba dissertation, and the Métis Nation of Ontario historical report all corroborate that on November 20, 1811, Captain Charles Roberts requisitioned heavy trade blankets from Indian Department storekeeper John Askin Jr. to make 40 greatcoats for his garrison, sewn within a fortnight by local Indigenous, Métis, and white women (including Madelaine Askin). Secondary sources diverge on blanket point size (3 vs. 3½ point) and exactly when the shorter double-breasted cut emerged, but the text as written avoids those contested specifics and is well supported.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The mackinaw coat: a Canadian invention - Fort St. Joseph National Historic Site",
+          "url": "https://parks.canada.ca/lhn-nhs/on/stjoseph/info/bulletin/02",
+          "kind": "museum",
+          "says": "Quotes Roberts's November 20, 1811 letter requisitioning heavy blankets for great coats; John Askin Jr. arranged for Madelaine Askin and local Native women to sew 40 coats from 3½-point blankets within a fortnight."
+        },
+        {
+          "title": "Sewing Ourselves Together: Clothing, Decorative Arts and the Expression of Metis and Half Breed Identity (Sherry Farrell Racette, University of Manitoba)",
+          "url": "https://mspace.lib.umanitoba.ca/xmlui/bitstream/handle/1993/3304/Farrell%20Racette%2C%20Sewing%20ourselves.pdf?sequence=1&isAllowed=y",
+          "kind": "book",
+          "says": "Credits the Mackinaw coat to Roberts's winter 1811–1812 requisition of heavy blankets for greatcoats and John Askin hiring local Métis women at Fort St. Joseph."
+        },
+        {
+          "title": "From the Straits of Mackinac to Georgian Bay: 300 years of Métis history (Métis Nation of Ontario)",
+          "url": "https://www.metisnation.org/wp-content/uploads/2011/07/mno20report20-20penetanguishene20report.pdf",
+          "kind": "archive",
+          "says": "Records that in winter 1811 John Askin assured delivery of 40 greatcoats within a fortnight, employing 'eight or ten white and half-breed women' to fashion blankets into coats."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Classic double-breasted mackinaw",
+      "verdict": "contradicted",
+      "finding": "Early 20th-century catalogs, uniform specifications, and menswear histories contradict the claim that the original double-breasted mackinaw uniformly had broad notched lapels and four flapped patch pockets. The 1915 Summit Outdoor Clothing Catalog, Patrick-Duluth's influential 1912 commercial mackinaw (documented by Die, Workwear! and Heddels), and 1930s National Park Service and CCC uniform specs show that classic double-breasted mackinaws commonly featured a broad shawl ('Nansen') or convertible collar, a full or half belt, and two lower patch pockets (often paired with upper slash handwarmer pockets rather than four flapped pockets), and were made both unlined and lined.",
+      "suggested_text": "The classic double-breasted form: boxy and hip-length, with a broad shawl ('Nansen') or convertible notched collar that buttons up over the throat, usually a full or half cloth belt, and two lower flapped patch pockets (often paired with upper slash handwarmer pockets). Commonly woven in bold plaid—including red-and-black—or solid wool, and traditionally unlined, though lined versions were also made.",
+      "evidence": [
+        {
+          "title": "1915 Summit Outdoor Clothing Catalog",
+          "url": "https://www.scribd.com/document/33874136/1915-Summitt-Clothing-for-Outdoor-Wear-Catalogue",
+          "kind": "archive",
+          "says": "Lists heavy all-wool plaid Summit Mackinaw Coats with a 'shawl collar, full belt, two outside self patch pockets.'"
+        },
+        {
+          "title": "The Rugged Jeep Coat - Die, Workwear!",
+          "url": "http://oxs.335.myftpupload.com/2017/01/18/the-rugged-jeep-coat/",
+          "kind": "writeup",
+          "says": "Notes that Patrick-Duluth Woolen Mills popularized commercial mackinaws with a belted waist and a 'nansen collar' (shawl collar)."
+        },
+        {
+          "title": "National Park Service Uniforms: The Developing Years 1932-1970 (Appendix C)",
+          "url": "https://npshistory.com/publications/nps-uniforms/5/appc.htm",
+          "kind": "spec",
+          "says": "Specifies a 'double-breasted, four-button mackinaw type with convertible collar, two side patch pockets and sewed-on half belt in back,' unlined or lined."
+        }
+      ]
+    },
+    {
+      "field": "variants[4] Modern single-breasted and zip mackinaws",
+      "verdict": "contradicted",
+      "finding": "Single-breasted and zip-front mackinaws are not purely modern, thinner adaptations. Filson's own history confirms its single-breasted Mackinaw Cruiser (U.S. Patent No. 1,088,891) was patented in March 1914 and built from heavy 24-oz virgin Mackinaw wool, while surviving 1940s garments from Woolrich (Style 503) and Patrick-Duluth document heavyweight zip-front wool hunting mackinaws with shirt-style collars decades before contemporary town-wear versions.",
+      "suggested_text": "Single-breasted and zip-front versions with a shirt-style collar date back to early- and mid-20th-century workwear—such as Filson's single-breasted Mackinaw Cruiser (patented in 1914 in heavy 24-oz wool) and 1940s zip-front hunting mackinaws from Woolrich and Patrick-Duluth. Contemporary town-oriented versions often keep this cleaner silhouette in plain colours or smaller checks, but typically use lighter wool than traditional work coats.",
+      "evidence": [
+        {
+          "title": "Original Alaska Outfitter Since 1897 | The Filson Story",
+          "url": "https://www.filson.com/blogs/journal/featured-original-alaska-outfitter-since-1897-the-filson-story",
+          "kind": "maker",
+          "says": "Documents that Filson's Mackinaw Cruiser was patented on March 3, 1914 (U.S. Patent No. 1,088,891) for timber cruisers."
+        },
+        {
+          "title": "About Us - Filson",
+          "url": "https://www.filson.com/pages/about-us",
+          "kind": "maker",
+          "says": "Notes the 1914 patented Cruiser was offered as a pullover or button-front thick wool garment with multiple pockets and a double-layered back."
+        },
+        {
+          "title": "1940s Patrick Duluth zipper mackinaw - Vintage-Haberdashers Blog",
+          "url": "https://vintagehaberdashers.com/2014/01/",
+          "kind": "writeup",
+          "says": "Documents a late-1940s F.A. Patrick-Duluth zipper-front wool hunting mackinaw with flapped pockets and Talon zippers."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1950s Pendleton casual wear and On the Waterfront",
+      "verdict": "supported",
+      "finding": "Pendleton Woolen Mills' own archive confirms its postwar expansion into casual plaid wool sportswear (such as the 1949 49'er jacket and 1950s wool shirts and jackets). For On the Waterfront (1954), BAMF Style and reproduction maker Aero Leathers (citing color set footage discovered in 2017) confirm that Marlon Brando wore a red-and-black buffalo-plaid, zip-front, waist-length wool work jacket with a shirt collar and knit cuffs and hem—a cousin of the mackinaw rather than a traditional double-breasted mackinaw coat.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Pendleton 49'er Jacket - Pendleton Woolen Mills",
+          "url": "https://www.pendleton-usa.com/blog/the-pendleton-49er-jacket/",
+          "kind": "maker",
+          "says": "Details Pendleton's postwar push into casual wool plaid jackets and sportswear starting in 1949 for suburban American life."
+        },
+        {
+          "title": "On the Waterfront: Marlon Brando's Buffalo Plaid Jacket - BAMF Style",
+          "url": "https://bamfstyle.com/2024/04/03/on-the-waterfront-brando-plaid-jacket/",
+          "kind": "writeup",
+          "says": "Analyzes Brando's On the Waterfront costume (wardrobe supervisor Anna Hill Johnstone) as a buffalo-plaid zip-front work jacket rather than a mackinaw."
+        },
+        {
+          "title": "Aero Waterfront - Thurston Bros Rough Wear LLC",
+          "url": "https://www.thurston-bros.com/products/aero-waterfront",
+          "kind": "retailer",
+          "says": "Notes that rare color footage discovered in 2017 confirmed Brando's zip-front, knit-cuff, knit-waist buffalo-check work jacket in On the Waterfront was red and black."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[3] 1960s-70s Working-class everyman",
+      "verdict": "supported",
+      "finding": "Both cultural references are verified by stronger sources than Wikipedia. Local historian Aaron Chapman's book The Last Gang in Town (Arsenal Pulp Press, 2016) and his Vancouver Courier reporting document that Vancouver's Clark Park Gang wore red mackinaw ('mack') jackets as a signature garment in the late 1960s and early 1970s, while PBS Antiques Roadshow appraised Carroll O'Connor's actual screen-worn plaid wool winter coat from All in the Family (ca. 1970), though describing it as a plaid/checkered coat rather than specifically calling it a mackinaw.",
+      "suggested_text": "The mackinaw remained a blue-collar winter staple. In late-1960s and early-1970s Vancouver, red mackinaw ('mack') jackets were signature wear for the working-class East Side Clark Park Gang, as documented by local historian Aaron Chapman; on American television, Carroll O'Connor's blue-collar everyman Archie Bunker similarly wore a heavy plaid wool coat in cold-weather scenes of All in the Family.",
+      "evidence": [
+        {
+          "title": "Gangs of Vancouver - Vancouver Courier (via Glacier Media)",
+          "url": "https://www.vancouverisawesome.com/courier-archive/news/gangs-of-vancouver-3041142",
+          "kind": "archive",
+          "says": "Aaron Chapman's 2011 historical feature on the Clark Park Gang notes East Side gang members in 'mack' jackets."
+        },
+        {
+          "title": "Aaron Chapman - The Last Gang in Town review - ABC BookWorld",
+          "url": "https://abcbookworld.com/writer/chapman-aaron/",
+          "kind": "book",
+          "says": "Summarizes Chapman's 2016 Arsenal Pulp Press history of the Clark Park Gang, noting its working-class East Vancouver members were 'usually clad in mackinaw jackets and Dayton boots.'"
+        },
+        {
+          "title": "Carroll O'Connor's Archie Bunker Coat, ca. 1970 - Antiques Roadshow | PBS",
+          "url": "https://www.pbs.org/wgbh/roadshow/appraisals/carroll-oconnors-archie-bunker-coat-ca-1970/",
+          "kind": "archive",
+          "says": "Appraises the actual ca. 1970 plaid winter coat worn by Carroll O'Connor as Archie Bunker on All in the Family."
+        }
+      ]
+    }
+  ]
+}

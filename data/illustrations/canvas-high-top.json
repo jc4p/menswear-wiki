@@ -1,0 +1,533 @@
+{
+  "garment_id": "canvas-high-top",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the side view, remove the small rectangular label at the back of the heel on the rubber sole wall; the striped rubber foxing should continue plain around the heel.",
+    "In the side view, at the right-hand (heel) end of the rubber sole, there is a small vertical rectangle drawn on the sole wall. Delete it: the horizontal stripe lines of the foxing should run continuously to the rounded back of the heel with no box or vertical line there."
+  ],
+  "status": "approved",
+  "notes": "checked: high-top over ankle bone, rubber toe cap, striped vulcanized foxing, eyelet lacing, flat sole; removed unlisted heel label. Ankle patch and vent eyelets are on the inner side, so not visible in the outside profile.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        864,
+        1152
+      ],
+      "colour_size": [
+        864,
+        1152
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          35,
+          385,
+          679,
+          698
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          691,
+          242,
+          964,
+          759
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "vulcanized-sole",
+        "kind": "construction",
+        "label": "Vulcanized sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thin baked-on rubber sole and foxing wall shown along base of shoe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              49,
+              603,
+              665,
+              688
+            ],
+            "marker": [
+              305,
+              673
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              48,
+              598,
+              665,
+              688
+            ],
+            "refined": true,
+            "crop": [
+              171,
+              535,
+              540,
+              756
+            ],
+            "crop_garment": 0.637
+          }
+        ]
+      },
+      {
+        "id": "diamond-tread-sole",
+        "kind": "sole",
+        "label": "Diamond-tread rubber sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "underside outsole tread is not shown in side or top views",
+        "placements": []
+      },
+      {
+        "id": "rubber-toe-cap",
+        "kind": "toe",
+        "label": "Rubber toe cap",
+        "visible": true,
+        "status": "local",
+        "reason": "molded white rubber toe cap with textured front bumper shown at toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              75,
+              582,
+              168,
+              622
+            ],
+            "marker": [
+              125,
+              602
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              48,
+              584,
+              236,
+              684
+            ],
+            "refined": true,
+            "crop": [
+              42,
+              554,
+              202,
+              650
+            ],
+            "crop_garment": 0.599
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              742,
+              272,
+              905,
+              341
+            ],
+            "marker": [
+              823,
+              305
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              712,
+              252,
+              939,
+              341
+            ],
+            "refined": true,
+            "crop": [
+              718,
+              243,
+              929,
+              370
+            ],
+            "crop_garment": 0.748
+          }
+        ]
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "plain woven canvas upper throughout the shoe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              440,
+              490,
+              625,
+              615
+            ],
+            "marker": [
+              535,
+              555
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              397,
+              471,
+              668,
+              634
+            ],
+            "crop_garment": 0.921
+          }
+        ]
+      },
+      {
+        "id": "cotton-lining",
+        "kind": "lining",
+        "label": "Cotton lining",
+        "visible": true,
+        "status": "local",
+        "reason": "thin uninsulated interior lining visible inside the ankle opening",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              753,
+              599,
+              891,
+              719
+            ],
+            "marker": [
+              822,
+              662
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              693,
+              581,
+              953,
+              737
+            ],
+            "crop_garment": 0.686
+          }
+        ]
+      },
+      {
+        "id": "foxing-stripe",
+        "kind": "detail",
+        "label": "Foxing stripe",
+        "visible": true,
+        "status": "local",
+        "reason": "rubber foxing tape with horizontal stripe lines along the sole wall",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              410,
+              643,
+              540,
+              670
+            ],
+            "marker": [
+              475,
+              662
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              231,
+              622,
+              664,
+              687
+            ],
+            "refined": true,
+            "crop": [
+              395,
+              608,
+              555,
+              704
+            ],
+            "crop_garment": 0.795
+          }
+        ]
+      },
+      {
+        "id": "ankle-patch",
+        "kind": "detail",
+        "label": "Ankle patch",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "inner ankle side is not shown so the round ankle patch is not visible",
+        "placements": []
+      },
+      {
+        "id": "vent-eyelets",
+        "kind": "detail",
+        "label": "Side vent eyelets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "inner arch side is not shown so the two vent eyelets are not visible",
+        "placements": []
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "plain rows of metal eyelets laced up each side of the opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              201,
+              442,
+              477,
+              606
+            ],
+            "marker": [
+              385,
+              537
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              200,
+              441,
+              476,
+              605
+            ],
+            "refined": true,
+            "crop": [
+              160,
+              416,
+              518,
+              632
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              749,
+              369,
+              898,
+              579
+            ],
+            "marker": [
+              763,
+              449
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              749,
+              370,
+              898,
+              581
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              377,
+              985,
+              575
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "plimsoll",
+        "tells": [
+          {
+            "feature": "high-top shaft covering the ankle",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              435,
+              425,
+              650,
+              585
+            ],
+            "marker": [
+              555,
+              485
+            ],
+            "crop": [
+              369,
+              401,
+              716,
+              609
+            ],
+            "crop_garment": 0.665
+          },
+          {
+            "feature": "rubber toe cap",
+            "component_id": "rubber-toe-cap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              48,
+              584,
+              236,
+              684
+            ],
+            "marker": [
+              125,
+              602
+            ],
+            "crop": [
+              38,
+              572,
+              246,
+              696
+            ],
+            "crop_garment": 0.663,
+            "crop_shared_with": [
+              "skate-shoe/rubber toe cap"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "skate-shoe",
+        "tells": [
+          {
+            "feature": "rubber toe cap",
+            "component_id": "rubber-toe-cap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              48,
+              584,
+              236,
+              684
+            ],
+            "marker": [
+              125,
+              602
+            ],
+            "crop": [
+              38,
+              572,
+              246,
+              696
+            ],
+            "crop_garment": 0.663,
+            "crop_shared_with": [
+              "plimsoll/rubber toe cap"
+            ]
+          },
+          {
+            "feature": "thin unpadded collar",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              435,
+              425,
+              636,
+              456
+            ],
+            "marker": [
+              560,
+              437
+            ],
+            "crop": [
+              458,
+              392,
+              618,
+              488
+            ],
+            "crop_garment": 0.668
+          }
+        ]
+      },
+      {
+        "garment_id": "basketball-sneaker",
+        "tells": [
+          {
+            "feature": "thin baked-on rubber sole with smooth striped wall",
+            "component_id": "vulcanized-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              48,
+              598,
+              665,
+              688
+            ],
+            "marker": [
+              475,
+              656
+            ],
+            "crop": [
+              155,
+              526,
+              545,
+              760
+            ],
+            "crop_garment": 0.614
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 106.0,
+      "usage": {
+        "prompt": 4381,
+        "output": 994,
+        "thinking": 14744
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black cotton canvas for the whole upper: vamp, quarters, eyestay and collar. The rubber sole all round in white, including the rubber toe cap and the sidewall. White laces. Eyelets in plain metal. The stripe lines on the rubber sidewall follow the lines already drawn and stay even; keep them in the same white hue as the sidewall, but they must stay clearly legible as stripes: render them as a slightly deeper value of that white, with a smooth moulded-rubber finish, so they read through value and texture alone, never as a new hue. The cotton lining showing inside the collar opening is tonal with the canvas: the same black, a flatter, finer cotton weave.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Black canvas on a white sole"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black canvas, white sole, white laces."
+      },
+      {
+        "field": "summary",
+        "quote": "a thin vulcanized rubber sole with a striped wall, and a rubber toe cap"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Plain straight lacing through metal eyelets."
+      }
+    ]
+  }
+}

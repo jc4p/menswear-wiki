@@ -1,0 +1,634 @@
+{
+  "garment_id": "ma-1",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the loose curved wrinkle marks inside the sleeves and at the hem in both views, so the drawing is as clean as a technical flat. Keep everything else exactly."
+  ],
+  "status": "approved",
+  "notes": "Pilot set, reviewed by Claude and the user on 2026-12-10.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9963
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          44,
+          110,
+          486,
+          892
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          514,
+          110,
+          956,
+          892
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "knit-rib-collar",
+        "kind": "collar",
+        "label": "Knit rib collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch-knit ribbed band collar is drawn around the neckline in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              125,
+              327,
+              265
+            ],
+            "marker": [
+              225,
+              195
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              205,
+              126,
+              325,
+              262
+            ],
+            "refined": true,
+            "crop": [
+              184,
+              80,
+              346,
+              310
+            ],
+            "crop_garment": 0.704,
+            "crop_shared_with": [
+              "reversible-orange-lining"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              675,
+              125,
+              795,
+              191
+            ],
+            "marker": [
+              735,
+              156
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              676,
+              126,
+              794,
+              190
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              59,
+              815,
+              286
+            ],
+            "crop_garment": 0.61,
+            "primary_reason": "anatomy close-up distinct from snap-flap-slash-pocket, sleeve-utility-pocket, reversible-orange-lining, knit-rib-cuff, knit-rib-waistband"
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front metal zipper runs from the collar base to the bottom hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              260,
+              274,
+              834
+            ],
+            "marker": [
+              265,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              185,
+              429,
+              345,
+              656
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "inner-wind-flap",
+        "kind": "closure",
+        "label": "Inner wind flap",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front zipper is fully closed so the interior wind flap behind it is not visible.",
+        "placements": []
+      },
+      {
+        "id": "snap-flap-slash-pocket",
+        "kind": "pocket",
+        "label": "Flapped slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled lower front slash pockets with snap-fastened flaps is drawn on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              526,
+              202,
+              699
+            ],
+            "marker": [
+              176,
+              612
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              95,
+              499,
+              255,
+              726
+            ],
+            "crop_garment": 0.971
+          }
+        ]
+      },
+      {
+        "id": "sleeve-utility-pocket",
+        "kind": "pocket",
+        "label": "Sleeve utility pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Zipped utility pocket with exterior pen slots sits on the upper left sleeve, visible from front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              400,
+              367,
+              466,
+              520
+            ],
+            "marker": [
+              434,
+              444
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              353,
+              330,
+              513,
+              557
+            ],
+            "crop_garment": 0.643
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              534,
+              368,
+              579,
+              511
+            ],
+            "marker": [
+              555,
+              440
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              484,
+              326,
+              644,
+              553
+            ],
+            "crop_garment": 0.615
+          }
+        ]
+      },
+      {
+        "id": "reversible-orange-lining",
+        "kind": "lining",
+        "label": "Reversible orange lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Bright orange interior lining is visible inside the open neckline below the back collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              233,
+              178,
+              297,
+              260
+            ],
+            "marker": [
+              265,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              185,
+              105,
+              345,
+              333
+            ],
+            "crop_garment": 0.813,
+            "crop_shared_with": [
+              "knit-rib-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is zipped shut and no quilting stitches are visible on the exposed neck lining.",
+        "placements": []
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, matte-sheen sage nylon outer fabric forms the entire jacket body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              310,
+              245,
+              460
+            ],
+            "marker": [
+              200,
+              385
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              120,
+              271,
+              280,
+              499
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Rib-knit stretch cuffs finish both sleeve ends in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              68,
+              797,
+              123,
+              876
+            ],
+            "marker": [
+              96,
+              836
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              38,
+              667,
+              198,
+              895
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              877,
+              803,
+              932,
+              875
+            ],
+            "marker": [
+              904,
+              838
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              802,
+              670,
+              962,
+              897
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide rib-knit stretch waistband finishes the bottom hem across both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              302,
+              752,
+              381,
+              834
+            ],
+            "marker": [
+              340,
+              794
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              150,
+              755,
+              380,
+              834
+            ],
+            "refined": true,
+            "crop": [
+              262,
+              679,
+              422,
+              907
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              697,
+              754,
+              773,
+              833
+            ],
+            "marker": [
+              735,
+              794
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              620,
+              755,
+              850,
+              832
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              680,
+              815,
+              907
+            ],
+            "crop_garment": 0.666
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "b-15-flight-jacket",
+        "tells": [
+          {
+            "feature": "Knit rib band collar instead of a fold-down mouton fur collar",
+            "component_id": "knit-rib-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              126,
+              325,
+              262
+            ],
+            "marker": [
+              225,
+              195
+            ],
+            "crop": [
+              185,
+              80,
+              345,
+              308
+            ],
+            "crop_garment": 0.703,
+            "crop_shared_with": [
+              "cwu-45p/Knit rib band collar instead of a rounded fold-down collar",
+              "harrington-jacket/Knit rib band collar instead of a two-button standing collar"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "cwu-45p",
+        "tells": [
+          {
+            "feature": "Knit rib band collar instead of a rounded fold-down collar",
+            "component_id": "knit-rib-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              126,
+              325,
+              262
+            ],
+            "marker": [
+              225,
+              195
+            ],
+            "crop": [
+              185,
+              80,
+              345,
+              308
+            ],
+            "crop_garment": 0.703,
+            "crop_shared_with": [
+              "b-15-flight-jacket/Knit rib band collar instead of a fold-down mouton fur collar",
+              "harrington-jacket/Knit rib band collar instead of a two-button standing collar"
+            ]
+          },
+          {
+            "feature": "Angled flapped slash pockets instead of large flapped cargo pockets",
+            "component_id": "snap-flap-slash-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              526,
+              202,
+              699
+            ],
+            "marker": [
+              176,
+              612
+            ],
+            "crop": [
+              95,
+              499,
+              255,
+              726
+            ],
+            "crop_garment": 0.971
+          }
+        ]
+      },
+      {
+        "garment_id": "harrington-jacket",
+        "tells": [
+          {
+            "feature": "Knit rib band collar instead of a two-button standing collar",
+            "component_id": "knit-rib-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              126,
+              325,
+              262
+            ],
+            "marker": [
+              225,
+              195
+            ],
+            "crop": [
+              185,
+              80,
+              345,
+              308
+            ],
+            "crop_garment": 0.703,
+            "crop_shared_with": [
+              "b-15-flight-jacket/Knit rib band collar instead of a fold-down mouton fur collar",
+              "cwu-45p/Knit rib band collar instead of a rounded fold-down collar"
+            ]
+          },
+          {
+            "feature": "Plain upper back with shoulder darts instead of an umbrella-shaped back yoke",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              610,
+              185,
+              860,
+              355
+            ],
+            "marker": [
+              735,
+              270
+            ],
+            "crop": [
+              580,
+              53,
+              890,
+              495
+            ],
+            "crop_garment": 0.706
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 68.2,
+      "usage": {
+        "prompt": 4351,
+        "output": 1314,
+        "thinking": 9065
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Sage-green nylon shell over the whole outside: body, sleeves, the zip pen pocket on the left sleeve and the snap-flap slash pockets. The knit rib collar, cuffs and waistband sage green to match. A bright orange lining shows only where the inside of the garment is visible (inside the neck opening); never on the outside. Zips and snaps as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "shiny sage-green nylon"
+      },
+      {
+        "field": "summary",
+        "quote": "usually with a bright orange lining"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Sage green is the best first one"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Sage-green nylon outside, bright 'rescue orange' lining inside"
+      }
+    ]
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "garment_id": "corduroy-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "drawn as classic flat-front cords: zip fly, slant pockets, jetted back pockets, belt loops, mid rise, straight leg, plain hem, wale hatch.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9965
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          138,
+          53,
+          447,
+          949
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          553,
+          51,
+          861,
+          949
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              124,
+              318,
+              268
+            ],
+            "marker": [
+              304,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              224,
+              111,
+              384,
+              281
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              124,
+              318,
+              268
+            ],
+            "marker": [
+              304,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              224,
+              111,
+              384,
+              281
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "broadfall-front",
+        "kind": "closure",
+        "label": "Broadfall front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Has a standard centre fly rather than a buttoned broadfall flap.",
+        "placements": []
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled front side pocket openings running from waistband to side seam.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              157,
+              115,
+              198,
+              253
+            ],
+            "marker": [
+              175,
+              183
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              98,
+              99,
+              258,
+              269
+            ],
+            "crop_garment": 0.628
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front pockets are angled slant pockets rather than vertical side-seam openings.",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal double-jetted slit pockets cut into the seat below the back darts.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              593,
+              160,
+              681,
+              181
+            ],
+            "marker": [
+              637,
+              170
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              557,
+              85,
+              717,
+              256
+            ],
+            "crop_garment": 0.896
+          }
+        ]
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Features slant front pockets and jetted back pockets instead of a five-pocket jean layout.",
+        "placements": []
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": true,
+        "status": "global",
+        "reason": "Fine lengthwise ribs (wales) drawn continuously down both legs and across the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              360,
+              272,
+              560
+            ],
+            "marker": [
+              216,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              94,
+              330,
+              338,
+              590
+            ],
+            "crop_garment": 0.702
+          }
+        ]
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Leg hems are finished plain with no folded-back turn-up cuffs.",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under topstitched hems at the bottom of both trouser legs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              151,
+              908,
+              267,
+              935
+            ],
+            "marker": [
+              209,
+              923
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              129,
+              795,
+              289,
+              966
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              565,
+              908,
+              682,
+              935
+            ],
+            "marker": [
+              623,
+              923
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              544,
+              795,
+              704,
+              966
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Five narrow belt loops stitched around the waistband, two at front and three at back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              229,
+              82,
+              243,
+              140
+            ],
+            "marker": [
+              236,
+              111
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              156,
+              23,
+              316,
+              194
+            ],
+            "crop_garment": 0.7
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              701,
+              64,
+              713,
+              121
+            ],
+            "marker": [
+              707,
+              92
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              627,
+              9,
+              787,
+              179
+            ],
+            "crop_garment": 0.655
+          }
+        ]
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Waistband uses belt loops with no side-adjuster tabs or buckles.",
+        "placements": []
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth upper front panels below the waistband with no pleats.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              122,
+              290,
+              238
+            ],
+            "marker": [
+              244,
+              180
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              162,
+              95,
+              322,
+              265
+            ],
+            "crop_garment": 0.995
+          }
+        ]
+      },
+      {
+        "id": "single-pleat",
+        "kind": "waistband",
+        "label": "Single pleat",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front of the trousers is flat with no pleats.",
+        "placements": []
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Standard medium distance from waistband to crotch fork.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              235,
+              68,
+              355,
+              330
+            ],
+            "marker": [
+              292,
+              288
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              139,
+              34,
+              451,
+              367
+            ],
+            "crop_garment": 0.787
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No suspender buttons drawn on the waistband.",
+        "placements": []
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Legs fall cleanly with almost constant width and only a very slight taper from knee to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              500,
+              434,
+              895
+            ],
+            "marker": [
+              372,
+              690
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              202,
+              511,
+              537,
+              869
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs stay nearly straight rather than narrowing markedly toward the hem.",
+        "placements": []
+      },
+      {
+        "id": "flared-leg",
+        "kind": "leg",
+        "label": "Flared leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs do not widen below the knee.",
+        "placements": []
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Standard straight cut rather than an oversized wide leg.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "french-moleskin-trousers",
+        "tells": [
+          {
+            "feature": "Visible lengthwise corduroy ribs running down the leg",
+            "component_id": "corduroy",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              360,
+              272,
+              560
+            ],
+            "marker": [
+              216,
+              460
+            ],
+            "crop": [
+              94,
+              330,
+              338,
+              590
+            ],
+            "crop_garment": 0.702,
+            "crop_shared_with": [
+              "grey-flannels/Lengthwise corduroy ribs running down the leg",
+              "levis-501xx/Lengthwise ribbed corduroy cloth"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "grey-flannels",
+        "tells": [
+          {
+            "feature": "Lengthwise corduroy ribs running down the leg",
+            "component_id": "corduroy",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              360,
+              272,
+              560
+            ],
+            "marker": [
+              216,
+              460
+            ],
+            "crop": [
+              94,
+              330,
+              338,
+              590
+            ],
+            "crop_garment": 0.702,
+            "crop_shared_with": [
+              "french-moleskin-trousers/Visible lengthwise corduroy ribs running down the leg",
+              "levis-501xx/Lengthwise ribbed corduroy cloth"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-501xx",
+        "tells": [
+          {
+            "feature": "Lengthwise ribbed corduroy cloth",
+            "component_id": "corduroy",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              360,
+              272,
+              560
+            ],
+            "marker": [
+              216,
+              460
+            ],
+            "crop": [
+              94,
+              330,
+              338,
+              590
+            ],
+            "crop_garment": 0.702,
+            "crop_shared_with": [
+              "french-moleskin-trousers/Visible lengthwise corduroy ribs running down the leg",
+              "grey-flannels/Lengthwise corduroy ribs running down the leg"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 75.6,
+      "usage": {
+        "prompt": 4500,
+        "output": 1705,
+        "thinking": 8880
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in dark brown cotton corduroy: both legs, waistband, belt loops and pocket welts all the same dark brown. The wale ribs follow the vertical rib lines already in the drawing, kept even and regular, showing as subtle light-and-shade tonal ribs within the brown (no contrasting colour). The inside of the waistband visible at the top in the same brown. The fly button as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "The best first pair is mid wale, about 8 to 11 ribs to the inch, in dark brown, olive or bottle green."
+      },
+      {
+        "field": "summary",
+        "quote": "Start with a mid wale in a deep earth colour"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "the ribs live on light and shade"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Cotton cut-pile cloth with ribs running down the leg; the ribs are the point and should show"
+      }
+    ]
+  }
+}

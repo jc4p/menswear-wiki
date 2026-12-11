@@ -1,0 +1,725 @@
+{
+  "garment_id": "oxford-shoe",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: cap-toe oxford (classic variant), closed V lacing with 5 eyelet pairs, welted leather sole, stacked leather heel, no broguing",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9967
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          98,
+          324,
+          589,
+          708
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          656,
+          69,
+          846,
+          933
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / shell-cordovan apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              225,
+              515,
+              435,
+              632
+            ],
+            "marker": [
+              330,
+              575
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              223,
+              421,
+              437,
+              726
+            ],
+            "crop_garment": 0.765,
+            "crop_shared_with": [
+              "shell-cordovan"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "shell-cordovan"
+        ]
+      },
+      {
+        "id": "patent-leather",
+        "kind": "fabric",
+        "label": "Patent leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Upper shows matte-sheen calfskin rather than high-gloss lacquered patent leather.",
+        "placements": []
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Upper shows smooth leather rather than napped velvety suede.",
+        "placements": []
+      },
+      {
+        "id": "shell-cordovan",
+        "kind": "fabric",
+        "label": "Shell cordovan",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / shell-cordovan apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              225,
+              515,
+              435,
+              632
+            ],
+            "marker": [
+              330,
+              575
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              223,
+              421,
+              437,
+              726
+            ],
+            "crop_garment": 0.765,
+            "crop_shared_with": [
+              "calfskin-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "calfskin-leather"
+        ]
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "Projecting stitched brown leather welt visible around the perimeter between upper and sole.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              240,
+              637,
+              365,
+              668
+            ],
+            "marker": [
+              315,
+              659
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              108,
+              576,
+              578,
+              672
+            ],
+            "refined": true,
+            "crop": [
+              222,
+              539,
+              382,
+              766
+            ],
+            "crop_garment": 0.645,
+            "crop_shared_with": [
+              "leather-sole"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              705,
+              82,
+              780,
+              118
+            ],
+            "marker": [
+              742,
+              94
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              666,
+              85,
+              837,
+              560
+            ],
+            "refined": true,
+            "crop": [
+              662,
+              51,
+              822,
+              278
+            ],
+            "crop_garment": 0.588,
+            "primary_reason": "anatomy close-up distinct from leather-sole, stacked-leather-heel, cap-toe, closed-lacing"
+          }
+        ]
+      },
+      {
+        "id": "blake-stitch",
+        "kind": "construction",
+        "label": "Blake stitch",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shoe shows a projecting stitched Goodyear welt rather than a close-trimmed Blake stitch.",
+        "placements": []
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thick tanned brown leather outsole edge visible beneath the welt in the side profile.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              215,
+              648,
+              360,
+              693
+            ],
+            "marker": [
+              285,
+              678
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              107,
+              600,
+              455,
+              691
+            ],
+            "refined": true,
+            "crop": [
+              208,
+              546,
+              368,
+              774
+            ],
+            "crop_garment": 0.618,
+            "crop_shared_with": [
+              "goodyear-welt"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "Heel built from horizontal stacked layers of brown leather with a dark rubber top lift.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              435,
+              582,
+              578,
+              688
+            ],
+            "marker": [
+              515,
+              638
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              414,
+              503,
+              599,
+              767
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "id": "cap-toe",
+        "kind": "toe",
+        "label": "Cap toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Separate toe cap piece stitched across the toe in a straight double-stitched line.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              115,
+              519,
+              224,
+              648
+            ],
+            "marker": [
+              170,
+              575
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              100,
+              470,
+              260,
+              697
+            ],
+            "crop_garment": 0.592,
+            "primary_reason": "anatomy close-up distinct from goodyear-welt, leather-sole, stacked-leather-heel, closed-lacing"
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              676,
+              102,
+              821,
+              303
+            ],
+            "marker": [
+              746,
+              205
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              654,
+              68,
+              843,
+              337
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shoe has a stitched cap toe seam rather than a plain unseamed toe.",
+        "placements": []
+      },
+      {
+        "id": "wingtip-toe",
+        "kind": "toe",
+        "label": "Wingtip toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shoe has a straight cap toe rather than a W-shaped wingtip.",
+        "placements": []
+      },
+      {
+        "id": "closed-lacing",
+        "kind": "lacing",
+        "label": "Closed lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Five-eyelet facing panels are sewn underneath the vamp, meeting in a closed V throat.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              280,
+              350,
+              372,
+              488
+            ],
+            "marker": [
+              325,
+              416
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              272,
+              352,
+              388,
+              488
+            ],
+            "refined": true,
+            "crop": [
+              251,
+              312,
+              411,
+              539
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              715,
+              385,
+              778,
+              566
+            ],
+            "marker": [
+              746,
+              478
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              702,
+              374,
+              792,
+              568
+            ],
+            "refined": true,
+            "crop": [
+              665,
+              359,
+              828,
+              592
+            ],
+            "crop_garment": 0.924
+          }
+        ]
+      },
+      {
+        "id": "wholecut-upper",
+        "kind": "upper",
+        "label": "Wholecut upper",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Upper is pieced with distinct toe cap, vamp, quarter, and heel counter seams.",
+        "placements": []
+      },
+      {
+        "id": "broguing",
+        "kind": "detail",
+        "label": "Broguing",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Seams and toe cap are plain stitched with no decorative punched perforations or medallion.",
+        "placements": []
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Tan leather lining visible inside the ankle collar and across the interior footbed.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              400,
+              378,
+              558,
+              440
+            ],
+            "marker": [
+              478,
+              424
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              399,
+              316,
+              559,
+              544
+            ],
+            "crop_garment": 0.624
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              608,
+              796,
+              882
+            ],
+            "marker": [
+              748,
+              745
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              642,
+              592,
+              854,
+              894
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "derby-shoe",
+        "tells": [
+          {
+            "feature": "Closed V lacing throat where eyelet tabs tuck underneath the vamp",
+            "component_id": "closed-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              374,
+              792,
+              568
+            ],
+            "marker": [
+              746,
+              392
+            ],
+            "crop": [
+              658,
+              345,
+              836,
+              597
+            ],
+            "crop_garment": 0.875,
+            "crop_shared_with": [
+              "brogue/Closed lacing with eyelet tabs sewn underneath the vamp",
+              "monk-strap/Laced closure across the instep rather than buckled straps"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "brogue",
+        "tells": [
+          {
+            "feature": "Plain double-stitched cap toe with no brogue perforations or medallion",
+            "component_id": "cap-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              676,
+              102,
+              821,
+              303
+            ],
+            "marker": [
+              746,
+              282
+            ],
+            "crop": [
+              654,
+              68,
+              843,
+              337
+            ],
+            "crop_garment": 0.605
+          },
+          {
+            "feature": "Closed lacing with eyelet tabs sewn underneath the vamp",
+            "component_id": "closed-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              374,
+              792,
+              568
+            ],
+            "marker": [
+              746,
+              416
+            ],
+            "crop": [
+              658,
+              345,
+              836,
+              597
+            ],
+            "crop_garment": 0.875,
+            "crop_shared_with": [
+              "derby-shoe/Closed V lacing throat where eyelet tabs tuck underneath the vamp",
+              "monk-strap/Laced closure across the instep rather than buckled straps"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "monk-strap",
+        "tells": [
+          {
+            "feature": "Laced closure across the instep rather than buckled straps",
+            "component_id": "closed-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              374,
+              792,
+              568
+            ],
+            "marker": [
+              746,
+              475
+            ],
+            "crop": [
+              658,
+              345,
+              836,
+              597
+            ],
+            "crop_garment": 0.875,
+            "crop_shared_with": [
+              "derby-shoe/Closed V lacing throat where eyelet tabs tuck underneath the vamp",
+              "brogue/Closed lacing with eyelet tabs sewn underneath the vamp"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "balmoral-boot",
+        "tells": [
+          {
+            "feature": "Low-cut collar stopping below the ankle bone",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              385,
+              368,
+              566,
+              452
+            ],
+            "marker": [
+              470,
+              440
+            ],
+            "crop": [
+              397,
+              306,
+              557,
+              534
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "feature": "Short five-eyelet closed lacing stopping below the ankle",
+            "component_id": "closed-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              272,
+              352,
+              388,
+              488
+            ],
+            "marker": [
+              362,
+              370
+            ],
+            "crop": [
+              250,
+              313,
+              410,
+              540
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 78.6,
+      "usage": {
+        "prompt": 4625,
+        "output": 1454,
+        "thinking": 10552
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper, including the toe cap, vamp and quarters, in black calf. Laces as drawn, neutral. Leather sole and stacked leather heel in natural leather tones. The leather lining shows only inside the shoe opening in the top view, colour not named, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Buy black cap-toe calf first."
+      },
+      {
+        "field": "summary",
+        "quote": "black cap-toe calf for a dark suit"
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      },
+      {
+        "field": "components.heel[0]",
+        "quote": "stacked-leather-heel"
+      }
+    ]
+  }
+}

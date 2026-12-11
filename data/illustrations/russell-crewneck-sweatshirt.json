@@ -1,0 +1,536 @@
+{
+  "garment_id": "russell-crewneck-sweatshirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: raglan sleeves, rib crew neck with front V-insert (single V, no back V), pullover, rib cuffs and waistband, no pockets",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          41,
+          93,
+          495,
+          907
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          93,
+          958,
+          907
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "Round close-fitting ribbed neckband visible on both front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              107,
+              338,
+              229
+            ],
+            "marker": [
+              316,
+              170
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              200,
+              108,
+              336,
+              226
+            ],
+            "refined": true,
+            "crop": [
+              177,
+              38,
+              359,
+              297
+            ],
+            "crop_garment": 0.666
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              662,
+              107,
+              802,
+              163
+            ],
+            "marker": [
+              732,
+              142
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              108,
+              800,
+              162
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              27,
+              812,
+              254
+            ],
+            "crop_garment": 0.583,
+            "primary_reason": "anatomy close-up distinct from knit-rib-cuff, knit-rib-waistband, v-insert, raglan-sleeves"
+          }
+        ]
+      },
+      {
+        "id": "pullover",
+        "kind": "closure",
+        "label": "Pullover (no opening)",
+        "visible": true,
+        "status": "global",
+        "reason": "Unbroken closed front torso with no placket, buttons, or zipper.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              340,
+              341,
+              560
+            ],
+            "marker": [
+              268,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              167,
+              307,
+              369,
+              593
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "loopback-fleece",
+        "kind": "fabric",
+        "label": "Loopback / fleece-back jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth heavyweight sweatshirt jersey body throughout the garment.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              580,
+              315,
+              755
+            ],
+            "marker": [
+              245,
+              668
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              154,
+              538,
+              336,
+              797
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Rib-knit wrist cuffs sewn onto both sleeve ends in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              50,
+              800,
+              114,
+              891
+            ],
+            "marker": [
+              80,
+              848
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              29,
+              695,
+              189,
+              922
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              800,
+              578,
+              891
+            ],
+            "marker": [
+              544,
+              848
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              459,
+              687,
+              619,
+              914
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide rib-knit band sewn along the bottom hem in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              228,
+              794,
+              308,
+              876
+            ],
+            "marker": [
+              268,
+              838
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              144,
+              791,
+              392,
+              875
+            ],
+            "refined": true,
+            "crop": [
+              188,
+              719,
+              348,
+              947
+            ],
+            "crop_garment": 0.681
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              692,
+              794,
+              772,
+              876
+            ],
+            "marker": [
+              732,
+              838
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              608,
+              791,
+              856,
+              875
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              719,
+              812,
+              947
+            ],
+            "crop_garment": 0.681
+          }
+        ]
+      },
+      {
+        "id": "v-insert",
+        "kind": "detail",
+        "label": "V-insert",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed triangular insert with crossed topstitching below the front collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              218,
+              296,
+              306
+            ],
+            "marker": [
+              268,
+              248
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              148,
+              348,
+              376
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "raglan-sleeves",
+        "kind": "detail",
+        "label": "Raglan sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "One-piece sleeves extending to the collar with diagonal topstitched seams from underarm to neck.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              122,
+              486,
+              891
+            ],
+            "marker": [
+              363,
+              275
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              191,
+              166,
+              617,
+              772
+            ],
+            "crop_garment": 0.771
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              773,
+              122,
+              950,
+              891
+            ],
+            "marker": [
+              824,
+              260
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              540,
+              142,
+              1000,
+              797
+            ],
+            "crop_garment": 0.772
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "champion-reverse-weave",
+        "tells": [
+          {
+            "feature": "Plain side seam from armpit to hem with no ribbed side panel",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              396,
+              162,
+              795
+            ],
+            "marker": [
+              139,
+              590
+            ],
+            "crop": [
+              67,
+              487,
+              227,
+              714
+            ],
+            "crop_garment": 0.986
+          }
+        ]
+      },
+      {
+        "garment_id": "crewneck-sweater",
+        "tells": [
+          {
+            "feature": "Separate rib waistband sewn on with a visible stitched seam",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              791,
+              392,
+              875
+            ],
+            "marker": [
+              268,
+              805
+            ],
+            "crop": [
+              188,
+              719,
+              348,
+              946
+            ],
+            "crop_garment": 0.681
+          },
+          {
+            "feature": "Separate rib cuffs sewn on with a visible stitched seam",
+            "component_id": "knit-rib-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              50,
+              800,
+              114,
+              891
+            ],
+            "marker": [
+              84,
+              818
+            ],
+            "crop": [
+              29,
+              695,
+              189,
+              922
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "garment_id": "henley",
+        "tells": [
+          {
+            "feature": "Closed round crew neck with no buttoned placket",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              108,
+              336,
+              226
+            ],
+            "marker": [
+              268,
+              210
+            ],
+            "crop": [
+              180,
+              39,
+              356,
+              290
+            ],
+            "crop_garment": 0.664
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 56.3,
+      "usage": {
+        "prompt": 4233,
+        "output": 1046,
+        "thinking": 7523
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Grey marl cotton fleece over the whole sweatshirt: body, raglan sleeves, ribbed crew neck, the small ribbed V-insert under the collar, rib cuffs and rib waistband all the same grey marl. Plain chest, no print.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "The one to own is grey marl"
+      },
+      {
+        "field": "designed_for.text",
+        "quote": "The usual colour was grey."
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "grey stays the best first one"
+      }
+    ]
+  }
+}

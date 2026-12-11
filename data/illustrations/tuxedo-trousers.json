@@ -1,0 +1,665 @@
+{
+  "garment_id": "tuxedo-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: high rise, side adjusters, no belt loops, flat front, zip fly with extended tab, 2 brace buttons, side-seam pockets, 2 jetted back pockets with darts, satin side stripe (hatched), plain hem, no turn-ups.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        864,
+        1152
+      ],
+      "colour_size": [
+        864,
+        1152
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9966
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          66,
+          106,
+          480,
+          894
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          519,
+          106,
+          933,
+          894
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "closed J-stitched fly shows no buttons",
+        "placements": []
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "concealed front fly indicated by curved J-stitch topstitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              271,
+              164,
+              310,
+              294
+            ],
+            "marker": [
+              290,
+              228
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              210,
+              180,
+              370,
+              276
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front pockets are angled slant openings inward of the side stripe rather than straight side-seam pockets",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of horizontal double-jetted pockets set into the back seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              573,
+              197,
+              687,
+              217
+            ],
+            "marker": [
+              630,
+              207
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              550,
+              159,
+              710,
+              255
+            ],
+            "crop_garment": 0.994
+          }
+        ]
+      },
+      {
+        "id": "wool-barathea",
+        "kind": "fabric",
+        "label": "Wool barathea",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell mohair-suiting / wool-barathea apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              430,
+              242,
+              560
+            ],
+            "marker": [
+              210,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              127,
+              445,
+              293,
+              545
+            ],
+            "crop_garment": 0.768,
+            "crop_shared_with": [
+              "mohair-suiting"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "mohair-suiting"
+        ]
+      },
+      {
+        "id": "mohair-suiting",
+        "kind": "fabric",
+        "label": "Mohair suiting",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell mohair-suiting / wool-barathea apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              430,
+              242,
+              560
+            ],
+            "marker": [
+              210,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              127,
+              445,
+              293,
+              545
+            ],
+            "crop_garment": 0.768,
+            "crop_shared_with": [
+              "wool-barathea"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-barathea"
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "simple turned-under trouser hems without turn-ups",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              93,
+              855,
+              231,
+              885
+            ],
+            "marker": [
+              162,
+              872
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              82,
+              813,
+              242,
+              909
+            ],
+            "crop_garment": 0.593
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              546,
+              855,
+              683,
+              885
+            ],
+            "marker": [
+              614,
+              872
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              534,
+              813,
+              694,
+              909
+            ],
+            "crop_garment": 0.598
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "tall front rise placing the waistband at the natural waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              116,
+              336,
+              345
+            ],
+            "marker": [
+              273,
+              148
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              109,
+              113,
+              437,
+              309
+            ],
+            "crop_garment": 0.975
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "symmetrical pair of brace buttons set on the front waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              169,
+              138,
+              187,
+              155
+            ],
+            "marker": [
+              178,
+              146
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              98,
+              98,
+              258,
+              194
+            ],
+            "crop_garment": 0.764
+          }
+        ]
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "buckled adjustment tabs at both sides of the waistband replacing belt loops",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              385,
+              126,
+              462,
+              154
+            ],
+            "marker": [
+              424,
+              140
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              332,
+              101,
+              492,
+              197
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              841,
+              125,
+              898,
+              148
+            ],
+            "marker": [
+              869,
+              136
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              775,
+              97,
+              935,
+              193
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth unpleated trouser front below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              164,
+              420,
+              295
+            ],
+            "marker": [
+              368,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              231,
+              148,
+              504,
+              311
+            ],
+            "crop_garment": 0.827
+          }
+        ]
+      },
+      {
+        "id": "single-pleat",
+        "kind": "waistband",
+        "label": "Single pleat",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front is flat with no waistband pleats",
+        "placements": []
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "legs narrow steadily from thigh to hem rather than running straight",
+        "placements": []
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": true,
+        "status": "global",
+        "reason": "tailored legs narrow steadily from thigh through knee to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              400,
+              462,
+              860
+            ],
+            "marker": [
+              380,
+              630
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              152,
+              496,
+              600,
+              764
+            ],
+            "crop_garment": 0.681
+          }
+        ]
+      },
+      {
+        "id": "silk-side-stripe",
+        "kind": "detail",
+        "label": "Silk side stripe",
+        "visible": true,
+        "status": "local",
+        "reason": "single vertical silk braid stripe sewn down each outside leg seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              81,
+              154,
+              118,
+              875
+            ],
+            "marker": [
+              90,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              20,
+              465,
+              180,
+              561
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              881,
+              152,
+              920,
+              876
+            ],
+            "marker": [
+              910,
+              500
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              820,
+              465,
+              980,
+              561
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "cashmere-stripe-trousers",
+        "tells": [
+          {
+            "feature": "single side stripe down the outside seam",
+            "component_id": "silk-side-stripe",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              81,
+              154,
+              118,
+              875
+            ],
+            "marker": [
+              90,
+              500
+            ],
+            "crop": [
+              20,
+              465,
+              180,
+              561
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "adidas-track-pants/single band stripe down the outside leg seam"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "adidas-track-pants",
+        "tells": [
+          {
+            "feature": "single band stripe down the outside leg seam",
+            "component_id": "silk-side-stripe",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              81,
+              154,
+              118,
+              875
+            ],
+            "marker": [
+              90,
+              500
+            ],
+            "crop": [
+              20,
+              465,
+              180,
+              561
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "cashmere-stripe-trousers/single side stripe down the outside seam"
+            ]
+          },
+          {
+            "feature": "stitched front fly closure",
+            "component_id": "zip-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              271,
+              164,
+              310,
+              294
+            ],
+            "marker": [
+              290,
+              228
+            ],
+            "crop": [
+              210,
+              180,
+              370,
+              276
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "tailored waistband with side adjusters instead of elastic",
+            "component_id": "side-adjusters",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              85,
+              116,
+              462,
+              165
+            ],
+            "marker": [
+              424,
+              140
+            ],
+            "crop": [
+              250,
+              77,
+              462,
+              204
+            ],
+            "crop_garment": 0.634
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 120.4,
+      "usage": {
+        "prompt": 4420,
+        "output": 1673,
+        "thinking": 16518
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Midnight blue (very dark navy) cloth over the whole trouser: waistband, legs and pocket welts. The single stripe down each outseam black silk. Buttons and side adjuster buckles as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "If you're buying one pair, make it midnight blue"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "gives the black silk stripe and facings something to stand against"
+      },
+      {
+        "field": "variants[2].differences",
+        "quote": "Very dark navy cloth with black silk facings."
+      }
+    ]
+  }
+}

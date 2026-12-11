@@ -1,0 +1,465 @@
+{
+  "garment_id": "sport-sandal",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: Teva-style toe, instep and ankle/heel nylon straps with hook-and-loop tabs, contoured footbed, treaded rubber sole, open toe and sides",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9955
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          123,
+          284,
+          603,
+          717
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          658,
+          60,
+          876,
+          942
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "nylon-webbing",
+        "kind": "fabric",
+        "label": "Nylon webbing",
+        "visible": true,
+        "status": "global",
+        "reason": "flat woven webbing tape used across all sandal straps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              288,
+              420,
+              418,
+              550
+            ],
+            "marker": [
+              353,
+              482
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              268,
+              365,
+              438,
+              605
+            ],
+            "crop_garment": 0.751
+          }
+        ]
+      },
+      {
+        "id": "cemented-sole",
+        "kind": "construction",
+        "label": "Cemented sole",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth molded sole bonded cleanly to upper with no welt stitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              440,
+              532,
+              594,
+              695
+            ],
+            "marker": [
+              525,
+              620
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              417,
+              471,
+              617,
+              756
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "sport-sandal-sole",
+        "kind": "sole",
+        "label": "Sport sandal sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick flat midsole with lugged outsole tread and strap anchor slots",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              131,
+              585,
+              595,
+              703
+            ],
+            "marker": [
+              290,
+              670
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              131,
+              533,
+              594,
+              703
+            ],
+            "refined": true,
+            "crop": [
+              251,
+              491,
+              467,
+              797
+            ],
+            "crop_garment": 0.664
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              870,
+              830,
+              928
+            ],
+            "marker": [
+              765,
+              916
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              667,
+              73,
+              868,
+              926
+            ],
+            "refined": true,
+            "crop": [
+              686,
+              755,
+              846,
+              983
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "contoured-footbed",
+        "kind": "sole",
+        "label": "Contoured footbed",
+        "visible": true,
+        "status": "local",
+        "reason": "molded footbed with raised arch contour, toe bar, and cupped heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              288,
+              532,
+              460,
+              625
+            ],
+            "marker": [
+              365,
+              572
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              148,
+              533,
+              578,
+              628
+            ],
+            "refined": true,
+            "crop": [
+              288,
+              458,
+              458,
+              699
+            ],
+            "crop_garment": 0.964
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              678,
+              320,
+              810,
+              545
+            ],
+            "marker": [
+              750,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              680,
+              105,
+              855,
+              890
+            ],
+            "refined": true,
+            "crop": [
+              641,
+              286,
+              847,
+              579
+            ],
+            "crop_garment": 0.798
+          }
+        ]
+      },
+      {
+        "id": "open-strap-upper",
+        "kind": "upper",
+        "label": "Open strap upper",
+        "visible": true,
+        "status": "local",
+        "reason": "open upper with separate straps over toes, instep, and back of heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              217,
+              298,
+              579,
+              628
+            ],
+            "marker": [
+              266,
+              578
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              207,
+              229,
+              536,
+              697
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              674,
+              242,
+              860,
+              875
+            ],
+            "marker": [
+              765,
+              550
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              541,
+              309,
+              880,
+              791
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "hook-and-loop-straps",
+        "kind": "lacing",
+        "label": "Hook-and-loop straps",
+        "visible": true,
+        "status": "local",
+        "reason": "three fold-back Velcro straps with stitched closure pads and pull tabs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              363,
+              298,
+              480,
+              492
+            ],
+            "marker": [
+              415,
+              395
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              333,
+              269,
+              510,
+              521
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              675,
+              242,
+              855,
+              375
+            ],
+            "marker": [
+              745,
+              303
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              648,
+              142,
+              882,
+              475
+            ],
+            "crop_garment": 0.779
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "footbed-sandal",
+        "tells": [
+          {
+            "feature": "thick treaded sport sole",
+            "component_id": "sport-sandal-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              131,
+              533,
+              594,
+              703
+            ],
+            "marker": [
+              290,
+              670
+            ],
+            "crop": [
+              230,
+              430,
+              495,
+              806
+            ],
+            "crop_garment": 0.657
+          },
+          {
+            "feature": "strap around the back of the heel",
+            "component_id": "open-strap-upper",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              480,
+              352,
+              579,
+              518
+            ],
+            "marker": [
+              542,
+              435
+            ],
+            "crop": [
+              441,
+              326,
+              601,
+              553
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "feature": "narrow flat webbing straps",
+            "component_id": "hook-and-loop-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              363,
+              298,
+              480,
+              492
+            ],
+            "marker": [
+              415,
+              395
+            ],
+            "crop": [
+              333,
+              269,
+              510,
+              521
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 74.3,
+      "usage": {
+        "prompt": 4137,
+        "output": 881,
+        "thinking": 10148
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "All the flat nylon webbing straps (toe, instep and heel straps) in black. The thick treaded sole and contoured footbed in black. Strap hardware and hook-and-loop closures as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black webbing on a black sole"
+      },
+      {
+        "field": "summary",
+        "quote": "dark webbing"
+      }
+    ]
+  }
+}

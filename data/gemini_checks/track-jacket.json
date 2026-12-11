@@ -1,0 +1,43 @@
+{
+  "garment_id": "track-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:27:57+00:00",
+  "seconds": 85.5,
+  "usage": {
+    "prompt": 864,
+    "output": 2001,
+    "thinking": 4528
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "contradicted",
+      "finding": "Museum records show zip-front tracksuit and warm-up jackets predated 1966–67 by more than a decade: the Olympic Museum holds an Umbro zip tracksuit jacket worn by Heather Joy Armitage at the 1952 Helsinki Olympics, and the Baseball WA Museum & Archives (Collections WA) holds a c. 1960 full-zip warm-up jacket with ribbed trim by Simpson of Melbourne. adidas's corporate archive does confirm the brand-specific milestones—1966 production at Georg Schwahn, 1967 release of its nylon-wool three-stripe and Franz Beckenbauer tracksuits, and 1969 West German football team adoption—while Le Coq Sportif's 1939 'Sunday suit' rests on brand heritage copy without an independent primary source found.",
+      "suggested_text": "Zip-front track and warm-up jackets existed at least by the 1950s—including Umbro Olympic tracksuit jackets from 1952 and ribbed full-zip wool warm-up jackets by c. 1960—and earlier matching sweatsuits existed, notably Le Coq Sportif's 'Sunday suit' (traditionally dated by the brand to 1939). The modern synthetic-blend, striped track top was popularized in 1966–67, when adidas and German textile maker Georg Schwahn began producing three-stripe nylon-wool tracksuits; adidas launched a Franz Beckenbauer model in 1967, and by 1969 the West German football team trained in matching suits. The track jacket is a generic type with no single originator and remains in continuous production.",
+      "evidence": [
+        {
+          "title": "Helsinki 1952, tracksuit jacket of Heather Joy Armitage (GBR) - Olympic Museum",
+          "url": "https://olympic-museum-artefacts.zetcom.net/en/collection/item/126543/",
+          "kind": "museum",
+          "says": "Catalogue record for a 1952 Helsinki Olympics tracksuit jacket made by Umbro for British 4x100m bronze medallist Heather Joy Armitage, listing a zip in its physical description."
+        },
+        {
+          "title": "Kalgoorlie Baseball Club warm-up jacket c.1960 - Collections WA (Baseball WA Museum & Archives)",
+          "url": "https://collectionswa.net.au/items/df22538c-0adb-423c-8f39-09b1c1327fb6",
+          "kind": "museum",
+          "says": "c. 1960 wool warm-up jacket made by Simpson of Melbourne ('as worn by Australian & International Davis Cup Players') with a full-length front zip, two zipped side pockets, and striped trim at the neck, cuffs, and waistband."
+        },
+        {
+          "title": "The History of the Tracksuit: From Athletes to Athleisure - adidas Group",
+          "url": "https://company.adidas.com/en/magazine/innovation/the-history-of-the-tracksuit-from-athletes-to-athleisure",
+          "kind": "maker",
+          "says": "States that Adi Dassler partnered with Georg Schwahn to make nylon-wool zip-front three-stripe tracksuits starting in 1966, released the first models ('Inform', 'Super', 'Nylstretch-Baumwolle') and the Franz Beckenbauer tracksuit in 1967, and outfitted the West German national football team in matching training tracksuits by 1969."
+        }
+      ]
+    }
+  ]
+}

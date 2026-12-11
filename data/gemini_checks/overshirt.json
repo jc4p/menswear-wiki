@@ -1,0 +1,43 @@
+{
+  "garment_id": "overshirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:22:18+00:00",
+  "seconds": 67.2,
+  "usage": {
+    "prompt": 912,
+    "output": 1488,
+    "thinking": 4011
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Canonical dictionary, military, and museum sources back the 19th-century origins: Merriam-Webster dates 'overshirt' to 1805 and 'shirt jacket' to 1930, while U.S. military records (including the 1897 U.S. Navy Uniform Regulations and Valery Havard's 1909 Manual of Military Hygiene) document issued flannel overshirts by the late 19th century. Both the Fashion Archives and Museum of Shippensburg University and Woolrich's archive date Woolrich's wool Buffalo Check shirt to 1850, and Woolrich continues to sell wool-blend overshirts/shirt jackets today; meanwhile, Dictionary.com notes that while 'shacket' appeared sporadically from the 1940s, its mainstream fashion popularity took off in the 2010s.",
+      "suggested_text": "Heavy wool 'overshirts' (a term Merriam-Webster dates to 1805) worn over another shirt were ordinary American work and field clothing by the 1850s gold rush, and U.S. military services issued flannel overshirts by the late 19th century. Merriam-Webster dates the term 'shirt jacket' to 1930. Woolrich, which introduced its wool Buffalo Check shirt in 1850, still makes wool overshirts and shirt jackets, so there is no end date. Modern fashion usage of 'overshirt'—and the portmanteau 'shacket', recorded sporadically from the 1940s—took off in the 2010s.",
+      "evidence": [
+        {
+          "title": "OVERSHIRT Definition & Meaning - Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/overshirt",
+          "kind": "archive",
+          "says": "Defines 'overshirt' as 'a shirt usually worn over another shirt without being tucked in' with a first known use of 1805."
+        },
+        {
+          "title": "SHIRT JACKET Definition & Meaning - Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/shirt%20jacket",
+          "kind": "archive",
+          "says": "Defines 'shirt jacket' (also called 'shirt-jac') as 'a jacket designed in the style of a shirt' with a first known use of 1930."
+        },
+        {
+          "title": "Manual of military hygiene for the military services of the United States / by Valery Havard (1909) | Wellcome Collection",
+          "url": "https://wellcomecollection.org/works/nxvy3gy2/items?canvas=276&page=46&shouldScrollToCanvas=true",
+          "kind": "book",
+          "says": "Documents the U.S. military's olive-drab flannel overshirt worn as part of the service uniform."
+        }
+      ]
+    }
+  ]
+}

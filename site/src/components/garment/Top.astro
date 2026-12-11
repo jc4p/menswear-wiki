@@ -1,0 +1,688 @@
+---
+// Hero, fact strip and the two openers. One DOM for both widths: on phones the two hero columns dissolve
+// (display: contents) and `order` sets the phone sequence: crumbs, drawing, name, signature, dek, legend, facts, openers.
+import Art from "../Art.astro";
+import Scale from "../Scale.astro";
+import Openers from "./Openers.astro";
+import { SECTION_TITLES, sectionUrl } from "../../lib/data";
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const rings = p.mode === "rings";
+
+// Big name: the main name only; a parenthetical alias is in p.aka.
+const paren = p.g.name.match(/^(.*?)\s*\((.+)\)$/);
+const name = paren ? paren[1] : p.g.name;
+const words = name.split(" ");
+// Size the name so its longest word fits the column (500px desktop, 350px phone).
+const longest = Math.max(...name.split(/[\s]+|(?<=-)/).map((w) => w.length));
+// snapped to the type scale
+const fit = (scale: number[], width: number) => scale.find((px) => longest * 0.6 * px <= width) ?? scale.at(-1)!;
+const nameD = fit([112, 88, 64], 500);
+const nameM = fit(rings ? [56, 48, 40] : [48, 40], 350);
+
+const img = p.hero.image;
+const aspect = img.width / img.height;
+// The drawing keeps its own shape inside a height cap.
+const maxH = rings ? { d: 820, m: 560 } : { d: 600, m: 400 };
+let figD = Math.round(Math.min(rings ? 760 : 600 * aspect, maxH.d * aspect));
+
+// Footwear is drawn side + top: on desktop the top view stands beside the side view at about its height
+// (at most TOP_W wide, for top views drawn lying down), and the pair shares the width the drawing had.
+const top = p.hero.top;
+const TOP_GAP = 48;
+const TOP_W = 180;
+let topW = 0;
+if (top) {
+  const budget = rings ? 760 : 364; // signature: the art column less "How to spot one"
+  const topAspect = top.width / top.height;
+  for (let i = 0; i < 4; i++) {
+    topW = Math.min((figD / aspect) * topAspect, TOP_W);
+    figD = Math.min(budget - TOP_GAP - topW, 400 * aspect);
+  }
+  figD = Math.round(figD);
+  topW = Math.round(topW);
+}
+const viewsD = top ? figD + TOP_GAP + topW : figD;
+const alt = `Drawing of the ${p.g.name}, ${top ? "side" : "front"} view`;
+---
+
+<div
+  class:list={["top", p.mode, { shoe: top }]}
+  style={`--name-d: ${nameD}px; --name-m: ${nameM}px; --aspect: ${aspect.toFixed(4)}; --fig-d: ${figD}px; --views-d: ${viewsD}px; --top-w: ${topW}px; --top-gap: ${TOP_GAP}px; --max-h-m: ${maxH.m}px;`}
+>
+  <div class="text">
+    <p class="crumbs small">
+      <a href={sectionUrl(p.g.section)}>{SECTION_TITLES[p.g.section]}</a><span class="sep" aria-hidden="true">›</span><a href={p.crumbs.typeHref}>{p.crumbs.type}</a>
+    </p>
+    <div class="named">
+      <h1 class:list={["display name", { stack: words.length <= 3 }]}>
+        {words.map((w, i) => <span class="w">{i > 0 ? " " : ""}{w}</span>)}
+      </h1>
+      {p.verdict && <p class="display verdict">{p.verdict}</p>}
+      {
+        p.aka.length > 0 && (
+          <p class="aka">
+            <span class="muted">also called </span>
+            {p.aka.map((a, i) => (
+              <>
+                {i > 0 && <span class="muted"> or </span>}
+                {a}
+              </>
+            ))}
+          </p>
+        )
+      }
+    </div>
+    <p class="dek">{p.dek}</p>
+    {rings && !top && <Openers items={p.openers} />}
+  </div>
+
+  <div class="art">
+    <div class="views">
+      <figure class="fig">
+        <Art image={img} alt={alt} display={760} sizes={`(min-width: 960px) ${figD}px, 100vw`} loading="eager" />
+        {
+          rings &&
+            p.hero.rings.map((r) => (
+              <>
+                <button
+                  type="button"
+                  class="ring"
+                  style={`left: ${(r.x * 100).toFixed(2)}%; top: ${(r.y * 100).toFixed(2)}%`}
+                  aria-label={`${r.n}: ${r.label}`}
+                  aria-expanded="false"
+                  aria-controls={`part-tip-${r.n}`}
+                  data-tip={r.n}
+                >
+                  {r.n}
+                </button>
+                <div
+                  class:list={["tip", { up: r.y > 0.55 }]}
+                  id={`part-tip-${r.n}`}
+                  style={`left: ${(r.x * 100).toFixed(2)}%; top: ${(r.y * 100).toFixed(2)}%`}
+                  hidden
+                >
+                  <p class="tip-name">{r.label}</p>
+                  {r.note && <p class="tip-note">{r.note}</p>}
+                </div>
+              </>
+            ))
+        }
+      </figure>
+      {
+        top && (
+          <figure class="topv">
+            <Art image={top} alt={`Drawing of the ${p.g.name}, top view`} display={TOP_W} sizes={`${topW}px`} />
+          </figure>
+        )
+      }
+    </div>
+    {
+      rings ? (
+        <ol class="legend" aria-label="Parts marked on the drawing">
+          {p.hero.rings.map((r) => (
+            <li>
+              <span class="mini-ring" aria-hidden="true">
+                {r.n}
+              </span>
+              {r.label}
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <div class="sig">
+          <p class="label">How to spot one</p>
+          <p class="display sig-line" set:html={p.signature.replace(/<\/?strong>/g, "")} />
+        </div>
+      )
+    }
+  </div>
+
+  {(!rings || top) && <Openers items={p.openers} />}
+
+  <dl class="facts">
+    {
+      p.facts.map((f) => (
+        <div class:list={["fact", { light: f.light }]}>
+          <dt class="label">{f.label}</dt>
+          <dd class:list={["value", { display: !f.light }]}>{f.value.split("°").map((t, i) => (i ? <><span class="deg">°</span>{t}</> : t))}</dd>
+          {f.scale && (
+            <dd>
+              <Scale scale={f.scale} />
+            </dd>
+          )}
+          <dd class:list={["caption", { muted: f.light }]}>{f.caption}</dd>
+        </div>
+      ))
+    }
+  </dl>
+</div>
+
+
+<style>
+  .top {
+    display: flex;
+    flex-direction: column;
+    max-width: var(--max);
+    margin-inline: auto;
+  }
+  .text,
+  .art,
+  .views {
+    display: contents;
+  }
+  /* the top view is a desktop extra */
+  .topv {
+    display: none;
+  }
+  .shoe .fig {
+    width: min(100% - 28px, calc(var(--max-h-m) * var(--aspect)));
+  }
+  .crumbs {
+    order: 1;
+    padding: 16px var(--pad) 0;
+  }
+  .sep {
+    color: var(--muted);
+    padding-inline: 0.45em;
+  }
+  .fig {
+    order: 2;
+    position: relative;
+    aspect-ratio: var(--aspect);
+    width: min(100%, calc(var(--max-h-m) * var(--aspect)));
+    margin: 8px auto 0;
+  }
+  .fig :global(img) {
+    width: 100%;
+    height: 100%;
+  }
+  .named {
+    order: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px var(--pad) 0;
+  }
+  .name {
+    font-size: var(--name-m);
+    line-height: 0.93;
+    letter-spacing: -0.04em;
+    text-wrap: wrap;
+  }
+  .verdict {
+    font-size: 22px;
+    line-height: 26px;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .aka {
+    text-wrap: pretty;
+  }
+  .sig {
+    order: 4;
+    margin: 14px var(--pad) 0;
+    padding: 14px 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-top: var(--heavy);
+    border-bottom: var(--heavy);
+  }
+  .sig-line {
+    font-size: 28px;
+    line-height: 32px;
+    letter-spacing: -0.02em;
+  }
+  .dek {
+    order: 5;
+    padding: 10px var(--pad) 0;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+  .signature .dek {
+    padding-top: 14px;
+  }
+  .legend {
+    order: 6;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 16px;
+    padding: 20px var(--pad) 0;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .legend li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* rings on the drawing, and the small ones in the legend */
+  .ring,
+  .mini-ring {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    border: 1.5px solid var(--verm);
+    color: var(--verm);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .ring {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    margin: -12px 0 0 -12px;
+    padding: 0;
+    font: inherit;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 14px;
+    background: var(--ground);
+    box-shadow:
+      0 0 0 2px var(--ground),
+      0 0 0 3px rgba(20, 20, 19, 0.28);
+    cursor: pointer;
+  }
+  /* a finger-sized target around the small ring */
+  .ring::before {
+    content: "";
+    position: absolute;
+    inset: -9px;
+  }
+  .ring[aria-expanded="true"] {
+    box-shadow:
+      0 0 0 2px var(--ground),
+      0 0 0 3.5px var(--verm);
+  }
+  .ring:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 4px;
+  }
+
+  /* the part's name and note, under its ring (over it in the lower half of the drawing) */
+  .tip {
+    position: absolute;
+    z-index: 5;
+    width: max-content;
+    max-width: min(280px, calc(100vw - 2 * var(--pad)));
+    padding: 10px 12px 11px;
+    background: var(--ground);
+    border: var(--heavy);
+    border-radius: 2px;
+    transform: translate(calc(-50% + var(--dx, 0px)), 22px);
+    text-align: left;
+  }
+  .tip.up {
+    transform: translate(calc(-50% + var(--dx, 0px)), calc(-100% - 22px));
+  }
+  .tip[hidden] {
+    display: none;
+  }
+  .tip-name {
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 20px;
+  }
+  .tip-note {
+    margin-top: 2px;
+    font-size: 14px;
+    line-height: 20px;
+    text-wrap: pretty;
+  }
+  .mini-ring {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    line-height: 14px;
+  }
+
+  /* facts: 2 x 2 on phones */
+  .facts {
+    order: 7;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 16px;
+    padding: 28px var(--pad) 8px;
+  }
+  .fact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 0 18px;
+    border-top: var(--hair);
+  }
+  .fact:nth-child(-n + 2) {
+    border-top: var(--heavy);
+  }
+  .fact.light {
+    gap: 6px;
+  }
+  /* Schibsted's heavy degree reads as an ordinal º; the body face draws a true ring */
+  .deg {
+    font-family: var(--body);
+    font-weight: 600;
+  }
+  .value.display {
+    font-size: 22px;
+    line-height: 26px;
+    letter-spacing: -0.02em;
+  }
+  .light .value {
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 600;
+  }
+  .caption {
+    font-size: 14px;
+    line-height: 20px;
+    text-wrap: pretty;
+  }
+
+  /* openers */
+  .top :global(.openers) {
+    order: 8;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 8px var(--pad) 28px;
+  }
+  .top :global(.opener) {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 14px;
+    border-top: var(--hair);
+  }
+
+  @media (min-width: 960px) {
+    .top {
+      display: grid;
+      grid-template-columns: minmax(0, 500px) minmax(0, 1fr);
+      column-gap: 40px;
+      padding: 32px 0 0 var(--pad);
+    }
+    .text {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 8px;
+    }
+    .crumbs,
+    .named,
+    .dek {
+      padding: 0;
+    }
+    .named {
+      gap: 20px;
+    }
+    .name {
+      font-size: var(--name-d);
+      line-height: 0.893;
+    }
+    /* short names stack one word per line, as in the design */
+    .name.stack .w {
+      display: block;
+    }
+    .crumbs,
+    .fig,
+    .named,
+    .sig,
+    .dek,
+    .legend,
+    .facts,
+    .top :global(.openers) {
+      order: 0;
+    }
+    .verdict {
+      font-size: 28px;
+      line-height: 32px;
+    }
+    .aka {
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .dek {
+      font-size: 22px;
+      line-height: 32px;
+      color: var(--ink);
+      padding-bottom: 12px;
+    }
+    .art {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      align-items: flex-end;
+    }
+    .fig {
+      margin: 0;
+      width: var(--fig-d);
+    }
+    .ring {
+      width: 28px;
+      height: 28px;
+      margin: -14px 0 0 -14px;
+      font-size: 14px;
+      line-height: 16px;
+    }
+    .ring::before {
+      inset: -6px;
+    }
+    .tip {
+      transform: translate(calc(-50% + var(--dx, 0px)), 24px);
+    }
+    .tip.up {
+      transform: translate(calc(-50% + var(--dx, 0px)), calc(-100% - 24px));
+    }
+    .views {
+      display: flex;
+      align-items: center;
+      gap: var(--top-gap);
+    }
+    .topv {
+      display: block;
+      width: var(--top-w);
+    }
+    .shoe .fig {
+      width: var(--fig-d);
+    }
+    .topv :global(img) {
+      width: 100%;
+      height: auto;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      width: var(--views-d);
+      padding: 0 var(--pad) 0 0;
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .legend li {
+      width: 250px;
+      gap: 10px;
+    }
+    .mini-ring {
+      width: 22px;
+      height: 22px;
+    }
+    .top :global(.openers) {
+      gap: 24px;
+      padding: 0;
+    }
+    .top :global(.opener) {
+      gap: 8px;
+      padding-top: 16px;
+      border-top: var(--heavy);
+    }
+
+    /* signature: drawing and "How to spot one" side by side, openers in a row underneath */
+    .signature {
+      padding: 40px var(--pad) 0;
+    }
+    /* footwear: side + top views, openers in a row underneath as in signature */
+    .rings.shoe {
+      padding: 32px var(--pad) 0;
+    }
+    .rings.shoe .art {
+      padding-top: 48px;
+    }
+    .rings.shoe .legend {
+      padding-right: 0;
+    }
+    .signature .art {
+      flex-direction: row;
+      align-items: flex-end;
+      justify-content: flex-end;
+      gap: 48px;
+    }
+    .signature .views {
+      flex-shrink: 1;
+      min-width: 0;
+    }
+    .signature .fig {
+      flex-shrink: 1;
+    }
+    .signature .sig {
+      flex: 0 0 360px;
+      margin: 0;
+      padding: 0 0 24px;
+      border-top: 0;
+      gap: 14px;
+    }
+    .signature .sig-line {
+      font-size: 40px;
+      line-height: 44px;
+      letter-spacing: -0.03em;
+    }
+    .signature :global(.openers),
+    .shoe :global(.openers) {
+      grid-column: 1 / -1;
+      flex-direction: row;
+      gap: 40px;
+      padding-top: 40px;
+    }
+    .signature :global(.opener),
+    .shoe :global(.opener) {
+      flex: 1 1 0;
+    }
+    .signature :global(.opener p),
+    .shoe :global(.opener p) {
+      max-width: 560px;
+    }
+
+    .facts {
+      grid-column: 1 / -1;
+      display: flex;
+      margin: 56px var(--pad) 0 0;
+      padding: 0;
+      border-top: var(--heavy);
+      border-bottom: var(--heavy);
+    }
+    .signature .facts,
+    .shoe .facts {
+      margin: 56px 0 0;
+    }
+    .fact,
+    .fact:nth-child(-n + 2) {
+      flex: 1 1 0;
+      gap: 10px;
+      padding: 20px 28px 24px;
+      border-top: 0;
+      border-right: var(--hair);
+    }
+    .fact:first-child {
+      padding-left: 0;
+    }
+    .fact.light {
+      flex: 0.7 1 0;
+      gap: 6px;
+      border-right: 0;
+    }
+    .value.display {
+      font-size: 28px;
+      line-height: 32px;
+    }
+    .light .value {
+      font-size: 20px;
+      line-height: 28px;
+    }
+    .caption {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+</style>
+
+<script>
+  // Hero rings: a click, tap, Enter or Space opens the part's name and note; a click elsewhere, Esc or another
+  // ring closes it. Mouse hover previews it. The tip is nudged sideways to stay inside the viewport.
+  const rings = [...document.querySelectorAll<HTMLButtonElement>(".top .ring[data-tip]")];
+  if (rings.length) {
+    let open: HTMLButtonElement | null = null; // clicked open
+    let peek: HTMLButtonElement | null = null; // hover preview
+    const tip = (b: HTMLButtonElement) => document.getElementById(b.getAttribute("aria-controls")!)!;
+    const place = (t: HTMLElement) => {
+      t.style.setProperty("--dx", "0px");
+      const r = t.getBoundingClientRect();
+      const m = 12;
+      const vw = document.documentElement.clientWidth; // not innerWidth: an overflowing tip can widen that on phones
+      const dx = r.left < m ? m - r.left : r.right > vw - m ? vw - m - r.right : 0;
+      t.style.setProperty("--dx", `${Math.round(dx)}px`);
+    };
+    const show = (b: HTMLButtonElement) => {
+      const t = tip(b);
+      t.hidden = false;
+      place(t);
+    };
+    const hide = (b: HTMLButtonElement) => {
+      tip(b).hidden = true;
+    };
+    const close = () => {
+      if (!open) return;
+      open.setAttribute("aria-expanded", "false");
+      if (open !== peek) hide(open);
+      open = null;
+    };
+    for (const b of rings) {
+      b.addEventListener("click", () => {
+        const was = open === b;
+        close();
+        if (peek && peek !== b) hide(peek), (peek = null);
+        if (was) return;
+        open = b;
+        b.setAttribute("aria-expanded", "true");
+        show(b);
+      });
+      b.addEventListener("pointerenter", (ev) => {
+        if (ev.pointerType !== "mouse" || open) return;
+        peek = b;
+        show(b);
+      });
+      b.addEventListener("pointerleave", (ev) => {
+        if (ev.pointerType !== "mouse" || peek !== b) return;
+        if (open !== b) hide(b);
+        peek = null;
+      });
+    }
+    document.addEventListener("click", (ev) => {
+      const t = ev.target as Element;
+      if (open && !t.closest(".ring[data-tip]") && !tip(open).contains(t)) close();
+    });
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key !== "Escape" || !open) return;
+      const b = open;
+      close();
+      b.focus();
+    });
+    addEventListener("resize", () => open && place(tip(open)));
+  }
+</script>

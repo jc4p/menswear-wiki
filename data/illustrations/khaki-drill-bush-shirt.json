@@ -1,0 +1,612 @@
+{
+  "garment_id": "khaki-drill-bush-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the centre-back pleat lines below the yoke so the back body is plain."
+  ],
+  "status": "approved",
+  "notes": "draws the four-pocket version (entry lists open patch pocket). checked: point collar, CF buttons, buttoned epaulets, two box-pleated chest pockets with pointed buttoned flaps, two open lower patch pockets, button cuffs, straight hem; removed an invented back pleat",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9973
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          31,
+          107,
+          490,
+          893
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          107,
+          969,
+          892
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt collar with pointed tips visible at the neckline in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              120,
+              325,
+              268
+            ],
+            "marker": [
+              222,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              197,
+              121,
+              324,
+              267
+            ],
+            "refined": true,
+            "crop": [
+              177,
+              93,
+              344,
+              295
+            ],
+            "crop_garment": 0.76
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              673,
+              120,
+              805,
+              178
+            ],
+            "marker": [
+              739,
+              148
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              674,
+              121,
+              805,
+              176
+            ],
+            "refined": true,
+            "crop": [
+              659,
+              65,
+              819,
+              257
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front stitched placket with seven buttons visible on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              216,
+              273,
+              879
+            ],
+            "marker": [
+              260,
+              477
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              442,
+              340,
+              634
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Chest pockets are box-pleated (pleated-chest-pocket) rather than plain flap pockets.",
+        "placements": []
+      },
+      {
+        "id": "pleated-chest-pocket",
+        "kind": "pocket",
+        "label": "Box-pleated chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of chest patch pockets with vertical center box pleats and pointed buttoned flaps on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              358,
+              232,
+              502
+            ],
+            "marker": [
+              190,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              110,
+              334,
+              270,
+              526
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of open-top lower patch pockets with mitered bottom corners on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              661,
+              231,
+              820
+            ],
+            "marker": [
+              184,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              98,
+              637,
+              271,
+              844
+            ],
+            "crop_garment": 0.945
+          }
+        ]
+      },
+      {
+        "id": "cotton-drill",
+        "kind": "fabric",
+        "label": "Cotton drill/twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Mid-weight khaki cotton drill fabric construction throughout the shirt body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              520,
+              380,
+              640
+            ],
+            "marker": [
+              335,
+              580
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              255,
+              484,
+              415,
+              676
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt cuffs with buttoned closures and gauntlet plackets clearly visible on the back view.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              519,
+              780,
+              585,
+              856
+            ],
+            "marker": [
+              548,
+              819
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              492,
+              705,
+              652,
+              897
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              41,
+              780,
+              107,
+              856
+            ],
+            "marker": [
+              74,
+              818
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              15,
+              705,
+              175,
+              897
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, even topstitched hem along the bottom edge of both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              123,
+              844,
+              398,
+              879
+            ],
+            "marker": [
+              185,
+              862
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              156,
+              763,
+              316,
+              955
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              844,
+              876,
+              879
+            ],
+            "marker": [
+              739,
+              865
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              659,
+              763,
+              819,
+              955
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned shoulder straps extending from the shoulder seams toward the collar on both views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              108,
+              176,
+              184,
+              251
+            ],
+            "marker": [
+              170,
+              192
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              72,
+              126,
+              232,
+              318
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              586,
+              175,
+              661,
+              237
+            ],
+            "marker": [
+              625,
+              202
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              556,
+              119,
+              716,
+              311
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "safari-jacket",
+        "tells": [
+          {
+            "feature": "Shirt-style point collar rather than a notched or wide jacket collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              197,
+              121,
+              324,
+              267
+            ],
+            "marker": [
+              222,
+              195
+            ],
+            "crop": [
+              178,
+              95,
+              343,
+              293
+            ],
+            "crop_garment": 0.769
+          },
+          {
+            "feature": "Plain unbelted shirt waist with no self-belt or belt loops",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              129,
+              510,
+              392,
+              655
+            ],
+            "marker": [
+              188,
+              582
+            ],
+            "crop": [
+              103,
+              394,
+              418,
+              771
+            ],
+            "crop_garment": 0.99
+          },
+          {
+            "feature": "Flat chest pockets and open lower patch pockets rather than four deep bellows pockets",
+            "component_id": "pleated-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              358,
+              232,
+              502
+            ],
+            "marker": [
+              190,
+              435
+            ],
+            "crop": [
+              110,
+              334,
+              270,
+              526
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "og-107-utility-shirt/Box-pleated chest pockets rather than plain flat flap pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "og-107-utility-shirt",
+        "tells": [
+          {
+            "feature": "Box-pleated chest pockets rather than plain flat flap pockets",
+            "component_id": "pleated-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              358,
+              232,
+              502
+            ],
+            "marker": [
+              190,
+              435
+            ],
+            "crop": [
+              110,
+              334,
+              270,
+              526
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "safari-jacket/Flat chest pockets and open lower patch pockets rather than four deep bellows pockets"
+            ]
+          },
+          {
+            "feature": "Buttoned shoulder straps (epaulets), absent on standard OG-107 shirts",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              108,
+              176,
+              184,
+              251
+            ],
+            "marker": [
+              170,
+              192
+            ],
+            "crop": [
+              72,
+              126,
+              232,
+              318
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "feature": "Straight hem cut to be worn untucked outside the trousers",
+            "component_id": "straight-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              123,
+              844,
+              398,
+              879
+            ],
+            "marker": [
+              185,
+              862
+            ],
+            "crop": [
+              156,
+              763,
+              316,
+              955
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 75.3,
+      "usage": {
+        "prompt": 4165,
+        "output": 1307,
+        "thinking": 9843
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Pale sand khaki cotton drill over the whole shirt: body, long sleeves, collar, cuffs, placket, shoulder straps, the two box-pleated flap chest pockets and their flaps, the two lower patch pockets and the back yoke, all the same pale sand, with a faint diagonal twill texture. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with long sleeves in pale sand or stone drill."
+      },
+      {
+        "field": "summary",
+        "quote": "It is at its best in pale sand drill"
+      },
+      {
+        "field": "components.json:cotton-drill",
+        "quote": "Mid-weight cotton twill with a visible diagonal rib"
+      }
+    ]
+  }
+}

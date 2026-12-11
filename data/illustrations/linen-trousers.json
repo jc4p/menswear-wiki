@@ -1,0 +1,524 @@
+{
+  "garment_id": "linen-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw one version: mid-to-high rise, one forward pleat per side, belt loops (no side adjusters, no drawstring), zip fly, slanted front side pockets, two jetted back pockets with no buttons, a straight, fairly roomy leg that ends at the ankle bone with a plain hem and no turn-ups. Light summer cloth: no pressed crease line down the legs.",
+  "edits": [
+    "In the front view, each leg has a second line running parallel to its outer edge from the pocket down to the hem, which reads like a side stripe. Remove that extra inner line on both legs so each outer side seam is a single outline, like the back view. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: mid-to-high rise, one forward pleat per side, belt loops, zip fly with one waistband button, slant front pockets, two jetted back pockets with no buttons, back darts, straight roomy leg to the ankle bone, plain hem, no crease on the flat. One edit removed a doubled outseam line on the front legs. Drawstring, side adjusters, flat front, side-seam pockets, wide leg and high-vs-mid rise are alternatives in the data and not drawn. Colour pipeline: graphite fixed by markup edits (extra pleat removed; the straight fold below each pleat and the lengthwise highlight bands on all four legs turned into soft, irregular linen rumples, team-lead decision 2026-12-10), then colour regenerated from it. Gemini check: flat, graphite and colour all pass.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9954
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          137,
+          69,
+          430,
+          932
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          570,
+          68,
+          862,
+          932
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched fly opening visible at center front below waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              281,
+              130,
+              310,
+              284
+            ],
+            "marker": [
+              295,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              216,
+              122,
+              376,
+              292
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "drawstring-waist",
+        "kind": "closure",
+        "label": "Drawstring waist",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "tailored waistband with button and zip fly, no drawstring",
+        "placements": []
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "angled front side pockets on both hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              119,
+              188,
+              284
+            ],
+            "marker": [
+              162,
+              196
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              84,
+              116,
+              244,
+              287
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front pockets are slanted rather than vertical in the side seam",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "two horizontal double-welt jetted pockets on the seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              600,
+              176,
+              688,
+              199
+            ],
+            "marker": [
+              644,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              564,
+              102,
+              724,
+              273
+            ],
+            "crop_garment": 0.898
+          }
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "lightweight textured linen cloth with soft rumpling throughout",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              380,
+              262,
+              560
+            ],
+            "marker": [
+              205,
+              470
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              96,
+              353,
+              316,
+              587
+            ],
+            "crop_garment": 0.731
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "simple turned-under stitched hems with no turn-ups on both legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              900,
+              260,
+              932
+            ],
+            "marker": [
+              200,
+              916
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              120,
+              795,
+              280,
+              966
+            ],
+            "crop_garment": 0.59
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              572,
+              900,
+              693,
+              932
+            ],
+            "marker": [
+              632,
+              916
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              552,
+              795,
+              712,
+              966
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "five belt loops around the waistband, two in front and three in back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              220,
+              85,
+              234,
+              142
+            ],
+            "marker": [
+              227,
+              113
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              147,
+              30,
+              307,
+              200
+            ],
+            "crop_garment": 0.728
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              710,
+              69,
+              722,
+              125
+            ],
+            "marker": [
+              716,
+              97
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              636,
+              9,
+              796,
+              180
+            ],
+            "crop_garment": 0.64
+          }
+        ]
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "waistband uses belt loops with no side adjuster tabs",
+        "placements": []
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front waist has single pleats rather than a flat front",
+        "placements": []
+      },
+      {
+        "id": "single-pleat",
+        "kind": "waistband",
+        "label": "Single pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "one forward pleat per side below the front waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              344,
+              136,
+              366,
+              336
+            ],
+            "marker": [
+              352,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              275,
+              147,
+              435,
+              318
+            ],
+            "crop_garment": 0.93
+          }
+        ]
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell high-rise / mid-rise apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              88,
+              326,
+              350
+            ],
+            "marker": [
+              283,
+              315
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              171,
+              119,
+              395,
+              358
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "high-rise"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "high-rise"
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell high-rise / mid-rise apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              88,
+              326,
+              350
+            ],
+            "marker": [
+              283,
+              315
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              171,
+              119,
+              395,
+              358
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "mid-rise"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "mid-rise"
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "roomy straight leg running roughly even width with slight taper to the hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              294,
+              440,
+              428,
+              910
+            ],
+            "marker": [
+              362,
+              675
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              187,
+              489,
+              535,
+              861
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "leg cut is straight with slight taper rather than wide-leg",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "army-khaki-chinos",
+        "tells": []
+      },
+      {
+        "garment_id": "seersucker-suit",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 59.5,
+      "usage": {
+        "prompt": 4474,
+        "output": 1021,
+        "thinking": 8347
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in stone-coloured linen: a pale, warm greyish beige like natural undyed linen (not white, not cream, not khaki, not tan), matt with no sheen, with a faint slubby, irregular linen texture. Both legs, waistband, belt loops, pleats, pocket edges and back-pocket welts all the same stone linen. The inside of the waistband visible at the top in the same stone. The fly button as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Start with stone or another natural colour"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Stone, tobacco, olive or navy work much harder than bright white"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "the slubby, matt surface and the soft rumple are the point"
+      },
+      {
+        "field": "variants[3].differences",
+        "quote": "Permanent Style rates natural colours such as tobacco, olive and dark green for a tailored summer trouser"
+      }
+    ]
+  }
+}

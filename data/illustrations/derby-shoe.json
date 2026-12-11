@@ -1,0 +1,566 @@
+{
+  "garment_id": "derby-shoe",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: open (derby) lacing with quarters over vamp, 5 eyelet pairs, plain toe, welted leather sole, stacked heel",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9972
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          67,
+          354,
+          630,
+          689
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          676,
+          105,
+          904,
+          896
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, fine-grained brown leather across the upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              345,
+              465,
+              475,
+              550
+            ],
+            "marker": [
+              410,
+              505
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              326,
+              417,
+              494,
+              598
+            ],
+            "crop_garment": 0.969
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Upper is smooth calfskin rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "pebble-grain-leather",
+        "kind": "fabric",
+        "label": "Pebble-grain leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Upper is smooth leather without embossed pebble grain",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched leather welt strip running around the sole perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              340,
+              603,
+              440,
+              642
+            ],
+            "marker": [
+              390,
+              622
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              78,
+              574,
+              621,
+              650
+            ],
+            "refined": true,
+            "crop": [
+              310,
+              537,
+              470,
+              708
+            ],
+            "crop_garment": 0.696
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              740,
+              116,
+              820,
+              154
+            ],
+            "marker": [
+              780,
+              125
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              686,
+              118,
+              894,
+              610
+            ],
+            "refined": true,
+            "crop": [
+              700,
+              82,
+              860,
+              253
+            ],
+            "crop_garment": 0.602
+          }
+        ]
+      },
+      {
+        "id": "norwegian-welt",
+        "kind": "construction",
+        "label": "Norwegian welt",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Single flat welt stitch rather than outward-turned double-stitched welt",
+        "placements": []
+      },
+      {
+        "id": "heat-sealed-welt",
+        "kind": "construction",
+        "label": "Heat-sealed welt",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Stitched leather welt rather than heat-fused PVC construction",
+        "placements": []
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Layered tan leather outsole beneath the stitched welt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              195,
+              638,
+              315,
+              674
+            ],
+            "marker": [
+              250,
+              658
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              78,
+              592,
+              480,
+              675
+            ],
+            "refined": true,
+            "crop": [
+              175,
+              571,
+              335,
+              741
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "air-cushioned-sole",
+        "kind": "sole",
+        "label": "Air-cushioned sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Thin leather sole rather than thick PVC air-cushioned sole",
+        "placements": []
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "Layered stacked leather heel block with rubber top lift",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              454,
+              593,
+              620,
+              674
+            ],
+            "marker": [
+              545,
+              638
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              438,
+              528,
+              636,
+              739
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth, unseamed toe with no cap or decoration",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              88,
+              485,
+              286,
+              636
+            ],
+            "marker": [
+              180,
+              565
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              78,
+              444,
+              296,
+              677
+            ],
+            "crop_garment": 0.599
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              697,
+              133,
+              883,
+              412
+            ],
+            "marker": [
+              785,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              671,
+              143,
+              909,
+              397
+            ],
+            "crop_garment": 0.709
+          }
+        ]
+      },
+      {
+        "id": "cap-toe",
+        "kind": "toe",
+        "label": "Cap toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Plain toe with no stitched cap across the front",
+        "placements": []
+      },
+      {
+        "id": "wingtip-toe",
+        "kind": "toe",
+        "label": "Wingtip toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Plain toe with no W-shaped wingtip cap",
+        "placements": []
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Eyelet flaps sewn on top of the vamp with an open gap at the throat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              284,
+              377,
+              387,
+              494
+            ],
+            "marker": [
+              336,
+              435
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              278,
+              368,
+              422,
+              554
+            ],
+            "refined": true,
+            "crop": [
+              256,
+              350,
+              416,
+              521
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              735,
+              412,
+              826,
+              555
+            ],
+            "marker": [
+              781,
+              475
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              702,
+              398,
+              862,
+              565
+            ],
+            "refined": true,
+            "crop": [
+              693,
+              391,
+              868,
+              576
+            ],
+            "crop_garment": 0.949
+          }
+        ]
+      },
+      {
+        "id": "broguing",
+        "kind": "detail",
+        "label": "Broguing",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Clean seams and plain toe without decorative punched holes",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "oxford-shoe",
+        "tells": [
+          {
+            "feature": "open eyelet flaps stitched on top of the vamp with a gap at the bottom of the lacing",
+            "component_id": "open-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              398,
+              862,
+              470
+            ],
+            "marker": [
+              781,
+              426
+            ],
+            "crop": [
+              694,
+              340,
+              870,
+              528
+            ],
+            "crop_garment": 0.973
+          }
+        ]
+      },
+      {
+        "garment_id": "brogue",
+        "tells": [
+          {
+            "feature": "smooth plain toe without wingtip or punched perforations",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              697,
+              133,
+              883,
+              412
+            ],
+            "marker": [
+              785,
+              270
+            ],
+            "crop": [
+              671,
+              143,
+              909,
+              397
+            ],
+            "crop_garment": 0.709
+          },
+          {
+            "feature": "open lacing identifying derby construction",
+            "component_id": "open-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              398,
+              862,
+              565
+            ],
+            "marker": [
+              781,
+              475
+            ],
+            "crop": [
+              678,
+              371,
+              886,
+              592
+            ],
+            "crop_garment": 0.873
+          }
+        ]
+      },
+      {
+        "garment_id": "chukka-boot",
+        "tells": [
+          {
+            "feature": "low collar topline stopping below the ankle",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              416,
+              404,
+              604,
+              476
+            ],
+            "marker": [
+              510,
+              465
+            ],
+            "crop": [
+              422,
+              355,
+              598,
+              542
+            ],
+            "crop_garment": 0.602
+          }
+        ]
+      },
+      {
+        "garment_id": "service-shoe",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 87.0,
+      "usage": {
+        "prompt": 4565,
+        "output": 1158,
+        "thinking": 10739
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown calf for the whole upper: plain-toe vamp, the quarters carrying the eyelet flaps, and the heel counter. Leather sole edge and stacked leather heel in natural leather tone. Laces and eyelets as drawn, neutral. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a plain-toe derby in dark brown calf."
+      },
+      {
+        "field": "editorial.fine_to_change[2]",
+        "quote": "Dark brown first"
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      },
+      {
+        "field": "components.heel[0]",
+        "quote": "stacked-leather-heel"
+      }
+    ]
+  }
+}

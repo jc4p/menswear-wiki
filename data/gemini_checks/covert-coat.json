@@ -1,0 +1,95 @@
+{
+  "garment_id": "covert-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:14:34+00:00",
+  "seconds": 103.1,
+  "usage": {
+    "prompt": 1514,
+    "output": 3689,
+    "thinking": 6385
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Canonical costume history and period trade press confirm the covert coat was already established in the early 1880s, even earlier than 1885. Cumming and Cunnington's Dictionary of Fashion History dates the 'covert coat, cover coat' to '1880s onwards,' The Tailor & Cutter described it as 'the fashionable Overcoat' by 1880 (with cuff stitching and fly front), and the Oxford English Dictionary records 'covert coat' from before 1893.",
+      "suggested_text": "Covert coats were already an established riding style by 1880, when The Tailor & Cutter described the fly-fronted coat with multi-stitched cuffs as fashionable, and London outfitters were advertising them alongside hunting clothes by 1885. By 1891-92 the tailoring trade press showed them worn in town over a lounge suit. There's no single documented originator, and they never went out of production; Cordings of Piccadilly, which claims to have invented the coat, still sells it alongside many other British makers.",
+      "evidence": [
+        {
+          "title": "The Dictionary of Fashion History (2nd ed.) — Valerie Cumming, C. W. Cunnington, P. E. Cunnington",
+          "url": "https://dokumen.pub/the-dictionary-of-fashion-history-second-edition-9781474269728-9781472577696-9781472577702.html",
+          "kind": "book",
+          "says": "Dates 'Covert coat, cover coat (M)' to 'Period: 1880s onwards,' describing it as a short, fly-fronted overcoat with strapped seams, initially for riding and soon adopted for general wear."
+        },
+        {
+          "title": "Overcoats: A Short History of Long Coats — Cathcart London (quoting The Tailor & Cutter, 1880)",
+          "url": "https://www.cathcartlondon.com/en-us/blogs/cathcart-london-journal/overcoats-a-short-history-of-long-coats",
+          "kind": "writeup",
+          "says": "Quotes 1880 trade press: 'The fashionable Overcoat is the Covert Coat, usually made of drab mixtures in Buckskin and Tweed; it is worn short, single breasted with fly... cuffs generally stitched in rows about five or six inches deep.'"
+        },
+        {
+          "title": "covert cloth, n. (and nearby entry covert coat, n.) — Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/covert-cloth_n",
+          "kind": "book",
+          "says": "Records 'covert coat, n.' from a1893, predating 'covert cloth, n.' (1895) and 'covert coating, n.' (1900)."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "No single inventor is documented in costume history, and Cordings' claim to have created the coat rests on company copy rather than independent archival proof. However, the claim reverses the etymology: the Oxford English Dictionary and 1880s-90s trade press show the coat took its name directly from hunting ('covert') while made in buckskin, tweed, or Venetian twill, and 'covert cloth' / 'covert coating' (OED 1895, 1900) was named after the coat.",
+      "suggested_text": "Nobody is documented as the inventor. The coat takes its name from the 'covert', the thicket where game hid and where mounted hunts met; early 1880s examples were made in drab buckskin, tweed, or Venetian twill, and the tightly woven twill used for them soon became known as 'covert cloth' or 'covert coating'. By the 1880s, London sporting outfitters and waterproofers were selling covert coats alongside hunting and driving coats. Cordings, founded in 1839 and at 19 Piccadilly since 1877, claims to have invented the coat; its cloth is woven by Fox Brothers of Somerset, who say they developed covert cloth in the late 1800s.",
+      "evidence": [
+        {
+          "title": "covert cloth, n. — Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/covert-cloth_n",
+          "kind": "book",
+          "says": "Dates 'covert cloth' to 1895 (Army & Navy Co-op. Soc. List) and 'covert coating' to 1900, after 'covert coat' (a1893)."
+        },
+        {
+          "title": "Overcoats: A Short History of Long Coats — Cathcart London (quoting 1880 and 1893 trade journals)",
+          "url": "https://www.cathcartlondon.com/en-us/blogs/cathcart-london-journal/overcoats-a-short-history-of-long-coats",
+          "kind": "writeup",
+          "says": "Notes 1880 covert coats were made of drab buckskin and tweed, and quotes an 1893 journal stating that Venetian twill 'has now become so associated with Covert coats that many always list it as Covert Coatings.'"
+        },
+        {
+          "title": "Ladies Navy Covert Coat — Cordings",
+          "url": "https://cordings.co.uk/en-us/products/ladies-covert-coat-navy",
+          "kind": "maker",
+          "says": "Company copy asserts 'the Covert Coat was first created by Cordings, with one of our original Covert Coats displayed in the prestigious Victoria and Albert Museum' in Fox Brothers cloth."
+        }
+      ]
+    },
+    {
+      "field": "often_confused_with[1] crombie-coat",
+      "verdict": "supported",
+      "finding": "Canonical reference works contradict Wikipedia's description of a Crombie as a form of covert coat: the Oxford English Dictionary defines 'Crombie' as a coat made by the Scottish clothmaker J. & J. Crombie Ltd., and the Encyclopedia of Clothing and Fashion traces the Crombie style to the mill's heavy Elysian overcoatings. In British usage, 'Crombie' became generic shorthand for a heavy wool Chesterfield-style town overcoat, whereas a covert coat is defined by its twill cloth and multiple rows of stitching at cuffs and hem (and Crombie itself sells covert coats as one of several makers).",
+      "suggested_text": "Look at the cloth and the stitching. 'Crombie' is properly the name of the Aberdeen clothmaker J. & J. Crombie Ltd. (founded 1805), which became British shorthand for a plain, heavy-wool Chesterfield-style town overcoat—not a subtype of covert coat. Without the stitched rows at cuffs and hem and the twill cloth, it's a plain town overcoat (often called a Crombie in Britain); with them, it's a covert coat, whoever made it—including Crombie itself.",
+      "evidence": [
+        {
+          "title": "Crombie, n. — Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/crombie_n",
+          "kind": "book",
+          "says": "Defines 'Crombie' as the name of Scottish clothmakers J. & J. Crombie Ltd., used to designate a type of overcoat, jacket, etc. made by them."
+        },
+        {
+          "title": "Encyclopedia of Clothing and Fashion, Vol. 3",
+          "url": "https://www.cuttersguide.com/pdf/References/Encyclopedia%20of%20Clothing%20and%20Fashion%20Vol3.pdf",
+          "kind": "book",
+          "says": "States that Crombie of Grandholm, founded in 1805, became renowned for its Elysian overcoatings, which subsequently led to the development of the Crombie coat style."
+        },
+        {
+          "title": "The Covert Coat — Gentleman's Gazette",
+          "url": "https://www.gentlemansgazette.com/covert-coat/",
+          "kind": "writeup",
+          "says": "Lists Crombie alongside New & Lingwood and Cordings of Piccadilly as off-the-rack makers of covert coats rather than treating 'Crombie' as a synonym for covert coat."
+        }
+      ]
+    }
+  ]
+}

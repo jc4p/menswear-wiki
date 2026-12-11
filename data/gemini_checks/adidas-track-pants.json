@@ -1,0 +1,109 @@
+{
+  "garment_id": "adidas-track-pants",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:36:51+00:00",
+  "seconds": 105.7,
+  "usage": {
+    "prompt": 1318,
+    "output": 4047,
+    "thinking": 8190
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 4,
+  "results": [
+    {
+      "field": "variants[0] Beckenbauer",
+      "verdict": "supported",
+      "finding": "Adidas's corporate archive ('The History of the Tracksuit') and Annual Report 2025 consistently date the Franz Beckenbauer tracksuit's debut to 1967, following Bayern Munich's European Cup Winners' Cup win, as the brand's first apparel model. The same Adidas archive history notes that the Trefoil logo was added to tracksuits later (showing a 1973 top), which explains why retailer copy sometimes cites 1973 and means the small Trefoil applies to 1970s versions and reissues rather than the 1967 original.",
+      "suggested_text": "The tracksuit named after Franz Beckenbauer, introduced in 1967 as adidas's first piece of apparel. The trousers are straight, with the three stripes down the side; versions from the 1970s onward and modern reissues add a small trefoil logo and come in fabrics such as tricot and velour.",
+      "evidence": [
+        {
+          "title": "The History of the Tracksuit: From Athletes to Athleisure - adidas Group",
+          "url": "https://company.adidas.com/en/magazine/innovation/the-history-of-the-tracksuit-from-athletes-to-athleisure",
+          "kind": "maker",
+          "says": "Documents production starting at Georg Schwahn's factory in 1966, first models and the Franz Beckenbauer tracksuit debuting in 1967 after Bayern's Cup Winners' Cup win, and captions a 1973 tracksuit top as showing the new Trefoil logo."
+        },
+        {
+          "title": "adidas Annual Report 2025",
+          "url": "https://ddd.uab.cat/pub/infanu/239327/iaADIDASa2025ieng.pdf",
+          "kind": "maker",
+          "says": "Corporate timeline (p. 57) states: '1967: The iconic Franz Beckenbauer tracksuit celebrates its debut as the first piece of apparel from the brand.'"
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Firebird",
+      "verdict": "disputed",
+      "finding": "Trade coverage in WWD and Adidas's main Firebird editorial copy both place the Firebird tracksuit's debut in the 1980s for track athletes, whereas the FAQ on Adidas's own US product page contradicts this by claiming a 'late 1960s' introduction (likely conflating it with the 1967 Beckenbauer). No period catalog or museum archive record pins down an exact launch year for the Firebird name or confirms the collar-size comparison with the Beckenbauer.",
+      "suggested_text": "The best-known track pant, generally dated to the 1980s (though some adidas FAQ copy conflates it with late-1960s predecessors): shiny polyester tricot, an elastic waist with a drawcord, three stripes down each leg and a trefoil logo on the left thigh. Widely worn in bright colours in the 1990s, and now made in recycled polyester.",
+      "evidence": [
+        {
+          "title": "Adidas Unveils A-Type, an Elevated Collection of the Brand's Iconic Products - WWD",
+          "url": "https://wwd.com/fashion-news/activewear/adidas-a-type-elevated-superstar-firebird-airliner-1236921721/",
+          "kind": "writeup",
+          "says": "Reports on Adidas's archive-inspired A-Type line, noting that 'The Firebird tracksuit, which was designed for track athletes in the 1980s, has become a street-style favorite in the years since.'"
+        },
+        {
+          "title": "Firebird Track Apparel | adidas US",
+          "url": "https://www.adidas.com/us/firebird",
+          "kind": "maker",
+          "says": "States in the main copy that Firebird designs 'originally debuted for track athletes in the '80s' before catching on in the '90s, while its FAQ section contradicts this by stating it 'was first introduced in the late 1960s.'"
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Popper or snap-side pants (Adibreak)",
+      "verdict": "supported",
+      "finding": "Adidas's own Adibreak product pages confirm the wide-leg, full-length snap-side breakaway silhouette originated in the 1990s for quick post-warm-up removal (rooted in basketball warm-ups), and British press such as Vice confirms 'Adidas poppers' as a 1990s UK youth staple. The Guardian and The Independent corroborate that Adidas tracksuits and shellsuits became stigmatized under the British 'chav' label in the 2000s, though broadsheet coverage ties that stereotype to Adidas tracksuits broadly rather than popper pants alone.",
+      "suggested_text": "Introduced in the 1990s as breakaway warm-up trousers, a row of snaps (poppers) runs the length of each outside leg under the stripes so the pants can be pulled off quickly over shoes or boots. The snaps show as a line of dots along a wide, loose leg. Popular in 1990s British youth culture as 'Adidas poppers', Adidas tracksuits later became tied to the 'chav' stereotype in the 2000s.",
+      "evidence": [
+        {
+          "title": "adidas Adibreak Pants - White | adidas US",
+          "url": "https://www.adidas.com/us/adibreak-pants/IL2413.html",
+          "kind": "maker",
+          "says": "Describes the Adibreak as a 1990s wide-leg tricot track pant where 'Snap buttons make these easy and quick to remove post warm-up.'"
+        },
+        {
+          "title": "From Jeremy Corbyn to The Last Panthers: the great shellsuit revival | The Guardian",
+          "url": "https://www.theguardian.com/fashion/2015/nov/02/jeremy-corbyn-last-panthers-great-shellsuit-revival",
+          "kind": "writeup",
+          "says": "Notes that vintage Nike and Adidas shellsuits and tracksuits carried a 2000s UK stigma tied to 'the demonisation of the working class and the disgusting label of \"chav\" that came with it in the past decade.'"
+        },
+        {
+          "title": "The Spice Girls Saved 90s Pop from Boring Male-Dominated Death - Vice",
+          "url": "https://www.vice.com/en/article/the-spice-girls-wannabe-anniversary-2016/",
+          "kind": "writeup",
+          "says": "Cites 'Adidas poppers' alongside Sporty Spice and the 'Rachel haircut' as defining emblems of 1990s British pop culture."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1980s B-boys and hip-hop: Run-DMC",
+      "verdict": "supported",
+      "finding": "Museum records (Rock & Roll Hall of Fame, The Henry Ford) and authoritative reporting (MR PORTER, Los Angeles Times, and Barbara Smit's 'Sneaker Wars' quoting Adidas executive Angelo Anastasio) confirm that co-manager Lyor Cohen invited Anastasio to Run-DMC's 19 July 1986 Madison Square Garden show, where fans held their Adidas aloft during 'My Adidas', leading to the first sneaker endorsement deal for non-athletes. While Guinness World Records cites $1.6 million, Anastasio himself (in 'Sneaker Wars'), the Rock & Roll Hall of Fame, MR PORTER, and the Los Angeles Times put the deal at $1 million; because the claim text omits the disputed figure, it is accurate as written.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "RUN DMC | Rock & Roll Hall of Fame",
+          "url": "https://rockhall.com/inductees/run-dmc/",
+          "kind": "museum",
+          "says": "Notes that after 'My Adidas' and an Adidas executive witnessing fans waving their sneakers at Madison Square Garden, Adidas offered Run-DMC a million-dollar deal, the first of its kind for hip-hop stars."
+        },
+        {
+          "title": "In the Seams of Sound - Hip Hop & Fashion - The Henry Ford Museum",
+          "url": "https://www.thehenryford.org/collections/explore/articles/2026/in-the-seams-of-sound--hip-hop---fashion",
+          "kind": "museum",
+          "says": "Documents Run-DMC's signature uniform of matching Adidas tracksuits and laceless Superstar sneakers (citing a 1987 promotional poster in the museum's collection, THF730894) and the 1986 single 'My Adidas'."
+        },
+        {
+          "title": "How Run-DMC Earned Their Adidas Stripes | The Journal - MR PORTER",
+          "url": "https://www.mrporter.com/en-us/journal/lifestyle/how-run-dmc-earned-their-adidas-stripes-826882",
+          "kind": "writeup",
+          "says": "Confirms that co-manager Lyor Cohen brought Adidas executive Angelo Anastasio to the 19 July 1986 Madison Square Garden show where the crowd held up their sneakers during 'My Adidas', resulting in an unprecedented $1 million endorsement deal."
+        }
+      ]
+    }
+  ]
+}

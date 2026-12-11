@@ -1,0 +1,121 @@
+{
+  "garment_id": "og-107-utility-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:38:50+00:00",
+  "seconds": 118.5,
+  "usage": {
+    "prompt": 1563,
+    "output": 4323,
+    "thinking": 6707
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 4,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "David Cole's U.S. Army Center of Military History 'Survey of U.S. Army Uniforms, Weapons and Accoutrements' (2007) states that the OG-107 cotton utility uniform was introduced in 1952 (jacket spec August 30, 1952; trousers November 21, 1952) with production beginning in 1953, matching MIL-J-3001 Rev. B/C (October 30, 1952). The end date depends on the service and fabric: the cotton shirt spec (MIL-S-3001) was cancelled in November 1982, AR 670-1 (1987) set a September 30, 1987 Army wear-out date for the OG-507 successor, and the Air Force originally set September 30, 1989 (later extended to September 30, 1991).",
+      "suggested_text": "The OG-107 cotton sateen utility uniform was introduced in 1952 during the Korean War (with production beginning in 1953) and was issued across the US armed forces. The woodland BDU replaced the olive-green utility uniform through the 1980s: the cotton shirt specification (MIL-S-3001) was cancelled in 1982, the Army set a September 1987 wear-out date for its OG-507 successor, and the Air Force originally set September 1989 (later extended to 1991). Japanese and American labels still make close reproductions.",
+      "evidence": [
+        {
+          "title": "MIL-J-3001: JACKETS, HERRINGBONE TWILL, O.D.-7 - CIE Hub",
+          "url": "https://ciehub.info/spec/DTL/MIL-J-3001.html",
+          "kind": "spec",
+          "says": "Lists MIL-J-3001 Revision B/C ('JACKETS, UTILITY, COTTON, OLIVE GREEN 107', Rev. C dated 1952-10-30), later redesignated MIL-S-3001, with Rev. K cancelled on 1982-11-17."
+        },
+        {
+          "title": "Wear and Appearance of Army Uniforms and Insignia (AR 670-1, May 20, 1987) - CIE Hub",
+          "url": "https://ciehub.info/ref/AR/670-1_1987.pdf",
+          "kind": "spec",
+          "says": "Sets a wear-out date of 30 September 1987 for the Army's OG 507 Durable Press Utility Uniform."
+        },
+        {
+          "title": "HIANG Awards Banquet / Air Force Uniform Board Notice (December 1990) - Hawaii Department of Defense",
+          "url": "https://dod.hawaii.gov/hiang/files/2024/07/1990.Dec2-Kukailimoku-Vol.36-No.12.pdf",
+          "kind": "archive",
+          "says": "Notes that the 87th Air Force Uniform Board extended the OG-507 wear-out date from September 30, 1989 to September 30, 1991, after which the BDU became the only authorized utility uniform."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Type I (first pattern)",
+      "verdict": "supported",
+      "finding": "The U.S. Department of Defense's 'Common Threads: Army' confirms that the initial OG-107 cotton sateen utility jacket/shirt had 'two patch chest pockets with button flaps, a straight bottom and plain sleeves.' MIL-S-3001 specification histories show that button cuffs were not added until MIL-S-3001F (November 6, 1964), refuting retailer copy claiming the earliest model had shirt cuffs.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Common Threads: Army | U.S. Department of War",
+          "url": "https://www.war.gov/Multimedia/Experience/common-threads/Common-Threads-Army/",
+          "kind": "archive",
+          "says": "The OG-107 utility shirt, originally called a jacket, was 'single-breasted with a fall collar, two patch chest pockets with button flaps, a straight bottom and plain sleeves.'"
+        },
+        {
+          "title": "Utility Shirt P58 - Vietnam Gear",
+          "url": "https://www.vietnamgear.com/kit.aspx?kit=52",
+          "kind": "writeup",
+          "says": "Describes the first-pattern MIL-S-3001 shirt as having two patch pockets with straight-cut flaps, an unusually low first button, and no button cuffs."
+        },
+        {
+          "title": "Utility Shirt P64 - Vietnam Gear",
+          "url": "https://www.vietnamgear.com/kit.aspx?kit=54",
+          "kind": "writeup",
+          "says": "Notes that cuffed sleeves, V-cut pocket flaps, and domed plastic buttons were introduced under MIL-S-3001F (6 November 1964)."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] OG-507 durable press",
+      "verdict": "supported",
+      "finding": "U.S. Army repair manual TM 10-8400-201-23 specifies the OG-507 durable press utility shirt under MIL-S-43929 in polyester/cotton durable press twill, and AR 670-1 explicitly prohibits starching it. Federal NSN records (8405-00-615-0004) date the MIL-S-43929 shirt's NIIN assignment to February 12, 1975, and Heddels and collector guides confirm the 50/50 blend and bright yellow internal care label.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "MIL-S-43929: SHIRT, UTILITY, (DURABLE PRESS) - CIE Hub",
+          "url": "https://ciehub.info/spec/DTL/MIL-S-43929.html",
+          "kind": "spec",
+          "says": "Military specification MIL-S-43929 covers polyester/cotton durable press OG-507 utility shirts (Rev. A Sept 1977, Rev. B Sept 1978)."
+        },
+        {
+          "title": "8405-00-615-0004 - SHIRT,UTILITY MIL-S-43929 - NSN Depot",
+          "url": "https://www.nsndepot.com/NSN/8405-00-615-0004",
+          "kind": "spec",
+          "says": "Lists the NIIN assignment date for the MIL-S-43929 utility shirt as 12 February 1975."
+        },
+        {
+          "title": "Fatigue Fashion: History of the OG-107 Trousers - Heddels",
+          "url": "https://www.heddels.com/2019/04/fatigue-fashion-history-og-107-trousers/",
+          "kind": "writeup",
+          "says": "Notes that the Army's durable-press polyester-cotton OG-507 uniform can be identified by its bright yellow internal care label."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1971-72 John Lennon's 'Reinhardt' shirt",
+      "verdict": "supported",
+      "finding": "The official John Lennon estate archive reproduces Lennon's 1971 Dick Cavett Show account—that a former U.S. soldier met him at a German airport and mailed him his old uniform—and explicitly identifies the soldier as Sgt. Peter James Reinhardt of the Imjin Scout Regiment, 2nd Infantry Division in South Korea, refuting the surplus-shop claim in some retailer copy. Standard & Strange and The Real McCoy's confirm McCartney's wear of OG-107s and ongoing Japanese reproductions.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Imagine - the film - completely remastered with audio in surround sound (Official John Lennon Archive)",
+          "url": "https://imaginejohnyoko.com/the-films/",
+          "kind": "archive",
+          "says": "Quotes Lennon's account of receiving the clothes by post from a soldier he met while wearing an American army mac, annotating him as Sergeant Peter James Reinhardt of the Imjin Scout Regiment, 2nd Infantry Division, South Korea."
+        },
+        {
+          "title": "OG-107 UTILITY SHIRT / IMJIN SCOUTS - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/og-107-utility-shirt-imjin-scouts_150-olive",
+          "kind": "maker",
+          "says": "Reproduces the OG-107 utility shirt with the REINHARDT name tape and Imjin Scouts badge, noting its association with John Lennon's anti-war activism."
+        },
+        {
+          "title": "A True 'OG': The US Army's Olive Green Utility Uniform - Standard & Strange",
+          "url": "https://standardandstrange.com/blogs/standard-strange-stories/a-true-og-the-us-army-s-olive-green-utility-uniform",
+          "kind": "writeup",
+          "says": "Notes that both John Lennon and Paul McCartney wore OG-107s, and that Lennon wore Sgt. Peter James Reinhardt's shirt on The Dick Cavett Show in 1971."
+        }
+      ]
+    }
+  ]
+}

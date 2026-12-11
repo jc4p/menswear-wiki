@@ -1,0 +1,69 @@
+{
+  "garment_id": "spread-collar-dress-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:25:10+00:00",
+  "seconds": 78.2,
+  "usage": {
+    "prompt": 1010,
+    "output": 2812,
+    "thinking": 5814
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Extant garments and 1907 press accounts (documented via The Costumer's Manifesto) confirm wide-spread detachable fold collars such as Cluett, Peabody & Co.'s Arrow 'Avolyn' existed in the early 1900s. Alan Flusser's Clothes and the Man (1985) confirms the wide-spread 'Windsor' collar was popularized in the 1930s by the Duke of Windsor to accommodate his larger tie knots, while Hawes & Curtis claims to have developed the cutaway collar for him without specifying a year.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Clothes and the Man: The Principles of Fine Men's Dress (Alan Flusser, 1985)",
+          "url": "https://www.scribd.com/document/799385385/Clothes-and-the-Man-the-Principles-of-Fine-Men-s-Dress-Flusser-Alan-J-1985-New-York-Villard-Books-9780394546230-753ff33c62c482b31c7e",
+          "kind": "book",
+          "says": "The Windsor collar was first popularized in the 1930s by the Duke of Windsor in order to accommodate the larger knotted necktie to which he was partial."
+        },
+        {
+          "title": "1907 Cluett, Peabody & Co., Arrow, 'Avolyn' linen fold collar for men - The Costumer's Manifesto",
+          "url": "https://costumes.org/2020/08/29/1907-cluett-peabody-co-arrow-avolyn-linen-fold-collar-for-men/",
+          "kind": "archive",
+          "says": "Documents an extant 1907 Arrow 'Avolyn' starched linen detachable fold collar with a wide spread, corroborated by 1907 advertisements and an October 16, 1907 Troy Times report."
+        },
+        {
+          "title": "Hawes & Curtis History and Media Centre",
+          "url": "https://www.hawesandcurtis.co.uk/media-centre/history",
+          "kind": "maker",
+          "says": "States the firm received its first Royal Warrant from the Prince of Wales (later Duke of Windsor) in 1922 and developed the full cutaway Windsor collar for him, without giving a specific introduction year."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[5] 1990s-2000s Business wear and Tom Ford",
+      "verdict": "no_better_source",
+      "finding": "No canonical books or period trade archives were found to confirm that Italian and English shirtmakers caused spread collars to displace point and button-down collars in US offices, or that Tom Ford specifically revived wide spread collars with big knots. Secondary writeups (Bond Suits) confirm Tom Ford dressed Daniel Craig's James Bond starting in Quantum of Solace (2008), but note those shirts used Ford's 'Classic' semi-spread collar rather than a wide spread, and that moderate (not wide) spread collars became common for tieless wear.",
+      "suggested_text": "Through the late 1990s and 2000s, spread and semi-spread collars became widespread in business dress as straight point collars receded from fashion. After launching his menswear line in 2007, Tom Ford dressed Daniel Craig's James Bond beginning with Quantum of Solace (2008) in Italian-made shirts featuring tall semi-spread collars. As workplace dress grew more casual and ties declined, moderate spread and semi-spread collars were also commonly worn open.",
+      "evidence": [
+        {
+          "title": "Review and Anatomy of a Tom Ford Shirt - Bond Suits",
+          "url": "https://www.bondsuits.com/review-and-anatomy-of-a-tom-ford-shirt/",
+          "kind": "writeup",
+          "says": "Documents that Daniel Craig's Tom Ford dress shirts in Quantum of Solace (2008) were made in Italy and featured Tom Ford's 'Classic Collar,' a semi-spread collar versatile enough to wear with or without a tie."
+        },
+        {
+          "title": "Open-Collar Shirts - Bond Suits",
+          "url": "https://www.bondsuits.com/open-collar-shirts/",
+          "kind": "writeup",
+          "says": "Notes that as ties became less common, a moderate spread collar (such as Craig's tall Tom Ford collar in Quantum of Solace) worked well worn open, whereas wide cutaway collars are too formal for tieless wear."
+        },
+        {
+          "title": "How collared dress shirts, in all their different styles, are making a comeback - The Star (via The New York Times)",
+          "url": "https://www.thestar.com.my/lifestyle/style/2025/02/02/how-collared-dress-shirts-in-all-their-different-styles-are-making-a-comeback",
+          "kind": "writeup",
+          "says": "Quotes GQ's Jim Moore observing that point-collar dress shirts had largely disappeared from mainstream menswear after their mid-1990s surge."
+        }
+      ]
+    }
+  ]
+}

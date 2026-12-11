@@ -1,0 +1,530 @@
+{
+  "id": "linen-trousers",
+  "name": "Linen Trousers",
+  "aka": [
+    "linen pants",
+    "linen slacks"
+  ],
+  "category": "trousers",
+  "type": "tailored-trousers",
+  "lineage": [
+    "tailoring",
+    "trousers"
+  ],
+  "style_tags": [
+    "tailored",
+    "resort",
+    "minimalist"
+  ],
+  "length": "ankle",
+  "formality": 3,
+  "summary": "Summer trousers in linen, cut straight and finished at the ankle: the coolest tailored trouser for real heat. Wear them in stone or another natural colour, cut with room in the leg, with an open-collared shirt and loafers or espadrilles.",
+  "era": {
+    "start_year": 1820,
+    "end_year": null,
+    "text": "Trousers became fashionable for men in the first decade of the 19th century, and pale linen and cotton were the popular choice for summer. The earliest dated linen pair in our sources is a British pair of Cossack trousers made in 1820-1830, now in the V&A; LACMA holds an American pair in linen twill from the 1830s.",
+    "sources": [
+      "vam-johnes-trousers",
+      "vam-cossack-trousers",
+      "lacma-linen-twill-1830s"
+    ],
+    "confidence": "primary",
+    "note": "1820 is the earliest firm date from a surviving linen pair, not an invention date. No source names a first pair or a maker, and linen trousers have never stopped being made."
+  },
+  "origin": {
+    "text": "Not one maker's design. When trousers came into fashion in the early 19th century, tailors made summer pairs in pale linen and cotton. Surviving pairs show the range: full British 'Cossack' trousers in linen, gathered at the waist and strapped under the instep (1820-1830); American trousers in linen twill with metal buttons (1830s); and a narrow white linen twill pair with a concealed fly and brace buttons, said to have belonged to William Pierson Johnes, a New York linen merchant (1845-1853).",
+    "sources": [
+      "vam-johnes-trousers",
+      "vam-cossack-trousers",
+      "lacma-linen-twill-1830s"
+    ],
+    "confidence": "primary"
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Hot weather. The V&A notes that pale linen and cotton were the popular summer choice for 19th-century trousers. Linen feels cool because the fibre conducts heat, it can be woven in an open, breathable plain weave, and it absorbs moisture that then evaporates quickly. Boyer adds that linen jackets and trousers were cleaner to wear in warm weather, when clothes had to be changed more often.",
+    "sources": [
+      "vam-johnes-trousers",
+      "ps-guide-to-linen",
+      "alliance-flax-properties",
+      "drakes-boyer-linen"
+    ],
+    "confidence": "secondary",
+    "note": "The laboratory backing (linen most permeable to water vapour of the cloths tested, 2014) comes from studies run for the flax industry's own trade body."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 65,
+    "max_f": 100,
+    "note": "The coolest trouser cloth in common use, comfortable from the mid-60s °F into real heat. Below about 65 °F a light linen feels thin and draughty; a heavier 12-13 oz Irish linen or a wool-linen mix carries it into cooler spring and early-autumn days."
+  },
+  "components": {
+    "closure": [
+      "zip-fly",
+      "drawstring-waist"
+    ],
+    "pocket": [
+      "slant-pocket",
+      "side-seam-pocket",
+      "jetted-back-pocket"
+    ],
+    "fabric": [
+      "linen"
+    ],
+    "hem": [
+      "plain-hem"
+    ],
+    "waistband": [
+      "belt-loops",
+      "side-adjusters",
+      "flat-front",
+      "single-pleat",
+      "mid-rise",
+      "high-rise"
+    ],
+    "leg": [
+      "straight-leg",
+      "wide-leg"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Heavy Irish or light Italian linen",
+      "years": "undated-present",
+      "differences": "Pure linen trouser cloth comes in two broad weights: about 10-13 oz from Irish mills and 8-9 oz from European ones. Permanent Style finds the heavier Irish cloth holds its shape much better and wrinkles in larger, fewer creases, while the light cloth wrinkles all over.",
+      "sources": [
+        "ps-guide-to-linen",
+        "ps-summer-trouser-cloths"
+      ],
+      "confidence": "secondary",
+      "short_name": "Cloth weight",
+      "swatch": []
+    },
+    {
+      "name": "Tailored or drawstring",
+      "years": "undated-present",
+      "differences": "The tailored version has a fly, belt loops or side adjusters and often pleats, like suit trousers. The casual version pulls on with a drawstring, inside or out; Rolling Stone's tester prefers a pair with both a drawstring and belt loops.",
+      "sources": [
+        "ssense-linen-pants",
+        "rollingstone-linen-pants"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Linen-wool and cotton-linen mixes",
+      "years": "undated-present",
+      "differences": "Linen has no natural stretch, which is why it wrinkles. Mixed with wool it gains recovery and crease resistance for smarter trousers; cotton-linen suits casual trousers and shorts but, Permanent Style says, rarely formal ones.",
+      "sources": [
+        "ps-guide-to-linen",
+        "ps-summer-trouser-cloths"
+      ],
+      "confidence": "secondary",
+      "short_name": "Blends",
+      "swatch": []
+    },
+    {
+      "name": "White, cream or natural colours",
+      "years": "1920s-present",
+      "differences": "White linen was the resort colour of the early 20th century. Fine linens now come in every colour; Permanent Style rates natural colours such as tobacco, olive and dark green for a tailored summer trouser, and off-white or biscuit as alternatives to cream.",
+      "sources": [
+        "drakes-boyer-linen",
+        "ps-guide-to-linen"
+      ],
+      "confidence": "secondary",
+      "short_name": "Colour",
+      "swatch": [
+        {
+          "name": "white",
+          "hex": "#F6F5F0",
+          "from_drawing": false
+        },
+        {
+          "name": "cream",
+          "hex": "#EEE5CC",
+          "from_drawing": false
+        },
+        {
+          "name": "tobacco",
+          "hex": "#7B5A3A",
+          "from_drawing": false
+        },
+        {
+          "name": "olive",
+          "hex": "#6B6A3C",
+          "from_drawing": false
+        }
+      ]
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1820s-1850s",
+      "scene": "Regency and early Victorian summer dress",
+      "text": "As trousers came into fashion, pale linen and cotton became the summer choice. Museum pairs run from full British 'Cossack' trousers in linen (1820-1830), a style that arrived with the Tsar's entourage in 1814, to narrow American linen twill trousers with a fly front and brace buttons from 1845-1853.",
+      "sources": [
+        "vam-cossack-trousers",
+        "vam-johnes-trousers",
+        "lacma-linen-twill-1830s"
+      ],
+      "confidence": "primary",
+      "who": "Fashionable men",
+      "short": "As trousers came into fashion, pale linen and cotton became the summer choice."
+    },
+    {
+      "decades": "1920s-1930s",
+      "scene": "The Riviera, Palm Beach and ocean liners",
+      "text": "In the early 20th century, locals and tourists in Spain, Cuba, Florida and on the French and Italian rivieras wore white linen, and ship's photographers caught passengers at the rail in full-cut linen trousers and a blue blazer. Esquire's February 1936 Riviera report shows a Cannes beach outfit of a white linen shirt with navy stripes, blue linen beach slacks and canvas espadrilles.",
+      "sources": [
+        "drakes-boyer-linen",
+        "ps-esquire-1936"
+      ],
+      "confidence": "secondary",
+      "who": "Riviera and resort set",
+      "short": "Resort-goers wore white linen; Esquire's 1936 Riviera report shows blue linen slacks with espadrilles."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Miami Vice",
+      "text": "Don Johnson's Sonny Crockett wore linen trousers with sockless loafers, according to a 1986 profile of the actor, and the show revived the espadrille in the United States.",
+      "sources": [
+        "cb-1986",
+        "wikipedia-espadrille"
+      ],
+      "confidence": "secondary",
+      "who": "Don Johnson's Sonny Crockett",
+      "short": "Sonny Crockett wore linen trousers with sockless loafers; the show revived espadrilles."
+    },
+    {
+      "decades": "2020s",
+      "scene": "Quiet luxury",
+      "text": "As 'quiet luxury' replaced logos, linen trousers became a summer trend: SSENSE reported searches for linen pants up more than 70% in a year in 2023, and Rolling Stone in 2026 put search interest at triple the previous summer's.",
+      "sources": [
+        "ssense-linen-pants",
+        "rollingstone-linen-pants"
+      ],
+      "confidence": "secondary",
+      "who": "Quiet-luxury dressers",
+      "short": "Quiet luxury made them a summer trend; searches rose sharply in 2023 and 2026."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "grey-flannels",
+      "relation": "sibling",
+      "note": "The cold-weather odd trouser. Esquire's 1936 Riviera report shows both: grey and white flannel on one figure, blue linen beach slacks on another.",
+      "sources": [
+        "ps-esquire-1936"
+      ]
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "relation": "sibling",
+      "note": "The cotton summer trouser. Permanent Style finds cotton wrinkles slightly less than linen but reads more casual, 'almost workwear'.",
+      "sources": [
+        "ps-summer-trouser-cloths"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "espadrille",
+      "note": "Esquire's February 1936 Riviera report shows blue linen beach slacks with canvas espadrilles; Primer (2017) calls espadrilles the perfect complement to summer-weight cotton or linen trousers.",
+      "sources": [
+        "ps-esquire-1936",
+        "primer-espadrilles"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "navy-blazer",
+      "note": "Boyer recalls the ocean-liner photograph at the ship's rail in full-cut linen trousers and a blue blazer, and today suggests linen trousers with a featherweight blazer.",
+      "sources": [
+        "drakes-boyer-linen"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "sport-coat",
+      "note": "Permanent Style suggests a hopsack jacket with linen trousers, rather than a linen jacket in a different colour, whose similar texture looks odd.",
+      "sources": [
+        "ps-guide-to-linen"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "camp-collar-shirt",
+      "note": "The Art of Manliness (2022) suggests linen trousers with a camp-collar shirt for 'that full I'm on vacation look', and pictures Miles Teller in a floral camp shirt tucked into white linen trousers.",
+      "sources": [
+        "aom-camp"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "tassel-loafer",
+      "note": "Miles Teller's outfit in The Art of Manliness (2022): white linen trousers, a floral camp shirt and tassel loafers.",
+      "sources": [
+        "aom-camp"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "army-khaki-chinos",
+      "how_to_tell_apart": "Look at the surface and the wrinkles. Chinos are cotton twill, with a fine diagonal line, and they crease; linen is usually a plain weave with irregular slubs, and it rumples into soft wrinkles. As one tailor puts it, 'linen rumples, cotton creases'.",
+      "sources": [
+        "ps-summer-trouser-cloths",
+        "ps-guide-to-linen"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Look at the weave**: chinos show a diagonal twill; linen is plain, slubby, rumpled.",
+      "tell_component": null
+    },
+    {
+      "garment_id": "seersucker-suit",
+      "how_to_tell_apart": "Seersucker trousers are cotton woven in narrow puckered stripes, classically white or cream with blue, grey or tan. Linen is flat and plain, with random slubs instead of stripes.",
+      "sources": [
+        "boyer-drakes-seersucker",
+        "ps-guide-to-linen"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Look for stripes**: seersucker puckers in narrow stripes; linen is flat with random slubs.",
+      "tell_component": null
+    }
+  ],
+  "notable_makers": [],
+  "sources": [
+    {
+      "key": "vam-cossack-trousers",
+      "kind": "museum",
+      "title": "Cossack trousers of linen, Great Britain, 1820-1830",
+      "url": "https://collections.vam.ac.uk/item/O13948/cossack-trousers-unknown/"
+    },
+    {
+      "key": "lacma-linen-twill-1830s",
+      "kind": "museum",
+      "title": "Man's Trousers, United States, 1830s, linen twill (M.91.175)",
+      "url": "https://collections.lacma.org/object/61532"
+    },
+    {
+      "key": "vam-johnes-trousers",
+      "kind": "museum",
+      "title": "Pair of men's linen twill trousers, United States, 1845-1853 (T.177-1965)",
+      "url": "https://collections.vam.ac.uk/item/O75654/trousers-unknown/"
+    },
+    {
+      "key": "drakes-boyer-linen",
+      "kind": "writeup",
+      "title": "G. Bruce Boyer, The Linen Suit (Drake's, 2025)",
+      "url": "https://www.drakes.com/blogs/news/the-linen-suit"
+    },
+    {
+      "key": "ps-esquire-1936",
+      "kind": "writeup",
+      "title": "Two summer combinations: flannel and linen (Permanent Style, 2010), quoting Esquire, February 1936",
+      "url": "https://www.permanentstyle.com/2010/04/two-summer-combinations-flannel-and-linen.html"
+    },
+    {
+      "key": "ps-guide-to-linen",
+      "kind": "writeup",
+      "title": "The guide to linen (Permanent Style)",
+      "url": "https://www.permanentstyle.com/2018/05/the-guide-to-linen"
+    },
+    {
+      "key": "ps-summer-trouser-cloths",
+      "kind": "writeup",
+      "title": "The guide to summer trouser cloths (Permanent Style)",
+      "url": "https://www.permanentstyle.com/2016/09/the-guide-to-summer-trouser-cloths"
+    },
+    {
+      "key": "alliance-flax-properties",
+      "kind": "maker",
+      "title": "Flax performance and properties (Alliance for European Flax-Linen & Hemp)",
+      "url": "https://allianceflaxlinenhemp.eu/en/flax-performance-and-properties"
+    },
+    {
+      "key": "cb-1986",
+      "kind": "book",
+      "title": "Current Biography Yearbook 1986, p. 253 (Don Johnson)",
+      "url": "https://books.google.com/books?id=WXZTmMq0hxcC&q=%22linen+trousers%2C+and+sockless+loafers%22"
+    },
+    {
+      "key": "wikipedia-espadrille",
+      "kind": "writeup",
+      "title": "Espadrille (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Espadrille"
+    },
+    {
+      "key": "aom-camp",
+      "kind": "writeup",
+      "title": "The Camp Collar Shirt (The Art of Manliness, 2022)",
+      "url": "https://www.artofmanliness.com/style/clothing/the-camp-collar-shirt/"
+    },
+    {
+      "key": "primer-espadrilles",
+      "kind": "writeup",
+      "title": "Espadrilles for men (Primer, 2017)",
+      "url": "https://www.primermagazine.com/2017/spend/espadrilles-men-summer-shoes"
+    },
+    {
+      "key": "ssense-linen-pants",
+      "kind": "retailer",
+      "title": "Linen Pants: Because Some Trends Last Forever (SSENSE, 2023)",
+      "url": "https://www.ssense.com/en/editorial/market/best-linen-pants"
+    },
+    {
+      "key": "rollingstone-linen-pants",
+      "kind": "writeup",
+      "title": "The best linen pants for men (Rolling Stone, 2026)",
+      "url": "https://www.rollingstone.com/product-recommendations/style/best-linen-pants-for-men-1235329618/"
+    },
+    {
+      "key": "boyer-drakes-seersucker",
+      "kind": "writeup",
+      "title": "G. Bruce Boyer on seersucker (Drake's)",
+      "url": "https://drakes.com/editorial/g-bruce-boyer-on-seersucker"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Trousers came into fashion for men in the first decade of the 19th century, and for summer they were made in pale linen and cotton.[^vam-johnes-trousers] The V&A keeps a British pair of full linen 'Cossack' trousers from the 1820s, strapped under the instep,[^vam-cossack-trousers] and a white linen twill pair said to have belonged to a New York linen merchant in the 1840s or 50s.[^vam-johnes-trousers] The appeal was comfort: linen feels cool, breathes through an open weave and lets sweat evaporate quickly.[^ps-guide-to-linen]\n\nIn the early 20th century, resort-goers from Cuba and Florida to the Riviera dressed in white linen, and passengers posed at the ship's rail in full-cut linen trousers and a blue blazer.[^drakes-boyer-linen] Esquire's 1936 Riviera report showed blue linen beach slacks with canvas espadrilles.[^ps-esquire-1936] In the 1980s Miami Vice's Sonny Crockett wore linen trousers with sockless loafers.[^cb-1986]\n\nThe wrinkles became part of the appeal: later in the century some designers sewed 'Guaranteed to Wrinkle' labels into their linen suits.[^drakes-boyer-linen] With quiet luxury in the 2020s, searches for linen trousers climbed again.[^ssense-linen-pants][^rollingstone-linen-pants]",
+    "fit": "Cut them with room. Linen has no stretch, so a slim leg pulls across the thigh and seat and sets hard creases at the knee; the trouser looks strained instead of relaxed. A straight leg from a mid or high rise, with one pleat if you like, lets the cloth hang and move air. Finish them at the ankle bone with no break, so the hem clears a loafer or espadrille and shows a little ankle. Don't let crumpled linen pool on the shoe.\n\nWash them before you have them hemmed, and check the fit after. A drawstring pair still needs the same straight, clean leg; a drawstring is no excuse for a baggy seat.",
+    "wearing": "Wear them in real heat, with simple tops: a [[camp-collar-shirt]] or a linen or oxford shirt with the collar open, or a [[breton-shirt]] at the coast. Keep the shoes low and light: [[espadrille]]s, a [[tassel-loafer]] or [[penny-loafer]] without socks, or a [[driving-moccasin]]. To dress them up, add a [[navy-blazer]] or a hopsack [[sport-coat]]. Don't add a linen jacket in a different colour; the matching texture makes it look like a suit gone wrong.\n\nStone, tobacco, olive or navy work much harder than bright white, which is best kept for the beach or a summer wedding. Heavy boots, chunky trainers and thick knits make the light cloth look flimsy. And accept the wrinkles: linen pressed flat every hour looks anxious, and creases at the knee by lunchtime are what it is supposed to do.",
+    "keep": [
+      "Linen, or a mix where linen leads, with its slubby, matt surface and soft rumple.",
+      "A straight or wide leg with room through the thigh.",
+      "A hem at the ankle with no break.",
+      "A light, summer weight. These are hot-weather trousers."
+    ],
+    "fine_to_change": [
+      "A fly and belt loops or a drawstring waist; tailored or pull-on.",
+      "Pleats or a flat front, side adjusters instead of loops.",
+      "Any colour, from white and cream to tobacco, olive or navy.",
+      "A wool-linen mix for smarter trousers that wrinkle less."
+    ],
+    "no_longer": [
+      "Cotton twill instead of linen makes them [[army-khaki-chinos]].",
+      "Puckered striped cotton makes them seersucker, as in a [[seersucker-suit]].",
+      "Cut off above the knee they become [[bermuda-shorts]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Linen Trousers",
+      "card_line": "Summer trousers in linen, cut straight and finished at the ankle.",
+      "hero_mode": "signature",
+      "origin_short": "When trousers came into fashion in the early 19th century, summer pairs were made in pale linen and cotton. Museum pairs survive from the 1820s on.",
+      "wear_short": "The coolest tailored trouser for real heat: stone or another natural colour, room in the leg, an open-collared shirt and loafers or espadrilles.",
+      "formality_note": "Open-collared shirts in summer, or a navy blazer to dress them up.",
+      "weather_note": "From the mid-60s °F into real heat; heavier Irish linen for cooler days.",
+      "third_fact_value": "Straight or wide",
+      "third_fact_note": "Room through the thigh, hanging straight to the ankle bone.",
+      "era_note": "Tailors have cut summer pairs in pale linen since the 1820s.",
+      "fit_rule": "Cut with room: a straight leg from a mid or high rise, ending at the ankle bone, no break.",
+      "wearing_rule": "In real heat, with an open-collared shirt and low, light shoes. Never with a mismatched linen jacket.",
+      "buying_rule": "Any linen pair with a straight or wide leg ending at the ankle counts, drawstring or fly, pleated or not.",
+      "signature": "**Slubby, matt linen**, cut straight and finished at the ankle.",
+      "anatomy": [
+        {
+          "component_id": "single-pleat",
+          "label": "Single pleat",
+          "note": "Optional; it lets the cloth hang and move air. A flat front is fine too."
+        },
+        {
+          "component_id": "plain-hem",
+          "label": "Hem at the ankle",
+          "note": "Ends at the ankle bone with no break, clearing a loafer or espadrille."
+        },
+        {
+          "component_id": "slant-pocket",
+          "label": "Slanted front pockets",
+          "note": "Angled front pockets, as on tailored trousers."
+        },
+        {
+          "component_id": "belt-loops",
+          "label": "Belt loops",
+          "note": "On the tailored version; casual pairs pull on with a drawstring instead."
+        },
+        {
+          "component_id": "jetted-back-pocket",
+          "label": "Jetted back pockets",
+          "note": "Cut into the seat with nothing sewn on top, as on dress trousers."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "zip-fly",
+          "label": "Zip fly",
+          "note": "The tailored version has a fly; a drawstring pair pulls on."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Room through the thigh",
+          "at": {
+            "view": 0,
+            "point": [
+              235,
+              430
+            ]
+          }
+        },
+        {
+          "label": "One pleat if you like",
+          "component_id": "single-pleat"
+        },
+        {
+          "label": "Ankle bone, no break",
+          "component_id": "plain-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "A [[camp-collar-shirt]] or a linen or oxford shirt, collar open; a [[breton-shirt]] at the coast. To dress up, a [[navy-blazer]] or hopsack [[sport-coat]].",
+          "avoid": "A linen jacket in a different colour: it looks like a suit gone wrong."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Low and light: [[espadrille]]s, a [[tassel-loafer]] or [[penny-loafer]] without socks, or a [[driving-moccasin]].",
+          "avoid": "Heavy boots and chunky trainers make the light cloth look flimsy."
+        },
+        {
+          "slot": "Length & break",
+          "works": "At the ankle bone with no break, showing a little ankle. Wash them before hemming.",
+          "avoid": "A pool of crumpled linen on the shoe."
+        },
+        {
+          "slot": "Colour",
+          "works": "Stone, tobacco, olive or navy, before bright white.",
+          "avoid": "Bright white anywhere but the beach or a summer wedding."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "Belt loops on the tailored version, or a drawstring; either way a straight, clean leg.",
+          "avoid": "A drawstring as an excuse for a baggy seat."
+        },
+        {
+          "slot": "Wrinkles",
+          "works": "Accept them: creases at the knee by lunchtime are what linen is supposed to do.",
+          "avoid": "Pressing it flat every hour; it looks anxious."
+        }
+      ],
+      "outfit": [
+        "camp-collar-shirt",
+        "espadrille"
+      ],
+      "variants_tell": "Waists come tailored or drawstring, in heavy Irish linen or a lighter Italian cloth that wrinkles more.",
+      "timeline_origin": {
+        "short": "Trousers come into fashion; summer pairs are made in pale linen and cotton."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Linen has no stretch, so cut them with room."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "deepened": true,
+  "verified": false
+}

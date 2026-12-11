@@ -1,0 +1,95 @@
+{
+  "garment_id": "mountain-parka",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:29:17+00:00",
+  "seconds": 91.6,
+  "usage": {
+    "prompt": 1140,
+    "output": 3326,
+    "thinking": 5149
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Sierra Designs' own company archives (US and Japan) and gear historian Bruce B. Johnson's History of Gear (based on interviews with co-founders George Marks and Bob Swanson and the 1968–69 catalog) confirm the company was founded in 1965 and released the 60/40 Mountain Parka in 1968, and Sierra Designs Japan still produces it. Johnson's archival research on Holubar also confirms that Alice Holubar's cotton-nylon NP-22 mountain parka predated Sierra Designs' founding by more than a decade, clarifying that Sierra Designs originated the 60/40 cloth version rather than the mountain parka silhouette itself.",
+      "suggested_text": "Sierra Designs released its 60/40 Mountain Parka in 1968, three years after George Marks and Bob Swanson founded the company (preceded by Alice Holubar's cotton-nylon NP-22 mountain parka in the 1950s). Within seven years Field & Stream reported that almost every outdoor maker was producing a 60/40 parka. Sierra Designs still produces the 60/40 Mountain Parka through its Japanese line, so the era remains open.",
+      "evidence": [
+        {
+          "title": "Sierra Designs Innovations",
+          "url": "https://sierradesigns.com/pages/innovation",
+          "kind": "maker",
+          "says": "Timeline lists Sierra Designs founded in 1965 by George Marks and Bob Swanson in Point Richmond, CA, and the 60/40 Mountain Parka introduced in 1968."
+        },
+        {
+          "title": "Sierra Designs in the History of Gear - Oregon Photos",
+          "url": "http://www.oregonphotos.com/SierraDesigns1.html",
+          "kind": "archive",
+          "says": "Based on interviews with co-founders George Marks and Bob Swanson, confirms the 60/40 Parka was introduced in 1968 (in a 58/42 cotton/nylon blend rounded to 60/40 for convenience) and debuted in the 1968–69 catalog."
+        },
+        {
+          "title": "Holubar Mountaineering - History of Gear - Oregon Photos",
+          "url": "http://www.oregonphotos.com/Holubar1.html",
+          "kind": "archive",
+          "says": "Documents from Holubar catalogs that Alice Holubar's 50/50 nylon-pima cotton shell parka (renamed NP-22 in the 1961 catalog) predated the founding of Sierra Designs by over a decade."
+        }
+      ]
+    },
+    {
+      "field": "variants[4] Holubar 'Deer Hunter' reissue",
+      "verdict": "supported",
+      "finding": "Holubar's official brand history confirms that after relaunching in Italy in 2010, the label introduced the Deer Hunter Jacket in 2016 as a modern reissue of the parka worn by Robert De Niro in The Deer Hunter. Coverage in Highsnobiety and retailer specifications (Garmentory) confirm it is sold in orange (among other colors) with a polyester lining and 90/10 down-and-feather insulation rather than as an unlined shell.",
+      "suggested_text": "Holubar's revived Italian label (relaunched in 2010) sells a polyester-lined, down-insulated orange 'Deer Hunter' mountain parka marketed as a reissue of the jacket De Niro wore in The Deer Hunter.",
+      "evidence": [
+        {
+          "title": "Holubar Official Brand History",
+          "url": "https://holubar.com/history.html",
+          "kind": "maker",
+          "says": "Notes that Holubar relaunched in Italy in 2010 and released the Deer Hunter Jacket in 2016 as a modern reissue of the Yosemite Parka from The Deer Hunter."
+        },
+        {
+          "title": "Holubar Revives Iconic Parka of Robert De Niro Fame for FW21 - Highsnobiety",
+          "url": "https://www.highsnobiety.com/p/holubar-fw21/",
+          "kind": "writeup",
+          "says": "Reports on Holubar's ongoing Deer Hunter parka line, named after the film and modeled on the orange parka worn by Robert De Niro."
+        },
+        {
+          "title": "Holubar Deer Hunter Robert De Niro Jacket - Garmentory",
+          "url": "https://www.garmentory.com/sale/29342-holubar/parka/1355308-holubar-deer-hunter-robert-de-niro-jacket",
+          "kind": "retailer",
+          "says": "Lists the Deer Hunter LI77 Parka in laminated cotton with 100% polyester lining and 90% natural down / 10% feather padding, marketed as the garment worn by Robert De Niro in The Deer Hunter."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1978 The Deer Hunter",
+      "verdict": "disputed",
+      "finding": "De Niro's hunting scenes in a burnt-orange mountain parka are well documented, but no primary wardrobe record (under Costume Supervisor Eric Seelig) has surfaced to settle the maker. Holubar's revived brand and writeups such as Heddels and BAMF Style attribute it to Holubar (specifically a 1976–77 Yosemite Parka), whereas Proper Magazine notes the maker remains an open mystery between Sierra Designs and Holubar and vintage collectors continue to argue it was a 1970s Sierra Designs 60/40.",
+      "suggested_text": "Robert De Niro hunts deer in a burnt-orange mountain parka in Michael Cimino's film, the silhouette's best-known screen moment (attributed variously to Holubar's Yosemite Parka and Sierra Designs' 60/40, with no surviving wardrobe record).",
+      "evidence": [
+        {
+          "title": "The Deer Hunter: Robert De Niro's Hunting Gear - BAMF Style",
+          "url": "https://bamfstyle.com/2024/12/08/the-deer-hunter-robert-de-niros-hunting-gear/",
+          "kind": "writeup",
+          "says": "Credits Eric Seelig as Costume Supervisor and describes De Niro's bright orange cotton-and-nylon hunting parka as 'likely made by the Boulder, Colorado-based Holubar Mountaineering' based on commenters and Holubar's tribute reissue."
+        },
+        {
+          "title": "A Good Look - The Deer Hunter (1978) - Proper Magazine",
+          "url": "https://www.propermag.com/?p=108712",
+          "kind": "writeup",
+          "says": "Refers to De Niro's jacket as 'the unforgettable bright orange Sierra Designs (Or Holubar – the mystery still stands) 60/40 mountain parka'."
+        },
+        {
+          "title": "Mountain Parkas - A History and Buyer's Guide - Heddels",
+          "url": "https://www.heddels.com/2021/02/five-plus-one-mountain-parkas-tbc/",
+          "kind": "writeup",
+          "says": "Article states Holubar supplied the orange Mountain Parka worn by De Niro, while commenters owning vintage examples of both brands dispute the attribution and argue the pocket layout and fabric match a 1970s Sierra Designs 60/40 parka."
+        }
+      ]
+    }
+  ]
+}

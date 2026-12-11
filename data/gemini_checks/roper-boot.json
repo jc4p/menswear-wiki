@@ -1,0 +1,69 @@
+{
+  "garment_id": "roper-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:04:01+00:00",
+  "seconds": 83.2,
+  "usage": {
+    "prompt": 1155,
+    "output": 2880,
+    "thinking": 5304
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "The 1950s timeframe and Justin Boots' central role are well supported, and Justin's current product pages explicitly state the roper was \"invented by John Justin in 1954,\" aligning with Irvin Farman's authorized company history (1996). However, the International Directory of Company Histories (Vol. 19, 1998) dates John Justin Jr.'s launch of the roper to around 1950 (when he was 33, prior to becoming president in 1951), Justin's own \"Ropers Story\" page says only \"the 1950s,\" and rival maker HYER Boots claims its 1950s Western Wellington preceded Justin's roper.",
+      "suggested_text": "Justin Boots of Fort Worth, Texas, introduced the roper in the early-to-mid 1950s for rodeo calf ropers. Justin's authorized company history (Farman, 1996) and current product pages date the boot to 1954, though other business histories place its launch around 1950 and Justin's own heritage page says only \"the 1950s.\" Justin still makes ropers, and most western bootmakers now sell their own, so the type has remained in continuous production.",
+      "evidence": [
+        {
+          "title": "Justin Industries, Inc. — International Directory of Company Histories, Vol. 19 (St. James Press, 1998)",
+          "url": "https://www.company-histories.com/Justin-Industries-Inc-Company-History.html",
+          "kind": "book",
+          "says": "States that John Justin Jr. (born 1917) acquired a controlling stake by 1949 and at age 33 (c. 1950) designed and launched the \"roper,\" before being appointed president in 1951."
+        },
+        {
+          "title": "Jackson 10\" Roper — Justin Boots",
+          "url": "https://www.justinboots.com/en/jackson-10-inch-roper--14288.html?dwvar_14288_color=Black&dwvar_14288_size=13&dwvar_14288_width=B&yoReviewsPage=6",
+          "kind": "maker",
+          "says": "Describes the Roper as \"Built for comfort and versatility, invented by John Justin in 1954.\""
+        },
+        {
+          "title": "Ropers Story — Justin Boots",
+          "url": "https://www.justinboots.com/en/ropers-story.html",
+          "kind": "maker",
+          "says": "States only that \"The origin of the original cowboy roper boot dates back to the 1950s.\""
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "No independent period source resolves which last or pattern was adapted: Justin's own \"Ropers Story\" page contradicts itself by citing both military/Texas A&M ROTC last no. 9315 and a 1930 kangaroo-skin square-dance shoe made for Sam Justin, while HYER Boots claims its 1950s Western Wellington inspired Justin's design after a Hyer foreman joined Justin. Additionally, the claim's reference to \"his father H.J. Justin\" is factually wrong—canonical sources including the Encyclopedia of the Great Plains (UNL) confirm H.J. \"Joe\" Justin (d. 1918) was John Justin Jr.'s grandfather, and John Justin Sr. was his father.",
+      "suggested_text": "According to Justin Boots' company lore, rodeo calf ropers in the late 1940s and early 1950s competed in baseball caps and tennis shoes so they could dismount and sprint to the calf until the Rodeo Cowboys Association enforced a western dress code. Ropers then asked John Justin Jr. for a boot without the tall riding heel. Accounts differ on which existing form he adapted—variously citing a flat-heeled military/ROTC last (no. 9315) kept by his grandfather H.J. Justin, a square-dance shoe last made for his uncle Sam, or a redesigned Wellington boot—adding an eleven-inch shaft to create the low-heeled, round-toed Roper, which calf ropers quickly adopted.",
+      "evidence": [
+        {
+          "title": "JUSTIN, H. J., AND SONS — Encyclopedia of the Great Plains (University of Nebraska–Lincoln)",
+          "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ind.033.html",
+          "kind": "book",
+          "says": "Confirms that founder H.J. \"Joe\" Justin died in 1918, his first son was John Justin Sr. (d. 1959), and John Justin Jr. was H.J. Justin's grandson."
+        },
+        {
+          "title": "Ropers Story — Justin Boots",
+          "url": "https://www.justinboots.com/en/ropers-story.html",
+          "kind": "maker",
+          "says": "Tells the RCA dress-code story and cites flat-heeled Army/Texas A&M ROTC last no. 9315, then later on the same page credits a 1930 kangaroo-skin square-dance shoe last made for Sam Justin, while inconsistently calling H.J. Justin both John Jr.'s father and grandfather."
+        },
+        {
+          "title": "The Western Wellington: The HYER Boot That Defined a Generation — HYER Boots",
+          "url": "https://hyerboots.com/blogs/readhyer/the-western-wellington-the-hyer-boot-that-defined-a-generation-of-western-style",
+          "kind": "maker",
+          "says": "Claims Dean Hyer's 1950s scalloped-top Western Wellington paved the way for the roper silhouette and that Justin released its roper shortly after a Hyer factory foreman went to work for Justin."
+        }
+      ]
+    }
+  ]
+}

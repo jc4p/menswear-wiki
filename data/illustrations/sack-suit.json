@@ -1,0 +1,688 @@
+{
+  "garment_id": "sack-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw only the jacket (no trousers): single-breasted 3-roll-2, natural shoulder, no front darts, flap hip pockets, hook vent at the back.",
+  "edits": [
+    "Remove the two vertical darts on the front panels so the front is plain and undarted from chest to hem. In the back view, make the centre vent a clear hook vent: the vent's top end steps sideways in a small right-angled hook at the centre-back seam.",
+    "Lengthen the lapels so they roll over the top button: the lapel break moves down to just above the middle button and the top button sits on the turned-back lapel edge. Keep the front panels plain with no darts and keep the hook vent in the back exactly as it is, but make the grey inside the vent plain white."
+  ],
+  "status": "approved",
+  "notes": "checked: notch lapels, 3-roll-2 (top button on lapel turn, middle fastened), undarted front, welt breast pocket, 2 flap hip pockets, hook centre vent, CB seam, jacket only. 3 edits + 1 revert (one edit re-added darts and lost the hook).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          30,
+          84,
+          491,
+          916
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          509,
+          84,
+          969,
+          915
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "tailored collar and lapels meet at a crisp V-shaped notch on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              168,
+              349,
+              565
+            ],
+            "marker": [
+              308,
+              255
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              252,
+              160,
+              348,
+              520
+            ],
+            "refined": true,
+            "crop": [
+              167,
+              198,
+              430,
+              513
+            ],
+            "crop_garment": 0.996
+          }
+        ]
+      },
+      {
+        "id": "three-roll-two",
+        "kind": "closure",
+        "label": "3-roll-2 front",
+        "visible": true,
+        "status": "local",
+        "reason": "three front buttons with the lapel rolling over the top button to the fastened middle button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              468,
+              283,
+              696
+            ],
+            "marker": [
+              264,
+              580
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              484,
+              340,
+              676
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "hook-vent",
+        "kind": "vent",
+        "label": "Hook vent",
+        "visible": true,
+        "status": "local",
+        "reason": "single centre-back vent whose top steps sideways in a stitched hook",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              710,
+              688,
+              742,
+              901
+            ],
+            "marker": [
+              726,
+              720
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              646,
+              685,
+              806,
+              877
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "softly sloping unpadded shoulder line curving smoothly into the sleevehead",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              92,
+              142,
+              194,
+              250
+            ],
+            "marker": [
+              134,
+              190
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              67,
+              106,
+              227,
+              298
+            ],
+            "crop_garment": 0.602
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              568,
+              142,
+              672,
+              250
+            ],
+            "marker": [
+              612,
+              190
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              544,
+              106,
+              704,
+              298
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of horizontal hip pockets covered by rectangular flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              324,
+              646,
+              397,
+              713
+            ],
+            "marker": [
+              360,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              280,
+              584,
+              440,
+              776
+            ],
+            "crop_garment": 0.921
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "straight stitched welt pocket on the left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              335,
+              377,
+              382
+            ],
+            "marker": [
+              341,
+              358
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              261,
+              262,
+              421,
+              454
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              730,
+              232,
+              865
+            ],
+            "marker": [
+              182,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              102,
+              702,
+              262,
+              894
+            ],
+            "crop_garment": 0.89,
+            "crop_shared_with": [
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              730,
+              232,
+              865
+            ],
+            "marker": [
+              182,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              102,
+              702,
+              262,
+              894
+            ],
+            "crop_garment": 0.89,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "plain smooth cloth with no rough tweed weave or pattern",
+        "placements": []
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "trousers are not shown in this jacket-only drawing",
+        "placements": []
+      },
+      {
+        "id": "undarted-front",
+        "kind": "detail",
+        "label": "Undarted front",
+        "visible": true,
+        "status": "global",
+        "reason": "plain front panels with no vertical waist darts, hanging straight from chest to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              380,
+              232,
+              640
+            ],
+            "marker": [
+              182,
+              510
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              57,
+              354,
+              317,
+              666
+            ],
+            "crop_garment": 0.962
+          }
+        ]
+      },
+      {
+        "id": "half-canvas",
+        "kind": "construction",
+        "label": "Half canvas",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal chest canvas construction cannot be seen from outside",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "drape-suit",
+        "tells": [
+          {
+            "feature": "plain undarted front hanging straight without waist suppression",
+            "component_id": "undarted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              380,
+              232,
+              640
+            ],
+            "marker": [
+              182,
+              510
+            ],
+            "crop": [
+              57,
+              354,
+              317,
+              666
+            ],
+            "crop_garment": 0.962,
+            "crop_shared_with": [
+              "neapolitan-suit/undarted straight front panels without waist shaping",
+              "mod-suit/boxy undarted front cut"
+            ]
+          },
+          {
+            "feature": "three-roll-two front button stance",
+            "component_id": "three-roll-two",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              468,
+              283,
+              696
+            ],
+            "marker": [
+              264,
+              580
+            ],
+            "crop": [
+              180,
+              484,
+              340,
+              676
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "mod-suit/three-roll-two front closure"
+            ]
+          },
+          {
+            "feature": "single hooked centre-back vent",
+            "component_id": "hook-vent",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              710,
+              688,
+              742,
+              901
+            ],
+            "marker": [
+              726,
+              720
+            ],
+            "crop": [
+              646,
+              685,
+              806,
+              877
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "mod-suit/single hooked centre vent"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "neapolitan-suit",
+        "tells": [
+          {
+            "feature": "undarted straight front panels without waist shaping",
+            "component_id": "undarted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              380,
+              232,
+              640
+            ],
+            "marker": [
+              182,
+              510
+            ],
+            "crop": [
+              57,
+              354,
+              317,
+              666
+            ],
+            "crop_garment": 0.962,
+            "crop_shared_with": [
+              "drape-suit/plain undarted front hanging straight without waist suppression",
+              "mod-suit/boxy undarted front cut"
+            ]
+          },
+          {
+            "feature": "smooth unshirred sleevehead seam",
+            "component_id": "natural-shoulder",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              90,
+              192,
+              136,
+              325
+            ],
+            "marker": [
+              118,
+              242
+            ],
+            "crop": [
+              30,
+              162,
+              190,
+              354
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "feature": "straight welt breast pocket rather than curved barchetta",
+            "component_id": "welt-breast-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              335,
+              377,
+              382
+            ],
+            "marker": [
+              341,
+              358
+            ],
+            "crop": [
+              261,
+              262,
+              421,
+              454
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "mod-suit",
+        "tells": [
+          {
+            "feature": "boxy undarted front cut",
+            "component_id": "undarted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              380,
+              232,
+              640
+            ],
+            "marker": [
+              182,
+              510
+            ],
+            "crop": [
+              57,
+              354,
+              317,
+              666
+            ],
+            "crop_garment": 0.962,
+            "crop_shared_with": [
+              "drape-suit/plain undarted front hanging straight without waist suppression",
+              "neapolitan-suit/undarted straight front panels without waist shaping"
+            ]
+          },
+          {
+            "feature": "three-roll-two front closure",
+            "component_id": "three-roll-two",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              468,
+              283,
+              696
+            ],
+            "marker": [
+              264,
+              580
+            ],
+            "crop": [
+              180,
+              484,
+              340,
+              676
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "drape-suit/three-roll-two front button stance"
+            ]
+          },
+          {
+            "feature": "single hooked centre vent",
+            "component_id": "hook-vent",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              710,
+              688,
+              742,
+              901
+            ],
+            "marker": [
+              726,
+              720
+            ],
+            "crop": [
+              646,
+              685,
+              806,
+              877
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "drape-suit/single hooked centre-back vent"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 72.5,
+      "usage": {
+        "prompt": 4570,
+        "output": 1367,
+        "thinking": 9326
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-grey wool flannel jacket throughout: body, lapels, collar, flap pockets, sleeves and back, plain. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with mid-grey flannel or navy worsted"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "grey or navy worsted or flannel"
+      }
+    ]
+  }
+}

@@ -1,0 +1,664 @@
+{
+  "garment_id": "l-2b",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: knit collar, CF zip, 2 flapped slash pockets with snaps, left-sleeve zip pocket with pen slots (mirrors correctly in back), epaulets, oxygen-hose tab on left chest, knit cuffs and waistband. Draws the early sage-lined version (epaulets + O2 tab).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9976
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          36,
+          107,
+          490,
+          893
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          107,
+          964,
+          893
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "knit-rib-collar",
+        "kind": "collar",
+        "label": "Knit rib collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit band collar around the neckline in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              123,
+              319,
+              257
+            ],
+            "marker": [
+              298,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              207,
+              124,
+              319,
+              255
+            ],
+            "refined": true,
+            "crop": [
+              182,
+              76,
+              342,
+              304
+            ],
+            "crop_garment": 0.693,
+            "crop_shared_with": [
+              "reversible-orange-lining"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              682,
+              124,
+              792,
+              186
+            ],
+            "marker": [
+              737,
+              152
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              682,
+              124,
+              792,
+              181
+            ],
+            "refined": true,
+            "crop": [
+              657,
+              57,
+              817,
+              285
+            ],
+            "crop_garment": 0.612
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Single full-length zipper running straight down center front from collar to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              253,
+              269,
+              821
+            ],
+            "marker": [
+              263,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              428,
+              342,
+              655
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "snap-flap-slash-pocket",
+        "kind": "pocket",
+        "label": "Flapped slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled hand pockets with snap-fastened flaps on the lower front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              525,
+              206,
+              692
+            ],
+            "marker": [
+              175,
+              608
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              96,
+              495,
+              256,
+              722
+            ],
+            "crop_garment": 0.991
+          }
+        ]
+      },
+      {
+        "id": "sleeve-utility-pocket",
+        "kind": "pocket",
+        "label": "Sleeve utility pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Zipped utility pocket with exterior pen slots on the upper left sleeve.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              392,
+              361,
+              456,
+              517
+            ],
+            "marker": [
+              424,
+              438
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              344,
+              325,
+              504,
+              553
+            ],
+            "crop_garment": 0.636
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              544,
+              361,
+              585,
+              509
+            ],
+            "marker": [
+              564,
+              435
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              492,
+              321,
+              652,
+              549
+            ],
+            "crop_garment": 0.606
+          }
+        ]
+      },
+      {
+        "id": "wool-rayon-lining",
+        "kind": "lining",
+        "label": "Wool-rayon lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing depicts a bright orange reversible lining rather than a sage wool-rayon lining.",
+        "placements": []
+      },
+      {
+        "id": "reversible-orange-lining",
+        "kind": "lining",
+        "label": "Reversible orange lining",
+        "visible": true,
+        "status": "global",
+        "reason": "High-visibility orange interior lining visible inside the front neckline.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              233,
+              173,
+              293,
+              253
+            ],
+            "marker": [
+              263,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              99,
+              343,
+              327
+            ],
+            "crop_garment": 0.793,
+            "crop_shared_with": [
+              "knit-rib-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth sage-green nylon outer fabric across the jacket body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              305,
+              240,
+              465
+            ],
+            "marker": [
+              199,
+              385
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              119,
+              271,
+              279,
+              499
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit cuffs finishing both sleeve ends in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              47,
+              793,
+              108,
+              877
+            ],
+            "marker": [
+              74,
+              836
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              30,
+              667,
+              190,
+              895
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              892,
+              793,
+              953,
+              877
+            ],
+            "marker": [
+              926,
+              836
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              810,
+              667,
+              970,
+              895
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit waistband along the bottom hem in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              300,
+              742,
+              379,
+              822
+            ],
+            "marker": [
+              338,
+              784
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              147,
+              744,
+              379,
+              822
+            ],
+            "refined": true,
+            "crop": [
+              260,
+              668,
+              420,
+              896
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              698,
+              745,
+              776,
+              823
+            ],
+            "marker": [
+              737,
+              785
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              621,
+              744,
+              853,
+              822
+            ],
+            "refined": true,
+            "crop": [
+              657,
+              670,
+              817,
+              898
+            ],
+            "crop_garment": 0.668
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned shoulder straps on both shoulders, visible on front and along back shoulder edges.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              127,
+              171,
+              196,
+              251
+            ],
+            "marker": [
+              161,
+              211
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              82,
+              118,
+              242,
+              346
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              601,
+              171,
+              668,
+              241
+            ],
+            "marker": [
+              634,
+              205
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              568,
+              103,
+              728,
+              330
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "oxygen-hose-tab",
+        "kind": "detail",
+        "label": "Oxygen-hose tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical stitched rectangular tab on the wearer's left chest next to the zipper.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              278,
+              356,
+              300,
+              453
+            ],
+            "marker": [
+              289,
+              404
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              209,
+              291,
+              369,
+              518
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "ma-1",
+        "tells": [
+          {
+            "feature": "shoulder epaulets",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              127,
+              171,
+              196,
+              251
+            ],
+            "marker": [
+              161,
+              211
+            ],
+            "crop": [
+              82,
+              118,
+              242,
+              346
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "garment_id": "l-2a",
+        "tells": []
+      },
+      {
+        "garment_id": "l-2",
+        "tells": []
+      },
+      {
+        "garment_id": "cwu-36p",
+        "tells": [
+          {
+            "feature": "knit rib collar rather than a rounded fold-down collar",
+            "component_id": "knit-rib-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              207,
+              124,
+              319,
+              255
+            ],
+            "marker": [
+              298,
+              195
+            ],
+            "crop": [
+              183,
+              76,
+              343,
+              303
+            ],
+            "crop_garment": 0.693
+          },
+          {
+            "feature": "angled snap-flap slash pockets rather than large cargo pockets",
+            "component_id": "snap-flap-slash-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              525,
+              206,
+              692
+            ],
+            "marker": [
+              175,
+              608
+            ],
+            "crop": [
+              96,
+              495,
+              256,
+              722
+            ],
+            "crop_garment": 0.991
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 73.8,
+      "usage": {
+        "prompt": 4394,
+        "output": 1333,
+        "thinking": 9878
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Sage green dull nylon twill over the body, sleeves, epaulets, sleeve pen pocket, slash-pocket flaps and the small chest tab. Knit rib collar, cuffs and waistband sage green to match. A rescue-orange lining shows only where the inside is visible (inside the neck opening); never on the outside. Zip and snaps aluminium.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with sage green in a dull, dry nylon twill"
+      },
+      {
+        "field": "summary",
+        "quote": "sage green nylon twill, a thin lining, knit collar, cuffs and waist"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Keep the orange lining on the inside"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Rescue-orange lining"
+      },
+      {
+        "field": "components.json:oxygen-hose-tab",
+        "quote": "Small leather or nylon tab on the chest"
+      },
+      {
+        "field": "variants[2].differences",
+        "quote": "period-style aluminum zippers and snaps"
+      }
+    ]
+  }
+}

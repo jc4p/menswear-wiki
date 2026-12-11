@@ -1,0 +1,105 @@
+{
+  "garment_id": "drape-suit",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:10:19+00:00",
+  "seconds": 72.8,
+  "usage": {
+    "prompt": 1433,
+    "output": 2403,
+    "thinking": 6138
+  },
+  "search_queries": [
+    "\"Apparel Arts\" 1932 \"draped clothing\" \"for a number of years\"",
+    "\"Scholte\" \"A Family Album\" \"Duke of Windsor\" OR \"1919\"",
+    "\"Frederick Scholte\" \"drape\" site:metmuseum.org OR site:vam.ac.uk OR site:fitnyc.edu",
+    "site:anderson-sheppard.co.uk \"Scholte\" OR \"Per Anderson\" OR \"1906\"",
+    "site:metmuseum.org \"Scholte\"",
+    "\"Scholte\" \"drape\" site:permanentstyle.com OR site:putthison.com"
+  ],
+  "grounded_pages": [
+    {
+      "title": "fitnyc.edu",
+      "url": "https://exhibitions.fitnyc.edu/fashions-of-the-1930s/"
+    },
+    {
+      "title": "anderson-sheppard.co.uk",
+      "url": "https://www.anderson-sheppard.co.uk/about-us/our-history/"
+    },
+    {
+      "title": "euppublishing.com",
+      "url": "https://www.euppublishing.com/doi/10.1179/0590887613Z.00000000024"
+    },
+    {
+      "title": "anderson-sheppard.co.uk",
+      "url": "https://www.anderson-sheppard.co.uk/house-style/our-house-style/"
+    },
+    {
+      "title": "gentlemansgazette.com",
+      "url": "https://www.gentlemansgazette.com/drape-cut/"
+    },
+    {
+      "title": "metmuseum.org",
+      "url": "https://www.metmuseum.org/art/collection/search/82240"
+    },
+    {
+      "title": "putthison.com",
+      "url": "https://putthison.com/lean-and-clean-vs-drape-and-shape/"
+    }
+  ],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Academic dress history (Elizabeth Dawson in Costume, 2013) and Anderson & Sheppard's house history place Frederick Scholte's earliest experiments with a softer draped cut at the turn of the 20th century, while the Museum at FIT's Fashions of the 1930s exhibition identifies the London Lounge drape cut as a signature 1930s style. Apparel Arts (1932) confirms bespoke tailors had used 'draped clothing' for several years before it entered ready-to-wear, and Anderson & Sheppard's house records confirm Scholte died in 1948 while the firm continues to cut the style today.",
+      "suggested_text": "The cut grew out of Frederick Scholte's work on Savile Row from the turn of the 20th century through the 1920s and was a recognised style by the early 1930s, when the American trade press (Apparel Arts, 1932) called it 'draped clothing' and noted custom tailors had been using it 'for a number of years'. It was widely worn through the 1930s and 1940s. Scholte died in 1948, but Anderson & Sheppard, founded by a tailor he mentored, still cuts the English Drape, so the line has not stopped.",
+      "evidence": [
+        {
+          "title": "'Comfort and Freedom': The Duke of Windsor's Wardrobe (Costume, Vol. 47, Issue 2)",
+          "url": "https://doi.org/10.1179/0590887613Z.00000000024",
+          "kind": "archive",
+          "says": "Dates Frederick Scholte's life to 1865–1948 and states he 'had started experimenting with a draped cut in the late nineteenth century' and served the Duke from 1919."
+        },
+        {
+          "title": "Fashions of the 1930s - Elegance in an Age of Crisis (Museum at FIT)",
+          "url": "https://exhibitions.fitnyc.edu/fashions-of-the-1930s/",
+          "kind": "museum",
+          "says": "Credits 'legendary 1930s tailor Frederick Scholte' with softening British tailoring via the London Lounge drape cut, with fuller chest and back, broad shoulders, and suppressed waist."
+        },
+        {
+          "title": "History - Anderson & Sheppard Savile Row tailors",
+          "url": "https://www.anderson-sheppard.co.uk/about-us/our-history/",
+          "kind": "maker",
+          "says": "States Scholte began developing the London Cut or English Drape at 7 Savile Row at the turn of the 20th century and that Anderson & Sheppard continues the style."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Museum records at The Met and FIT, along with Anderson & Sheppard's history, confirm Dutch-born tailor Frederick Scholte (1865–1948) made the Prince of Wales's coats from 1919 and mentored Swedish tailor Per Anderson, who founded Anderson & Sheppard in 1906. However, the Guards-uniform inspiration story is disputed—while menswear writeups (Put This On) repeat the belted Guardsman's overcoat origin, Anderson & Sheppard's own history frames Scholte's cut as a civilian reaction against structured military tailoring—and Anderson & Sheppard specifies a small, high armhole with sleevehead fullness rather than 'roomy armholes'.",
+      "suggested_text": "Usually credited to Frederick Scholte (1865–1948), a Dutch-born tailor on Savile Row who made the Prince of Wales's coats from 1919. Accounts of its inspiration differ: a common trade story holds that Scholte adapted the fuller chest and nipped waist of belted Brigade of Guards overcoats into a soft civilian lounge coat, whereas Anderson & Sheppard's own history frames his cut as a civil-tailoring reaction against rigid military and Victorian structure. Swedish tailor Per Anderson, who trained under Scholte, founded the firm that became Anderson & Sheppard in 1906, carrying on the English Drape—characterized by a soft shoulder, full chest, and a small, high armhole with fullness in the sleevehead—as its house style.",
+      "evidence": [
+        {
+          "title": "The English Drape Cut - House Style - Anderson & Sheppard",
+          "url": "https://www.anderson-sheppard.co.uk/house-style/our-house-style/",
+          "kind": "maker",
+          "says": "Describes the English Drape as 'a more comfortable alternative to the rigid constraints of military dress early in the 20th century' featuring 'a small, high armhole with additional fullness given instead through the sleeve head, a natural shoulder line and a full chest'."
+        },
+        {
+          "title": "(a) F. Scholte - Suit (1933) - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/82240",
+          "kind": "museum",
+          "says": "Catalogues a 1933 wool suit worn by the Duke of Windsor with the jacket by F. Scholte and trousers by Forster & Son, Ltd."
+        },
+        {
+          "title": "Lean and Clean vs. Drape and Shape - Put This On",
+          "url": "https://putthison.com/lean-and-clean-vs-drape-and-shape/",
+          "kind": "writeup",
+          "says": "Recounts the trade story that Scholte observed how belting a Guardsman's coat created a fuller chest and nipped waist and translated that silhouette into civilian jackets."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "id": "down-jacket",
+  "name": "Down Puffer Jacket",
+  "aka": [
+    "puffer",
+    "puffer jacket",
+    "down jacket",
+    "duvet jacket",
+    "piumino"
+  ],
+  "category": "jacket",
+  "type": "parkas-shells",
+  "lineage": [
+    "outdoor",
+    "insulated"
+  ],
+  "style_tags": [
+    "hip-hop",
+    "streetwear",
+    "rave",
+    "gorpcore",
+    "sportswear"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "A short, thick jacket of down sewn into quilted compartments between a thin nylon shell and lining, so it puffs up into rolls. It began as 1930s gear for fishermen and climbers and is now the most practical winter jacket in the city. Buy it matte and dark, wear it with heavy denim and boots, and keep it away from tailoring.",
+  "era": {
+    "start_year": 1936,
+    "end_year": null,
+    "text": "Eddie Bauer's quilted down Skyliner went into production in Seattle in 1936, and his design patent for it was granted in 1940. George Finch had worn a down-filled coat on Everest in 1922, but it was a one-off he designed and had made to order by the London outfitter S.W. Silver & Co. The Skyliner was the first down jacket made for sale to the public. Still made by many brands at every price.",
+    "sources": [
+      "gearpatrol-skyliner",
+      "eb-skyliner",
+      "bauer-patent",
+      "alpinist-finch",
+      "aj-eiger-direct"
+    ],
+    "confidence": "secondary",
+    "note": "The patent itself settles the patent dates: Des. 119,122 was filed on 26 December 1939 and granted on 20 February 1940. Wikipedia's 'patented in 1939' is the filing year. The 1936 production year comes from Gear Patrol, which also says Seattle's MOHAI holds a 1936 Skyliner. MOHAI's online record for the patent does not list that jacket, and Eddie Bauer's own blog gives no production year. Alpinist (from Finch's grandson and a design submitted to S.W. Silver & Co.) and the Alpine Journal (2017) both credit Finch's 1922 coat as the first down jacket for climbing. That makes the Skyliner the first commercial one, not the first ever. The Alpine Journal credits Pierre Allain's 1933 bivouac gear with a down bag (the pied d'éléphant), not a down jacket."
+  },
+  "origin": {
+    "text": "Made by Eddie Bauer, a Seattle outdoor outfitter. After nearly dying of hypothermia on a winter steelhead fishing trip, he remembered his uncle's stories of down-stuffed coats in the Russian army in Manchuria. He had a seamstress quilt goose down into a sample jacket. Mountaineer Ome Daiber made the first batches as the 'Blizzard Proof Jacket'. When demand outgrew Daiber, Bauer set up his own company and renamed the jacket the Skyliner. His 1940 design patent shows a zip-front jacket with a diamond-quilted body and knit collar, cuffs and waistband.",
+    "sources": [
+      "eb-skyliner",
+      "bauer-patent",
+      "gearpatrol-skyliner",
+      "wiki-eddie-bauer"
+    ],
+    "confidence": "primary",
+    "note": "The patent is a design patent. It claims only 'the ornamental design for a jacket, as shown' (the visible quilting pattern) and never mentions down. Eddie Bauer calls the Skyliner 'America's first patented down jacket', which is the maker's claim. Gear Patrol and Wikipedia say the patent gave Bauer 14 years of exclusive rights to the diamond quilt pattern."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Winter fishing, hunting and climbing in the Pacific Northwest. The goal was a light jacket that stayed warm in wet cold. The stitching holds the down in place so it can't slump to the hem.",
+    "sources": [
+      "eb-skyliner",
+      "gearpatrol-skyliner"
+    ],
+    "confidence": "secondary",
+    "note": "The hypothermia story comes from Eddie Bauer itself, and the independent writeups repeat it without other evidence."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 10,
+    "max_f": 45,
+    "note": "A standard 600-700 fill puffer over a T-shirt or flannel handles about 30-45 °F. Below that, add a fleece or a thick sweater, which gets most people to around 10 °F if it isn't too windy. Above the mid-40s it gets too hot, especially indoors or on public transport. Down loses most of its warmth when it gets soaked, so in wet weather wear a shell over it."
+  },
+  "components": {
+    "collar": [
+      "stand-collar",
+      "stowable-hood-collar"
+    ],
+    "closure": [
+      "center-zip"
+    ],
+    "pocket": [
+      "zip-slash-pocket"
+    ],
+    "lining": [
+      "down-fill"
+    ],
+    "fabric": [
+      "nylon-shell"
+    ],
+    "cuff": [
+      "elastic-cuff"
+    ],
+    "hem": [
+      "drawcord-hem"
+    ],
+    "detail": [
+      "sewn-through-baffles"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Eddie Bauer Skyliner (the original)",
+      "years": "1936-1940s",
+      "differences": "Looks more like a padded bomber than a modern puffer. The patent drawing shows a zip front, a knit rib collar, knit cuffs and waistband, two large front pockets, and a body quilted in diamonds instead of horizontal tubes.",
+      "sources": [
+        "bauer-patent",
+        "gearpatrol-skyliner"
+      ],
+      "confidence": "primary",
+      "short_name": "Eddie Bauer Skyliner",
+      "swatch": []
+    },
+    {
+      "name": "The North Face Nuptse and 1996 Retro Nuptse",
+      "years": "1992-present",
+      "differences": "The North Face's down jacket. It has very fat horizontal baffles, contrasting (usually black) shoulder panels, a stand collar with a stowed hood, and a boxy hip-length cut. The 1992 original was part of an expedition layering system. The 1996 redesign, reissued today as the 'Retro Nuptse', is the one seen on the street.",
+      "sources": [
+        "tnf-nuptse"
+      ],
+      "confidence": "primary",
+      "short_name": "Nuptse, Retro Nuptse",
+      "swatch": []
+    },
+    {
+      "name": "Synthetic-fill puffers",
+      "years": "1970s-present",
+      "differences": "Look the same from outside but are stuffed with synthetic fill instead of down. Down is warmer for its weight and packs smaller; synthetic fill copes better with water. Norma Kamali's 1970s 'sleeping bag' jacket used a synthetic down alternative.",
+      "sources": [
+        "wiki-down-jacket"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Long puffer coats",
+      "years": "undated-present",
+      "differences": "Thigh- to knee-length versions of the same construction. Around 2020 fashion writers favoured knee-length puffers in muted shades such as beige over cropped, bright ones.",
+      "sources": [
+        "wiki-down-jacket"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1930s",
+      "scene": "Couture: Charles James",
+      "text": "In 1937 in Paris, couturier Charles James made a hip-length evening jacket. It was white satin quilted with down 'in the same manner as an eiderdown bed quilt', with the padding thinned at the neck and armholes so the wearer could move. The V&A counts it among his most important works. In 1975 James said he wished someone would sell a cheap version in nylon for ski and motorcycle wear.",
+      "sources": [
+        "vam-james-jacket",
+        "wiki-down-jacket"
+      ],
+      "confidence": "primary",
+      "note": "Wikipedia says James called it a 'pneumatic' jacket. The V&A record doesn't use that word; it says James wrote of 'inflation with eiderdown'.",
+      "who": "Couturier Charles James",
+      "short": "A 1937 down-quilted white satin evening jacket, among his most important works, says the V&A."
+    },
+    {
+      "decades": "1970s",
+      "scene": "Mountains to the city: Norma Kamali",
+      "text": "Padded coats moved into fashion. Norma Kamali's 'sleeping bag' coat was two coats sewn together with synthetic fill between them. The V&A says James's 1937 jacket became a 'cult object' in the 1970s because of the vogue for big padded coats.",
+      "sources": [
+        "wiki-down-jacket",
+        "vam-james-jacket"
+      ],
+      "confidence": "secondary",
+      "who": "Norma Kamali",
+      "short": "Padded coats moved into fashion; her 'sleeping bag' coat was two coats with synthetic fill between."
+    },
+    {
+      "decades": "1950s-1960s",
+      "scene": "Expeditions and ski slopes: Moncler",
+      "text": "Moncler was founded in 1952 near Grenoble and made its first down jackets in 1954, for its own workers. They went on the 1954 Italian K2 expedition, and from 1968 Moncler dressed the French downhill ski team.",
+      "sources": [
+        "wiki-moncler"
+      ],
+      "confidence": "secondary",
+      "who": "Moncler",
+      "short": "First down jackets in 1954; on that year's Italian K2 expedition, and French skiers from 1968."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Paninari in Milan",
+      "text": "The paninari, Milan's teenage label-obsessives, named after the Al Panino sandwich bar, wore brightly coloured goose-down jackets from Moncler, Ciesse Piumini and Henry Lloyd, with Timberland boots.",
+      "sources": [
+        "itwiki-paninaro",
+        "wiki-moncler"
+      ],
+      "confidence": "secondary",
+      "who": "Milan's paninari",
+      "short": "Brightly coloured goose-down jackets from Moncler, Ciesse Piumini and Henry Lloyd, with Timberland boots."
+    },
+    {
+      "decades": "1990s",
+      "scene": "New York hip-hop (and ravers)",
+      "text": "Big, loud down jackets became a New York street uniform, with The North Face Nuptse at the top. The North Face says the Nuptse moved 'from expedition environments to city streets' and became 'especially connected to New York style and culture'. By 1997 the company's customers included rappers in New York City, a market it hadn't sought. Ravers took to puffers too, wearing them through the night in winter.",
+      "sources": [
+        "tnf-nuptse",
+        "wiki-tnf",
+        "wiki-down-jacket"
+      ],
+      "confidence": "secondary",
+      "note": "None of the sources opened here names individual rappers or crews. Names often given elsewhere, such as Wu-Tang and Biggie, weren't checked.",
+      "who": "New York hip-hop, ravers",
+      "short": "The North Face Nuptse topped a loud street uniform; ravers wore puffers through the night."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Gorpcore and streetwear",
+      "text": "Writer Jason Chen named 'gorpcore' in New York magazine's The Cut in 2017. It means wearing technical outdoor gear as city fashion, and puffers, especially The North Face, were central to it. Sales of puffers and other outdoor gear rose, and fashion collaborations followed, such as Gucci x The North Face in 2021.",
+      "sources": [
+        "wiki-gorpcore",
+        "wiki-down-jacket"
+      ],
+      "confidence": "secondary",
+      "who": "Gorpcore",
+      "short": "Named in 2017, with puffers at its centre; Gucci x The North Face followed in 2021."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "b-9-flight-parka",
+      "relation": "inspired",
+      "note": "In 1942 the Army Air Corps had Eddie Bauer develop the B-9 Flight Parka, a down parka for bomber crews.",
+      "sources": [
+        "wiki-eddie-bauer"
+      ]
+    },
+    {
+      "garment_id": "down-vest",
+      "relation": "sibling",
+      "note": "The same down jacket without the sleeves.",
+      "sources": [
+        "wiki-down-jacket"
+      ]
+    },
+    {
+      "garment_id": "fleece-jacket",
+      "relation": "sibling",
+      "note": "The other outdoor insulating layer that gorpcore took into the city; fleeces and puffer jackets are both core gorpcore items.",
+      "sources": [
+        "wiki-gorpcore"
+      ]
+    },
+    {
+      "garment_id": "hardshell-jacket",
+      "relation": "sibling",
+      "note": "The waterproof outer layer of outdoor clothing. Down loses its loft and its warmth when it gets soaked, until it dries.",
+      "sources": [
+        "wiki-down-jacket"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "quilted-jacket",
+      "how_to_tell_apart": "Look at the thickness. The country quilted jacket is thin and not bulky, with diamond quilting over a polyester filling, a snap front and usually a corduroy collar. A puffer is much thicker, with loose down puffing out between the seams, and a zip front.",
+      "sources": [
+        "gg-quilted-jackets",
+        "wiki-down-jacket",
+        "bauer-patent"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Snap front** on thin diamond quilting, usually with a corduroy collar.",
+      "tell_component": "snap-front"
+    }
+  ],
+  "notable_makers": [
+    "Eddie Bauer",
+    "Moncler",
+    "The North Face",
+    "Ciesse Piumini",
+    "Henry Lloyd"
+  ],
+  "sources": [
+    {
+      "key": "bauer-patent",
+      "kind": "archive",
+      "title": "US Des. 119,122, Design for a Jacket, Eddie Bauer, filed 26 Dec 1939, granted 20 Feb 1940 (Google Patents)",
+      "url": "https://patents.google.com/patent/USD119122S/en"
+    },
+    {
+      "key": "eb-skyliner",
+      "kind": "maker",
+      "title": "Hypothermia: The Origin of the Skyliner Down Jacket (Eddie Bauer, 2024)",
+      "url": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket"
+    },
+    {
+      "key": "gearpatrol-skyliner",
+      "kind": "writeup",
+      "title": "How a Near-Death Experience Changed Outdoor Gear Forever (Gear Patrol)",
+      "url": "https://www.gearpatrol.com/outdoors/a165565/how-a-near-death-experience-changed-outdoor-gear-forever/"
+    },
+    {
+      "key": "wiki-eddie-bauer",
+      "kind": "writeup",
+      "title": "Eddie Bauer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eddie_Bauer"
+    },
+    {
+      "key": "vam-james-jacket",
+      "kind": "museum",
+      "title": "Evening jacket, Charles James, Paris, 1937, T.385-1977 (Victoria and Albert Museum)",
+      "url": "https://collections.vam.ac.uk/item/O75134"
+    },
+    {
+      "key": "wiki-down-jacket",
+      "kind": "writeup",
+      "title": "Down jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Down_jacket"
+    },
+    {
+      "key": "wiki-moncler",
+      "kind": "writeup",
+      "title": "Moncler (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Moncler"
+    },
+    {
+      "key": "itwiki-paninaro",
+      "kind": "writeup",
+      "title": "Paninaro (Italian Wikipedia)",
+      "url": "https://it.wikipedia.org/wiki/Paninaro"
+    },
+    {
+      "key": "tnf-nuptse",
+      "kind": "maker",
+      "title": "Nuptse Jackets & Vests (The North Face)",
+      "url": "https://www.thenorthface.com/en-us/featured/nuptse"
+    },
+    {
+      "key": "wiki-tnf",
+      "kind": "writeup",
+      "title": "The North Face (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_North_Face"
+    },
+    {
+      "key": "wiki-gorpcore",
+      "kind": "writeup",
+      "title": "Gorpcore (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gorpcore"
+    },
+    {
+      "key": "alpinist-finch",
+      "kind": "writeup",
+      "title": "George Finch's 1922 Everest eiderdown coat (Alpinist, '24-Tool User')",
+      "url": "https://alpinist.com/?p=52796"
+    },
+    {
+      "key": "aj-eiger-direct",
+      "kind": "writeup",
+      "title": "Mike Parsons & Mary Rose, 'Eiger Direct: A Bareknuckle Fight', Alpine Journal 2017, pp. 155-166 (timeline)",
+      "url": "https://www.alpinejournal.org.uk/Contents/Contents_2017_files/AJ%202017%20155-166%20Parsons%20Rose%20Eiger%20Direct.pdf"
+    },
+    {
+      "key": "hs-90s-hiphop",
+      "kind": "writeup",
+      "title": "Gregk Foley, 'The Trends & Brands That Defined '90s Hip-Hop Fashion' (Highsnobiety)",
+      "url": "https://www.highsnobiety.com/p/90s-hip-hop-fashion"
+    },
+    {
+      "key": "gg-quilted-jackets",
+      "kind": "writeup",
+      "title": "Quilted Jackets Guide: How to Buy, History & All You Need To Know (Gentleman's Gazette, Sven Raphael Schneider, 2015)",
+      "url": "https://www.gentlemansgazette.com/quilted-jackets-guide-buy-history/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "A winter steelhead fishing trip in the Pacific Northwest nearly killed Eddie Bauer with hypothermia, or so his company tells the story[^eb-skyliner][^gearpatrol-skyliner]. He remembered his uncle's tales of down-stuffed coats in the Russian army in Manchuria, and had a seamstress quilt goose down into a sample jacket[^eb-skyliner]. The mountaineer Ome Daiber sewed the first batches as the Blizzard Proof Jacket; Bauer later renamed it the Skyliner[^eb-skyliner][^gearpatrol-skyliner]. Gear Patrol puts production in Seattle in 1936, and the design patent came in 1940[^gearpatrol-skyliner][^bauer-patent].\n\nDown had been up a mountain before. George Finch wore a made-to-order down coat on Everest in 1922, but his was a one-off[^alpinist-finch][^aj-eiger-direct]. Bauer's was the first you could buy[^gearpatrol-skyliner].\n\nThen it came down to the city. Moncler's jackets went to K2 with the Italians in 1954 and later dressed Milan's paninari[^wiki-moncler][^itwiki-paninaro]. In 1990s New York The North Face Nuptse moved from expeditions to the street, selling to rappers the company had never courted[^tnf-nuptse][^wiki-tnf]. When gorpcore got its name in 2017, the puffer sat at its centre[^wiki-gorpcore].",
+    "fit": "The baffles have to stay full. Zipped over a thick sweater, every roll should still be round; if the chest pulls flat or the zip strains, the down is crushed, the jacket stops being warm, and it looks like sausage casing. Size for the layers you'll wear under it, not for a T-shirt. The hem sits at the hip, just over the back pockets; sleeves reach the wrist bone with the arm bent and bunch slightly at the cuff.\n\nThe boxy, cropped, fat-baffle cut is the best-looking version because it commits to the volume. A slim, thin-channel one works only when it's light and matte and worn as a quiet layer. A long puffer should hang straight to the knee; cinched at the waist it looks like a sleeping bag with a belt.",
+    "wearing": "Buy black, navy or olive in a matte shell; they go with everything you wear in winter and don't look like a toy. Gloss and bright colour are fine if everything else is plain and dark. Then put weight below it: [[levis-501xx]] or other heavy denim, [[corduroy-trousers]], full-cut [[sweatpants]], and [[timberland-6-inch]], [[duck-boot]], [[hiking-boot]] or [[moc-toe-work-boot]]. Skinny jeans and thin trainers under a fat puffer are the common mistake: a big top on matchstick legs. The best thing underneath is a [[hooded-sweatshirt]] with the hood pulled out over the collar; on hard cold days, a [[crewneck-sweater]] or [[fleece-jacket]]. In rain, a [[hardshell-jacket]] over the top.\n\nIt's the wrong coat over a suit or a sport coat. It crushes the shoulders and looks borrowed; wear a [[chesterfield-coat]] or [[peacoat]] there. A slim matte one over a sweater and [[grey-flannels]] gets you through a commute, and that's as dressed up as it goes.",
+    "keep": [
+      "Full, round baffles. A puffer pressed flat looks like a mistake.",
+      "Visible quilting, in horizontal tubes or the Skyliner's diamonds.",
+      "A thin, light shell and lining around loose fill.",
+      "A full-length centre zip and a stand collar high enough to tuck your chin into.",
+      "Hip length, unless you want a long one."
+    ],
+    "fine_to_change": [
+      "Synthetic fill. It's heavier and packs worse, but in a wet climate it's the better choice.",
+      "Colour and finish. Matte and dark is the place to start; gloss and bright colour work when nothing else in the outfit competes.",
+      "Baffle width. Fat rolls suit a boxy cut and thin channels suit a slim one; fat rolls on a slim cut look stuffed.",
+      "The cut, cropped and boxy, slim, or knee-length, as long as it commits to one.",
+      "A fixed hood, extra chest and inside pockets, or box-wall construction in place of sewn-through seams."
+    ],
+    "no_longer": [
+      "Thin, flat diamond quilting with a cord collar and snap front makes it a [[quilted-jacket]].",
+      "A smooth padded shell with no visible quilting and a knit rib collar makes it closer to an [[ma-1]].",
+      "A smooth shell at mid-thigh with a fur-trimmed snorkel hood makes it an [[n-3b-parka]].",
+      "Taking off the sleeves makes it a [[down-vest]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Down Puffer Jacket",
+      "card_line": "A short, thick jacket of down sewn into puffy quilted rolls.",
+      "hero_mode": "signature",
+      "origin_short": "By his company's account, hypothermia nearly killed Eddie Bauer on a winter fishing trip. His quilted goose-down Skyliner, made in Seattle from 1936, was the first down jacket sold to the public.",
+      "wear_short": "The most practical winter jacket in the city. Buy it matte and dark, keep the baffles full, put heavy denim and boots below it, and keep it away from tailoring.",
+      "formality_note": "Goes over a sweater and flannels, but not a suit.",
+      "weather_note": "Over a tee around 30-45°F; with a fleece, to about 10°F.",
+      "third_fact_note": "Hem at the hip, just over the back pockets.",
+      "era_note": "From Eddie Bauer in Seattle, 1936, and sold now at every price.",
+      "fit_rule": "Size for the layers underneath: zipped over a thick sweater, every baffle should stay round.",
+      "wearing_rule": "Put weight below it: heavy denim or cords and boots. Skinny jeans leave a big top on matchstick legs.",
+      "buying_rule": "Down or synthetic, in any colour or cut, with full round baffles, visible quilting, a thin shell and hip length.",
+      "signature": "**Full, round baffles of down** in a thin nylon shell.",
+      "anatomy": [
+        {
+          "component_id": "stand-collar",
+          "label": "Stand collar",
+          "note": "High enough to tuck your chin into."
+        },
+        {
+          "component_id": "stowable-hood-collar",
+          "label": "Stowed hood",
+          "note": "A thin roll-out hood zipped into the collar, as on the Nuptse. A fixed hood is fine."
+        },
+        {
+          "component_id": "center-zip",
+          "label": "Full-length zip",
+          "note": "If it strains over a sweater, the down is crushed and stops being warm."
+        },
+        {
+          "component_id": "zip-slash-pocket",
+          "label": "Zip hand pockets",
+          "note": "Angled hand pockets that zip shut. Extra chest and inside pockets are fine."
+        },
+        {
+          "component_id": "elastic-cuff",
+          "label": "Elastic cuffs",
+          "note": "Sleeves reach the wrist bone with the arm bent and bunch slightly here."
+        },
+        {
+          "component_id": "drawcord-hem",
+          "label": "Drawcord hem",
+          "note": "Sits at the hip, just over the back pockets."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "sewn-through-baffles",
+          "label": "Sewn-through baffles",
+          "note": "Stitching divides the down into tubes. Fat rolls suit a boxy cut, thin channels a slim one."
+        },
+        {
+          "component_id": "down-fill",
+          "label": "Down fill",
+          "note": "Loses most of its warmth when soaked. In a wet climate, synthetic fill is the better choice."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Baffles stay round zipped",
+          "at": {
+            "view": 0,
+            "point": [
+              180,
+              380
+            ]
+          }
+        },
+        {
+          "label": "Hem just over back pockets",
+          "component_id": "drawcord-hem"
+        },
+        {
+          "label": "Sleeves to the wrist bone",
+          "component_id": "elastic-cuff"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A [[hooded-sweatshirt]] with the hood pulled out over the collar; on hard cold days a [[crewneck-sweater]] or [[fleece-jacket]].",
+          "avoid": "A suit or [[sport-coat]]; it crushes the shoulders. Wear a [[chesterfield-coat]] or [[peacoat]] there."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[levis-501xx]] or other heavy denim, [[corduroy-trousers]] or full-cut [[sweatpants]]; [[grey-flannels]] under a slim matte one.",
+          "avoid": "Skinny jeans: a big top on matchstick legs."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[timberland-6-inch]], [[duck-boot]], [[hiking-boot]] or [[moc-toe-work-boot]].",
+          "avoid": "Thin trainers."
+        },
+        {
+          "slot": "Colour",
+          "works": "Black, navy or olive in a matte shell. Gloss and bright colour work if everything else is plain and dark.",
+          "avoid": "Gloss or bright colour with anything else competing."
+        },
+        {
+          "slot": "Rain",
+          "works": "A [[hardshell-jacket]] over the top.",
+          "avoid": "Letting the down soak; it loses most of its warmth."
+        }
+      ],
+      "outfit": [
+        "hooded-sweatshirt",
+        "levis-501xx",
+        "timberland-6-inch"
+      ],
+      "variants_tell": "The Skyliner was diamond-quilted with knit trim; the Nuptse has fat horizontal baffles and contrasting shoulders.",
+      "timeline_origin": {
+        "who": "Eddie Bauer, Seattle",
+        "short": "His quilted goose-down Skyliner, the first down jacket made for sale, goes into production."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Zipped over a thick sweater, every roll should stay round."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "timberland-6-inch",
+      "note": "Milan's 1980s paninari wore Moncler jackets with Timberland boots. In the 1990s, black youth and rappers in New York and other cold East Coast cities wore North Face and Helly Hansen insulated jackets with Timberlands.",
+      "sources": [
+        "itwiki-paninaro",
+        "hs-90s-hiphop"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "hooded-sweatshirt",
+      "note": "1990s East Coast hip-hop: Highsnobiety puts puffy jackets alongside Champion hoodies and Timberland boots as the street clothes black youth in cold East Coast cities made their own.",
+      "sources": [
+        "hs-90s-hiphop"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "levis-501xx",
+      "note": "1980s paninari in Milan wore brightly coloured goose-down jackets from Ciesse Piumini, Moncler or Henry Lloyd with Levi's 501 jeans.",
+      "sources": [
+        "itwiki-paninaro"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "cowboy-boot",
+      "note": "The paninari's 1980s uniform paired the goose-down jacket with cowboy boots.",
+      "sources": [
+        "itwiki-paninaro"
+      ],
+      "confidence": "secondary"
+    }
+  ]
+}

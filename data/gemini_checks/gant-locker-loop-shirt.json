@@ -1,0 +1,69 @@
+{
+  "garment_id": "gant-locker-loop-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:31:19+00:00",
+  "seconds": 68.0,
+  "usage": {
+    "prompt": 1210,
+    "output": 2429,
+    "thinking": 4836
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Gant's corporate heritage pages, Elliot Gant's 2016 New York Times obituary (quoted by Ivy Style), and Manchester University Press's Fashionability (2020) all confirm the 1949 New Haven launch and the shirt's 1950s–60s Ivy League prominence, making YaleNews's 1943 date an isolated error. The exact year Gant introduced the locker loop remains undocumented in primary sources. However, the ownership line is incomplete: Swedish licensee Pyramid Sportswear bought Gant in 1999 (moving headquarters to Stockholm), and Swiss holding company Maus Frères (now MF Brands Group) acquired it in 2008.",
+      "suggested_text": "The Gant label launched in April 1949 in New Haven, Connecticut. The shirt with its signature back details was a campus staple through the 1950s and 60s. After passing to Swedish ownership in 1999 and Swiss group Maus Frères (now MF Brands Group) in 2008, the Stockholm-headquartered brand still makes oxford button-downs with a locker loop and box pleat.",
+      "evidence": [
+        {
+          "title": "It all started with a shirt — Gant Heritage",
+          "url": "https://gant.com/campaign/heritage",
+          "kind": "maker",
+          "says": "Places Gant's founding in New Haven in 1949, notes the Yale Co-op was among its first stockists, and attributes the locker loop, box pleat, and back-collar button to the brand without giving an exact introduction year."
+        },
+        {
+          "title": "Reinvention in: Fashionability (Manchester University Press / Manchester Hive, 2020)",
+          "url": "https://www.manchesterhive.com/view/9781526157089/9781526157089.00014.xml?rskey=CjhI8I&result=10&print",
+          "kind": "book",
+          "says": "Documents Gant's postwar New Haven Oxford shirts for Ivy League students and Madison Avenue executives, ownership changes after 1968, and Pyramid Sportswear of Stockholm's entry in 1980."
+        },
+        {
+          "title": "Careers website Gant (MF Brands Group)",
+          "url": "https://career.gant.com/en",
+          "kind": "maker",
+          "says": "Confirms Gant's 1949 New Haven founding and states that Gant is part of MF Brands Group (formerly Maus Frères), a privately owned Swiss company."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Gant's heritage archive (citing Ellis Island records for Bernard Gantmacher's arrival from Ukraine on November 12, 1907), Fashionability (2020), and Elliot Gant's 2016 New York Times obituary confirm the Par-Ex contract shirtmaking business with Morris Shapiro, the 1927 move to New Haven, and Marty and Elliot's 1949 launch of the Gant label. Put This On's survey of vintage Brooks Brothers OCBDs and Ivy Style's history of the third collar button confirm that Brooks Brothers already used both a center back box pleat and a back-collar button, while no patent or primary record proves Gant invented the locker loop (Elliot Gant's 1963 Esquire-awarded patent was for a tab collar).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "GANT Heritage",
+          "url": "https://gant.eg/pages/gant-heritage",
+          "kind": "maker",
+          "says": "Cites Ellis Island records for Berl (Bernard) Gantmacher's arrival on November 12, 1907, his founding of the Par-Ex Shirt Company with Morris Shapiro making shirts for brands including Brooks Brothers, and the 1927 relocation to New Haven."
+        },
+        {
+          "title": "The OCBD Shirt Series, Part II: The \"Golden Era\" Oxfords — Put This On",
+          "url": "https://www.putthison.com/the-ocbd-shirt-series-part-ii-the-golden-era/",
+          "kind": "writeup",
+          "says": "Documents from vintage specimens spanning 75 years that classic Brooks Brothers OCBDs featured a center back box pleat below the yoke without a locker loop."
+        },
+        {
+          "title": "Back In Action: Brooks Brothers Revives Third Collar Button — Ivy Style",
+          "url": "https://www.ivy-style.com/back-in-action-brooks-brothers-revives-third-collar-button.html",
+          "kind": "writeup",
+          "says": "Notes that Brooks Brothers button-downs carried the third (back-collar) button, likely inherited from detachable-collar shirts, until Brooks dropped it in the late 1960s."
+        }
+      ]
+    }
+  ]
+}

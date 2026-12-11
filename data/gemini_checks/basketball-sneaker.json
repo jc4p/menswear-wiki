@@ -1,0 +1,64 @@
+{
+  "garment_id": "basketball-sneaker",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:11:04+00:00",
+  "seconds": 64.3,
+  "usage": {
+    "prompt": 820,
+    "output": 1844,
+    "thinking": 4091
+  },
+  "search_queries": [
+    "site:si.edu OR site:vam.ac.uk OR site:brooklynmuseum.org OR site:metmuseum.org \"Air Jordan 1\" OR \"Air Jordan I\"",
+    "\"Air Ship\" \"Air Jordan 1\" banned NBA letter 1985 museum OR book OR Smithsonian OR Sotheby's",
+    "\"How the Air Jordan 1 Banned\" site:nike.com OR site:about.nike.com"
+  ],
+  "grounded_pages": [
+    {
+      "title": "sothebys.com",
+      "url": "https://www.sothebys.com/en/buy/auction/2021/mgm-resorts-x-sothebys-a-celebration-of-art-luxury-and-culture-luxury-live/michael-jordan-earliest-known-regular-season-nikes"
+    },
+    {
+      "title": "nike.com",
+      "url": "https://www.nike.com/a/air-jordan-banned-history"
+    },
+    {
+      "title": "nike.com",
+      "url": "https://www.nike.com/a/air-jordan-banned-history"
+    },
+    {
+      "title": "brooklynmuseum.org",
+      "url": "http://cdn2.brooklynmuseum.org/labels/Sneakers_Press_Release_Updated.pdf"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "fashion_history[4] 1985-1990s Air Jordan and the start of sneaker collecting",
+      "verdict": "contradicted",
+      "finding": "Nike's own archive-backed history and Sotheby's provenance records contradict the claim that Jordan wore a black-and-red Air Jordan 1 in the October 1984 preseason: the shoe that violated the NBA's uniformity rule on October 18, 1984, and triggered the league's February 25, 1985 letter was actually the black-and-red Nike Air Ship, worn while the Air Jordan 1 was still in development. Jordan did wear the black-and-red Air Jordan 1 in the February 1985 Slam Dunk Contest, and Nike's 1985 'Banned' commercial blurred the two models ahead of the April 1985 retail launch. The Brooklyn Museum's exhibition materials for 'The Rise of Sneaker Culture' support the broader point that the Air Jordan 1 and Air Force 1 were foundational to contemporary sneaker collecting.",
+      "suggested_text": "Jordan wore a black-and-red Nike Air Ship in the October 1984 preseason—before the Air Jordan 1 was ready—and later wore a black-and-red Air Jordan 1 in the February 1985 Slam Dunk Contest. On February 25, 1985, the NBA wrote to Nike confirming that his October red-and-black shoes broke its 'uniformity of uniform' rules (which required shoes to be mostly white and match teammates' pairs). When the Air Jordan 1 went on sale in April 1985, Nike's 'Banned' commercial conflated the two models, declaring that the league had thrown them out of the game. Along with the Air Force 1, the Air Jordan 1 helped launch the collecting culture of 'sneakerheads', who line up for limited releases and keep pairs unworn.",
+      "evidence": [
+        {
+          "title": "How the Air Jordan 1 Banned Colorway Sparked a Sneaker Revolution - Nike",
+          "url": "https://www.nike.com/a/air-jordan-banned-history",
+          "kind": "maker",
+          "says": "Technically, the black-and-red Nike Airship was the shoe that drew the NBA's ire in the 1984 preseason; Jordan wore the black-and-red AJ1 in the 1985 Slam Dunk Contest, the NBA sent its letter on February 25, 1985, and Nike blurred the lines in its 'Banned' ad when the AJ1 launched in April 1985."
+        },
+        {
+          "title": "Nike | Michael Jordan Earliest Known Regular Season Nikes | Game Worn - Sotheby's",
+          "url": "https://www.sothebys.com/en/buy/auction/2021/mgm-resorts-x-sothebys-a-celebration-of-art-luxury-and-culture-luxury-live/michael-jordan-earliest-known-regular-season-nikes",
+          "kind": "archive",
+          "says": "When Jordan joined the NBA the Air Jordan 1 was not yet ready, so Nike supplied him with Air Ships; his black-and-red Air Ships drew the NBA letter referencing the October 18, 1984 preseason game for violating the league's uniformity of uniform clause, which Nike turned into an ad campaign for the Air Jordan 1."
+        },
+        {
+          "title": "Press Release: The Rise of Sneaker Culture | Brooklyn Museum",
+          "url": "http://cdn2.brooklynmuseum.org/labels/Sneakers_Press_Release_Updated.pdf",
+          "kind": "museum",
+          "says": "The exhibition organized with the American Federation of Arts and Bata Shoe Museum features the original Air Force 1 alongside Air Jordans I–XX3, highlighting their pivotal role in the rise of contemporary sneaker culture."
+        }
+      ]
+    }
+  ]
+}

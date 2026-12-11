@@ -1,0 +1,89 @@
+{
+  "garment_id": "wellington-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:04:13+00:00",
+  "seconds": 94.6,
+  "usage": {
+    "prompt": 1279,
+    "output": 3352,
+    "thinking": 3908
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Peer-reviewed historical research by Matthew McCormack (Social History, 2017) quotes an April 1815 letter from Wellington in Brussels to George Hoby about his modified boots, confirming the style was already in production before Waterloo (earlier than the V&A's 1817 date). The Bibliothèque nationale de France (Gallica) confirms Hiram Hutchinson bought Goodyear's vulcanisation patents in 1853, began making rubber boots and shoes at Châlette-sur-Loing near Montargis, and registered 'À l'Aigle' that year, while English Heritage and V&A confirm the North British Rubber Company began making Britain's first rubber boots in Edinburgh in 1856, which adopted the 'Wellington' name.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Boots, material culture and Georgian masculinities (Matthew McCormack, Social History, 2017)",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03071022.2017.1368231",
+          "kind": "book",
+          "says": "Wellington ordered a modified Hessian with a shorter smooth leg and straight top from Hoby and took two pairs on the Waterloo campaign, writing to Hoby from Brussels in April 1815 about the fit."
+        },
+        {
+          "title": "Les techniques de fabrication des chaussures - Gallica (BnF)",
+          "url": "https://gallica.bnf.fr/accueil/fr/html/les-techniques-de-fabrication-des-chaussures",
+          "kind": "archive",
+          "says": "In 1853, American Hiram Hutchinson bought Charles Goodyear's vulcanisation patents, began making rubber boots and shoes at Châlette-sur-Loing (Loiret) as La Compagnie du caoutchouc souple, and registered the trademark À l'Aigle."
+        },
+        {
+          "title": "The Invention of the Wellington Boot | English Heritage",
+          "url": "https://www.english-heritage.org.uk/visit/places/walmer-castle-and-gardens/history-and-stories/invention-wellington-boot/",
+          "kind": "writeup",
+          "says": "The Edinburgh-based North British Rubber Company began manufacturing Britain's first rubber or 'gum' boots in 1856, which were soon also called Wellingtons."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Hunter Original (green)",
+      "verdict": "disputed",
+      "finding": "The boot's construction and class associations are well attested—the V&A's Scottish Design Galleries guide now states Hunter boots are constructed from 28 pieces of rubber (reconciling its older 21-piece London record with Hunter's 28-part figure), and both the V&A and The Irish Times note their higher price and 1980s upper-middle-class association. However, the launch date remains disputed across maker, museum, and press sources, with winter 1955, 1956, and 1958 all cited and no digitized 1950s catalogue resolving it.",
+      "suggested_text": "The tall, matte green boot introduced in the mid-1950s (variously dated to 1955, 1956, or 1958) by the Edinburgh company, later Hunter, built from separate hand-cut rubber pieces on a last (28 parts according to Hunter and V&A Dundee, though an earlier V&A record lists 21), with an adjustable side buckle and a textile lining. More expensive than standard black wellingtons, green became associated with British country and upper-middle-class wear.",
+      "evidence": [
+        {
+          "title": "Scottish Design Galleries: a beginner's guide - V&A",
+          "url": "https://www.vam.ac.uk/dundee/articles/scottish-design-galleries-overview",
+          "kind": "museum",
+          "says": "Describes the Hunter wellington boots on display as 'Constructed of 28 pieces of 100 per cent rubber, the design makes the boots entirely waterproof.'"
+        },
+        {
+          "title": "Scottish Design Galleries - V&A",
+          "url": "https://www.vam.ac.uk/dundee/whatson/exhibitions/scottish-design-galleries",
+          "kind": "museum",
+          "says": "Notes that 1980s Hunter Green wellington boots became 'associated with the fashionable urban middle and upper classes.'"
+        },
+        {
+          "title": "Design Moment: Hunter wellington boots, 1856 - The Irish Times",
+          "url": "https://www.irishtimes.com/life-and-style/homes-and-property/design-moment-hunter-wellington-boots-1856-1.4001322",
+          "kind": "writeup",
+          "says": "Dates the first olive green Hunter boot to 100 years after 1856 (1956), noting it was more expensive than standard black wellingtons and adopted by upper-middle-class British country types."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Leather- or neoprene-lined hunting boot",
+      "verdict": "no_better_source",
+      "finding": "No independent archival, patent, museum, or historical book source was found to corroborate Le Chameau's claim that its 1950 Saint-Hubert was the first leather-lined rubber boot; retailer and magazine mentions simply repeat Le Chameau's own brand copy. Country Life (2025) does independently confirm the standing of Le Chameau's leather- and neoprene-lined boots in traditional country and shooting circles, and the existing text already attributes the 1950 priority claim to the maker.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Sophia Money-Coutts: A snob's guide to wellies | Country Life",
+          "url": "https://www.countrylife.co.uk/luxury/style/sophia-money-coutts-a-snobs-guide-to-wellies",
+          "kind": "writeup",
+          "says": "Notes Le Chameau's green country boots, lined with either leather or neoprene, as a staple of British shooting weekends."
+        },
+        {
+          "title": "Men's Saint Hubert Leather Lined Wellington Boot Brown - Le Chameau",
+          "url": "https://www.lechameau.com/products/mens-saint-hubert-leather-lined-wellington-boot-brown",
+          "kind": "maker",
+          "says": "States the leather-lined Saint-Hubert was created in 1950."
+        }
+      ]
+    }
+  ]
+}

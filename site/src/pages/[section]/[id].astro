@@ -1,0 +1,35 @@
+---
+import Base from "../../layouts/Base.astro";
+import Top from "../../components/garment/Top.astro";
+import OnThisPage from "../../components/garment/OnThisPage.astro";
+import Anatomy from "../../components/garment/Anatomy.astro";
+import Fit from "../../components/garment/Fit.astro";
+import Wear from "../../components/garment/Wear.astro";
+import Buying from "../../components/garment/Buying.astro";
+import Story from "../../components/garment/Story.astro";
+import Versions from "../../components/garment/Versions.astro";
+import Lookalikes from "../../components/garment/Lookalikes.astro";
+import PrevNext from "../../components/garment/PrevNext.astro";
+import { garments } from "../../lib/data";
+import { garmentPage } from "../../lib/garment-page";
+
+export function getStaticPaths() {
+  return garments.map((g) => ({ params: { section: g.section, id: g.id }, props: { id: g.id } }));
+}
+const { id } = Astro.props;
+const g = garments.find((x) => x.id === id)!;
+const page = garmentPage(g);
+---
+
+<Base title={g.name} description={page.description} section={g.section} index imageAlt={`Drawing of the ${g.name}`}>
+  <Top page={page} />
+  <OnThisPage items={page.contents} />
+  <Anatomy page={page} />
+  <Fit page={page} />
+  <Wear page={page} />
+  <Buying page={page} />
+  <Story page={page} />
+  <Versions page={page} />
+  <Lookalikes page={page} />
+  <PrevNext page={page} />
+</Base>

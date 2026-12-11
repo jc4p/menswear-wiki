@@ -1,0 +1,69 @@
+{
+  "garment_id": "plus-fours",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:38:16+00:00",
+  "seconds": 169.7,
+  "usage": {
+    "prompt": 999,
+    "output": 2453,
+    "thinking": 5992
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Canonical costume histories and dictionaries—including the FIT Fashion History Timeline, The Metropolitan Museum of Art, Oxford Dictionaries, and Cumming & Cunnington's Dictionary of Fashion History—describe plus fours simply as a 1920s lengthening of sporting knickerbockers (the OED dates the term to 1920), without corroborating Gale's claim that they copied WWI British officers' riding breeches. These authorities also agree the name comes from adding four extra inches of cloth to standard knickerbockers to create the knee overhang, rather than literally ending four inches below the knee (which does not come to the same thing once bloused over a knee band).",
+      "suggested_text": "Not one maker's design. Around 1920 (when the Oxford English Dictionary first records the term), British tailors lengthened the sporting knickerbocker—worn for shooting, golf, and cycling since the 1860s—so that the extra cloth bloused over a band buckled at or just below the knee, giving more room to stride and bend. Standard costume histories and dictionaries (including the FIT Fashion History Timeline, the Met, and Oxford Dictionaries) trace the name to the extra four inches of cloth added to ordinary knickerbockers to form the overhang, though later accounts often loosely describe them as hanging four inches below the knee. Some popular reference works, notably Gale's Fashion, Costume, and Culture, suggest the bloused silhouette echoed WWI British officers' riding breeches, but this military origin is not corroborated by standard fashion histories.",
+      "evidence": [
+        {
+          "title": "1920-1929 | Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/1920-1929/",
+          "kind": "writeup",
+          "says": "Plus-fours developed out of ordinary knickers; they had four extra inches of material (hence the name) that hung over the knee band to create a baggy look, as seen by 1920."
+        },
+        {
+          "title": "Browning, King & Company - Knickerbockers (ca. 1925) - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/157033",
+          "kind": "museum",
+          "says": "Plus fours were a 1920s style of sporting knickers whose name refers to the fact that they were four inches longer than classic knickers."
+        },
+        {
+          "title": "plus fours noun - Oxford Advanced Learner's Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/plus-fours",
+          "kind": "book",
+          "says": "Word Origin 1920s: so named because the overhang at the knee required an extra four inches of material."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[5] 1920s-present British shooting dress",
+      "verdict": "supported",
+      "finding": "Authoritative British fieldsports and etiquette sources—including BASC, The Field, Debrett's, and gunmaker Westley Richards—confirm that tweed breeks, plus twos, or plus fours worn with long shooting stockings, garters, a checked tattersall shirt, tie, and tweed jacket or waistcoat remain the traditional dress for formal driven shoots in Britain (though moleskin or corduroy trousers are also accepted and tweeds need not strictly match).",
+      "suggested_text": "Where plus fours never went away is the driven shoot. Tweed breeks, plus twos, or plus fours with shooting stockings and garters, a tattersall shirt and tie, and a tweed jacket or waistcoat remain the traditional dress on a formal day in Britain.",
+      "evidence": [
+        {
+          "title": "How to prepare for your first driven day's shooting - BASC",
+          "url": "https://basc.org.uk/how-to-prepare-for-your-first-driven-days-shooting/",
+          "kind": "writeup",
+          "says": "Lists driven-shoot dress code essentials as a checked tattersall shirt and tie, shooting jacket, tweed cap, and tweed or moleskin breeks with long shooting socks (or trousers)."
+        },
+        {
+          "title": "What to wear shooting: dress code and some must-have essentials - The Field",
+          "url": "https://www.thefield.co.uk/features/what-to-wear-shooting-dress-code-22414",
+          "kind": "writeup",
+          "says": "Notes that while moleskin or corduroy trousers are acceptable, many guns wear breeks (such as tweed plus twos) with shooting socks."
+        },
+        {
+          "title": "Dressing the Part: Men's Shooting Style, Past and Present - Westley Richards",
+          "url": "https://www.westleyrichards.com/blogs/theexplora/dressing-the-part-mens-shooting-style-past-and-present",
+          "kind": "maker",
+          "says": "On many formal shoots today, guns still dress largely as they did a century ago: tweed shooting suit or plus-twos, cotton shirt, tie, waistcoat or sweater, and long stockings with garters."
+        }
+      ]
+    }
+  ]
+}

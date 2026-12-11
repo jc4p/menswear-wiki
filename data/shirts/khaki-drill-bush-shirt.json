@@ -1,0 +1,531 @@
+{
+  "id": "khaki-drill-bush-shirt",
+  "name": "Khaki Drill Bush Shirt",
+  "aka": [
+    "KD bush shirt",
+    "bush shirt",
+    "safari shirt"
+  ],
+  "category": "shirt",
+  "type": "work-shirts",
+  "lineage": [
+    "military",
+    "bush"
+  ],
+  "style_tags": [
+    "military",
+    "resort",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "A light khaki cotton shirt cut to be worn outside the trousers, with buttoned flap chest pockets, shoulder straps and long sleeves that roll up. British and colonial forces wore it in Africa, India and Burma, and civilians later took it up as the safari shirt. It is at its best in pale sand drill, sleeves rolled, worn loose over plain trousers in real heat.",
+  "era": {
+    "start_year": 1908,
+    "end_year": 1949,
+    "text": "The earliest use of the term found here is a 1908 Royal Army Medical Corps paper saying that a 'bush-shirt' would be ideal clothing for European troops on the West Coast of Africa. By 1917 the Gambia's police regulations listed a 'bush shirt for bush duty'; Kenya's 1939 regulations had it too. It became general British and Indian Army issue during the Second World War, and khaki drill ended as British combat dress in 1949, though a 1950-pattern KD bush jacket and leftover KD kit stayed in tropical service into the 1950s and 60s. It is still made as a civilian safari shirt.",
+    "sources": [
+      "ramc-1908",
+      "gambia-1917",
+      "kenya-1939",
+      "wiki-kd"
+    ],
+    "confidence": "secondary",
+    "note": "1908 is only the earliest mention found, not a launch date. Khaki drill uniforms go back to the Boer War and earlier, and loose shooting shirts were worn in the tropics before anyone called them bush shirts. The end is fuzzy too: Wikipedia gives 1900-1949 for KD as a combat uniform but also describes a 1950-pattern KD bush jacket (later replaced by a copy of the Gurkhas' jungle-green shirt) and KD worn in Aden in the 1960s; no cited source gives a formal withdrawal date, so 1949 marks the end of KD as standard combat dress."
+  },
+  "origin": {
+    "text": "No single maker or pattern date. Khaki uniforms began with the British Indian Army's Corps of Guides in 1848, and lightweight khaki drill (KD) became the British hot-weather uniform. The bush shirt came out of British colonial forces in tropical Africa, where 'the bush' was the field: officers and police wore it for 'bush duty'. In the Second World War the British and Indian armies issued it widely. A wartime British medical history says it was designed to be worn with the shirt-tail outside the trousers for ventilation, with long, loose sleeves and a closely woven cloth because of mosquitoes. The Indian Army introduced it for other ranks by Army Instruction 410 of 1945.",
+    "sources": [
+      "wiki-kd",
+      "ramc-1908",
+      "gambia-1917",
+      "crew-1953",
+      "das-sinha-indian-armed-forces"
+    ],
+    "confidence": "secondary",
+    "note": "Crew's official medical history and Das and Sinha were seen only as Google Books snippets. Wikipedia says 'by 1943 the KD shirt began to be replaced by a more durable cotton KD bush jacket', and wartime sources use 'bush shirt' and 'bush jacket' for overlapping garments."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Field and garrison wear in hot climates: African bush patrols, Indian cantonments, the Western Desert and the Burma jungle. Worn loose and outside the trousers to let air in, with sleeves rolled up by day and rolled down at dusk against mosquitoes. Wartime examples had long sleeves and four pockets, two buttoned flap pockets on the chest and two plain ones at the waist.",
+    "sources": [
+      "crew-1953",
+      "macdonald-supplying",
+      "ramc-1908"
+    ],
+    "confidence": "secondary",
+    "note": "Pale KD suited the desert but stood out in the jungle. In the Far East the British first dyed KD shirts and trousers green and then replaced them with jungle-green clothing (Wikipedia)."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 62,
+    "max_f": 95,
+    "note": "Made for heat. Worn loose with sleeves rolled, drill or Aertex is comfortable up to the mid-90s °F in dry weather; in humid heat it darkens with sweat like any cotton. In the low 60s °F roll the sleeves down and wear a T-shirt under it, or wear it as an overshirt over a light sweater."
+  },
+  "components": {
+    "collar": [
+      "point-collar"
+    ],
+    "closure": [
+      "button-front"
+    ],
+    "pocket": [
+      "flap-chest-pocket",
+      "pleated-chest-pocket",
+      "patch-pocket"
+    ],
+    "fabric": [
+      "cotton-drill"
+    ],
+    "cuff": [
+      "button-cuff"
+    ],
+    "hem": [
+      "straight-hem"
+    ],
+    "detail": [
+      "epaulets"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Drill vs. Aertex",
+      "years": "1900s-1950s",
+      "differences": "Khaki drill is a closely woven cotton twill. Aertex is an open cellular cotton weave, lighter and more breathable, used for many British desert shirts and for the jungle-green bush jackets of the 1940s and 1950s.",
+      "sources": [
+        "wiki-kd",
+        "ramc-1908"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Two-pocket vs. four-pocket",
+      "years": "1940s",
+      "differences": "Simpler bush shirts have only the two flap chest pockets. Wartime issue versions often add two lower pockets at the waist, which makes them look like a light jacket.",
+      "sources": [
+        "macdonald-supplying"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Jungle-green bush jacket",
+      "years": "1940s-1950s",
+      "differences": "The same idea in jungle-green cotton or Aertex, made after KD proved too pale for jungle fighting in the Far East. A 1950-pattern Aertex bush jacket followed, and was itself replaced by a copy of the Gurkha regiments' jungle-green shirt.",
+      "sources": [
+        "wiki-kd"
+      ],
+      "confidence": "secondary",
+      "swatch": [
+        {
+          "name": "jungle-green",
+          "hex": "#3F4F38",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Civilian safari shirt",
+      "years": "1930s-present",
+      "differences": "Sporting outfitters sold the tropical kit to civilians: by 1939 Abercrombie & Fitch advertised safari jackets, shorts and trousers 'of coat shirt style' for sport and leisure. Civilian versions are cut in drill or poplin, and since the 2010s also in linen and other cloths as a shirt jacket.",
+      "sources": [
+        "wiki-safari",
+        "analogshift-safari"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Indian bush shirt",
+      "years": "1960s",
+      "differences": "The everyday civilian version in India: a locally made cotton shirt worn with trousers in place of a shirt, waistcoat and coat, cheaper and lighter in the heat. By the mid-1960s it was ordinary summer office wear in Delhi.",
+      "sources": [
+        "living-in-india-1964",
+        "akashvani-1963"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1900s-1930s",
+      "scene": "Colonial officials and the hunting safari",
+      "text": "Before it was fashion, the bush shirt was what colonial police and officials wore on bush duty in Africa. Theodore Roosevelt's 1909-10 African expedition, outfitted by Abercrombie & Fitch, and Hemingway's 1933 safari in a khaki bush jacket from Willis & Geiger made khaki bush clothes part of the American picture of Africa. By 1939 Abercrombie & Fitch was advertising safari jackets, shorts and trousers for leisure wear.",
+      "sources": [
+        "gambia-1917",
+        "analogshift-safari",
+        "wiki-safari"
+      ],
+      "confidence": "secondary",
+      "note": "Hemingway's best-known garment is a Willis & Geiger bush jacket, not a shirt; Wikipedia dates it to 1936, Analog:Shift to his 1933 safari.",
+      "who": "Colonial officials, hunting safaris",
+      "short": "Bush-duty wear; Roosevelt's and Hemingway's safaris made khaki bush clothes America's picture of Africa."
+    },
+    {
+      "decades": "1940s-1970s",
+      "scene": "India after the war: the bush shirt as everyday wear",
+      "text": "Indian troops wore the bush shirt in the war; the Indian Army issued it to other ranks in 1945. By the 1960s it was the usual summer shirt of urban Indian men: an All India Radio talk of 1963 called it cheaper and lighter than a shirt, waistcoat and coat, and a 1964 guide to Delhi says most men in offices wore trousers and a bush shirt in summer. In the 1970s the synthetic safari suit became Indian office wear.",
+      "sources": [
+        "akashvani-1963",
+        "living-in-india-1964",
+        "das-sinha-indian-armed-forces",
+        "wiki-safari"
+      ],
+      "confidence": "secondary",
+      "who": "India after the war",
+      "short": "By the 1960s the usual summer office shirt of urban Indian men; synthetic safari suits followed."
+    },
+    {
+      "decades": "1940s-1950s",
+      "scene": "Hollywood safari films",
+      "text": "Safari pictures put the safari jacket, the bush shirt's belted sibling, on leading men: Douglas Fairbanks Jr. in Safari (1940), Gregory Peck in The Snows of Kilimanjaro (1952) and Clark Gable in Mogambo (1953).",
+      "sources": [
+        "analogshift-safari"
+      ],
+      "confidence": "secondary",
+      "who": "Hollywood safari films",
+      "short": "The belted safari jacket, its sibling, on Fairbanks, Peck and Gable."
+    },
+    {
+      "decades": "1970s",
+      "scene": "The safari look: Saint Laurent, Bond and the safari suit",
+      "text": "Yves Saint Laurent and Ted Lapidus turned the safari jacket into high fashion from 1967, and Roger Moore wore a white safari jacket as Bond in The Man with the Golden Gun (1974). With matching trousers it became the safari suit, worn by politicians in Australia and office workers in India.",
+      "sources": [
+        "wiki-safari",
+        "analogshift-safari"
+      ],
+      "confidence": "secondary",
+      "who": "Saint Laurent, Bond, safari suit",
+      "short": "High fashion from 1967; Roger Moore's white safari jacket as Bond in 1974."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "Banana Republic, Ralph Lauren and Out of Africa",
+      "text": "Banana Republic opened in 1978 selling altered military surplus, starting with a worn-out bush jacket; after Gap bought it in 1983 it opened safari-themed stores and made its own travel clothes. Ralph Lauren's spring 1984 collection evoked a 1930s African safari, and the film Out of Africa (1985) spread the look further.",
+      "sources": [
+        "br-history",
+        "met-rl-1984"
+      ],
+      "confidence": "secondary",
+      "who": "Banana Republic, Ralph Lauren",
+      "short": "Banana Republic began in 1978 with a worn-out bush jacket; Ralph Lauren's spring 1984 safari."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage revival and the shacket",
+      "text": "From the mid-2010s the vintage-workwear revival brought the bush jacket back as a lighter shirt jacket ('shacket'), with patch pockets and sometimes epaulettes and pocket flaps, in khaki drill, linen, olive cotton and other cloths.",
+      "sources": [
+        "wiki-safari",
+        "analogshift-safari"
+      ],
+      "confidence": "secondary",
+      "who": "Heritage revival",
+      "short": "Back as a lighter shirt jacket, the 'shacket', in drill, linen and olive cotton."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "safari-jacket",
+      "relation": "sibling",
+      "note": "The belted, four-pocket jacket version of the same idea. In wartime British usage 'bush shirt' and 'bush jacket' overlapped, and from 1943 a more durable KD bush jacket began to replace the KD shirt.",
+      "sources": [
+        "wiki-kd",
+        "wiki-safari"
+      ]
+    },
+    {
+      "garment_id": "og-107-utility-shirt",
+      "relation": "sibling",
+      "note": "The American counterpart: a plain cotton work and field shirt with two buttoned flap chest pockets, in olive green rather than khaki, issued from 1952.",
+      "sources": [
+        "wiki-og107"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "safari-jacket",
+      "how_to_tell_apart": "A safari jacket is cut as a jacket, with a self-belt, a notched or wide collar and four bellows pockets. A bush shirt is cut as a shirt, usually without a belt, with two flap chest pockets and sometimes two more at the waist.",
+      "sources": [
+        "wiki-safari",
+        "analogshift-safari",
+        "macdonald-supplying"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A self-belt**, a wide collar and four bellows pockets, cut as a jacket.",
+      "tell_component": "self-belt"
+    },
+    {
+      "garment_id": "og-107-utility-shirt",
+      "how_to_tell_apart": "Colour and cloth. The OG-107 is olive-green cotton sateen with two plain flap pockets on the chest and no shoulder straps unless an officer added them. A bush shirt is khaki drill or Aertex and is cut to be worn outside the trousers.",
+      "sources": [
+        "wiki-og107",
+        "crew-1953",
+        "wiki-kd"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Olive-green sateen**, plain flap pockets and no shoulder straps."
+    }
+  ],
+  "notable_makers": [
+    "Abercrombie & Fitch"
+  ],
+  "sources": [
+    {
+      "key": "wiki-kd",
+      "kind": "writeup",
+      "title": "Khaki drill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khaki_drill"
+    },
+    {
+      "key": "ramc-1908",
+      "kind": "book",
+      "title": "Journal of the Royal Army Medical Corps, vol. 11 (1908), p. 11",
+      "url": "https://books.google.com/books?id=hswyAQAAMAAJ&pg=PA11"
+    },
+    {
+      "key": "gambia-1917",
+      "kind": "archive",
+      "title": "A Revised Edition of the Ordinances of the Colony of the Gambia (1917), p. 1037",
+      "url": "https://books.google.com/books?id=ZXhDAQAAMAAJ&pg=PA1037"
+    },
+    {
+      "key": "kenya-1939",
+      "kind": "archive",
+      "title": "Kenya, Proclamations, Rules and Regulations, vol. 17 (1939), p. 31",
+      "url": "https://books.google.com/books?id=sfA-AQAAIAAJ&q=%22bush+shirt%22+%22khaki+drill%22"
+    },
+    {
+      "key": "crew-1953",
+      "kind": "book",
+      "title": "F. A. E. Crew, The Army Medical Services: Administration, vol. 2 (History of the Second World War, 1953), p. 86",
+      "url": "https://books.google.com/books?id=2vvSAAAAMAAJ&pg=PA86"
+    },
+    {
+      "key": "macdonald-supplying",
+      "kind": "book",
+      "title": "Janet Macdonald, Supplying the British Army in the Second World War (2020), p. 152",
+      "url": "https://books.google.com/books?id=moncDwAAQBAJ&pg=PA152"
+    },
+    {
+      "key": "das-sinha-indian-armed-forces",
+      "kind": "book",
+      "title": "Chand N. Das and S. P. Sinha, Traditions and Customs of the Indian Armed Forces (rev. ed. 2025), p. 339",
+      "url": "https://books.google.com/books?id=3hSSEQAAQBAJ&pg=PA339"
+    },
+    {
+      "key": "akashvani-1963",
+      "kind": "archive",
+      "title": "Akashvani vol. 28 no. 51 (All India Radio, 22 December 1963), p. 7",
+      "url": "https://books.google.com/books?id=pmvyDwAAQBAJ&pg=PA7"
+    },
+    {
+      "key": "living-in-india-1964",
+      "kind": "book",
+      "title": "Living in India (Delhi) (1964), p. 20",
+      "url": "https://books.google.com/books?id=is5PTe6e_YkC&q=bush+shirt+India+fashion+bush+shirt+and+trousers"
+    },
+    {
+      "key": "wiki-safari",
+      "kind": "writeup",
+      "title": "Safari jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Safari_jacket"
+    },
+    {
+      "key": "analogshift-safari",
+      "kind": "writeup",
+      "title": "A Brief History of the Safari Jacket (Analog:Shift)",
+      "url": "https://www.analogshift.com/blogs/transmissions/safari-jacket-history"
+    },
+    {
+      "key": "br-history",
+      "kind": "maker",
+      "title": "Banana Republic History (Banana Republic)",
+      "url": "https://bananarepublic.gap.com/static_content/onesitecategory/components/mfe/banana/history/banana-republic-history-2/"
+    },
+    {
+      "key": "met-rl-1984",
+      "kind": "museum",
+      "title": "Ralph Lauren ensemble, spring 1984 (The Metropolitan Museum of Art)",
+      "url": "https://www.metmuseum.org/art/collection/search/141406"
+    },
+    {
+      "key": "sabit-1989",
+      "kind": "book",
+      "title": "Adel M. Sabit, A King Betrayed: The Ill-fated Reign of Farouk of Egypt (1989), p. 143",
+      "url": "https://books.google.com/books?id=aBZyAAAAMAAJ&q=%22bush-shirts+topped+shabby%22"
+    },
+    {
+      "key": "wiki-og107",
+      "kind": "writeup",
+      "title": "OG-107 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/OG-107"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In 1908 a Royal Army Medical Corps paper suggested that European troops on the West Coast of Africa would be best dressed in a 'bush-shirt'[^ramc-1908]. It is only the earliest mention found. By 1917 the Gambia's police regulations listed a 'bush shirt for bush duty'[^gambia-1917], and Kenya wrote it into its uniform rules too[^kenya-1939].\n\nThe thinking was practical. A wartime medical history says it was meant to be worn with the tail outside the trousers to let air in, with long, loose sleeves and a close weave because of mosquitoes[^crew-1953]. In the Second World War the British and Indian armies issued it widely[^crew-1953][^das-sinha-indian-armed-forces]. By the 1960s it was the ordinary summer shirt of urban Indian men, cheaper and lighter than a shirt, waistcoat and coat; a 1964 guide to Delhi says most office workers wore trousers and a bush shirt[^akashvani-1963][^living-in-india-1964].\n\nElsewhere it turned into the safari shirt. Hunters wore khaki bush clothes and Hollywood leading men the safari jacket[^analogshift-safari], Banana Republic began in 1978 selling altered military surplus[^br-history], and Ralph Lauren built his spring 1984 collection around a 1930s African safari[^met-rl-1984]. The vintage-workwear revival of the 2010s brought it back again, often as a shirt jacket[^wiki-safari][^analogshift-safari]. It is still a shirt made for heat.",
+    "fit": "Cut it to be worn out, because that is what it was made for. The hem should cover the belt and stop around mid-seat; any longer and it looks like a dress shirt someone forgot to tuck. The sleeves should be full enough to roll twice above the elbow and stay there, because rolled is how this shirt looks best.\n\nGive the chest enough room that the flap pockets lie flat. A slim bush shirt is the common mistake: the pockets pull, the straps pucker and it looks a size too small. If you want it boxy, go properly boxy, with a dropped shoulder and a shorter body, so it sits like a light jacket rather than an oversized shirt.",
+    "wearing": "Long sleeves in pale sand or stone drill, rolled, keep it relaxed; short sleeves plus epaulettes plus flap pockets look like a security guard's uniform. Wear it in real heat, untucked over plain trousers: off-white or navy cotton, faded [[levis-501xx]], or pleated [[gurkha-trousers]], whose military cut suits it better than a slim chino. Khaki on khaki with [[army-khaki-chinos]] only works if the two shades are clearly apart; matched, it is a uniform. Worn open over a [[pocket-tee]] it is a good light overshirt for spring.\n\nSuede [[desert-boot]]s are the best shoe for it; [[espadrille]]s by the sea, [[penny-loafer]]s in town. Keep it to one safari note: no cartridge belt, no bush hat, no matching shorts. It is the wrong shirt under a tailored jacket, where the pockets and straps fight the lapels, and the wrong shirt anywhere you would need to tuck it in.",
+    "keep": [
+      "Two buttoned flap chest pockets; box-pleated ones look best",
+      "Shoulder straps (epaulettes)",
+      "A point collar on a stand that can button closed, a full button front and buttoned cuffs",
+      "A straight hem cut to be worn out",
+      "Long sleeves full enough to roll above the elbow",
+      "Shirt-weight cotton in a pale khaki, sand or stone shade"
+    ],
+    "fine_to_change": [
+      "Linen or Aertex in place of drill; linen suits it better than poplin, which looks too smooth for the details",
+      "Olive, faded navy or off-white instead of khaki",
+      "Dropping the two lower waist pockets, which makes it read more as a shirt",
+      "A boxier, shorter body with a dropped shoulder, worn as an overshirt",
+      "Short sleeves, though they push it toward uniform"
+    ],
+    "no_longer": [
+      "A self-belt, a wide lapel-style collar and jacket-weight cloth make it a [[safari-jacket]]",
+      "A flat collar with no stand and no flaps or straps make it a [[camp-collar-shirt]]",
+      "Olive sateen, plain pockets and no straps make it an [[og-107-utility-shirt]]",
+      "Unflapped pockets and pleats or embroidery running down the front make it a [[guayabera]]"
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Khaki Drill Bush Shirt",
+      "card_line": "Light khaki shirt worn outside the trousers, with flap pockets and straps.",
+      "hero_mode": "rings",
+      "origin_short": "The earliest mention found is a 1908 medical paper proposing a 'bush-shirt' for troops in West Africa. Colonial police wore it on bush duty; British and Indian armies issued it in the Second World War.",
+      "wear_short": "Pale sand drill, long sleeves rolled, worn loose and untucked over plain trousers in real heat, with suede desert boots. Keep it to one safari note.",
+      "formality_note": "An untucked casual shirt. No tailored jacket over it.",
+      "weather_note": "Rolled sleeves to the mid-90s; sleeves down, a T-shirt under, in the low 60s.",
+      "third_fact_note": "A point collar on a stand that can button closed.",
+      "era_note": "Proposed in 1908 for troops in West Africa, now a safari shirt.",
+      "fit_rule": "Hem covers the belt and stops mid-seat; sleeves full enough to roll twice above the elbow.",
+      "wearing_rule": "Untucked over plain trousers, sleeves rolled. Keep it to one safari note.",
+      "buying_rule": "Flap chest pockets, shoulder straps, a straight hem and long rolling sleeves are fixed. Linen, Aertex or olive are fine.",
+      "signature": "**Shoulder straps and flap chest pockets** on a shirt worn out.",
+      "anatomy": [
+        {
+          "component_id": "pleated-chest-pocket",
+          "label": "Box-pleated chest pockets",
+          "note": "Two, buttoned under flaps. Box-pleated ones look best; they should lie flat."
+        },
+        {
+          "component_id": "epaulets",
+          "label": "Shoulder straps",
+          "note": "Keep them, but with short sleeves and flap pockets they look like a security guard's uniform."
+        },
+        {
+          "component_id": "patch-pocket",
+          "label": "Lower waist pockets",
+          "note": "Two plain ones on wartime issue. Dropping them makes it read more as a shirt."
+        },
+        {
+          "component_id": "straight-hem",
+          "label": "Straight hem",
+          "note": "Cut to be worn outside the trousers for ventilation. It covers the belt."
+        },
+        {
+          "component_id": "button-cuff",
+          "label": "Button cuffs",
+          "note": "Long, loose sleeves, full enough to roll twice above the elbow."
+        },
+        {
+          "component_id": "point-collar",
+          "label": "Point collar",
+          "note": "On a stand that can button closed."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Hem stops around mid-seat",
+          "component_id": "straight-hem"
+        },
+        {
+          "label": "Sleeves roll above the elbow",
+          "component_id": "button-cuff"
+        },
+        {
+          "label": "Pockets lie flat",
+          "component_id": "pleated-chest-pocket"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "Off-white or navy cotton, faded [[levis-501xx]] or pleated [[gurkha-trousers]].",
+          "avoid": "A slim chino, or [[army-khaki-chinos]] in a matched shade, which makes a uniform."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Suede [[desert-boot]]s first; [[espadrille]]s by the sea, [[penny-loafer]]s in town."
+        },
+        {
+          "slot": "Over it",
+          "works": "Nothing. Worn open over a [[pocket-tee]], it is a light overshirt for spring.",
+          "avoid": "A tailored jacket: the pockets and straps fight the lapels."
+        },
+        {
+          "slot": "Colour",
+          "works": "Pale sand or stone drill first; olive, faded navy or off-white instead of khaki.",
+          "avoid": "A cartridge belt, bush hat or matching shorts with it."
+        },
+        {
+          "slot": "Tucked or not",
+          "works": "Always out: it was cut to be worn outside the trousers.",
+          "avoid": "Anywhere you would need to tuck it in."
+        },
+        {
+          "slot": "Sleeves",
+          "works": "Long, rolled twice above the elbow.",
+          "avoid": "Short sleeves with straps and flap pockets: a security guard's uniform."
+        }
+      ],
+      "outfit": [
+        "gurkha-trousers",
+        "desert-boot"
+      ],
+      "variants_tell": "Some have two chest pockets, wartime ones four; drill is close twill, Aertex an open weave.",
+      "timeline_origin": {
+        "who": "British colonial forces",
+        "short": "Earliest mention 1908, for troops in West Africa; khaki drill combat dress ended in 1949."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Pale drill, worn loose with the sleeves rolled."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "worn_with": [
+    {
+      "garment_id": "desert-boot",
+      "note": "British officers in the Second World War Middle East. Officers of the elite regiments and the Long Range Desert Group in wartime Egypt wore sloppy bush shirts over corduroy slacks with desert boots, and troops early in the North African campaign wore Aertex shirts and KD shorts or slacks with desert boots.",
+      "sources": [
+        "sabit-1989",
+        "wiki-kd"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "corduroy-trousers",
+      "note": "British officers in wartime Egypt, 1940s: an Egyptian memoir describes 'sloppy bush-shirts' over 'shabby, vaguely tinted corduroy slacks' as the smart eccentric dress of officers from the elite regiments and the Long Range Desert Group.",
+      "sources": [
+        "sabit-1989"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "khaki-drill-shorts",
+      "note": "Colonial forces and British troops in the tropics, 1930s-1940s: Kenya's 1939 regulations list KD shorts alongside the KD bush shirt, and British troops in North Africa and Singapore wore KD shirts with shorts.",
+      "sources": [
+        "kenya-1939",
+        "wiki-kd"
+      ],
+      "confidence": "secondary"
+    }
+  ]
+}

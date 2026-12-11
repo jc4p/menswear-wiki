@@ -1,0 +1,497 @@
+{
+  "garment_id": "driving-moccasin",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the small stitched rectangular tabs at the two back corners of the moccasin plug (where the vamp meets the sides) in both views; the plug edge should be a plain stitched seam."
+  ],
+  "status": "approved",
+  "notes": "checked: laceless soft moccasin, U-shaped moc-toe apron/plug seam, rubber pebble sole running up the back of the heel, no hard outsole. Removed invented side tabs at plug corners.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9966
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          79,
+          339,
+          639,
+          671
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          668,
+          77,
+          885,
+          923
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth leather finish shown rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth brown leather across the upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              410,
+              490,
+              565,
+              615
+            ],
+            "marker": [
+              485,
+              555
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              387,
+              432,
+              588,
+              673
+            ],
+            "crop_garment": 0.883
+          }
+        ]
+      },
+      {
+        "id": "moccasin-construction",
+        "kind": "construction",
+        "label": "Moccasin construction",
+        "visible": true,
+        "status": "global",
+        "reason": "single lower leather piece wraps up from underneath to meet the stitched top plug",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              145,
+              495,
+              355,
+              635
+            ],
+            "marker": [
+              250,
+              578
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              114,
+              401,
+              386,
+              729
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "rubber-pebble-sole",
+        "kind": "sole",
+        "label": "Rubber pebble sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thin sole studded with small rubber nubs that wrap up the back of the heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              584,
+              472,
+              633,
+              626
+            ],
+            "marker": [
+              618,
+              555
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              90,
+              475,
+              630,
+              658
+            ],
+            "refined": true,
+            "crop": [
+              528,
+              453,
+              688,
+              645
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              710,
+              844,
+              839,
+              911
+            ],
+            "marker": [
+              760,
+              900
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              712,
+              846,
+              838,
+              910
+            ],
+            "refined": true,
+            "crop": [
+              694,
+              764,
+              854,
+              956
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "moc-toe",
+        "kind": "toe",
+        "label": "Moc toe",
+        "visible": true,
+        "status": "local",
+        "reason": "U-shaped stitched apron seam around the top of the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              95,
+              478,
+              362,
+              550
+            ],
+            "marker": [
+              195,
+              538
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              152,
+              418,
+              312,
+              610
+            ],
+            "crop_garment": 0.777
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              692,
+              114,
+              853,
+              480
+            ],
+            "marker": [
+              766,
+              121
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              537,
+              114,
+              874,
+              518
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "local",
+        "reason": "laceless slip-on opening with smooth tongue and unfastened collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              352,
+              615,
+              545
+            ],
+            "marker": [
+              340,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              287,
+              273,
+              580,
+              624
+            ],
+            "crop_garment": 0.618
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              690,
+              450,
+              860,
+              868
+            ],
+            "marker": [
+              773,
+              504
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              590,
+              437,
+              900,
+              808
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "penny-loafer",
+        "tells": [
+          {
+            "feature": "thin sole studded with small rubber nubs and a low flat heel",
+            "component_id": "rubber-pebble-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              90,
+              565,
+              615,
+              658
+            ],
+            "marker": [
+              530,
+              646
+            ],
+            "crop": [
+              365,
+              491,
+              566,
+              732
+            ],
+            "crop_garment": 0.639
+          },
+          {
+            "feature": "rubber nubs climbing up the back of the heel",
+            "component_id": "rubber-pebble-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              588,
+              475,
+              630,
+              624
+            ],
+            "marker": [
+              618,
+              555
+            ],
+            "crop": [
+              529,
+              447,
+              689,
+              639
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "deck-shoe/rubber nubs wrapping up the back of the heel"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "camp-moccasin",
+        "tells": [
+          {
+            "feature": "laceless collar with no leather lace running through it",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              333,
+              390,
+              615,
+              545
+            ],
+            "marker": [
+              480,
+              452
+            ],
+            "crop": [
+              331,
+              296,
+              617,
+              639
+            ],
+            "crop_garment": 0.676,
+            "crop_shared_with": [
+              "deck-shoe/laceless collar with no perimeter lace"
+            ]
+          },
+          {
+            "feature": "sole of separate rubber nubs rather than a continuous outsole",
+            "component_id": "rubber-pebble-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              90,
+              565,
+              615,
+              658
+            ],
+            "marker": [
+              295,
+              648
+            ],
+            "crop": [
+              250,
+              491,
+              451,
+              732
+            ],
+            "crop_garment": 0.65
+          }
+        ]
+      },
+      {
+        "garment_id": "deck-shoe",
+        "tells": [
+          {
+            "feature": "laceless collar with no perimeter lace",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              333,
+              390,
+              615,
+              545
+            ],
+            "marker": [
+              480,
+              452
+            ],
+            "crop": [
+              331,
+              296,
+              617,
+              639
+            ],
+            "crop_garment": 0.676,
+            "crop_shared_with": [
+              "camp-moccasin/laceless collar with no leather lace running through it"
+            ]
+          },
+          {
+            "feature": "rubber nubs wrapping up the back of the heel",
+            "component_id": "rubber-pebble-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              588,
+              475,
+              630,
+              624
+            ],
+            "marker": [
+              618,
+              555
+            ],
+            "crop": [
+              529,
+              447,
+              689,
+              639
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "penny-loafer/rubber nubs climbing up the back of the heel"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 73.0,
+      "usage": {
+        "prompt": 4281,
+        "output": 991,
+        "thinking": 9383
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Tobacco-brown suede for the whole upper: vamp, the moc-toe apron with its raised seam, and the sides. The rubber nubs on the sole and up the back of the heel as drawn, neutral. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with tobacco or dark brown suede."
+      },
+      {
+        "field": "summary",
+        "quote": "it is best as a summer shoe in suede"
+      }
+    ]
+  }
+}

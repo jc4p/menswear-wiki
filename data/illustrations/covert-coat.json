@@ -1,0 +1,618 @@
+{
+  "garment_id": "covert-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Change the stitching around each sleeve cuff and around the coat hem from three to four parallel rows of fine dashed stitching, in both views. Also add a small vertical row of three small buttons just above the cuff stitching on each sleeve, in both views.",
+    "Add one more row of dashed stitching at each sleeve cuff and at the coat hem, in both views, so each band has exactly FOUR evenly spaced parallel dashed lines (it currently has three). Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: SB fly front, notch lapels, velvet collar hatched, 2 flap pockets + ticket pocket above wearer's right, no breast pocket, centre vent, 4 rows of stitching at cuffs and hem, thigh length. Inside poacher's pocket not visible. Edits: 3->4 stitch rows (2 tries), added 3 sleeve buttons per brief.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9961
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          69,
+          32,
+          482,
+          968
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          518,
+          32,
+          930,
+          968
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "velvet-collar",
+        "kind": "collar",
+        "label": "Velvet collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Contrast dark brown velvet upper collar visible at the front and across the back neck.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              207,
+              47,
+              344,
+              168
+            ],
+            "marker": [
+              226,
+              115
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              207,
+              47,
+              344,
+              169
+            ],
+            "refined": true,
+            "crop": [
+              196,
+              0,
+              356,
+              228
+            ],
+            "crop_garment": 0.687
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              664,
+              48,
+              785,
+              106
+            ],
+            "marker": [
+              724,
+              76
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              47,
+              785,
+              106
+            ],
+            "refined": true,
+            "crop": [
+              644,
+              0,
+              804,
+              228
+            ],
+            "crop_garment": 0.687
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Tailored lapels meeting the upper collar at a V-shaped notch on the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              130,
+              345,
+              412
+            ],
+            "marker": [
+              308,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              262,
+              134,
+              344,
+              406
+            ],
+            "refined": true,
+            "crop": [
+              192,
+              114,
+              413,
+              428
+            ],
+            "crop_garment": 0.975
+          }
+        ]
+      },
+      {
+        "id": "fly-front",
+        "kind": "closure",
+        "label": "Fly front",
+        "visible": true,
+        "status": "local",
+        "reason": "Concealed single-breasted front closure with vertical J-shaped fly topstitching.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              353,
+              290,
+              726
+            ],
+            "marker": [
+              275,
+              540
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              195,
+              426,
+              355,
+              654
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal hip pockets with rectangular flaps on the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              327,
+              583,
+              393,
+              645
+            ],
+            "marker": [
+              360,
+              614
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              280,
+              500,
+              440,
+              728
+            ],
+            "crop_garment": 0.937
+          }
+        ]
+      },
+      {
+        "id": "ticket-pocket",
+        "kind": "pocket",
+        "label": "Ticket pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small horizontal flap pocket positioned above the wearer's right hip pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              522,
+              225,
+              569
+            ],
+            "marker": [
+              198,
+              546
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              118,
+              432,
+              278,
+              659
+            ],
+            "crop_garment": 0.966
+          }
+        ]
+      },
+      {
+        "id": "inside-poachers-pocket",
+        "kind": "pocket",
+        "label": "Inside poacher's pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining pocket is hidden inside the closed coat.",
+        "placements": []
+      },
+      {
+        "id": "covert-cloth",
+        "kind": "fabric",
+        "label": "Covert cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "Fawn tan covert twill cloth forming the body and sleeves of the coat.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              700,
+              385,
+              830
+            ],
+            "marker": [
+              345,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              265,
+              651,
+              425,
+              879
+            ],
+            "crop_garment": 0.853
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Single vertical slit with topstitched overlap at the bottom of the centre-back seam.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              700,
+              701,
+              726,
+              951
+            ],
+            "marker": [
+              713,
+              815
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              633,
+              711,
+              793,
+              938
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "covert-stitching",
+        "kind": "detail",
+        "label": "Covert stitching",
+        "visible": true,
+        "status": "local",
+        "reason": "Four parallel rows of dashed stitching around each sleeve cuff and the bottom hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              411,
+              693,
+              470,
+              734
+            ],
+            "marker": [
+              441,
+              716
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "box_first_pass": [
+              409,
+              691,
+              472,
+              742
+            ],
+            "refined": true,
+            "crop": [
+              346,
+              579,
+              506,
+              806
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              745,
+              890,
+              825,
+              932
+            ],
+            "marker": [
+              785,
+              912
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "box_first_pass": [
+              602,
+              885,
+              847,
+              934
+            ],
+            "refined": true,
+            "crop": [
+              705,
+              772,
+              865,
+              1000
+            ],
+            "crop_garment": 0.665
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "chesterfield-coat",
+        "tells": [
+          {
+            "feature": "four rows of covert stitching around the cuffs and hem",
+            "component_id": "covert-stitching",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              409,
+              691,
+              472,
+              742
+            ],
+            "marker": [
+              441,
+              716
+            ],
+            "crop": [
+              340,
+              603,
+              500,
+              830
+            ],
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "crombie-coat/four rows of covert stitching at the cuffs and hem",
+              "polo-coat/four rows of covert stitching at the cuffs"
+            ]
+          },
+          {
+            "feature": "short, straight-cut body without waist shaping",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              350,
+              400,
+              952
+            ],
+            "marker": [
+              210,
+              780
+            ],
+            "crop": [
+              43,
+              318,
+              511,
+              983
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      },
+      {
+        "garment_id": "crombie-coat",
+        "tells": [
+          {
+            "feature": "four rows of covert stitching at the cuffs and hem",
+            "component_id": "covert-stitching",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              409,
+              691,
+              472,
+              742
+            ],
+            "marker": [
+              441,
+              716
+            ],
+            "crop": [
+              340,
+              603,
+              500,
+              830
+            ],
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "chesterfield-coat/four rows of covert stitching around the cuffs and hem",
+              "polo-coat/four rows of covert stitching at the cuffs"
+            ]
+          },
+          {
+            "feature": "shorter above-knee length",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              730,
+              400,
+              952
+            ],
+            "marker": [
+              210,
+              840
+            ],
+            "crop": [
+              159,
+              679,
+              385,
+              1000
+            ],
+            "crop_garment": 0.832
+          }
+        ]
+      },
+      {
+        "garment_id": "polo-coat",
+        "tells": [
+          {
+            "feature": "single-breasted fly front with concealed buttons",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              353,
+              290,
+              726
+            ],
+            "marker": [
+              275,
+              540
+            ],
+            "crop": [
+              195,
+              426,
+              355,
+              654
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "flap hip pockets rather than patch pockets",
+            "component_id": "flap-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              327,
+              583,
+              393,
+              645
+            ],
+            "marker": [
+              360,
+              614
+            ],
+            "crop": [
+              280,
+              500,
+              440,
+              728
+            ],
+            "crop_garment": 0.937
+          },
+          {
+            "feature": "four rows of covert stitching at the cuffs",
+            "component_id": "covert-stitching",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              409,
+              691,
+              472,
+              742
+            ],
+            "marker": [
+              441,
+              716
+            ],
+            "crop": [
+              340,
+              603,
+              500,
+              830
+            ],
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "chesterfield-coat/four rows of covert stitching around the cuffs and hem",
+              "crombie-coat/four rows of covert stitching at the cuffs and hem"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 87.2,
+      "usage": {
+        "prompt": 4469,
+        "output": 1516,
+        "thinking": 12025
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole coat (body, sleeves, lapels, fly front, pocket flaps, back) in mid fawn covert twill with a dry, hard surface. The top collar (the hatched collar area, front and back) in brown velvet. The rows of stitching at cuffs and hem as drawn, tonal. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with mid fawn and a self or brown velvet collar."
+      },
+      {
+        "field": "summary",
+        "quote": "in fawn or olive-brown covert twill"
+      }
+    ]
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "garment_id": "mickey-mouse-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the Type I vapor barrier boot as a grossly oversized, inflated-looking rubber boot: the foot is wide and fat, the rounded toe box rises in a big swollen dome nearly as tall as the instep, and the walls look thick and puffy all over, far bulkier than any leather boot. Shaft about 11 inches tall to mid-calf with six pairs of eyelets and open lacing. One small round screw valve on the outer side of the shaft near the ankle, shown only in the side view. Smooth one-piece molded rubber with no stitching lines, sole with a shallow tread. No pull loop, no text or markings.",
+  "edits": [
+    "Make the toe box and the lower foot much fatter and rounder, bulging outward well beyond the sole edge like an inflated balloon, in both views. Keep everything else."
+  ],
+  "status": "approved",
+  "notes": "checked: Type I, bulbous swollen toe box, ~11in molded rubber shaft, 6 eyelet pairs open lacing (top view shows 4), screw valve on outer side, no stitching, plain toe, no pull loop, no stencil text. Bulk reads moderate rather than extreme",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9982
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          92,
+          95,
+          577,
+          911
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          641,
+          70,
+          880,
+          934
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "vapor-barrier-insulation",
+        "kind": "lining",
+        "label": "Sealed vapor-barrier insulation",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Sealed airtight between the inner and outer rubber walls, so the internal insulation layers are not visible.",
+        "placements": []
+      },
+      {
+        "id": "natural-rubber",
+        "kind": "fabric",
+        "label": "Natural rubber",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth molded black natural rubber forms the entire boot upper and lower.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              430,
+              210,
+              530,
+              440
+            ],
+            "marker": [
+              480,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              375,
+              176,
+              585,
+              474
+            ],
+            "crop_garment": 0.819
+          }
+        ]
+      },
+      {
+        "id": "direct-molded-sole",
+        "kind": "construction",
+        "label": "Direct-molded sole",
+        "visible": true,
+        "status": "local",
+        "reason": "One-piece molded rubber sole with shallow lug tread joined directly to the upper without welt stitching.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              101,
+              773,
+              567,
+              898
+            ],
+            "marker": [
+              500,
+              845
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              100,
+              772,
+              568,
+              898
+            ],
+            "refined": true,
+            "crop": [
+              313,
+              675,
+              541,
+              1000
+            ],
+            "crop_garment": 0.622
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The drawing shows a curved toe-cap seam across the toe box in both views rather than a plain seamless toe.",
+        "placements": []
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Rows of punched metal eyelets with criss-crossed laces and no speed hooks running up the front opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              257,
+              214,
+              405,
+              639
+            ],
+            "marker": [
+              384,
+              387
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              257,
+              213,
+              405,
+              637
+            ],
+            "refined": true,
+            "crop": [
+              139,
+              153,
+              523,
+              700
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              384,
+              817,
+              626
+            ],
+            "marker": [
+              758,
+              484
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              700,
+              384,
+              818,
+              626
+            ],
+            "refined": true,
+            "crop": [
+              648,
+              348,
+              869,
+              662
+            ],
+            "crop_garment": 0.838
+          }
+        ]
+      },
+      {
+        "id": "air-pressure-release-valve",
+        "kind": "detail",
+        "label": "Air-pressure release valve",
+        "visible": true,
+        "status": "local",
+        "reason": "Small round screw-type air-pressure release valve mounted on the outer side of the lower shaft near the ankle.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              438,
+              501,
+              490,
+              592
+            ],
+            "marker": [
+              464,
+              547
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              384,
+              433,
+              544,
+              660
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      },
+      {
+        "id": "stenciled-markings",
+        "kind": "detail",
+        "label": "Stenciled name and contract stamp",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No stenciled text, service markings, or contract stamps are drawn on the boot.",
+        "placements": []
+      },
+      {
+        "id": "bulbous-upper",
+        "kind": "upper",
+        "label": "Bulbous insulated upper",
+        "visible": true,
+        "status": "local",
+        "reason": "Thick rounded rubber toe and forefoot, much bulkier than the foot, on the side view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              100,
+              590,
+              320,
+              830
+            ],
+            "marker": [
+              165,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              67,
+              507,
+              353,
+              913
+            ],
+            "crop_garment": 0.641
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "bunny-boot",
+        "tells": []
+      },
+      {
+        "garment_id": "pac-boot",
+        "tells": [
+          {
+            "feature": "air-pressure release valve on the outer side of the shaft",
+            "component_id": "air-pressure-release-valve",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              438,
+              501,
+              490,
+              592
+            ],
+            "marker": [
+              464,
+              547
+            ],
+            "crop": [
+              384,
+              433,
+              544,
+              660
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "wellington-boot/air-pressure release valve on the outer side of the shaft"
+            ]
+          },
+          {
+            "feature": "continuous molded rubber upper shaft from sole to top without a separate leather upper",
+            "component_id": "natural-rubber",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              430,
+              210,
+              530,
+              440
+            ],
+            "marker": [
+              480,
+              325
+            ],
+            "crop": [
+              375,
+              176,
+              585,
+              474
+            ],
+            "crop_garment": 0.819
+          }
+        ]
+      },
+      {
+        "garment_id": "wellington-boot",
+        "tells": [
+          {
+            "feature": "front eyelet lacing up the shaft",
+            "component_id": "eyelet-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              257,
+              213,
+              405,
+              637
+            ],
+            "marker": [
+              384,
+              387
+            ],
+            "crop": [
+              139,
+              151,
+              523,
+              699
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "feature": "air-pressure release valve on the outer side of the shaft",
+            "component_id": "air-pressure-release-valve",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              438,
+              501,
+              490,
+              592
+            ],
+            "marker": [
+              464,
+              547
+            ],
+            "crop": [
+              384,
+              433,
+              544,
+              660
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "pac-boot/air-pressure release valve on the outer side of the shaft"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 111.4,
+      "usage": {
+        "prompt": 4526,
+        "output": 826,
+        "thinking": 15052
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The entire boot, upper, shaft, eyelet facings and molded sole, in black rubber. Laces and eyelets as drawn, neutral. The round air-pressure valve on the outer side as drawn, neutral. Inside of the shaft opening as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "A huge black rubber lace-up boot"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Black, oil-resistant rubber"
+      },
+      {
+        "field": "editorial.keep[4]",
+        "quote": "Black rubber."
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Rubber all the way from sole to collar, molded in one with the sole."
+      }
+    ]
+  }
+}

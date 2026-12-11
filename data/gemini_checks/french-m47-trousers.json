@@ -1,0 +1,175 @@
+{
+  "garment_id": "french-m47-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:28:54+00:00",
+  "seconds": 125.9,
+  "usage": {
+    "prompt": 1988,
+    "output": 6330,
+    "thinking": 8788
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 7,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "French military living-history reference L'agenda de l'histoire vivante confirms that the post-war French Army replaced its disparate mix of pre-war and foreign kit with the tenue toutes armes (TTA) modèle 1947, strongly inspired by the US M-1943 uniform after 1944 British-pattern trials fell short. The Musée de l'Armée's 2011 annual report documents an Indochina-era modèle 1947 combat trouser in its collection, and uniformology summaries (citing Histoire & Collections) likewise link the standard TTA 47 to the US M-1943 rather than US paratrooper trousers.",
+      "suggested_text": "Designed and issued by the French Army after the Second World War. In 1945 French soldiers wore a mix of pre-war French, American-supplied and foreign kit, and the M-47 'tenue toutes armes' (TTA, the all-arms field uniform) was introduced to replace it with one standard uniform across branches. French military uniformology traces its design primarily to the US M-1943 field uniform, adapted with buttons and large bellowed thigh cargo pockets.",
+      "evidence": [
+        {
+          "title": "La tenue toutes armes modèle 1947 de l'armée française - L'agenda de l'histoire vivante",
+          "url": "https://www.reconstit.fr/tenuetta47/",
+          "kind": "writeup",
+          "says": "Post-war French troops wore disparate older and foreign uniforms; after 1944 British-pattern uniforms showed their limits, the Intendance turned to the US M-1943 uniform, which strongly inspired the new TTA 1947."
+        },
+        {
+          "title": "Rapport d'activité 2011 - Musée de l'Armée",
+          "url": "https://www.musee-armee.fr/fileadmin/user_upload/Documents/Rapports-Activites/MA_Rapport-Activite-2011.pdf",
+          "kind": "museum",
+          "says": "Records the acquisition of a modèle 1947 combat trouser (inv. 2011.8.1) worn by a French colonial soldier in Indochina."
+        },
+        {
+          "title": "Combat uniform - Wikipedia (citing Officiers et Soldats de l'Armée Française 1943–1956, Histoire & Collections)",
+          "url": "https://en.wikipedia.org/wiki/Combat_uniform",
+          "kind": "book",
+          "says": "Documents the Modèle 1947 combat uniform's production and service through the 1960s until its replacement by the Modèle 1964."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Early type",
+      "verdict": "supported",
+      "finding": "L'agenda de l'histoire vivante resolves the button-count dispute against Heddels: early M-47 trousers (modèle 1947 and 47/50) featured two waistband buttons—hidden on the 47/50—before the 1959 modification reduced the waistband to a single button. Plain cotton twill, a deep rise, and a wide straight leg are consistently documented for the early type.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "La tenue toutes armes modèle 1947 de l'armée française - L'agenda de l'histoire vivante",
+          "url": "https://www.reconstit.fr/tenuetta47/",
+          "kind": "writeup",
+          "says": "The 47/50 waistband closure has two hidden buttons, whereas the 1959 modification reduced the waistband to a single button."
+        },
+        {
+          "title": "日本人對M-47軍褲為之瘋狂，全因為宇多田光？ - MiLK",
+          "url": "https://www.milk.com.hk/m-47-pants/",
+          "kind": "writeup",
+          "says": "Summarizes the early M-47 as cotton twill with a wide silhouette, contrasted with the later herringbone, slimmer-cut model."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Late type",
+      "verdict": "supported",
+      "finding": "L'agenda de l'histoire vivante identifies the final standard variant as the pantalon modèle 1947 modifié 1959 (TTA 47/59), confirming that the 1959 update shortened the waistband and reduced it to a single top button, resolving the dispute with Heddels. Histoire & Collections (via Wikipedia) and militaria records also confirm the use of herringbone twill (toile chevron) during the 1960s production run.",
+      "suggested_text": "Officially the modèle 1947 modifié 1959 (TTA 47/59). Usually herringbone twill (HBT), with a shorter waistband closed by a single top button and a leg that tapers toward the ankle, looking cleaner and slimmer than the early type. Late pairs, especially deadstock, are the ones most often sold today.",
+      "evidence": [
+        {
+          "title": "La tenue toutes armes modèle 1947 de l'armée française - L'agenda de l'histoire vivante",
+          "url": "https://www.reconstit.fr/tenuetta47/",
+          "kind": "writeup",
+          "says": "The ultimate version, modèle 1947 modifié 1959, features a shortened waistband with only a single button."
+        },
+        {
+          "title": "Combat uniform - Wikipedia (citing Officiers et Soldats de l'Armée Française 1943–1956, Histoire & Collections)",
+          "url": "https://en.wikipedia.org/wiki/Combat_uniform",
+          "kind": "book",
+          "says": "Notes production of Modèle 1947 uniforms in water-repellent and herringbone fabric into the late 1960s."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Modern reproductions",
+      "verdict": "contradicted",
+      "finding": "Both fabric descriptions are inaccurate. Stockists for orSlow's M-47 French Army Cargo Pants (lot 03-5247-76) specify heavyweight 100% cotton herringbone twill rather than cotton sateen, while Arzak Kamakura's own product guide for OUTIL's PANTALON BLESLE states it is made from an 85% cotton / 15% hemp canvas modeled on a rare transitional canvas M-47, explicitly distinct from herringbone.",
+      "suggested_text": "Close copies by Japanese and European brands, such as orSlow's M-47 in cotton herringbone twill and OUTIL's PANTALON BLESLE in a cotton-hemp canvas. They come in shorter inseams; originals are hard to shorten because the ankle tab has to be moved up.",
+      "evidence": [
+        {
+          "title": "orSlow M-47 FRENCH ARMY CARGO PANTS (ARMY GREEN) - unexpected store",
+          "url": "https://unexpected-store.com/products/orslow-m-47-french-army-cargo-pants-army-green",
+          "kind": "retailer",
+          "says": "Lists orSlow Lot 03-5247-76 M-47 French Army Cargo Pants in thick cotton herringbone fabric."
+        },
+        {
+          "title": "03-5247 M-47 Army Green French Army Cargo Pants - MODE MAN",
+          "url": "https://en.mode-man.com/product/03-5247-m-47-army-green-french-army-cargo-pants/7067/",
+          "kind": "retailer",
+          "says": "Specifies 100% cotton herringbone twill for orSlow 03-5247 M-47 French Army Cargo Pants."
+        },
+        {
+          "title": "OUTIL/Uti M47 CARGO PANTS - Arzak Kamakura",
+          "url": "https://arzachstore.jp/.en/editorial/outil_m47_blog",
+          "kind": "retailer",
+          "says": "PANTALON BLESLE is based on a rare transitional canvas M-47 model in an 85% cotton / 15% hemp blend, and notes that original M-47 hems require moving the ankle adjuster to shorten."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[0] 1990s-2000s Martin Margiela",
+      "verdict": "supported",
+      "finding": "A museum archive record from ModeMuseum Provincie Antwerpen (MoMu) via the Europeana Fashion Portal confirms that Maison Martin Margiela's A/W 1998/1999 collection transformed used military garments into 'army trousers (worn inside out)', presented on marionettes rather than live models. Maison Margiela's official online store continues to offer cotton cargo trousers, though without explicit M-47 branding.",
+      "suggested_text": "In Maison Martin Margiela's Autumn/Winter 1998–99 collection (famously presented on marionettes rather than live models), the house transformed used military garments into army trousers worn inside out, which vintage collectors identify as reworked French M-47s and credit with boosting the trousers' cult status. Maison Margiela continues to sell military-inspired cotton cargo trousers.",
+      "evidence": [
+        {
+          "title": "Maison Martin Margiela : Collection A/W 1998/1999 - Europeana Fashion Portal (MoMu Antwerp)",
+          "url": "https://portal.fashionheritage.eu/record/a/fd98a2db5058b89439426d5f4bbd1b2d9dd5f0984cd23fe614da8417b2735f5c",
+          "kind": "museum",
+          "says": "Documents that in A/W 1998/1999, 'Various used military garments have been transformed into army trousers (worn inside out), army shirts with a displaced shoulder line.'"
+        },
+        {
+          "title": "Olive Cotton Cargo Trousers | Maison Margiela Official",
+          "url": "https://www.maisonmargiela.com/en-us/cotton-cargo-trousers-S51KA0621M35900710.html",
+          "kind": "maker",
+          "says": "Official Maison Margiela store listing for olive cotton cargo trousers."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 2010s Japanese vintage and 'Euro military'",
+      "verdict": "no_better_source",
+      "finding": "L'agenda de l'histoire vivante independently confirms that French M-47 stocks were rapidly depleted in recent years due to fashion demand in Asia, and Hong Kong fashion magazine MiLK documents Japanese collectors' fixation on the M-47 and rising deadstock prices. However, no canonical or authoritative fashion-history source was found specifically linking the M-47 to Popeye magazine's 'City Boy' look.",
+      "suggested_text": "Japanese vintage shops made the M-47 a centrepiece of 'Euro military' (European army surplus worn as everyday clothes) alongside French M-52 chinos and M-64 trousers. Fashion demand from Japan and East Asia rapidly depleted French surplus stocks of deadstock pairs and drove prices steadily higher.",
+      "evidence": [
+        {
+          "title": "La tenue toutes armes modèle 1947 de l'armée française - L'agenda de l'histoire vivante",
+          "url": "https://www.reconstit.fr/tenuetta47/",
+          "kind": "writeup",
+          "says": "Notes that French stocks of the modèle 1947 uniform were exhausted very quickly in recent years, notably due to fashion demand in Asian countries."
+        },
+        {
+          "title": "日本人對M-47軍褲為之瘋狂，全因為宇多田光？ - MiLK",
+          "url": "https://www.milk.com.hk/m-47-pants/",
+          "kind": "writeup",
+          "says": "Describes Japan's intense collector enthusiasm for French M-47 trousers and the scarcity and rising cost of smaller Asian-fit vintage pairs."
+        }
+      ]
+    },
+    {
+      "field": "often_confused_with[1] french-m64-trousers",
+      "verdict": "disputed",
+      "finding": "French military references (L'agenda de l'histoire vivante and La Tranchée Militaire) confirm that the M-64 uses ankle drawcords (lacets) rather than button tabs and is made in dense 300 g/m² cotton sateen ('Satin 300'). However, the claim that M-64 trousers have 'no back pockets' is disputed: while deadstock French Air Force M-64s sold by vintage dealers lack back pockets, La Tranchée Militaire and surplus records document Army M-64 trousers with one or two back pockets.",
+      "suggested_text": "Check the hem and the fabric. The M-64 has ankle drawcords instead of button tabs and is made of a smooth, dense 300 g/m² cotton sateen ('Satin 300'), whereas the M-47 has button ankle tabs, two flapped back pockets, and matte cotton twill or herringbone. Back-pocket layouts on the M-64 vary by branch and contract (some pairs lack them, while others have one or two).",
+      "evidence": [
+        {
+          "title": "Les tenues de combat de l'armée française 1964-2000 - L'agenda de l'histoire vivante",
+          "url": "https://www.reconstit.fr/2020/11/01/les-tenues-de-combat-de-l-arm%C3%A9e-fran%C3%A7aise-1964-2000/",
+          "kind": "writeup",
+          "says": "Describes the M-64 all-arms trousers as using ankle drawstrings (lacets) and 300 g/m² cotton sateen ('Satin 300')."
+        },
+        {
+          "title": "Tenues de combat françaises - La Tranchée Militaire",
+          "url": "https://www.latrancheemilitaire.com/blog/tenues-de-combat-francaises/",
+          "kind": "writeup",
+          "says": "Notes the M-64 ('satin 300') has a tight, slightly glossy moleskin-like 300 g/m² weave, ankle laces, two cargo pockets, two slash pockets, and a back pocket."
+        },
+        {
+          "title": "1970's FRENCH AIRFORCE FIELD CARGO PANTS M64 DEADSTOCK - ARZACH KAMAKURA",
+          "url": "https://arzachstore.com/en/products/1970s-french-airforce-field-cargo-pants-m64-deadstock",
+          "kind": "retailer",
+          "says": "Describes deadstock 1970s French Air Force M-64 trousers in Satin 300 with ankle drawstrings and no back pockets."
+        }
+      ]
+    }
+  ]
+}

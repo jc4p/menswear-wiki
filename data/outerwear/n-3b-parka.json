@@ -1,0 +1,547 @@
+{
+  "id": "n-3b-parka",
+  "name": "N-3B Parka",
+  "aka": [
+    "Snorkel parka",
+    "N3B",
+    "Parka, Extreme Cold Weather, Type N-3B"
+  ],
+  "category": "coat",
+  "type": "parkas-shells",
+  "lineage": [
+    "military",
+    "flight"
+  ],
+  "style_tags": [
+    "military",
+    "hip-hop",
+    "streetwear",
+    "heritage"
+  ],
+  "length": "thigh",
+  "formality": 2,
+  "summary": "A thigh-length US Air Force extreme-cold parka in sage-green nylon with a heavy insulated lining and an attached fur-trimmed hood that zips up past the face into a tunnel, the 'snorkel'. It is the most practical casual coat for a hard winter and looks best plain: sage green, a full ruff, straight trousers and heavy boots. It looks wrong over tailoring and silly above freezing.",
+  "era": {
+    "start_year": 1952,
+    "end_year": null,
+    "text": "Specified for the US Air Force in 1952 as a revision of the N-3A. Spec 6279 first covered the N-3A in 1950-51, and its 'A' revision, dated 27 May 1952, made it the Type N-3B. The spec was still being revised in 2003 (MIL-DTL-6279M), and the parka is still made commercially.",
+    "sources": [
+      "usaf-spec-index-1951",
+      "usaf-spec-index-1952",
+      "mil-dtl-6279m"
+    ],
+    "confidence": "primary",
+    "note": "Air Force spec indexes (snippets only) list MIL-J-6279 as the Type N-3A (26 Dec 1950, amended 27 Apr 1951) and MIL-J-6279A as the Type N-3B (27 May 1952); a spec date is not an issue date. Heddels' 'originally issued in 1958' is too late; Wikipedia's 'early 1950s' fits."
+  },
+  "origin": {
+    "text": "A US Air Force design. Its first military title was 'Jacket, Air Crew, Heavy, Attached Hood, Type N-3B' under spec MIL-J-6279A (1952). The spec later became MIL-P-6279 and then MIL-DTL-6279, and the title became 'Parka, Extreme Cold Weather, Type N-3B'. Alpha Industries began making it in 1959, two months after the company was founded in Knoxville, Tennessee, and calls it its first jacket for the US military.",
+    "sources": [
+      "usaf-spec-index-1952",
+      "mil-dtl-6279m",
+      "alpha-n-3b-heritage"
+    ],
+    "confidence": "primary",
+    "note": "The 1952 title is from the Air Force spec index; the later title and spec numbers from MIL-DTL-6279M (2003), which supersedes MIL-P-6279L. The 1959 start is from Alpha's own product history."
+  },
+  "spec_id": "MIL-DTL-6279",
+  "designed_for": {
+    "text": "Air Force flight crews and ground crews working in extreme cold, like Arctic bases. The hood can zip shut past the face, leaving only a small fur-ringed tunnel to see through.",
+    "sources": [
+      "usaf-spec-index-1952",
+      "mil-dtl-6279m",
+      "alpha-n-3b-heritage",
+      "heddels-cold-weather"
+    ],
+    "confidence": "primary",
+    "note": "The 1952 title calls it an air crew jacket; the 2003 spec says Defense Department personnel in the 'very cold temperature zone'. Alpha says 'air force ground and crew members'. Heddels describes the snorkel hood."
+  },
+  "temp_spec": {
+    "min_f": -65,
+    "max_f": 14,
+    "label": "DoD very cold temperature zone",
+    "sources": [
+      "mil-dtl-6279m"
+    ],
+    "confidence": "primary",
+    "note": "MIL-DTL-6279M section 6.1: 'intended to be worn in the very cold temperature zone 14° to -65'. No unit is printed; Fahrenheit is assumed, matching the MA-1 spec's 14 °F intermediate-zone boundary. Wikipedia gives -60 °F; Buzz Rickson's labels its reproduction 'Heavy Zone', a phrase the specs don't use."
+  },
+  "temp_practical": {
+    "min_f": -5,
+    "max_f": 35,
+    "note": "Overkill above freezing unless you stand still outside a lot. Down to about 10 °F a sweater underneath is enough. Toward 0 °F and below you need a thermal base layer and a fleece or thick wool sweater, plus a hat and gloves, with the hood zipped up. Many fashion versions are lighter than the military one, so take 10-15 °F off the low end for those."
+  },
+  "components": {
+    "collar": [
+      "fur-trimmed-snorkel-hood"
+    ],
+    "closure": [
+      "center-zip",
+      "button-loop-storm-flap",
+      "inner-wind-flap"
+    ],
+    "pocket": [
+      "vertical-handwarmer-pocket",
+      "snap-flap-slash-pocket",
+      "sleeve-utility-pocket"
+    ],
+    "lining": [
+      "quilted-lining"
+    ],
+    "fabric": [
+      "nylon-shell"
+    ],
+    "cuff": [
+      "inner-knit-storm-cuff"
+    ],
+    "detail": [
+      "elbow-patches"
+    ],
+    "waistband": [
+      "drawcord-waist"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Military issue N-3B",
+      "years": "1950s-2000s",
+      "differences": "Plain sage green, with a shell-coloured lining over thick insulation instead of a bright quilted lining. Early ones had a silky nylon shell, wool pile insulation and real fur on the hood. Later ones moved to polyester batting, a cotton-nylon shell in some lots, and synthetic fur. The 2003 spec calls for synthetic fur trim and a sage-green synthetic mouton hood lining. That spec, like the 1987 one, makes the fur trim white; the knit cuffs, set inside the sleeves, are sage green, and the elbow patches are cut from the shell fabric.",
+      "sources": [
+        "wiki-parka",
+        "alpha-n-3b-heritage",
+        "mil-dtl-6279m",
+        "heddels-cold-weather",
+        "mil-p-6279k",
+        "mil-j-8279g"
+      ],
+      "confidence": "secondary",
+      "note": "Wikipedia dates the switch from wool padding to polyester to the mid-1970s and says Vietnam-era hoods had real fur. Heddels says early parkas were 'olive grey'; Alpha says the N-3B was first offered in midnight blue. Neither colour claim has primary support.",
+      "swatch": [
+        {
+          "name": "sage green",
+          "hex": "#95A08F",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Civilian snorkel parka",
+      "years": "1970s-1980s",
+      "differences": "Civilian copies in navy, green, brown, maroon, grey, bright orange and other colours, most with an orange diamond-quilted nylon lining and fake fur round the hood. Lord Anthony made them in Britain in the 1980s.",
+      "sources": [
+        "wiki-parka",
+        "camolots-n-3b",
+        "granite-city-ad-1973",
+        "vam-snorkel-parka-1976"
+      ],
+      "confidence": "secondary",
+      "note": "Colours, the orange diamond-quilted lining and the Lord Anthony parka come from Wikipedia; Camolots (a surplus retailer) gives the same colours and orange linings. The 1973 Granite City ad shows civilian 'Air Force' snorkel parkas with nylon shells and quilted linings; the V&A's 1976 child's parka has a fur-fabric hood.",
+      "swatch": []
+    },
+    {
+      "name": "Alpha Industries N-3B (current)",
+      "years": "undated-present",
+      "differences": "Alpha's current N-3B has a water-resistant nylon shell, a channel-quilted nylon lining, polyester fill, a faux-mouton-lined hood with removable faux fur, and the MA-1-style utility pocket on the sleeve. The heritage version comes in sage green and black.",
+      "sources": [
+        "alpha-n-3b-heritage",
+        "alpha-ways-to-wear-n3b"
+      ],
+      "confidence": "primary",
+      "note": "Materials and features from Alpha's own product page; colours from Alpha's styling feature. No source dates Alpha's first civilian N-3B.",
+      "short_name": "Current Alpha",
+      "swatch": []
+    },
+    {
+      "name": "Japanese reproductions",
+      "years": "1990s-present",
+      "differences": "Close copies of early military and period civilian parkas by Japanese makers such as Buzz Rickson's, which was set up in 1993 and is best known for flight jackets. Its N-3B uses a wool-cotton pile interlining like the early issue parkas.",
+      "sources": [
+        "buzz-ricksons-n-3b",
+        "heddels-buzz-ricksons"
+      ],
+      "confidence": "primary",
+      "note": "Materials from Buzz Rickson's own product page (Lot BR14875, a civilian-model copy); founding year from Heddels.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1970s-1980s",
+      "scene": "Schoolchildren in Britain and the US",
+      "text": "Cheap civilian 'snorkel parkas' in nylon with fake-fur hoods became a standard winter coat for children. US newspaper ads from 1973 sell boys' 'Air Force' snorkel parkas in sizes 8-18, and the V&A holds a British child's snorkel parka made in 1976.",
+      "sources": [
+        "vam-snorkel-parka-1976",
+        "granite-city-ad-1973"
+      ],
+      "confidence": "primary",
+      "note": "The V&A record (MISC.588-1992) is a child's brown nylon parka with a fur-fabric hood, probably British, 1976. The Granite City Press-Record ad (Illinois, 29 Nov 1973) is one of many US store ads for them.",
+      "who": "Schoolchildren in Britain, US",
+      "short": "Cheap nylon snorkel parkas with fake-fur hoods became a standard children's winter coat."
+    },
+    {
+      "decades": "1990s",
+      "scene": "New York hip-hop",
+      "text": "Hip-hop took up the three-quarter-length snorkel parka as a winter coat. Complex lists Redman, Jay-Z and Rakim among its best-known wearers. Alpha's brand chief says 1990s New York hip-hop wore the M-65 in the warmer months and switched to parkas in winter.",
+      "sources": [
+        "complex-hiphop-jackets",
+        "highsnobiety-parka"
+      ],
+      "confidence": "secondary",
+      "note": "Complex's 'Subzero Snorkel' entry names the style, not the N-3B or Alpha. The Highsnobiety quote is from Alpha's chief brand officer, so it's a maker's claim.",
+      "who": "New York hip-hop",
+      "short": "Redman, Jay-Z, Rakim wore it; Alpha says M-65s in warm months, parkas in winter."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "n-3a-parka",
+      "relation": "predecessor",
+      "note": "Air Force 'air crew, heavy, attached hood' jacket specified in 1950-51 under MIL-J-6279. That spec's 1952 'A' revision turned it into the N-3B.",
+      "sources": [
+        "usaf-spec-index-1951",
+        "usaf-spec-index-1952"
+      ]
+    },
+    {
+      "garment_id": "n-2b-parka",
+      "relation": "sibling",
+      "note": "Waist-length version from the same period, with knit cuffs and waistband, a split hood that zips together, and pass-through pockets.",
+      "sources": [
+        "heddels-cold-weather"
+      ]
+    },
+    {
+      "garment_id": "m-65-fishtail-parka",
+      "relation": "sibling",
+      "note": "The Army's cold-weather parka from the Korean War on (the M-51, then the M-65 from 1968), with a button-in liner and a split tail. It has its own fashion history with the mods.",
+      "sources": [
+        "wiki-parka",
+        "highsnobiety-parka"
+      ]
+    },
+    {
+      "garment_id": "ma-1",
+      "relation": "sibling",
+      "note": "USAF nylon flight jacket of the same era. The N-3B carries a pen-slotted utility pocket on the left sleeve, which Alpha calls its 'MA-1 utility pocket', and was specified for the very cold zone.",
+      "sources": [
+        "alpha-n-3b-heritage",
+        "mil-dtl-6279m"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "m-65-fishtail-parka",
+      "how_to_tell_apart": "Look at the hem and the hood. The fishtail has a long split tail at the back that ties round the legs and a button-in liner, and on the M-65 the hood detaches. The N-3B has a straight hem with a drawcord at the waist, a fur-trimmed hood built into the shell, and a front storm flap that fastens with buttons through loops.",
+      "sources": [
+        "wiki-parka",
+        "highsnobiety-parka",
+        "mil-dtl-6279m"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Long split tail** tied round the legs, and a button-in liner.",
+      "tell_component": "fishtail-hem"
+    },
+    {
+      "garment_id": "n-2b-parka",
+      "how_to_tell_apart": "Look at the length and the cuffs. The N-2B stops at the waist with a knit waistband and knit cuffs. The N-3B reaches mid-thigh and has a drawcord waist and plain sleeves with knit cuffs hidden inside.",
+      "sources": [
+        "heddels-cold-weather",
+        "mil-dtl-6279m",
+        "alpha-n-3b-heritage"
+      ],
+      "tell_short": "**Stops at the waist** with a knit waistband and knit cuffs."
+    }
+  ],
+  "notable_makers": [
+    "Alpha Industries",
+    "Lord Anthony",
+    "Buzz Rickson's"
+  ],
+  "sources": [
+    {
+      "key": "mil-dtl-6279m",
+      "kind": "spec",
+      "title": "MIL-DTL-6279M, Detailed Specification: Parka, Extreme Cold Weather, Type N-3B (9 December 2003), via EverySpec",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-DTL/MIL-DTL-6279M_39241/"
+    },
+    {
+      "key": "heddels-cold-weather",
+      "kind": "writeup",
+      "title": "6 US Military Cold Weather Jackets (Heddels, 2019)",
+      "url": "https://www.heddels.com/2019/01/6-us-military-cold-weather-jackets/"
+    },
+    {
+      "key": "wiki-parka",
+      "kind": "writeup",
+      "title": "Parka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Parka"
+    },
+    {
+      "key": "complex-hiphop-jackets",
+      "kind": "writeup",
+      "title": "The 20 Coolest Types of Jackets in Hip-Hop History (Complex, 2014)",
+      "url": "https://www.complex.com/style/2014/01/20-coolest-types-jackets-hip-hop-history/carhartt"
+    },
+    {
+      "key": "highsnobiety-parka",
+      "kind": "writeup",
+      "title": "The History of Parka Coats: From The Military to Mods, and Beyond (Highsnobiety, Tom Barker)",
+      "url": "https://www.highsnobiety.com/p/history-parka-coat-military-to-mods"
+    },
+    {
+      "key": "buzz-ricksons-n-3b",
+      "kind": "maker",
+      "title": "Lot No. BR14875 / Type N-3B 'Buzz Rickson Mfg. Co.' (Buzz Rickson's)",
+      "url": "https://www.buzzricksons.jp/news/3181"
+    },
+    {
+      "key": "alpha-n-3b-heritage",
+      "kind": "maker",
+      "title": "N-3B Parka (Heritage), product page with product history (Alpha Industries)",
+      "url": "https://www.alphaindustries.com/products/mjn31000c1-n-3b-parka-heritage"
+    },
+    {
+      "key": "usaf-spec-index-1951",
+      "kind": "archive",
+      "title": "Index of Specifications and Related Publications Used by U.S. Air Force, Military Index (1951) and Index of Military Specifications and Standards (1951): MIL-J-6279 entries for the Type N-3A, Google Books search snippets",
+      "url": "https://www.google.com/books/feeds/volumes?q=%226279%22+%22N-3A%22"
+    },
+    {
+      "key": "usaf-spec-index-1952",
+      "kind": "archive",
+      "title": "Index of Specifications and Related Publications Used by U.S. Air Force, Military Index (1952 and October 1954): MIL-J-6279A and 6279B entries for the Type N-3B, Google Books search snippets",
+      "url": "https://www.google.com/books/feeds/volumes?q=%22Attached+Hood%22+%22Type+N-3B%22"
+    },
+    {
+      "key": "vam-snorkel-parka-1976",
+      "kind": "museum",
+      "title": "Parka, for a child, nylon and fur fabric, probably UK, 1976 (V&A, MISC.588-1992)",
+      "url": "https://collections.vam.ac.uk/item/O1124392/"
+    },
+    {
+      "key": "granite-city-ad-1973",
+      "kind": "archive",
+      "title": "Granite City Press-Record, 29 November 1973: store ad for boys' 'Air Force' snorkel parkas (Internet Archive)",
+      "url": "https://archive.org/details/GCPR.1973.11.29"
+    },
+    {
+      "key": "vice-timberland-hiphop",
+      "kind": "writeup",
+      "title": "How Hip-Hop Coopted a Boot Made for Construction Workers (Vice, quoting Nelson George's Hip Hop America)",
+      "url": "https://www.vice.com/en/article/how-hip-hop-coopted-a-boot-made-for-construction-workers"
+    },
+    {
+      "key": "camolots-n-3b",
+      "kind": "retailer",
+      "title": "History of the N-3B Snorkel Parka (Camolots)",
+      "url": "https://www.camolots.com/collections/history-of-the-n-3b-snorkel-parka"
+    },
+    {
+      "key": "alpha-ways-to-wear-n3b",
+      "kind": "maker",
+      "title": "Ways to Wear: N-3B Parka (Alpha Industries blog)",
+      "url": "https://www.alphaindustries.com/blogs/alpha-stories-military/ways-to-wear-n3b"
+    },
+    {
+      "key": "heddels-buzz-ricksons",
+      "kind": "writeup",
+      "title": "Buzz Rickson's: Exacting Reproduction Garments (Heddels, 2019)",
+      "url": "https://www.heddels.com/2019/05/buzz-ricksons-exacting-reproduction-garments/"
+    },
+    {
+      "key": "mil-p-6279k",
+      "kind": "spec",
+      "title": "MIL-P-6279K, Military Specification: Parka, Extreme Cold Weather, Type N-3B (15 March 1987)",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-P/MIL-P-6279K_39243/"
+    },
+    {
+      "key": "mil-j-8279g",
+      "kind": "spec",
+      "title": "MIL-J-8279G, Military Specification: Jacket, Flyer's, Intermediate, Type MA-1",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-8279G_9439/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Air Force crews flying from and working on bases in the deep cold needed a coat built for it.[^usaf-spec-index-1952][^mil-dtl-6279m][^alpha-n-3b-heritage] In May 1952 the Air Force revised its N-3A parka and called the result the Type N-3B.[^usaf-spec-index-1951][^usaf-spec-index-1952] Its hood zipped up past the face into a small fur-ringed tunnel, which is where the name snorkel parka comes from.[^heddels-cold-weather] Alpha Industries began making it in 1959, two months after the company was founded in Knoxville, and calls it its first jacket for the US military.[^alpha-n-3b-heritage]\n\nOff the base, cheaper copies in nylon with fake-fur hoods became an ordinary children's winter coat.[^wiki-parka] A 1973 Illinois newspaper ad sells boys' 'Air Force' snorkel parkas, and the V&A keeps a child's one, probably British, from 1976.[^granite-city-ad-1973][^vam-snorkel-parka-1976] In the 1990s New York hip-hop took up the snorkel parka, with Redman and Jay-Z among its best-known wearers.[^complex-hiphop-jackets] By Alpha's own account, the city wore the M-65 in the warmer months and switched to parkas for winter.[^highsnobiety-parka]\n\nThe military spec was still being revised in 2003, for the Defense Department's 'very cold' zone.[^mil-dtl-6279m] Alpha still makes it today, in sage green and black.[^alpha-n-3b-heritage]",
+    "fit": "Buy it to go over a thick sweater, not a T-shirt. Try it on in the knit you'll wear underneath: the shoulder can sit a little past your own, the chest should zip without pulling, and the sleeves should reach the base of your thumb with your arms out. The hem has to cover the seat; a cropped N-3B loses the warmth and the proportion at once and turns into a puffy bomber.\n\nDon't go too big either. A parka two sizes up with the drawcord left loose hangs like a sleeping bag. Pull the waist cord in a little so the coat has a shape. If you want it oversized, let it get longer as well as wider, down toward the knee; extra width on a short body just looks boxy.",
+    "wearing": "It is heavy on top, so it needs weight below: straight or slightly wide jeans like [[levis-501xx]], [[carhartt-b01-double-knee]] or [[corduroy-trousers]], and a chunky boot such as the [[timberland-6-inch]] or a [[duck-boot]]. Skinny trousers and slim sneakers under it make a lollipop. Underneath, a [[crewneck-sweater]] or [[hooded-sweatshirt]] over a [[waffle-thermal]]; a hoodie with the hood out over the collar works well with the ruff.\n\nSage green, the Air Force colour, goes with denim, khaki, grey and black. Black is the city alternative and the better choice if the coat is your only winter outerwear. Bright colours and orange linings look like a kid's coat or a 1970s pastiche; skip them unless that is what you want. Wear it with the hood down most of the time so the ruff frames the shoulders, and zip the snorkel only when the weather asks for it. Don't put it over a suit: it is a working coat, and a [[duffle-coat]] or [[chesterfield-coat]] does the same job with tailoring. Above about 40 °F it is overkill.",
+    "keep": [
+      "A full, dense ruff round an attached hood that zips past the chin. A thin, shiny fake-fur strip cheapens the coat.",
+      "Thigh length, long enough to cover the seat.",
+      "A centre zip under a storm flap that fastens with buttons through loops.",
+      "A smooth, matte, wind-resistant shell over real insulation. A high-shine nylon looks cheap.",
+      "A drawcord at the waist, used, and knit storm cuffs hidden inside plain sleeves."
+    ],
+    "fine_to_change": [
+      "Colour: sage green first, then black, navy or a dark olive.",
+      "Synthetic fill and a channel- or diamond-quilted lining in place of wool pile.",
+      "Removing the ruff for a plainer, more modern coat. Better no ruff than a mean one.",
+      "An oversized cut, as long as the length grows with the width.",
+      "Dropping the sleeve pen pocket or elbow patches, or adding inside pockets."
+    ],
+    "no_longer": [
+      "Cut to the waist with a knit waistband and knit cuffs, it is an [[n-2b-parka]].",
+      "Cropped above the seat with no knit waistband, it is a padded bomber borrowing the hood.",
+      "A split tail that ties round the legs and a button-in liner make it an [[m-65-fishtail-parka]].",
+      "An unlined 60/40 shell with no fur and four flap pockets is a [[mountain-parka]].",
+      "Down sewn into puffed quilted rolls on the outside makes it a [[down-jacket]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "N-3B Parka",
+      "card_line": "Thigh-length Air Force extreme-cold parka with a fur-trimmed snorkel hood.",
+      "hero_mode": "rings",
+      "origin_short": "In May 1952 the US Air Force revised its N-3A parka for crews working in extreme cold. The hood zipped past the face into a fur-ringed tunnel: the 'snorkel'.",
+      "wear_short": "The most practical casual coat for a hard winter. Keep it plain: sage green, a full ruff, straight trousers with some weight and heavy boots.",
+      "formality_note": "Worn with jeans and boots rather than over a suit.",
+      "weather_note": "A sweater underneath to about 10°F; thermal and fleece toward 0°F.",
+      "third_fact_note": "Thigh length: it must cover the seat. Cropped, it's a puffy bomber.",
+      "era_note": "Specified for the US Air Force in 1952 and made commercially today.",
+      "fit_rule": "Sized over a thick sweater: the chest zips without pulling, sleeves reach the thumb, the hem covers the seat.",
+      "wearing_rule": "Weight below a heavy top: straight jeans or cords and a chunky boot. Hood down most of the time.",
+      "buying_rule": "It must reach the thigh, with a matte shell, real insulation and a full ruff on an attached snorkel hood.",
+      "signature": "**Fur-ruffed snorkel hood** fixed to a thigh-length sage nylon parka.",
+      "anatomy": [
+        {
+          "component_id": "fur-trimmed-snorkel-hood",
+          "label": "Snorkel hood",
+          "note": "Zips past the chin into a tunnel. A thin, shiny fake-fur strip cheapens the coat."
+        },
+        {
+          "component_id": "button-loop-storm-flap",
+          "label": "Button-and-loop storm flap",
+          "note": "Buttons through fabric loops over the centre zip, so it fastens with gloves on."
+        },
+        {
+          "component_id": "vertical-handwarmer-pocket",
+          "label": "Handwarmer pockets",
+          "note": "Deep, upright openings at chest-to-waist height for warming the hands."
+        },
+        {
+          "component_id": "snap-flap-slash-pocket",
+          "label": "Flapped slash pockets",
+          "note": "Angled hand pockets with a snap-down flap over each."
+        },
+        {
+          "component_id": "sleeve-utility-pocket",
+          "label": "Sleeve pen pocket",
+          "note": "MA-1 style, on Alpha's current version. Fine to drop."
+        },
+        {
+          "component_id": "drawcord-waist",
+          "label": "Waist drawcord",
+          "note": "Use it: pulled in a little, it gives the coat a shape."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "inner-knit-storm-cuff",
+          "label": "Hidden knit cuffs",
+          "note": "Knit storm cuffs sit inside plain sleeves."
+        },
+        {
+          "component_id": "quilted-lining",
+          "label": "Insulated lining",
+          "note": "Wool pile on early issue, polyester batting later; synthetic fill is fine."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Chest zips without pulling",
+          "at": {
+            "view": 0,
+            "point": [
+              305,
+              430
+            ]
+          }
+        },
+        {
+          "label": "Sleeves to thumb base",
+          "component_id": "inner-knit-storm-cuff"
+        },
+        {
+          "label": "Covers the seat",
+          "at": {
+            "view": 0,
+            "point": [
+              350,
+              930
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A [[crewneck-sweater]] or [[hooded-sweatshirt]] over a [[waffle-thermal]]; a hoodie's hood out over the collar works with the ruff.",
+          "avoid": "Just a T-shirt."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Straight or slightly wide: [[levis-501xx]], [[carhartt-b01-double-knee]] or [[corduroy-trousers]].",
+          "avoid": "Skinny trousers, which make a lollipop."
+        },
+        {
+          "slot": "Shoes",
+          "works": "A chunky boot: the [[timberland-6-inch]] or a [[duck-boot]].",
+          "avoid": "Slim sneakers."
+        },
+        {
+          "slot": "Colour",
+          "works": "Sage green first; it goes with denim, khaki, grey and black. Black is the city alternative.",
+          "avoid": "Bright colours and orange linings, unless you want 1970s pastiche."
+        },
+        {
+          "slot": "Hood",
+          "works": "Down most of the time, so the ruff frames the shoulders; zip the snorkel only when the weather asks."
+        }
+      ],
+      "outfit": [
+        "crewneck-sweater",
+        "levis-501xx",
+        "timberland-6-inch"
+      ],
+      "variants_tell": "Issue parkas are lined in the shell colour, while most civilian copies have bright orange quilting.",
+      "timeline_origin": {
+        "who": "US Air Force",
+        "short": "Spec 6279 is revised and the N-3A becomes the Type N-3B extreme-cold parka."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "It has to cover the seat, for warmth and proportion."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "deepened": true,
+  "verified": false,
+  "worn_with": [
+    {
+      "garment_id": "timberland-6-inch",
+      "note": "New York street and hip-hop dress in the 1980s and 1990s. Nelson George writes that 'the oversize parka and wool cap' had long been part of hip-hop, and that heavy winter boots worn year-round spread from corner dealers; Vice ties this to the Timberland 6-inch. George doesn't name the N-3B, but Complex lists the snorkel parka among hip-hop's coats.",
+      "sources": [
+        "vice-timberland-hiphop",
+        "complex-hiphop-jackets"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "f-1b-trousers",
+      "note": "Air Force issue: the parka was usually worn with the matching Type F-1B extreme-cold-weather trousers, later 'Trousers, Extreme Cold Weather' (MIL-T-6284).",
+      "sources": [
+        "camolots-n-3b"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "us-navy-chambray-shirt",
+      "note": "The same Alpha feature (2020s) layers the N-3B over a chambray shirt and tee for city wear.",
+      "sources": [
+        "alpha-ways-to-wear-n3b"
+      ],
+      "confidence": "anecdotal"
+    }
+  ]
+}

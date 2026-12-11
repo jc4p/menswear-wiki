@@ -1,0 +1,524 @@
+{
+  "garment_id": "souvenir-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the stray curved wrinkle lines on both sleeves near the elbows in the front and back views. Keep all embroidery and everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: striped knit rib collar/cuffs/waistband, CF zip, 2 angled welt slash pockets, raglan sleeves, embroidered dragon/tiger front and eagle/Fuji/Japan-map/tiger back, no text; edit 1 removed elbow wrinkle lines. Note: raglan sleeves are not in the entry but match the baseball-jacket cut it describes",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          17,
+          159,
+          499,
+          843
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          500,
+          159,
+          983,
+          843
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "knit-rib-collar",
+        "kind": "collar",
+        "label": "Knit rib collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Striped stretch-knit rib band collar visible around the neckline in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              189,
+              171,
+              329,
+              285
+            ],
+            "marker": [
+              212,
+              232
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              188,
+              171,
+              328,
+              284
+            ],
+            "refined": true,
+            "crop": [
+              168,
+              131,
+              350,
+              325
+            ],
+            "crop_garment": 0.703
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              673,
+              171,
+              810,
+              225
+            ],
+            "marker": [
+              741,
+              197
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              673,
+              171,
+              810,
+              224
+            ],
+            "refined": true,
+            "crop": [
+              662,
+              120,
+              822,
+              291
+            ],
+            "crop_garment": 0.62
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front metal zipper from collar to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              282,
+              265,
+              792
+            ],
+            "marker": [
+              258,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              178,
+              450,
+              338,
+              620
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "welt-slash-pocket",
+        "kind": "pocket",
+        "label": "Welt slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled single-welt hand pockets on the lower front body.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              549,
+              179,
+              685
+            ],
+            "marker": [
+              155,
+              617
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              76,
+              532,
+              236,
+              702
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is zipped closed and only a plain unquilted inner neck triangle is visible.",
+        "placements": []
+      },
+      {
+        "id": "acetate-satin",
+        "kind": "fabric",
+        "label": "Acetate satin",
+        "visible": true,
+        "status": "global",
+        "reason": "Glossy, fluid sheen rendered across the dark shell and sleeves in the coloured view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              402,
+              440,
+              472,
+              610
+            ],
+            "marker": [
+              437,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              346,
+              428,
+              528,
+              622
+            ],
+            "crop_garment": 0.693
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Striped stretch-knit ribbed cuffs at both wrists in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              32,
+              764,
+              96,
+              830
+            ],
+            "marker": [
+              64,
+              797
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              14,
+              682,
+              174,
+              852
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              904,
+              764,
+              969,
+              830
+            ],
+            "marker": [
+              936,
+              797
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              833,
+              674,
+              993,
+              845
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Striped stretch-knit ribbed band encircling the waist hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              301,
+              726,
+              392,
+              793
+            ],
+            "marker": [
+              345,
+              760
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              125,
+              727,
+              392,
+              793
+            ],
+            "refined": true,
+            "crop": [
+              266,
+              674,
+              426,
+              845
+            ],
+            "crop_garment": 0.62
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              696,
+              732,
+              786,
+              793
+            ],
+            "marker": [
+              741,
+              760
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              608,
+              727,
+              875,
+              793
+            ],
+            "refined": true,
+            "crop": [
+              661,
+              677,
+              821,
+              848
+            ],
+            "crop_garment": 0.672
+          }
+        ]
+      },
+      {
+        "id": "yokofuri-embroidery",
+        "kind": "detail",
+        "label": "Yokofuri embroidery",
+        "visible": true,
+        "status": "local",
+        "reason": "Dense shaded embroidery of a dragon and tiger on the chest and a full-back dragon, eagle, tiger, Mount Fuji and Japan map scene.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              146,
+              332,
+              236,
+              484
+            ],
+            "marker": [
+              190,
+              405
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              98,
+              309,
+              284,
+              507
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              634,
+              298,
+              853,
+              655
+            ],
+            "marker": [
+              742,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              523,
+              244,
+              958,
+              709
+            ],
+            "crop_garment": 0.906
+          }
+        ]
+      },
+      {
+        "id": "reversible-shell",
+        "kind": "detail",
+        "label": "Reversible shell",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is shown closed from the outside only, with no second finished inner shell visible.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "varsity-jacket",
+        "tells": [
+          {
+            "feature": "dense thread embroidery of animals and landscapes",
+            "component_id": "yokofuri-embroidery",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              634,
+              298,
+              853,
+              655
+            ],
+            "marker": [
+              742,
+              440
+            ],
+            "crop": [
+              523,
+              244,
+              958,
+              709
+            ],
+            "crop_garment": 0.906,
+            "crop_shared_with": [
+              "ma-1/big embroidered pictures"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "ma-1",
+        "tells": [
+          {
+            "feature": "big embroidered pictures",
+            "component_id": "yokofuri-embroidery",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              634,
+              298,
+              853,
+              655
+            ],
+            "marker": [
+              742,
+              440
+            ],
+            "crop": [
+              523,
+              244,
+              958,
+              709
+            ],
+            "crop_garment": 0.906,
+            "crop_shared_with": [
+              "varsity-jacket/dense thread embroidery of animals and landscapes"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.6,
+      "usage": {
+        "prompt": 4213,
+        "output": 1008,
+        "thinking": 5773
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black shiny satin over the body and raglan sleeves, one colour. All the embroidered motifs (dragon and tiger on the front; eagle, dragon, tiger, Mount Fuji, clouds, waves and map on the back) in dense, shaded gold embroidery, following the motif lines already in the drawing. Zip as drawn, neutral. The knit rib collar, cuffs and waistband are black, in a matte rib-knit texture; the drawn stripes in the rib are gold-yellow, picking up the gold of the embroidery. The lining showing inside the neck is tonal with the shell: the same black with a smooth satin sheen.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a single dark colour, black, navy or bottle green, with dense gold, white or multicolour embroidery"
+      },
+      {
+        "field": "summary",
+        "quote": "in shiny satin"
+      },
+      {
+        "field": "summary",
+        "quote": "dense, shaded stitching on a dark shell looks right"
+      },
+      {
+        "field": "coloursrc:csa-kimono-yamato",
+        "quote": "The black-on-black body is paired with black ribbing, and the embroidery threads are primarily white, enhancing the dramatic effect.",
+        "source": "csa-kimono-yamato",
+        "title": "SUKAJAN KIMONO (Tailor Toyo x YAMATO Lab. collaboration)",
+        "url": "https://www.kimono-yamato.co.jp/en/?p=857"
+      },
+      {
+        "field": "coloursrc:csa-toyo-news-5626",
+        "quote": "虎斑（とらふ）のブラックとイエローをリブで拾い",
+        "source": "csa-toyo-news-5626",
+        "title": "TAILOR TOYO Lot No. TT14813-119, Mid 1950s Style Acetate Souvenir Jacket 'ROARING TIGER' x 'LANDSCAPE', colour 119 BLACK (text: Tatsuro Matsuyama)",
+        "url": "https://toyo-enterprise.co.jp/news/5626"
+      }
+    ]
+  }
+}

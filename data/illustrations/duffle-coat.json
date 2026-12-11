@@ -1,0 +1,441 @@
+{
+  "garment_id": "duffle-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: bucket hood, throat tab, 4 toggles on loops, 2 flap patch pockets, buttoned sleeve tabs, knee length, unlined. Entry lists both open and flap patch pockets; drew flap (civilian classic). RN issue had open pockets.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          99,
+          46,
+          486,
+          954
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          514,
+          62,
+          900,
+          952
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "bucket-hood",
+        "kind": "collar",
+        "label": "Bucket hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Large structured hood sewn onto the neckline in place of a collar, shown from front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              209,
+              62,
+              376,
+              236
+            ],
+            "marker": [
+              228,
+              145
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              209,
+              62,
+              376,
+              205
+            ],
+            "refined": true,
+            "crop": [
+              184,
+              0,
+              401,
+              309
+            ],
+            "crop_garment": 0.658
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              625,
+              76,
+              789,
+              256
+            ],
+            "marker": [
+              707,
+              165
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              625,
+              76,
+              789,
+              256
+            ],
+            "refined": true,
+            "crop": [
+              600,
+              16,
+              814,
+              320
+            ],
+            "crop_garment": 0.662,
+            "primary_reason": "anatomy close-up distinct from toggle-and-loop-closure, button-sleeve-tab, collar-closing-tab"
+          }
+        ]
+      },
+      {
+        "id": "toggle-and-loop-closure",
+        "kind": "closure",
+        "label": "Toggle-and-loop closure",
+        "visible": true,
+        "status": "local",
+        "reason": "Four toggle pegs fastened through rope loops with stitched patches down the center front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              247,
+              384,
+              338,
+              436
+            ],
+            "marker": [
+              293,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              212,
+              296,
+              372,
+              524
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The hip patch pockets shown have overhanging flaps rather than open top edges.",
+        "placements": []
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The coat is fastened closed so the interior lining construction cannot be seen.",
+        "placements": []
+      },
+      {
+        "id": "duffel-cloth",
+        "kind": "fabric",
+        "label": "Duffel cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell duffel-cloth / wool-melton apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              795,
+              393,
+              905
+            ],
+            "marker": [
+              354,
+              850
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              274,
+              739,
+              434,
+              966
+            ],
+            "crop_garment": 0.691,
+            "crop_shared_with": [
+              "wool-melton"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-melton"
+        ]
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell duffel-cloth / wool-melton apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              795,
+              393,
+              905
+            ],
+            "marker": [
+              354,
+              850
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              274,
+              739,
+              434,
+              966
+            ],
+            "crop_garment": 0.691,
+            "crop_shared_with": [
+              "duffel-cloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "duffel-cloth"
+        ]
+      },
+      {
+        "id": "double-face-check-back",
+        "kind": "fabric",
+        "label": "Check-back double-face wool",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No tartan or check pattern is visible on the inside of the hood.",
+        "placements": []
+      },
+      {
+        "id": "button-sleeve-tab",
+        "kind": "cuff",
+        "label": "Buttoned sleeve tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Short buttoned fabric tabs wrap across both wrists, with tab edges and buttons visible at the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              108,
+              631,
+              166,
+              693
+            ],
+            "marker": [
+              136,
+              661
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              64,
+              538,
+              224,
+              765
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              523,
+              631,
+              552,
+              678
+            ],
+            "marker": [
+              528,
+              655
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              479,
+              530,
+              639,
+              758
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned throat tab fastening across the front of the neck beneath the hood.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              185,
+              332,
+              236
+            ],
+            "marker": [
+              293,
+              213
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              254,
+              187,
+              331,
+              236
+            ],
+            "refined": true,
+            "crop": [
+              213,
+              97,
+              373,
+              324
+            ],
+            "crop_garment": 0.983
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "peacoat",
+        "tells": [
+          {
+            "feature": "Single-breasted front fastening with toggles through loops rather than double-breasted buttons",
+            "component_id": "toggle-and-loop-closure",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              247,
+              255,
+              338,
+              694
+            ],
+            "marker": [
+              293,
+              410
+            ],
+            "crop": [
+              174,
+              303,
+              411,
+              640
+            ],
+            "crop_garment": 0.998
+          },
+          {
+            "feature": "Large attached hood at the neckline instead of broad lapels and no hood",
+            "component_id": "bucket-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              209,
+              62,
+              376,
+              205
+            ],
+            "marker": [
+              228,
+              145
+            ],
+            "crop": [
+              200,
+              4,
+              385,
+              267
+            ],
+            "crop_garment": 0.669
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 60.3,
+      "usage": {
+        "prompt": 4295,
+        "output": 801,
+        "thinking": 8047
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy thick wool over the whole coat: body, sleeves, hood (outside and the inside of the hood, since the coat is unlined), patch pockets with flaps, cuff tabs and throat latch. Toggles horn. The leather loop patches the toggles pass through are tonal with the coat: the same navy, in smooth leather with a fine grain and a slight sheen against the thick wool. The cord between them in the same navy, with a twisted-cord texture. The throat-latch and cuff-tab buttons in the same navy, smooth and plain.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy, which goes with everything and looks least like a costume"
+      },
+      {
+        "field": "summary",
+        "quote": "A big hooded coat of thick wool"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "Horn or wood toggles on leather or rope"
+      },
+      {
+        "field": "variants[2].differences",
+        "quote": "buffalo-horn (now often plastic) toggles on leather straps"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      }
+    ]
+  }
+}

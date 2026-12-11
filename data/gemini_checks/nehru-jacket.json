@@ -1,0 +1,95 @@
+{
+  "garment_id": "nehru-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:13:05+00:00",
+  "seconds": 64.7,
+  "usage": {
+    "prompt": 1759,
+    "output": 3234,
+    "thinking": 4011
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Museum records and fashion scholarship confirm the distinction between Indian closed-neck coats worn by Nehru from the 1940s and the Western mid-to-late 1960s Nehru jacket fad. The V&A holds a Gilbert Féruch Nehru suit from 1967 (O15608) and a Lord John jacket from 1967 (T.25-2014), LACMA holds a 1968 Féruch Nehru suit (M.2000.109.1a-b), and Michael Langkjær (In Fashion, Brill, 2021) documents the February 1968 U.S. sales surge and rapid decline by late 1968–69.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Gilbert Féruch, Nehru Suit, 1968 - LACMA Collections",
+          "url": "https://collections.lacma.org/object/103432",
+          "kind": "museum",
+          "says": "Documents Gilbert Féruch's silk velvet 'Nehru Suit' made in France in 1968 (Accession No. M.2000.109.1a-b), featuring a mandarin collar."
+        },
+        {
+          "title": "Chapter 3: Gone Before It Arrived in In Fashion (Brill, 2021)",
+          "url": "https://brill.com/display/book/9789004446595/BP000005.xml?language=en",
+          "kind": "book",
+          "says": "Dates the Western peak to 1967–68, noting Johnny Carson's February 1968 Tonight Show appearance triggered a U.S. retail surge before retailers declared the style 'dying' by October 1968."
+        },
+        {
+          "title": "Single-breasted Nehru suit, by Gilbert Feruch, Paris, c.1967 - V&A Images",
+          "url": "https://www.vandaimages.com/2006AV6271-Single-breasted-Nehru-suit-by-Gilbert-Feruch-Paris.html",
+          "kind": "museum",
+          "says": "Catalogues Gilbert Féruch's single-breasted Paris Nehru suit in the Victoria & Albert Museum collection as circa 1967."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Canonical fashion encyclopedias and museum records support both the Indian court-coat ancestry (achkan, bundi, and Jodhpur bandhgala) and the 1960s Western adaptation. Hazel Lutz (Encyclopedia of Clothing and Fashion / The Berg Companion to Fashion) confirms Nehru wore the knee-length achkan and sleeveless bundi while crediting Pierre Cardin with distilling the style in Paris; museum and academic sources corroborate Gilbert Féruch in Paris, Oleg Cassini in New York, and Domenico Caraceni in Rome.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Hazel Lutz, 'Nehru Jacket' - Encyclopedia of Clothing and Fashion (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/nehru-jacket-0",
+          "kind": "book",
+          "says": "Identifies Nehru's public upper-body garments as the kurta, sleeveless bundi (vest), and knee-length achkan, each featuring a stand-up collar and front button closure."
+        },
+        {
+          "title": "The Berg Companion to Fashion (ed. Valerie Steele, 2010)",
+          "url": "https://cuttersguide.com/pdf/19th-Century-Ladies-Tailoring/pdf/The_Berg_Companion_to_Fashion.pdf",
+          "kind": "book",
+          "says": "States that Pierre Cardin, inspired by his travels and seeing the traditional high-collared jacket of India and Pakistan, distilled its form into the 1960s Nehru jacket."
+        },
+        {
+          "title": "Fashion Through History: Costumes, Symbols, Communication, Vol. II",
+          "url": "https://dokumen.pub/fashion-through-history-costumes-symbols-communication-volume-ii-1nbsped-9781527511965-9781527503458.html",
+          "kind": "book",
+          "says": "Notes that in the late 1960s, Italian men's couturiers Domenico Caraceni and Brioni designed Indian-inspired jackets modeled on the one worn by Pandit Nehru."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1966-68 Paris couture, the Beatles and Carnaby Street",
+      "verdict": "supported",
+      "finding": "Museum holdings and fashion scholarship directly substantiate every element of this claim. The V&A links Lord John's 1967 synthetic brocade Nehru jacket on Carnaby Street (T.25-2014) to the 'Peacock Revolution,' Hazel Lutz (Encyclopedia of Clothing and Fashion) ties the fad to George Harrison and the Beatles' 1966 turn toward India alongside sitars, paisley, and beads, and the Metropolitan Museum of Art connects the jacket to Mod and early hippie exoticism.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "In the pink: colour in menswear - Victoria and Albert Museum",
+          "url": "https://www.vam.ac.uk/articles/in-the-pink-colour-in-menswear",
+          "kind": "museum",
+          "says": "Features a 1967 brocade 'Nehru' jacket by Lord John of Carnaby Street (T.25-2014) and notes the style was popular during the Swinging Sixties 'peacock revolution.'"
+        },
+        {
+          "title": "Hazel Lutz, 'Nehru Jacket' - Encyclopedia of Clothing and Fashion (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/nehru-jacket-0",
+          "kind": "book",
+          "says": "States the Nehru jacket appeared as a brief fad after George Harrison and the Beatles went to India in 1966, bringing sitar music, paisley prints, bead necklaces, and stand-up collars into fashion."
+        },
+        {
+          "title": "Valerian Stux-Rybar, Lounge suit - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/83995",
+          "kind": "museum",
+          "says": "Notes that the Nehru jacket enjoyed 1960s popularity during the Mod and early hippie period as spiritually inflected global exoticism brought Eastern elements into Western dress."
+        }
+      ]
+    }
+  ]
+}

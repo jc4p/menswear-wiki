@@ -1,0 +1,69 @@
+{
+  "garment_id": "fleece-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:29:18+00:00",
+  "seconds": 90.6,
+  "usage": {
+    "prompt": 1064,
+    "output": 2454,
+    "thinking": 5465
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Canonical sources corroborate the core timeline: a 1997 Los Angeles Times report dates Patagonia's collaboration with Malden Mills to 1979 and the double-faced, non-pilling Synchilla fabric to 1985, while USPTO records (Serial No. 73331420) confirm Malden Mills filed the Polarfleece trademark on October 6, 1981, and Polartec's official timeline places synthetic fleece's birth in 1981 and the Synchilla Snap-T debut in 1985. Secondary accounts vary slightly on Patagonia's earlier pile jacket debut (1973 in Yvon Chouinard's memoir, 1975 per Patagonia archivists in Outside, 1977 in other histories), which the existing text already appropriately hedges. Malden Mills protected its trademarks rather than holding a utility patent on polyester fleece, allowing wide industry imitation.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Every Fabric - Los Angeles Times (January 28, 1997)",
+          "url": "https://www.latimes.com/archives/la-xpm-1997-01-28-ls-22862-story.html",
+          "kind": "archive",
+          "says": "Patagonia contracted with Malden Mills in 1979 to develop early fleece; by 1985 it yielded a dense, lightweight, double-faced brushed polyester that did not pill, which Patagonia named Synchilla."
+        },
+        {
+          "title": "MMI-IPCO, LLC Trademarks (USPTO Serial No. 73331420) - Justia Trademarks",
+          "url": "https://trademarks.justia.com/owners/mmi-ipco-llc-778208/",
+          "kind": "spec",
+          "says": "Documents Malden Mills' (now MMI-IPCO, LLC) U.S. trademark filing for Polarfleece on October 6, 1981, covering fabrics for use in finished clothing garments."
+        },
+        {
+          "title": "About Us - Polartec",
+          "url": "https://www.polartec.com/about",
+          "kind": "maker",
+          "says": "Official company timeline marks 1981 as 'The synthetic fleece is born' and 1985 as the debut of the Patagonia Synchilla Snap-T Pullover."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Fleece vest",
+      "verdict": "supported",
+      "finding": "Major press coverage in The Guardian, Fast Company, and Outside confirms both the fleece vest's origins as a sleeveless outdoor layering piece and its 2010s adoption as a corporate uniform worn over button-down shirts. Following the post-2008 loosening of suit-and-tie dress codes on Wall Street and in Silicon Valley, co-branded fleece vests—especially Patagonia's—became ubiquitous as the 'Midtown Uniform' until Patagonia restricted finance co-branding in 2019 and ended corporate logos in 2021.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Patagonia distances itself from tech bros with new branded vest policy - The Guardian (April 4, 2019)",
+          "url": "https://www.theguardian.com/fashion/2019/apr/03/patagonia-fleece-vest-tech-bro-uniform",
+          "kind": "writeup",
+          "says": "Describes the button-down shirt paired with a Patagonia fleece vest as the signature uniform of Wall Street bankers and tech workers, prompting Patagonia to restrict co-branded corporate vest sales in 2019."
+        },
+        {
+          "title": "Pour one out for the tech bro uniform: Patagonia ditches corporate logos on its vests - Fast Company (April 19, 2021)",
+          "url": "https://www.fastcompany.com/90626274/pour-one-out-for-the-tech-bro-uniform-patagonia-ditches-corporate-logos-on-its-vests",
+          "kind": "writeup",
+          "says": "Traces how post-2008 business-casual dress codes turned vests worn over button-up long-sleeve shirts into the 'Midtown Uniform' across finance and tech offices through the 2010s."
+        },
+        {
+          "title": "Patagonia Will Not Comment on the Finance Bro Vest Controversy - Outside Magazine (April 19, 2019)",
+          "url": "https://www.outsideonline.com/culture/opinion/patagonia-fleece-vest-wall-street-controversy/",
+          "kind": "writeup",
+          "says": "Notes the fleece vest's earlier role in outdoor and ski-area wear in the 1990s before its widespread 2010s adoption as a co-branded finance and tech office uniform."
+        }
+      ]
+    }
+  ]
+}

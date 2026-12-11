@@ -1,0 +1,533 @@
+{
+  "garment_id": "barn-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "The collar and the sleeve cuffs are faced in corduroy: add the same fine corduroy rib hatching that is on the front collar to the collar in the back view and to all four sleeve cuffs (front and back views)."
+  ],
+  "status": "approved",
+  "notes": "1 edit: corduroy hatch added to back collar and all cuffs. checked: cord collar, 5-button front, 2 flap patch pockets, back game pocket with side openings, button cuffs",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          62,
+          112,
+          491,
+          888
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          509,
+          112,
+          938,
+          888
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "corduroy-collar",
+        "kind": "collar",
+        "label": "Corduroy collar",
+        "visible": true,
+        "status": "local",
+        "reason": "fold-over collar with corduroy rib hatching on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              213,
+              111,
+              340,
+              277
+            ],
+            "marker": [
+              312,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              214,
+              112,
+              339,
+              276
+            ],
+            "refined": true,
+            "crop": [
+              194,
+              77,
+              359,
+              311
+            ],
+            "crop_garment": 0.751
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              659,
+              111,
+              787,
+              178
+            ],
+            "marker": [
+              724,
+              145
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              660,
+              112,
+              787,
+              177
+            ],
+            "refined": true,
+            "crop": [
+              643,
+              44,
+              803,
+              272
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "five-button center-front placket from collar to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              263,
+              234,
+              290,
+              886
+            ],
+            "marker": [
+              276,
+              508
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              196,
+              446,
+              356,
+              674
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of large lower front patch pockets with top flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              635,
+              402,
+              838
+            ],
+            "marker": [
+              353,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              260,
+              605,
+              446,
+              868
+            ],
+            "crop_garment": 0.975
+          }
+        ]
+      },
+      {
+        "id": "game-pocket",
+        "kind": "pocket",
+        "label": "Game pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "full-width lower back pocket with vertical side entry welts",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              588,
+              618,
+              859,
+              885
+            ],
+            "marker": [
+              836,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              547,
+              499,
+              900,
+              1000
+            ],
+            "crop_garment": 0.746
+          }
+        ]
+      },
+      {
+        "id": "blanket-lining",
+        "kind": "lining",
+        "label": "Blanket lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is drawn closed; interior lining is not visible",
+        "placements": []
+      },
+      {
+        "id": "cotton-lining",
+        "kind": "lining",
+        "label": "Cotton lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is drawn closed; interior lining is not visible",
+        "placements": []
+      },
+      {
+        "id": "button-in-liner",
+        "kind": "lining",
+        "label": "Button-in liner",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is drawn closed; no removable liner is visible",
+        "placements": []
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "heavy tan cotton duck canvas body and sleeves shown throughout",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              168,
+              340,
+              250,
+              560
+            ],
+            "marker": [
+              209,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              108,
+              307,
+              310,
+              593
+            ],
+            "crop_garment": 0.987
+          }
+        ]
+      },
+      {
+        "id": "corduroy-cuff",
+        "kind": "cuff",
+        "label": "Corduroy-trimmed cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "sleeve cuffs faced in corduroy matching the collar, buttoned at back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              423,
+              783,
+              491,
+              869
+            ],
+            "marker": [
+              457,
+              826
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              377,
+              698,
+              537,
+              925
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              870,
+              783,
+              938,
+              869
+            ],
+            "marker": [
+              904,
+              826
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              809,
+              688,
+              969,
+              916
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "chore-coat",
+        "tells": [
+          {
+            "feature": "large front flap patch pockets",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              635,
+              402,
+              838
+            ],
+            "marker": [
+              353,
+              740
+            ],
+            "crop": [
+              260,
+              605,
+              446,
+              868
+            ],
+            "crop_garment": 0.975
+          },
+          {
+            "feature": "corduroy collar",
+            "component_id": "corduroy-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              214,
+              112,
+              339,
+              276
+            ],
+            "marker": [
+              312,
+              210
+            ],
+            "crop": [
+              195,
+              78,
+              358,
+              310
+            ],
+            "crop_garment": 0.753
+          },
+          {
+            "feature": "longer upper-thigh hem length",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              835,
+              412,
+              888
+            ],
+            "marker": [
+              205,
+              865
+            ],
+            "crop": [
+              176,
+              745,
+              336,
+              972
+            ],
+            "crop_garment": 0.623,
+            "crop_shared_with": [
+              "detroit-jacket/longer hip-to-thigh straight hem without waist adjusters"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "detroit-jacket",
+        "tells": [
+          {
+            "feature": "buttoned front closure",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              263,
+              234,
+              290,
+              886
+            ],
+            "marker": [
+              276,
+              508
+            ],
+            "crop": [
+              196,
+              446,
+              356,
+              674
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "waxed-cotton-jacket/buttoned center-front closure"
+            ]
+          },
+          {
+            "feature": "longer hip-to-thigh straight hem without waist adjusters",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              835,
+              412,
+              888
+            ],
+            "marker": [
+              205,
+              865
+            ],
+            "crop": [
+              176,
+              745,
+              336,
+              972
+            ],
+            "crop_garment": 0.623,
+            "crop_shared_with": [
+              "chore-coat/longer upper-thigh hem length"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "waxed-cotton-jacket",
+        "tells": [
+          {
+            "feature": "buttoned center-front closure",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              263,
+              234,
+              290,
+              886
+            ],
+            "marker": [
+              276,
+              508
+            ],
+            "crop": [
+              196,
+              446,
+              356,
+              674
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "detroit-jacket/buttoned front closure"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 63.6,
+      "usage": {
+        "prompt": 4340,
+        "output": 1035,
+        "thinking": 8569
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Body, sleeves, back and the flapped patch pockets in brush-brown cotton duck canvas. The corduroy collar and the corduroy cuffs a darker brown than the body so they contrast, following the cord ribs already drawn. Buttons as drawn, neutral. The lining shows only inside the neck opening; its colour is not given, keep neutral there and never on the outside.",
+    "sources": [
+      {
+        "field": "origin.text",
+        "quote": "It was made of brush-brown army duck"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with brown or tan duck and a darker corduroy collar."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "with contrasting collars and cuffs"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "The contrasting corduroy collar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "garment_id": "loden-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:14:46+00:00",
+  "seconds": 78.6,
+  "usage": {
+    "prompt": 1406,
+    "output": 3245,
+    "thinking": 5196
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Neue Deutsche Biographie (Vol. 5, 1961) independently confirms that Johann Georg Frey founded Lodenfrey in 1842 and that his son Johann Baptist Frey (born 1852, taking over around 1875) invented water-repellent Strichloden, refuting the 2025 CEO interview's anachronistic link to the 1855 Paris exhibition while corroborating Lodenfrey's 1870s timeframe (Lodenfrey's own history specifies 1872). Alpine fulling mills are documented from the 15th century (Lodenwalker Ramsau traces its mill to 1434), and no canonical museum or period record names a single originator or exact first year for the Hubertus cut.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Frey, Johann Baptist – Neue Deutsche Biographie 5 (1961), S. 418 f.",
+          "url": "https://www.deutsche-biographie.de/gnd133542114.html#ndbcontent",
+          "kind": "book",
+          "says": "Johann Baptist Frey (1852–1921) took over Lodenfrey around 1875; his most important invention was Strichloden, fulled and brushed so the fibers run in one direction to shed water, waterproofed with aluminum acetate."
+        },
+        {
+          "title": "Unsere Geschichte | LODENFREY",
+          "url": "https://www.lodenfrey.eu/unsere-geschichte",
+          "kind": "maker",
+          "says": "Dates Johann Georg Frey's founding to 1842, a Paris gold medal for water-repellent loden to 1855, and Johann Baptist Frey's development of Strichloden to 1872 ('die Geburtsstunde des Lodenmantels')."
+        },
+        {
+          "title": "Tradition since 1434 - Lodenwalker Ramsau",
+          "url": "https://lodenwalker.com/en/Our-History",
+          "kind": "maker",
+          "says": "Documents the Ramsau am Dachstein fulling mill in Styria back to 1434."
+        }
+      ]
+    },
+    {
+      "field": "designed_for",
+      "verdict": "disputed",
+      "finding": "Canonical German tailoring literature (M. Müller & Sohn's patternmaking dossier for the Hubertusmantel) confirms the coat's defining construction—long inverted back pleat, pass-through welt pockets, storm collar tab, and shoulder overhang—and hunting outfitters confirm the open underarm 'shooting sleeves' for raising a rifle and the back pleat for movement while stalking. However, no period manual or archive resolves the competing modern maker/writer rationales (e.g., back pleat for horseback vs. walking, pass-throughs for a cartridge belt vs. trouser pockets, or leather buttons specifically to avoid metallic clinking).",
+      "suggested_text": "Hunting and stalking in Alpine weather. Fulled loden sheds rain and snow, blocks wind, and moves quietly in the woods. The Hubertus cut pairs a deep inverted back pleat for stride and movement with open underarm slits ('shooting sleeves') that let a hunter raise a rifle and vent heat, pass-through side pockets to reach clothing underneath, and leather or horn buttons.",
+      "evidence": [
+        {
+          "title": "Schnitt-Technik HAKA Hubertusmantel & Sweatshirts - M. Müller & Sohn",
+          "url": "https://www.muellerundsohn.com/shop/schnitt-technik-haka-hubertusmantel-sweatshirts/",
+          "kind": "book",
+          "says": "Technical tailoring pattern for the men's Hubertusmantel specifies a long inverted back pleat (lange Kellerfalte), pass-through welt pockets (Leistentasche mit Durchgriff), storm throat tab (Mundspange), and stitched shoulder overhang."
+        },
+        {
+          "title": "Rascher Wollmantel Hubertusmantel (Frankonia product description)",
+          "url": "https://www.otto.de/p/rascher-wollmantel-hubertusmantel-S0Z010PD/",
+          "kind": "retailer",
+          "says": "Describes the traditional hunting coat's silent weather-resistant loden, open underarm 'shooting sleeves' for freedom when raising a gun, side pass-throughs to reach underlying hunting pockets, and deep back pleat for stalking and driven hunts."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Navy or fly-front town loden",
+      "verdict": "no_better_source",
+      "finding": "No canonical book, museum record, or period press source establishes a 'navy or fly-front town loden' as a distinct formal variant or verifies its specific popularity in Paris and Munich beyond reader comments. Moreover, maker and retailer records show that a concealed fly-front placket (verdeckte Knopfleiste) is already standard on many traditional green hunting Hubertus coats (including Lodenfrey's own), while navy is simply a standard dark colorway offered by Austrian and German houses alongside green and charcoal.",
+      "suggested_text": "The Hubertus cut in navy or dark blue loden, offered alongside traditional green by Austrian and German makers (such as Lodenfrey and Schneiders) and often featuring the standard concealed fly-front placket. The darker color makes it easier to wear as a city overcoat over business tailoring.",
+      "evidence": [
+        {
+          "title": "Loden: The cloth, the coat, the history - Permanent Style",
+          "url": "https://www.permanentstyle.com/2025/03/loden-the-cloth-the-coat-the-history.html",
+          "kind": "writeup",
+          "says": "Bernhard Roetzel notes that the Hubertus can be worn as a town coat over a business suit and recalls owning a navy coat cut in the traditional Hubertus style as a teenager."
+        },
+        {
+          "title": "Lodenfrey Lodenmantel Hubertus (Grün) - Frankonia",
+          "url": "https://www.frankoniamoda.ch/p/lodenfrey/lodenmantel-hubertus-herren/200274",
+          "kind": "retailer",
+          "says": "Shows that Lodenfrey's classic green Hubertus coat itself uses a concealed button placket (verdeckte Knopfleiste) with one visible leather button."
+        },
+        {
+          "title": "Schneiders Men's Loden Coat Hubertus Navy Blue - Wools Boutique Uomo",
+          "url": "https://www.woolsboutiqueuomo.com/products/schneiders-loden-hubertus-night-blue",
+          "kind": "retailer",
+          "says": "Austrian Hubertus model made in navy blue wool-alpaca loden with four leather buttons, sold alongside olive green."
+        }
+      ]
+    }
+  ]
+}

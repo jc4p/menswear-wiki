@@ -1,0 +1,240 @@
+---
+// Close-ups of the parts marked on the hero (no numbers on the close-ups), then the parts you find inside.
+// The Inside notes fill the grid's open slot when there is one (3 columns on desktop, 2 on phones), else a row below.
+import Art from "../Art.astro";
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const { tiles, inside } = p.anatomy;
+const n = tiles.length;
+const cellD = inside.length > 0 && n % 3 !== 0;
+const cellM = inside.length > 0 && n % 2 !== 0;
+const spanFirstM = n % 2 !== 0 && !cellM; // odd count and nothing to fill the gap: the first tile spans
+const fewD = n < 3; // one or two tiles share the full width
+---
+
+<section id="anatomy" class:list={["anatomy wrap", { "few-d": fewD, "span-first-m": spanFirstM }]} aria-labelledby="anatomy-h">
+  <header class="head">
+    <h2 id="anatomy-h" class="h-chapter">Anatomy</h2>
+  </header>
+  <div class="grid">
+    {
+      tiles.map((t) => {
+        const Shot = t.guide ? "a" : "div"; // the close-up links where its guide link does, out of the tab order
+        return (
+          <figure class="tile">
+            <Shot class="shot" href={t.guide?.href} tabindex={t.guide ? -1 : undefined} aria-hidden={t.guide ? "true" : undefined}>
+              <Art image={t.image} alt={`${t.label}, close up`} display={418} sizes="(min-width: 960px) 418px, 50vw" />
+            </Shot>
+            <figcaption>
+              <h3 class="h-sub part">{t.label}</h3>
+              <p class="note muted">{t.note}</p>
+              {t.guide && (
+                <a class="guide small more" href={t.guide.href}>
+                  {t.guide.label}
+                </a>
+              )}
+            </figcaption>
+          </figure>
+        );
+      })
+    }
+    {
+      inside.length > 0 && (
+        <div class:list={["inside", { "cell-d": cellD, "cell-m": cellM }]}>
+          <h3 class="h-sub">Inside</h3>
+          <div class="items">
+            {inside.map((i) => (
+              <div class="item">
+                <p class="muted">
+                  <strong class="ink">{i.label}.</strong> {i.note}
+                </p>
+                {i.guide && (
+                  <a class="small more" href={i.guide.href}>
+                    {i.guide.label}
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .anatomy {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 40px;
+    padding-bottom: 36px;
+  }
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 16px;
+  }
+  .span-first-m .tile:first-child {
+    grid-column: 1 / -1;
+  }
+  .tile {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .shot {
+    display: block;
+    aspect-ratio: 1.25;
+    background: var(--band);
+    overflow: hidden;
+  }
+  .shot :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .tile:has(a.shot:hover) .guide {
+    text-decoration-thickness: 2px;
+  }
+  figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .part {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .note {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .ink {
+    color: var(--ink);
+  }
+
+  /* Inside: a full-width row by default, a grid cell when it fills the open slot */
+  .inside {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 16px;
+    border-top: var(--hair);
+  }
+  .inside .items {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .inside.cell-m {
+    grid-column: auto;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: var(--heavy);
+  }
+  .inside.cell-m h3 {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .inside.cell-m .item p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  @media (min-width: 960px) {
+    .anatomy {
+      gap: 32px;
+      padding-top: 72px;
+      padding-bottom: 64px;
+    }
+    .head {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 8px;
+    }
+    .grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 40px 28px;
+    }
+    .few-d .grid {
+      grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    }
+    .span-first-m .tile:first-child {
+      grid-column: auto;
+    }
+    .tile {
+      gap: 14px;
+    }
+    figcaption {
+      gap: 4px;
+    }
+    .part {
+      font-size: 20px;
+      line-height: 24px;
+    }
+    .note {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    /* row: "Inside" in the first column, notes across the rest */
+    .inside,
+    .inside.cell-m {
+      grid-column: 1 / -1;
+      flex-direction: row;
+      gap: 28px;
+      padding-top: 20px;
+      border-top: var(--hair);
+    }
+    .inside h3,
+    .inside.cell-m h3 {
+      flex: 0 0 calc((100% - 56px) / 3);
+      font-size: 20px;
+      line-height: 24px;
+    }
+    .inside .items {
+      flex: 1 1 0;
+      flex-direction: row;
+      gap: 28px;
+    }
+    .inside .item {
+      flex: 1 1 0;
+    }
+    .inside .item p,
+    .inside.cell-m .item p {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    /* cell: fills the open slot */
+    .inside.cell-d {
+      grid-column: auto;
+      flex-direction: column;
+      gap: 16px;
+      padding-top: 16px;
+      border-top: var(--heavy);
+    }
+    .inside.cell-d h3 {
+      flex: none;
+    }
+    .inside.cell-d .items {
+      flex-direction: column;
+      gap: 16px;
+    }
+  }
+</style>

@@ -1,0 +1,538 @@
+{
+  "id": "painter-pants",
+  "name": "Painter Pants",
+  "aka": [
+    "painter's pants",
+    "painters pants",
+    "painter pant",
+    "painter's whites",
+    "white painter pants"
+  ],
+  "category": "trousers",
+  "type": "work-trousers",
+  "lineage": [
+    "workwear",
+    "work"
+  ],
+  "style_tags": [
+    "workwear",
+    "americana",
+    "streetwear",
+    "skate",
+    "heritage"
+  ],
+  "length": "full",
+  "formality": 1,
+  "summary": "Loose, straight-legged work trousers in white or undyed cotton drill, with a narrow rule pocket, tool pockets and a loop on the leg. Buy natural rather than optic white, keep the leg full, and let them get worn in. They look best a little beaten, with plain tops and flat canvas shoes, from late spring to early autumn.",
+  "era": {
+    "start_year": 1897,
+    "end_year": null,
+    "text": "White work clothes made for painters are on record by 1897, when the Sears, Roebuck catalogue sold 'painters' white overalls' in white drill, with a bib and shoulder straps. A waist-only version is on record by the early 1960s, when Sears sold 'Painters' Overalls and Bandtops' (a bandtop being a bibless overall), and a 1959 Montgomery Ward catalogue sells 'painters' and carpenters' overalls' with a hammer loop and rule pocket. Still made by Dickies, Stan Ray and many others, for the trade and for fashion.",
+    "sources": [
+      "sears-1897",
+      "sears-1962",
+      "ward-1959",
+      "pendergast-encyclopedia",
+      "insidehook-painters"
+    ],
+    "confidence": "primary",
+    "note": "Catalogues (Sears 1897, Ward 1959, Sears 1962) set a floor. The Pendergasts say Dickies has sold painter's pants 'since at least the 1920s'; Dickies' design director (InsideHook, 2020) says its first pair came in the 1970s, but Sears' 1962 bibless bandtops show the garment predates that."
+  },
+  "origin": {
+    "text": "No single maker invented them. They grew out of the American work overall of the late 1800s, when catalogues sold trade-specific versions: the 1897 Sears catalogue already lists painters' white drill overalls, and by the mid 20th century catalogues sold carpenters' overalls with a rule pocket and hammer loop alongside painters' whites. White was the painter's recognised trade dress by then: in the early Labor Day parades, union painters marched in the white overalls of their trade, as blacksmiths wore leather aprons. Why white is not settled. The common story is that 19th-century union painters wore white to look smarter than non-union men; others say white hid the white paint painters mostly used and kept them cool on ladders in the sun. Stan Ray also tells a story of trousers cut from old white sailcloth by 17th-century British sailors, which no one has documented.",
+    "sources": [
+      "sears-1897",
+      "litwicki-holidays",
+      "ward-1959",
+      "stanray-history",
+      "insidehook-painters"
+    ],
+    "confidence": "disputed",
+    "note": "White as painters' dress by the 1890s is primary (Sears 1897) and backed by Litwicki. The reason is disputed: Stan Ray and InsideHook give the union story as theory; Dickies' design director (InsideHook) says white was the commonest paint colour. Stan Ray's sailcloth story is unsourced marketing."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "House painters and decorators. The roomy cut lets you climb ladders and crouch; the leg pockets hold brushes, a putty knife or scraper, and the narrow side pocket a folding rule. The loop on the leg is usually called a hammer loop, but Dickies says it is for a painter's rag, and Stan Ray puts its brush loop on the back of the leg so it doesn't catch on ladder rungs.",
+    "sources": [
+      "pendergast-encyclopedia",
+      "insidehook-painters",
+      "stanray-og",
+      "ward-1959"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 45,
+    "max_f": 90,
+    "note": "Natural or white drill is a light-to-medium cotton (Stan Ray's is 12 oz, cheaper ones lighter), and the loose leg lets air move, so on its own it's comfortable from about 55 to 90 °F; white also reflects sun. Below the mid-50s °F the wind goes straight through; add long johns or thermal bottoms down to the mid-40s, and switch to duck canvas or heavy denim below that."
+  },
+  "components": {
+    "closure": [
+      "zip-fly",
+      "button-fly"
+    ],
+    "pocket": [
+      "slant-pocket",
+      "patch-pocket",
+      "rule-pocket",
+      "watch-pocket"
+    ],
+    "fabric": [
+      "cotton-drill"
+    ],
+    "waistband": [
+      "belt-loops",
+      "flat-front",
+      "mid-rise"
+    ],
+    "leg": [
+      "straight-leg"
+    ],
+    "hem": [
+      "plain-hem"
+    ],
+    "detail": [
+      "hammer-loop",
+      "flat-felled-seams",
+      "triple-stitched-seams"
+    ]
+  },
+  "variants": [
+    {
+      "name": "White or natural drill, single knee",
+      "years": "1920s-present",
+      "differences": "The standard: white or undyed natural cotton drill, tool pockets on the legs, a narrow rule pocket and one loop. Dickies has sold painter's pants since at least the 1920s; Stan Ray's OG Painter, made in Crockett, Texas since the 1970s, was first cut in 12 oz rigid natural drill for the paint trade.",
+      "sources": [
+        "pendergast-encyclopedia",
+        "stanray-og",
+        "insidehook-painters"
+      ],
+      "confidence": "secondary",
+      "short_name": "Standard single knee",
+      "swatch": [
+        {
+          "name": "natural",
+          "hex": "#ECE5D5",
+          "from_drawing": true
+        },
+        {
+          "name": "white",
+          "hex": "#F7F7F4",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Double-knee painter",
+      "years": "undated-present",
+      "differences": "A second layer of drill over the front of each knee for kneeling on floors and roofs. On record by 2020, when Dickies sold both single- and double-knee versions; when it started is unknown. Same pockets and loop.",
+      "sources": [
+        "insidehook-painters"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Coloured, spattered and dyed fashion versions",
+      "years": "1970s-present",
+      "differences": "Once the fad took off, makers sold painter's pants in pastels, bright colours and pre-spattered prints, and buyers painted, embroidered and dyed their own. Dickies advertised in 1955 that its white pants were 'as easy to dye as an Easter egg'.",
+      "sources": [
+        "pendergast-encyclopedia",
+        "insidehook-painters"
+      ],
+      "confidence": "secondary",
+      "short_name": "Coloured fashion versions",
+      "swatch": []
+    },
+    {
+      "name": "Same cut in hickory stripe, denim or duck",
+      "years": "1970s-present",
+      "differences": "The painter cut made in other work fabrics, usually for carpenters and builders: blue-and-white hickory stripe, indigo denim or heavier duck canvas. Stan Ray added these at its customers' request.",
+      "sources": [
+        "stanray-og"
+      ],
+      "confidence": "primary",
+      "short_name": "Hickory, denim, duck",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1970s",
+      "scene": "Women's liberation and the Yosemite Stonemasters",
+      "text": "Young women in the women's and gay liberation movements wore painter's pants with work boots as a statement, since they were tradesmen's clothes once kept for men. In Yosemite, the young free climbers known as the Stonemasters bought white painter pants in hardware shops because they were tough and roomy; Jim Bridwell made sure the crew wore crisp white pairs, with bright headbands and paisley shirts, for photographs.",
+      "sources": [
+        "pendergast-encyclopedia",
+        "stanray-history",
+        "insidehook-painters"
+      ],
+      "confidence": "secondary",
+      "who": "Liberation movements, Yosemite climbers",
+      "short": "Women wore them as tradesmen's clothes once kept for men; the Stonemasters wore crisp white pairs."
+    },
+    {
+      "decades": "1977-1980",
+      "scene": "The national fad: campuses, high schools and New York",
+      "text": "By the late 1970s painter's pants were everywhere among young people. In 1977 Anatole Broyard described the chic New York woman in off-white painter's pants 'wrinkled to a precise degree of casualness' in the New York Times; New York magazine's end-of-decade roundup listed them alongside jeans as a defining 1970s look, and Dickies ran ads saying 1979 was its biggest sales year. People painted, spattered and embroidered them. In the 1980s, when many 1970s fashions were mocked, they fell somewhat out of favour.",
+      "sources": [
+        "insidehook-painters",
+        "nymag-1979",
+        "life-dickies-1980",
+        "pendergast-encyclopedia"
+      ],
+      "confidence": "secondary",
+      "who": "Campuses and New York",
+      "short": "A national fad: the Times described off-white pairs; Dickies called 1979 its biggest sales year."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Designer runways, mall brands and baggy workwear",
+      "text": "Painter's pants returned in the 1990s, in clean white pairs on designer runways and cheap versions in mall chains.",
+      "sources": [
+        "pendergast-encyclopedia",
+        "insidehook-painters"
+      ],
+      "confidence": "secondary",
+      "who": "Runways and mall chains",
+      "short": "Back in the 1990s: clean white pairs on designer runways, cheap versions in malls."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Workwear revival, skaters and streetwear",
+      "text": "After years selling mostly to paint stores, Stan Ray (Earl's Apparel of Crockett, Texas) had been picked up by 2017 by boutiques in the UK, US and Canada. The plain Dickies pair became a cheap summer trouser to dye at home, and fashion labels made their own versions.",
+      "sources": [
+        "pto-stanray",
+        "insidehook-painters"
+      ],
+      "confidence": "secondary",
+      "who": "Boutiques and home dyers",
+      "short": "Stan Ray reached UK, US and Canadian boutiques by 2017; plain Dickies got dyed at home."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "bib-overalls",
+      "relation": "sibling",
+      "note": "The painter's white overall came first with a bib and shoulder straps (Sears, 1897); by 1962 Sears sold 'Painters' Overalls and Bandtops', bib and bibless, side by side. Stan Ray still makes a bib with the same side tool pocket and painter's loop.",
+      "sources": [
+        "sears-1897",
+        "sears-1962",
+        "stanray-og"
+      ]
+    },
+    {
+      "garment_id": "carhartt-b01-double-knee",
+      "relation": "sibling",
+      "note": "The carpenter's version of the same idea: rule pocket and hammer loop, but in heavy brown duck with a doubled knee. Catalogues sold painters' and carpenters' overalls side by side.",
+      "sources": [
+        "ward-1959"
+      ]
+    },
+    {
+      "garment_id": "dickies-874",
+      "relation": "sibling",
+      "note": "Dickies' plain work pant; the late-1970s fad sold both, and Dickies says its painter pant took its dungarees' cut.",
+      "sources": [
+        "insidehook-painters",
+        "life-dickies-1980"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "moc-toe-work-boot",
+      "note": "Young women in the early-1970s women's and gay liberation movements wore painter's pants with work boots, both tradesmen's clothes once kept for men.",
+      "sources": [
+        "pendergast-encyclopedia",
+        "stanray-history"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "rugby-shirt",
+      "note": "In the 1970s white painter's pants and rugby shirts, the latter popularised by Yvon Chouinard, were the usual outfit of West Coast rock climbers.",
+      "sources": [
+        "insidehook-painters"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "wallabee",
+      "note": "Part of the 2020 summer revival: InsideHook's writer wore his Dickies painters with Clarks Wallabees and big button-down shirts.",
+      "sources": [
+        "insidehook-painters"
+      ],
+      "confidence": "anecdotal"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "carhartt-b01-double-knee",
+      "how_to_tell_apart": "Cloth and knees. The B01 is stiff 12 oz cotton duck, mostly in Carhartt brown or black, with a second layer over each knee; the standard painter pant is lighter white or natural drill with a single knee. Both have tool pockets and a loop on the leg.",
+      "sources": [
+        "carhartt-b01",
+        "stanray-og"
+      ],
+      "confidence": "primary",
+      "tell_short": "**Stiff brown duck** with a second layer over each knee.",
+      "tell_component": "double-knee"
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "how_to_tell_apart": "A natural-drill painter pant can look like an off-white chino from a distance. Look at the outer leg: if it has tool pockets, a narrow rule pocket and a loop, and the leg is full and straight, it's a painter pant.",
+      "sources": [
+        "stanray-og",
+        "pendergast-encyclopedia"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A plain outer leg**: no tool pockets, rule pocket or loop."
+    },
+    {
+      "garment_id": "dickies-874",
+      "how_to_tell_apart": "The 874 has no rule pocket, tool pockets or loop on the leg; it's stiff poly-cotton twill with a permanent pressed crease, usually in khaki, black or navy rather than white.",
+      "sources": [
+        "dickies-us-874"
+      ],
+      "confidence": "primary",
+      "tell_short": "**A permanent pressed crease** in stiff poly-cotton, with no leg pockets or loop.",
+      "tell_component": "crease"
+    },
+    {
+      "garment_id": "bib-overalls",
+      "how_to_tell_apart": "White painter's bib overalls have the same pockets and loop below the waist, but carry on up into a bib with shoulder straps.",
+      "sources": [
+        "sears-1897",
+        "stanray-og"
+      ],
+      "confidence": "primary",
+      "tell_short": "**A bib and shoulder straps** above the same pockets and loop.",
+      "tell_component": "bib-and-brace"
+    }
+  ],
+  "notable_makers": [
+    "Dickies",
+    "Stan Ray (Earl's Apparel)",
+    "Sears, Roebuck / Montgomery Ward (catalogue lines)"
+  ],
+  "sources": [
+    {
+      "key": "pendergast-encyclopedia",
+      "kind": "book",
+      "title": "'Painter's Pants', in Sara and Tom Pendergast, Fashion, Costume, and Culture (Gale, 2003), p. 925, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/painters-pants"
+    },
+    {
+      "key": "stanray-history",
+      "kind": "maker",
+      "title": "A brief history of Painter Pants (Stan Ray, 2022)",
+      "url": "https://www.stanray.com/blogs/journal/a-brief-history-of-painter-pants"
+    },
+    {
+      "key": "stanray-og",
+      "kind": "maker",
+      "title": "Original Workwear Roots: the OG Painter (Stan Ray)",
+      "url": "https://www.stanray.com/blogs/journal/original-workwear-roots"
+    },
+    {
+      "key": "insidehook-painters",
+      "kind": "writeup",
+      "title": "You Should Be Wearing Painter's Pants This Summer (InsideHook, 2020)",
+      "url": "https://www.insidehook.com/style/dickies-painters-pants/amp"
+    },
+    {
+      "key": "pto-stanray",
+      "kind": "writeup",
+      "title": "Derek Guy, Stan Ray: The Heritage Brand Americana Missed (Put This On, 2 Oct 2017)",
+      "url": "https://putthison.com/stan-ray-the-heritage-brand-americana-missed-its/"
+    },
+    {
+      "key": "ward-1959",
+      "kind": "archive",
+      "title": "Montgomery Ward catalogue (1959), p. 519: 'Painters' and Carpenters' Overalls ... Hammer loop and rule pocket'",
+      "url": "https://books.google.com/books?id=XiCbG-M9tewC&q=painters+pants+rule+pocket"
+    },
+    {
+      "key": "nymag-1979",
+      "kind": "archive",
+      "title": "'The Seventies and how we got away with it', New York magazine, 31 Dec 1979, p. 34",
+      "url": "https://books.google.com/books?id=HOQCAAAAMBAJ&pg=PA34"
+    },
+    {
+      "key": "life-dickies-1980",
+      "kind": "archive",
+      "title": "Dickies advertisement, 'Dickies Work Pants Now in 21 Colors: Young Fashion Fad Sweeps Country', Life vol. 3 (1980), p. 16",
+      "url": "https://books.google.com/books?id=N_wxAQAAIAAJ&q=%22painter+pants%22+Dickies+1979+fad"
+    },
+    {
+      "key": "sears-1897",
+      "kind": "archive",
+      "title": "Sears, Roebuck and Company catalogue (1897), p. 178: 'Painters' white overalls ... No. 21830 Painters' white drill overalls'",
+      "url": "https://books.google.com/books?id=dOEaNrSIh54C&q=%22painters%22+%22white%22+overalls+%22without+bib%22"
+    },
+    {
+      "key": "sears-1962",
+      "kind": "archive",
+      "title": "Sears, Roebuck and Company catalogue (1962), p. 594: 'Painters' Overalls and Bandtops'",
+      "url": "https://books.google.com/books?id=AfwMI-7IkOAC&q=%22painters+overalls%22+white+drill"
+    },
+    {
+      "key": "litwicki-holidays",
+      "kind": "book",
+      "title": "Ellen M. Litwicki, America's Public Holidays, 1865-1920 (Smithsonian Institution Press), p. 99",
+      "url": "https://books.google.com/books?id=vKZqBgAAQBAJ&pg=PA99"
+    },
+    {
+      "key": "carhartt-b01",
+      "kind": "maker",
+      "title": "Iconic B01 Firm Duck Double-Front Dungaree, style 106679 (Carhartt product page)",
+      "url": "https://www.carhartt.com/product/106679/iconic-b01-firm-duck-double-front-dungaree"
+    },
+    {
+      "key": "dickies-us-874",
+      "kind": "maker",
+      "title": "Men's Original 874 Work Pants, product page (Dickies US)",
+      "url": "https://www.dickies.com/en-us/products/original-874-r-work-pants-dk0008740db"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "By 1897 a house painter could order his work clothes from the Sears catalogue: white drill overalls with a bib and shoulder straps[^sears-1897]. White was already the trade's uniform, and in the early Labor Day parades union painters marched in it[^litwicki-holidays]. Nobody agrees why: the usual story says union men wore it to look smarter than non-union ones, others that it hid the white paint they used most[^stanray-history][^insidehook-painters]. By 1959 catalogues sold painters' and carpenters' overalls with a hammer loop and rule pocket[^ward-1959], and by the early 1960s Sears sold a bibless version that stopped at the waist[^sears-1962].\n\nIn the early 1970s they left the trade. Young women in the liberation movements wore them as a statement[^pendergast-encyclopedia], and Yosemite climbers bought them in hardware shops because they were tough and roomy[^stanray-history][^insidehook-painters]. In 1977 the New York Times described off-white pairs 'wrinkled to a precise degree of casualness'[^insidehook-painters], and Dickies called 1979 its biggest sales year[^life-dickies-1980]. In the 1980s, when many 1970s fashions were mocked, they fell somewhat out of favour[^pendergast-encyclopedia].\n\nThey came back in the 1990s[^pendergast-encyclopedia], and again in the late 2010s, when boutiques found Stan Ray's paint-store pairs and plain Dickies became a summer trouser to dye at home[^pto-stanray][^insidehook-painters].",
+    "fit": "Keep the leg full and straight; buy your normal size and leave it. A pair that hugs the thigh pulls the leg pockets open and the loop sideways, and once it touches the calf it's just an off-white chino with extra stitching. Wear them at the natural waist with a belt, not slung low.\n\nWider is a better modern move than slimmer. If you go big, keep the hem short enough to clear the ground, either a single break or a cuff rolled once, because a wide hem dragging on the pavement goes grey and frays within a month. Rigid drill shrinks and softens, so wash them before you hem them.",
+    "wearing": "Natural (ecru) drill hides dirt better than optic white, looks better as it wears, and sits easily against navy, indigo, olive and grey. Bright white is harder: it looks clean-room new until it's been through a summer, and with a white top it looks like you're on the job. Whichever you pick, put a colour above it. A [[us-navy-chambray-shirt]], a navy [[pocket-tee]], a grey [[russell-crewneck-sweatshirt]] or a [[breton-shirt]] are the best partners; as it cools, a [[flannel-shirt]] and a blue [[chore-coat]] or [[french-work-jacket]]. Keep tops plain and roomy to match the leg. These are weekend and summer trousers; anything tailored above them looks wrong, and they have no place in an office.\n\nShoes should be flat and a little chunky. Canvas sneakers, a [[canvas-high-top]] or a [[skate-shoe]], are the easiest; a [[moc-toe-work-boot]] works with the hem sitting over it; a suede [[desert-boot]] is as dressy as they go. Sleek leather dress shoes look lost under this much cloth. Real paint marks and wash creases help; factory-spattered pairs look staged, and dyed pairs look best in dusty, faded colours rather than the bright shades of the 1970s fad.",
+    "keep": [
+      "The narrow rule pocket and tool pockets on the outer leg: without them it's just a loose chino.",
+      "The loop on the leg, left empty.",
+      "Light-to-medium cotton drill that softens and creases with wear.",
+      "A full, straight leg with a plain hem, worn at the waist on a belt."
+    ],
+    "fine_to_change": [
+      "Colour, if it looks lived-in: garment-dyed or faded shades work, glossy brights and fake spatter don't.",
+      "Hickory stripe, denim or duck in the same cut; hickory stripe is the best of these.",
+      "A doubled knee, which gives a worn pair more shape.",
+      "A wider leg, as long as the hem clears the ground.",
+      "A zip or a button fly."
+    ],
+    "no_longer": [
+      "Heavy brown duck with a double knee is a carpenter pant like the [[carhartt-b01-double-knee]].",
+      "Without the rule pocket and loop, and with a pressed crease, it's a [[dickies-874]] or [[army-khaki-chinos]].",
+      "A bib and shoulder straps make it [[bib-overalls]].",
+      "A leg tapered to the ankle, or bellows cargo pockets on the thighs, turns it into combat trousers like [[bdu-trousers]] and loses the clean straight line."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Painter Pants",
+      "card_line": "Loose, straight work trousers in white drill, with a rule pocket.",
+      "hero_mode": "rings",
+      "origin_short": "No single maker. By 1897 Sears sold painters' white drill overalls with a bib; by the early 1960s it sold a bibless version that stopped at the waist.",
+      "wear_short": "Natural drill beats optic white. Keep the leg full and let them get worn in, with plain tops and flat canvas shoes.",
+      "formality_note": "Weekend and summer trousers, kept out of the office.",
+      "weather_note": "Alone from about 55 to 90°F; long johns down to the mid-40s.",
+      "third_fact_note": "Full and straight, about the same width from knee to hem.",
+      "era_note": "Sold by Sears by 1897; Dickies and Stan Ray make them now.",
+      "fit_rule": "Buy your normal size: a full, straight leg, worn at the natural waist on a belt.",
+      "wearing_rule": "Put a colour above it, keep tops plain and roomy, and wear flat, slightly chunky shoes.",
+      "buying_rule": "Without the rule pocket, tool pockets and loop it's a loose chino; the leg stays full and straight.",
+      "signature": "**Rule pocket** and leg loop on full, straight white drill.",
+      "anatomy": [
+        {
+          "component_id": "rule-pocket",
+          "label": "Rule pocket",
+          "note": "Narrow pocket on the side of the leg, cut for a folding rule."
+        },
+        {
+          "component_id": "hammer-loop",
+          "label": "Leg loop",
+          "note": "Usually called a hammer loop; Dickies says it's for a painter's rag. Leave it empty."
+        },
+        {
+          "component_id": "belt-loops",
+          "label": "Belt loops",
+          "note": "Wear them at the natural waist on a belt, not slung low."
+        },
+        {
+          "component_id": "plain-hem",
+          "label": "Plain hem",
+          "note": "Rigid drill shrinks, so wash before hemming. Keep a wide hem off the ground."
+        },
+        {
+          "component_id": "slant-pocket",
+          "label": "Slant front pockets",
+          "note": "Front pockets with an angled opening, as on many work trousers."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "zip-fly",
+          "label": "Zip fly",
+          "note": "A zip or a button fly; either is fine."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Full, straight leg",
+          "at": {
+            "view": 0,
+            "point": [
+              370,
+              620
+            ]
+          }
+        },
+        {
+          "label": "Worn at the natural waist",
+          "component_id": "belt-loops"
+        },
+        {
+          "label": "Hem clears the ground",
+          "component_id": "plain-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "A [[us-navy-chambray-shirt]], navy [[pocket-tee]], grey [[russell-crewneck-sweatshirt]] or [[breton-shirt]]; a [[flannel-shirt]] and blue [[chore-coat]] as it cools.",
+          "avoid": "Anything tailored. Bright white with a white top looks like you're on the job."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Flat and a little chunky: a [[canvas-high-top]] or [[skate-shoe]]; a [[moc-toe-work-boot]] under the hem; a suede [[desert-boot]] at most.",
+          "avoid": "Sleek leather dress shoes, which look lost under this much cloth."
+        },
+        {
+          "slot": "Colour",
+          "works": "Natural ecru, which hides dirt, wears well and sits with navy, indigo, olive and grey. Dyed pairs in dusty, faded colours.",
+          "avoid": "Glossy brights and factory spatter, which looks staged."
+        },
+        {
+          "slot": "Length & break",
+          "works": "A single break or a cuff rolled once, so a wide hem clears the ground. Wash before you hem.",
+          "avoid": "A wide hem dragging on the pavement: it goes grey and frays within a month."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "A belt, worn at the natural waist.",
+          "avoid": "Slung low and baggy."
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "chore-coat",
+        "canvas-high-top"
+      ],
+      "variants_tell": "Besides the standard white or natural drill, there are double-knee pairs and coloured 1970s fashion versions.",
+      "timeline_origin": {
+        "years": "1897",
+        "who": "Sears, Roebuck catalogue",
+        "short": "Sells painters' white drill overalls, with a bib and shoulder straps."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Leave the leg full and let them get worn in."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

@@ -1,0 +1,69 @@
+{
+  "garment_id": "varsity-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:43:53+00:00",
+  "seconds": 94.7,
+  "usage": {
+    "prompt": 1211,
+    "output": 3094,
+    "thinking": 4625
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "contradicted",
+      "finding": "The Harvard chronology is well supported by The H Book of Harvard Athletics (1923) for the 1865 magenta 'H' on a gray flannel baseball shirt and The Harvard Crimson (1925) for the June 4, 1875 white football sweater with a magenta 'H' (with the Harvard Gazette dating the broader letter-sweater tradition to the 1880s), and the 1949 US Patent Office Index confirms US Patent 2,462,361 ('Jacket construction', issued Feb. 22, 1949 to Bruno F. Cassens and assigned to Butwin Sportswear Co.). However, the claim that 'Spalding sold its jackets in the 1940s' is contradicted by Heddels—the source it derives from—which explicitly identifies the retailer as Spaulding Sporting Goods ('not to be confused with Spalding!').",
+      "suggested_text": "It grew out of the Harvard 'H'. Harvard's first university baseball nine wore a magenta Old English 'H' in spring 1865, embroidered on a grey flannel shirt. A letter on a sweater followed in 1875, when the football team wore white sweaters with a magenta 'H' against Tufts, and a formalized letter-sweater tradition took hold in the 1880s. Other colleges and then high schools copied the system. Lettered sweaters and cardigans evolved into button-up wool jackets with leather sleeves in the 1930s. No single maker invented the form; Butwin Sportswear of St. Paul, Minnesota, was a major midcentury maker (and assignee of a 1949 jacket-construction patent, US 2,462,361, for a varsity-style jacket with reflective safety features).",
+      "evidence": [
+        {
+          "title": "\"HARVARDS\" CREATE GREAT SENSATION AT 1875 DEBUT - The Harvard Crimson (Nov. 20, 1925)",
+          "url": "https://www.thecrimson.com/article/1925/11/21/harvards-create-great-sensation-at-1875/",
+          "kind": "archive",
+          "says": "Dates the first 'H' on a Harvard sweater to the June 4, 1875 football game against Tufts, when players wore 'white sweaters with a magenta \"H\"'."
+        },
+        {
+          "title": "Index of patents issued from the United States Patent Office (1949) - Internet Archive",
+          "url": "https://archive.org/stream/indexofpatentsis1949unit/indexofpatentsis1949unit_djvu.txt",
+          "kind": "spec",
+          "says": "Records US Patent 2,462,361 ('Jacket construction'), issued Feb. 22, 1949 to Bruno F. Cassens, assignor to Butwin Sportswear Co., St. Paul, Minn."
+        },
+        {
+          "title": "The History of Varsity Jackets - Heddels",
+          "url": "https://www.heddels.com/2023/07/the-history-of-varsity-jackets/",
+          "kind": "writeup",
+          "says": "Notes that a 1940s Butwin varsity jacket was sold by 'Spaulding Sporting Goods (not to be confused with Spalding!)' and that Cassens' patent assigned to Butwin was for reflective/luminous safety features."
+        }
+      ]
+    },
+    {
+      "field": "variants[4] Saint Laurent 'Teddy' and other designer versions",
+      "verdict": "contradicted",
+      "finding": "Fashion press (The Fashionisto, 2014) and Grailed editorial confirm Hedi Slimane introduced the slim, minimalist Saint Laurent Teddy in Fall/Winter 2013, and Saint Laurent product specifications (style 354718) confirm its wool body and sleeves, snap front, ribbed collar/cuffs/hem, lack of a letter, and lambskin leather trim at the shoulders and pocket welts. However, specifying 'black leather' is inaccurate as a general description: the signature black Teddy uses contrasting off-white/ivory lambskin trim, though tonal black and other colorways also exist.",
+      "suggested_text": "A slimmer, shorter cut. The Saint Laurent Teddy, introduced under Hedi Slimane for Fall/Winter 2013, has a wool body and wool sleeves. Leather is reduced to lambskin trim—typically contrasting off-white on the signature black version, though tonal black and other colorways exist—along the shoulders and around the side welt pockets. It also has a snap front and striped rib collar, cuffs and hem, with no letter.",
+      "evidence": [
+        {
+          "title": "Best Leather Jackets for Men - Grailed",
+          "url": "https://www.grailed.com/drycleanonly/iconic-leather-jackets",
+          "kind": "writeup",
+          "says": "States that 'First introduced in 2013, the Teddy was Slimane's slim, luxurious take on the classic varsity jacket'."
+        },
+        {
+          "title": "Saint Laurent Teddy Varsity Jacket: Get This Must-Have Before It Sells Out - The Fashionisto (July 30, 2014)",
+          "url": "https://www.thefashionisto.com/saint-laurent-teddy-varsity-jacket-get-must-sells/",
+          "kind": "writeup",
+          "says": "Contemporaneous July 2014 coverage confirming the Saint Laurent Teddy varsity jacket debuted under Hedi Slimane the previous fall (Fall 2013)."
+        },
+        {
+          "title": "Saint Laurent Black Wool Teddy Jacket (Style 354718Y180W-1070) - Zoo Fashions",
+          "url": "https://www.zoofashions.com/products/black-wool-teddy-jacket-354718y180w-1070-noir-blanc",
+          "kind": "retailer",
+          "says": "Describes the classic black wool Teddy (style 354718Y180W-1070) as featuring 'contrasting white leather trim at the shoulders and front slash pockets'."
+        }
+      ]
+    }
+  ]
+}

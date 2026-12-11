@@ -1,0 +1,726 @@
+{
+  "garment_id": "wrangler-13mwz",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: zip fly, 5-pocket with watch pocket, rivets at front pocket corners, 7 belt loops (4 front, 3 back), high back yoke, flat-felled seams, straight leg, plain hem, no back-pocket W stitching or patch (trademark, deliberately omitted).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          129,
+          50,
+          445,
+          950
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          554,
+          50,
+          871,
+          950
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure below single waist button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              281,
+              127,
+              314,
+              280
+            ],
+            "marker": [
+              298,
+              204
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              218,
+              118,
+              378,
+              289
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "Two front scoop pockets with watch pocket and two back patch pockets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              334,
+              114,
+              413,
+              190
+            ],
+            "marker": [
+              370,
+              168
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              294,
+              67,
+              454,
+              237
+            ],
+            "crop_garment": 0.778
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              587,
+              172,
+              689,
+              316
+            ],
+            "marker": [
+              638,
+              244
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              550,
+              150,
+              726,
+              338
+            ],
+            "crop_garment": 0.869
+          }
+        ]
+      },
+      {
+        "id": "watch-pocket",
+        "kind": "pocket",
+        "label": "Watch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small rectangular watch pocket set above the wearer's right front scoop pocket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              133,
+              223,
+              180
+            ],
+            "marker": [
+              197,
+              157
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              118,
+              71,
+              278,
+              242
+            ],
+            "crop_garment": 0.76
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              177,
+              134,
+              222,
+              155
+            ],
+            "marker": [
+              199,
+              144
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              120,
+              59,
+              280,
+              230
+            ],
+            "crop_garment": 0.734
+          }
+        ]
+      },
+      {
+        "id": "broken-twill-denim",
+        "kind": "fabric",
+        "label": "Broken twill denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Dark indigo denim cloth rendered across the entire garment",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              390,
+              248,
+              520
+            ],
+            "marker": [
+              206,
+              455
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              126,
+              370,
+              286,
+              540
+            ],
+            "crop_garment": 0.819
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "High waist and long rise from crotch to waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              64,
+              335,
+              332
+            ],
+            "marker": [
+              268,
+              110
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              164,
+              63,
+              411,
+              326
+            ],
+            "crop_garment": 0.988
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow belt loops stitched across the front and back waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              321,
+              86,
+              338,
+              151
+            ],
+            "marker": [
+              330,
+              118
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              250,
+              31,
+              410,
+              201
+            ],
+            "crop_garment": 0.795
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              705,
+              64,
+              719,
+              130
+            ],
+            "marker": [
+              712,
+              97
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              632,
+              14,
+              792,
+              184
+            ],
+            "crop_garment": 0.7
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Trouser legs run at even width from knee to hem without flaring or heavy taper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              314,
+              560,
+              435,
+              935
+            ],
+            "marker": [
+              375,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              579,
+              504,
+              914
+            ],
+            "crop_garment": 0.599
+          }
+        ]
+      },
+      {
+        "id": "flat-rivets",
+        "kind": "detail",
+        "label": "Flat rivets",
+        "visible": true,
+        "status": "local",
+        "reason": "Small flat-headed rivets reinforcing the corners of the front scoop and watch pockets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              162,
+              174,
+              174,
+              188
+            ],
+            "marker": [
+              168,
+              181
+            ],
+            "primary": false,
+            "count_in_view": 6,
+            "crop": [
+              88,
+              96,
+              248,
+              266
+            ],
+            "crop_garment": 0.59
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              401,
+              174,
+              413,
+              188
+            ],
+            "marker": [
+              407,
+              181
+            ],
+            "primary": true,
+            "count_in_view": 6,
+            "alt": true,
+            "crop": [
+              327,
+              96,
+              487,
+              266
+            ],
+            "crop_garment": 0.594,
+            "primary_reason": "anatomy close-up distinct from zip-fly, watch-pocket, belt-loops, flat-felled-seams, plain-hem"
+          }
+        ]
+      },
+      {
+        "id": "flat-felled-seams",
+        "kind": "detail",
+        "label": "Flat-felled seams",
+        "visible": true,
+        "status": "local",
+        "reason": "Double-row parallel topstitching along the outer and inner leg seams and back seat and yoke",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              500,
+              158,
+              700
+            ],
+            "marker": [
+              149,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "box_first_pass": [
+              139,
+              275,
+              159,
+              929
+            ],
+            "refined": true,
+            "crop": [
+              76,
+              515,
+              236,
+              685
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              705,
+              185,
+              720,
+              285
+            ],
+            "marker": [
+              712,
+              230
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              705,
+              128,
+              719,
+              333
+            ],
+            "refined": true,
+            "crop": [
+              632,
+              150,
+              792,
+              320
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "back-pocket-stitching",
+        "kind": "detail",
+        "label": "Back-pocket stitching",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Back patch pockets are drawn plain without decorative W stitching",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under single-stitched hems with no turn-up",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              914,
+              256,
+              937
+            ],
+            "marker": [
+              198,
+              926
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              115,
+              798,
+              275,
+              969
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              564,
+              914,
+              681,
+              937
+            ],
+            "marker": [
+              622,
+              926
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              542,
+              798,
+              702,
+              969
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-501xx",
+        "tells": [
+          {
+            "feature": "zip fly",
+            "component_id": "zip-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              281,
+              127,
+              314,
+              280
+            ],
+            "marker": [
+              298,
+              204
+            ],
+            "crop": [
+              218,
+              118,
+              378,
+              289
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "flat-felled outseams",
+            "component_id": "flat-felled-seams",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              275,
+              159,
+              929
+            ],
+            "marker": [
+              149,
+              600
+            ],
+            "crop": [
+              76,
+              515,
+              236,
+              685
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "feature": "belt loops along the waistband",
+            "component_id": "belt-loops",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              593,
+              64,
+              831,
+              134
+            ],
+            "marker": [
+              712,
+              97
+            ],
+            "crop": [
+              627,
+              9,
+              797,
+              191
+            ],
+            "crop_garment": 0.691,
+            "crop_shared_with": [
+              "lee-101-riders/belt loops along the waistband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "lee-101-riders",
+        "tells": [
+          {
+            "feature": "belt loops along the waistband",
+            "component_id": "belt-loops",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              593,
+              64,
+              831,
+              134
+            ],
+            "marker": [
+              712,
+              97
+            ],
+            "crop": [
+              627,
+              9,
+              797,
+              191
+            ],
+            "crop_garment": 0.691,
+            "crop_shared_with": [
+              "levis-501xx/belt loops along the waistband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-517",
+        "tells": [
+          {
+            "feature": "straight leg below the knee to the hem",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              314,
+              560,
+              435,
+              935
+            ],
+            "marker": [
+              375,
+              740
+            ],
+            "crop": [
+              190,
+              579,
+              504,
+              914
+            ],
+            "crop_garment": 0.599
+          },
+          {
+            "feature": "high back rise",
+            "component_id": "high-rise",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              582,
+              63,
+              842,
+              333
+            ],
+            "marker": [
+              650,
+              125
+            ],
+            "crop": [
+              543,
+              18,
+              881,
+              379
+            ],
+            "crop_garment": 0.697
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 89.9,
+      "usage": {
+        "prompt": 4352,
+        "output": 1390,
+        "thinking": 13039
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Rigid indigo denim, unwashed, stiff and dark, over the whole jean: legs, waistband, belt loops, front pockets, coin pocket, back yoke and back pockets. The flat rivets and the waistband button as drawn, neutral metal.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with rigid indigo."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "'Rigid' is unwashed, stiff and dark"
+      }
+    ]
+  }
+}

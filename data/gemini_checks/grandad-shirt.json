@@ -1,0 +1,43 @@
+{
+  "garment_id": "grandad-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:50:59+00:00",
+  "seconds": 78.8,
+  "usage": {
+    "prompt": 684,
+    "output": 1630,
+    "thinking": 4531
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[2] Modern band-collar shirt",
+      "verdict": "contradicted",
+      "finding": "Canonical fashion and patternmaking references confirm that modern band-collar shirts feature a sewn-on standing band with no collar leaf and that retailers use 'grandad', 'band', and 'mandarin' interchangeably (Put This On; The Fairchild Encyclopedia of Menswear), but they contradict the claim's distinction regarding the mandarin collar. Both The Fairchild Books Dictionary of Fashion and FIT patternmaking instruction (University of Fashion) define a mandarin collar as a narrow stand collar without a front closure overlap/extension—leaving it open or merely meeting at center front—with either rounded or squared corners, rather than a taller stand defined by rounded corners; the generalization that modern bands are usually taller and stiffer than older neckbands is also unsupported.",
+      "suggested_text": "A casual or smart-casual shirt with a sewn-on standing band and no collar leaf or stud holes, made in shirtings such as oxford, linen, chambray, seersucker and denim. Shops often use 'grandad', 'band' and 'mandarin' collar interchangeably, though in patternmaking a band collar overlaps and buttons at center front, whereas a true mandarin collar is a narrow stand without a front closure extension—leaving the front open or abutting—with either squared or rounded corners.",
+      "evidence": [
+        {
+          "title": "The Fairchild Books Dictionary of Fashion (5th ed., Sandra Keiser & Phyllis G. Tortora)",
+          "url": "https://dokumen.pub/the-fairchild-books-dictionary-of-fashion-9781501365287-9781501366697.html",
+          "kind": "book",
+          "says": "Defines a mandarin collar as 'A narrow stand collar usually open in the front. Also called Chinese collar, Nehru collar,' and cross-references 'band collar' to 'stand collar.'"
+        },
+        {
+          "title": "Pattern Drafting Collars — University of Fashion (Barbara Seggio, FIT)",
+          "url": "https://www.universityoffashion.com/blog/constructing-collars/",
+          "kind": "writeup",
+          "says": "Distinguishes a banded collar ('usually between 3/4\"-1 1/2\" wide, tapering at center front with a closure extension') from a mandarin collar, which 'doesn't have a closure extension on the front and can either be rounded or squared.'"
+        },
+        {
+          "title": "The Charm of a Summer Collar — Put This On",
+          "url": "https://putthison.com/the-charm-of-a-summer-collar/",
+          "kind": "writeup",
+          "says": "Notes that the band collar is 'sometimes referred to as a grandad or mandarin collar,' is 'made with only the band and no leaf,' and works best in casual shirtings such as slubby chambray."
+        }
+      ]
+    }
+  ]
+}

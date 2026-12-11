@@ -1,0 +1,69 @@
+{
+  "garment_id": "mess-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:13:27+00:00",
+  "seconds": 81.8,
+  "usage": {
+    "prompt": 1328,
+    "output": 3012,
+    "thinking": 4199
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Official military regulations and archives support this timeline: the UK Ministry of Defence's Army Dress Regulations trace mess dress to early 19th-century shell jackets that became standard evening mess wear by the mid-19th century (codified in Victorian Dress Regulations such as the 1883 edition), while Naval History and Heritage Command records confirm the U.S. Navy introduced its white mess jacket in June 1901 via General Order No. 48. Both UK Army Dress Regulations and U.S. Navy Uniform Regulations (Article 3501.14) remain in force, confirming the garment is still issued today.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Army dress regulations all ranks - GOV.UK",
+          "url": "https://assets.publishing.service.gov.uk/media/5a8236df40f0b62305b93169/2017-03109.pdf",
+          "kind": "spec",
+          "says": "Short shell jackets that emerged in the early 19th century as working or fatigue dress, worn open over a waistcoat, 'became the normal form of Mess Dress around 150 years ago' and remain authorized under current Army Dress Regulations."
+        },
+        {
+          "title": "Uniforms of the U.S. Navy 1917-1918 - Naval History and Heritage Command",
+          "url": "https://www.history.navy.mil/browse-by-topic/heritage/uniforms-and-personal-equipment/uniforms1917-1918.html",
+          "kind": "archive",
+          "says": "'A white mess jacket, to be worn with full dress laced trousers for dinner dress, or with either blue or white trousers for mess dress, was introduced by General Order No. 48 in June 1901.'"
+        },
+        {
+          "title": "U.S. Navy Uniform Regulations, Article 3501.14 (Coat, Dinner Dress Blue Jacket) - MyNavy HR",
+          "url": "https://www.mynavyhr.navy.mil/References/US-Navy-Uniforms/Uniform-Regulations/Uniform-Components/3501_14/",
+          "kind": "spec",
+          "says": "Active U.S. Navy specification prescribing the single-breasted, long-sleeved navy blue mess jacket for Dinner Dress Blue Jacket."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Official British military sources corroborate that the mess jacket evolved directly from the officer's undress shell jacket (and stable jacket in mounted corps), rather than the Regency spencer. The UK Ministry of Defence's Army Dress Regulations explicitly derive mess dress from early 19th-century working shell jackets worn open over a waistcoat, while the National Army Museum preserves early officer shell jackets from c. 1830–1832 and the Royal Artillery's 1899 officer list documents the formal transition from undress/stable jacket to mess jacket.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Army dress regulations all ranks - GOV.UK",
+          "url": "https://assets.publishing.service.gov.uk/media/5a8236df40f0b62305b93169/2017-03109.pdf",
+          "kind": "spec",
+          "says": "Traces mess dress to the 'Shell Jacket (worn by officers of other units) that first emerged in the early 19th century as a form of working or fatigue dress. These short jackets (worn open over a waistcoat) became the normal form of Mess Dress around 150 years ago.'"
+        },
+        {
+          "title": "List of Officers of the Royal Regiment of Artillery from the Year 1716 to the Year 1899 - Internet Archive",
+          "url": "https://archive.org/stream/listofficersroy00askwgoog/listofficersroy00askwgoog_djvu.txt",
+          "kind": "book",
+          "says": "Records early 1830s approval of officers' shell jackets for overseas stations and later quotes Regimental Order 66 of 1898: 'The stable jacket will be styled the mess jacket, and will be worn in mess dress only.'"
+        },
+        {
+          "title": "Online Collection Inventory (Shell Jackets, c. 1830–1832) - National Army Museum, London",
+          "url": "https://collection.nam.ac.uk/inventory/objects/results.php?shortDescription=&event=&campaign=&associatedName=&unit=&placeNotes=&productionNotes=&keyword=&ot[]=12&ot[]=39&ot[]=14&ot[]=15&ot[]=16&ot[]=17&ot[]=18&ot[]=19&ot[]=21&ot[]=20&ot[]=38&ot[]=23&ot[]=26&ot[]=2&ot[]=22&ot[]=27&ot[]=28&ot[]=40&ot[]=29&ot[]=30&ot[]=32&ot[]=24&ot[]=3&ot[]=4&ot[]=31&ot[]=25&ot[]=33&otArc=1&otArt=1&otBmu=1&otEqt=1&otWea=1&otVA=1&flag=1&page=694",
+          "kind": "museum",
+          "says": "Catalogues surviving early British officer shell jackets (e.g., NAM 1967-10-54, Army Staff shell jacket, c. 1830) alongside later Victorian mess jackets."
+        }
+      ]
+    }
+  ]
+}

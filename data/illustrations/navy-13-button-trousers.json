@@ -1,0 +1,599 @@
+{
+  "garment_id": "navy-13-button-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the single horizontal welt pocket in the middle of the front and instead add two small horizontal welt pockets just below the waistband, one at each hip outside the rows of anchor buttons. In the back view remove the pleat/dart lines either side of the lacing. Remove the curved strokes at the crotch in both views.",
+    "In the back view add one jetted back pocket (a horizontal slit with narrow welts) on the seat on the right side of the drawing, below the waistband. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: broadfall flap with 13 anchor buttons (5 across, 4 down each side), 2 horizontal front welt pockets at the hips, laced back V gusset, 1 jetted back pocket, high rise, wide bell leg, plain hem. Two faint back darts remain.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9961
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          150,
+          30,
+          453,
+          968
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          546,
+          30,
+          850,
+          970
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "broadfall-front",
+        "kind": "closure",
+        "label": "Broadfall front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-width buttoned front flap drawn below the waistband with no fly.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              104,
+              399,
+              285
+            ],
+            "marker": [
+              260,
+              190
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              175,
+              15,
+              428,
+              375
+            ],
+            "crop_garment": 0.762
+          }
+        ]
+      },
+      {
+        "id": "horizontal-front-welt-pocket",
+        "kind": "pocket",
+        "label": "Horizontal front welt pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of small horizontal welt pockets drawn at each hip outside the button rows.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              388,
+              150,
+              407,
+              178
+            ],
+            "marker": [
+              398,
+              164
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              310,
+              53,
+              470,
+              280
+            ],
+            "crop_garment": 0.598
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              150,
+              215,
+              178
+            ],
+            "marker": [
+              205,
+              164
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "alt": true,
+            "crop": [
+              133,
+              53,
+              293,
+              280
+            ],
+            "crop_garment": 0.591,
+            "primary_reason": "anatomy close-up distinct from broadfall-front, jetted-back-pocket, laced-back-gusset, plain-hem, anchor-buttons"
+          }
+        ]
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single horizontal jetted welt pocket drawn on the right side of the seat.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              726,
+              162,
+              790,
+              189
+            ],
+            "marker": [
+              758,
+              175
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              678,
+              58,
+              838,
+              285
+            ],
+            "crop_garment": 0.777
+          }
+        ]
+      },
+      {
+        "id": "wool-serge",
+        "kind": "fabric",
+        "label": "Wool serge",
+        "visible": true,
+        "status": "global",
+        "reason": "Dark navy worsted wool cloth texture rendered across the trousers in the coloured view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              188,
+              350,
+              275,
+              520
+            ],
+            "marker": [
+              232,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              152,
+              321,
+              312,
+              549
+            ],
+            "crop_garment": 0.716
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Waistband sits high at the natural waist well above the crotch.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              46,
+              398,
+              114
+            ],
+            "marker": [
+              301,
+              78
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              221,
+              0,
+              381,
+              228
+            ],
+            "crop_garment": 0.788,
+            "crop_shared_with": [
+              "anchor-buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laced-back-gusset",
+        "kind": "waistband",
+        "label": "Laced back gusset",
+        "visible": true,
+        "status": "local",
+        "reason": "V-shaped eyelet-laced gusset drawn at the centre back waistband.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              48,
+              724,
+              233
+            ],
+            "marker": [
+              698,
+              125
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              670,
+              48,
+              725,
+              234
+            ],
+            "refined": true,
+            "crop": [
+              617,
+              27,
+              777,
+              254
+            ],
+            "crop_garment": 0.9
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Trouser legs stay wide from thigh all the way down to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              450,
+              444,
+              955
+            ],
+            "marker": [
+              380,
+              700
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              197,
+              462,
+              532,
+              939
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under stitched hems without turn-ups on both leg openings.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              908,
+              286,
+              955
+            ],
+            "marker": [
+              222,
+              936
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              142,
+              772,
+              302,
+              1000
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              554,
+              908,
+              682,
+              955
+            ],
+            "marker": [
+              618,
+              936
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              538,
+              772,
+              698,
+              1000
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "anchor-buttons",
+        "kind": "detail",
+        "label": "Anchor buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Dark buttons embossed with naval anchors arranged along the broadfall flap.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              371,
+              202,
+              385,
+              224
+            ],
+            "marker": [
+              378,
+              213
+            ],
+            "primary": true,
+            "count_in_view": 11,
+            "crop": [
+              298,
+              99,
+              458,
+              327
+            ],
+            "crop_garment": 0.696
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              125,
+              308,
+              147
+            ],
+            "marker": [
+              301,
+              136
+            ],
+            "primary": false,
+            "count_in_view": 11,
+            "alt": true,
+            "crop": [
+              222,
+              20,
+              382,
+              248
+            ],
+            "crop_garment": 0.875,
+            "crop_shared_with": [
+              "high-rise"
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "flares",
+        "tells": [
+          {
+            "feature": "Full-width buttoned broadfall flap covering the front instead of a zip fly",
+            "component_id": "broadfall-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              104,
+              399,
+              285
+            ],
+            "marker": [
+              260,
+              190
+            ],
+            "crop": [
+              175,
+              15,
+              428,
+              375
+            ],
+            "crop_garment": 0.762,
+            "crop_shared_with": [
+              "navy-dungarees/Buttoned broadfall flap on the front"
+            ]
+          },
+          {
+            "feature": "Laced V-shaped gusset at the centre back waist with no belt loops",
+            "component_id": "laced-back-gusset",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              48,
+              725,
+              234
+            ],
+            "marker": [
+              698,
+              125
+            ],
+            "crop": [
+              618,
+              27,
+              778,
+              255
+            ],
+            "crop_garment": 0.9,
+            "crop_shared_with": [
+              "navy-dungarees/Laced V-gusset at the back waist"
+            ]
+          },
+          {
+            "feature": "Wide legs cut full from the thigh down rather than tight to the knee",
+            "component_id": "wide-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              450,
+              444,
+              955
+            ],
+            "marker": [
+              380,
+              700
+            ],
+            "crop": [
+              197,
+              462,
+              532,
+              939
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "garment_id": "navy-dungarees",
+        "tells": [
+          {
+            "feature": "Buttoned broadfall flap on the front",
+            "component_id": "broadfall-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              104,
+              399,
+              285
+            ],
+            "marker": [
+              260,
+              190
+            ],
+            "crop": [
+              175,
+              15,
+              428,
+              375
+            ],
+            "crop_garment": 0.762,
+            "crop_shared_with": [
+              "flares/Full-width buttoned broadfall flap covering the front instead of a zip fly"
+            ]
+          },
+          {
+            "feature": "Laced V-gusset at the back waist",
+            "component_id": "laced-back-gusset",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              48,
+              725,
+              234
+            ],
+            "marker": [
+              698,
+              125
+            ],
+            "crop": [
+              618,
+              27,
+              778,
+              255
+            ],
+            "crop_garment": 0.9,
+            "crop_shared_with": [
+              "flares/Laced V-shaped gusset at the centre back waist with no belt loops"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 59.3,
+      "usage": {
+        "prompt": 4382,
+        "output": 1394,
+        "thinking": 7402
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy wool serge over the whole trouser: waistband, the front flap, legs, pocket welts and the back. The 13 front buttons black plastic, each with its anchor as drawn. The lacing through the eyelets at the centre back black; eyelets as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "High-waisted navy wool serge trousers"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "unbutton all 13 black plastic anchor buttons"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Black lacing through eyelets at the centre back"
+      }
+    ]
+  }
+}

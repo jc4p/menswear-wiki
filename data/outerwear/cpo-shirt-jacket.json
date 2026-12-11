@@ -1,0 +1,543 @@
+{
+  "id": "cpo-shirt-jacket",
+  "name": "CPO Shirt Jacket",
+  "aka": [
+    "CPO shirt",
+    "CPO jacket",
+    "Chief Petty Officer shirt",
+    "Shirt, Wool, Blue",
+    "blue flannel shirt"
+  ],
+  "category": "jacket",
+  "type": "work-jackets",
+  "lineage": [
+    "military",
+    "naval"
+  ],
+  "style_tags": [
+    "military",
+    "surf",
+    "americana",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "A heavy navy wool shirt from the US Navy, worn as a light jacket. The best version is the plain one: solid navy melton, flapped chest pockets, cut roomy enough for a sweater, worn open over a tee with faded jeans or khakis.",
+  "era": {
+    "start_year": 1927,
+    "end_year": 1973,
+    "text": "The Navy's 1905 uniform regulations already prescribed a dark navy-blue flannel shirt for chief petty officers, a pullover with a small turn-down collar and three black buttons at the front. In 1927 the Bureau of Navigation approved a new chief petty officer's shirt that opened all the way down the front, which is the shirt people now call the CPO. It stayed regulation through the Second World War, and in 1973 the Navy still listed the officer/CPO blue flannel shirt and let first class petty officers and below wear it as an option. Civilian and reproduction CPOs are still made.",
+    "sources": [
+      "usn-uniform-regs-1905",
+      "usn-magazine-1927",
+      "usn-uniform-regs-1941",
+      "all-hands-1973",
+      "heddels-cpo"
+    ],
+    "confidence": "secondary",
+    "note": "Start: the 1905 regulations describe a three-button pullover flannel shirt for chiefs, and United States Navy Magazine (1927) reports the new full button-front version; 1927 is used because that is the CPO cut. End: Heddels says the shirt was phased out 'by the late 1960s', but All Hands (1973) still names the 'officer/CPO blue flannel shirt' and opens it to first class petty officers and below, so Heddels is wrong on that point. 1973 is the last date we can document, not a known end of issue."
+  },
+  "origin": {
+    "text": "A US Navy uniform item, approved by the Bureau of Navigation and distributed through Navy supply depots such as Brooklyn. The 1927 version replaced an older chief petty officer's overshirt of dark navy-blue flannel. The main change was a full-length button front in place of a partial opening.",
+    "sources": [
+      "usn-magazine-1927",
+      "usn-uniform-regs-1905",
+      "heddels-cpo"
+    ],
+    "confidence": "secondary",
+    "note": "The 1927 notice is a period Navy magazine report, seen only as a Google Books snippet, so the details of the older shirt's opening come from its wording ('differs mainly from the old in that it opens entirely down the front')."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "A warm outer shirt for chief petty officers in cold weather, cut loose enough to go over knitwear and undershirts. The Real McCoy's says it was not officially part of the peacetime uniform but could be worn with a senior officer's approval in cold weather. Sailors of other ratings liked it for its warmth and toughness.",
+    "sources": [
+      "heddels-cpo",
+      "real-mccoys-usn-flannel",
+      "usn-uniform-regs-1905"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 35,
+    "max_f": 60,
+    "note": "Over a T-shirt, a heavy melton CPO is comfortable around 50-60 °F and too warm indoors above that. Down to the mid-30s °F, add a sweater or thermal underneath. Below that it works as a mid-layer under a coat. It is unlined, so wind gets in at the front and cuffs."
+  },
+  "components": {
+    "collar": [
+      "point-collar"
+    ],
+    "closure": [
+      "button-front"
+    ],
+    "pocket": [
+      "flap-chest-pocket"
+    ],
+    "lining": [
+      "unlined"
+    ],
+    "fabric": [
+      "wool-melton",
+      "wool-flannel"
+    ],
+    "pattern": [],
+    "cuff": [
+      "button-cuff"
+    ],
+    "hem": [
+      "straight-hem"
+    ],
+    "detail": [
+      "anchor-buttons"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Two-pocket issue CPO",
+      "years": "1920s-1970s",
+      "differences": "Two chest pockets with buttoned flaps and black anchor buttons, in heavy navy wool. Issued before 1941 and again from 1951, with a one-pocket wartime gap. This is the version most surplus and civilian CPOs follow.",
+      "sources": [
+        "ianewatts-usl-uniforms",
+        "real-mccoys-usn-flannel"
+      ],
+      "confidence": "secondary",
+      "note": "Ian Watts, working from the Navy's uniform regulations, says Change 5 to the 1922 regulations (approved 1924-29) introduced the button-front shirt with two flapped patch pockets, the May 1941 regulations removed the right pocket, and the 1951 regulations restored it. The Real McCoy's gives the same two-to-one-to-two sequence. Heddels' claim that the original 1930s shirt had one pocket and the second was only added in the late 1940s is not supported.",
+      "short_name": "Two-pocket issue",
+      "swatch": []
+    },
+    {
+      "name": "Single-pocket wartime CPO",
+      "years": "1941-1951",
+      "differences": "One chest pocket on the left with a pointed flap, anchor buttons, worn with a black four-in-hand tie. It is rarer and is the version Japanese reproduction makers like to copy.",
+      "sources": [
+        "usn-uniform-regs-1941",
+        "ianewatts-usl-uniforms",
+        "real-mccoys-usn-flannel"
+      ],
+      "confidence": "primary",
+      "note": "The 1941 Uniform Regulations (Plate 61, 'Blue Flannel Shirt') show the shirt with a single left chest pocket with a pointed flap, anchor buttons and a tie. Watts dates the one-pocket rule to May 1941 and its end to the 1951 regulations; the regulations give no reason for dropping the pocket. Heddels' dating of the one-pocket shirt to the 1930s is not supported.",
+      "short_name": "Single-pocket wartime",
+      "swatch": []
+    },
+    {
+      "name": "Civilian CPO",
+      "years": "1960s-present",
+      "differences": "Sold by Sears, J.C. Penney, Montgomery Ward, Woolrich and others in navy and in other colours, plaids and jacquards. Heddels says some were far from the issue shirt in style and construction.",
+      "sources": [
+        "heddels-cpo",
+        "boys-life-1966"
+      ],
+      "confidence": "secondary",
+      "note": "Boys' Life (1966) shows a Woolrich CPO in a blue, red and green hunting plaid next to a dark blue wool one, and says makers were offering them in the original dark blue and in other colours.",
+      "swatch": []
+    },
+    {
+      "name": "Reproductions and modern CPOs",
+      "years": "2010s-present",
+      "differences": "Close copies of specific issue shirts by Japanese makers like Buzz Rickson's and The Real McCoy's, down to the anchor buttons and pocket flap shape. Schott and other makers sell looser modern takes.",
+      "sources": [
+        "heddels-cpo",
+        "real-mccoys-usn-flannel"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels (2019) names Buzz Rickson's and The Real McCoy's as period-accurate reproductions and lists a Schott CPO wool shirt; The Real McCoy's describes its copy of the wartime single-pocket shirt with urea anchor buttons and an arched flap.",
+      "short_name": "Reproductions",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s-1950s",
+      "scene": "Veterans and army-navy surplus stores",
+      "text": "Sailors kept wearing their issue CPOs after they were discharged, and surplus shirts filled army-navy stores. Outdoorsmen and tradesmen took up the heavy wool shirt as an everyday layer.",
+      "sources": [
+        "heddels-cpo",
+        "real-mccoys-usn-flannel"
+      ],
+      "confidence": "secondary",
+      "who": "Veterans and surplus stores",
+      "short": "Sailors kept their issue CPOs; outdoorsmen and tradesmen took up the surplus shirts."
+    },
+    {
+      "decades": "1960s",
+      "scene": "California surfers, then a national teen fad",
+      "text": "West Coast surfers bought heavy wool CPOs from army-navy stores to warm up after surfing. By 1965-66, magazines like Look and Boys' Life were calling the CPO a national fad among young people, and makers such as Woolrich were selling it in navy and in plaids.",
+      "sources": [
+        "boys-life-1966",
+        "look-1965"
+      ],
+      "confidence": "secondary",
+      "note": "Boys' Life (March 1966): 'They turned up first on the West Coast with the surfing crowd, who invaded local Army and Navy supply stores to buy the heavy wool CPO shirt for after surfing.' Look (1965) also says surfers 'snapped up these navy-wool warmers for après-surf'.",
+      "who": "California surfers, then teens",
+      "short": "Surfers warmed up in them; by 1965-66 Look and Boys' Life called it a national fad."
+    },
+    {
+      "decades": "1970s",
+      "scene": "Mainstream casualwear, menswear and womenswear",
+      "text": "Heddels says the CPO's popularity peaked in the 1960s and 70s. It turned up in mail-order catalogues and as a women's 'C.P.O. jacket' in 1970s fashion ads. By the 1980s, the US Bureau of Labor Statistics described the 'CPO jacket' as a standard garment type: a shirt-styled jacket with a pointed collar, a placket front, flapped patch pockets and buttoned cuffs, usually in wool.",
+      "sources": [
+        "heddels-cpo",
+        "nyt-magazine-1973",
+        "cpi-apparel-manual-1986"
+      ],
+      "confidence": "secondary",
+      "who": "Mainstream casualwear",
+      "short": "Peaked in the 1960s and 70s, per Heddels; sold as a women's 'C.P.O. jacket' too."
+    },
+    {
+      "decades": "2010s",
+      "scene": "Heritage menswear revival and Japanese reproductions",
+      "text": "The heritage and workwear revival of the 2010s brought the CPO back as a 'shirt jacket'. Japanese reproduction makers copied specific wartime shirts, and Schott and others sold modern versions. Japanese magazines such as Men's Club styled it with button-down shirts for a 1970s trad look.",
+      "sources": [
+        "heddels-cpo",
+        "mens-club-2018"
+      ],
+      "confidence": "secondary",
+      "who": "Heritage revival, Japanese repros",
+      "short": "Back as a 'shirt jacket'; Japanese makers copied wartime shirts, Schott sold modern ones."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "peacoat",
+      "relation": "sibling",
+      "note": "The Navy's wool outer coat. In the 1950s navy-surplus dealers sold C.P.O. shirts and pea coats side by side.",
+      "sources": [
+        "yachting-1955"
+      ]
+    },
+    {
+      "garment_id": "us-navy-chambray-shirt",
+      "relation": "sibling",
+      "note": "The Navy's cotton chambray work shirt of the same period. The CPO was the dark wool shirt worn in its place by chiefs and officers.",
+      "sources": [
+        "ianewatts-usl-uniforms"
+      ]
+    },
+    {
+      "garment_id": "overshirt",
+      "relation": "inspired",
+      "note": "After the war 'CPO shirt' came to name a wider category of civilian work shirts inspired by the Navy original, keeping its flap chest pockets. Today's 'shirt jacket' or overshirt follows the same formula.",
+      "sources": [
+        "real-mccoys-usn-flannel",
+        "heddels-cpo"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "selvedge-jeans",
+      "note": "Boot and Shoe Recorder (1965) described a navy melton CPO worn over a turtleneck sweatshirt with jeans, and Mademoiselle paired a CPO shirt with jeans in 1971.",
+      "sources": [
+        "boot-shoe-recorder-1965",
+        "mademoiselle-1971"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "crewneck-sweater",
+      "note": "Navy chiefs wore the roomy issue shirt over heavy knits from the 1930s on; the cut was made for it.",
+      "sources": [
+        "heddels-cpo"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "waffle-thermal",
+      "note": "Heddels says the cut left room for thermals underneath as well as knits, the way sailors wore it in cold weather.",
+      "sources": [
+        "heddels-cpo"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "brooks-brothers-ocbd",
+      "note": "Japan's Men's Club styled the CPO over button-down shirts for a 1970s trad look in 2018.",
+      "sources": [
+        "mens-club-2018"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "pendleton-board-shirt",
+      "how_to_tell_apart": "The issue CPO is solid navy heavy wool with flapped chest pockets and anchor buttons. The plaid civilian CPOs sold from the 1960s are the ones most easily mistaken for a plaid wool shirt such as a Pendleton, so look for the flapped pockets and heavier cloth.",
+      "sources": [
+        "heddels-cpo",
+        "boys-life-1966"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Lighter plaid wool** with a soft collar, not heavy solid navy wool."
+    },
+    {
+      "garment_id": "overshirt",
+      "how_to_tell_apart": "Overshirt is the broad modern category. A CPO is the specific naval version: navy wool, two buttoned chest-pocket flaps (or one on wartime shirts), no lower pockets, and anchor buttons on the real thing.",
+      "sources": [
+        "heddels-cpo",
+        "ianewatts-usl-uniforms"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Twill, corduroy or moleskin**, a light outer layer; the broad modern category."
+    },
+    {
+      "garment_id": "chore-coat",
+      "how_to_tell_apart": "Look at the pockets and cloth. A CPO is heavy wool with flapped pockets on the chest only and none low on the front.",
+      "sources": [
+        "heddels-cpo",
+        "cpi-apparel-manual-1986"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Patch pockets low on the front**, on cotton canvas or denim.",
+      "tell_component": "patch-pocket"
+    },
+    {
+      "garment_id": "flannel-shirt",
+      "how_to_tell_apart": "A CPO is heavy wool cut roomy enough to go over knits and thermals, with flapped chest pockets and heavy buttons, and is worn as an outer layer rather than as a shirt.",
+      "sources": [
+        "heddels-cpo"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Brushed wool or cotton** in a check or plaid, worn as a shirt."
+    }
+  ],
+  "notable_makers": [
+    "Woolrich",
+    "Schott NYC",
+    "Buzz Rickson's",
+    "The Real McCoy's"
+  ],
+  "sources": [
+    {
+      "key": "heddels-cpo",
+      "kind": "writeup",
+      "title": "Under the CPO: The Quintessential Shirt Jacket (Heddels, 2019)",
+      "url": "https://www.heddels.com/?p=145105"
+    },
+    {
+      "key": "usn-magazine-1927",
+      "kind": "book",
+      "title": "United States Navy Magazine (1927), p. 8: new style blue-flannel over-shirt for chief petty officers",
+      "url": "https://books.google.com/books?id=TADnDxTTTcUC&q=%22Bureau+of+Navigation+has+recently+approved+a+new+style%22"
+    },
+    {
+      "key": "real-mccoys-usn-flannel",
+      "kind": "maker",
+      "title": "U.S.N. Wool Blue Flannel Shirt, MS25101 (The Real McCoy's)",
+      "url": "https://therealmccoys.com/products/u-s-n-wool-blue-flannel-shirt_140-navy"
+    },
+    {
+      "key": "boys-life-1966",
+      "kind": "book",
+      "title": "Boys' Life, vol. 56 no. 3 (March 1966), pp. 32-33: CPO shirts, a current fad",
+      "url": "https://books.google.com/books?id=naTGrGZ-MTsC&pg=PA32"
+    },
+    {
+      "key": "look-1965",
+      "kind": "book",
+      "title": "Look, vol. 30 (1965), p. 108: CPO shirts",
+      "url": "https://books.google.com/books?id=g7A5AQAAIAAJ&q=%22CPO+shirts%22+surfers"
+    },
+    {
+      "key": "nyt-magazine-1973",
+      "kind": "book",
+      "title": "The New York Times Magazine, 29 April 1973, p. 39: advertisement for a women's C.P.O. jacket",
+      "url": "https://books.google.com/books?id=mbKy2R2wruMC&q=%22CPO+jacket%22"
+    },
+    {
+      "key": "cpi-apparel-manual-1986",
+      "kind": "book",
+      "title": "Consumer Price Index Apparel Manual (US Bureau of Labor Statistics, 1986), p. 42: CPO jacket",
+      "url": "https://books.google.com/books?id=SIMKvXgWiNMC&pg=PA42"
+    },
+    {
+      "key": "mens-club-2018",
+      "kind": "book",
+      "title": "Men's Club, October 2018 (Japan), p. 70: CPO jacket, 70's styling",
+      "url": "https://books.google.com/books?id=LDhqDwAAQBAJ&pg=PA70"
+    },
+    {
+      "key": "usn-uniform-regs-1905",
+      "kind": "archive",
+      "title": "Uniform Regulations of the United States Navy (1905): flannel shirt for chief petty officers",
+      "url": "https://archive.org/stream/1905UniformRegulationsOfTheUnitedStatesNavy/1905RegulationsUniformsUsNavy_djvu.txt"
+    },
+    {
+      "key": "usn-uniform-regs-1941",
+      "kind": "archive",
+      "title": "Uniform Regulations, United States Navy, 1941: art. B-11 'Shirt, Flannel' and Plate 61 'Blue Flannel Shirt'",
+      "url": "https://b17museum.ch/newspdf/270.pdf"
+    },
+    {
+      "key": "all-hands-1973",
+      "kind": "book",
+      "title": "All Hands (August 1973), p. 6: 'Coming Soon... The New Uniforms', officer/CPO blue flannel shirt",
+      "url": "https://books.google.com/books?id=KWWN14Clz5YC&pg=RA3-PA6"
+    },
+    {
+      "key": "ianewatts-usl-uniforms",
+      "kind": "writeup",
+      "title": "Uniforming United States Lines Unlicensed Crew (Ian Watts)",
+      "url": "https://ianewatts.org/uniforming-united-states-lines-unlicensed-crew/"
+    },
+    {
+      "key": "boot-shoe-recorder-1965",
+      "kind": "book",
+      "title": "Boot and Shoe Recorder (1965), p. 38: jeans and navy melton CPO shirt over a turtleneck sweatshirt",
+      "url": "https://books.google.com/books?id=KvZQAAAAYAAJ&q=%22navy+melton+CPO+shirt%22"
+    },
+    {
+      "key": "mademoiselle-1971",
+      "kind": "book",
+      "title": "Mademoiselle (1971), p. 21: CPO shirt and jeans",
+      "url": "https://books.google.com/books?id=bCgyAQAAIAAJ&q=%22CPO+shirt%22+jeans"
+    },
+    {
+      "key": "yachting-1955",
+      "kind": "book",
+      "title": "Yachting, vol. 98 (1955), p. 154: navy-surplus advertisement for C.P.O. shirts and pea coats",
+      "url": "https://books.google.com/books?id=xp47AAAAMAAJ&q=%22CPO+shirts%22+turtlenecks"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Navy chiefs already had a dark blue flannel shirt in 1905, a pullover with three black buttons.[^usn-uniform-regs-1905] In 1927 the Bureau of Navigation approved a new one that opened all the way down, and that is the shirt now called the CPO.[^usn-magazine-1927] It was a warm outer shirt for cold weather, cut loose enough to go over knitwear, and sailors of other ratings liked it for its warmth and toughness.[^heddels-cpo][^real-mccoys-usn-flannel] It stayed regulation through the Second World War and was still on the Navy's list in 1973, later than one account has it phased out.[^usn-uniform-regs-1941][^all-hands-1973][^heddels-cpo]\n\nDischarged sailors kept wearing theirs, and surplus shirts filled army-navy stores.[^heddels-cpo] In the 1960s West Coast surfers bought the heavy wool shirts there to warm up after surfing, and by 1965-66 Look and Boys' Life were calling it a national fad among the young.[^boys-life-1966][^look-1965] Woolrich and others sold it in navy and in plaids.[^boys-life-1966] By the 1980s US price statisticians listed the 'CPO jacket' as a standard garment.[^cpi-apparel-manual-1986]\n\nThe 2010s heritage revival brought it back as a 'shirt jacket', from close Japanese copies of wartime shirts to looser modern takes from makers such as Schott.[^heddels-cpo][^real-mccoys-usn-flannel] Japanese magazines styled it over button-downs for a 1970s trad look.[^mens-club-2018]",
+    "fit": "Buy it as a jacket, not a shirt. Size it to button flat over a crewneck sweater, with the shoulder seam at or just past the shoulder bone and the hem covering the belt and stopping at the top of the seat. The usual mistake is buying it shirt-slim: then it can't take a layer, pulls between buttons when it does, and stops reading as outerwear.\n\nThe opposite mistake is going two sizes up in heavy melton. Stiff wool doesn't drape, so extra room just makes a box with sleeves hanging past the knuckles. If you want it oversized, choose a softer flannel and keep the length at the hip; a long, wide, stiff CPO looks like a borrowed coat.",
+    "wearing": "Wear it open, as a jacket, over a white or grey [[pocket-tee]], a [[navy-issue-t-shirt]], a [[henley]] or a [[waffle-thermal]], with faded [[selvedge-jeans]] or [[army-khaki-chinos]] and [[moc-toe-work-boot]]s, [[desert-boot]]s or [[chukka-boot]]s. That is the outfit it was made for and the one that looks best. For a smarter version, put it over a [[brooks-brothers-ocbd]] or a [[crewneck-sweater]] with [[grey-flannels]] or [[corduroy-trousers]] and [[penny-loafer]]s; that is as far up as it goes. It is not a [[sport-coat]] and looks wrong with tailored trousers and polished shoes. In real cold it goes under a [[peacoat]], not over anything.\n\nThe colour trap is navy on navy: dark CPO, dark denim and a navy tee look like a uniform with nothing to look at. Put something light or faded next to it, whether white, grey, khaki or worn-in denim. Wear it buttoned to the top only if you mean the naval look, ideally with a black tie as on wartime shirts; otherwise leave the top two buttons open.",
+    "keep": [
+      "Heavy wool, melton or thick flannel; it has to hold its shape like a jacket.",
+      "Solid navy as the first choice; grey, olive and black are the only other solids that look as good.",
+      "A shirt collar and a full button front.",
+      "Flapped chest pockets, one or two, and nothing on the lower front.",
+      "Room for a sweater underneath and a hem that sits at the hip, worn untucked."
+    ],
+    "fine_to_change": [
+      "Plain dark horn or plastic buttons instead of anchors; nobody misses the anchors.",
+      "Plaid, if it's a bold, simple check on heavy wool; it loses the naval sharpness and gains a hunting-shirt feel.",
+      "A slimmer cut, as long as a sweater still fits under it.",
+      "An oversized cut in softer flannel, kept at hip length.",
+      "Lined sleeves, which make it easier to pull over knits."
+    ],
+    "no_longer": [
+      "Cotton canvas or denim with lower patch pockets is a [[chore-coat]].",
+      "Light, soft plaid wool cut as a shirt is a [[pendleton-board-shirt]].",
+      "Brushed cotton cut close enough to tuck in is a [[flannel-shirt]].",
+      "Twill, corduroy or moleskin with lower pockets is a generic [[overshirt]].",
+      "Padding or a quilted lining makes it a shirt-collared jacket, not a CPO."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "CPO Shirt Jacket",
+      "card_line": "A heavy navy wool US Navy shirt, worn as a light jacket.",
+      "hero_mode": "rings",
+      "origin_short": "Navy chiefs had a pullover flannel shirt by 1905. In 1927 the Bureau of Navigation approved one that opened all the way down: the shirt now called the CPO.",
+      "wear_short": "A heavy navy wool shirt worn as a light jacket. Buy the plain one in solid melton, roomy enough for a sweater, and wear it open over a tee with faded jeans or khakis.",
+      "formality_note": "At its smartest with an oxford shirt and flannels.",
+      "weather_note": "Over a tee around 50-60°F; add a sweater to the mid-30s.",
+      "third_fact_note": "The hem covers the belt and stops at the top of the seat.",
+      "era_note": "US Navy issue from 1927, still made by civilian and reproduction makers.",
+      "fit_rule": "Buy it as a jacket: it should button flat over a crewneck sweater.",
+      "wearing_rule": "Open, over a tee, with faded jeans or khakis. Put something light next to the navy.",
+      "buying_rule": "Heavy wool, a shirt collar and flapped chest pockets with nothing below them. The anchor buttons can go.",
+      "signature": "**Flapped chest pockets** on heavy navy wool, nothing on the lower front.",
+      "anatomy": [
+        {
+          "component_id": "point-collar",
+          "label": "Shirt collar",
+          "note": "A pointed shirt collar; leave the top two buttons open unless you mean the naval look."
+        },
+        {
+          "component_id": "flap-chest-pocket",
+          "label": "Flapped chest pockets",
+          "note": "Two on the issue shirt, one on wartime shirts, and nothing on the lower front."
+        },
+        {
+          "component_id": "anchor-buttons",
+          "label": "Anchor buttons",
+          "note": "Black anchor buttons on the issue shirt. Plain dark horn or plastic is fine."
+        },
+        {
+          "component_id": "button-cuff",
+          "label": "Button cuffs",
+          "note": "Shirt-style cuffs. Unlined, so wind gets in here and at the front."
+        },
+        {
+          "component_id": "straight-hem",
+          "label": "Straight hem",
+          "note": "Sits at the hip and is worn untucked."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "unlined",
+          "label": "Unlined",
+          "note": "No lining at all. Lined sleeves, which pull over knits more easily, are fine."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Buttons flat over a sweater",
+          "component_id": "button-front"
+        },
+        {
+          "label": "Shoulder seam at the bone",
+          "at": {
+            "view": 0,
+            "point": [
+              118,
+              262
+            ]
+          }
+        },
+        {
+          "label": "Hem stops at seat top",
+          "component_id": "straight-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A white or grey [[pocket-tee]], a [[navy-issue-t-shirt]], a [[henley]] or a [[waffle-thermal]]; for smarter, a [[brooks-brothers-ocbd]] or [[crewneck-sweater]].",
+          "avoid": "Treating it as a [[sport-coat]]; it doesn't go that far up."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Faded [[selvedge-jeans]] or [[army-khaki-chinos]]; [[grey-flannels]] or [[corduroy-trousers]] for the smarter version.",
+          "avoid": "Tailored trousers. They look wrong with it."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[moc-toe-work-boot]]s, [[desert-boot]]s or [[chukka-boot]]s; [[penny-loafer]]s with flannels or cords.",
+          "avoid": "Polished shoes."
+        },
+        {
+          "slot": "Colour",
+          "works": "Solid navy first, with something light or faded next to it: white, grey, khaki or worn-in denim.",
+          "avoid": "Navy on navy: dark CPO, dark denim and a navy tee look like a uniform."
+        },
+        {
+          "slot": "Cold weather",
+          "works": "In real cold it goes under a [[peacoat]].",
+          "avoid": "Wearing it over anything else."
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "selvedge-jeans",
+        "moc-toe-work-boot"
+      ],
+      "variants_tell": "Issue shirts have two flapped chest pockets; the wartime one has a single pointed flap.",
+      "timeline_origin": {
+        "who": "US Bureau of Navigation",
+        "short": "Approves a chief petty officer's shirt that opens all the way down the front."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Size it to button flat over a crewneck sweater."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

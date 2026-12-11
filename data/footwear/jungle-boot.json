@@ -1,0 +1,555 @@
+{
+  "id": "jungle-boot",
+  "name": "Jungle Boot",
+  "aka": [
+    "M-1966 jungle boot",
+    "tropical combat boot",
+    "Boot, Combat, Tropical",
+    "hot weather boot",
+    "Panama-sole boot",
+    "jungles"
+  ],
+  "category": "footwear",
+  "type": "military-boots",
+  "lineage": [
+    "military",
+    "tropical"
+  ],
+  "style_tags": [
+    "military",
+    "heritage"
+  ],
+  "length": "mid-calf",
+  "formality": 1,
+  "summary": "A tall lace-up combat boot with a black leather foot and an olive (later black) canvas or nylon shaft, built to drain rather than stay dry: two screened vents on the inside of the arch let water out, and a deep-lugged rubber sole is molded straight onto the upper. Get the green shaft over the black foot, and wear it under wide olive or khaki trousers in summer and wet weather. It is a casual boot and nothing more.",
+  "era": {
+    "start_year": 1942,
+    "end_year": 2008,
+    "text": "The US Army adopted its first canvas-and-rubber jungle boot in 1942 after tests in Panama. The design most people mean, the Vietnam-era boot with a leather foot and canvas shaft, went into production in 1965 and is often called the M-1966; its specification, MIL-B-43154, named it 'Boot, Combat, Tropical'. It stayed in issue for decades, with an OG-107 green nylon shaft and then, from a 1989 spec change, black all over. The spec was cancelled in 1999, and the Army's wear-out date for green and black jungle boots was 30 April 2008, alongside the BDU, as tan suede boots came in with the Army Combat Uniform. The Marine Corps had already replaced its black jungle boots in 2005. McRae and Altama still make the Vietnam-era boot for sale.",
+    "sources": [
+      "ng-bdu-wearout-2008",
+      "ciehub-mil-b-43154",
+      "cartalana-jungle-boots",
+      "wikipedia-jungle-boot"
+    ],
+    "confidence": "primary",
+    "note": "End date is the US Army wear-out date: a May 2008 National Guard release lists 30 April 2008 as the wear-out date for 'green and black jungle boots', and Cartalana gives the same date. Wikipedia calls the 1965 boot the 'M-1966 jungle boot'; CIE Hub's spec history gives the 1967 title 'Boot, Combat, Tropical, Man's, Leather and Nylon Duck, Direct Molded Sole, Spike Resistant'. The Army's 2017 Jungle Combat Boot is a new design from different makers, so it is listed under related, not as a continuation of this boot."
+  },
+  "origin": {
+    "text": "Before WWII, small US Army units in Panama tested boots with rubber soles and canvas uppers. The Army developed the 1942 jungle boot with the U.S. Rubber Company, on the idea that no boot could keep water out and still let the foot breathe, so it should let water and sweat drain out instead. In 1944 Sergeant Raymond Dobie designed the 'Panama' sole, with angled lugs that push mud out, but it came too late for the war. When the US went into Vietnam, Natick Laboratories and the shoe industry developed a new boot in 1965: black leather foot, cotton duck shaft with nylon reinforcement, drain vents and a rubber sole molded directly onto the upper. Ro-Search, a Wellco company, won the first contract in 1965 and licensed its direct-molded-sole method to 11 other makers. In 1966 a thin stainless-steel plate was added in the sole against punji stakes, and Dobie's Panama sole was approved.",
+    "sources": [
+      "wikipedia-jungle-boot",
+      "ssd-jungle-boot-history",
+      "cartalana-jungle-boots"
+    ],
+    "confidence": "secondary",
+    "note": "Wikipedia says the Panama sole wasn't fitted until after 1965; Cartalana gives Panama Canal Zone field tests of 85 pairs from 21 February to 21 June 1966, approval in 1966, and mass production from about 1967."
+  },
+  "spec_id": "MIL-B-43154",
+  "designed_for": {
+    "text": "Infantry fighting in hot, wet jungle and swamp, where boots are soaked all day. The canvas shaft dries faster than leather, the screened vents let water and mud drain while keeping insects out, and the Panama sole clears mud from its lugs. The steel plate protected against sharpened punji stakes in Vietnam. The issue tag told soldiers to wear the trousers outside the boot, change socks at least daily and clean the vents so water could drain, to avoid 'jungle rot'.",
+    "sources": [
+      "wikipedia-jungle-boot",
+      "cartalana-jungle-boots",
+      "ciehub-mil-b-43154"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 45,
+    "max_f": 100,
+    "note": "Made for heat and humidity: best from about 60 to 100 °F. Down to about 45 °F with thick wool socks. The thin canvas or nylon shaft has no insulation, and the vents let water in as well as out, so they get wet in rain and puddles by design and dry fast afterwards. The steel plate in issue pairs draws cold from the ground, so wear a leather or insulated boot in snow."
+  },
+  "components": {
+    "fabric": [
+      "cotton-duck-canvas",
+      "nylon-duck"
+    ],
+    "construction": [
+      "direct-molded-sole"
+    ],
+    "sole": [
+      "panama-sole",
+      "lug-sole"
+    ],
+    "heel": [],
+    "toe": [
+      "plain-toe"
+    ],
+    "lacing": [
+      "eyelet-lacing"
+    ],
+    "upper": [
+      "webbing-reinforcement-straps",
+      "leather-foot-fabric-shaft"
+    ],
+    "detail": [
+      "screened-drain-vents",
+      "spike-protective-plate"
+    ]
+  },
+  "variants": [
+    {
+      "name": "M-1942 jungle boot",
+      "years": "1942-1945",
+      "differences": "The WWII original: a canvas upper on a rubber sole, about three pounds the pair, with a removable woven Saran mesh insole to move air under the foot. Worn in New Guinea, the Philippines and Burma by Merrill's Marauders.",
+      "sources": [
+        "wikipedia-jungle-boot"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Vietnam boot with Vibram-type sole",
+      "years": "1965-c.1969",
+      "differences": "Green cotton duck shaft, black leather foot and a Vibram-style lug sole. The steel spike plate was added from 1966. More boots of this type were issued in Vietnam than Panama-sole boots, and it stayed in issue until about 1969.",
+      "sources": [
+        "cartalana-jungle-boots",
+        "wikipedia-jungle-boot"
+      ],
+      "confidence": "secondary",
+      "short_name": "Vibram-type Vietnam boot",
+      "swatch": []
+    },
+    {
+      "name": "Panama-sole boot (OG-107 nylon)",
+      "years": "1967-1990s",
+      "differences": "The best-known version: olive-green OG-107 nylon duck shaft with wider nylon webbing straps down the sides, and Dobie's Panama sole, whose angled outer lugs leave a smoother centre. From 1969 all new boots had Panama soles. Some 1980s contracts went back to Vibram-type soles. The webbing straps are the same olive green as the shaft.",
+      "sources": [
+        "cartalana-jungle-boots",
+        "wikipedia-jungle-boot",
+        "ciehub-mil-b-43154",
+        "olivedrab-jungle",
+        "molloy-785"
+      ],
+      "confidence": "secondary",
+      "note": "Cartalana dates the first Panama-sole production to mid-1967.",
+      "short_name": "Panama-sole boot",
+      "swatch": [
+        {
+          "name": "olive-green",
+          "hex": "#7F8064",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Black hot weather boot",
+      "years": "1990s-2000s",
+      "differences": "A black Cordura nylon shaft instead of green, to match the black leather combat boot, with a padded collar, leather ankle reinforcement in place of some webbing, and a Poron insole. Some later commercial versions add speed hooks.",
+      "sources": [
+        "ssd-jungle-boot-history",
+        "ciehub-mil-b-43154",
+        "wikipedia-jungle-boot"
+      ],
+      "confidence": "secondary",
+      "short_name": "Black hot-weather boot",
+      "swatch": [
+        {
+          "name": "black",
+          "hex": "#1C1C1C",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Tan desert version",
+      "years": "1990-2000s",
+      "differences": "Tan leather (first roughout) and tan nylon, with no steel plate, which heats up in hot sand, and no drain vents, which let sand in. It became the first US desert combat boot.",
+      "sources": [
+        "ssd-jungle-boot-history",
+        "ciehub-mil-b-43154",
+        "wikipedia-jungle-boot"
+      ],
+      "confidence": "secondary",
+      "note": "MIL-B-43154 first lists a tan Type II boot in its September 1990 amendment (CIE Hub revision history).",
+      "swatch": [
+        {
+          "name": "tan",
+          "hex": "#C8AD7F",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Civilian reissues and copies",
+      "years": "1990s-present",
+      "differences": "McRae still makes a Vietnam-era boot with the Panama sole on the molds it used under military contract. Altama makes a version too, and Rothco sells cheaper canvas-and-nylon copies with a Panama-type sole. Knockoffs with off colours and cheap materials were common on the 1990s surplus market.",
+      "sources": [
+        "mcrae-vietnam-boot",
+        "wikipedia-jungle-boot",
+        "ssd-jungle-boot-history",
+        "rothco-jungle-boot"
+      ],
+      "confidence": "secondary",
+      "note": "The earliest dated mention of civilian copies here is the 1990s surplus market; McRae's and Rothco's current versions are not dated.",
+      "short_name": "Civilian reissues",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "2010s-2020s",
+      "scene": "Designer and streetwear reissues",
+      "text": "The Vietnam boot became a heritage reference for menswear labels. British designer Nigel Cabourn worked with Danner on a jungle boot in green Ventile canvas and black leather (2018). New York label Noah made one with Solovair in black leather and olive canvas, with a Goodyear-welted lug sole (2023). McRae brought back its original Vietnam-era model in 2019.",
+      "sources": [
+        "trendhunter-cabourn-danner",
+        "trendhunter-noah-solovair",
+        "mcrae-vietnam-boot"
+      ],
+      "confidence": "secondary",
+      "who": "Designer and streetwear labels",
+      "short": "Nigel Cabourn with Danner (2018), Noah with Solovair (2023); McRae revived its Vietnam-era model (2019)."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "double-buckle-boot",
+      "relation": "predecessor",
+      "note": "The 1950s 'Boot, Combat, Tropical, Mildew Resistant', which collectors call the 'Okinawa' boot, was the WWII two-buckle boot with a canvas shaft and a stitched-on sole. Advisors from Okinawa wore it early in Vietnam, before the 1965 jungle boot.",
+      "sources": [
+        "ssd-jungle-boot-history"
+      ]
+    },
+    {
+      "garment_id": "desert-combat-boot",
+      "relation": "inspired",
+      "note": "The first US desert combat boot was a tan, roughout version of the jungle boot without vents or steel plate.",
+      "sources": [
+        "ssd-jungle-boot-history",
+        "wikipedia-jungle-boot"
+      ]
+    },
+    {
+      "garment_id": "jump-boot",
+      "relation": "sibling",
+      "note": "Both are tall US Army lace-up combat boots. The jump boot is smooth black leather with a toe cap, made for paratroopers. The jungle boot has a canvas or nylon shaft and drain vents, for the wet.",
+      "sources": [
+        "wiki-jump-boot",
+        "wikipedia-jungle-boot"
+      ]
+    },
+    {
+      "garment_id": "jungle-combat-boot",
+      "relation": "successor",
+      "note": "In 2017 the Army fielded a new Jungle Combat Boot for the 25th Infantry Division in Hawaii, made by Belleville and Rocky. It is tan like current issue boots, keeps a Panama-style tread, and adds a cushioning midsole, more drain holes, a lower heel, speed laces and a fabric puncture layer in place of the steel plate.",
+      "sources": [
+        "army-jcb-2017"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "desert-combat-boot",
+      "how_to_tell_apart": "The desert combat boot is tan all over, first in roughout leather, with no drain vents. A jungle boot has a black leather foot, a green or black canvas or nylon shaft and two small screened vents on the inside of the arch.",
+      "sources": [
+        "ssd-jungle-boot-history",
+        "wikipedia-jungle-boot",
+        "cartalana-jungle-boots"
+      ],
+      "tell_short": "**Tan all over**, first in roughout leather, with no drain vents."
+    },
+    {
+      "garment_id": "jump-boot",
+      "how_to_tell_apart": "A jump boot is all smooth black leather with a toe cap. A jungle boot has a plain toe, a canvas or nylon shaft with webbing straps, and a molded rubber lug sole.",
+      "sources": [
+        "wiki-jump-boot",
+        "wikipedia-jungle-boot",
+        "cartalana-jungle-boots"
+      ],
+      "tell_short": "**All smooth black leather** with a toe cap.",
+      "tell_component": "cap-toe"
+    },
+    {
+      "garment_id": "desert-boot",
+      "how_to_tell_apart": "The civilian desert boot is an ankle-high suede chukka with two or three pairs of eyelets and a crepe sole. A jungle boot comes up the calf, has a long row of eyelets and a lugged rubber sole.",
+      "sources": [
+        "wikipedia-desert-boot",
+        "wikipedia-jungle-boot"
+      ],
+      "tell_short": "**Ankle-high suede chukka** with two or three eyelet pairs and a crepe sole.",
+      "tell_component": "crepe-sole"
+    }
+  ],
+  "notable_makers": [
+    "Wellco (Ro-Search)",
+    "Altama",
+    "McRae",
+    "U.S. Rubber Company",
+    "Danner"
+  ],
+  "sources": [
+    {
+      "key": "ng-bdu-wearout-2008",
+      "kind": "archive",
+      "title": "Nevada Soldiers mark end of era with retro-BDU days (National Guard News, 1 May 2008)",
+      "url": "https://www.nationalguard.mil/News/State-Partnership-Program/Article/573231/nevada-soldiers-mark-end-of-era-with-retro-bdu-days/"
+    },
+    {
+      "key": "wikipedia-jungle-boot",
+      "kind": "writeup",
+      "title": "Jungle boot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jungle_boot"
+    },
+    {
+      "key": "ssd-jungle-boot-history",
+      "kind": "writeup",
+      "title": "An Abbreviated History of the Jungle Boot (Soldier Systems Daily, Eric Graves, 2013)",
+      "url": "https://soldiersystems.net/2013/09/03/an-abbreviated-history-of-the-jungle-boot/"
+    },
+    {
+      "key": "cartalana-jungle-boots",
+      "kind": "writeup",
+      "title": "US 'Jungle' Boots with 'Panama'-type out-soles (Army Boots of the World, Cartalana)",
+      "url": "https://cartalana.com/002-40.php"
+    },
+    {
+      "key": "ciehub-mil-b-43154",
+      "kind": "archive",
+      "title": "MIL-B-43154: Boots, Hot Weather, revision history (CIE Hub)",
+      "url": "https://ciehub.info/spec/DTL/MIL-B-43154.html"
+    },
+    {
+      "key": "army-jcb-2017",
+      "kind": "archive",
+      "title": "New Army jungle wear gives trench foot the boot (Army News Service, 2017)",
+      "url": "https://www.army.mil/article/183541/"
+    },
+    {
+      "key": "mcrae-vietnam-boot",
+      "kind": "maker",
+      "title": "McRae Original: Vietnam Era Jungle Boot (McRae Footwear blog, 2019)",
+      "url": "https://mcraefootwear.com/blog/mcrae-original-vietnam-era-jungle-boot"
+    },
+    {
+      "key": "trendhunter-cabourn-danner",
+      "kind": "writeup",
+      "title": "Nigel Cabourn and Danner Introduce the Jungle Boot Silhouette (Trend Hunter, 2018)",
+      "url": "https://www.trendhunter.com/trends/jungle-boot"
+    },
+    {
+      "key": "trendhunter-noah-solovair",
+      "kind": "writeup",
+      "title": "NOAH and Solovair Work Together for the Rugged 'Jungle Boots' (Trend Hunter, 2023)",
+      "url": "https://www.trendhunter.com/trends/noah-and-solovair"
+    },
+    {
+      "key": "ar670-1-1987",
+      "kind": "archive",
+      "title": "AR 670-1, Wear and Appearance of Army Uniforms and Insignia (Update 2, 20 May 1987; paras 3-2, 6-2, 27-4, 31-2) (CIE Hub)",
+      "url": "https://ciehub.info/ref/AR/670-1_1987.pdf"
+    },
+    {
+      "key": "bamfstyle-kilgore",
+      "kind": "writeup",
+      "title": "Apocalypse Now: Robert Duvall's Kilgore (BAMF Style, 2021)",
+      "url": "https://bamfstyle.com/2021/01/05/apocalypse-now-duvall/"
+    },
+    {
+      "key": "rothco-jungle-boot",
+      "kind": "maker",
+      "title": "Rothco Jungle Boots - 8 Inch (Rothco)",
+      "url": "https://www.rothco.com/search/item/5080"
+    },
+    {
+      "key": "wiki-jump-boot",
+      "kind": "writeup",
+      "title": "Jump boot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jump_boot"
+    },
+    {
+      "key": "wikipedia-desert-boot",
+      "kind": "writeup",
+      "title": "Chukka boot / Desert boot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Desert_boot"
+    },
+    {
+      "key": "olivedrab-jungle",
+      "kind": "writeup",
+      "title": "Jungle Boots",
+      "url": "https://olive-drab.com/od_soldiers_gear_jungle_boots.php"
+    },
+    {
+      "key": "molloy-785",
+      "kind": "museum",
+      "title": "Military Jungle Boot (Barbara H. Hagan School of Nursing Historical Collection)",
+      "url": "https://digitalcommons.molloy.edu/nur_hagan/785"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Before the Second World War, small US Army units in Panama were testing boots with rubber soles and canvas uppers.[^wikipedia-jungle-boot][^ssd-jungle-boot-history] The thinking behind the boot the Army built with the U.S. Rubber Company in 1942 was simple: no boot could keep water out and still let the foot breathe, so this one would let water and sweat drain out instead.[^wikipedia-jungle-boot][^cartalana-jungle-boots] It went to New Guinea, the Philippines and Burma.[^wikipedia-jungle-boot]\n\nVietnam brought the version most people picture. In 1965 Natick Laboratories and the shoe industry paired a black leather foot with a cotton duck shaft, screened drain vents and a rubber sole molded straight onto the upper.[^wikipedia-jungle-boot][^ssd-jungle-boot-history] A steel plate against punji stakes followed in 1966, and so did Sergeant Raymond Dobie's mud-shedding Panama sole, drawn up back in 1944. Sources disagree on when it was first fitted; by one account mass production began about 1967.[^cartalana-jungle-boots][^wikipedia-jungle-boot]\n\nThe boot stayed in issue for decades, in green nylon and later all black, until the Army retired it alongside the BDU in 2008.[^ciehub-mil-b-43154][^ng-bdu-wearout-2008] Menswear labels have since reworked it as a heritage boot, and McRae still makes the Vietnam-era model on its old contract molds.[^trendhunter-cabourn-danner][^trendhunter-noah-solovair][^mcrae-vietnam-boot]",
+    "fit": "Size it with a thick boot sock and expect a roomy, round toe; a narrow, sleek last is the wrong boot. Lace it firm through the foot and ankle and easy at the top, so the canvas shaft can fold and soften while the leather foot does the holding. The molded sole won't shape itself to you, so if it hurts on the first try it will keep hurting.\n\nWear a straight or wide leg long enough to fall over the shaft, so what shows is the black toe, a stripe of green canvas and the sole. Slim jeans stacked on top bunch against the tall shaft and look wrong, and don't tuck or blouse trousers into the boot.",
+    "wearing": "Wear it with olive fatigue trousers like [[jungle-fatigue-trousers]] or [[baker-pants]], or [[army-khaki-chinos]], and a white or olive [[pocket-tee]]. Add one more piece of field kit at most, an [[og-107-utility-shirt]] or an [[m-65-field-jacket]], not boots, fatigues, shirt and jacket all in issue olive. Wide, washed [[selvedge-jeans]] work well if the hem covers the shaft. Leave the leather matte or lightly polished; a high shine looks wrong next to the canvas.\n\nIt is a warm-weather and wet-ground boot, good for rain, festivals and camping, and a bad one in snow or cold. Wear wool or wool-blend socks every time. Keep it away from tailoring and smart shirts. The all-black version is easy but anonymous, close to a generic tactical boot, and an all-tan one just looks like a desert boot; green over black avoids both.",
+    "keep": [
+      "A black leather foot with a contrasting fabric shaft of canvas or nylon duck.",
+      "Screened drain vents low on the inside of the arch.",
+      "A thick lugged rubber sole, best in the mud-shedding Panama pattern.",
+      "A mid-calf shaft with a long row of eyelets and a plain toe.",
+      "Webbing straps stitched down the shaft."
+    ],
+    "fine_to_change": [
+      "Cotton canvas or Ventile in place of nylon. It fades and creases better than nylon, which stays shiny.",
+      "Black or a darker olive shaft. Keep it muted; bright or camouflage shafts make it a novelty.",
+      "A Goodyear-welted or stitched lug sole. It is heavier but resolable and looks better in town.",
+      "No steel plate, a padded collar, speed hooks or a cushioned insole.",
+      "A shaft a few eyelets shorter, as long as it stays fabric over a leather foot."
+    ],
+    "no_longer": [
+      "An all-leather shaft with a toe cap makes it a [[jump-boot]].",
+      "Tan all over with no drain vents makes it a desert combat boot.",
+      "Cut down to the ankle with two or three eyelets on a crepe sole, it is a [[desert-boot]]; on a lug sole, a canvas [[hiking-boot]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Jungle Boot",
+      "card_line": "Tall combat boot: black leather foot, canvas shaft, drain vents.",
+      "hero_mode": "rings",
+      "origin_short": "Built with the U.S. Rubber Company in 1942 to drain rather than stay dry. The Vietnam version of 1965 put a cotton duck shaft on a black leather foot.",
+      "wear_short": "Get the green shaft over the black foot. Wear it under wide olive or khaki trousers in summer and wet weather; it is a casual boot and nothing more.",
+      "formality_note": "A casual boot and nothing more, so no tailoring.",
+      "weather_note": "Best about 60 to 100°F; thick wool socks to 45°F. Not for snow.",
+      "third_fact_note": "A mid-calf shaft with a long row of eyelets.",
+      "era_note": "US Army issue from 1942; McRae and Altama make the Vietnam-era boot.",
+      "fit_rule": "Size with a thick boot sock; roomy, round toe. Lace firm through the foot, easy at the top.",
+      "wearing_rule": "Under wide olive or khaki trousers, or wide washed jeans with the hem over the shaft.",
+      "buying_rule": "A black leather foot under a muted fabric shaft, with drain vents and a lugged sole.",
+      "signature": "**Green canvas shaft over a black leather foot**, on a lugged sole.",
+      "anatomy": [
+        {
+          "component_id": "cotton-duck-canvas",
+          "label": "Canvas shaft",
+          "note": "Olive canvas or nylon duck over the black foot; laced easy, it folds and softens."
+        },
+        {
+          "component_id": "webbing-reinforcement-straps",
+          "label": "Webbing side straps",
+          "note": "Nylon webbing stitched down the shaft; wider on the OG-107 Panama-sole boot."
+        },
+        {
+          "component_id": "panama-sole",
+          "label": "Panama sole",
+          "note": "Dobie's angled lugs push mud out and leave a smoother centre."
+        },
+        {
+          "component_id": "direct-molded-sole",
+          "label": "Direct-molded sole",
+          "note": "Rubber molded straight onto the upper. It won't shape to you: if it hurts first, it keeps hurting."
+        },
+        {
+          "component_id": "eyelet-lacing",
+          "label": "Long eyelet row",
+          "note": "Lace firm through the foot and ankle, easy at the top, so the shaft softens."
+        },
+        {
+          "component_id": "plain-toe",
+          "label": "Plain leather toe",
+          "note": "Black leather with no cap, roomy and round. A narrow, sleek last is wrong."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "screened-drain-vents",
+          "label": "Screened drain vents",
+          "note": "Two mesh-covered vents low inside the arch let water out and keep insects out."
+        },
+        {
+          "component_id": "spike-protective-plate",
+          "label": "Steel spike plate",
+          "note": "Added in 1966 against punji stakes. It draws cold from the ground; fine to leave out."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Roomy, round toe",
+          "component_id": "plain-toe"
+        },
+        {
+          "label": "Laced firm, easy at top",
+          "component_id": "eyelet-lacing"
+        },
+        {
+          "label": "Hem falls over the shaft",
+          "at": {
+            "view": 0,
+            "point": [
+              520,
+              190
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "Olive [[jungle-fatigue-trousers]] or [[baker-pants]], [[army-khaki-chinos]], or wide, washed [[selvedge-jeans]] with the hem over the shaft.",
+          "avoid": "Slim jeans stacked on the tall shaft, or trousers tucked or bloused in."
+        },
+        {
+          "slot": "Up top",
+          "works": "A white or olive [[pocket-tee]]; one more piece of field kit at most, an [[og-107-utility-shirt]] or [[m-65-field-jacket]].",
+          "avoid": "Head-to-toe issue olive. Tailoring or a smart shirt."
+        },
+        {
+          "slot": "Socks",
+          "works": "Wool or wool-blend socks, every time.",
+          "avoid": null
+        },
+        {
+          "slot": "Colour",
+          "works": "Green over black is the one to buy; all black is easy but anonymous. Leave the leather matte or lightly polished.",
+          "avoid": "All tan, which looks like a desert combat boot, or a high shine."
+        },
+        {
+          "slot": "Sole",
+          "works": "A deep-lugged rubber sole, like the mud-shedding Panama; a stitched lug sole looks better in town.",
+          "avoid": null
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "baker-pants"
+      ],
+      "timeline_origin": {
+        "who": "US Army, U.S. Rubber",
+        "short": "Canvas-and-rubber jungle boot built to drain, after tests in Panama; worn in New Guinea and Burma."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Only a two-tone glimpse of black and green should show."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "jungle-fatigue-trousers",
+      "note": "US troops in Vietnam from the mid-1960s: jungle boots were the boot authorized with tropical combat dress. The Army still listed the OG-107 jungle fatigue as a hot-weather uniform in 1987, when jungle boots were allowed in place of black combat boots.",
+      "sources": [
+        "bamfstyle-kilgore",
+        "ar670-1-1987"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "bdu-trousers",
+      "note": "US Army soldiers in the 1980s-2000s: the 1987 uniform regulation allowed jungle boots in place of black combat boots with the woodland BDU, and both were worn out together on 30 April 2008.",
+      "sources": [
+        "ar670-1-1987",
+        "ng-bdu-wearout-2008"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "og-107-utility-shirt",
+      "note": "US Army soldiers until 30 September 1987: the regulation allowed jungle boots in place of black combat boots with the OG-107 sateen utility uniform until that uniform was withdrawn.",
+      "sources": [
+        "ar670-1-1987"
+      ],
+      "confidence": "primary"
+    }
+  ]
+}

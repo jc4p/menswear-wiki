@@ -1,0 +1,78 @@
+{
+  "garment_id": "levis-505",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:18:25+00:00",
+  "seconds": 61.8,
+  "usage": {
+    "prompt": 647,
+    "output": 1533,
+    "thinking": 4446
+  },
+  "search_queries": [
+    "\"Levi's\" \"505\" Japan leather patch taper",
+    "\"00505-1555\" \"Levi's\"",
+    "site:levi.jp \"505\" \"パッチ\"",
+    "\"00505-1554\" OR \"00505-1555\" OR \"00505-1556\" levi.com OR levi.jp",
+    "site:levi.jp \"505\" \"501\" 違い 歴史"
+  ],
+  "grounded_pages": [
+    {
+      "title": "levi.jp",
+      "url": "https://levi.jp/products/005051554"
+    },
+    {
+      "title": "levi.jp",
+      "url": "https://levi.jp/products/005051555"
+    },
+    {
+      "title": "prtimes.jp",
+      "url": "https://prtimes.jp/main/html/rd/p/000000073.000046510.html"
+    },
+    {
+      "title": "gsshop.com",
+      "url": "https://www.gsshop.com/shop/search/main.gs?lseq=406356&tq=%EB%A6%AC%EB%B0%94%EC%9D%B4%EC%8A%A4%EB%B3%B4%EC%9D%B4%ED%94%84%EB%9E%9C%EB%93%9C&initSrchYn=Y&ab=b"
+    },
+    {
+      "title": "poshmark.com",
+      "url": "https://poshmark.com/listing/Levis-505-Jeans-Mens-36x30-Blue-Regular-Straight-Leg-Medium-Wash-Denim-Pants-6a43fc296c0504e0cc6febd7"
+    },
+    {
+      "title": "otokomaeken.com",
+      "url": "https://en.otokomaeken.com/masterpiece/231812/2"
+    },
+    {
+      "title": "levi.jp",
+      "url": "https://levi.jp/pages/fitguide/505"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[5] Japan-market 505",
+      "verdict": "contradicted",
+      "finding": "Official Levi's Japan (levi.jp) product listings and a 2022 Levi Strauss Japan press release show that Japan's mainstay cowhide-leather-patch 505s (such as 00505-1554 and 00505-1555) are not a Japan-exclusive cut developed by Levi Strauss Japan, but part of the international Levi's Premium line sold across multiple markets under the same product codes. Levi's Japan describes these 505s simply as the standard 505 Regular Straight rather than a fuller, tapered Japan-specific silhouette, and no maker or canonical denim source corroborates the claim (which appears to originate solely from the Otokomae blog post).",
+      "suggested_text": "Levi Strauss Japan's mainstay 505 Regular Fit models (such as 00505-1554 and 00505-1555) belong to the global Levi's Premium tier, which uses a cowhide leather back patch rather than the standard paper patch; Levi's also offers a Made in Japan 505 in Japanese selvedge denim, though Levi's does not document a Japan-exclusive fuller, tapered 505 cut.",
+      "evidence": [
+        {
+          "title": "505™ レギュラーフィット ジーンズ ミディアムインディゴ (00505-1555) – Levi's Japan Official Online Store",
+          "url": "https://levi.jp/products/005051555",
+          "kind": "maker",
+          "says": "Lists Levi's Japan's standard 505 Regular Fit (00505-1555) with a cowhide leather patch ('（パッチ）牛革') and describes it simply as the basic 505 Regular Straight silhouette."
+        },
+        {
+          "title": "505 – Levi's Japan Official Online Store",
+          "url": "https://levi.jp/pages/fitguide/505",
+          "kind": "maker",
+          "says": "Describes the 505 as Levi's standard straight jean introduced in 1967 with a comfortable fit through the hip and thigh, with no mention of a Japan-specific cut."
+        },
+        {
+          "title": "Levi Strauss Japan Men's Basic Campaign Press Release (PR TIMES, March 15, 2022)",
+          "url": "https://prtimes.jp/main/html/rd/p/000000073.000046510.html",
+          "kind": "maker",
+          "says": "Identifies 00505-1555 (the same Levi's Premium SKU sold internationally in Vietnam-made runs) as Levi Strauss Japan's core 505 Regular Straight basic model."
+        }
+      ]
+    }
+  ]
+}

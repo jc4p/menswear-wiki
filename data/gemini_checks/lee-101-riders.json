@@ -1,0 +1,135 @@
+{
+  "garment_id": "lee-101-riders",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:19:05+00:00",
+  "seconds": 102.4,
+  "usage": {
+    "prompt": 1433,
+    "output": 4635,
+    "thinking": 7465
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 5,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "The launch year of the 101 Cowboy Pants is genuinely disputed across museum, maker, and secondary sources: the Museum at FIT dates them to 'around 1924' (and the 'Lee Riders' name to 1944), while Lee's own website variously gives 1924 (Originals page) and 1925 (History timeline) for the 101, and 1927 specifically for the zip-fly 101Z. Heddels dates both the 101 Cowboy Pant and the 101Z to 1926, while Lee's current 101/101Z offerings and Lee Japan's archival reproductions are confirmed by Lee's sites.",
+      "suggested_text": "Most sources, including the Museum at FIT, date the 101 Cowboy Pants to around 1924 and the 'Lee Riders' name to 1944, though the exact debut year is disputed: Lee's own site variously gives 1924 and 1925 for the 101 and 1927 for the zip-fly 101Z, while Heddels puts both the Cowboy Pant and 101Z at 1926. Lee still sells 101 and 101Z jeans, and Lee Japan makes close archival reproductions.",
+      "evidence": [
+        {
+          "title": "Denim: Fashion's Frontier - The Museum at FIT",
+          "url": "https://exhibitions.fitnyc.edu/denim-fashions-frontier/",
+          "kind": "museum",
+          "says": "First introduced around 1924 as the '101 Cowboy Pant,' they were renamed 'Lee Riders' in 1944."
+        },
+        {
+          "title": "The History of Lee Jeans | Lee®",
+          "url": "https://www.lee.com/about/history.html",
+          "kind": "maker",
+          "says": "Dates 'Cowboy Pants Lee 101' (cinch-back 'Cowboy Waist Overalls' in 9 oz. denim) to 1925, and the first zipper-fly cowboy pants to 1927."
+        },
+        {
+          "title": "A Brief History Of Lee Jeans - Heddels",
+          "url": "https://www.heddels.com/2012/07/brief-history-of-lee-jeans/",
+          "kind": "writeup",
+          "says": "Dates both the 13 oz. Cowboy Pant (Lee 101) and the zip-fly 101Z to 1926."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] 101Z (zip fly)",
+      "verdict": "supported",
+      "finding": "The claim as written is supported: Lee's own archives, Lee Japan's The Archives, and FashionUnited confirm that the 101Z is the zip-fly version of the 101 Riders and is the model famously worn by James Dean in Rebel Without a Cause (1955) and Giant (1956), with his Giant pair auctioned in Dallas for $35,850 in 2008. (Regarding the note's date discrepancy, Lee US dates the 101Z zip-fly introduction to 1927, whereas Heddels and Lee Japan's 1948 101-Z archive page date it to 1926.)",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "RIDERS 101-Z 1954 model | Lee THE ARCHIVES",
+          "url": "https://lee-japan.jp/features/archives_lm6341.html",
+          "kind": "maker",
+          "says": "Identifies the zip-fly 101-Z as the model worn by James Dean in Rebel Without a Cause and in his private life."
+        },
+        {
+          "title": "James Dean's jeans in new Lee collection - FashionUnited",
+          "url": "https://fashionunited.uk/news/fashion/james-dean-s-jeans-in-new-lee-collection/2008120532964",
+          "kind": "writeup",
+          "says": "Reports that James Dean's original Lee 101Z jeans worn in Giant sold at a Dallas auction for $35,850, prompting a Lee archival replica."
+        },
+        {
+          "title": "The History of Lee Jeans | Lee®",
+          "url": "https://www.lee.com/about/history.html",
+          "kind": "maker",
+          "says": "Dates Lee's first zipper-fly ('hookless fastener') cowboy pants to 1927."
+        }
+      ]
+    },
+    {
+      "field": "variants[4] Lee Japan / Lee Archives reproductions",
+      "verdict": "contradicted",
+      "finding": "Lee Japan's official history and Edwin's corporate page confirm that Edwin has manufactured and sold Lee under license in Japan since 1987, launching its vintage reproduction line ('Real Vintage', now 'Lee THE ARCHIVES') in the late 1990s with period-accurate 1940s-1960s left-hand twill selvedge, hardware, and labels. However, the claim that it has been 'sold in the West as Lee Archives since 2023' is inaccurate: FashionUnited (2008) and denim press document that Japanese-made Lee Archives pairs were already sold in Europe around 2010-2012 before being reintroduced to Western retailers in 2023.",
+      "suggested_text": "Close copies of specific 1940s-1960s pairs, made in Japan by Lee Japan under license to Edwin (which has held the Japanese license since 1987). Originally launched in the late 1990s as Real Vintage and now called Lee The Archives, they use left-hand twill selvedge denim and copy vintage stitching, buttons, and labels; after earlier European distribution in the 2010s, the line was reintroduced to Western retailers as Lee Archives in 2023.",
+      "evidence": [
+        {
+          "title": "HISTORY Lee Through the Years | Lee Japan Official Site",
+          "url": "https://lee-japan.jp/about/history.html",
+          "kind": "maker",
+          "says": "Records that Edwin Co., Ltd. began manufacturing and selling Lee in Japan in 1987 and launched the 'REAL VINTAGE' (now THE ARCHIVES) vintage reproduction series in 1998."
+        },
+        {
+          "title": "Lee THE ARCHIVES | Lee Japan Official Site",
+          "url": "https://lee-japan.jp/features/lee_thearchives.html",
+          "kind": "maker",
+          "says": "Describes The Archives as reproducing 1940s, 1950s, and 1960s Lee models including fabrics, stitching, hardware, and woven labels."
+        },
+        {
+          "title": "James Dean's jeans in new Lee collection - FashionUnited",
+          "url": "https://fashionunited.uk/news/fashion/james-dean-s-jeans-in-new-lee-collection/2008120532964",
+          "kind": "writeup",
+          "says": "Confirms Lee distributed its archival replicas in the West under 'Lee Originals: The Archives' as early as SS10."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1960s Mods in northern England",
+      "verdict": "no_better_source",
+      "finding": "No canonical museum record or published academic history was found specifically documenting northern English mods wearing Lee Riders with very narrow turn-ups. Oral history from original 1960s London mod and music historian Steve Barrow on Modculture does corroborate that British mods prized imported American jeans—including narrower-leg Lee Riders alongside Levi's—from markets like Petticoat Lane.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Interview: Doug Hadgraft meets Steve Barrow - Modculture",
+          "url": "https://www.modculture.co.uk/interview-doug-hadgraft-meets-steve-barrow/",
+          "kind": "writeup",
+          "says": "1960s mod Steve Barrow recalls buying imported American jeans at Petticoat Lane, 'not only red label Levis but Lee Riders [narrower leg].'"
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[4] 1990s-2020s Amekaji and the heritage denim revival",
+      "verdict": "supported",
+      "finding": "Maker archives and denim writeups support all elements of this claim: Lee Japan's history links its 1998 Real Vintage / The Archives launch directly to the 1990s vintage denim revival, while Heddels documents Lee's signature left-hand twill (which creates a softer hand and fuzzier vertical fades than right-hand twill), lazy S pockets, hair-on-hide patches, and Lee's own raw selvedge Lee 101 line (confirmed by Lee's official Lee 101 page using Kaihara and Kurabo Japanese selvedge).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Understanding Twills: Left Hand Twill, Right Hand Twill, Broken Twill - Heddels",
+          "url": "https://www.heddels.com/2014/01/understanding-twills-left-hand-twill-right-hand-twill-broken-twill/",
+          "kind": "writeup",
+          "says": "Explains that Lee's signature left-hand twill has a softer feel than right-hand twill and produces fuzzy, vertical fades."
+        },
+        {
+          "title": "HISTORY Lee Through the Years | Lee Japan Official Site",
+          "url": "https://lee-japan.jp/about/history.html",
+          "kind": "maker",
+          "says": "Notes the 1990s reappraisal of vintage jeans led Lee Japan (Edwin) to launch its faithful 'REAL VINTAGE' (now THE ARCHIVES) reproduction line in 1998."
+        },
+        {
+          "title": "Lee 101 Collection | Lee®",
+          "url": "https://www.lee.com/lee-101.html",
+          "kind": "maker",
+          "says": "Showcases Lee's own Lee 101 line crafted in raw Japanese left-hand twill selvedge denim from Kaihara and Kurabo mills."
+        }
+      ]
+    }
+  ]
+}

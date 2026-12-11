@@ -1,0 +1,558 @@
+{
+  "id": "m-43-field-jacket",
+  "name": "M-1943 Field Jacket",
+  "aka": [
+    "M-43 field jacket",
+    "M43",
+    "Jacket, Field, M-1943"
+  ],
+  "category": "jacket",
+  "type": "field-jackets",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "A loose, hip-length US Army shell in olive drab cotton sateen: pointed shirt collar, a button front hidden under a fly, two flapped chest pockets, two big hip pockets hung inside the body, and a drawstring waist. It is the cleanest-looking of the US field jackets, with no zip, no snaps and nothing stitched on, and it is at its best as what it was built to be, a light shell over a sweater.",
+  "era": {
+    "start_year": 1943,
+    "end_year": 1953,
+    "text": "Approved as standard by Army Service Forces on 12 August 1943, replacing the Arctic, winter combat, mountain and parachute-jumper jackets. In northwest Europe the theater quartermaster preferred the wool Eisenhower jacket and held off ordering it, so the full M-1943 uniform was still unfamiliar to most of the First, Third and Ninth Armies in January 1945. A postwar spec followed: the M-1943 MQ-1 (MIL-J-843, July 1949) superseded Army spec 6-370 of 1947, then the M-1950 and M-1951 replaced it, but wartime stocks were still worn through the Korean War, which is taken here as the end of issue. Reproductions are still made.",
+    "sources": [
+      "risch-pitkin-clothing",
+      "ruppenthal-logistics",
+      "gpo-catalog-1949",
+      "heddels-field-jackets",
+      "wiki-m1943-uniform",
+      "huston-guns-butter"
+    ],
+    "confidence": "disputed",
+    "note": "Start date is primary: Risch and Pitkin's official QMC history (p. 55, n. 71) cites the ASF indorsement of 12 August 1943 approving the jacket and making the older jackets limited standard. Ruppenthal's official ETO logistics history (pp. 219-34) describes the theater rejecting the M-1943 in 1944 and the 12th Army Group armies having little experience of it at the January 1945 Paris conference. The MQ-1 spec is listed in the December 1949 Monthly Catalog of US Government Publications. The end is disputed: Heddels dates the jacket 1943-1950 and says the M-1950 superseded it; Wikipedia dates the M1943 uniform 1943-1953 and says it was issued through the Korean War; Huston's Army logistics history says M-43 jackets and pile liners were worn in the winter of 1950-51. No source gives a last issue date, so 1953 is an estimate."
+  },
+  "origin": {
+    "text": "Developed by the US Army Quartermaster Corps in 1942-43 to replace the short M-1941 (Parsons) jacket and a pile of specialist jackets with one garment. The Military Planning Division under Georges Doriot organized testing and drew on outdoor-clothing makers and university labs; the pattern itself is credited to Israel Freedman, Max Udell and Lou Weitz, former garment manufacturers working for the Quartermaster General. Contractors such as Sigmund Eisner Co., The Navytone Co. and The Monarch Coat Co. made it, under Quartermaster specifications in the 370 series (370D in 1944, 370E in 1945).",
+    "sources": [
+      "wotr-field-jacket",
+      "sewingiscool-370e",
+      "wiki-m1943-uniform"
+    ],
+    "confidence": "secondary",
+    "note": "War on the Rocks is based on archival research (Roberts's 1946 Philadelphia QM Depot history 'Designed for Combat' and Risch's 'Clothing the Soldier of World War II'); it gives Doriot's role, the designers' names and the contractors. The spec numbers and dates come from the usww2uniforms reference page, not from the specs themselves."
+  },
+  "spec_id": "PQD 370 series (370D, 370E); postwar MIL-J-843 (M-1943 MQ-1)",
+  "designed_for": {
+    "text": "A windproof, water-repellent outer shell for soldiers in temperate and cold climates, cut loose so a wool field jacket, sweater or pile jacket could go underneath. The drawstring waist and buttoned throat let the wearer trap or vent heat. It came with an instruction label explaining how to layer it, because the idea was new to most soldiers.",
+    "sources": [
+      "ciehub-m1943",
+      "wotr-field-jacket",
+      "sewingiscool-370e"
+    ],
+    "confidence": "secondary",
+    "note": "ciehub quotes the 1944 Army manual TM 10-275: 'a windproof, water-repellent jacket which is used in temperate and cold climates as the necessary windproof outer shell.' The usww2uniforms page says each jacket was cut 2 inches over its labelled size (from spec 370D, 1944) to fit over the pile jacket."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 35,
+    "max_f": 65,
+    "note": "On its own it is a wind shell with a thin poplin lining, good over a shirt from about 50 to 65 °F. Down to the mid-30s °F you need a thick sweater or a fleece or pile liner underneath, which is what it was cut for. The cotton sheds light rain but wets through in a downpour."
+  },
+  "components": {
+    "collar": [
+      "point-collar"
+    ],
+    "closure": [
+      "fly-front"
+    ],
+    "pocket": [
+      "flap-patch-pocket",
+      "button-flap-hanging-pocket"
+    ],
+    "lining": [
+      "cotton-lining"
+    ],
+    "fabric": [
+      "cotton-sateen"
+    ],
+    "cuff": [
+      "button-sleeve-tab"
+    ],
+    "detail": [
+      "collar-closing-tab",
+      "epaulets",
+      "button-on-hood"
+    ],
+    "waistband": [
+      "drawcord-waist"
+    ]
+  },
+  "variants": [
+    {
+      "name": "WWII issue M-43",
+      "years": "1943-1945",
+      "differences": "Olive drab shade 7 cotton sateen, darker and greener than the M-41. All buttons are hidden under flaps, and there is no zip. Jackets from 1944 on (spec 370D, 'Pattern B') are cut 2 inches oversize to fit over a liner and carry an instruction label at the neck; 1945 jackets (370E) add a drawing of how to knot the drawstring.",
+      "sources": [
+        "sewingiscool-370e",
+        "wiki-m1943-uniform"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "With pile liner and hood",
+      "years": "1940s-1950s",
+      "differences": "The full kit: a separate pile jacket (cotton shell, pile lining, two slash pockets, buttons through loops) worn under the shell, and a sateen hood that buttons on under the collar. The liner did not attach to the jacket and was rarely issued; the wool M-1944 (Ike) jacket largely took its place as the warm layer.",
+      "sources": [
+        "sewingiscool-370e",
+        "wiki-m1943-uniform"
+      ],
+      "confidence": "secondary",
+      "short_name": "Liner and hood",
+      "swatch": []
+    },
+    {
+      "name": "Foreign copies",
+      "years": "1940s-1990s",
+      "differences": "France copied it for its M-47 uniform, without the hood buttons or liner, and also made a hooded mountain version and a lighter one without hip pockets, some in camouflage. Norway and Greece made their own versions, some with zips or quilted liners.",
+      "sources": [
+        "wiki-m1943-uniform"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Japanese reproductions",
+      "years": "2010s-present",
+      "differences": "Close copies of a specific wartime spec by The Real McCoy's (sold as 'Jackets, Field, M-1943 / 370-E') and Buzz Rickson's ('Type M-1943').",
+      "sources": [
+        "heddels-field-jackets"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Fashion versions",
+      "years": "2010s-present",
+      "differences": "Brands keep the four pockets, collar and length but change the cloth. Drake's D-43 (2016) is in waxed cotton with a tweed lining; Cockpit USA's Omaha Beach M-43 is a slimmer poplin jacket with a bi-swing back.",
+      "sources": [
+        "drakes-d-43",
+        "cockpit-m-43"
+      ],
+      "confidence": "primary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s",
+      "scene": "White Stag and civilian outdoor wear",
+      "text": "Outdoor-clothing makers borrowed the jacket while the war was still on. From as early as 1943 White Stag of Portland made civilian jackets modelled on the M-43 and sold its '4-Season \"Off-Duty\" Jacket' on its military origins: 'The leisure jacket gone military!'",
+      "sources": [
+        "gross-outdoor-industry"
+      ],
+      "confidence": "secondary",
+      "who": "White Stag",
+      "short": "Civilian jackets modelled on it while the war was on: 'The leisure jacket gone military!'"
+    },
+    {
+      "decades": "1940s-1950s",
+      "scene": "GI Bill veterans on campus",
+      "text": "Veterans who went to college on the GI Bill wore their old uniforms to class, out of thrift and because clothes were scarce. A late-1940s photo of Bard College students shows one in an M-43 over a T-shirt, and Denison University's 1946 yearbook shows M-43s mixed in with A-2s, cloth flight jackets, plaid and windbreakers. This is an early step in the casualization of American menswear.",
+      "sources": [
+        "standard-strange-surplus"
+      ],
+      "confidence": "secondary",
+      "who": "GI Bill veterans",
+      "short": "Veterans wore old uniforms to class; Bard and Denison photos show M-43s on campus."
+    },
+    {
+      "decades": "2010s",
+      "scene": "Japanese reproductions and vintage buyers",
+      "text": "Japanese reproduction houses such as The Real McCoy's and Buzz Rickson's copy the M-43 down to the spec number. Heddels presents it, with the M-41, M-51 and M-65, as one of the four key US field jackets, a group it says vintage buyers and designers treat with near-mythical respect.",
+      "sources": [
+        "heddels-field-jackets"
+      ],
+      "confidence": "secondary",
+      "who": "Japanese reproduction makers",
+      "short": "Copied down to the spec number; Heddels counts it among the four key US field jackets."
+    },
+    {
+      "decades": "2010s",
+      "scene": "Heritage menswear",
+      "text": "British and American brands began to treat the M-43 as a shape to reinterpret, not just surplus. Drake's launched its D-43 in 2016, showing it over an oxford-cloth shirt or a Shetland sweater.",
+      "sources": [
+        "drakes-d-43"
+      ],
+      "confidence": "secondary",
+      "note": "Drake's also says Jack Nicholson and Robert De Niro in Taxi Driver wore the jacket, but De Niro's Taxi Driver jacket is an M-65, so the celebrity claims are left out.",
+      "who": "Heritage menswear, Drake's",
+      "short": "Drake's D-43 of 2016, shown over an oxford-cloth shirt or a Shetland sweater."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "m-41-field-jacket",
+      "relation": "predecessor",
+      "note": "The short M-1941 'Parsons' jacket in pale olive drab poplin, based on a civilian windbreaker. Troops found it too short, too tight and short on pockets, so the M-43 replaced it.",
+      "sources": [
+        "wiki-m1943-uniform",
+        "heddels-field-jackets",
+        "wiki-m1941-field-jacket"
+      ]
+    },
+    {
+      "garment_id": "eisenhower-jacket",
+      "relation": "sibling",
+      "note": "The short wool M-1944 jacket was meant to be worn under the M-43 as its warm layer, and largely took over the pile liner's role.",
+      "sources": [
+        "sewingiscool-370e",
+        "heddels-field-jackets"
+      ]
+    },
+    {
+      "garment_id": "m-51-field-jacket",
+      "relation": "successor",
+      "note": "After the short-lived M-1950, the M-1951 went back to the M-43's loose layering cut in OG-107 cotton sateen, adding a zip, snaps and liner buttons inside.",
+      "sources": [
+        "heddels-field-jackets"
+      ]
+    },
+    {
+      "garment_id": "m-65-field-jacket",
+      "relation": "inspired",
+      "note": "The latest version of the same field-jacket line, by way of the M-1950 and M-1951. It keeps four large pockets and the idea of a weatherproof shell worn over layers.",
+      "sources": [
+        "wiki-m1943-uniform",
+        "heddels-field-jackets"
+      ]
+    },
+    {
+      "garment_id": "french-m-47-field-jacket",
+      "relation": "inspired",
+      "note": "France copied the M-43 for its post-war M-47 uniform.",
+      "sources": [
+        "wiki-m1943-uniform"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "double-buckle-boot",
+      "note": "WWII GIs, 1943-1945: the M-1943 combat service boot, with its buckled leather cuff in place of canvas leggings, was issued as part of the same M1943 uniform. Paratroopers kept their jump boots instead.",
+      "sources": [
+        "wiki-m1943-uniform"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "note": "Veteran college students in the late 1940s wore their service khaki trousers with field jackets; Stanford's campus paper noted the switch from corduroys to military khakis. Drake's suggested sand-coloured chinos with its D-43 in 2016.",
+      "sources": [
+        "standard-strange-surplus",
+        "drakes-d-43"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "navy-issue-t-shirt",
+      "note": "Late-1940s college students: a photo of Bard College students shows one in an M-1943 field jacket over what looks like a plain T-shirt.",
+      "sources": [
+        "standard-strange-surplus"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "crewneck-sweater",
+      "note": "Drake's, 2016: shown over a thick Shetland sweater on cold days, as the heritage menswear take on the layer the jacket was cut to go over.",
+      "sources": [
+        "drakes-d-43"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "brooks-brothers-ocbd",
+      "note": "Drake's, 2016: worn over an oxford-cloth shirt on mild autumn days.",
+      "sources": [
+        "drakes-d-43"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "m-51-field-jacket",
+      "how_to_tell_apart": "Look at the front. Both have a pointed collar and button cuffs, but the M-43 closes with buttons only, all hidden under a flap, and its hip pockets sit inside the body behind flaps. The M-51 has a zip and snaps, and comes in OG-107 olive green.",
+      "sources": [
+        "heddels-field-jackets",
+        "sewingiscool-370e"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A zip under a snap flap**, in OG-107 olive green.",
+      "tell_component": "snap-storm-flap"
+    },
+    {
+      "garment_id": "m-65-field-jacket",
+      "how_to_tell_apart": "Look at the collar and cuffs. The M-65 has a stand collar with a hood folded inside it and hook-and-loop cuff tabs. The M-43 has a fold-down shirt collar and button cuffs, and no zip anywhere.",
+      "sources": [
+        "heddels-field-jackets",
+        "sewingiscool-370e"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Stand collar with a hood inside**, and hook-and-loop cuff tabs.",
+      "tell_component": "stowable-hood-collar"
+    },
+    {
+      "garment_id": "m-41-field-jacket",
+      "how_to_tell_apart": "Look at the length, colour and front. The M-41 is a shorter windbreaker in pale olive drab poplin with a zip under a buttoned flap, button tabs at the sides of the waist and two slash hand pockets, and no chest pockets. The M-43 reaches the upper thigh, is a darker green, buttons only and has four flapped pockets.",
+      "sources": [
+        "wiki-m1941-field-jacket",
+        "wiki-m1943-uniform"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Shorter, with a zip** under a flap, slash pockets and no chest pockets."
+    }
+  ],
+  "notable_makers": [
+    "Sigmund Eisner Co.",
+    "The Navytone Co.",
+    "The Monarch Coat Co.",
+    "The Real McCoy's",
+    "Buzz Rickson's",
+    "Cockpit USA",
+    "Drake's"
+  ],
+  "sources": [
+    {
+      "key": "wotr-field-jacket",
+      "kind": "writeup",
+      "title": "Only America Could Have Designed the Field Jacket (War on the Rocks)",
+      "url": "https://warontherocks.com/only-america-could-have-designed-the-field-jacket/"
+    },
+    {
+      "key": "sewingiscool-370e",
+      "kind": "writeup",
+      "title": "M-1943 Field Jacket, Specification PQD 370E dated 13 January 1945 (U.S. Army WWII uniforms reference)",
+      "url": "https://sewingiscool.usww2uniforms.com/370E.html"
+    },
+    {
+      "key": "wiki-m1943-uniform",
+      "kind": "writeup",
+      "title": "U.S. Army M1943 uniform (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/U.S._Army_M1943_uniform"
+    },
+    {
+      "key": "wiki-m1941-field-jacket",
+      "kind": "writeup",
+      "title": "M1941 field jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/M1941_field_jacket"
+    },
+    {
+      "key": "heddels-field-jackets",
+      "kind": "writeup",
+      "title": "A Guide to Key U.S. Army Field Jackets: From M-41 to M-65 (Heddels)",
+      "url": "https://www.heddels.com/?p=107336"
+    },
+    {
+      "key": "ciehub-m1943",
+      "kind": "writeup",
+      "title": "Jacket, Field, M-1943 (ciehub, quoting TM 10-275, 1944)",
+      "url": "https://ciehub.info/clothing/CW/M1943/JacketField.html"
+    },
+    {
+      "key": "huston-guns-butter",
+      "kind": "book",
+      "title": "James A. Huston, Guns and Butter, Powder and Rice: U.S. Army Logistics in the Korean War (1989), p. 197",
+      "url": "https://books.google.com/books?id=liZyAAAAMAAJ&q=%22M-43+field+jacket%22"
+    },
+    {
+      "key": "standard-strange-surplus",
+      "kind": "writeup",
+      "title": "The Influence of Military Surplus Clothing on the Casual American Collegiate Style, 1945-1972 (Standard & Strange)",
+      "url": "https://standardandstrange.com/blogs/standard-strange-stories/the-influence-of-military-surplus-clothing-on-the-casual-american-collegiate-style-1945-1972"
+    },
+    {
+      "key": "gross-outdoor-industry",
+      "kind": "book",
+      "title": "Rachel S. Gross, Shopping All the Way to the Woods: How the Outdoor Industry Sold Nature to America (2024), p. 85",
+      "url": "https://books.google.com/books?id=76b4EAAAQBAJ&pg=PA85"
+    },
+    {
+      "key": "drakes-d-43",
+      "kind": "maker",
+      "title": "Introducing the D-43 Field Jacket (Drake's, Mansel Fletcher, 2016)",
+      "url": "https://us.drakes.com/blogs/news/introducing-the-d-43-field-jacket"
+    },
+    {
+      "key": "cockpit-m-43",
+      "kind": "maker",
+      "title": "Stories of the Jacket: The M-43 Field Jacket (Cockpit USA)",
+      "url": "https://cockpitusa.com/blogs/posts-without-blog/stories-of-the-jacket-the-m-43-field-jacket"
+    },
+    {
+      "key": "risch-pitkin-clothing",
+      "kind": "book",
+      "title": "Erna Risch and Thomas M. Pitkin, Clothing the Soldier of World War II, QMC Historical Studies No. 16 (1946), pp. 54-55",
+      "url": "https://books.google.com/books?id=_6dpW8IfilcC&pg=PA55"
+    },
+    {
+      "key": "ruppenthal-logistics",
+      "kind": "book",
+      "title": "Roland G. Ruppenthal, Logistical Support of the Armies, Vol. II (US Army in World War II, 1959), ch. 8, pp. 218-34 (HyperWar)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Logistics2/USA-E-Logistics2-8.html"
+    },
+    {
+      "key": "gpo-catalog-1949",
+      "kind": "archive",
+      "title": "Monthly Catalog of United States Government Publications, December 1949: 'Jackets, field, M-1943, MQ-1; July 29, 1949. Supersedes Army 6-370, Oct. 3, 1947.' (GovInfo)",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-d7b4fef548e9c79c6ab1897b02234c64/pdf/GOVPUB-GP3-d7b4fef548e9c79c6ab1897b02234c64.pdf"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "The US Army's short M-1941 jacket was too short, too tight and short on pockets, and beside it sat specialist jackets for arctic, mountain and parachute work.[^wiki-m1943-uniform][^heddels-field-jackets][^risch-pitkin-clothing] The Quartermaster Corps wanted one garment instead. Georges Doriot's planning division ran the testing, drawing on outdoor-clothing makers and university labs, and the pattern is credited to Israel Freedman, Max Udell and Lou Weitz.[^wotr-field-jacket] What came out, approved on 12 August 1943, was a loose windproof shell to wear over a sweater or pile liner, with a label inside explaining how, because layering was new to most soldiers.[^risch-pitkin-clothing][^ciehub-m1943][^sewingiscool-370e][^wotr-field-jacket]\n\nIn northwest Europe it got a cool reception: the quartermaster there preferred the wool Eisenhower jacket and held off ordering it.[^ruppenthal-logistics] Civilians were quicker: White Stag was selling copies as early as 1943 as 'the leisure jacket gone military',[^gross-outdoor-industry] and after the war veterans on the GI Bill wore theirs to class.[^standard-strange-surplus] Old stocks were worn in Korea, though sources disagree on when issue ended.[^huston-guns-butter][^heddels-field-jackets][^wiki-m1943-uniform]\n\nIts loose layering cut carried on in the M-1951, and today it counts as one of the four key US field jackets, copied down to the spec number by Japanese reproduction houses and reworked in waxed cotton by Drake's.[^heddels-field-jackets][^drakes-d-43]",
+    "fit": "The hem should cover the seat; cropped to the waist it looks like a windbreaker and loses the long, easy line that sets it apart. Originals were cut a couple of inches big to go over a liner, so take one size down from your usual jacket in surplus, unless you mean to wear it over a heavy knit.\n\nWorn oversized on purpose, it works when the trousers are just as full and the sleeves are turned back once, so everything is loose rather than one jacket swamping you. A trimmer version should still close over a crewneck without the pockets pulling open; any tighter and the four flapped pockets look crammed. Leave the drawstring slack. Pulled in, it blouses the back.",
+    "wearing": "Its best outfit is the one it was designed around: over a thick grey or oatmeal [[crewneck-sweater]], with [[army-khaki-chinos]] or [[corduroy-trousers]] and [[desert-boot]]s or [[service-shoe]]s. The collar sits flat over the knit's neckline, and the jacket looks finished in a way a zip-front field jacket never does. In milder weather put it over a [[brooks-brothers-ocbd]] or a [[pocket-tee]] with straight [[levis-501xx]] and [[moc-toe-work-boot]]s. Trousers need some width: a skinny leg under the long, boxy body makes the jacket look borrowed.\n\nKeep the olive to one piece, so no olive trousers or [[m-65-field-trousers]] underneath; khaki, stone, grey or blue denim keep it civilian. Faded and creased looks better than crisp. It does not go over tailoring or with a tie, and in a city downpour it is the wrong jacket: the cotton wets through. A recoloured version works best in a dull, earthy shade like navy, tan or washed black, in a matte cloth; anything bright fights the military pockets.",
+    "keep": [
+      "Hip length or a little below, covering the seat.",
+      "A fold-down pointed shirt collar, ideally with the tab that closes it across the throat.",
+      "A button front hidden under a fly, with no zip.",
+      "Four flapped pockets: two on the chest and two large hip pockets hung inside the body.",
+      "A loose body with room for a sweater underneath, and a drawstring at the waist."
+    ],
+    "fine_to_change": [
+      "Waxed cotton, poplin or heavier twill, and dull colours beyond olive drab.",
+      "A trimmer cut, as long as it still closes over a crewneck.",
+      "A warmer lining, such as tweed or a quilted liner, in place of the thin cotton one.",
+      "Dropping the epaulets and hood buttons, which it looks cleaner without, or adding an action back."
+    ],
+    "no_longer": [
+      "A zip under a snap flap and snap-closing pockets make it an [[m-51-field-jacket]].",
+      "A stand-up collar with a hood zipped inside and hook-and-loop cuff tabs make it an [[m-65-field-jacket]].",
+      "Cut short with a zip, button tabs at the sides of the waist and slash hand pockets, it goes back to the [[m-41-field-jacket]].",
+      "Cropped to the waist with the four pockets kept, it is a generic utility jacket, not an M-43."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "M-1943 Field Jacket",
+      "card_line": "Loose, hip-length US Army shell in olive drab sateen, with no zip.",
+      "hero_mode": "rings",
+      "origin_short": "The US Army Quartermaster Corps wanted one loose, windproof shell in place of the short M-1941 and a pile of specialist jackets, to wear over a sweater or pile liner.",
+      "wear_short": "The cleanest US field jacket: no zip, nothing stitched on. Wear it as a light shell over a thick crewneck sweater, with chinos or cords and desert boots.",
+      "formality_note": "Goes with chinos, cords and jeans, without a tie or tailoring.",
+      "weather_note": "Wind shell: a shirt when mild, a thick sweater when cold. Downpours soak it.",
+      "third_fact_note": "Hip length, covering the seat. Cropped to the waist, it's a windbreaker.",
+      "era_note": "US Army standard issue from 12 August 1943, reproduced today.",
+      "fit_rule": "Hem over the seat, room for a crewneck. Surplus runs big, so take a size down.",
+      "wearing_rule": "Keep the olive to one piece: khaki, stone, grey or denim below. Faded beats crisp.",
+      "buying_rule": "Any cloth or colour, if it keeps hip length, the shirt collar, a hidden button fly and four flapped pockets.",
+      "signature": "**Hidden button fly** and four flapped pockets; no zip, nothing stitched on.",
+      "anatomy": [
+        {
+          "component_id": "point-collar",
+          "label": "Shirt collar",
+          "note": "Folds down and sits flat over a crewneck's neckline."
+        },
+        {
+          "component_id": "collar-closing-tab",
+          "label": "Throat tab",
+          "note": "Closes the collar across the throat to trap heat."
+        },
+        {
+          "component_id": "fly-front",
+          "label": "Hidden button fly",
+          "note": "Every button sits under a flap, with no zip anywhere."
+        },
+        {
+          "component_id": "flap-patch-pocket",
+          "label": "Flapped chest pockets",
+          "note": "Two on the chest. Cut too tight, the four pockets look crammed."
+        },
+        {
+          "component_id": "button-flap-hanging-pocket",
+          "label": "Hanging hip pockets",
+          "note": "Big pockets hung inside the body behind flaps, so they hold more without bulging."
+        },
+        {
+          "component_id": "drawcord-waist",
+          "label": "Drawstring waist",
+          "note": "Traps or vents heat. Leave it slack; pulled in, it blouses the back."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "cotton-lining",
+          "label": "Poplin lining",
+          "note": "Thin, with little warmth. A tweed or quilted lining is fine."
+        },
+        {
+          "component_id": "button-on-hood",
+          "label": "Hood buttons",
+          "note": "For a sateen hood that buttons on under the collar. Cleaner without them."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Hem covers the seat",
+          "at": {
+            "view": 0,
+            "point": [
+              345,
+              885
+            ]
+          }
+        },
+        {
+          "label": "Closes over a crewneck",
+          "component_id": "fly-front"
+        },
+        {
+          "label": "Drawstring left slack",
+          "component_id": "drawcord-waist"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A thick grey or oatmeal [[crewneck-sweater]]; in milder weather a [[brooks-brothers-ocbd]] or a [[pocket-tee]].",
+          "avoid": "Tailoring or a tie."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[army-khaki-chinos]] or [[corduroy-trousers]]; straight [[levis-501xx]] in milder weather. Some width in the leg.",
+          "avoid": "Olive trousers or [[m-65-field-trousers]], which make a uniform, or a skinny leg, which makes it look borrowed."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[desert-boot]]s or [[service-shoe]]s; [[moc-toe-work-boot]]s with jeans."
+        },
+        {
+          "slot": "Colour",
+          "works": "Olive drab, faded and creased. Recoloured, a dull, earthy navy, tan or washed black.",
+          "avoid": "Anything bright, which fights the military pockets."
+        }
+      ],
+      "outfit": [
+        "crewneck-sweater",
+        "army-khaki-chinos",
+        "desert-boot"
+      ],
+      "variants_tell": "Fashion versions keep the four pockets and collar but change the cloth; Japanese copies follow a specific wartime spec.",
+      "timeline_origin": {
+        "who": "US Army Quartermaster Corps",
+        "short": "One loose layering shell to replace the M-1941 and the specialist jackets."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "The hem should cover the seat."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

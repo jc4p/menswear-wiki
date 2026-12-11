@@ -1,0 +1,556 @@
+{
+  "garment_id": "baseball-tee",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Show the contrast-colour sleeves: fill both raglan sleeves (in the front and the back view, from the raglan seam down to the sleeve hem) with a light, even diagonal line hatch so they read as a second colour. Keep the body and neck rib unhatched and keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: rib crew neck, raglan sleeves with diagonal seams to the neck, three-quarter sleeves, contrast sleeves shown as light hatch, pullover, straight hem, no print or logo.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          33,
+          83,
+          495,
+          917
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          504,
+          83,
+          967,
+          917
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "Round ribbed neckband visible at the neckline in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              189,
+              97,
+              338,
+              236
+            ],
+            "marker": [
+              264,
+              217
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              190,
+              98,
+              338,
+              236
+            ],
+            "refined": true,
+            "crop": [
+              167,
+              28,
+              360,
+              303
+            ],
+            "crop_garment": 0.681
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              662,
+              97,
+              810,
+              157
+            ],
+            "marker": [
+              736,
+              134
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              98,
+              809,
+              154
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              25,
+              816,
+              252
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "id": "pullover",
+        "kind": "closure",
+        "label": "Pullover (no opening)",
+        "visible": true,
+        "status": "global",
+        "reason": "Unbroken front torso with no placket, buttons, or zipper opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              240,
+              333,
+              440
+            ],
+            "marker": [
+              264,
+              330
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              173,
+              210,
+              355,
+              470
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-jersey",
+        "kind": "fabric",
+        "label": "Cotton jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, softly draping knitted jersey fabric across the body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              490,
+              343,
+              710
+            ],
+            "marker": [
+              264,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              161,
+              454,
+              367,
+              746
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, twin-needle topstitched bottom hem visible across front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              855,
+              394,
+              902
+            ],
+            "marker": [
+              264,
+              880
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              767,
+              344,
+              994
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              605,
+              855,
+              866,
+              902
+            ],
+            "marker": [
+              736,
+              880
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              656,
+              767,
+              816,
+              994
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "raglan-sleeves",
+        "kind": "detail",
+        "label": "Raglan sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "Diagonal topstitched raglan seam from neckline to underarm",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              100,
+              250,
+              270
+            ],
+            "marker": [
+              200,
+              150
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              120,
+              71,
+              280,
+              299
+            ],
+            "crop_garment": 0.75
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              609,
+              134,
+              695,
+              412
+            ],
+            "marker": [
+              640,
+              260
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              540,
+              114,
+              764,
+              432
+            ],
+            "crop_garment": 0.836,
+            "primary_reason": "anatomy close-up distinct from crew-neck, straight-hem, three-quarter-sleeves, contrast-color-panels"
+          }
+        ]
+      },
+      {
+        "id": "three-quarter-sleeves",
+        "kind": "detail",
+        "label": "Three-quarter sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "Hemmed three-quarter sleeve opening ending below the elbow",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              40,
+              625,
+              121,
+              702
+            ],
+            "marker": [
+              80,
+              668
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              23,
+              539,
+              183,
+              767
+            ],
+            "crop_garment": 0.593
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              512,
+              625,
+              593,
+              702
+            ],
+            "marker": [
+              552,
+              668
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              489,
+              529,
+              649,
+              756
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "contrast-color-panels",
+        "kind": "detail",
+        "label": "Contrast colour panels",
+        "visible": true,
+        "status": "local",
+        "reason": "Colour boundary where contrast blue sleeve meets light grey body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              340,
+              270,
+              415,
+              420
+            ],
+            "marker": [
+              379,
+              345
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              298,
+              231,
+              458,
+              459
+            ],
+            "crop_garment": 0.918
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              815,
+              270,
+              890,
+              420
+            ],
+            "marker": [
+              849,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              772,
+              231,
+              932,
+              459
+            ],
+            "crop_garment": 0.905
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "ringer-tee",
+        "tells": [
+          {
+            "feature": "Diagonal raglan seam running from underarm to collar in one piece instead of a set-in shoulder seam",
+            "component_id": "raglan-sleeves",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              135,
+              110,
+              210,
+              415
+            ],
+            "marker": [
+              166,
+              260
+            ],
+            "crop": [
+              75,
+              121,
+              270,
+              399
+            ],
+            "crop_garment": 0.844,
+            "crop_shared_with": [
+              "navy-issue-t-shirt/Diagonal raglan seam from underarm to collar instead of a set-in shoulder seam"
+            ]
+          },
+          {
+            "feature": "Entire sleeve panel in contrast colour rather than contrast rib bands only",
+            "component_id": "contrast-color-panels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              110,
+              487,
+              701
+            ],
+            "marker": [
+              421,
+              460
+            ],
+            "crop": [
+              190,
+              100,
+              619,
+              711
+            ],
+            "crop_garment": 0.711,
+            "crop_shared_with": [
+              "navy-issue-t-shirt/Three-quarter length sleeves extending past the elbow instead of short sleeves"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "navy-issue-t-shirt",
+        "tells": [
+          {
+            "feature": "Diagonal raglan seam from underarm to collar instead of a set-in shoulder seam",
+            "component_id": "raglan-sleeves",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              135,
+              110,
+              210,
+              415
+            ],
+            "marker": [
+              166,
+              260
+            ],
+            "crop": [
+              75,
+              121,
+              270,
+              399
+            ],
+            "crop_garment": 0.844,
+            "crop_shared_with": [
+              "ringer-tee/Diagonal raglan seam running from underarm to collar in one piece instead of a set-in shoulder seam"
+            ]
+          },
+          {
+            "feature": "Three-quarter length sleeves extending past the elbow instead of short sleeves",
+            "component_id": "three-quarter-sleeves",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              110,
+              487,
+              701
+            ],
+            "marker": [
+              445,
+              640
+            ],
+            "crop": [
+              190,
+              100,
+              619,
+              711
+            ],
+            "crop_garment": 0.711,
+            "crop_shared_with": [
+              "ringer-tee/Entire sleeve panel in contrast colour rather than contrast rib bands only"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 61.0,
+      "usage": {
+        "prompt": 4242,
+        "output": 1117,
+        "thinking": 8526
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Heather grey cotton jersey body, front and back. The raglan sleeves, from the diagonal raglan seams down to the three-quarter-length hems, navy. The crew-neck rib band navy to match the sleeves. Plain chest, no print. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a heather grey or natural body and navy sleeves, plain on the chest"
+      },
+      {
+        "field": "editorial.fine_to_change[4]",
+        "quote": "A neckband in the sleeve colour or the body colour. Matching the sleeves ties the shirt together."
+      }
+    ]
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "garment_id": "camp-collar-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the stray wrinkle lines: the faint vertical crease lines on the front side panels and on the back panel below the yoke, and remove the grey fill inside the neck so it is plain white. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: flat camp collar with button loop, button front, single open chest patch pocket, short sleeves, straight hem, back yoke; removed wrinkle lines and neck fill.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9949
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          44,
+          189,
+          490,
+          811
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          189,
+          955,
+          811
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "camp-collar",
+        "kind": "collar",
+        "label": "Camp collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, one-piece open notched collar with no stand and a small button loop on the right lapel.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              188,
+              187,
+              347,
+              366
+            ],
+            "marker": [
+              320,
+              265
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              188,
+              189,
+              346,
+              363
+            ],
+            "refined": true,
+            "crop": [
+              158,
+              160,
+              377,
+              393
+            ],
+            "crop_garment": 0.771
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              662,
+              187,
+              803,
+              237
+            ],
+            "marker": [
+              732,
+              212
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              189,
+              802,
+              236
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              134,
+              812,
+              305
+            ],
+            "crop_garment": 0.598
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front buttoned closure with five evenly spaced buttons below the open V-neck.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              360,
+              276,
+              811
+            ],
+            "marker": [
+              268,
+              543
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              497,
+              346,
+              667
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single open-top pointed patch pocket sewn onto the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              296,
+              396,
+              371,
+              512
+            ],
+            "marker": [
+              334,
+              452
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              254,
+              369,
+              414,
+              539
+            ],
+            "crop_garment": 0.985
+          }
+        ]
+      },
+      {
+        "id": "rayon",
+        "kind": "fabric",
+        "label": "Rayon",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / linen / rayon apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              420,
+              244,
+              630
+            ],
+            "marker": [
+              196,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              74,
+              392,
+              324,
+              658
+            ],
+            "crop_garment": 0.856,
+            "crop_shared_with": [
+              "linen",
+              "cotton-poplin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin",
+          "linen"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / linen / rayon apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              420,
+              244,
+              630
+            ],
+            "marker": [
+              196,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              74,
+              392,
+              324,
+              658
+            ],
+            "crop_garment": 0.856,
+            "crop_shared_with": [
+              "rayon",
+              "cotton-poplin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin",
+          "rayon"
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / linen / rayon apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              420,
+              244,
+              630
+            ],
+            "marker": [
+              196,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              74,
+              392,
+              324,
+              658
+            ],
+            "crop_garment": 0.856,
+            "crop_shared_with": [
+              "rayon",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen",
+          "rayon"
+        ]
+      },
+      {
+        "id": "seersucker",
+        "kind": "fabric",
+        "label": "Seersucker",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Plain smooth fabric with no puckered stripes.",
+        "placements": []
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, topstitched straight bottom hem intended to be worn untucked.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              781,
+              401,
+              811
+            ],
+            "marker": [
+              330,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              199,
+              711,
+              359,
+              881
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              599,
+              781,
+              866,
+              811
+            ],
+            "marker": [
+              732,
+              798
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              652,
+              711,
+              812,
+              881
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "aloha-shirt",
+        "tells": []
+      },
+      {
+        "garment_id": "bowling-shirt",
+        "tells": []
+      },
+      {
+        "garment_id": "guayabera",
+        "tells": [
+          {
+            "feature": "Single chest patch pocket rather than four front pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              296,
+              396,
+              371,
+              512
+            ],
+            "marker": [
+              334,
+              452
+            ],
+            "crop": [
+              254,
+              369,
+              414,
+              539
+            ],
+            "crop_garment": 0.985
+          },
+          {
+            "feature": "Plain front panel without vertical pleating or embroidery stripes",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              520,
+              248,
+              770
+            ],
+            "marker": [
+              195,
+              645
+            ],
+            "crop": [
+              61,
+              498,
+              336,
+              792
+            ],
+            "crop_garment": 0.733
+          }
+        ]
+      },
+      {
+        "garment_id": "spread-collar-dress-shirt",
+        "tells": [
+          {
+            "feature": "One-piece flat camp collar with no collar stand opening into a low V",
+            "component_id": "camp-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              188,
+              189,
+              346,
+              363
+            ],
+            "marker": [
+              320,
+              265
+            ],
+            "crop": [
+              161,
+              163,
+              373,
+              389
+            ],
+            "crop_garment": 0.78
+          },
+          {
+            "feature": "Top button positioned lower on the chest rather than at the throat",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              259,
+              365,
+              277,
+              389
+            ],
+            "marker": [
+              268,
+              376
+            ],
+            "crop": [
+              188,
+              292,
+              348,
+              462
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Straight bottom hem rather than a curved shirttail",
+            "component_id": "straight-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              781,
+              401,
+              811
+            ],
+            "marker": [
+              330,
+              798
+            ],
+            "crop": [
+              199,
+              711,
+              359,
+              881
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 48.8,
+      "usage": {
+        "prompt": 4285,
+        "output": 953,
+        "thinking": 5737
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Solid ecru linen over the whole shirt: body, sleeves, open camp collar and its small loop, chest pocket and back yoke all the same plain ecru, no pattern. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a solid in ecru, navy, olive or a faded rust, in linen or rayon"
+      },
+      {
+        "field": "summary",
+        "quote": "In a solid linen or rayon it is the best warm-weather shirt a man can own"
+      }
+    ]
+  }
+}

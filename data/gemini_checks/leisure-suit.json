@@ -1,0 +1,69 @@
+{
+  "garment_id": "leisure-suit",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:10:55+00:00",
+  "seconds": 61.7,
+  "usage": {
+    "prompt": 1328,
+    "output": 2600,
+    "thinking": 3091
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Reference works such as Pendergast et al.'s Fashion, Costume, and Culture credit Jerry Rosengarten with creating the double-knit polyester shirt-jacket leisure suit in 1970 for Lee Jeans, while museum collections at The Met, FIT, and The Henry Ford confirm its 1970s heyday (with examples spanning 1973–79 and peak popularity in the mid-1970s) and note it went out of style by the end of the decade. Contemporary 1978 press quoting Changing Times confirms fashion experts were already declaring the leisure suit dead by 1978.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Fashion, Costume, and Culture (Pendergast et al.)",
+          "url": "https://www.cuttersguide.com/pdf/Misc/Fashion,%20costume,%20and%20culture%20clothing,%20headwear,%20body%20decorations,%20and%20footwear%20through%20the%20ages%20by%20Sara%20Pendergast,%20Tom%20Pendergast,%20Sarah%20Hermsen%20VOLUME%205.pdf",
+          "kind": "book",
+          "says": "In 1970 American designer Jerry Rosengarten invented a new style of suit pairing a shirt jacket with matching pants to showcase double-knit polyester, marketed by Lee Jeans."
+        },
+        {
+          "title": "Leisure Suit, 1974-1976 - The Henry Ford Museum",
+          "url": "https://www.thehenryford.org/collections/explore/artifact/36766?AssetId=THF28462",
+          "kind": "museum",
+          "says": "Dates its emblematic double-knit leisure suit to 1974–1976, notes President Gerald Ford wore one in 1975, and states the look went out of style by the end of the decade."
+        },
+        {
+          "title": "Lumberton Robesonian Newspaper Archives, Sep 3, 1978, p. 7 (quoting Changing Times)",
+          "url": "https://newspaperarchive.com/lumberton-robesonian-sep-03-1978-p-7/",
+          "kind": "archive",
+          "says": "Quotes Changing Times in 1978: 'Fashion experts tell us the leisure suit is dead — killed off apparently by the vested interests.'"
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[3] 1977-1980 Disco, Saturday Night Fever and the backlash",
+      "verdict": "supported",
+      "finding": "Mary Lisa Gavenas's Fairchild Encyclopedia of Menswear explicitly flags calling John Travolta's Saturday Night Fever outfit a leisure suit as a common error, and V&A Hollywood Costume exhibition records confirm it was a tailored two-button single-breasted white polyester three-piece suit with matching waistcoat and wide lapels. The Henry Ford's curatorial feature documents the backlash via John T. Molloy's 1977 'Fads are for fools' quote and Lutèce's 'Please! No leisure suits!' sign, while 1978 press quoting Changing Times confirms the suit was declared dead by 1978.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Fairchild Encyclopedia of Menswear (Mary Lisa Gavenas, 2008)",
+          "url": "https://www.scribd.com/document/670605396/Mary-Lisa-Gavenas-The-Fairchild-Encyclopedia-of-Menswear-Fairchild-Publications-Inc-2008",
+          "kind": "book",
+          "says": "Notes that internet sources 'wrongly' inform readers that a leisure suit is what John Travolta wore in Saturday Night Fever."
+        },
+        {
+          "title": "Hollywood Costume (V&A exhibition record) - Exhibiting Fashion",
+          "url": "https://fashionexhibitionmaking.arts.ac.uk/hollywood-costume/",
+          "kind": "museum",
+          "says": "Describes Travolta's Saturday Night Fever costume as a 'white polyester two-button single-breasted suit with wide jacket lapels, matching waistcoat, and 28-inch waist white flared trousers.'"
+        },
+        {
+          "title": "Pic of the Month: Polyester double-knit leisure suit - The Henry Ford",
+          "url": "https://ophelia.sdsu.edu:8443/henryford_org/06-07-2013/exhibits/pic/2004/june.asp.html",
+          "kind": "museum",
+          "says": "Cites John T. Molloy's 1977 remark 'Fads are for fools' and notes that New York's Lutèce posted a sign near its front door reading 'Please! No leisure suits!'"
+        }
+      ]
+    }
+  ]
+}

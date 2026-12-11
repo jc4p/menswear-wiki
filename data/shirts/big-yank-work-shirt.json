@@ -1,0 +1,522 @@
+{
+  "id": "big-yank-work-shirt",
+  "name": "Chambray and Denim Work Shirt",
+  "aka": [
+    "chambray work shirt",
+    "blue work shirt",
+    "denim work shirt",
+    "blue collar shirt"
+  ],
+  "category": "shirt",
+  "type": "work-shirts",
+  "lineage": [
+    "workwear",
+    "shirt"
+  ],
+  "style_tags": [
+    "workwear",
+    "americana",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "A full-cut, long-tailed, button-front work shirt in light blue chambray or denim, with two chest pockets and heavily reinforced seams; the shirt behind the phrase 'blue collar'. Buy mid-blue chambray that has already faded a little, keep the collar soft and the cut roomy, and wear it as the casual shirt it is rather than as a blue dress shirt.",
+  "era": {
+    "start_year": 1910,
+    "end_year": null,
+    "text": "Blue chambray work shirts were standard catalogue items by the early 1910s: Sears' 1912 catalogue lists chambray work shirts and its Hercules line. Early work shirts were mostly half-placket pullovers; the full-length 'coat style' front spread in the 1920s, and by the end of the 1930s the cut and details had settled into the shirt still made today. Mass-market versions are still sold, and Japanese firms reproduce 1930s-40s models closely.",
+    "sources": [
+      "sears-1912",
+      "ttk-chambray",
+      "ps-chambray"
+    ],
+    "confidence": "secondary",
+    "note": "There is no single launch year: it is a generic garment that evolved from late-1800s pullover work shirts. 1910 is an approximate start for the recognisable two-pocket, reinforced chambray shirt, based on Those That Know's summary (triple stitching and curved yokes popular 'by 1910') and the 1912 Sears listing."
+  },
+  "origin": {
+    "text": "No one company invented it; it was the standard product of American work-clothing factories and mail-order houses. Reliance Manufacturing of Chicago (founded 1897) made shirts mostly for other labels until it launched its own Big Yank brand around 1919; the 'Big Yank' trademark for work shirts was filed in January 1920. Sears launched its Hercules line as a work-shirt sub-brand in its 1910 catalogue. Makers competed on small functional patents: Reliance's John W. Champion patented a ventilated double yoke in 1929 and a cigarette pocket in 1930.",
+    "sources": [
+      "ps-chambray",
+      "tm-big-yank-1920",
+      "sears-1912",
+      "patent-ventilated-yoke",
+      "patent-cigarette-pocket",
+      "rite-stuff-work-shirt"
+    ],
+    "confidence": "primary",
+    "note": "Permanent Style (2024) gives Reliance's 1897 founding and the 1919 Big Yank launch; the 1920 Official Gazette trademark filing and the Champion patents confirm the dates."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Hard manual work: farm, factory, railroad and mine. Chambray was chosen because it is light and breathable but tough; a 1935 US Farmers' Bulletin recommended it 'for outdoor work in mild weather' as 'durable, firm enough to prevent sunburn, yet lightweight enough [to] admit air and be fairly cool'. Shirts were cut full so they would not bind, long in the tail to stay tucked in, and reinforced with multiple rows of stitching and bar tacks. By the 1940s it was the unofficial uniform of American laborers.",
+    "sources": [
+      "ps-chambray",
+      "fit-chambray-shirt",
+      "vd-1930s-workwear"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 50,
+    "max_f": 88,
+    "note": "Light chambray breathes well and suits warm days on its own with sleeves rolled, up to the high 80s °F. Heavier denim versions are better below about 70 °F. Down to around 50 °F wear it over a T-shirt or thermal and under a chore coat, denim jacket or wool vest."
+  },
+  "components": {
+    "collar": [
+      "point-collar"
+    ],
+    "closure": [
+      "button-front"
+    ],
+    "pocket": [
+      "flap-chest-pocket",
+      "chest-pencil-slot",
+      "convenience-pocket"
+    ],
+    "fabric": [
+      "chambray",
+      "denim"
+    ],
+    "cuff": [
+      "button-cuff"
+    ],
+    "hem": [
+      "shirttail-hem"
+    ],
+    "detail": [
+      "triple-stitched-seams"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Half-placket pullover work shirt",
+      "years": "1890s-1920s",
+      "differences": "The earlier form: pulled on over the head, with buttons only partway down the front. Turn-of-the-century catalogues offered them in chambray, sateen, moleskin and wool. The full-length 'coat style' front spread during the 1920s, and for a while both were sold side by side.",
+      "sources": [
+        "rite-stuff-work-shirt"
+      ],
+      "confidence": "secondary",
+      "note": "The Rite Stuff's history is based on the 1902-1922 Sears and Montgomery Ward catalogues.",
+      "short_name": "Half-placket pullover",
+      "swatch": []
+    },
+    {
+      "name": "1930s cigarette-pocket work shirt",
+      "years": "1930s-1940s",
+      "differences": "Asymmetric chest pockets: a small, ventilated cigarette pocket on the left (patented 1930) that lets you pull out a cigarette without unbuttoning, and a larger right pocket for a tobacco tin with a pen slot. Also 'elbow action' sleeves with a short 'storm' cuff band and no cuff slit, urea buttons with one branded aluminium button, triple-needle seams and bar tacks. The 1942 wartime model dropped the triple-needle stitching and simplified the cigarette pocket.",
+      "sources": [
+        "ps-chambray",
+        "patent-cigarette-pocket"
+      ],
+      "confidence": "secondary",
+      "short_name": "Cigarette-pocket shirt",
+      "swatch": []
+    },
+    {
+      "name": "Double-yoke ventilated work shirt",
+      "years": "1920s-present",
+      "differences": "Double-thick shoulder, back and underarm panels with groups of embroidered ventilating eyelets, which let heat out where the cloth is doubled and help hold the layers together. Reliance's John W. Champion patented the design in 1929, and 1920s mail-order catalogues already show work shirts with ventilation holes.",
+      "sources": [
+        "patent-ventilated-yoke",
+        "rite-stuff-work-shirt",
+        "ps-chambray"
+      ],
+      "confidence": "primary",
+      "short_name": "Ventilated double yoke",
+      "swatch": []
+    },
+    {
+      "name": "Denim work shirt",
+      "years": "1900s-present",
+      "differences": "The same pattern cut in denim instead of chambray. Chambray is a plain weave (blue warp, white weft) that looks the same on both sides and is light and cool; denim is a twill with diagonal lines, heavier and more rugged.",
+      "sources": [
+        "ttk-chambray",
+        "fit-chambray-shirt"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1920s-1940s",
+      "scene": "The 'blue collar' working class",
+      "text": "The shirt gave its colour to a class: a 1924 Iowa newspaper is the earliest known print use of 'blue collar' for the trades, and by the 1940s the blue work shirt was the unofficial uniform of the American laborer.",
+      "sources": [
+        "swinburne-blue-collars",
+        "fit-chambray-shirt"
+      ],
+      "confidence": "secondary",
+      "who": "'Blue collar' working class",
+      "short": "'Blue collar' is first known in a 1924 Iowa paper; by the 1940s, laborers' unofficial uniform."
+    },
+    {
+      "decades": "1960s",
+      "scene": "Folk revival and Hollywood",
+      "text": "Outside the workplace it became a sign of authenticity and plain-spoken cool. Young Bob Dylan dressed the folk part around 1960 in a work shirt, worn Levi's and a Huck Finn cap, and Paul Newman's convict in Cool Hand Luke (1967) wears a light blue chambray work shirt with button-through patch pockets.",
+      "sources": [
+        "mcdougal-dylan",
+        "bamf-cool-hand-luke"
+      ],
+      "confidence": "secondary",
+      "note": "Retailer blogs also name Lead Belly, Elvis and Steve McQueen, but none showed those were civilian work shirts, so they were left out.",
+      "who": "Folk revival and Hollywood",
+      "short": "Bob Dylan around 1960; Paul Newman in light blue chambray in Cool Hand Luke (1967)."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Casual Friday",
+      "text": "As offices dressed down during the early-1990s recession, the blue work shirt moved into business casual: Levi's promoted dressed-down office wear to employers, and the chambray and denim of the working class became Casual Friday wear.",
+      "sources": [
+        "swinburne-blue-collars"
+      ],
+      "confidence": "secondary",
+      "who": "Casual Friday",
+      "short": "In the early-1990s recession it moved into the office as business casual."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Reproduction workwear",
+      "text": "Reproduction makers copy pre-war American work shirts closely. Japan's 35 Summers revived the Big Yank name in 2011 and reissues its 1935 and 1942 models, and The Rite Stuff reproduces 1920s-30s designs from its own archive research.",
+      "sources": [
+        "ps-chambray"
+      ],
+      "confidence": "secondary",
+      "who": "Reproduction workwear",
+      "short": "35 Summers revived Big Yank in 2011; The Rite Stuff copies 1920s-30s designs."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage menswear and casual tailoring",
+      "text": "Heritage and reproduction brands and interest in vintage workwear brought the chambray work shirt back. Menswear writers now wear it with tailored flannel trousers and sports jackets as readily as with jeans.",
+      "sources": [
+        "ttk-chambray",
+        "ps-chambray"
+      ],
+      "confidence": "secondary",
+      "who": "Heritage menswear",
+      "short": "Menswear writers now wear it with flannel trousers and sports jackets as readily as with jeans."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "us-navy-chambray-shirt",
+      "relation": "sibling",
+      "note": "The Navy adopted chambray shirts with denim trousers as its working uniform in 1901; the issue shirt is a plainer military cousin of the civilian work shirt.",
+      "sources": [
+        "ttk-chambray"
+      ]
+    },
+    {
+      "garment_id": "flannel-shirt",
+      "relation": "sibling",
+      "note": "The cold-weather work shirt: 1930s working men wore cotton or chambray shirts in warm weather and flannel or wool in winter.",
+      "sources": [
+        "vd-1930s-workwear"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "bib-overalls",
+      "note": "1930s farmers, railroaders and miners: overalls were the commonest work garment and went over any work shirt, cotton or chambray in warm weather.",
+      "sources": [
+        "vd-1930s-workwear"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "levis-501xx",
+      "note": "Bob Dylan around 1960 dressed the folk part in a work shirt and worn Levi's.",
+      "sources": [
+        "mcdougal-dylan"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "chore-coat",
+      "note": "2020s menswear: worn under a suede chore coat.",
+      "sources": [
+        "ps-buck-mason-work-shirt"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "grey-flannels",
+      "note": "2020s menswear: Permanent Style notes its readers pair chambray work shirts with tailored flannel trousers as readily as jeans, and Simon Crompton wears his tucked into charcoal flannels.",
+      "sources": [
+        "ps-chambray",
+        "ps-buck-mason-work-shirt"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "sport-coat",
+      "note": "2020s menswear: made with a collar that stands clear of a sports jacket's lapels, and shown under a tweed jacket.",
+      "sources": [
+        "ps-buck-mason-work-shirt"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "us-navy-chambray-shirt",
+      "how_to_tell_apart": "Navy issue shirts have two matching button-through chest patch pockets, plastic buttons and a 'U.S.N.' stamp on the left pocket. Civilian work shirts more often have flapped pockets, sometimes uneven in size (a cigarette pocket on one side), triple-needle seams and a maker's label.",
+      "sources": [
+        "opa-1944",
+        "ps-chambray"
+      ],
+      "confidence": "primary",
+      "note": "The 1944 OPA price description specifies 'two button through patch pockets' with 'U.S.N.' stamped on the left pocket.",
+      "tell_short": "**Matching button-through patch pockets**, plastic buttons and a 'U.S.N.' stamp.",
+      "tell_component": "patch-pocket"
+    },
+    {
+      "garment_id": "rockmount-snap-shirt",
+      "how_to_tell_apart": "A western shirt has pearl snap fasteners instead of buttons and a shaped yoke across the front as well as the back, often with snap-flap pockets, even when it is cut in the same chambray or denim. The work shirt has plain buttons, no front yoke and buttoned flap pockets.",
+      "sources": [
+        "wikipedia-western-wear",
+        "ps-chambray"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Pearl snaps** and a shaped front yoke, often with snap-flap pockets.",
+      "tell_component": "pearl-snaps"
+    }
+  ],
+  "notable_makers": [
+    "Reliance Manufacturing (Big Yank)",
+    "Sears (Hercules)",
+    "Montgomery Ward",
+    "35 Summers (Big Yank revival)",
+    "The Rite Stuff"
+  ],
+  "sources": [
+    {
+      "key": "ps-chambray",
+      "kind": "writeup",
+      "title": "A Guide To Chambray Shirts - Part One: Reproductions, Manish Puri (Permanent Style, 2024)",
+      "url": "https://www.permanentstyle.com/2024/04/a-guide-to-chambray-shirts-part-one-reproductions.html"
+    },
+    {
+      "key": "ttk-chambray",
+      "kind": "retailer",
+      "title": "Chambray Work Shirts: The TTK Guide (Those That Know, 2020)",
+      "url": "https://www.thosethatknow.co.uk/chambray-work-shirts/"
+    },
+    {
+      "key": "fit-chambray-shirt",
+      "kind": "museum",
+      "title": "Shirt, c. 1940, cotton chambray, P89.10.5 (The Museum at FIT)",
+      "url": "https://fashionmuseum.fitnyc.edu/objects/49790/shirt"
+    },
+    {
+      "key": "patent-cigarette-pocket",
+      "kind": "archive",
+      "title": "US Patent 1,763,688, Cigarette Pocket for Shirts, John W. Champion, assignor to Reliance Manufacturing Co. (1930)",
+      "url": "https://patents.google.com/patent/US1763688"
+    },
+    {
+      "key": "tm-big-yank-1920",
+      "kind": "archive",
+      "title": "Official Gazette of the United States Patent Office (1920), p. 542: 'Big Yank' for work-shirts, Reliance Manufacturing Company, filed January 5, 1920",
+      "url": "https://books.google.com/books?id=Ah6QAAAAMAAJ&pg=PA542"
+    },
+    {
+      "key": "sears-1912",
+      "kind": "archive",
+      "title": "Sears, Roebuck and Co. Catalog (1912), p. 329: work shirts, chambray shirts, Hercules shirts",
+      "url": "https://books.google.com/books?id=TLEpAAAAYAAJ&pg=PA329"
+    },
+    {
+      "key": "swinburne-blue-collars",
+      "kind": "writeup",
+      "title": "Fashioning blue-collars: chambray shirts and indigo-dyed workwear (Swinburne University, 2014)",
+      "url": "https://www.swinburne.edu.au/news/2014/03/fashioning-blue-collars-chambray-shirts-and-indigo-dyed-workwear/"
+    },
+    {
+      "key": "rite-stuff-work-shirt",
+      "kind": "writeup",
+      "title": "A Brief History of the Work Shirt - 1886-1930 (The Rite Stuff)",
+      "url": "https://the-rite-stuff.com/blogs/news/the-evolution-of-the-work-shirt"
+    },
+    {
+      "key": "patent-ventilated-yoke",
+      "kind": "archive",
+      "title": "US Patent 1,737,875, Shirt (ventilated double yoke), John W. Champion, assignor to Reliance Manufacturing Co. (filed 1928, granted 1929)",
+      "url": "https://patents.google.com/patent/US1737875A/en"
+    },
+    {
+      "key": "mcdougal-dylan",
+      "kind": "book",
+      "title": "Dennis McDougal, Dylan: The Biography (2014), p. 44",
+      "url": "https://books.google.com/books?id=vI3uEAAAQBAJ&pg=PA44"
+    },
+    {
+      "key": "bamf-cool-hand-luke",
+      "kind": "writeup",
+      "title": "Cool Hand Luke (BAMF Style, 2018)",
+      "url": "https://bamfstyle.com/2018/06/30/cool-hand-luke/"
+    },
+    {
+      "key": "opa-1944",
+      "kind": "archive",
+      "title": "Office of Price Administration, General Desk Book (1944), p. 8950: Navy chambray shirt description",
+      "url": "https://books.google.com/books?id=1TMfAQAAMAAJ&pg=PA8950-IA5"
+    },
+    {
+      "key": "ps-buck-mason-work-shirt",
+      "kind": "writeup",
+      "title": "Introducing: The Work Shirt with Buck Mason, Simon Crompton (Permanent Style, 2026)",
+      "url": "https://www.permanentstyle.com/2026/11/introducing-the-work-shirt-with-buck-mason.html"
+    },
+    {
+      "key": "vd-1930s-workwear",
+      "kind": "writeup",
+      "title": "1930s Men's Workwear (Vintage Dancer)",
+      "url": "https://vintagedancer.com/1930s/1930s-mens-workwear/"
+    },
+    {
+      "key": "wikipedia-western-wear",
+      "kind": "writeup",
+      "title": "Western wear (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Western_wear"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Nobody invented the blue work shirt. It was simply what American work-clothing factories and mail-order houses made[^ps-chambray], and Sears was already selling its own Hercules line by 1912[^sears-1912]. In Chicago, Reliance Manufacturing, founded in 1897, made shirts for other labels before launching its own Big Yank brand around 1919[^ps-chambray][^tm-big-yank-1920]. Makers competed on small inventions: a ventilated double yoke, and a pocket that let a man pull out a cigarette without unbuttoning it[^patent-ventilated-yoke][^patent-cigarette-pocket].\n\nIt was built for farm, factory, railroad and mine. Chambray was light and breathable but tough, and the shirts were cut full, long in the tail and reinforced with rows of stitching and bar tacks[^ps-chambray][^fit-chambray-shirt]. The shirt gave its colour to a class: 'blue collar' first turns up in print in a 1924 Iowa newspaper, and by the 1940s the shirt was the unofficial uniform of American working men[^swinburne-blue-collars][^fit-chambray-shirt].\n\nThen it left work. A young Bob Dylan wore one to look the folk part around 1960[^mcdougal-dylan], Paul Newman wore one in Cool Hand Luke[^bamf-cool-hand-luke], and in the 1990s it walked into the office as business casual[^swinburne-blue-collars]. Japanese makers now copy the pre-war models down to the stitch, and one revived the Big Yank name in 2011[^ps-chambray].",
+    "fit": "Keep it roomy. The shirt should have a little fullness through the back and chest; it looks wrong when it is cut close like a dress shirt: the reinforced seams and pockets pucker and pull, and it ends up looking like a tight denim shirt from a mall rather than a work shirt. Size so you can reach forward without the front gaping, with the shoulder seam on or just past the shoulder bone.\n\nGet the collar right. It should be soft and unlined so it rolls and sits flat when open; a stiff, fused collar makes it look like office wear in the wrong cloth. Length depends on how you wear it: tucked, keep the full curved tail; worn out, it should end mid-seat, and a long tail hanging over the jeans is the most common way this shirt goes wrong. If you mostly wear it open or as a light layer, go up a size rather than buying a slim one.",
+    "wearing": "Pale, faded chambray with [[army-khaki-chinos]] or olive work trousers and [[moc-toe-work-boot]]s is the best version of this shirt: the fade gives the contrast that dark denim never does. Over dark [[levis-501xx]] it works as well, but a dark denim shirt with dark jeans is one blue slab; put two clear shades between them or change one. Layer it under a [[chore-coat]] or [[french-work-jacket]], or open over a white [[pocket-tee]] in summer with the sleeves rolled. Leave the [[levis-type-iii-trucker]] for a cloth that isn't blue.\n\nIt dresses up better than its roots suggest. Tucked into [[grey-flannels]] or [[corduroy-trousers]] under a tweed [[sport-coat]], with a wool or knit tie and suede shoes, it is one of the best ways to wear a jacket without looking dressed. Keep silk ties, shiny shoes and suits away from it: the cloth and stitching look cheap beside them rather than relaxed. Heavily faded, triple-stitched versions belong with work clothes, not tailoring.",
+    "keep": [
+      "Blue chambray or denim cloth.",
+      "A soft, unlined point collar, full button front and button cuffs.",
+      "Two chest pockets, usually flapped, often with a pen slot.",
+      "Reinforced construction: seams sewn with several rows of stitching, plus bar tacks at stress points.",
+      "A full cut through the body, which a blue casual shirt lacks."
+    ],
+    "fine_to_change": [
+      "A trimmer cut, as long as it still has room through the back; a close, darted fit loses the shirt.",
+      "A shorter, straighter hem if you only wear it untucked.",
+      "Any blue from pale washed chambray to dark rinsed denim, including slub or selvedge cloth. Pale and faded is the most useful; very dark denim is the hardest to wear.",
+      "Matching pockets instead of the uneven cigarette-pocket pair.",
+      "Different buttons or cuff details, or a garment-washed finish that takes off the newness."
+    ],
+    "no_longer": [
+      "Pearl snaps, a pointed yoke and snap cuffs make it a western shirt like the [[rockmount-snap-shirt]].",
+      "Jacket-weight cloth and a straight hem made only for wearing over other clothes make it an [[overshirt]].",
+      "Large lower patch pockets, heavy canvas and a squared hem make it a [[chore-coat]].",
+      "Plaid wool or brushed cotton turns it into its cold-weather sibling, the [[flannel-shirt]].",
+      "A slim, darted body, fused collar and no reinforced seams leave a blue casual shirt, not a work shirt."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Chambray and Denim Work Shirt",
+      "card_line": "Full-cut blue chambray or denim work shirt with two chest pockets.",
+      "hero_mode": "rings",
+      "origin_short": "No one company invented it; American work-clothing factories and mail-order houses made it. Sears launched its Hercules line in 1910, and Reliance's Big Yank brand followed around 1919.",
+      "wear_short": "Mid-blue chambray that has faded a little is the one to get, with a soft collar and a roomy cut. Wear it as the casual shirt it is, not as a blue dress shirt.",
+      "formality_note": "Takes a tweed sport coat and knit tie, but not a suit.",
+      "weather_note": "Rolled sleeves into the high 80s°F; under a chore coat near 50°F.",
+      "third_fact_note": "Soft and unlined, so it rolls and sits flat when open.",
+      "era_note": "Made by American work-clothing factories by the early 1910s, and still sold.",
+      "fit_rule": "Roomy through the back and chest; reach forward without the front gaping. Shoulder seam on or past the bone.",
+      "wearing_rule": "Pale, faded chambray with khaki chinos and moc-toe boots. Keep silk ties, shiny shoes and suits away.",
+      "buying_rule": "Blue chambray or denim, a soft unlined collar, two chest pockets, reinforced seams and a full cut are fixed.",
+      "signature": "**Two flapped chest pockets** on full-cut blue chambray, seams triple-stitched.",
+      "anatomy": [
+        {
+          "component_id": "point-collar",
+          "label": "Soft point collar",
+          "note": "Unlined, so it rolls and lies flat open. A stiff fused one looks like office wear."
+        },
+        {
+          "component_id": "flap-chest-pocket",
+          "label": "Flapped chest pockets",
+          "note": "Two, usually flapped. Matching pockets are fine instead of the uneven cigarette pair."
+        },
+        {
+          "component_id": "chest-pencil-slot",
+          "label": "Pen slot",
+          "note": "One pocket stitched into two, with a narrow slot for a pen."
+        },
+        {
+          "component_id": "shirttail-hem",
+          "label": "Long work tail",
+          "note": "Long enough to stay tucked. Worn out, it should end mid-seat."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Room through back and chest",
+          "at": {
+            "view": 0,
+            "point": [
+              200,
+              360
+            ]
+          }
+        },
+        {
+          "label": "Shoulder seam on the bone",
+          "at": {
+            "view": 0,
+            "point": [
+              136,
+              230
+            ]
+          }
+        },
+        {
+          "label": "Untucked, ends mid-seat",
+          "component_id": "shirttail-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "[[army-khaki-chinos]] or olive work trousers; dark [[levis-501xx]] two clear shades apart; [[grey-flannels]] or [[corduroy-trousers]] under a jacket.",
+          "avoid": "A dark denim shirt with dark jeans: one blue slab."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[moc-toe-work-boot]]s; suede shoes under a jacket.",
+          "avoid": "Shiny shoes, beside which the cloth looks cheap."
+        },
+        {
+          "slot": "Over it",
+          "works": "A [[chore-coat]] or [[french-work-jacket]]; a tweed [[sport-coat]] with a wool or knit tie.",
+          "avoid": "A [[levis-type-iii-trucker]], silk ties or suits."
+        },
+        {
+          "slot": "Colour",
+          "works": "Pale, faded chambray first: it gives the contrast dark denim never does.",
+          "avoid": "Very dark denim, the hardest to wear."
+        },
+        {
+          "slot": "Tucked or not",
+          "works": "Tucked under a jacket; open over a white [[pocket-tee]] in summer, sleeves rolled.",
+          "avoid": "A long tail hanging over the jeans."
+        }
+      ],
+      "outfit": [
+        "army-khaki-chinos",
+        "moc-toe-work-boot"
+      ],
+      "variants_tell": "Early ones pull over with a half placket, 1930s ones add a small cigarette pocket, and some yokes carry eyelets.",
+      "timeline_origin": {
+        "who": "Sears and Reliance",
+        "short": "Sears' Hercules work shirts from 1910; Reliance's Big Yank brand around 1919."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Size it roomy through the back and chest."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

@@ -1,0 +1,662 @@
+{
+  "garment_id": "jodhpur-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the top view only, mirror the boot left-to-right so the strap's buckle sits on the viewer's left side (the outer side of this left boot, matching the side view). Keep the side view unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: ankle boot, plain round toe, one-piece vamp, wrap strap around the ankle buckling on the outside (top view fixed to match), heel pull tab, welted leather sole, low stacked heel.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9976
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          66,
+          234,
+          603,
+          767
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          648,
+          124,
+          863,
+          876
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing depicts napped brown suede rather than smooth calfskin.",
+        "placements": []
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte, napped brown suede texture rendered across the upper.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              420,
+              560,
+              580,
+              670
+            ],
+            "marker": [
+              505,
+              615
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              396,
+              504,
+              604,
+              726
+            ],
+            "crop_garment": 0.927
+          }
+        ]
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched leather welt visible around the perimeter between upper and sole.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              170,
+              710,
+              305,
+              738
+            ],
+            "marker": [
+              220,
+              727
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              77,
+              656,
+              592,
+              742
+            ],
+            "refined": true,
+            "crop": [
+              158,
+              639,
+              318,
+              809
+            ],
+            "crop_garment": 0.65
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              135,
+              808,
+              178
+            ],
+            "marker": [
+              760,
+              145
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              658,
+              137,
+              853,
+              560
+            ],
+            "refined": true,
+            "crop": [
+              683,
+              102,
+              843,
+              273
+            ],
+            "crop_garment": 0.587,
+            "primary_reason": "anatomy close-up distinct from leather-sole, stacked-leather-heel, plain-toe, jodhpur-ankle-strap"
+          }
+        ]
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thin tanned leather outsole visible beneath the welt along forefoot and waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              210,
+              723,
+              335,
+              755
+            ],
+            "marker": [
+              275,
+              745
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              76,
+              678,
+              456,
+              754
+            ],
+            "refined": true,
+            "crop": [
+              192,
+              646,
+              352,
+              817
+            ],
+            "crop_garment": 0.612
+          }
+        ]
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "Layered stacked leather heel block with dark rubber top lift.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              434,
+              673,
+              593,
+              754
+            ],
+            "marker": [
+              520,
+              715
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              415,
+              608,
+              612,
+              819
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth unadorned toe box with no cap, seams or broguing.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              84,
+              608,
+              250,
+              725
+            ],
+            "marker": [
+              165,
+              662
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              75,
+              569,
+              259,
+              764
+            ],
+            "crop_garment": 0.608,
+            "primary_reason": "anatomy close-up distinct from goodyear-welt, leather-sole, stacked-leather-heel, jodhpur-ankle-strap"
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              670,
+              152,
+              842,
+              360
+            ],
+            "marker": [
+              755,
+              250
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              648,
+              141,
+              864,
+              371
+            ],
+            "crop_garment": 0.677
+          }
+        ]
+      },
+      {
+        "id": "jodhpur-ankle-strap",
+        "kind": "upper",
+        "label": "Jodhpur ankle strap",
+        "visible": true,
+        "status": "local",
+        "reason": "Two-part leather ankle strap wrapping around the shaft to an outer buckle.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              354,
+              379,
+              580,
+              572
+            ],
+            "marker": [
+              455,
+              442
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              320,
+              319,
+              614,
+              632
+            ],
+            "crop_garment": 0.806
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              670,
+              509,
+              834,
+              748
+            ],
+            "marker": [
+              755,
+              524
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              628,
+              496,
+              876,
+              761
+            ],
+            "crop_garment": 0.628
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Light tan leather lining visible along the collar rim and inside the boot opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              390,
+              284,
+              565,
+              334
+            ],
+            "marker": [
+              505,
+              323
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              396,
+              239,
+              556,
+              410
+            ],
+            "crop_garment": 0.607
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              706,
+              571,
+              813,
+              807
+            ],
+            "marker": [
+              758,
+              690
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              641,
+              563,
+              878,
+              815
+            ],
+            "crop_garment": 0.62
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "chelsea-boot",
+        "tells": [
+          {
+            "feature": "Buckled leather strap wrapping the ankle instead of elastic gussets",
+            "component_id": "jodhpur-ankle-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              354,
+              379,
+              580,
+              572
+            ],
+            "marker": [
+              455,
+              442
+            ],
+            "crop": [
+              320,
+              319,
+              614,
+              632
+            ],
+            "crop_garment": 0.806,
+            "crop_shared_with": [
+              "monk-strap/Strap wrapping around the ankle above the instep",
+              "harness-boot/Single buckled strap with no metal harness rings",
+              "chukka-boot/Buckled ankle strap instead of laces"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "monk-strap",
+        "tells": [
+          {
+            "feature": "Strap wrapping around the ankle above the instep",
+            "component_id": "jodhpur-ankle-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              354,
+              379,
+              580,
+              572
+            ],
+            "marker": [
+              395,
+              418
+            ],
+            "crop": [
+              320,
+              319,
+              614,
+              632
+            ],
+            "crop_garment": 0.806,
+            "crop_shared_with": [
+              "chelsea-boot/Buckled leather strap wrapping the ankle instead of elastic gussets",
+              "harness-boot/Single buckled strap with no metal harness rings",
+              "chukka-boot/Buckled ankle strap instead of laces"
+            ]
+          },
+          {
+            "feature": "Vamp sitting on top of the quarters",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              334,
+              285,
+              465,
+              718
+            ],
+            "marker": [
+              458,
+              348
+            ],
+            "crop": [
+              229,
+              283,
+              570,
+              646
+            ],
+            "crop_garment": 0.691
+          }
+        ]
+      },
+      {
+        "garment_id": "harness-boot",
+        "tells": [
+          {
+            "feature": "Single buckled strap with no metal harness rings",
+            "component_id": "jodhpur-ankle-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              354,
+              379,
+              580,
+              572
+            ],
+            "marker": [
+              455,
+              442
+            ],
+            "crop": [
+              320,
+              319,
+              614,
+              632
+            ],
+            "crop_garment": 0.806,
+            "crop_shared_with": [
+              "chelsea-boot/Buckled leather strap wrapping the ankle instead of elastic gussets",
+              "monk-strap/Strap wrapping around the ankle above the instep",
+              "chukka-boot/Buckled ankle strap instead of laces"
+            ]
+          },
+          {
+            "feature": "Slim ankle-height shaft",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              354,
+              284,
+              580,
+              572
+            ],
+            "marker": [
+              515,
+              365
+            ],
+            "crop": [
+              292,
+              241,
+              642,
+              615
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "feature": "Slim leather sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              76,
+              678,
+              456,
+              754
+            ],
+            "marker": [
+              275,
+              745
+            ],
+            "crop": [
+              174,
+              617,
+              359,
+              815
+            ],
+            "crop_garment": 0.666
+          }
+        ]
+      },
+      {
+        "garment_id": "chukka-boot",
+        "tells": [
+          {
+            "feature": "Buckled ankle strap instead of laces",
+            "component_id": "jodhpur-ankle-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              354,
+              379,
+              580,
+              572
+            ],
+            "marker": [
+              455,
+              442
+            ],
+            "crop": [
+              320,
+              319,
+              614,
+              632
+            ],
+            "crop_garment": 0.806,
+            "crop_shared_with": [
+              "chelsea-boot/Buckled leather strap wrapping the ankle instead of elastic gussets",
+              "monk-strap/Strap wrapping around the ankle above the instep",
+              "harness-boot/Single buckled strap with no metal harness rings"
+            ]
+          },
+          {
+            "feature": "Smooth unlaced front instep with no eyelets",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              310,
+              285,
+              460,
+              560
+            ],
+            "marker": [
+              412,
+              340
+            ],
+            "crop": [
+              243,
+              271,
+              527,
+              574
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 82.8,
+      "usage": {
+        "prompt": 4344,
+        "output": 1288,
+        "thinking": 10857
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (one-piece vamp, quarters, shaft), the wrap strap and the back pull loop in dark brown suede. Buckle as drawn, neutral metal. Leather sole and stacked leather heel in natural leather tones. The leather lining shows only inside the shaft opening in the top view, colour not named, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark brown suede or mid-brown calf."
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Dark brown suede is the best first pair."
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      },
+      {
+        "field": "components.heel[0]",
+        "quote": "stacked-leather-heel"
+      }
+    ]
+  }
+}

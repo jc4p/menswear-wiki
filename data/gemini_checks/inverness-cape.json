@@ -1,0 +1,173 @@
+{
+  "garment_id": "inverness-cape",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:15:20+00:00",
+  "seconds": 100.1,
+  "usage": {
+    "prompt": 1401,
+    "output": 3716,
+    "thinking": 6615
+  },
+  "search_queries": [
+    "\"waterproof Inverness\" OR \"mackintosh Inverness\" site:archive.org OR site:books.google.com",
+    "\"Inverness cape\" site:collections.vam.ac.uk OR site:metmuseum.org OR site:nms.ac.uk",
+    "\"Inverness cape\" \"1858\" OR \"1857\" OR \"1859\" \"Cunnington\" OR \"Illustrated London News\" OR \"Punch\" OR \"Times\"",
+    "\"Sidney Paget\" \"Inverness\" \"ulster\" \"Museum of London\" OR \"Alex Werner\" OR \"Sherlock Holmes\"",
+    "\"Inverness cape\" \"arm straps\" OR \"throat tab\" OR \"rubberised\" OR \"waterproof\" \"Cordings\" OR \"Mackintosh\" OR \"Army & Navy\"",
+    "\"Inverness\" \"1859\" OR \"1858\" OR \"1857\" \"Handbook of English Costume in the Nineteenth Century\" OR \"The Cut of Men's Clothes\" OR \"Men's Garments: 1830-1900\"",
+    "\"Inverness\" \"sleeveless\" \"1870s\" OR \"1880s\" \"coat\" \"cape\" \"Cunnington\" OR \"Davis\" OR \"Waugh\" OR \"Tailor and Cutter\"",
+    "site:cordings.co.uk \"Inverness\"",
+    "\"Debbie Reynolds\" \"Basil Rathbone\" \"Sherlock Holmes\" \"cape\" OR \"Inverness\" OR \"ulster\"",
+    "\"Sidney Paget\" \"201\" OR \"104\" OR \"356\" \"Strand\" \"Sherlock Holmes\"",
+    "\"Basil Rathbone\" \"Inverness\" OR \"ulster\" \"elbow\" OR \"cape\" \"1939\" OR \"Hound of the Baskervilles\"",
+    "\"waterproof\" \"Inverness cape\" OR \"mackintosh Inverness\" \"1880\" OR \"1890\" OR \"1900\" OR \"1907\" OR \"Army and Navy\" OR \"Cording\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "newspaperarchive.com",
+      "url": "https://newspaperarchive.com/london-standard-aug-13-1858-p-1/"
+    },
+    {
+      "title": "victorianweb.org",
+      "url": "https://www.victorianweb.org/art/costume/nunn24.html"
+    },
+    {
+      "title": "metmuseum.org",
+      "url": "https://www.metmuseum.org/art/collection/search/159484"
+    },
+    {
+      "title": "wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Inverness_cape"
+    },
+    {
+      "title": "wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Inverness_cape"
+    },
+    {
+      "title": "cordings.co.uk",
+      "url": "https://cordings.co.uk/en-us/blogs/news/the-mackintosh-inverness-cape"
+    },
+    {
+      "title": "archive.org",
+      "url": "https://archive.org/stream/SilberandFlemingIllustratedCatalogue1880v2/S0002561_djvu.txt"
+    },
+    {
+      "title": "accesstomemory.org",
+      "url": "https://ukdps.uwestminster-ro.tmp.accesstomemory.org/exhibitions?page=7&sort=alphabetic&listPage=13&sf_culture=en&sortDir=asc&listLimit=10"
+    },
+    {
+      "title": "researchgate.net",
+      "url": "https://www.researchgate.net/publication/337573846_The_Business_of_Staying_Dry_Designing_Waterproof_Textiles_and_Garments_in_Nineteenth-century_New_Zealand"
+    },
+    {
+      "title": "cordings.co.uk",
+      "url": "https://cordings.co.uk/products/dd-inverness-mackintosh-cape-fawn-yellow"
+    },
+    {
+      "title": "utexas.edu",
+      "url": "https://sites.utexas.edu/ransomcentermagazine/2012/05/03/sherlock-holmes/this-illustration-for-the-adventure-of-the-norwood-builder-is-one-of-356-drawings-sidney-paget-created-for-the-original-publication-of-the-sherlock-holmes-tales-in-the-strand-magazin/"
+    },
+    {
+      "title": "bestofsherlock.com",
+      "url": "http://www.bestofsherlock.com/sidney-paget-memorabilia.htm"
+    },
+    {
+      "title": "historicalemporium.com",
+      "url": "https://historicalemporium.com/collections/inverness-coats-capes-cloaks-sherlock-holmes-style-overcoats"
+    },
+    {
+      "title": "victorianweb.org",
+      "url": "https://victorianweb.org/art/illustration/pagets/index.html"
+    },
+    {
+      "title": "belfastentries.com",
+      "url": "https://www.belfastentries.com/stories/true-stories/the-ulster/"
+    },
+    {
+      "title": "ha.com",
+      "url": "https://entertainment.ha.com/itm/movie-tv-memorabilia/basil-rathbone-caped-overcoat/a/997080-114.s"
+    }
+  ],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Period press and costume histories confirm a late-1850s origin: London tailor George Hobson advertised 'The Inverness Cape 35s' in the London Standard on 13 August 1858, Joan Nunn's Fashion in Costume (via The Victorian Web) places its arrival in the late 1850s, and the Metropolitan Museum of Art dates the form to the mid-19th century. Norah Waugh's The Cut of Men's Clothes (1964) and R.I. Davis's Men's Garments: 1830-1900 (1994) trace the transition from sleeved Inverness coat to sleeveless Inverness cape in the 1870s–1880s, while Cordings' 1839 claim is unsupported even by its own blog, whose earliest illustrated advert dates to 1869.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "London Standard Newspaper Archives, Aug 13, 1858, p. 1",
+          "url": "https://newspaperarchive.com/london-standard-aug-13-1858-p-1/",
+          "kind": "archive",
+          "says": "Advertisement by George Hobson (38 Lombard Street, London) for 'The Inverness Cape 35s. Now ready the new overcoats adapted for the coming season.'"
+        },
+        {
+          "title": "Evening cloak (ca. 1890, Object 2009.300.902) - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/159484",
+          "kind": "museum",
+          "says": "Catalogues a classic ca. 1890 Inverness cape and notes that 'The Inverness was designed for travel and first appeared around the middle of the century.'"
+        },
+        {
+          "title": "Victorian Men's Fashions, 1850-1900: Outerwear (excerpt from Joan Nunn, Fashion in Costume, 1200-2000)",
+          "url": "https://www.victorianweb.org/art/costume/nunn24.html",
+          "kind": "book",
+          "says": "States that 'The popular Chesterfield was joined in the late 1850s by the equally popular Inverness, a large single-breasted knee-length loose overcoat with a deep cape.'"
+        }
+      ]
+    },
+    {
+      "field": "variants[5] Mackintosh Inverness cape",
+      "verdict": "supported",
+      "finding": "Historical trade catalogues and museum holdings confirm waterproof rubberised Inverness capes as an established 19th-century variant: an Internet Archive period catalogue lists 'No. 900. Waterproof Inverness Capes' alongside India-rubber coats, the University of Westminster Menswear Archive holds an 1850–1900 green waterproof mackintosh cape with a shorter over-layer, and a 2019 Scope: Art & Design study documents Scottish-trained waterproof makers fitting sleeveless cape-coats with inside arm slings. Cordings' product specification confirms it still sells a Scottish-made 100% rubberised cotton Inverness Mackintosh Cape with arm straps and a throat tab.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Full text of 'Illustrated catalogue' - Internet Archive",
+          "url": "https://archive.org/stream/SilberandFlemingIllustratedCatalogue1880v2/S0002561_djvu.txt",
+          "kind": "archive",
+          "says": "Under Men's Waterproof Coats, lists 'No. 900. Waterproof Inverness Capes, 8/9 to 40/ each' alongside single- and double-texture India-rubber waterproof coats."
+        },
+        {
+          "title": "University of Westminster Menswear Archive (Item 2017.273.2)",
+          "url": "https://ukdps.uwestminster-ro.tmp.accesstomemory.org/exhibitions?page=7&sort=alphabetic&listPage=13&sf_culture=en&sortDir=asc&listLimit=10",
+          "kind": "museum",
+          "says": "Records an 1850–1900 'Green waterproof mackintosh cape with shorter over layer and bright red underside.'"
+        },
+        {
+          "title": "Men's Fawn Inverness Mackintosh Cape - Cordings",
+          "url": "https://cordings.co.uk/products/dd-inverness-mackintosh-cape-fawn-yellow",
+          "kind": "maker",
+          "says": "Lists the current Inverness Mackintosh Cape as 'Made in Scotland', '100% Rubberised Cotton', with 'arm straps and throat tab'."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1890s-1940s Sherlock Holmes: Sidney Paget and Basil Rathbone",
+      "verdict": "supported",
+      "finding": "Randall Stock's Paget checklist (citing Sotheby's 1980 sale of Paget's Strand volumes) confirms Paget drew 201 illustrations for the first 24 Holmes stories in 1891–93 (out of 356 total Strand drawings, per the Harry Ransom Center). The Victorian Web (citing Leslie Klinger) notes that Conan Doyle's text described a 'long grey travelling-cloak' in The Boscombe Valley Mystery and an ulster elsewhere rather than an Inverness, and the surviving 1939 Basil Rathbone costume designed by Gwen Wakeling (sold at the 2011 Debbie Reynolds / Profiles in History auction) is documented as a sleeved checked-wool caped overcoat with an elbow-length cape.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Illustrations of Arthur Conan Doyle's Sherlock Holmes stories by Sidney Paget - The Victorian Web",
+          "url": "https://victorianweb.org/art/illustration/pagets/index.html",
+          "kind": "writeup",
+          "says": "Citing Leslie Klinger, notes Doyle's textual references to Holmes's 'grey travelling cloak and close-fitting cloth cap' in The Boscombe Valley Mystery and 'ear-flapped travelling-cap' in Silver Blaze gave Paget the cue for Holmes's trademark costume."
+        },
+        {
+          "title": "Sidney Paget Memorabilia / Sherlock Holmes Association Items: Checklist by Randall Stock",
+          "url": "http://www.bestofsherlock.com/sidney-paget-memorabilia.htm",
+          "kind": "archive",
+          "says": "Citing Sotheby's 1980 catalogue, confirms Paget contributed '201 illustrations for the first 24 Holmes short stories' in The Strand Magazine."
+        },
+        {
+          "title": "Basil Rathbone caped overcoat (Profiles in History: Debbie Reynolds The Auction, Lot #114) - Heritage Auctions",
+          "url": "https://entertainment.ha.com/itm/movie-tv-memorabilia/basil-rathbone-caped-overcoat/a/997080-114.s",
+          "kind": "archive",
+          "says": "Catalogues Rathbone's 1939 costume from The Hound of the Baskervilles and The Adventures of Sherlock Holmes (designed by Gwen Wakeling) as a 'tan and black square checked wool cape overcoat.'"
+        }
+      ]
+    }
+  ]
+}

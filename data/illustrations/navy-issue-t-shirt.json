@@ -1,0 +1,409 @@
+{
+  "garment_id": "navy-issue-t-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the original 1913-1940s quarter-sleeve skivvy: a slim, close-fitting white undershirt with a long body for tucking in, and very short stub sleeves that end just 4-5 cm below the armpit (much shorter than a modern T-shirt sleeve; the sleeve is barely longer than the shoulder cap). No side seams, no pocket, no markings or text.",
+  "edits": [
+    "Cut every sleeve to half its current length on both views: move each sleeve hem up toward the shoulder so the sleeve's outer edge is only about as long as the neckband is wide, and the hem meets the side of the body just below the armpit. Keep the double-stitched sleeve hem, the crew neck and the body unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: rib crew neck, pullover, no side seams/pocket, straight hem, sleeves shortened toward quarter length (redo + edit; model resists true stub sleeves, still slightly long). Stenciled name/stamp omitted (text not allowed).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9953
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          46,
+          112,
+          482,
+          891
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          518,
+          112,
+          954,
+          889
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "Round close ribbed knit neckband with topstitched seam visible on front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              189,
+              123,
+              339,
+              246
+            ],
+            "marker": [
+              264,
+              229
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              191,
+              124,
+              337,
+              246
+            ],
+            "refined": true,
+            "crop": [
+              166,
+              68,
+              362,
+              302
+            ],
+            "crop_garment": 0.695
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              661,
+              124,
+              811,
+              174
+            ],
+            "marker": [
+              736,
+              156
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              124,
+              809,
+              174
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              57,
+              816,
+              249
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "pullover",
+        "kind": "closure",
+        "label": "Pullover (no opening)",
+        "visible": true,
+        "status": "global",
+        "reason": "Unbroken front below the neckline with no opening or placket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              240,
+              328,
+              410
+            ],
+            "marker": [
+              264,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              172,
+              214,
+              356,
+              436
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-jersey",
+        "kind": "fabric",
+        "label": "Cotton jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth lightweight knitted cotton drape visible across the torso.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              480,
+              355,
+              675
+            ],
+            "marker": [
+              264,
+              575
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              148,
+              437,
+              382,
+              718
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "quarter-sleeves",
+        "kind": "detail",
+        "label": "Quarter sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "Very short knit sleeves ending just below the armpit with double-stitched hems.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              55,
+              185,
+              139,
+              412
+            ],
+            "marker": [
+              100,
+              300
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              8,
+              189,
+              193,
+              411
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              527,
+              185,
+              612,
+              412
+            ],
+            "marker": [
+              572,
+              300
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              490,
+              204,
+              650,
+              396
+            ],
+            "crop_garment": 0.607
+          }
+        ]
+      },
+      {
+        "id": "stenciled-markings",
+        "kind": "detail",
+        "label": "Stenciled name and contract stamp",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No stenciled text, wearer name, or contract stamp is drawn on either view.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "pocket-tee",
+        "tells": [
+          {
+            "feature": "Plain left chest with no patch pocket",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              285,
+              285,
+              385,
+              445
+            ],
+            "marker": [
+              335,
+              365
+            ],
+            "crop": [
+              248,
+              261,
+              422,
+              469
+            ],
+            "crop_garment": 0.956
+          },
+          {
+            "feature": "Very short quarter sleeves ending just past the armpit",
+            "component_id": "quarter-sleeves",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              55,
+              185,
+              139,
+              412
+            ],
+            "marker": [
+              100,
+              300
+            ],
+            "crop": [
+              8,
+              189,
+              193,
+              411
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "feature": "Long body extending down to the hem for tucking in",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              396,
+              404,
+              876
+            ],
+            "marker": [
+              264,
+              740
+            ],
+            "crop": [
+              44,
+              371,
+              486,
+              901
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "garment_id": "ringer-tee",
+        "tells": []
+      },
+      {
+        "garment_id": "henley",
+        "tells": [
+          {
+            "feature": "Unbroken front below the neck with no buttoned placket",
+            "component_id": "pullover",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              240,
+              328,
+              410
+            ],
+            "marker": [
+              264,
+              325
+            ],
+            "crop": [
+              172,
+              214,
+              356,
+              436
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Plain round knit crew neckband",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              124,
+              337,
+              246
+            ],
+            "marker": [
+              264,
+              229
+            ],
+            "crop": [
+              169,
+              71,
+              359,
+              299
+            ],
+            "crop_garment": 0.702
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 49.9,
+      "usage": {
+        "prompt": 4261,
+        "output": 786,
+        "thinking": 6969
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Plain white cotton jersey over the whole T-shirt: body, sleeves and the ribbed crew neckband all the same white, with no contrast trim and no print.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Wear it white, close-fitting and with a flat neck"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "White is the colour to own."
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "One colour throughout, neck band included: no pocket, no print, no contrast trim"
+      }
+    ]
+  }
+}

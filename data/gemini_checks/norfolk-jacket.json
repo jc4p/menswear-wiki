@@ -1,0 +1,57 @@
+{
+  "garment_id": "norfolk-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:27:47+00:00",
+  "seconds": 75.6,
+  "usage": {
+    "prompt": 1268,
+    "output": 1632,
+    "thinking": 4228
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Victoria and Albert Museum (object O78848) states that the Norfolk jacket was originally worn by the Rifle Corps in the 1859–1860 Volunteer Movement and adapted for shooting during the 1860s, initially under the name 'Norfolk shirt'. Both the Oxford English Dictionary and John MacGregor's 'A Thousand Miles in the Rob Roy Canoe' (1866) establish 1866 as the earliest recorded printed use of 'Norfolk jacket', with MacGregor calling it an 'excellent new-fashioned coat', and the ASU FIDM Museum likewise dates its first appearance to the 1860s.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Victoria and Albert Museum, Norfolk Jacket (O78848)",
+          "url": "https://collections.vam.ac.uk/item/O78848/norfolk-jacket-unknown/",
+          "kind": "museum",
+          "says": "Originally worn by the Rifle Corps in the Volunteer Movement of 1859–1860, adapted for shooting costume during the 1860s, and initially known as the 'Norfolk shirt'."
+        },
+        {
+          "title": "John MacGregor, A Thousand Miles in the Rob Roy Canoe on Rivers and Lakes of Europe (1866)",
+          "url": "https://www.gutenberg.org/files/40238/40238-h/40238-h.htm",
+          "kind": "book",
+          "says": "Describes the 'Norfolk jacket' as 'a loose frock-coat, like a blouse, with shoulder-straps, and belted at the waist, and garnished by six pockets' and calls it 'this excellent new-fashioned coat'."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Canonical museum and historical sources agree that the garment's inventor and the exact origin of its name are unproven. The Victoria and Albert Museum (O78848) traces its form to the 1859–1860 Volunteer Movement Rifle Corps and 1860s British shooting dress, while the ASU FIDM Museum notes competing, unverified traditions attributing it either to the Duke of Norfolk or to the Prince of Wales.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Victoria and Albert Museum, Norfolk Jacket (O78848)",
+          "url": "https://collections.vam.ac.uk/item/O78848/norfolk-jacket-unknown/",
+          "kind": "museum",
+          "says": "Traces the jacket to the Rifle Corps of the 1859–1860 Volunteer Movement and its adaptation into British country shooting dress during the 1860s, without naming an individual inventor."
+        },
+        {
+          "title": "John MacGregor, A Thousand Miles in the Rob Roy Canoe on Rivers and Lakes of Europe (1866)",
+          "url": "https://www.gutenberg.org/files/40238/40238-h/40238-h.htm",
+          "kind": "book",
+          "says": "Documents the 'Norfolk jacket' in British outdoor use by 1866 as a 'new-fashioned coat', predating later popular attributions to the 15th Duke of Norfolk in the late 1860s."
+        }
+      ]
+    }
+  ]
+}

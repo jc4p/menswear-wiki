@@ -1,0 +1,747 @@
+{
+  "garment_id": "navy-blazer",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the single-breasted Ivy campus blazer only: three buttons with the lapel rolling softly to the middle button (3-roll-2: the top button sits on the lapel roll, unfastened; only the middle button fastens), notch lapels, soft natural unpadded shoulders, straight sack cut with no front darts, two patch hip pockets and a welt breast pocket, a hook vent at the centre back, a small row of buttons at each cuff. Coloured: matte deep navy cloth, plain metal buttons. No badge or crest. Buttons as plain circles.",
+  "edits": [],
+  "status": "approved",
+  "notes": "Redrawn single-breasted (owner-approved 2026-12-10, replaces the DB reefer; old flat in _history/navy-blazer--01.png). checked: 3-roll-2, notch lapels with lapel buttonhole, natural shoulder, dartless sack front, welt breast pocket, two patch hip pockets, four cuff buttons, centre-back seam, hook vent. Colour: matte deep navy, plain metal buttons. Badge left off: it belongs to the crested variant.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9978
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          60,
+          62,
+          465,
+          938
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          537,
+          62,
+          938,
+          938
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Single-breasted three-roll-two front, not double-breasted.",
+        "placements": []
+      },
+      {
+        "id": "three-roll-two",
+        "kind": "closure",
+        "label": "3-roll-2 front",
+        "visible": true,
+        "status": "local",
+        "reason": "Three front buttons with the lapel rolling over the top button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              252,
+              425,
+              294,
+              712
+            ],
+            "marker": [
+              282,
+              446
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              193,
+              405,
+              353,
+              633
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Lapels meet the collar at a notch rather than sweeping up into peaks.",
+        "placements": []
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Standard collar and lapel meeting at a V-shaped notch.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              148,
+              345,
+              565
+            ],
+            "marker": [
+              308,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              258,
+              115,
+              344,
+              528
+            ],
+            "refined": true,
+            "crop": [
+              181,
+              184,
+              418,
+              521
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Back hem has a centre hook vent.",
+        "placements": []
+      },
+      {
+        "id": "side-vents",
+        "kind": "vent",
+        "label": "Side vents",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Back has a single centre hook vent rather than side vents.",
+        "placements": []
+      },
+      {
+        "id": "hook-vent",
+        "kind": "vent",
+        "label": "Hook vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Centre back vent whose top edge steps left in a hook shape.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              712,
+              712,
+              740,
+              936
+            ],
+            "marker": [
+              726,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              646,
+              710,
+              806,
+              938
+            ],
+            "crop_garment": 0.983
+          }
+        ]
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "Softly sloping, unpadded shoulder line following the natural shoulder.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              120,
+              110,
+              200,
+              190
+            ],
+            "marker": [
+              162,
+              150
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              91,
+              47,
+              251,
+              274
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              594,
+              108,
+              678,
+              190
+            ],
+            "marker": [
+              636,
+              150
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              567,
+              46,
+              727,
+              274
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Open rounded patch hip pockets sewn onto the outside without flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              661,
+              207,
+              868
+            ],
+            "marker": [
+              170,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              76,
+              630,
+              265,
+              899
+            ],
+            "crop_garment": 0.929
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Hip pockets are open patch pockets with no flaps.",
+        "placements": []
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Straight chest pocket finished with a stitched welt strip.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              307,
+              326,
+              367,
+              370
+            ],
+            "marker": [
+              338,
+              347
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              257,
+              234,
+              417,
+              462
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "wool-serge",
+        "kind": "fabric",
+        "label": "Wool serge",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / wool-hopsack / wool-serge / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              360,
+              230,
+              530
+            ],
+            "marker": [
+              192,
+              445
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              111,
+              331,
+              271,
+              559
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "wool-hopsack",
+              "wool-flannel",
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel",
+          "wool-hopsack",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "wool-hopsack",
+        "kind": "fabric",
+        "label": "Wool hopsack",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / wool-hopsack / wool-serge / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              360,
+              230,
+              530
+            ],
+            "marker": [
+              192,
+              445
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              111,
+              331,
+              271,
+              559
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "wool-serge",
+              "wool-flannel",
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel",
+          "wool-serge",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / wool-hopsack / wool-serge / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              360,
+              230,
+              530
+            ],
+            "marker": [
+              192,
+              445
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              111,
+              331,
+              271,
+              559
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "wool-serge",
+              "wool-hopsack",
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-hopsack",
+          "wool-serge",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / wool-hopsack / wool-serge / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              360,
+              230,
+              530
+            ],
+            "marker": [
+              192,
+              445
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              111,
+              331,
+              271,
+              559
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "wool-serge",
+              "wool-hopsack",
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel",
+          "wool-hopsack",
+          "wool-serge"
+        ]
+      },
+      {
+        "id": "metal-blazer-buttons",
+        "kind": "detail",
+        "label": "Metal blazer buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Contrasting brass metal buttons at the front closure and cuffs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              567,
+              274,
+              595
+            ],
+            "marker": [
+              265,
+              581
+            ],
+            "primary": false,
+            "count_in_view": 11,
+            "crop": [
+              186,
+              467,
+              346,
+              695
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              548,
+              775,
+              562,
+              794
+            ],
+            "marker": [
+              555,
+              784
+            ],
+            "primary": true,
+            "count_in_view": 8,
+            "crop": [
+              490,
+              671,
+              650,
+              898
+            ],
+            "crop_garment": 0.591,
+            "primary_reason": "anatomy close-up distinct from three-roll-two, notch-lapels, hook-vent, natural-shoulder, patch-pocket"
+          }
+        ]
+      },
+      {
+        "id": "blazer-badge",
+        "kind": "detail",
+        "label": "Blazer badge",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No embroidered badge or crest on the breast pocket.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "boating-blazer",
+        "tells": [
+          {
+            "feature": "metal buttons",
+            "component_id": "metal-blazer-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              567,
+              274,
+              595
+            ],
+            "marker": [
+              265,
+              581
+            ],
+            "crop": [
+              186,
+              467,
+              346,
+              695
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "sport-coat/metal blazer buttons",
+              "double-breasted-suit/contrasting metal buttons",
+              "peacoat/regular-sized blazer buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "sport-coat",
+        "tells": [
+          {
+            "feature": "metal blazer buttons",
+            "component_id": "metal-blazer-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              567,
+              274,
+              595
+            ],
+            "marker": [
+              265,
+              581
+            ],
+            "crop": [
+              186,
+              467,
+              346,
+              695
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "boating-blazer/metal buttons",
+              "double-breasted-suit/contrasting metal buttons",
+              "peacoat/regular-sized blazer buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "double-breasted-suit",
+        "tells": [
+          {
+            "feature": "contrasting metal buttons",
+            "component_id": "metal-blazer-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              567,
+              274,
+              595
+            ],
+            "marker": [
+              265,
+              581
+            ],
+            "crop": [
+              186,
+              467,
+              346,
+              695
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "boating-blazer/metal buttons",
+              "sport-coat/metal blazer buttons",
+              "peacoat/regular-sized blazer buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "peacoat",
+        "tells": [
+          {
+            "feature": "ordinary notch lapels",
+            "component_id": "notch-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              115,
+              344,
+              528
+            ],
+            "marker": [
+              308,
+              245
+            ],
+            "crop": [
+              189,
+              161,
+              413,
+              479
+            ],
+            "crop_garment": 0.995
+          },
+          {
+            "feature": "regular-sized blazer buttons",
+            "component_id": "metal-blazer-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              567,
+              274,
+              595
+            ],
+            "marker": [
+              265,
+              581
+            ],
+            "crop": [
+              186,
+              467,
+              346,
+              695
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "boating-blazer/metal buttons",
+              "sport-coat/metal blazer buttons",
+              "double-breasted-suit/contrasting metal buttons"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 82.3,
+      "usage": {
+        "prompt": 4624,
+        "output": 1331,
+        "thinking": 11109
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Solid navy wool jacket throughout: body, peak lapels, collar, flap pockets, sleeves and back, no pattern or stripe. All front and cuff buttons brass, brushed rather than bright. The inside lining visible at the neck opening and sleeve ends is not named; keep it neutral as drawn, never on the outside. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "A solid navy wool jacket with metal buttons"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Solid navy wool, with no pattern or stripe."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Two rows of gilt or brass buttons"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Brushed, antiqued or pewter buttons instead of bright gilt."
+      }
+    ]
+  }
+}

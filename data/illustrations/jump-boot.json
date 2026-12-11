@@ -1,0 +1,495 @@
+{
+  "garment_id": "jump-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: ~10in shaft, cap toe, eyelet lacing to top (9 visible; originals had 11-13 pairs), flat composition sole on welt, heel with forward-angled front face",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          92,
+          123,
+          556,
+          878
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          682,
+          97,
+          869,
+          909
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched leather welt ledge runs around the sole-to-upper junction",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              190,
+              795,
+              315,
+              835
+            ],
+            "marker": [
+              265,
+              820
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              104,
+              745,
+              546,
+              835
+            ],
+            "refined": true,
+            "crop": [
+              172,
+              700,
+              332,
+              928
+            ],
+            "crop_garment": 0.691
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              722,
+              110,
+              808,
+              162
+            ],
+            "marker": [
+              765,
+              124
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              691,
+              113,
+              860,
+              560
+            ],
+            "refined": true,
+            "crop": [
+              690,
+              61,
+              850,
+              289
+            ],
+            "crop_garment": 0.584,
+            "primary_reason": "anatomy close-up distinct from composition-sole, beveled-jump-heel, cap-toe, eyelet-lacing"
+          }
+        ]
+      },
+      {
+        "id": "composition-sole",
+        "kind": "sole",
+        "label": "Composition sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat smooth-bottomed molded outsole with no heavy lugs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              101,
+              755,
+              415,
+              863
+            ],
+            "marker": [
+              250,
+              848
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              160,
+              670,
+              358,
+              951
+            ],
+            "crop_garment": 0.649
+          }
+        ]
+      },
+      {
+        "id": "beveled-jump-heel",
+        "kind": "heel",
+        "label": "Beveled heel",
+        "visible": true,
+        "status": "local",
+        "reason": "Low broad heel with an angled front breast sloping back toward the heel base",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              405,
+              758,
+              547,
+              863
+            ],
+            "marker": [
+              480,
+              822
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              396,
+              697,
+              556,
+              924
+            ],
+            "crop_garment": 0.632
+          }
+        ]
+      },
+      {
+        "id": "cap-toe",
+        "kind": "toe",
+        "label": "Cap toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Separate leather toe cap with double rows of straight stitching across the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              113,
+              675,
+              217,
+              804
+            ],
+            "marker": [
+              160,
+              735
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              85,
+              626,
+              245,
+              853
+            ],
+            "crop_garment": 0.613
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              701,
+              132,
+              846,
+              317
+            ],
+            "marker": [
+              773,
+              215
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              679,
+              90,
+              868,
+              359
+            ],
+            "crop_garment": 0.645
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Plain row of eleven metal eyelets extending all the way up the shaft with no hooks",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              260,
+              195,
+              405,
+              654
+            ],
+            "marker": [
+              389,
+              422
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              257,
+              194,
+              406,
+              656
+            ],
+            "refined": true,
+            "crop": [
+              197,
+              236,
+              518,
+              692
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              728,
+              398,
+              816,
+              626
+            ],
+            "marker": [
+              773,
+              488
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              728,
+              398,
+              816,
+              628
+            ],
+            "refined": true,
+            "crop": [
+              668,
+              364,
+              876,
+              660
+            ],
+            "crop_garment": 0.692
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "double-buckle-boot",
+        "tells": [
+          {
+            "feature": "Tall smooth shaft laced all the way to the top with no buckle cuff",
+            "component_id": "eyelet-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              358,
+              140,
+              544,
+              365
+            ],
+            "marker": [
+              425,
+              225
+            ],
+            "crop": [
+              348,
+              106,
+              554,
+              399
+            ],
+            "crop_garment": 0.624
+          }
+        ]
+      },
+      {
+        "garment_id": "jungle-boot",
+        "tells": [
+          {
+            "feature": "All-smooth leather upper shaft with no canvas panel or webbing straps",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              355,
+              170,
+              544,
+              620
+            ],
+            "marker": [
+              455,
+              430
+            ],
+            "crop": [
+              306,
+              188,
+              593,
+              597
+            ],
+            "crop_garment": 0.618
+          },
+          {
+            "feature": "Flat composition sole rather than a deep lugged sole",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              101,
+              755,
+              415,
+              863
+            ],
+            "marker": [
+              250,
+              848
+            ],
+            "crop": [
+              160,
+              670,
+              358,
+              951
+            ],
+            "crop_garment": 0.649
+          }
+        ]
+      },
+      {
+        "garment_id": "dr-martens-1460",
+        "tells": [
+          {
+            "feature": "Structured cap toe stitched across the front",
+            "component_id": "cap-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              113,
+              675,
+              217,
+              804
+            ],
+            "marker": [
+              160,
+              735
+            ],
+            "crop": [
+              85,
+              626,
+              245,
+              853
+            ],
+            "crop_garment": 0.613
+          },
+          {
+            "feature": "Tall 11-eyelet lacing extending high up the shin",
+            "component_id": "eyelet-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              257,
+              194,
+              406,
+              656
+            ],
+            "marker": [
+              389,
+              422
+            ],
+            "crop": [
+              222,
+              264,
+              493,
+              650
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "feature": "Plain flat sole with an angled beveled heel",
+            "component_id": "beveled-jump-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              405,
+              758,
+              547,
+              863
+            ],
+            "marker": [
+              480,
+              822
+            ],
+            "crop": [
+              396,
+              697,
+              556,
+              924
+            ],
+            "crop_garment": 0.632
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "composition-sole: refined box rejected [100, 748, 548, 864] (kept first pass [101, 755, 415, 863])"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 74.3,
+      "usage": {
+        "prompt": 4222,
+        "output": 972,
+        "thinking": 8243
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (toe cap, vamp, tall laced shaft and heel counter) in russet-brown smooth leather. Laces and eyelets as drawn, neutral. The flat rubber-composition sole and angled heel: colour not named, keep as drawn, neutral. Inside of the shaft opening as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with brown."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Russet-brown leather with a toe cap, a rubber-composition sole and a heel with an angled front face"
+      },
+      {
+        "field": "summary",
+        "quote": "It looks best in brown"
+      }
+    ]
+  }
+}

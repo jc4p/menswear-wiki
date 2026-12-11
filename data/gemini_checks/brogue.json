@@ -1,0 +1,89 @@
+{
+  "garment_id": "brogue",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:05:28+00:00",
+  "seconds": 108.6,
+  "usage": {
+    "prompt": 1378,
+    "output": 3606,
+    "thinking": 7105
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The timeline is well supported by primary lexicographical and museum sources. The OED records 'brogue' entering English in 1586 from Gaelic, while a February 1894 letter published in the Proceedings of the Society of Antiquaries of Scotland (quoted in the Scottish National Dictionary under 'frochan') already distinguishes the old Highland hide shoe from 'the fashionable shoe which goes by that name... with double and winged frochans (toecaps), double quarters, and vandyked edges.' Northampton Museum curator Rebecca Shawcross likewise places the Oxford brogue by the end of the 19th century, and the OED cites the Westminster Gazette (1904) describing a brogue shoe as a favourite walking shoe.",
+      "suggested_text": "The word is old: 'brogue' entered English in the late 16th century (first recorded 1586) from the Gaelic for 'shoe', and meant a rough Highland or Irish shoe of untanned hide. The decorated leather shoe we now call a brogue took shape in Britain in the late 19th century—by 1894 Scottish antiquarians already distinguished the old hide shoe from the 'fashionable' brogue with winged toecaps and serrated ('vandyked') edges, and by 1904 British newspapers described the brogue as a standard walking shoe. No single maker owns the type, and it is still made everywhere, so it has no end date.",
+      "evidence": [
+        {
+          "title": "SND :: frochan n. (quoting PSAS 1893–94, p. 141) - Dictionaries of the Scots Language",
+          "url": "https://dsl.ac.uk/entry/snd/snd00088809",
+          "kind": "book",
+          "says": "Cites 1894 P.S.A.S. (1893–4) p. 141 describing the fashionable shoe called a brogue as resembling 'the original brogue only in the cut of the uppers, with double and winged frochans, double quarters, and vandyked edges.'"
+        },
+        {
+          "title": "tie, n. - Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/tie_n",
+          "kind": "book",
+          "says": "Quotes Westminster Gazette (15 April 1904): 'What we call Oxford Ties, which is a brogue shoe, is a favourite form..for walking purposes.'"
+        },
+        {
+          "title": "Interview with Rebecca Shawcross (Northampton Museum Shoe Collection) - Keikari.com",
+          "url": "https://www.keikari.com/english/interview-with-rebecca-shawcross/",
+          "kind": "writeup",
+          "says": "Northampton Museum shoe curator Rebecca Shawcross states: 'By the end of the 19th century many shoes and boots worn by men conformed to one of two basic styles, the Oxford or Oxford brogue and the Derby.'"
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "contradicted",
+      "finding": "The claim's assertion that 'period descriptions of the old hide brogues don't mention holes' is directly contradicted by primary 16th- and 18th-century sources. Edward Burt, stationed in the Highlands in the late 1720s, wrote in Letters from a Gentleman in the North of Scotland (1754) that Highlanders 'cut holes in their brogues, though new made, to let out the water, when they have far to go and rivers to pass,' and John Elder's 1543 letter to Henry VIII similarly describes holes in rawhide Highland shoes so 'water may repass when it entres.' However, whether modern decorative broguing directly descended from those drainage holes remains unproven, as an 1894 Scottish antiquarian noted the fashionable brogue resembled the old Highland brogue only in the cut of the uppers.",
+      "suggested_text": "The name comes from the Irish bróg and Scottish Gaelic bròg, meaning simply 'shoe'. The Scottish National Dictionary defines the original brogue as 'a rough Highland shoe of untanned hide, stitched with thongs of leather', worn in the Highlands into the 18th and 19th centuries. Period observers did record drainage holes in Highland footwear—John Elder in 1543 described rawhide shoes cut so 'water may repass when it entres', and Edward Burt in the late 1720s noted that Highlanders 'cut holes in their brogues, though new made, to let out the water' when crossing rivers—though whether modern decorative punching descended directly from those slits or from earlier decorative leather pinking is unproven. By the late 19th and early 20th centuries, British shoemakers had standardized punched and serrated patterns on sturdy welted leather shoes for country walking, shooting, and golf.",
+      "evidence": [
+        {
+          "title": "Scottish late-seventeenth century male clothing - University of Edinburgh Research Explorer",
+          "url": "https://www.research.ed.ac.uk/files/24383310/Scottish_Male_Dress.pdf",
+          "kind": "archive",
+          "says": "Quotes Edmund (Edward) Burt's late-1720s Highland observations: 'By the way, they cut holes in their brogues, though new made, to let out the water, when they have far to go and rivers to pass: this they do to preserve their feet from galling.'"
+        },
+        {
+          "title": "Highways and Byways in the Central Highlands (quoting Edward Burt) - Internet Archive",
+          "url": "https://archive.org/stream/in.ernet.dli.2015.59508/2015.59508.Highways-And-Byways-In-The-Central-Highlands_djvu.txt",
+          "kind": "book",
+          "says": "Reproduces Burt's description of Highland dress in the 1720s–30s, including cutting holes in new-made brogues to drain water and prevent galling."
+        },
+        {
+          "title": "SND :: brogue n1 - Dictionaries of the Scots Language",
+          "url": "https://dsl.ac.uk/entry/snd/brogue_n1",
+          "kind": "book",
+          "says": "Defines brogue as 'A rough Highland shoe of untanned hide, stitched with thongs of leather. Orig. Irish and Sc. but now St.Eng. and used everywhere to denote a heavy shoe of any kind.'"
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Semi-brogue (half brogue)",
+      "verdict": "supported",
+      "finding": "The description of the semi-brogue (half brogue) is accurate and supported by John Lobb Ltd and SATRA. John Lobb's own archive page also resolves the date discrepancy in the note: Lobb states it created the Half Brogue Oxford 'when shoes first began to take the place of boots' (early 20th century) as a middle ground between a plain Oxford and a full brogue, and later exhibited a pair at the 1937 Paris Exhibition—meaning secondary blogs that cite 1937 as the invention date are conflating the exhibition pair with the style's creation.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Half Brogue Oxford - John Lobb Ltd",
+          "url": "https://www.johnlobb1849.com/styles/mens-half-brogue-oxford",
+          "kind": "maker",
+          "says": "States the Half Brogue Oxford 'was first created by John Lobb when shoes first began to take the place of boots' to be 'less severe than the plain Oxford yet lighter in style and weight than a fully-brogued shoe,' and notes a pair was made for the 1937 Paris Exhibition."
+        },
+        {
+          "title": "Classic styles always in fashion - SATRA",
+          "url": "https://www.satra.com/bulletin/article.php?id=2540",
+          "kind": "writeup",
+          "says": "Footwear technology authority SATRA defines a 'semi brogue' as having a straight toe cap with brogued punching and gimping, in contrast to a 'full brogue' with a winged cap."
+        }
+      ]
+    }
+  ]
+}

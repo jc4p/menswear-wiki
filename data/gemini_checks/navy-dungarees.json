@@ -1,0 +1,43 @@
+{
+  "garment_id": "navy-dungarees",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:27:27+00:00",
+  "seconds": 38.4,
+  "usage": {
+    "prompt": 705,
+    "output": 1199,
+    "thinking": 2889
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[3] Reproductions",
+      "verdict": "supported",
+      "finding": "Maker pages and Heddels' 2023 survey of U.S. Navy denim uniforms corroborate these reproductions: The Real McCoy's (10 oz gray-weft denim, seamless outseam, curved front patch pockets, USN anchor top fly button), Dawson Denim's Deck Pants (10 oz neppy selvedge, one-piece seamless leg), Pike Brothers' 1940 USN Dungarees (10 oz denim, no outseam), Bow Wow's side-seamless USN M44 dungaree trousers, and lower-priced reenactor versions from At The Front and WWII Impressions (12 oz denim).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "U.S. NAVY DENIM DUNGAREE TROUSERS - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/u-s-navy-denim-dungaree-trousers_141-indigo",
+          "kind": "maker",
+          "says": "Recreated from the 1941 U.S. Navy pattern in 10 oz gray-weft denim with no outseams, large patch pockets curving on the thigh, and a 5-button urea fly whose top button features a U.S.N. anchor motif."
+        },
+        {
+          "title": "1940 US Navy Dungarees – Sailor's Original Army Pants W32-L32 - Pike Brothers",
+          "url": "https://www.pikebrothers.com/en/1940-USN-Dungarees-10oz-indigo/P0101-21-0003-W32-L32",
+          "kind": "maker",
+          "says": "WWII US Navy dungaree reproduction in 10 oz indigo denim using the 1940s pattern with no seam on the outside of the legs."
+        },
+        {
+          "title": "Wartime Blues Part I - Denim Uniforms of the U.S. Navy - Heddels",
+          "url": "https://www.heddels.com/2023/06/wartime-blues-part-i-denim-uniforms-of-the-u-s-navy/",
+          "kind": "writeup",
+          "says": "Highlights 1941-pattern USN dungaree trouser reproductions from The Real McCoy's, Dawson Denim (Deck Pants at $335), WWII Impressions, and At The Front ($74.99)."
+        }
+      ]
+    }
+  ]
+}

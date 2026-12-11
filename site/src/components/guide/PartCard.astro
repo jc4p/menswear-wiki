@@ -1,0 +1,81 @@
+---
+// One part of the guide: its drawing, name, what the guide says about it, shop and wearing notes, and the garments that use it.
+import Drawing from "./Drawing.astro";
+import UsedOn from "./UsedOn.astro";
+import type { Card } from "./guide-page";
+
+interface Props {
+  card: Card;
+  /** two cards a row (with drawings) or three */
+  wide: boolean;
+}
+const { card: c, wide } = Astro.props;
+---
+
+<article id={c.id} class:list={["card", { wide }]}>
+  {c.figure && <Drawing figure={c.figure} display={628} sizes="(min-width: 960px) 628px, 100vw" maxH={320} />}
+  <header class="head">
+    <h3 class="display name">{c.name}</h3>
+    {c.aka.length > 0 && <p class="small muted">Also called {c.aka.join(", ")}.</p>}
+  </header>
+  {c.text.length > 0 && <p class="body pretty">{c.text.join(" ")}</p>}
+  {
+    c.notes.map((n) => (
+      <div class="note">
+        <p class="label">{n.label}</p>
+        <p class="pretty">{n.text}</p>
+        {n.more && <p class="small muted pretty">{n.more}</p>}
+      </div>
+    ))
+  }
+  {c.usedOn.length > 0 && <UsedOn chips={c.usedOn} pictured={wide ? 4 : 3} cols={wide ? 2 : 1} />}
+</article>
+
+<style>
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+    scroll-margin-top: 24px;
+  }
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .name {
+    font-size: 24px;
+    line-height: 28px;
+  }
+  .body {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .note {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-top: 12px;
+    border-top: var(--hair);
+  }
+  @media (min-width: 960px) {
+    .card {
+      gap: 16px;
+    }
+    .card.wide {
+      gap: 18px;
+    }
+    .head {
+      gap: 6px;
+    }
+    .name {
+      font-size: 28px;
+      line-height: 32px;
+    }
+    .body {
+      font-size: 18px;
+      line-height: 28px;
+    }
+  }
+</style>

@@ -1,0 +1,506 @@
+{
+  "garment_id": "point-collar-dress-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "On the back view, replace the long tapering pleat lines below the yoke with a short box pleat: two parallel vertical fold lines about 2 cm apart at center back, starting at the yoke seam and running down about 8 cm. Remove the grey fill inside the front neck and under the front hem."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, CF button placket, button cuffs with plackets (French cuff variant not drawn), shirttail hem, back yoke, short CB box pleat (edit).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          28,
+          82,
+          484,
+          918
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          516,
+          82,
+          972,
+          918
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "fold-over shirt collar with sharp downward-pointing tips visible on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              199,
+              97,
+              313,
+              249
+            ],
+            "marker": [
+              226,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              200,
+              98,
+              312,
+              249
+            ],
+            "refined": true,
+            "crop": [
+              176,
+              59,
+              336,
+              287
+            ],
+            "crop_garment": 0.727
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              686,
+              97,
+              802,
+              157
+            ],
+            "marker": [
+              744,
+              128
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              686,
+              98,
+              802,
+              158
+            ],
+            "refined": true,
+            "crop": [
+              664,
+              31,
+              824,
+              258
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "full-length buttoned center-front placket on front view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              195,
+              267,
+              874
+            ],
+            "marker": [
+              256,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              419,
+              336,
+              647
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / oxford-cloth / pinpoint-oxford apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              285,
+              320,
+              355,
+              500
+            ],
+            "marker": [
+              320,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              293,
+              402,
+              527
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "pinpoint-oxford",
+              "oxford-cloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "oxford-cloth",
+          "pinpoint-oxford"
+        ]
+      },
+      {
+        "id": "pinpoint-oxford",
+        "kind": "fabric",
+        "label": "Pinpoint oxford",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / oxford-cloth / pinpoint-oxford apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              285,
+              320,
+              355,
+              500
+            ],
+            "marker": [
+              320,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              293,
+              402,
+              527
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "cotton-poplin",
+              "oxford-cloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin",
+          "oxford-cloth"
+        ]
+      },
+      {
+        "id": "oxford-cloth",
+        "kind": "fabric",
+        "label": "Oxford cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / oxford-cloth / pinpoint-oxford apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              285,
+              320,
+              355,
+              500
+            ],
+            "marker": [
+              320,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              293,
+              402,
+              527
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "cotton-poplin",
+              "pinpoint-oxford"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin",
+          "pinpoint-oxford"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "barrel cuffs at both wrists with cuff buttons visible on the back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              37,
+              770,
+              99,
+              859
+            ],
+            "marker": [
+              68,
+              815
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              21,
+              661,
+              181,
+              889
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              525,
+              770,
+              586,
+              859
+            ],
+            "marker": [
+              552,
+              814
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              504,
+              651,
+              664,
+              879
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "french-cuff",
+        "kind": "cuff",
+        "label": "French cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows single-layer barrel button cuffs rather than folded French cuffs",
+        "placements": []
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "curved bottom hem dipping lower at center front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              822,
+              380,
+              902
+            ],
+            "marker": [
+              205,
+              866
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              752,
+              336,
+              979
+            ],
+            "crop_garment": 0.636
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              620,
+              822,
+              868,
+              902
+            ],
+            "marker": [
+              744,
+              892
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              664,
+              752,
+              824,
+              979
+            ],
+            "crop_garment": 0.636
+          }
+        ]
+      },
+      {
+        "id": "collar-stays",
+        "kind": "detail",
+        "label": "Collar stays",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hidden inside pockets on the underside of the collar points",
+        "placements": []
+      },
+      {
+        "id": "fused-collar",
+        "kind": "detail",
+        "label": "Fused collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal interlining between collar layers cannot be seen from the outside",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "spread-collar-dress-shirt",
+        "tells": [
+          {
+            "feature": "narrowly spaced collar tips pointing downward toward the chest",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              170,
+              304,
+              250
+            ],
+            "marker": [
+              226,
+              232
+            ],
+            "crop": [
+              176,
+              96,
+              336,
+              324
+            ],
+            "crop_garment": 0.89,
+            "crop_shared_with": [
+              "brooks-brothers-ocbd/flat, loose collar tips without buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "brooks-brothers-ocbd",
+        "tells": [
+          {
+            "feature": "flat, loose collar tips without buttons",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              190,
+              302,
+              252
+            ],
+            "marker": [
+              286,
+              232
+            ],
+            "crop": [
+              176,
+              107,
+              336,
+              335
+            ],
+            "crop_garment": 0.925,
+            "crop_shared_with": [
+              "spread-collar-dress-shirt/narrowly spaced collar tips pointing downward toward the chest"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "tab-collar-shirt",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 65.0,
+      "usage": {
+        "prompt": 4374,
+        "output": 874,
+        "thinking": 8584
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White cotton poplin over the whole shirt: body, sleeves, point collar, placket, cuffs, back yoke and box pleat. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with white or pale blue poplin or pinpoint"
+      },
+      {
+        "field": "editorial.keep[2]",
+        "quote": "White, pale blue and fine stripes are where this collar looks most at home."
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+---
+// Served by Cloudflare Pages for any unknown URL, with a 404 status.
+import Base from "../layouts/Base.astro";
+import { SECTIONS } from "../lib/data";
+
+const NAMES: Record<string, string> = { outerwear: "Outerwear", shirts: "Shirts", trousers: "Trousers", footwear: "Footwear", tailoring: "Tailoring" };
+---
+
+<Base title="Page not found" description="There is no page at this address on menswear.wiki.">
+  <div class="wrap top">
+    <h1 class="display title">No page here</h1>
+    <p class="lede">The address may be mistyped, or the garment may not be in the guide yet. Try <a href="/search/">search</a>, or start from a section.</p>
+    <ul class="sections">
+      {SECTIONS.map((s) => <li><a href={`/${s}/`}>{NAMES[s]}</a></li>)}
+      <li><a href="/guides/">Guides</a></li>
+    </ul>
+  </div>
+</Base>
+
+<style>
+  .top {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 48px;
+    padding-bottom: 96px;
+  }
+  .title {
+    font-size: 56px;
+    line-height: 52px;
+  }
+  .lede {
+    max-width: 34em;
+  }
+  .sections {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: 22px;
+  }
+</style>

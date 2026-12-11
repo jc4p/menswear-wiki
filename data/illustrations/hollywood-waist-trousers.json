@@ -1,0 +1,711 @@
+{
+  "garment_id": "hollywood-waist-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: grown-on waistband with no waist seam, belt loops dropped slightly below the top edge, double pleats, slant pockets, welt watch pocket on wearer's right, 2 jetted back pockets, wide leg, turn-ups.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9966
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          134,
+          50,
+          442,
+          950
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          558,
+          49,
+          865,
+          950
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched zip fly at center front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              285,
+              82,
+              313,
+              272
+            ],
+            "marker": [
+              298,
+              175
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              219,
+              90,
+              379,
+              260
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "angled front pocket openings with topstitching at both hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              388,
+              73,
+              427,
+              250
+            ],
+            "marker": [
+              408,
+              160
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              320,
+              75,
+              480,
+              245
+            ],
+            "crop_garment": 0.619
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front pockets are slanted rather than set vertically in the side seam",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of horizontal double-jetted pockets across the seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              598,
+              159,
+              679,
+              180
+            ],
+            "marker": [
+              638,
+              170
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              558,
+              84,
+              718,
+              255
+            ],
+            "crop_garment": 0.857
+          }
+        ]
+      },
+      {
+        "id": "watch-pocket",
+        "kind": "pocket",
+        "label": "Watch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "small horizontal welted watch pocket on the wearer's right front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              182,
+              126,
+              224,
+              146
+            ],
+            "marker": [
+              203,
+              136
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              123,
+              53,
+              283,
+              223
+            ],
+            "crop_garment": 0.713
+          }
+        ]
+      },
+      {
+        "id": "wool-gabardine",
+        "kind": "fabric",
+        "label": "Wool gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / wool-gabardine apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              420,
+              415,
+              620
+            ],
+            "marker": [
+              385,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              243,
+              390,
+              487,
+              650
+            ],
+            "crop_garment": 0.691,
+            "crop_shared_with": [
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / wool-gabardine apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              420,
+              415,
+              620
+            ],
+            "marker": [
+              385,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              243,
+              390,
+              487,
+              650
+            ],
+            "crop_garment": 0.691,
+            "crop_shared_with": [
+              "wool-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-gabardine"
+        ]
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no vertical corduroy wales drawn",
+        "placements": []
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth draped wool appearance without crisp linen wrinkling or slub",
+        "placements": []
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": true,
+        "status": "local",
+        "reason": "folded-back turn-up cuffs at the bottom of both trouser legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              143,
+              888,
+              267,
+              936
+            ],
+            "marker": [
+              205,
+              912
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              125,
+              801,
+              285,
+              971
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              568,
+              888,
+              692,
+              936
+            ],
+            "marker": [
+              630,
+              912
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              550,
+              801,
+              710,
+              971
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "legs finish with turn-ups rather than a plain hem",
+        "placements": []
+      },
+      {
+        "id": "grown-on-waistband",
+        "kind": "waistband",
+        "label": "Grown-on waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "no separate waist seam in the line drawing; cloth and pleats run straight to the top edge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              60,
+              306,
+              139
+            ],
+            "marker": [
+              263,
+              102
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              165,
+              63,
+              412,
+              138
+            ],
+            "refined": true,
+            "crop": [
+              185,
+              13,
+              345,
+              184
+            ],
+            "crop_garment": 0.694
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              650,
+              58,
+              732,
+              126
+            ],
+            "marker": [
+              698,
+              95
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              588,
+              62,
+              836,
+              125
+            ],
+            "refined": true,
+            "crop": [
+              611,
+              8,
+              771,
+              179
+            ],
+            "crop_garment": 0.664
+          }
+        ]
+      },
+      {
+        "id": "dropped-belt-loops",
+        "kind": "waistband",
+        "label": "Dropped belt loops",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "belt loops sit flush with the top edge with no trouser cloth showing above them",
+        "placements": []
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "deep rise from crotch to top edge reaching the natural waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              80,
+              320,
+              345
+            ],
+            "marker": [
+              265,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              104,
+              384,
+              326
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "double-pleat",
+        "kind": "waistband",
+        "label": "Double pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "two pleats per side at the front running all the way to the top edge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              344,
+              75,
+              387,
+              295
+            ],
+            "marker": [
+              368,
+              180
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              278,
+              126,
+              438,
+              297
+            ],
+            "crop_garment": 0.91
+          }
+        ]
+      },
+      {
+        "id": "single-pleat",
+        "kind": "waistband",
+        "label": "Single pleat",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front features double pleats per side rather than a single pleat",
+        "placements": []
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "full trouser legs hang wide all the way down to the cuffed hems",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              520,
+              272,
+              860
+            ],
+            "marker": [
+              195,
+              700
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              41,
+              514,
+              372,
+              866
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "pegged-leg",
+        "kind": "leg",
+        "label": "Pegged leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "legs stay wide to the hem rather than narrowing sharply at the ankle",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "gurkha-trousers",
+        "tells": [
+          {
+            "feature": "smooth grown-on front waist with no separate band or crossing buckle straps",
+            "component_id": "grown-on-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              63,
+              412,
+              138
+            ],
+            "marker": [
+              263,
+              102
+            ],
+            "crop": [
+              197,
+              4,
+              379,
+              200
+            ],
+            "crop_garment": 0.686,
+            "crop_shared_with": [
+              "grey-flannels/continuous grown-on waist with no separate waistband seam"
+            ]
+          },
+          {
+            "feature": "front pleats running straight up to the top edge",
+            "component_id": "double-pleat",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              344,
+              75,
+              387,
+              295
+            ],
+            "marker": [
+              368,
+              180
+            ],
+            "crop": [
+              286,
+              102,
+              446,
+              273
+            ],
+            "crop_garment": 0.848
+          }
+        ]
+      },
+      {
+        "garment_id": "zoot-suit-trousers",
+        "tells": [
+          {
+            "feature": "standard high rise rather than an exaggeratedly extreme rise",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              80,
+              320,
+              345
+            ],
+            "marker": [
+              265,
+              245
+            ],
+            "crop": [
+              176,
+              104,
+              384,
+              326
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "ordinary full wide-leg cut rather than exaggeratedly full zoot proportions",
+            "component_id": "wide-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              520,
+              272,
+              860
+            ],
+            "marker": [
+              195,
+              700
+            ],
+            "crop": [
+              41,
+              514,
+              372,
+              866
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "garment_id": "grey-flannels",
+        "tells": [
+          {
+            "feature": "continuous grown-on waist with no separate waistband seam",
+            "component_id": "grown-on-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              63,
+              412,
+              138
+            ],
+            "marker": [
+              263,
+              102
+            ],
+            "crop": [
+              197,
+              4,
+              379,
+              200
+            ],
+            "crop_garment": 0.686,
+            "crop_shared_with": [
+              "gurkha-trousers/smooth grown-on front waist with no separate band or crossing buckle straps"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 74.9,
+      "usage": {
+        "prompt": 4561,
+        "output": 1490,
+        "thinking": 9340
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in mid-grey wool flannel, soft and slightly napped, matte: both legs, the grown-on top edge (same cloth, no separate band), the dropped belt loops, pleats, watch-pocket and back-pocket welts and the turn-ups all the same mid-grey. Creases and pleats are drawn lines, not a colour change. The inside facing visible at the top edge in the same grey. No visible hardware to colour.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with mid-grey or brown flannel or tan gabardine"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "No waist seam: the trouser cloth runs up to the top edge"
+      },
+      {
+        "field": "components.json:wool-flannel",
+        "quote": "Soft, slightly napped woollen cloth"
+      }
+    ]
+  }
+}

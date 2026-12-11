@@ -1,0 +1,730 @@
+{
+  "garment_id": "horsebit-loafer",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the leather saddle strap band under the metal horsebit in both views. The metal horsebit (two rings joined by a bar) is fixed directly across the vamp at the throat, on top of the moccasin plug. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: low slip-on, moc-toe apron seam, metal snaffle horsebit across the vamp (invented saddle strap under it removed), thin leather sole, low stacked heel.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          57,
+          370,
+          654,
+          693
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          692,
+          95,
+          924,
+          905
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth glossy dark leather upper visible across the entire shoe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              410,
+              475,
+              600,
+              605
+            ],
+            "marker": [
+              505,
+              542
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              382,
+              408,
+              628,
+              672
+            ],
+            "crop_garment": 0.882
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing depicts smooth polished calfskin rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "moccasin-construction",
+        "kind": "construction",
+        "label": "Moccasin construction",
+        "visible": true,
+        "status": "global",
+        "reason": "Separate vamp plug stitched around the upper forefoot in moccasin construction",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              200,
+              480,
+              375,
+              575
+            ],
+            "marker": [
+              285,
+              532
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              174,
+              406,
+              401,
+              649
+            ],
+            "crop_garment": 0.771
+          }
+        ]
+      },
+      {
+        "id": "blake-stitch",
+        "kind": "construction",
+        "label": "Blake stitch",
+        "visible": true,
+        "status": "global",
+        "reason": "Sleek close-trimmed thin outsole attachment characteristic of Blake-stitched loafers",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              330,
+              604,
+              492,
+              666
+            ],
+            "marker": [
+              415,
+              628
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              328,
+              550,
+              488,
+              720
+            ],
+            "crop_garment": 0.625
+          }
+        ]
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thin tanned brown leather outsole visible along the bottom edge and toe rim",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              180,
+              634,
+              340,
+              681
+            ],
+            "marker": [
+              245,
+              665
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              67,
+              583,
+              498,
+              680
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              572,
+              340,
+              743
+            ],
+            "crop_garment": 0.612
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              750,
+              107,
+              838,
+              140
+            ],
+            "marker": [
+              795,
+              115
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              701,
+              108,
+              914,
+              520
+            ],
+            "refined": true,
+            "crop": [
+              714,
+              73,
+              874,
+              244
+            ],
+            "crop_garment": 0.609
+          }
+        ]
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "Layered brown leather heel block with dark top lift at the back of the sole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              468,
+              585,
+              643,
+              677
+            ],
+            "marker": [
+              565,
+              638
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              440,
+              511,
+              664,
+              751
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "moc-toe",
+        "kind": "toe",
+        "label": "Moc toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Raised U-shaped stitched apron seam curving around the top of the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              110,
+              508,
+              366,
+              572
+            ],
+            "marker": [
+              185,
+              552
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              156,
+              455,
+              316,
+              625
+            ],
+            "crop_garment": 0.768
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              160,
+              885,
+              496
+            ],
+            "marker": [
+              795,
+              172
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              586,
+              160,
+              934,
+              531
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "local",
+        "reason": "Low open slip-on collar and tongue with no laces or functional fastenings",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              345,
+              382,
+              628,
+              538
+            ],
+            "marker": [
+              388,
+              422
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              330,
+              293,
+              643,
+              627
+            ],
+            "crop_garment": 0.602
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              488,
+              886,
+              868
+            ],
+            "marker": [
+              800,
+              564
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              621,
+              490,
+              927,
+              817
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "horsebit",
+        "kind": "upper",
+        "label": "Horsebit",
+        "visible": true,
+        "status": "local",
+        "reason": "Gold metal snaffle bit with two rings and central bar fixed across the vamp",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              290,
+              430,
+              344,
+              520
+            ],
+            "marker": [
+              318,
+              474
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              237,
+              390,
+              397,
+              560
+            ],
+            "crop_garment": 0.711
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              422,
+              875,
+              491
+            ],
+            "marker": [
+              800,
+              448
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              716,
+              367,
+              884,
+              546
+            ],
+            "crop_garment": 0.989
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth tan leather lining visible along the inner collar and footbed",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              368,
+              400,
+              614,
+              510
+            ],
+            "marker": [
+              470,
+              460
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              357,
+              312,
+              625,
+              598
+            ],
+            "crop_garment": 0.605
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              732,
+              560,
+              872,
+              864
+            ],
+            "marker": [
+              805,
+              705
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              675,
+              582,
+              929,
+              853
+            ],
+            "crop_garment": 0.62
+          }
+        ]
+      },
+      {
+        "id": "textile-lining",
+        "kind": "lining",
+        "label": "Textile lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior is lined in smooth tan leather rather than textile",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "penny-loafer",
+        "tells": [
+          {
+            "feature": "metal snaffle bit fixed across the vamp instead of a slotted leather saddle strap",
+            "component_id": "horsebit",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              422,
+              875,
+              491
+            ],
+            "marker": [
+              800,
+              448
+            ],
+            "crop": [
+              716,
+              367,
+              884,
+              546
+            ],
+            "crop_garment": 0.989,
+            "crop_shared_with": [
+              "tassel-loafer/metal horsebit across the vamp with no leather lace or tassels",
+              "monk-strap/non-opening metal horsebit bar centred across the instep instead of a side buckle strap"
+            ]
+          },
+          {
+            "feature": "thin flexible leather outsole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              67,
+              583,
+              498,
+              680
+            ],
+            "marker": [
+              245,
+              656
+            ],
+            "crop": [
+              159,
+              505,
+              396,
+              758
+            ],
+            "crop_garment": 0.652,
+            "crop_shared_with": [
+              "driving-moccasin/hard leather outsole rather than a soft wrap-up driving sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "tassel-loafer",
+        "tells": [
+          {
+            "feature": "metal horsebit across the vamp with no leather lace or tassels",
+            "component_id": "horsebit",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              422,
+              875,
+              491
+            ],
+            "marker": [
+              800,
+              448
+            ],
+            "crop": [
+              716,
+              367,
+              884,
+              546
+            ],
+            "crop_garment": 0.989,
+            "crop_shared_with": [
+              "penny-loafer/metal snaffle bit fixed across the vamp instead of a slotted leather saddle strap",
+              "monk-strap/non-opening metal horsebit bar centred across the instep instead of a side buckle strap"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "driving-moccasin",
+        "tells": [
+          {
+            "feature": "hard leather outsole rather than a soft wrap-up driving sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              67,
+              583,
+              498,
+              680
+            ],
+            "marker": [
+              245,
+              656
+            ],
+            "crop": [
+              159,
+              505,
+              396,
+              758
+            ],
+            "crop_garment": 0.652,
+            "crop_shared_with": [
+              "penny-loafer/thin flexible leather outsole"
+            ]
+          },
+          {
+            "feature": "separate defined stacked leather heel",
+            "component_id": "stacked-leather-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              468,
+              585,
+              643,
+              677
+            ],
+            "marker": [
+              565,
+              638
+            ],
+            "crop": [
+              440,
+              511,
+              664,
+              751
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "garment_id": "monk-strap",
+        "tells": [
+          {
+            "feature": "non-opening metal horsebit bar centred across the instep instead of a side buckle strap",
+            "component_id": "horsebit",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              422,
+              875,
+              491
+            ],
+            "marker": [
+              800,
+              448
+            ],
+            "crop": [
+              716,
+              367,
+              884,
+              546
+            ],
+            "crop_garment": 0.989,
+            "crop_shared_with": [
+              "penny-loafer/metal snaffle bit fixed across the vamp instead of a slotted leather saddle strap",
+              "tassel-loafer/metal horsebit across the vamp with no leather lace or tassels"
+            ]
+          },
+          {
+            "feature": "U-shaped moc-toe apron seam instead of a plain or cap toe",
+            "component_id": "moc-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              160,
+              885,
+              496
+            ],
+            "marker": [
+              795,
+              172
+            ],
+            "crop": [
+              586,
+              160,
+              934,
+              531
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 82.4,
+      "usage": {
+        "prompt": 4450,
+        "output": 1502,
+        "thinking": 10420
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (moccasin apron, vamp, quarters and heel) in black calf. The snaffle bit across the vamp in gilt, gold-coloured metal. Thin leather sole and low stacked leather heel in natural leather tones. A tan leather lining shows only inside the shoe opening in the top view; never on the outside. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "start with black calf if you wear suits"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Gucci's original: black calf, almond toe, hand-sewn moccasin top, gilt snaffle bit, and a thin, flexible Blake-stitched leather sole with a flat heel."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Older pairs were lined in tan leather"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "The gold bit is jewellery"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "A hard leather sole and a low stacked heel."
+      }
+    ]
+  }
+}

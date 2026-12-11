@@ -1,0 +1,43 @@
+{
+  "garment_id": "timberland-6-inch",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:11:05+00:00",
+  "seconds": 49.8,
+  "usage": {
+    "prompt": 793,
+    "output": 1243,
+    "thinking": 4040
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Timberland's own official newsroom releases and brand history consistently confirm that the Abington Shoe Company launched the waterproof 'Timberland' boot in 1973 as an 8-inch model, with the 6-inch version following three years later in 1976; Heddels repeats this same 1973/1976 timeline. The Timberland Company's SEC Form 10-K confirms the corporate succession on December 20, 1978, and the 6-inch boot remains in continuous production. Secondary press accounts that date the 6-inch boot to 1973 appear to conflate it with the 1973 launch of the original 8-inch yellow boot.",
+      "suggested_text": "The Abington Shoe Company of New Hampshire launched its waterproof 'Timberland' boot in 1973 as an 8-inch model, followed by the 6-inch version in 1976. The boot sold so well that the company renamed itself The Timberland Company in 1978. Timberland still makes the 6-inch boot, so the type has never stopped.",
+      "evidence": [
+        {
+          "title": "The Original Timberland® Boot Since 1973 — Timberland Newsroom",
+          "url": "https://newsroom.timberland.com/latest-news/the-original-timberland--boot-since-1973/s/730559f2-985a-4cf1-80ba-6d78ac1d12d4",
+          "kind": "maker",
+          "says": "States the Original Timberland Boot debuted in 1973 from the Abington Shoe Company as 'an 8-inch version of the 6-inch boot we know and love today,' and became so popular that the company changed its name to Timberland in 1978."
+        },
+        {
+          "title": "Our Story — Timberland",
+          "url": "https://www.timberland.com/en-us/about-us/our-story",
+          "kind": "maker",
+          "says": "Dates the original waterproof 8-inch Timberland boot to 1973 and specifies that the 6-inch version followed three years later in 1976."
+        },
+        {
+          "title": "The Timberland Company Form 10-K (FY2002) — SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/814361/000104746903010520/",
+          "kind": "archive",
+          "says": "States: 'The Timberland Company was incorporated in Delaware on December 20, 1978. It is the successor to the Abington Shoe Company, which was incorporated in Massachusetts in 1933.'"
+        }
+      ]
+    }
+  ]
+}

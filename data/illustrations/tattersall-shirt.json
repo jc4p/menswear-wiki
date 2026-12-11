@@ -1,0 +1,487 @@
+{
+  "garment_id": "tattersall-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the box pleat and its fold lines below the yoke at centre back so the back panel is plain below the yoke seam."
+  ],
+  "status": "approved",
+  "notes": "checked: button-down collar, CF placket, one patch pocket on wearer's left chest, tattersall grid all over, button cuffs, shirttail hem, back yoke (back pleat removed)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9965
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          34,
+          146,
+          491,
+          854
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          146,
+          966,
+          854
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows a button-down collar with buttoned tips instead of an unbuttoned point collar",
+        "placements": []
+      },
+      {
+        "id": "button-down-collar",
+        "kind": "collar",
+        "label": "Button-down collar",
+        "visible": true,
+        "status": "local",
+        "reason": "fold-over point collar with small buttons securing both tips to the shirt front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              144,
+              328,
+              272
+            ],
+            "marker": [
+              229,
+              250
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              198,
+              146,
+              327,
+              272
+            ],
+            "refined": true,
+            "crop": [
+              178,
+              118,
+              348,
+              298
+            ],
+            "crop_garment": 0.747
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              671,
+              144,
+              803,
+              196
+            ],
+            "marker": [
+              737,
+              170
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              672,
+              146,
+              802,
+              195
+            ],
+            "refined": true,
+            "crop": [
+              657,
+              92,
+              817,
+              263
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "center-front buttoned placket extending from collar stand to bottom hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              226,
+              281,
+              832
+            ],
+            "marker": [
+              263,
+              463
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              432,
+              343,
+              603
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-flannel / cotton-twill / wool-cotton-blend apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              580,
+              235,
+              720
+            ],
+            "marker": [
+              190,
+              650
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              105,
+              559,
+              275,
+              741
+            ],
+            "crop_garment": 0.96,
+            "crop_shared_with": [
+              "cotton-flannel",
+              "wool-cotton-blend"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-flannel",
+          "wool-cotton-blend"
+        ]
+      },
+      {
+        "id": "cotton-flannel",
+        "kind": "fabric",
+        "label": "Cotton flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-flannel / cotton-twill / wool-cotton-blend apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              580,
+              235,
+              720
+            ],
+            "marker": [
+              190,
+              650
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              105,
+              559,
+              275,
+              741
+            ],
+            "crop_garment": 0.96,
+            "crop_shared_with": [
+              "cotton-twill",
+              "wool-cotton-blend"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-twill",
+          "wool-cotton-blend"
+        ]
+      },
+      {
+        "id": "wool-cotton-blend",
+        "kind": "fabric",
+        "label": "Wool-cotton blend",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-flannel / cotton-twill / wool-cotton-blend apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              580,
+              235,
+              720
+            ],
+            "marker": [
+              190,
+              650
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              105,
+              559,
+              275,
+              741
+            ],
+            "crop_garment": 0.96,
+            "crop_shared_with": [
+              "cotton-twill",
+              "cotton-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-flannel",
+          "cotton-twill"
+        ]
+      },
+      {
+        "id": "tattersall-check",
+        "kind": "pattern",
+        "label": "Tattersall check",
+        "visible": true,
+        "status": "global",
+        "reason": "thin alternating brown and blue-grey lines crossing at even intervals on a cream ground to form an open grid of small squares",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              520,
+              385,
+              680
+            ],
+            "marker": [
+              338,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              496,
+              435,
+              704
+            ],
+            "crop_garment": 0.984
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "barrel sleeve cuffs closed with a single button and gauntlet placket visible on the back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              34,
+              738,
+              102,
+              811
+            ],
+            "marker": [
+              68,
+              775
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              12,
+              668,
+              172,
+              839
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              508,
+              738,
+              577,
+              811
+            ],
+            "marker": [
+              538,
+              774
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              469,
+              668,
+              629,
+              839
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "curved hem rising at the side seams and dipping lower at center front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              783,
+              401,
+              854
+            ],
+            "marker": [
+              200,
+              820
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              169,
+              726,
+              342,
+              911
+            ],
+            "crop_garment": 0.668
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              598,
+              783,
+              876,
+              854
+            ],
+            "marker": [
+              737,
+              847
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              650,
+              726,
+              824,
+              911
+            ],
+            "crop_garment": 0.668
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "gingham-shirt",
+        "tells": [
+          {
+            "feature": "thin crossing lines forming an open grid of small squares on a light ground",
+            "component_id": "tattersall-check",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              520,
+              385,
+              680
+            ],
+            "marker": [
+              338,
+              600
+            ],
+            "crop": [
+              240,
+              496,
+              435,
+              704
+            ],
+            "crop_garment": 0.984
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 47.2,
+      "usage": {
+        "prompt": 4150,
+        "output": 831,
+        "thinking": 5552
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Cream ground over the whole shirt (body, sleeves, collar, placket, pocket, cuffs, back yoke) with a small tattersall check of thin lines alternating brown and blue, following the check lines already in the drawing: one line brown, the next blue, in both directions, even and regular. Soft brushed-cotton look, not shiny. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "The best first one is a cream ground with lines in brown and blue or red and green"
+      },
+      {
+        "field": "summary",
+        "quote": "Start with a cream ground, a small check and a cloth with a little nap"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "thin lines in two or three alternating colours, crossing at even intervals on a light ground"
+      }
+    ]
+  }
+}

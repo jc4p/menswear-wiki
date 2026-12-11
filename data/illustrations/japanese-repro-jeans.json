@@ -1,0 +1,762 @@
+{
+  "garment_id": "japanese-repro-jeans",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Finished with turn-ups that show the selvedge: the white selvedge edge of the outseam shows as a stripe on the outer side of each turned-up cuff.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: 5-pocket layout, button-fly front, front rivets, suspender buttons, back cinch on the yoke, blank waist patch on wearer's right back, plain back pockets (no arcuate, on trademark grounds), straight leg. Turn-up cuffs showing the selvedge outseam added by markup edit (owner-approved 2026-12-10; old flat in _history/japanese-repro-jeans--00.png). Hidden rivets and the chain-stitch hem can't be told apart at this scale.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9953
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          153,
+          48,
+          420,
+          954
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          580,
+          46,
+          846,
+          954
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Fly is drawn closed; interior fly buttons are not visible behind the placket.",
+        "placements": []
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "Two front scoop pockets with watch pocket and two back patch pockets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              176,
+              116,
+              397,
+              192
+            ],
+            "marker": [
+              358,
+              162
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              227,
+              40,
+              387,
+              268
+            ],
+            "crop_garment": 0.952
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              173,
+              818,
+              329
+            ],
+            "marker": [
+              650,
+              248
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              576,
+              62,
+              850,
+              450
+            ],
+            "crop_garment": 0.853
+          }
+        ]
+      },
+      {
+        "id": "watch-pocket",
+        "kind": "pocket",
+        "label": "Watch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small square watch pocket set inside the wearer's right front scoop pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              128,
+              232,
+              180
+            ],
+            "marker": [
+              208,
+              154
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              129,
+              40,
+              289,
+              268
+            ],
+            "crop_garment": 0.688
+          }
+        ]
+      },
+      {
+        "id": "raw-denim",
+        "kind": "fabric",
+        "label": "Raw denim",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Coloured drawing shows faded and whiskered indigo denim rather than unwashed raw denim; selvedge-denim is shown.",
+        "placements": []
+      },
+      {
+        "id": "selvedge-denim",
+        "kind": "fabric",
+        "label": "Selvedge denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Indigo denim confirmed as shuttle-loomed selvedge by the finished edges on the turned-up cuffs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              164,
+              360,
+              265,
+              560
+            ],
+            "marker": [
+              215,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              123,
+              330,
+              306,
+              590
+            ],
+            "crop_garment": 0.674
+          }
+        ]
+      },
+      {
+        "id": "chain-stitch-hem",
+        "kind": "hem",
+        "label": "Chain-stitched hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched hem band visible along the top of each turned-up cuff.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              189,
+              903,
+              223,
+              923
+            ],
+            "marker": [
+              206,
+              914
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              153,
+              898,
+              258,
+              923
+            ],
+            "refined": true,
+            "crop": [
+              126,
+              743,
+              286,
+              970
+            ],
+            "crop_garment": 0.587,
+            "crop_shared_with": [
+              "turn-ups"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              615,
+              903,
+              649,
+              923
+            ],
+            "marker": [
+              632,
+              914
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              580,
+              898,
+              684,
+              923
+            ],
+            "refined": true,
+            "crop": [
+              552,
+              743,
+              712,
+              970
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "turn-ups"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Belt loops stitched around the front, sides, and center back of the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              82,
+              258,
+              153
+            ],
+            "marker": [
+              252,
+              117
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              172,
+              5,
+              332,
+              233
+            ],
+            "crop_garment": 0.781
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              604,
+              59,
+              617,
+              134
+            ],
+            "marker": [
+              611,
+              96
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              560,
+              4,
+              720,
+              232
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "back-cinch",
+        "kind": "waistband",
+        "label": "Back cinch",
+        "visible": true,
+        "status": "local",
+        "reason": "Buckled cinch strap centered across the back yoke just below the waistband.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              665,
+              104,
+              761,
+              139
+            ],
+            "marker": [
+              713,
+              121
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              633,
+              6,
+              793,
+              233
+            ],
+            "crop_garment": 0.803
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Metal suspender buttons mounted along the exterior of the front and back waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              331,
+              91,
+              343,
+              111
+            ],
+            "marker": [
+              337,
+              101
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              257,
+              0,
+              417,
+              228
+            ],
+            "crop_garment": 0.689
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              682,
+              60,
+              694,
+              81
+            ],
+            "marker": [
+              688,
+              70
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              608,
+              0,
+              768,
+              228
+            ],
+            "crop_garment": 0.776
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Legs maintain a consistent width from knee to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              520,
+              417,
+              885
+            ],
+            "marker": [
+              362,
+              700
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              495,
+              481,
+              910
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Garment is cut with a straight leg rather than a tapered leg.",
+        "placements": []
+      },
+      {
+        "id": "selvedge-outseam",
+        "kind": "detail",
+        "label": "Selvedge outseam",
+        "visible": true,
+        "status": "local",
+        "reason": "White finished selvedge edge with coloured ticker line visible at the outer edge of each turned-up cuff.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              403,
+              915,
+              415,
+              948
+            ],
+            "marker": [
+              409,
+              932
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              403,
+              915,
+              415,
+              949
+            ],
+            "refined": true,
+            "crop": [
+              314,
+              745,
+              474,
+              972
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              830,
+              915,
+              842,
+              948
+            ],
+            "marker": [
+              836,
+              932
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              830,
+              915,
+              842,
+              949
+            ],
+            "refined": true,
+            "crop": [
+              741,
+              745,
+              901,
+              972
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "rivets",
+        "kind": "detail",
+        "label": "Copper rivets",
+        "visible": true,
+        "status": "local",
+        "reason": "Copper rivets reinforcing the corners of the front scoop pockets and watch pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              385,
+              169,
+              396,
+              184
+            ],
+            "marker": [
+              390,
+              177
+            ],
+            "primary": true,
+            "count_in_view": 6,
+            "crop": [
+              303,
+              58,
+              463,
+              286
+            ],
+            "crop_garment": 0.615
+          }
+        ]
+      },
+      {
+        "id": "hidden-rivets",
+        "kind": "detail",
+        "label": "Hidden rivets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No hidden rivet bumps are drawn at the top corners of the back pockets.",
+        "placements": []
+      },
+      {
+        "id": "back-pocket-stitching",
+        "kind": "detail",
+        "label": "Back-pocket stitching",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Back pockets are plain with no decorative stitching motif.",
+        "placements": []
+      },
+      {
+        "id": "leather-waist-patch",
+        "kind": "detail",
+        "label": "Leather waist patch",
+        "visible": true,
+        "status": "local",
+        "reason": "Rectangular waist patch sewn to the wearer's right back waistband.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              759,
+              50,
+              806,
+              114
+            ],
+            "marker": [
+              782,
+              82
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              710,
+              12,
+              870,
+              239
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": true,
+        "status": "local",
+        "reason": "Folded-back selvedge cuff bands at the bottom of each trouser leg",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              153,
+              897,
+              258,
+              954
+            ],
+            "marker": [
+              174,
+              928
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              126,
+              744,
+              286,
+              971
+            ],
+            "crop_garment": 0.584,
+            "crop_shared_with": [
+              "chain-stitch-hem"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              580,
+              897,
+              685,
+              954
+            ],
+            "marker": [
+              601,
+              928
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              552,
+              744,
+              712,
+              971
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "chain-stitch-hem"
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-501xx",
+        "tells": [
+          {
+            "feature": "plain back pockets with no double-arc arcuate stitching",
+            "component_id": "back-pocket-stitching",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              173,
+              694,
+              329
+            ],
+            "marker": [
+              650,
+              248
+            ],
+            "crop": [
+              571,
+              137,
+              731,
+              365
+            ],
+            "crop_garment": 0.856
+          }
+        ]
+      },
+      {
+        "garment_id": "selvedge-jeans",
+        "tells": [
+          {
+            "feature": "buckle back cinch strap below the back waistband",
+            "component_id": "back-cinch",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              665,
+              104,
+              761,
+              139
+            ],
+            "marker": [
+              713,
+              121
+            ],
+            "crop": [
+              633,
+              6,
+              793,
+              233
+            ],
+            "crop_garment": 0.803
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 136.2,
+      "usage": {
+        "prompt": 4553,
+        "output": 1462,
+        "thinking": 16484
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Deep indigo raw denim over the whole jean: legs, waistband, belt loops, front and back pockets, coin pocket, back yoke and the back cinch strap, all one even dark indigo. The small rivets at the pocket corners copper. The fly and waistband buttons iron, a dull dark metal; the cinch buckle as drawn, neutral metal. The rectangular waist patch on the back waistband left plain and neutral, no lettering. Stitching follows the lines already drawn.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "deep indigo"
+      },
+      {
+        "field": "summary",
+        "quote": "Buy a straight leg in raw or one-wash indigo"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Deep indigo, raw or one-wash, left to fade with wear rather than faded at the factory"
+      },
+      {
+        "field": "editorial.keep[2]",
+        "quote": "with copper rivets at the stress points"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "period trims down to the iron buttons"
+      }
+    ]
+  }
+}

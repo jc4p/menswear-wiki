@@ -1,0 +1,69 @@
+{
+  "garment_id": "cwu-45p",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:41:27+00:00",
+  "seconds": 88.5,
+  "usage": {
+    "prompt": 1046,
+    "output": 3040,
+    "thinking": 5867
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Federal Logistics Information System (FLIS) records assign the CWU-45/P stock number (NSN 8415-00-310-1111, MIL-J-83388) on 26 October 1973, and surviving early contract labels cite MIL-J-83388A dated 5 September 1973 without the CWU-45/P name, which appeared on labels in the late 1970s; no digitized base MIL-J-83388 spec settles the commercial 1972 claim. Current USAF (DAFI 36-2903, Feb 2024) and US Navy (CNATRA) regulations confirm the CWU-45/P remains authorized for aircrew.",
+      "suggested_text": "Introduced in the early 1970s under spec MIL-J-83388 (with MIL-J-83388A dated September 1973 and federal stock numbers assigned in October 1973, though commercial histories often cite 1972 and the CWU-45/P designation appeared on labels in the late 1970s) as a fire-resistant aramid replacement for the nylon MA-1. Still authorized for US Air Force and Navy aircrew, and made commercially in nylon.",
+      "evidence": [
+        {
+          "title": "8415-00-310-1111 (8415-0060, MIL-J-83388, MIL-J-83388E) Data",
+          "url": "https://www.parttarget.com/8415-00-310-1111_8415003101111_8415-0060.html",
+          "kind": "spec",
+          "says": "FLIS record for CWU-45/P (MIL-J-83388) in fire- and heat-resistant aramid lists NIIN assignment date 26-OCT-1973."
+        },
+        {
+          "title": "DAFI 36-2903, Dress and Personal Appearance - Air Force",
+          "url": "https://static.e-publishing.af.mil/production/1/af_a1/publication/dafi36-2903/dafi36-2903.pdf",
+          "kind": "spec",
+          "says": "29 February 2024 USAF regulation authorizes 'Flight Jacket (Flyers, Jacket CWU-36/P & CWU-45/P)' for wear with flight duty uniforms."
+        },
+        {
+          "title": "Flight Suits - Chief of Naval Air Training",
+          "url": "https://www.cnatra.navy.mil/tw5/assets/docs/policies/flight-suits.pdf",
+          "kind": "spec",
+          "says": "US Navy flight-suit guidance lists 'Winter Flyers Jacket (CWU-45/P)' as authorized for wear with flight suits."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[0] 1980s Top Gun",
+      "verdict": "disputed",
+      "finding": "Costume analyses (BAMF Style, We Are The Mighty) and supplier Cockpit USA confirm that Maverick wore only the patched leather G-1 in Top Gun (1986), and that the sage-green Nomex CWU jacket entered his wardrobe only in Top Gun: Maverick (2022)—where it is identified as the lighter, uninsulated CWU-36/P rather than the winter-weight CWU-45/P. Alpha Industries Europe's claim that Cruise wore a CWU-45 in the 1986 film is unsupported by screen evidence.",
+      "suggested_text": "Top Gun (1986) set off a flight-jacket boom centered on Maverick's patched brown leather G-1. Although Alpha Industries Europe has claimed Cruise also wore a CWU-45 in the 1986 film and Alpha sold Top Gun-branded CWU-45s, costume analyses and supplier Cockpit USA note that Maverick only adopted a sage-green Nomex CWU jacket (the visually similar, uninsulated CWU-36/P) in the 2022 sequel Top Gun: Maverick.",
+      "evidence": [
+        {
+          "title": "Top Gun: Maverick — CWU Flight Jacket and Jeans - BAMF Style",
+          "url": "https://bamfstyle.com/2023/08/19/top-gun-maverick-cwu/",
+          "kind": "writeup",
+          "says": "Notes Top Gun (1986) popularized the leather G-1, and that Maverick begins wearing the sage-green Nomex CWU flight jacket after being recalled to Top Gun in Top Gun: Maverick (2022)."
+        },
+        {
+          "title": "The history behind Maverick's jackets in both Top Gun movies",
+          "url": "https://www.wearethemighty.com/articles/the-history-behind-mavericks-jackets-in-both-top-gun-movies/",
+          "kind": "writeup",
+          "says": "Explains that in Top Gun: Maverick (2022), Maverick switches from his G-1 after the first act to the summer-weight CWU-36/P rather than the heavy winter-weight CWU-45/P."
+        },
+        {
+          "title": "Top Gun Leather Flight & Bomber Jackets for Sale | Cockpit USA",
+          "url": "https://cockpitusa.com/collections/top-gun?page=2",
+          "kind": "maker",
+          "says": "States Cockpit USA supplied the original government-issue CWU-36/P to Paramount's costume house and notes it is worn by Tom Cruise in the sequel Top Gun: Maverick."
+        }
+      ]
+    }
+  ]
+}

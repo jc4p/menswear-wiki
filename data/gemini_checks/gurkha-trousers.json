@@ -1,0 +1,69 @@
+{
+  "garment_id": "gurkha-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:28:25+00:00",
+  "seconds": 96.3,
+  "usage": {
+    "prompt": 1021,
+    "output": 3128,
+    "thinking": 6161
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Museum and uniform-history sources confirm the 1950 Pattern khaki drill trousers were issued by the British Army into the 1960s (National Army Museum NAM.1998-02-7-9) and that Banana Republic popularized surplus and civilian-made versions from 1980 onward (Abandoned Republic catalog archive). However, the double-buckle waist itself predates 1944 and the 1949 pattern: the Australian War Memorial (REL/21273) and Brayley & Ingram's Khaki Drill & Jungle Green (2000) document double-buckle British khaki drill shorts and 'Bombay Bloomers' already in issue by 1940–1941. No War Office specification or museum record was found to verify the dealer claim that cross-belt trousers debuted in 1944 or that the matching shorts originated with the RAF at war's end.",
+      "suggested_text": "British khaki drill shorts and convertible 'Bombay Bloomers' used a double-buckle waist by 1940–1941, though militaria dealers date full-length cross-belt trousers to 1944 (unconfirmed by surviving War Office specs). The postwar 1949 Pattern shorts and 1950 Pattern trousers stayed in British service into the 1960s. Civilian versions followed in the early 1980s—most notably via Banana Republic, which sold 1950s British surplus trousers from 1980 and its own reproductions from 1983—and the style is still made today.",
+      "evidence": [
+        {
+          "title": "Australian War Memorial — 'Bombay bloomer' khaki drill shorts : British army (REL/21273)",
+          "url": "https://www.awm.gov.au/collection/C241614",
+          "kind": "museum",
+          "says": "Khaki cotton drill 'Bombay Bloomers' adopted in the 1930s (this pair British-made, 1941 or later), 'fastened at the front by means of a double tongue and buckle system and a buttoned fly.'"
+        },
+        {
+          "title": "Martin Brayley & Richard Ingram, Khaki Drill & Jungle Green: British Tropical Uniforms 1939–45 (Crowood Press, 2000)",
+          "url": "https://www.siamcostumes.com/cutters_guides/pdf/khaki-drill-and-jungle-green-british-tropical-uniforms-1939-45-in-colour-photographs.pdf",
+          "kind": "book",
+          "says": "Documents 'the double buckle and strap arrangement common to most period variants of issue KD shorts' (including a mid-June 1940 variant) and notes wartime KD remained in service alongside 1950 Pattern kit into the late 1950s."
+        },
+        {
+          "title": "Abandoned Republic — British Drill Trousers (Banana Republic 1980–1985 Catalog Archive)",
+          "url": "https://bananarepublic.gap.com/static_content/onesitecategory/components/mfe/banana/british-drill-trousers-2/",
+          "kind": "archive",
+          "says": "Quotes Banana Republic's 1980 Catalogue No. 4 selling unworn early-1950s British surplus drill trousers and notes the brand began mass-producing its own recut version in Fall 1983."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Original khaki drill issue trousers",
+      "verdict": "disputed",
+      "finding": "Museum records confirm 1950 Pattern cotton drill issue trousers carried War Department broad-arrow labels (National Army Museum NAM.1998-02-7-9) and featured a pleated front, thick extended cross-belt waistband, and concealed four-button fly (Australian War Memorial REL28226.002). However, the claim omits standard 1950 Pattern details—front pleats, two rear pockets, a left-thigh map pocket, and plastic fly buttons on 1950s British-made pairs—while details like removable buckles, wartime Indian stamps on cross-belt trousers, and relative rarity remain unsupported outside militaria dealer listings.",
+      "suggested_text": "Khaki cotton drill, high rise, wide leg, pleated front, concealed button fly (zinc/steel on wartime pairs; plastic on 1950s British-made pairs), side-seam pockets, and two extended waist straps with metal buckles; 1950 Pattern pairs typically add two rear pockets and a left-thigh map pocket. Wartime theatre-made examples carry Indian date stamps, while 1950s British issue pairs bear War Department broad-arrow contract labels.",
+      "evidence": [
+        {
+          "title": "National Army Museum — Trousers, khaki drill, 1950 pattern, dated 1953 (NAM.1998-02-7-9)",
+          "url": "https://nam.collections.zetcom.net/en/collection/item/760870/",
+          "kind": "museum",
+          "says": "Transcribes the sewn War Department label: 'TROUSERS / DRILL KHAKI / 1950 PATTERN / SIZE 8 ... STORMGUARD LTD / 1953 / [broad arrow] / CONTRACT.'"
+        },
+        {
+          "title": "Australian War Memorial — Related Object Summary for British Army 1950 Pattern Cotton Drill Trousers (REL28226.002, via REL28227)",
+          "url": "https://collection.awm.gov.au/C395164",
+          "kind": "museum",
+          "says": "Describes British Army 1950 Pattern cotton drill trousers (jungle green version) as having 'a pleated front, thick waistband and concealed four button fly closure. The waistband extends on either side of the fly...'"
+        },
+        {
+          "title": "Blighty Militaria — Original Early 1950s 1950 Pattern Khaki Drill Trousers",
+          "url": "https://www.blightymilitaria.com/en-GB/post-ww2-british-army/original-early-1950s-1950-pattern-khaki-drill-trousers---size-1/prod_52894",
+          "kind": "retailer",
+          "says": "Notes 1950 Pattern KD trousers feature green or beige plastic fly buttons, single-prong waist buckles, twin front pleats, two rear pockets, and a left-leg map pocket."
+        }
+      ]
+    }
+  ]
+}

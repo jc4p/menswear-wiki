@@ -1,0 +1,549 @@
+{
+  "id": "british-warm",
+  "name": "British Warm",
+  "aka": [
+    "British warm overcoat",
+    "British warm coat"
+  ],
+  "category": "coat",
+  "type": "coats",
+  "lineage": [
+    "military",
+    "overcoat"
+  ],
+  "style_tags": [
+    "military",
+    "tailored",
+    "heritage"
+  ],
+  "length": "knee",
+  "formality": 3,
+  "summary": "A knee-length, double-breasted British Army officers' overcoat in heavy fawn or khaki wool with peak lapels, shoulder straps and plaited leather buttons, in Army use by the Boer War and in civilian wardrobes since 1918. Of the military overcoats it's the easiest to wear now: short enough for town, warm enough for a real winter, and smart over a suit without the severity of a dark city coat.",
+  "era": {
+    "start_year": 1900,
+    "end_year": null,
+    "text": "The name predates the First World War. In a Commons speech of February 1901, Captain Mildmay recalled his ragged Yeomanry being handed some 'British-warm' coats that had been sent up country in South Africa for the Malta Mounted Infantry. Outfitters were advertising the 'British warm' to officers in the first winter of the First World War, and surviving museum coats are dated 1914-18. The Army's own dress regulations (2017 release) call it 'currently the only authorised overcoat for officers', bought privately rather than issued, so the military life of the coat hasn't ended.",
+    "sources": [
+      "hansard-1901-mildmay",
+      "punch-1914-jaeger",
+      "awm-white-british-warm",
+      "aberdeen-crombie-british-warm",
+      "army-dress-regs-2017"
+    ],
+    "confidence": "primary",
+    "note": "start_year is a lower bound: Mildmay's speech of 14 February 1901 describes Boer War operations against General Prinsloo's forces, and doesn't describe the coats, so they may not match the later officers' cut. The earliest dated First World War use found is a Jaeger advert in Punch's July-December 1914 volume; the Australian War Memorial and Aberdeen coats are both dated c.1914-1918. The 2017 Army Dress Regulations (FOI release) say the British Warm is the only authorised officers' overcoat, an optional item and 'not normally a parade item'."
+  },
+  "origin": {
+    "text": "No single maker invented it, and the name was already in Army use during the Boer War. In 1914 British officers bought their own kit, and outfitters such as Jaeger and Burberrys advertised 'British warms' to them in camel-hair fleece or khaki cloth lined with fleece. The Aberdeen cloth firm Crombie made cloth for them; one surviving Crombie coat was tailored in Leeds. A wartime word-collector, Andrew Clark, said the name came from its being worn by British officers and made of warm khaki cloth.",
+    "sources": [
+      "hansard-1901-mildmay",
+      "punch-1914-jaeger",
+      "shooting-times-1915-burberrys",
+      "aberdeen-crombie-british-warm",
+      "mugglestone-clark-2021",
+      "gentlemans-gazette-british-warm",
+      "crombie-churchill-2016"
+    ],
+    "confidence": "primary",
+    "note": "Corrected: Gentleman's Gazette (repeating Crombie) says the term was born in 1914, when Crombie made about 10% of officers' greatcoats, and Crombie's own chronicle says the name referred to its melton. Hansard shows 'British-warm' coats in South Africa by 1901, and period adverts show Jaeger (Punch, 1914) and Burberrys (Shooting Times, 1915) using the name for their own coats, so Crombie did not coin it. The Aberdeen museum record confirms only that Crombie made the cloth for at least one wartime coat."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "A warm, knee-length field overcoat for officers in winter, shorter and handier than the full-length greatcoat. Clark described it in wartime as an officers' coat that 'does not come lower than the knee'. The Army still treats it as an informal overcoat that is 'not normally a parade item', and rank badges are not worn on it.",
+    "sources": [
+      "mugglestone-clark-2021",
+      "army-dress-regs-2017",
+      "awm-white-british-warm",
+      "crombie-churchill-2016"
+    ],
+    "confidence": "secondary",
+    "note": "Clark (via Mugglestone) gives the length; the 2017 dress regulations give its informal status and say it 'largely displaced the formal khaki greatcoat'. Crombie's blog says the shorter cut suited trench warfare, which is plausible but is a maker's claim."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 15,
+    "max_f": 45,
+    "note": "Heavy melton makes it a real winter coat: over a suit or a sweater it handles 30-45 °F easily. Down to the mid-teens °F, add a heavy knit and a scarf and button the collar up. Lighter cashmere or cavalry-twill versions are a few degrees less warm, and anything above about 50 °F is too hot."
+  },
+  "components": {
+    "lapel": [
+      "peak-lapels"
+    ],
+    "closure": [
+      "double-breasted-front"
+    ],
+    "pocket": [
+      "flap-pockets",
+      "welt-breast-pocket"
+    ],
+    "fabric": [
+      "wool-melton"
+    ],
+    "vent": [
+      "centre-vent"
+    ],
+    "detail": [
+      "epaulets",
+      "leather-buttons"
+    ]
+  },
+  "variants": [
+    {
+      "name": "First World War officer's British warm",
+      "years": "1914-1918",
+      "differences": "Khaki or fawn wool, knee length, six plaited leather buttons in two rows of three, shoulder straps for rank badges, flap hip pockets, a small open breast pocket and a single back vent. A hidden button under the lapel closes the collar at the throat. Some were cut in camel-hair fleece, others in khaki cloth lined with fleece.",
+      "sources": [
+        "awm-white-british-warm",
+        "aberdeen-crombie-british-warm",
+        "punch-1914-jaeger",
+        "army-dress-regs-2017",
+        "gentlemans-gazette-british-warm"
+      ],
+      "confidence": "primary",
+      "note": "The Australian War Memorial describes Major General C. B. B. White's coat in detail. Aberdeen's Crombie coat also has brown leather buttons. Gentleman's Gazette says the military originals had six metal regimental buttons and that leather came in with civilian versions; both surviving wartime coats and the Army's own glossary ('fitted with leather buttons') contradict it.",
+      "short_name": "WWI officer's coat",
+      "swatch": []
+    },
+    {
+      "name": "Fur-lined or fur-collared British warm",
+      "years": "1910s-1930s",
+      "differences": "Same coat with a fur lining or a brown fur collar for extra warmth. Burberrys sold 'Officers' Fur-lined British Warm Coats' in 1915, and Kings George V and George VI were photographed wearing British warms with fur collars.",
+      "sources": [
+        "shooting-times-1915-burberrys",
+        "gentlemans-gazette-british-warm"
+      ],
+      "confidence": "secondary",
+      "short_name": "Fur British Warm",
+      "swatch": []
+    },
+    {
+      "name": "Belted British warm",
+      "years": "1910s-1920s",
+      "differences": "An early version with a belt or belted back, according to a modern account. The 1918 fashion column describes the women's coat as adding a buckled belt to the 'pea-jacket fashion' of the original men's coat. The belt did not last on the standard coat.",
+      "sources": [
+        "land-and-water-1918",
+        "gentlemans-gazette-british-warm"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Modern civilian British warm",
+      "years": "1919-present",
+      "differences": "Fawn or taupe melton, plaited leather buttons, epaulettes and a fitted waist. It's often cut a little longer, to just below the knee, and sometimes without the shoulder straps. There are also lighter cashmere or cavalry-twill versions.",
+      "sources": [
+        "gentlemans-gazette-british-warm"
+      ],
+      "confidence": "secondary",
+      "short_name": "Modern civilian",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1914-1918",
+      "scene": "Officers' outfitters and wartime women's fashion",
+      "text": "London outfitters sold the coat to officers from the first winter of the war: Jaeger in 1914, and Burberrys with fur linings by 1915. By 1918 it had crossed into women's fashion. A Land and Water column described a women's coat cut 'pea-jacket fashion the original men's British warms were, but with a buckled belt, and longer'.",
+      "sources": [
+        "punch-1914-jaeger",
+        "shooting-times-1915-burberrys",
+        "land-and-water-1918"
+      ],
+      "confidence": "primary",
+      "note": "All three are period sources (adverts and a 1918 fashion column).",
+      "who": "Officers' outfitters, women's fashion",
+      "short": "Jaeger sold it in 1914, Burberrys fur-lined by 1915; women's versions followed by 1918."
+    },
+    {
+      "decades": "1910s-1920s",
+      "scene": "Demobilisation and civilian overcoats",
+      "text": "After the war the coat passed into civilian wear. Fashion histories list the British warm and the trench coat as the two war-time coats adapted for civilian use.",
+      "sources": [
+        "tyrrell-1986"
+      ],
+      "confidence": "secondary",
+      "note": "Tyrrell (1986, p. 40), seen as a Google Books snippet.",
+      "who": "Demobilised civilians",
+      "short": "With the trench coat, one of two wartime coats adapted for civilian wear."
+    },
+    {
+      "decades": "1940s",
+      "scene": "Churchill and Montgomery",
+      "text": "In the Second World War, the British warm became tied to Britain's two most photographed leaders. A New Statesman diarist at Yalta in February 1945 described Churchill 'fantastically attired in Volga astrakhan cap, the British Warm' among the Kremlin guards. Crombie says he also wore one in Normandy in 1944 and at the Rhine crossing. Henry Poole, his tailor, has displayed a copy of 'the British Warm overcoat as worn by Churchill at the Yalta Conference in 1945'. Montgomery wore one too: in 1944 the actor M. E. Clifton James put on a beret and a British warm and walked on stage, and the audience took him for Montgomery; he went on to become the general's double in a deception operation.",
+      "sources": [
+        "new-statesman-1945-yalta",
+        "crombie-churchill-2016",
+        "henry-poole-churchill",
+        "clifton-james-1954"
+      ],
+      "confidence": "disputed",
+      "note": "That Churchill wore a British warm at Yalta is confirmed by the 1945 New Statesman. Who made it is disputed: Crombie calls it 'his Crombie British Warm' (likely the cloth), while Henry Poole, Churchill's tailor from 1905, says the Yalta coat was among garments it 'commissioned for Churchill'. The stage story is from a press report quoted in Clifton James's own 'I Was Monty's Double' (1954, p. 28).",
+      "who": "Churchill and Montgomery",
+      "short": "Churchill wore one at Yalta in 1945; an actor in one passed for Montgomery."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Sloane Rangers and the English upper middle class",
+      "text": "The Official Sloane Ranger Handbook (1982) lists the British warm among the uniform of the English upper middle class, as Saturday wear for older Sloanes, 'the Army camel for post-war gents (available to civilians)', 'to be worn with brown suede brothel creepers'.",
+      "sources": [
+        "sloane-ranger-handbook-1982"
+      ],
+      "confidence": "secondary",
+      "note": "Google Books snippet of p. 44; the creepers line sits between the British Warm caption and the next item ('The sheepskin jacket'), so it belongs to the British warm.",
+      "who": "Sloane Rangers",
+      "short": "The 1982 Handbook lists it as Saturday wear for older Sloanes, with brown suede creepers."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "greatcoat",
+      "relation": "predecessor",
+      "note": "The full-length military greatcoat came first. The Army's own glossary says the British warm 'later largely displaced the formal khaki greatcoat' for officers.",
+      "sources": [
+        "army-dress-regs-2017"
+      ]
+    },
+    {
+      "garment_id": "peacoat",
+      "relation": "sibling",
+      "note": "Another short double-breasted wool coat. The Army's glossary says the British warm 'evolved from a pea-jacket', and a 1918 fashion column described the original British warms as cut 'pea-jacket fashion'.",
+      "sources": [
+        "army-dress-regs-2017",
+        "land-and-water-1918"
+      ]
+    },
+    {
+      "garment_id": "trench-coat",
+      "relation": "sibling",
+      "note": "The other First World War officers' coat that was adapted for civilian wear.",
+      "sources": [
+        "tyrrell-1986"
+      ]
+    },
+    {
+      "garment_id": "crombie-coat",
+      "relation": "sibling",
+      "note": "Same cloth firm, different coat: Crombie made melton for wartime British warms and calls Churchill's coat 'his Crombie British Warm', while the single-breasted Crombie coat is the firm's own civilian overcoat.",
+      "sources": [
+        "aberdeen-crombie-british-warm",
+        "crombie-churchill-2016"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "jodhpurs",
+      "note": "First World War officers, by one account: the coat was cut to end just above the knee so that a glimpse of the jodhpur breeches showed above knee-high field boots.",
+      "sources": [
+        "gentlemans-gazette-british-warm"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "creeper",
+      "note": "1980s Sloane Rangers: 'to be worn with brown suede brothel creepers' (Official Sloane Ranger Handbook, 1982).",
+      "sources": [
+        "sloane-ranger-handbook-1982"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "corduroy-trousers",
+      "note": "Country and town wear for the civilian coat: Gentleman's Gazette's 2011 guide shows it over heavy cotton corduroy trousers and shooting boots.",
+      "sources": [
+        "gentlemans-gazette-british-warm"
+      ],
+      "confidence": "anecdotal"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "peacoat",
+      "how_to_tell_apart": "Look at the length, colour and fittings. A British warm reaches the knee, is fawn or khaki, and has flap hip pockets, shoulder straps and plaited leather buttons. A peacoat is a shorter, hip-length sailor's coat, usually navy, with hand-warmer pockets and no shoulder straps.",
+      "sources": [
+        "awm-white-british-warm",
+        "army-dress-regs-2017"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Hip-length and usually navy**, with hand-warmer pockets and no shoulder straps.",
+      "tell_component": "vertical-handwarmer-pocket"
+    },
+    {
+      "garment_id": "greatcoat",
+      "how_to_tell_apart": "Look at the length. The British warm kept the greatcoat's double-breasted front and shoulder straps but was cut shorter, to the knee, with plaited leather buttons and a single back vent. A military greatcoat runs well below the knee.",
+      "sources": [
+        "crombie-churchill-2016",
+        "mugglestone-clark-2021",
+        "awm-white-british-warm"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Runs well below the knee**, a full-length military coat."
+    },
+    {
+      "garment_id": "polo-coat",
+      "how_to_tell_apart": "Look at the pockets, cuffs and shoulders. A British warm is melton with flap hip pockets, plain sleeves, shoulder straps and leather buttons. A polo coat is usually camel hair with patch pockets, turnback cuffs and a half-belt, and has no shoulder straps.",
+      "sources": [
+        "awm-white-british-warm",
+        "gentlemans-gazette-british-warm"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Patch pockets and turnback cuffs**, usually in camel hair, with a half-belt.",
+      "tell_component": "turnback-cuffs"
+    },
+    {
+      "garment_id": "crombie-coat",
+      "how_to_tell_apart": "Look at the front. A British warm is double-breasted and fawn, with peak lapels and visible plaited leather buttons. A Crombie coat is single-breasted with a fly front that hides its buttons, usually in a dark colour.",
+      "sources": [
+        "aberdeen-crombie-british-warm",
+        "gentlemans-gazette-british-warm"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Single-breasted fly front** hiding its buttons, usually in a dark colour.",
+      "tell_component": "fly-front"
+    }
+  ],
+  "notable_makers": [
+    "Crombie",
+    "Jaeger",
+    "Burberry",
+    "Henry Poole & Co"
+  ],
+  "sources": [
+    {
+      "key": "hansard-1901-mildmay",
+      "kind": "archive",
+      "title": "Hansard, House of Commons, 14 February 1901, vol. 89: Captain Mildmay (Totnes) on the Address, 'some \"British-warm\" coats which had been sent up country for the Malta Mounted Infantry'",
+      "url": "https://hansard.parliament.uk/html/Commons/1901-02-14/CommonsChamber"
+    },
+    {
+      "key": "army-dress-regs-2017",
+      "kind": "spec",
+      "title": "Army Dress Regulations (All Ranks), FOI release 2017-03109 (Ministry of Defence): glossary 01.127 'British Warm' and Part 2 greatcoat rules",
+      "url": "https://assets.publishing.service.gov.uk/media/5a8236df40f0b62305b93169/2017-03109.pdf"
+    },
+    {
+      "key": "awm-white-british-warm",
+      "kind": "museum",
+      "title": "'British Warm' overcoat: Major General C B B White, Australian Imperial Force, c.1914-1918 (Australian War Memorial, RELAWM14050)",
+      "url": "https://www.awm.gov.au/collection/C160482"
+    },
+    {
+      "key": "aberdeen-crombie-british-warm",
+      "kind": "museum",
+      "title": "Crombie 'British Warm' Army Officer's Overcoat, 1914-1918 (Aberdeen Archives, Gallery & Museums, ABDMS082120)",
+      "url": "https://emuseum.aberdeencity.gov.uk/objects/115868/crombie-british-warm-army-officers-overcoat"
+    },
+    {
+      "key": "punch-1914-jaeger",
+      "kind": "book",
+      "title": "Punch, vol. 147 (1914), p. 482: Jaeger advertisement, 'British Warm for Officers'",
+      "url": "https://books.google.com/books?id=waYxAQAAMAAJ&pg=PA482-IA2"
+    },
+    {
+      "key": "shooting-times-1915-burberrys",
+      "kind": "book",
+      "title": "Shooting Times and British Sportsman (1915), p. 6: Burberrys advertisement, 'Officers' Fur-lined British Warm Coats'",
+      "url": "https://books.google.com/books?id=Ff2PAiEu8IAC&pg=RA7-PA6"
+    },
+    {
+      "key": "mugglestone-clark-2021",
+      "kind": "book",
+      "title": "Lynda Mugglestone, Writing a War of Words: Andrew Clark and the Search for Meaning in the Great War (2021), p. 214",
+      "url": "https://books.google.com/books?id=1bdFEAAAQBAJ&pg=PA214"
+    },
+    {
+      "key": "land-and-water-1918",
+      "kind": "book",
+      "title": "County Gentleman and Land and Water, vol. 70 (1918), p. 22: women's coats 'pea-jacket fashion the original men's British warms were'",
+      "url": "https://books.google.com/books?id=6rWQnqvU0hAC&q=%22pea-jacket+fashion+the+original+men%27s+British+warms%22"
+    },
+    {
+      "key": "tyrrell-1986",
+      "kind": "book",
+      "title": "Anne V. Tyrrell, Changing Trends in Fashion: Patterns of the Twentieth Century (1986), p. 40",
+      "url": "https://books.google.com/books?id=j50vAQAAIAAJ&q=%22British+warm%22+women+OR+ladies+1917+OR+1918+fashion"
+    },
+    {
+      "key": "crombie-churchill-2016",
+      "kind": "maker",
+      "title": "Churchill & the British Warm (Crombie Chronicle, 6 October 2016, archived)",
+      "url": "http://web.archive.org/web/20180826102504/https://www.crombie.co.uk/crombie-chronicle/churchill-the-british-warm/"
+    },
+    {
+      "key": "henry-poole-churchill",
+      "kind": "maker",
+      "title": "An Evening at No15 to honour Sir Winston Churchill (Henry Poole & Co)",
+      "url": "https://henrypoole.com/?p=40843"
+    },
+    {
+      "key": "sloane-ranger-handbook-1982",
+      "kind": "book",
+      "title": "Ann Barr and Peter York, The Official Sloane Ranger Handbook (1982), p. 44",
+      "url": "https://books.google.com/books?id=OcZPAAAAYAAJ&q=%22British+warm%22+%22young+fogey%22+OR+%22Sloane+Ranger%22+OR+%22Sloane+Rangers%22"
+    },
+    {
+      "key": "gentlemans-gazette-british-warm",
+      "kind": "writeup",
+      "title": "The British Warm Overcoat (Sven Raphael Schneider, Gentleman's Gazette, 2011)",
+      "url": "https://www.gentlemansgazette.com/british-warm/"
+    },
+    {
+      "key": "new-statesman-1945-yalta",
+      "kind": "book",
+      "title": "The New Statesman and Nation, vols. 29-30 (1945), p. 105: Churchill at Yalta 'fantastically attired in Volga astrakhan cap, the British Warm'",
+      "url": "https://books.google.com/books?id=CkgNEmBaIj8C&q=%22British+warm%22+Churchill+Yalta+coat"
+    },
+    {
+      "key": "clifton-james-1954",
+      "kind": "book",
+      "title": "M. E. Clifton James, I Was Monty's Double (1954), p. 28",
+      "url": "https://books.google.com/books?id=HGgZAAAAIAAJ&q=%22British+warm%22+Clifton+James+Montgomery+beret"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In February 1901 Captain Mildmay told the Commons how his ragged Yeomanry in South Africa had been handed some 'British-warm' coats meant for the Malta Mounted Infantry[^hansard-1901-mildmay]. In the first winter of the First World War, officers bought their own kit, and London outfitters such as Jaeger and Burberrys sold them British warms[^punch-1914-jaeger][^shooting-times-1915-burberrys]. It was a field coat that, as one wartime word-collector put it, 'does not come lower than the knee', shorter and handier than the greatcoat it came to displace[^mugglestone-clark-2021][^army-dress-regs-2017].\n\nAfter the war it went into civilian wardrobes, one of two wartime coats, with the trench coat, to make that move[^tyrrell-1986]. A diarist at Yalta in 1945 saw Churchill in an astrakhan cap and the British warm[^new-statesman-1945-yalta]; Crombie and Henry Poole both claim a hand in his coat, and the record is disputed[^crombie-churchill-2016][^henry-poole-churchill]. In 1944 an actor put on a beret and a British warm, walked on stage, and was taken for Montgomery[^clifton-james-1954].\n\nBy 1982 the Sloane Ranger Handbook had it as Saturday wear for older Sloanes, with brown suede brothel creepers[^sloane-ranger-handbook-1982]. It never left the Army either: the 2017 dress regulations still call it the only authorised overcoat for officers[^army-dress-regs-2017].",
+    "fit": "A British warm needs a shoulder that fits and a waist that shows. Cut it with enough room to button over a jacket without the front pulling into an X, then take it in so the coat narrows below the chest. A straight, boxy British warm loses the officer's line and looks like an overgrown peacoat. Heavy melton is too stiff to hide a bad shoulder, so if the shoulder is wrong, walk away.\n\nStop it at the knee, an inch either way. Mid-calf turns it into a greatcoat and shortens most men; anything that lets the jacket hem show looks unfinished. For an oversized version, put the extra volume into a dropped shoulder and a fuller body and keep the knee length; don't make it bigger and longer at once. Sleeves reach the base of the thumb and cover the jacket cuff.",
+    "wearing": "Wear it buttoned. A double-breasted coat worn open flaps about like a dressing gown; this one is built to close, collar up and fastened at the throat when it's properly cold. It sits between a [[duffle-coat]] and a dark [[chesterfield-coat]], and its best setting is town clothes with a country accent: a grey flannel or brown tweed suit, or a [[sport-coat]] with [[grey-flannels]], and brown shoes, ideally suede: a [[chukka-boot]], a [[derby-shoe]] or a [[brogue]]. Fawn wants brown, green, navy and grey around it. Black shoes and black trousers make it look harsh and borrowed. Brown suede [[creeper]]s are the knowing English joke, and they only work if everything else is straight.\n\nDressed down, put it over a roll-neck or [[crewneck-sweater]] with dark [[selvedge-jeans]] or [[corduroy-trousers]], slim or straight in the leg, since wide trousers bunch under a knee-length coat. Don't pile on more country kit, such as a flat cap and check scarf. It's a dry-weather coat, so take a [[trench-coat]] or [[balmacaan]] in a downpour, and for evening or a funeral a dark [[crombie-coat]] or [[chesterfield-coat]] is right.",
+    "keep": [
+      "A double-breasted front with peak lapels.",
+      "Plaited leather buttons: they're the detail that separates it from every other fawn double-breasted coat.",
+      "Knee length, within an inch either way.",
+      "A waist that's taken in.",
+      "Flap hip pockets and a plain back with a single centre vent.",
+      "Heavy, dense melton in fawn, or else khaki or taupe."
+    ],
+    "fine_to_change": [
+      "Cashmere, a lighter melton or cavalry twill in place of heavy melton, for a softer drape and a milder winter.",
+      "Olive, mid-brown or camel instead of fawn. Navy and charcoal work, but they lose the colour that makes the coat recognisable.",
+      "Leaving off the shoulder straps, which makes it quieter in town.",
+      "A fuller, dropped-shoulder cut, as long as it still stops at the knee.",
+      "A modern lining, or a brown fur or shearling collar."
+    ],
+    "no_longer": [
+      "Cutting it to the hip with vertical hand-warmer pockets makes it a [[peacoat]].",
+      "A single-breasted fly front makes it closer to a [[crombie-coat]] or, in covert twill, a [[covert-coat]].",
+      "Patch pockets, turnback cuffs and a half-belt in camel hair make it a [[polo-coat]].",
+      "Running it to mid-calf with a half-belt and metal buttons makes it a [[greatcoat]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "British Warm",
+      "card_line": "A knee-length, double-breasted officers' overcoat with plaited leather buttons.",
+      "hero_mode": "rings",
+      "origin_short": "No single maker invented it; the name was in Army use by the Boer War. In 1914 outfitters like Jaeger and Burberrys sold British warms to officers.",
+      "wear_short": "Wear it buttoned, over a flannel or tweed suit or a sport coat, with brown shoes, ideally suede. Fawn wants brown, green, navy and grey around it.",
+      "formality_note": "Smart over a suit; for evening or a funeral, a darker coat.",
+      "weather_note": "Over a suit, 30-45°F easily; to the mid-teens with a heavy knit.",
+      "third_fact_note": "At the knee, an inch either way; mid-calf makes it a greatcoat.",
+      "era_note": "British Army wear since the Boer War, and officers' only authorised overcoat.",
+      "fit_rule": "Room to button over a jacket, then taken in so the coat narrows below the chest.",
+      "wearing_rule": "Buttoned, with brown shoes, ideally suede. Black shoes and black trousers make it look harsh.",
+      "buying_rule": "Plaited leather buttons on a double-breasted, peak-lapel, knee-length coat with a taken-in waist, in any cloth.",
+      "signature": "**Plaited leather buttons** on a knee-length, double-breasted fawn coat.",
+      "anatomy": [
+        {
+          "component_id": "leather-buttons",
+          "label": "Plaited leather buttons",
+          "note": "The detail that separates it from every other fawn double-breasted coat."
+        },
+        {
+          "component_id": "peak-lapels",
+          "label": "Peak lapels",
+          "note": "Points sweep up toward the shoulder. A hidden button under the lapel closes the collar."
+        },
+        {
+          "component_id": "double-breasted-front",
+          "label": "Double-breasted front",
+          "note": "Six buttons in two rows of three on the wartime coat. Built to be worn closed."
+        },
+        {
+          "component_id": "epaulets",
+          "label": "Shoulder straps",
+          "note": "Made for rank badges. Leaving them off makes it quieter in town."
+        },
+        {
+          "component_id": "flap-pockets",
+          "label": "Flap hip pockets",
+          "note": "Flapped hip pockets, unlike a peacoat's hand-warmers or a polo coat's patches."
+        },
+        {
+          "component_id": "centre-vent",
+          "label": "Single back vent",
+          "note": "A plain back with one centre vent."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Front buttons without pulling",
+          "component_id": "double-breasted-front"
+        },
+        {
+          "label": "Stops at the knee",
+          "at": {
+            "view": 0,
+            "point": [
+              330,
+              925
+            ]
+          }
+        },
+        {
+          "label": "Sleeves cover the jacket cuff",
+          "at": {
+            "view": 0,
+            "point": [
+              150,
+              695
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A grey flannel or brown tweed suit, a [[sport-coat]], or a roll-neck or [[crewneck-sweater]] dressed down.",
+          "avoid": "Evening or a funeral; a dark [[crombie-coat]] or [[chesterfield-coat]] is right there."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[grey-flannels]]; dressed down, dark [[selvedge-jeans]] or [[corduroy-trousers]], slim or straight.",
+          "avoid": "Wide trousers bunching under the coat, or black trousers."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Brown, ideally suede: a [[chukka-boot]], [[derby-shoe]] or [[brogue]]. Brown suede [[creeper]]s only if everything else is straight.",
+          "avoid": "Black shoes, which make it look harsh and borrowed."
+        },
+        {
+          "slot": "Colour",
+          "works": "Fawn first, with brown, green, navy and grey around it.",
+          "avoid": "Navy and charcoal work but lose the colour that makes it recognisable."
+        },
+        {
+          "slot": "Front",
+          "works": "Buttoned, collar up and fastened at the throat when properly cold.",
+          "avoid": "Worn open; it flaps about like a dressing gown."
+        }
+      ],
+      "outfit": [
+        "sport-coat",
+        "grey-flannels",
+        "chukka-boot"
+      ],
+      "variants_tell": "Some early ones had fur linings, fur collars or a belt; modern coats sometimes drop the shoulder straps.",
+      "timeline_origin": {
+        "who": "British Army officers",
+        "short": "A 'British-warm' coat in Army use by the Boer War; no single maker invented it."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Fitted at the shoulder, with a waist that shows."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "deepened": true,
+  "verified": false
+}

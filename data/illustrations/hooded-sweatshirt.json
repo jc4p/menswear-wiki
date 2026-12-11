@@ -1,0 +1,566 @@
+{
+  "garment_id": "hooded-sweatshirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "The zip must not cross over the pouch pocket: split the front pouch pocket into two separate halves, one on each side of the centre-front zip, each with its slanted side opening. Keep everything else."
+  ],
+  "status": "approved",
+  "notes": "draws the zip hoodie (entry's closure is CF zip). checked: attached drawcord hood, full CF zip, kangaroo pouch split either side of the zip, raglan sleeves front and back, rib cuffs and rib waistband",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          24,
+          74,
+          494,
+          926
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          74,
+          975,
+          926
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "drawcord-hood",
+        "kind": "collar",
+        "label": "Attached drawcord hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Attached hood sewn to the neckline with a drawcord threaded around the opening and hanging at the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              86,
+              343,
+              515
+            ],
+            "marker": [
+              215,
+              155
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              176,
+              88,
+              342,
+              514
+            ],
+            "refined": true,
+            "crop": [
+              106,
+              96,
+              412,
+              422
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              657,
+              86,
+              824,
+              347
+            ],
+            "marker": [
+              705,
+              210
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              657,
+              88,
+              824,
+              342
+            ],
+            "refined": true,
+            "crop": [
+              629,
+              102,
+              852,
+              340
+            ],
+            "crop_garment": 0.645
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length zipper running vertically down the center front from neckline to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              375,
+              269,
+              891
+            ],
+            "marker": [
+              259,
+              540
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              179,
+              509,
+              339,
+              680
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "kangaroo-pocket",
+        "kind": "pocket",
+        "label": "Kangaroo pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Front pouch pocket split into two matching halves on either side of the center zip, each with a slanted side opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              653,
+              245,
+              836
+            ],
+            "marker": [
+              206,
+              745
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              85,
+              626,
+              308,
+              863
+            ],
+            "crop_garment": 0.975
+          }
+        ]
+      },
+      {
+        "id": "loopback-fleece",
+        "kind": "fabric",
+        "label": "Loopback / fleece-back jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth-faced heavyweight sweatshirt jersey shown throughout the body, sleeves, and hood.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              520,
+              380,
+              630
+            ],
+            "marker": [
+              335,
+              575
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              255,
+              490,
+              415,
+              660
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical rib-knit cuffs finishing both sleeve wrists.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              35,
+              843,
+              102,
+              913
+            ],
+            "marker": [
+              66,
+              878
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              18,
+              767,
+              178,
+              938
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              897,
+              843,
+              965,
+              913
+            ],
+            "marker": [
+              933,
+              878
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              822,
+              767,
+              982,
+              938
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide vertical rib-knit band finishing the bottom hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              827,
+              368,
+              892
+            ],
+            "marker": [
+              325,
+              862
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              130,
+              829,
+              389,
+              892
+            ],
+            "refined": true,
+            "crop": [
+              245,
+              774,
+              405,
+              945
+            ],
+            "crop_garment": 0.622
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              697,
+              828,
+              783,
+              893
+            ],
+            "marker": [
+              740,
+              862
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              611,
+              829,
+              870,
+              892
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              775,
+              820,
+              946
+            ],
+            "crop_garment": 0.68
+          }
+        ]
+      },
+      {
+        "id": "raglan-sleeves",
+        "kind": "detail",
+        "label": "Raglan sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "Long sleeves extending to the neckline with diagonal raglan seams running from the underarms to the collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              35,
+              312,
+              208,
+              859
+            ],
+            "marker": [
+              160,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              0,
+              352,
+              382,
+              759
+            ],
+            "crop_garment": 0.815
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              517,
+              312,
+              694,
+              859
+            ],
+            "marker": [
+              643,
+              420
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              375,
+              332,
+              836,
+              823
+            ],
+            "crop_garment": 0.777
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "russell-crewneck-sweatshirt",
+        "tells": [
+          {
+            "feature": "Attached hood sewn directly to the neckline with no round ribbed crewneck band underneath",
+            "component_id": "drawcord-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              176,
+              88,
+              342,
+              514
+            ],
+            "marker": [
+              215,
+              155
+            ],
+            "crop": [
+              108,
+              97,
+              410,
+              419
+            ],
+            "crop_garment": 0.588,
+            "crop_shared_with": [
+              "track-jacket/Attached hood instead of a ribbed collar neck"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "anorak",
+        "tells": [
+          {
+            "feature": "Knit rib cuffs at the wrists instead of drawstring cuffs",
+            "component_id": "knit-rib-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              35,
+              843,
+              102,
+              913
+            ],
+            "marker": [
+              66,
+              878
+            ],
+            "crop": [
+              18,
+              767,
+              178,
+              938
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "feature": "Knit rib waistband at the hem instead of a drawstring waist",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              829,
+              389,
+              892
+            ],
+            "marker": [
+              325,
+              862
+            ],
+            "crop": [
+              194,
+              775,
+              354,
+              946
+            ],
+            "crop_garment": 0.679
+          }
+        ]
+      },
+      {
+        "garment_id": "track-jacket",
+        "tells": [
+          {
+            "feature": "Attached hood instead of a ribbed collar neck",
+            "component_id": "drawcord-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              176,
+              88,
+              342,
+              514
+            ],
+            "marker": [
+              215,
+              155
+            ],
+            "crop": [
+              108,
+              97,
+              410,
+              419
+            ],
+            "crop_garment": 0.588,
+            "crop_shared_with": [
+              "russell-crewneck-sweatshirt/Attached hood sewn directly to the neckline with no round ribbed crewneck band underneath"
+            ]
+          },
+          {
+            "feature": "Plain sleeves with no stripes running down them",
+            "component_id": "raglan-sleeves",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              35,
+              312,
+              208,
+              859
+            ],
+            "marker": [
+              95,
+              580
+            ],
+            "crop": [
+              0,
+              412,
+              315,
+              748
+            ],
+            "crop_garment": 0.794
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.7,
+      "usage": {
+        "prompt": 4161,
+        "output": 1393,
+        "thinking": 8015
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Plain grey marl heavy cotton fleece over the whole hoodie: hood (outside and the visible inside of the face opening), body, raglan sleeves, both front pocket halves, the rib cuffs and the rib hem, all the same grey marl. No graphics, no logo. The zip and the drawcord as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Buy it heavy and plain, start with grey marl"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a plain grey marl pullover, then navy and black."
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Colour: grey marl first"
+      }
+    ]
+  }
+}

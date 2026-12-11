@@ -1,0 +1,727 @@
+{
+  "garment_id": "lee-101j",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the small horizontal dashed tick marks on either side of the button placket in the front view. Keep the vertical pleats, zig-zag stitching and everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, slanted front yoke, 2 slanted flap chest pockets on yoke, zig-zag placket stitching, pleats beside placket, button cuffs, button waist adjusters on back. Removed invented tick marks beside placket. No branding.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9979
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          20,
+          87,
+          495,
+          911
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          89,
+          979,
+          911
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt-style collar with pointed tips shown at the neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              104,
+              319,
+              274
+            ],
+            "marker": [
+              224,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              196,
+              104,
+              319,
+              274
+            ],
+            "refined": true,
+            "crop": [
+              178,
+              75,
+              338,
+              303
+            ],
+            "crop_garment": 0.779
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              681,
+              104,
+              804,
+              165
+            ],
+            "marker": [
+              742,
+              133
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              680,
+              104,
+              804,
+              165
+            ],
+            "refined": true,
+            "crop": [
+              662,
+              33,
+              822,
+              261
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Six-button center-front placket from collar to waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              243,
+              230,
+              278,
+              829
+            ],
+            "marker": [
+              255,
+              469
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              418,
+              340,
+              645
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zigzag-placket-stitching"
+            ]
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              244,
+              230,
+              277,
+              276
+            ],
+            "marker": [
+              255,
+              253
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              180,
+              139,
+              340,
+              367
+            ],
+            "crop_garment": 0.975,
+            "primary_reason": "anatomy close-up distinct from flap-chest-pocket, button-waist-adjusters, front-pleats, zigzag-placket-stitching, slanted-front-yoke"
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of slanted chest pockets with buttoned flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              352,
+              226,
+              521
+            ],
+            "marker": [
+              187,
+              396
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              107,
+              323,
+              267,
+              550
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is shown buttoned closed; interior lining cannot be seen",
+        "placements": []
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell denim / left-hand-twill-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              548,
+              169,
+              732
+            ],
+            "marker": [
+              150,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              70,
+              526,
+              230,
+              754
+            ],
+            "crop_garment": 0.984,
+            "crop_shared_with": [
+              "left-hand-twill-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "left-hand-twill-denim"
+        ]
+      },
+      {
+        "id": "left-hand-twill-denim",
+        "kind": "fabric",
+        "label": "Left-hand twill denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell denim / left-hand-twill-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              548,
+              169,
+              732
+            ],
+            "marker": [
+              150,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              70,
+              526,
+              230,
+              754
+            ],
+            "crop_garment": 0.984,
+            "crop_shared_with": [
+              "denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "denim"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style buttoned cuffs with sleeve plackets visible on the back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              30,
+              808,
+              97,
+              895
+            ],
+            "marker": [
+              62,
+              852
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              17,
+              682,
+              177,
+              910
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              808,
+              582,
+              895
+            ],
+            "marker": [
+              536,
+              851
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              442,
+              682,
+              602,
+              910
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "button-waist-adjusters",
+        "kind": "hem",
+        "label": "Button waist adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of buttoned adjustment tabs on the back waistband",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              617,
+              770,
+              672,
+              811
+            ],
+            "marker": [
+              644,
+              792
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              564,
+              677,
+              724,
+              904
+            ],
+            "crop_garment": 0.617
+          }
+        ]
+      },
+      {
+        "id": "front-pleats",
+        "kind": "detail",
+        "label": "Front pleats",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of vertical double pleats running beside the front placket to the waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              311,
+              414,
+              344,
+              768
+            ],
+            "marker": [
+              327,
+              615
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              248,
+              480,
+              408,
+              708
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      },
+      {
+        "id": "zigzag-placket-stitching",
+        "kind": "detail",
+        "label": "Zig-zag placket stitching",
+        "visible": true,
+        "status": "local",
+        "reason": "Continuous zig-zag topstitching running down the button placket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              243,
+              550,
+              274,
+              715
+            ],
+            "marker": [
+              258,
+              630
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              245,
+              233,
+              278,
+              769
+            ],
+            "refined": true,
+            "crop": [
+              178,
+              519,
+              338,
+              746
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              244,
+              476,
+              273,
+              569
+            ],
+            "marker": [
+              256,
+              500
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              178,
+              409,
+              338,
+              636
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-front"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "slanted-front-yoke",
+        "kind": "detail",
+        "label": "Slanted front yoke",
+        "visible": true,
+        "status": "local",
+        "reason": "Front yoke seam angling downward from the armholes toward center front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              154,
+              392,
+              396
+            ],
+            "marker": [
+              340,
+              350
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              124,
+              152,
+              391,
+              398
+            ],
+            "refined": true,
+            "crop": [
+              218,
+              118,
+              440,
+              432
+            ],
+            "crop_garment": 0.784
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-type-iii-trucker",
+        "tells": [
+          {
+            "feature": "Slanted front yoke angling down toward center front",
+            "component_id": "slanted-front-yoke",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              152,
+              391,
+              398
+            ],
+            "marker": [
+              340,
+              350
+            ],
+            "crop": [
+              84,
+              33,
+              431,
+              526
+            ],
+            "crop_garment": 0.687,
+            "crop_shared_with": [
+              "levis-type-ii/Slanted front yoke angling down toward center front"
+            ]
+          },
+          {
+            "feature": "Vertical front pleats beside the placket",
+            "component_id": "front-pleats",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              311,
+              414,
+              344,
+              768
+            ],
+            "marker": [
+              327,
+              615
+            ],
+            "crop": [
+              248,
+              480,
+              408,
+              708
+            ],
+            "crop_garment": 0.997
+          },
+          {
+            "feature": "Zig-zag stitching along the button placket",
+            "component_id": "zigzag-placket-stitching",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              233,
+              278,
+              769
+            ],
+            "marker": [
+              258,
+              630
+            ],
+            "crop": [
+              182,
+              443,
+              342,
+              671
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "levis-type-ii/Zig-zag stitching along the button placket"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-type-ii",
+        "tells": [
+          {
+            "feature": "Slanted front yoke angling down toward center front",
+            "component_id": "slanted-front-yoke",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              152,
+              391,
+              398
+            ],
+            "marker": [
+              340,
+              350
+            ],
+            "crop": [
+              84,
+              33,
+              431,
+              526
+            ],
+            "crop_garment": 0.687,
+            "crop_shared_with": [
+              "levis-type-iii-trucker/Slanted front yoke angling down toward center front"
+            ]
+          },
+          {
+            "feature": "Slanted flap chest pockets aligned under the yoke",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              352,
+              226,
+              521
+            ],
+            "marker": [
+              187,
+              396
+            ],
+            "crop": [
+              107,
+              323,
+              267,
+              550
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Zig-zag stitching along the button placket",
+            "component_id": "zigzag-placket-stitching",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              233,
+              278,
+              769
+            ],
+            "marker": [
+              258,
+              630
+            ],
+            "crop": [
+              182,
+              443,
+              342,
+              671
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "levis-type-iii-trucker/Zig-zag stitching along the button placket"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-type-i",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 86.6,
+      "usage": {
+        "prompt": 4452,
+        "output": 1286,
+        "thinking": 10200
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark indigo denim over the whole jacket: body, slanted front yoke, collar, pleats, pocket flaps, waistband with button tabs and cuffs. Unlined, so the inside of the collar and neck is the same denim. The zig-zag stitching on the placket and all topstitching follow the lines already in the drawing, thread as drawn, neutral. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark indigo and let it fade"
+      },
+      {
+        "field": "components.json:denim",
+        "quote": "Twill-woven cotton with indigo-dyed warp"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      },
+      {
+        "field": "editorial.fine_to_change[4]",
+        "quote": "Plain buttons in place of Lee-stamped ones"
+      }
+    ]
+  }
+}

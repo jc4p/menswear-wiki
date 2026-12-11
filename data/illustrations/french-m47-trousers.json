@@ -1,0 +1,605 @@
+{
+  "garment_id": "french-m47-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: high rise, slant front pockets, bellows cargo pocket with button flap on each thigh (mirrored correctly in back view), 2 button-flap back pockets, belt loops, fly, buttoned ankle tabs, full slightly tapered leg.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          159,
+          40,
+          449,
+          962
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          551,
+          38,
+          841,
+          962
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Concealed stitched fly placket with top waistband button on front view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              302,
+              85,
+              326,
+              305
+            ],
+            "marker": [
+              314,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              234,
+              81,
+              394,
+              309
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled front side pocket openings extending from waistband to outer seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              112,
+              228,
+              265
+            ],
+            "marker": [
+              208,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              129,
+              75,
+              289,
+              302
+            ],
+            "crop_garment": 0.607
+          }
+        ]
+      },
+      {
+        "id": "cargo-pocket",
+        "kind": "pocket",
+        "label": "Cargo pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Large bellowed side-thigh pockets with buttoned flaps visible from front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              173,
+              315,
+              227,
+              520
+            ],
+            "marker": [
+              198,
+              415
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              120,
+              304,
+              280,
+              531
+            ],
+            "crop_garment": 0.643
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              564,
+              315,
+              618,
+              520
+            ],
+            "marker": [
+              590,
+              415
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              511,
+              304,
+              671,
+              531
+            ],
+            "crop_garment": 0.637
+          }
+        ]
+      },
+      {
+        "id": "button-flap-back-pocket",
+        "kind": "pocket",
+        "label": "Button-flap back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of pointed buttoned flap pockets across the upper seat on back view",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              597,
+              159,
+              672,
+              217
+            ],
+            "marker": [
+              634,
+              192
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              554,
+              74,
+              714,
+              302
+            ],
+            "crop_garment": 0.814
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-twill / herringbone-twill apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              580,
+              275,
+              740
+            ],
+            "marker": [
+              235,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              155,
+              546,
+              315,
+              774
+            ],
+            "crop_garment": 0.739,
+            "crop_shared_with": [
+              "herringbone-twill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "herringbone-twill"
+        ]
+      },
+      {
+        "id": "herringbone-twill",
+        "kind": "fabric",
+        "label": "Herringbone twill (HBT)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-twill / herringbone-twill apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              580,
+              275,
+              740
+            ],
+            "marker": [
+              235,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              155,
+              546,
+              315,
+              774
+            ],
+            "crop_garment": 0.739,
+            "crop_shared_with": [
+              "cotton-twill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-twill"
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Deep upper block from high waistband down to crotch intersection",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              56,
+              408,
+              362
+            ],
+            "marker": [
+              265,
+              145
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              164,
+              12,
+              444,
+              410
+            ],
+            "crop_garment": 0.73
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Five vertical loops around the waistband, two in front and three in back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              76,
+              264,
+              135
+            ],
+            "marker": [
+              257,
+              105
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              178,
+              0,
+              338,
+              228
+            ],
+            "crop_garment": 0.666
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              690,
+              54,
+              702,
+              114
+            ],
+            "marker": [
+              696,
+              84
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              616,
+              0,
+              776,
+              228
+            ],
+            "crop_garment": 0.751
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Broad trouser legs maintaining full width from thigh down to the hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              530,
+              439,
+              945
+            ],
+            "marker": [
+              377,
+              730
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              539,
+              514,
+              929
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs remain wide straight down to the hem rather than tapering",
+        "placements": []
+      },
+      {
+        "id": "ankle-button-tabs",
+        "kind": "hem",
+        "label": "Buttoned ankle tabs",
+        "visible": true,
+        "status": "local",
+        "reason": "Pointed buttoned adjuster tabs sewn just above each leg opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              848,
+              222,
+              895
+            ],
+            "marker": [
+              200,
+              872
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              125,
+              754,
+              285,
+              981
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              558,
+              848,
+              610,
+              895
+            ],
+            "marker": [
+              588,
+              872
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              511,
+              747,
+              671,
+              975
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-65-field-trousers",
+        "tells": [
+          {
+            "feature": "deep slash front pockets cut like a chino's",
+            "component_id": "slant-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              112,
+              228,
+              265
+            ],
+            "marker": [
+              208,
+              188
+            ],
+            "crop": [
+              129,
+              75,
+              289,
+              302
+            ],
+            "crop_garment": 0.607
+          },
+          {
+            "feature": "buttoned tab just above each leg opening",
+            "component_id": "ankle-button-tabs",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              848,
+              222,
+              895
+            ],
+            "marker": [
+              200,
+              872
+            ],
+            "crop": [
+              125,
+              754,
+              285,
+              981
+            ],
+            "crop_garment": 0.594,
+            "crop_shared_with": [
+              "french-m64-trousers/buttoned ankle tabs instead of drawcords"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "french-m64-trousers",
+        "tells": [
+          {
+            "feature": "buttoned ankle tabs instead of drawcords",
+            "component_id": "ankle-button-tabs",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              848,
+              222,
+              895
+            ],
+            "marker": [
+              200,
+              872
+            ],
+            "crop": [
+              125,
+              754,
+              285,
+              981
+            ],
+            "crop_garment": 0.594,
+            "crop_shared_with": [
+              "m-65-field-trousers/buttoned tab just above each leg opening"
+            ]
+          },
+          {
+            "feature": "two flapped back pockets instead of a single buttoned back pocket",
+            "component_id": "button-flap-back-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              597,
+              159,
+              793,
+              217
+            ],
+            "marker": [
+              634,
+              192
+            ],
+            "crop": [
+              605,
+              74,
+              765,
+              302
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 49.4,
+      "usage": {
+        "prompt": 4341,
+        "output": 1984,
+        "thinking": 5538
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in matte olive-khaki cotton herringbone twill: both legs, waistband, belt loops, the side bellows cargo pockets and flaps, the flapped back pockets and the ankle tabs all the same olive-khaki. The herringbone is a subtle tonal texture within the olive-khaki, not a contrasting pattern. The inside of the waistband and the bellows gussets in the same olive-khaki, slightly darker in shadow. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "high-rise and full-cut in olive-khaki cotton twill or herringbone"
+      },
+      {
+        "field": "summary",
+        "quote": "Start with the late, slightly tapered cut in herringbone"
+      },
+      {
+        "field": "editorial.keep[4]",
+        "quote": "Matte cloth with some texture; olive or khaki herringbone is the version to start with"
+      }
+    ]
+  }
+}

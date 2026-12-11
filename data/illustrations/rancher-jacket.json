@@ -1,0 +1,726 @@
+{
+  "garment_id": "rancher-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the buttons and button tabs on both sleeve cuffs so the cuffs match the front view (plain cuffs with fur-out edge). Also remove the small button and buttonhole slot drawn on the collar/lapel in the front view."
+  ],
+  "status": "approved",
+  "notes": "checked: suede-out sheepskin version, wide shearling collar, 4-button front, fur-out edge trim on front/cuffs/hem, western yokes front and back, 2 flap patch chest pockets, 2 welt slash pockets; edit 1 removed invented cuff button tabs and lapel button",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9973
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          29,
+          85,
+          494,
+          915
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          85,
+          971,
+          915
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "shearling-collar",
+        "kind": "collar",
+        "label": "Shearling collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide fold-down wool shearling collar turning into lapels at the front and wrapping the neck in back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              98,
+              349,
+              375
+            ],
+            "marker": [
+              200,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              174,
+              100,
+              349,
+              368
+            ],
+            "refined": true,
+            "crop": [
+              135,
+              56,
+              388,
+              417
+            ],
+            "crop_garment": 0.751
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              658,
+              98,
+              818,
+              188
+            ],
+            "marker": [
+              738,
+              145
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              659,
+              100,
+              817,
+              188
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              28,
+              820,
+              262
+            ],
+            "crop_garment": 0.612
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front placket fastened with four evenly spaced buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              241,
+              360,
+              276,
+              898
+            ],
+            "marker": [
+              260,
+              522
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              178,
+              481,
+              338,
+              709
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "toggle-and-loop-closure",
+        "kind": "closure",
+        "label": "Toggle-and-loop closure",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket uses a button front closure rather than toggles and loops.",
+        "placements": []
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of external chest patch pockets with pointed buttoned flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              393,
+              231,
+              555
+            ],
+            "marker": [
+              193,
+              475
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              114,
+              360,
+              274,
+              588
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "welt-slash-pocket",
+        "kind": "pocket",
+        "label": "Welt slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled welt hand pockets on the lower front body.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              616,
+              186,
+              789
+            ],
+            "marker": [
+              165,
+              703
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              85,
+              589,
+              245,
+              816
+            ],
+            "crop_garment": 0.951
+          }
+        ]
+      },
+      {
+        "id": "shearling-lining",
+        "kind": "lining",
+        "label": "Shearling lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Textured cream wool sheepskin lining visible inside the open neckline.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              113,
+              301,
+              314
+            ],
+            "marker": [
+              261,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              170,
+              83,
+              353,
+              344
+            ],
+            "crop_garment": 0.837
+          }
+        ]
+      },
+      {
+        "id": "blanket-lining",
+        "kind": "lining",
+        "label": "Blanket lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Lining is wool shearling rather than woven blanket cloth.",
+        "placements": []
+      },
+      {
+        "id": "sheepskin-shearling",
+        "kind": "fabric",
+        "label": "Sheepskin shearling",
+        "visible": true,
+        "status": "global",
+        "reason": "Brown suede-side sheepskin leather shell with wool side facing inward throughout.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              565,
+              333,
+              685
+            ],
+            "marker": [
+              306,
+              625
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              228,
+              511,
+              388,
+              739
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Outer shell is brown suede sheepskin rather than cotton duck canvas.",
+        "placements": []
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No ribbed corduroy fabric is shown on the jacket.",
+        "placements": []
+      },
+      {
+        "id": "western-yoke",
+        "kind": "detail",
+        "label": "Western yoke",
+        "visible": true,
+        "status": "local",
+        "reason": "Pointed western yoke seam across the upper back and both front shoulders.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              601,
+              172,
+              875,
+              364
+            ],
+            "marker": [
+              738,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              600,
+              172,
+              875,
+              362
+            ],
+            "refined": true,
+            "crop": [
+              562,
+              12,
+              914,
+              511
+            ],
+            "crop_garment": 0.65
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              172,
+              398,
+              362
+            ],
+            "marker": [
+              355,
+              315
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              285,
+              173,
+              398,
+              359
+            ],
+            "refined": true,
+            "crop": [
+              253,
+              144,
+              427,
+              390
+            ],
+            "crop_garment": 0.83
+          }
+        ]
+      },
+      {
+        "id": "fur-out-edge-trim",
+        "kind": "detail",
+        "label": "Fur-out edge trim",
+        "visible": true,
+        "status": "local",
+        "reason": "Visible wool fleece edge border trimming the hem, front placket edge, and sleeve cuffs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              866,
+              238,
+              902
+            ],
+            "marker": [
+              195,
+              885
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "box_first_pass": [
+              129,
+              864,
+              394,
+              900
+            ],
+            "refined": true,
+            "crop": [
+              123,
+              751,
+              283,
+              979
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              690,
+              876,
+              786,
+              902
+            ],
+            "marker": [
+              738,
+              890
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "box_first_pass": [
+              606,
+              864,
+              870,
+              900
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              762,
+              818,
+              990
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "b-3-shearling-jacket",
+        "tells": [
+          {
+            "feature": "hip-length body",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              129,
+              740,
+              394,
+              900
+            ],
+            "marker": [
+              315,
+              840
+            ],
+            "crop": [
+              134,
+              646,
+              382,
+              1000
+            ],
+            "crop_garment": 0.702,
+            "crop_shared_with": [
+              "levis-type-iii-trucker/hip-length body"
+            ]
+          },
+          {
+            "feature": "fold-down shearling collar",
+            "component_id": "shearling-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              100,
+              349,
+              368
+            ],
+            "marker": [
+              200,
+              210
+            ],
+            "crop": [
+              139,
+              60,
+              384,
+              408
+            ],
+            "crop_garment": 0.759,
+            "crop_shared_with": [
+              "barn-jacket/shearling collar",
+              "mackinaw-jacket/shearling collar"
+            ]
+          },
+          {
+            "feature": "button-front closure",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              241,
+              360,
+              276,
+              898
+            ],
+            "marker": [
+              260,
+              522
+            ],
+            "crop": [
+              178,
+              481,
+              338,
+              709
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "barn-jacket",
+        "tells": [
+          {
+            "feature": "shearling collar",
+            "component_id": "shearling-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              100,
+              349,
+              368
+            ],
+            "marker": [
+              200,
+              210
+            ],
+            "crop": [
+              139,
+              60,
+              384,
+              408
+            ],
+            "crop_garment": 0.759,
+            "crop_shared_with": [
+              "b-3-shearling-jacket/fold-down shearling collar",
+              "mackinaw-jacket/shearling collar"
+            ]
+          },
+          {
+            "feature": "sheepskin shearling lining",
+            "component_id": "shearling-lining",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              113,
+              301,
+              314
+            ],
+            "marker": [
+              261,
+              220
+            ],
+            "crop": [
+              170,
+              83,
+              353,
+              344
+            ],
+            "crop_garment": 0.837,
+            "crop_shared_with": [
+              "mackinaw-jacket/sheepskin shearling lining"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-type-iii-trucker",
+        "tells": [
+          {
+            "feature": "hip-length body",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              129,
+              740,
+              394,
+              900
+            ],
+            "marker": [
+              315,
+              840
+            ],
+            "crop": [
+              134,
+              646,
+              382,
+              1000
+            ],
+            "crop_garment": 0.702,
+            "crop_shared_with": [
+              "b-3-shearling-jacket/hip-length body"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "mackinaw-jacket",
+        "tells": [
+          {
+            "feature": "shearling collar",
+            "component_id": "shearling-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              100,
+              349,
+              368
+            ],
+            "marker": [
+              200,
+              210
+            ],
+            "crop": [
+              139,
+              60,
+              384,
+              408
+            ],
+            "crop_garment": 0.759,
+            "crop_shared_with": [
+              "b-3-shearling-jacket/fold-down shearling collar",
+              "barn-jacket/shearling collar"
+            ]
+          },
+          {
+            "feature": "sheepskin shearling lining",
+            "component_id": "shearling-lining",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              113,
+              301,
+              314
+            ],
+            "marker": [
+              261,
+              220
+            ],
+            "crop": [
+              170,
+              83,
+              353,
+              344
+            ],
+            "crop_garment": 0.837,
+            "crop_shared_with": [
+              "barn-jacket/sheepskin shearling lining"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 68.9,
+      "usage": {
+        "prompt": 4590,
+        "output": 1751,
+        "thinking": 8487
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown rough-out suede over the whole outside: body, Western yokes front and back, sleeves, flapped chest pockets and slash pocket welts. Cream shearling wool on the big collar and lapels, and the same cream wool where the drawing shows fleece along the front edges, cuffs and hem, and inside the neck opening (the wool side of the sheepskin turned in). Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "The best version is dark brown rough-out with a cream collar"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark brown suede and a cream collar"
+      },
+      {
+        "field": "summary",
+        "quote": "suede side out and wool side in"
+      },
+      {
+        "field": "components.json:shearling-collar",
+        "quote": "looks like the lining has spilled over"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "some leave the wool showing along the seams, cuffs and edges"
+      }
+    ]
+  }
+}

@@ -1,0 +1,726 @@
+{
+  "garment_id": "british-warm",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Draw the six front buttons as domed plaited leather buttons (a small woven cross-hatch pattern inside each circle), and the epaulet buttons the same way. Remove the small stray dashed rectangle at the front hem bottom right."
+  ],
+  "status": "approved",
+  "notes": "checked: DB 6 buttons (2x3) drawn as plaited leather, peak lapels, epaulets with buttons front and back, welt breast pocket on wearer's L, 2 flap hip pockets, centre vent, knee length, no belt. Fixed: leather-button texture, stray hem mark.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9955
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          107,
+          48,
+          472,
+          952
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          528,
+          48,
+          893,
+          951
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide pointed peak lapels sweeping upward toward the shoulders on the front view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              138,
+              367,
+              478
+            ],
+            "marker": [
+              315,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              253,
+              171,
+              366,
+              460
+            ],
+            "refined": true,
+            "crop": [
+              155,
+              90,
+              461,
+              526
+            ],
+            "crop_garment": 0.842
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide overlapping front closure fastened with two parallel columns of three buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              232,
+              348,
+              348,
+              610
+            ],
+            "marker": [
+              292,
+              477
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              170,
+              309,
+              410,
+              649
+            ],
+            "crop_garment": 0.956
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal jetted hip pockets with rectangular flaps on the front view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              343,
+              543,
+              394,
+              602
+            ],
+            "marker": [
+              369,
+              572
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              288,
+              459,
+              448,
+              686
+            ],
+            "crop_garment": 0.94
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single angled welt pocket on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              327,
+              283,
+              376,
+              323
+            ],
+            "marker": [
+              352,
+              303
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              272,
+              189,
+              432,
+              417
+            ],
+            "crop_garment": 0.978
+          }
+        ]
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "Heavy smooth matte wool melton cloth rendered uniformly across the coat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              650,
+              385,
+              860
+            ],
+            "marker": [
+              330,
+              755
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              234,
+              618,
+              426,
+              892
+            ],
+            "crop_garment": 0.885
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Single vertical vent with stitched overlap at the centre back hem",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              687,
+              678,
+              712,
+              936
+            ],
+            "marker": [
+              700,
+              810
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              620,
+              696,
+              780,
+              924
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned shoulder straps along both shoulders visible from front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              350,
+              113,
+              405,
+              175
+            ],
+            "marker": [
+              380,
+              141
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              283,
+              37,
+              443,
+              264
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              770,
+              113,
+              825,
+              174
+            ],
+            "marker": [
+              800,
+              142
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              703,
+              37,
+              863,
+              264
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "leather-buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "leather-buttons",
+        "kind": "detail",
+        "label": "Plaited leather buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Domed woven plaited leather buttons on the six-button front and shoulder straps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              312,
+              463,
+              328,
+              491
+            ],
+            "marker": [
+              320,
+              477
+            ],
+            "primary": false,
+            "count_in_view": 8,
+            "crop": [
+              240,
+              363,
+              400,
+              591
+            ],
+            "crop_garment": 0.969
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              775,
+              115,
+              790,
+              134
+            ],
+            "marker": [
+              782,
+              124
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              695,
+              30,
+              855,
+              257
+            ],
+            "crop_garment": 0.602,
+            "primary_reason": "anatomy close-up distinct from peak-lapels, double-breasted-front, flap-pockets, centre-vent, epaulets",
+            "crop_shared_with": [
+              "epaulets"
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "peacoat",
+        "tells": [
+          {
+            "feature": "knee-length hem",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              176,
+              780,
+              403,
+              938
+            ],
+            "marker": [
+              290,
+              915
+            ],
+            "crop": [
+              189,
+              712,
+              391,
+              1000
+            ],
+            "crop_garment": 0.761,
+            "crop_shared_with": [
+              "greatcoat/shorter knee-length hem"
+            ]
+          },
+          {
+            "feature": "flap hip pockets",
+            "component_id": "flap-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              343,
+              543,
+              394,
+              602
+            ],
+            "marker": [
+              369,
+              572
+            ],
+            "crop": [
+              288,
+              459,
+              448,
+              686
+            ],
+            "crop_garment": 0.94,
+            "crop_shared_with": [
+              "polo-coat/flap hip pockets"
+            ]
+          },
+          {
+            "feature": "shoulder straps",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              350,
+              113,
+              405,
+              175
+            ],
+            "marker": [
+              380,
+              141
+            ],
+            "crop": [
+              283,
+              37,
+              443,
+              264
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "polo-coat/shoulder straps"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "greatcoat",
+        "tells": [
+          {
+            "feature": "shorter knee-length hem",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              176,
+              780,
+              403,
+              938
+            ],
+            "marker": [
+              290,
+              915
+            ],
+            "crop": [
+              189,
+              712,
+              391,
+              1000
+            ],
+            "crop_garment": 0.761,
+            "crop_shared_with": [
+              "peacoat/knee-length hem"
+            ]
+          },
+          {
+            "feature": "plaited leather buttons",
+            "component_id": "leather-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              312,
+              463,
+              328,
+              491
+            ],
+            "marker": [
+              320,
+              477
+            ],
+            "crop": [
+              240,
+              363,
+              400,
+              591
+            ],
+            "crop_garment": 0.969,
+            "crop_shared_with": [
+              "crombie-coat/visible plaited leather buttons"
+            ]
+          },
+          {
+            "feature": "single back vent",
+            "component_id": "centre-vent",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              687,
+              678,
+              712,
+              936
+            ],
+            "marker": [
+              700,
+              810
+            ],
+            "crop": [
+              620,
+              696,
+              780,
+              924
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "polo-coat",
+        "tells": [
+          {
+            "feature": "flap hip pockets",
+            "component_id": "flap-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              343,
+              543,
+              394,
+              602
+            ],
+            "marker": [
+              369,
+              572
+            ],
+            "crop": [
+              288,
+              459,
+              448,
+              686
+            ],
+            "crop_garment": 0.94,
+            "crop_shared_with": [
+              "peacoat/flap hip pockets"
+            ]
+          },
+          {
+            "feature": "plain sleeve cuffs",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              409,
+              665,
+              464,
+              708
+            ],
+            "marker": [
+              436,
+              688
+            ],
+            "crop": [
+              335,
+              573,
+              495,
+              800
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "feature": "shoulder straps",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              350,
+              113,
+              405,
+              175
+            ],
+            "marker": [
+              380,
+              141
+            ],
+            "crop": [
+              283,
+              37,
+              443,
+              264
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "peacoat/shoulder straps"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "crombie-coat",
+        "tells": [
+          {
+            "feature": "double-breasted front",
+            "component_id": "double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              232,
+              348,
+              348,
+              610
+            ],
+            "marker": [
+              292,
+              477
+            ],
+            "crop": [
+              170,
+              309,
+              410,
+              649
+            ],
+            "crop_garment": 0.956
+          },
+          {
+            "feature": "peak lapels",
+            "component_id": "peak-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              171,
+              366,
+              460
+            ],
+            "marker": [
+              315,
+              245
+            ],
+            "crop": [
+              177,
+              128,
+              442,
+              503
+            ],
+            "crop_garment": 0.94
+          },
+          {
+            "feature": "visible plaited leather buttons",
+            "component_id": "leather-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              312,
+              463,
+              328,
+              491
+            ],
+            "marker": [
+              320,
+              477
+            ],
+            "crop": [
+              240,
+              363,
+              400,
+              591
+            ],
+            "crop_garment": 0.969,
+            "crop_shared_with": [
+              "greatcoat/plaited leather buttons"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of double-breasted-front and leather-buttons within 3% in view 0",
+      "markers of epaulets and leather-buttons within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 63.3,
+      "usage": {
+        "prompt": 4344,
+        "output": 1401,
+        "thinking": 8285
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole coat (body, sleeves, peak lapels, shoulder straps, pocket flaps and breast welt) in heavy fawn wool melton, one even colour. The six front buttons and the shoulder-strap buttons are plaited leather buttons in a brown leather tone.",
+    "sources": [
+      {
+        "field": "editorial.keep[5]",
+        "quote": "Heavy, dense melton in fawn, khaki or taupe. Fawn is the one to start with."
+      },
+      {
+        "field": "summary",
+        "quote": "plaited leather buttons"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "Plaited leather buttons"
+      }
+    ]
+  }
+}

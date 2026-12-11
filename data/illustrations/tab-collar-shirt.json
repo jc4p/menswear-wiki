@@ -1,0 +1,503 @@
+{
+  "garment_id": "tab-collar-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Front view: a narrow point collar, closed at the neck with the top button fastened, the two collar points fairly long and close together. A small horizontal fabric strip (the tab) is drawn bridging from the inner edge of the left collar point to the inner edge of the right collar point, about one third of the way up from the point tips, with a small snap where the two halves meet at centre; nothing else at the neck. White inside the neck, no grey fill. Back view: plain back with a yoke seam, no pleats or fold lines.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: point collar with horizontal tab bridging the points below the collar button with centre snap, CF button placket, button cuffs, shirttail hem, plain back with yoke",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9961
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          26,
+          142,
+          496,
+          858
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          503,
+          142,
+          974,
+          858
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "tab-collar",
+        "kind": "collar",
+        "label": "Tab collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow point collar with a small horizontal snapped fabric tab bridging the inner collar edges",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              154,
+              326,
+              292
+            ],
+            "marker": [
+              261,
+              269
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              198,
+              155,
+              324,
+              290
+            ],
+            "refined": true,
+            "crop": [
+              176,
+              133,
+              346,
+              313
+            ],
+            "crop_garment": 0.77
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              674,
+              154,
+              804,
+              206
+            ],
+            "marker": [
+              739,
+              180
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              676,
+              155,
+              802,
+              205
+            ],
+            "refined": true,
+            "crop": [
+              659,
+              102,
+              819,
+              273
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front placket fastened with evenly spaced buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              238,
+              274,
+              824
+            ],
+            "marker": [
+              261,
+              466
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              181,
+              435,
+              341,
+              606
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / oxford-cloth apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              340,
+              375,
+              560
+            ],
+            "marker": [
+              332,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              222,
+              332,
+              443,
+              568
+            ],
+            "crop_garment": 0.991,
+            "crop_shared_with": [
+              "oxford-cloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "oxford-cloth"
+        ]
+      },
+      {
+        "id": "oxford-cloth",
+        "kind": "fabric",
+        "label": "Oxford cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / oxford-cloth apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              340,
+              375,
+              560
+            ],
+            "marker": [
+              332,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              222,
+              332,
+              443,
+              568
+            ],
+            "crop_garment": 0.991,
+            "crop_shared_with": [
+              "cotton-poplin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-button shirt cuffs with visible button closure on the back view",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              746,
+              580,
+              818
+            ],
+            "marker": [
+              542,
+              782
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              494,
+              668,
+              654,
+              839
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              36,
+              746,
+              102,
+              818
+            ],
+            "marker": [
+              69,
+              782
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              18,
+              668,
+              178,
+              839
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "french-cuff",
+        "kind": "cuff",
+        "label": "French cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Single button cuffs are drawn rather than folded French cuffs",
+        "placements": []
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved bottom hem dropping lower at front and back than at the side seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              128,
+              772,
+              394,
+              846
+            ],
+            "marker": [
+              200,
+              818
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              168,
+              713,
+              348,
+              905
+            ],
+            "crop_garment": 0.655
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              605,
+              772,
+              872,
+              846
+            ],
+            "marker": [
+              739,
+              838
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              649,
+              713,
+              829,
+              905
+            ],
+            "crop_garment": 0.655
+          }
+        ]
+      },
+      {
+        "id": "collar-stays",
+        "kind": "detail",
+        "label": "Collar stays",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Internal stays inside the underside of the collar points are not visible",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "club-collar-shirt",
+        "tells": [
+          {
+            "feature": "Horizontal fabric tab with central snap bridging the inner edges of the collar points",
+            "component_id": "tab-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              237,
+              256,
+              285,
+              283
+            ],
+            "marker": [
+              261,
+              269
+            ],
+            "crop": [
+              181,
+              184,
+              341,
+              355
+            ],
+            "crop_garment": 0.973,
+            "crop_shared_with": [
+              "point-collar-dress-shirt/Fabric tab bridging the inner collar edges beneath the neck button"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "brooks-brothers-ocbd",
+        "tells": [
+          {
+            "feature": "Close-set narrow collar points pulled inward with no button-down buttons on the shirt front",
+            "component_id": "tab-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              155,
+              324,
+              290
+            ],
+            "marker": [
+              229,
+              260
+            ],
+            "crop": [
+              179,
+              135,
+              343,
+              310
+            ],
+            "crop_garment": 0.783,
+            "crop_shared_with": [
+              "point-collar-dress-shirt/Narrow collar points drawn in tightly together"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "point-collar-dress-shirt",
+        "tells": [
+          {
+            "feature": "Fabric tab bridging the inner collar edges beneath the neck button",
+            "component_id": "tab-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              237,
+              256,
+              285,
+              283
+            ],
+            "marker": [
+              261,
+              269
+            ],
+            "crop": [
+              181,
+              184,
+              341,
+              355
+            ],
+            "crop_garment": 0.973,
+            "crop_shared_with": [
+              "club-collar-shirt/Horizontal fabric tab with central snap bridging the inner edges of the collar points"
+            ]
+          },
+          {
+            "feature": "Narrow collar points drawn in tightly together",
+            "component_id": "tab-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              155,
+              324,
+              290
+            ],
+            "marker": [
+              291,
+              260
+            ],
+            "crop": [
+              179,
+              135,
+              343,
+              310
+            ],
+            "crop_garment": 0.783,
+            "crop_shared_with": [
+              "brooks-brothers-ocbd/Close-set narrow collar points pulled inward with no button-down buttons on the shirt front"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 47.9,
+      "usage": {
+        "prompt": 4314,
+        "output": 948,
+        "thinking": 5789
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White cotton poplin over the whole shirt: body, sleeves, collar and the collar tab, placket, cuffs and back yoke. The tab fastener and buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with white or pale blue poplin"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "Poplin for town"
+      }
+    ]
+  }
+}

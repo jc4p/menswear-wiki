@@ -1,0 +1,671 @@
+{
+  "garment_id": "creeper",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: thick flat crepe sole, interlaced (woven) apron strip around the toe, open lacing through 2 D-rings per side, round toe",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9973
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          82,
+          278,
+          598,
+          725
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          671,
+          50,
+          883,
+          954
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "matte velvety charcoal upper indicates napped suede leather",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              385,
+              425,
+              535,
+              560
+            ],
+            "marker": [
+              455,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              362,
+              354,
+              558,
+              631
+            ],
+            "crop_garment": 0.929
+          }
+        ]
+      },
+      {
+        "id": "full-grain-leather",
+        "kind": "fabric",
+        "label": "Full-grain leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "matte velvety suede finish shown rather than smooth full-grain leather",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched leather welt strip runs around the upper-to-sole join",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              380,
+              566,
+              540,
+              620
+            ],
+            "marker": [
+              455,
+              590
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              95,
+              552,
+              588,
+              635
+            ],
+            "refined": true,
+            "crop": [
+              380,
+              479,
+              540,
+              707
+            ],
+            "crop_garment": 0.98
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              715,
+              65,
+              825,
+              126
+            ],
+            "marker": [
+              770,
+              81
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              680,
+              68,
+              874,
+              937
+            ],
+            "refined": true,
+            "crop": [
+              690,
+              12,
+              850,
+              239
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "crepe-sole",
+        "kind": "sole",
+        "label": "Crepe sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick flat honey-colored natural crepe platform sole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              88,
+              562,
+              592,
+              712
+            ],
+            "marker": [
+              350,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              91,
+              566,
+              589,
+              709
+            ],
+            "refined": true,
+            "crop": [
+              200,
+              442,
+              475,
+              832
+            ],
+            "crop_garment": 0.67
+          }
+        ]
+      },
+      {
+        "id": "air-cushioned-sole",
+        "kind": "sole",
+        "label": "Air-cushioned sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "thick natural crepe sole shown instead of a PVC air-cushioned sole",
+        "placements": []
+      },
+      {
+        "id": "round-toe",
+        "kind": "toe",
+        "label": "Round toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smoothly curved rounded toe profile",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              105,
+              474,
+              220,
+              585
+            ],
+            "marker": [
+              122,
+              532
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              82,
+              416,
+              242,
+              643
+            ],
+            "crop_garment": 0.65,
+            "primary_reason": "anatomy close-up distinct from crepe-sole, open-lacing, d-ring-lacing, interlace-apron"
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              695,
+              90,
+              855,
+              230
+            ],
+            "marker": [
+              770,
+              116
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              687,
+              32,
+              863,
+              284
+            ],
+            "crop_garment": 0.665
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "derby-style quarter facings sewn on top of the vamp with an open throat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              280,
+              302,
+              395,
+              522
+            ],
+            "marker": [
+              296,
+              490
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              282,
+              305,
+              405,
+              518
+            ],
+            "refined": true,
+            "crop": [
+              237,
+              269,
+              438,
+              555
+            ],
+            "crop_garment": 0.678
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              388,
+              850,
+              572
+            ],
+            "marker": [
+              722,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              701,
+              388,
+              852,
+              575
+            ],
+            "refined": true,
+            "crop": [
+              678,
+              341,
+              872,
+              619
+            ],
+            "crop_garment": 0.884,
+            "crop_shared_with": [
+              "d-ring-lacing"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "d-ring-lacing",
+        "kind": "lacing",
+        "label": "D-ring lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "laces threaded through two metal D-rings stitched on leather tabs per side",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              284,
+              302,
+              392,
+              488
+            ],
+            "marker": [
+              313,
+              432
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              298,
+              306,
+              390,
+              485
+            ],
+            "refined": true,
+            "crop": [
+              253,
+              274,
+              423,
+              516
+            ],
+            "crop_garment": 0.681
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              704,
+              418,
+              845,
+              572
+            ],
+            "marker": [
+              815,
+              436
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              706,
+              422,
+              842,
+              569
+            ],
+            "refined": true,
+            "crop": [
+              683,
+              365,
+              866,
+              625
+            ],
+            "crop_garment": 0.906,
+            "crop_shared_with": [
+              "open-lacing"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "interlace-apron",
+        "kind": "upper",
+        "label": "Interlaced apron",
+        "visible": true,
+        "status": "local",
+        "reason": "braided leather strip woven along the U-shaped apron seam on the vamp",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              132,
+              480,
+              279,
+              528
+            ],
+            "marker": [
+              210,
+              513
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              126,
+              390,
+              286,
+              618
+            ],
+            "crop_garment": 0.692
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              708,
+              138,
+              840,
+              384
+            ],
+            "marker": [
+              819,
+              255
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              662,
+              101,
+              886,
+              421
+            ],
+            "crop_garment": 0.744
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "desert-boot",
+        "tells": [
+          {
+            "feature": "thick flat crepe sole",
+            "component_id": "crepe-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              91,
+              566,
+              589,
+              709
+            ],
+            "marker": [
+              350,
+              660
+            ],
+            "crop": [
+              207,
+              452,
+              469,
+              823
+            ],
+            "crop_garment": 0.682,
+            "crop_shared_with": [
+              "derby-shoe/one thick flat slab of crepe without a separate heel"
+            ]
+          },
+          {
+            "feature": "woven interlaced strip across the toe",
+            "component_id": "interlace-apron",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              708,
+              138,
+              840,
+              384
+            ],
+            "marker": [
+              819,
+              255
+            ],
+            "crop": [
+              662,
+              101,
+              886,
+              421
+            ],
+            "crop_garment": 0.744,
+            "crop_shared_with": [
+              "derby-shoe/interlaced strip across the apron"
+            ]
+          },
+          {
+            "feature": "D-ring lacing",
+            "component_id": "d-ring-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              298,
+              306,
+              390,
+              485
+            ],
+            "marker": [
+              313,
+              432
+            ],
+            "crop": [
+              262,
+              279,
+              426,
+              512
+            ],
+            "crop_garment": 0.705,
+            "crop_shared_with": [
+              "derby-shoe/D-ring lacing"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "derby-shoe",
+        "tells": [
+          {
+            "feature": "one thick flat slab of crepe without a separate heel",
+            "component_id": "crepe-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              91,
+              566,
+              589,
+              709
+            ],
+            "marker": [
+              350,
+              660
+            ],
+            "crop": [
+              207,
+              452,
+              469,
+              823
+            ],
+            "crop_garment": 0.682,
+            "crop_shared_with": [
+              "desert-boot/thick flat crepe sole"
+            ]
+          },
+          {
+            "feature": "interlaced strip across the apron",
+            "component_id": "interlace-apron",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              708,
+              138,
+              840,
+              384
+            ],
+            "marker": [
+              819,
+              255
+            ],
+            "crop": [
+              662,
+              101,
+              886,
+              421
+            ],
+            "crop_garment": 0.744,
+            "crop_shared_with": [
+              "desert-boot/woven interlaced strip across the toe"
+            ]
+          },
+          {
+            "feature": "D-ring lacing",
+            "component_id": "d-ring-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              298,
+              306,
+              390,
+              485
+            ],
+            "marker": [
+              313,
+              432
+            ],
+            "crop": [
+              262,
+              279,
+              426,
+              512
+            ],
+            "crop_garment": 0.705,
+            "crop_shared_with": [
+              "desert-boot/D-ring lacing"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 89.6,
+      "usage": {
+        "prompt": 4366,
+        "output": 1236,
+        "thinking": 11014
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black suede for the whole upper: apron, vamp, quarters, heel and the woven interlace strip across the toe, all black. The thick, flat slab sole in natural crepe, its own honey colour. The two D-rings in plain metal. Laces as drawn, neutral. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black suede."
+      },
+      {
+        "field": "summary",
+        "quote": "In black suede under short, narrow trousers"
+      },
+      {
+        "field": "origin.text",
+        "quote": "a thick sole of natural 'plantation crepe'"
+      },
+      {
+        "field": "components.json:crepe-sole",
+        "quote": "crinkled natural rubber latex, honey-colored"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "laces through two metal D-rings"
+      }
+    ]
+  }
+}

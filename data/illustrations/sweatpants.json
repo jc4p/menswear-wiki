@@ -1,0 +1,495 @@
+{
+  "garment_id": "sweatpants",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Replace the scribbly squiggle texture in the waistband in both views with neat, evenly spaced short vertical gathering lines. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: elastic drawstring waist with mock fly stitching, side-seam pockets, crotch gusset, tapered leg, ribbed ankle cuffs; waistband gathers drawn as light hatch (edit to tidy it had no effect).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          133,
+          47,
+          442,
+          954
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          558,
+          47,
+          866,
+          954
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "drawstring-waist",
+        "kind": "closure",
+        "label": "Drawstring waist",
+        "visible": true,
+        "status": "local",
+        "reason": "cord drawstring tied at center front of the waistband with a stitched mock fly below",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              261,
+              98,
+              315,
+              252
+            ],
+            "marker": [
+              288,
+              112
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              208,
+              79,
+              368,
+              271
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical hand pocket openings running along the outer side seams on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              117,
+              192,
+              277
+            ],
+            "marker": [
+              171,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              92,
+              101,
+              252,
+              293
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "id": "loopback-fleece",
+        "kind": "fabric",
+        "label": "Loopback / fleece-back jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "heather grey knit fleece jersey surface with soft matte drape throughout",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              162,
+              420,
+              240,
+              600
+            ],
+            "marker": [
+              201,
+              510
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              104,
+              393,
+              298,
+              627
+            ],
+            "crop_garment": 0.656
+          }
+        ]
+      },
+      {
+        "id": "rib-ankle-cuff",
+        "kind": "hem",
+        "label": "Ribbed ankle cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical rib-knit bands gathering each leg tightly at the ankle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              872,
+              234,
+              941
+            ],
+            "marker": [
+              195,
+              906
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              97,
+              749,
+              257,
+              941
+            ],
+            "crop_garment": 0.552
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              579,
+              873,
+              659,
+              941
+            ],
+            "marker": [
+              619,
+              907
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              533,
+              750,
+              693,
+              942
+            ],
+            "crop_garment": 0.547
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "legs end in ribbed ankle cuffs rather than a plain turned hem",
+        "placements": []
+      },
+      {
+        "id": "elastic-waist",
+        "kind": "waistband",
+        "label": "Elastic waist",
+        "visible": true,
+        "status": "local",
+        "reason": "wide horizontally stitched waistband gathered with vertical elastic folds",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              60,
+              411,
+              134
+            ],
+            "marker": [
+              222,
+              96
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              193,
+              0,
+              353,
+              192
+            ],
+            "crop_garment": 0.659
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              589,
+              60,
+              835,
+              127
+            ],
+            "marker": [
+              712,
+              93
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              632,
+              0,
+              792,
+              192
+            ],
+            "crop_garment": 0.655
+          }
+        ]
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": true,
+        "status": "global",
+        "reason": "waistband to crotch proportion shows a standard mid-rise cut",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              235,
+              60,
+              340,
+              380
+            ],
+            "marker": [
+              288,
+              306
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              151,
+              56,
+              424,
+              384
+            ],
+            "crop_garment": 0.94
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "legs narrow toward the ankles instead of running straight",
+        "placements": []
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": true,
+        "status": "global",
+        "reason": "legs narrow progressively from the thigh down to the cuffed ankle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              410,
+              432,
+              880
+            ],
+            "marker": [
+              378,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              449,
+              503,
+              836
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "crotch-gusset",
+        "kind": "detail",
+        "label": "Crotch gusset",
+        "visible": true,
+        "status": "local",
+        "reason": "curved inset gusset panel stitched along the crotch seam in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              337,
+              323,
+              545
+            ],
+            "marker": [
+              288,
+              359
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              252,
+              337,
+              323,
+              548
+            ],
+            "refined": true,
+            "crop": [
+              197,
+              332,
+              379,
+              550
+            ],
+            "crop_garment": 0.892
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              678,
+              337,
+              746,
+              545
+            ],
+            "marker": [
+              712,
+              359
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              677,
+              337,
+              747,
+              548
+            ],
+            "refined": true,
+            "crop": [
+              624,
+              335,
+              800,
+              547
+            ],
+            "crop_garment": 0.888
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "adidas-track-pants",
+        "tells": [
+          {
+            "feature": "plain side seam with no stripes",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              280,
+              172,
+              868
+            ],
+            "marker": [
+              151,
+              575
+            ],
+            "crop": [
+              84,
+              479,
+              244,
+              671
+            ],
+            "crop_garment": 0.624
+          },
+          {
+            "feature": "ribbed ankle cuff with no ankle zip",
+            "component_id": "rib-ankle-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              872,
+              234,
+              941
+            ],
+            "marker": [
+              195,
+              906
+            ],
+            "crop": [
+              97,
+              749,
+              257,
+              941
+            ],
+            "crop_garment": 0.552
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 80.1,
+      "usage": {
+        "prompt": 4153,
+        "output": 974,
+        "thinking": 11055
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Heather grey heavy cotton fleece over the whole trouser: the elastic waistband, legs, pockets and the ribbed ankle cuffs all heather grey. The drawcord as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with heather grey in a heavy fleece."
+      },
+      {
+        "field": "summary",
+        "quote": "Buy heavy grey fleece"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "simple knitted grey cotton trousers"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "garment_id": "ivy-popover",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:31:49+00:00",
+  "seconds": 98.0,
+  "usage": {
+    "prompt": 1092,
+    "output": 2636,
+    "thinking": 5463
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Reputable menswear histories corroborate the claim's timeline and nuance: Drake's and Heddels note that pull-on shirts were the norm until London shirtmaker Brown, Davis & Co. patented the full button-through 'coat' shirt in 1871, and Put This On (consulting Brooks Brothers' archive) confirms that Brooks Brothers' earliest oxford button-downs were long-sleeved pullovers before transitioning to coat-style fronts. Meanwhile, GANT's own 2024 archive initiative highlights 1960s popovers as a signature heritage garment without claiming to have invented the half-placket cut, explaining why many writers associate the modern casual 'popover' with Gant in the 1960s.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The OCBD Shirt Series, Part II: The \"Golden Era\" Oxfords – Put This On",
+          "url": "https://www.putthison.com/the-ocbd-shirt-series-part-ii-the-golden-era/",
+          "kind": "writeup",
+          "says": "With dating assistance from Brooks Brothers, notes that the earliest Brooks Brothers OCBDs were long-sleeved pullover shirts before Brooks introduced five-button and later six-button 'coat style' shirts."
+        },
+        {
+          "title": "The Popover's Progress – Drake's",
+          "url": "https://us.drakes.com/blogs/news/popovers-progress",
+          "kind": "writeup",
+          "says": "Traces the popover to pull-on shirts predating Brown, Davis & Co.'s 1871 patent for a button-through shirt, noting pullovers persisted through the 1930s and reappeared periodically."
+        },
+        {
+          "title": "The GANT Archive—A Shirt With History – Highsnobiety (GANT Sponsored)",
+          "url": "https://www.highsnobiety.com/p/gant-archive-a-shirt-with-history/",
+          "kind": "maker",
+          "says": "Highlights GANT's digital archive featuring the Oxford Button Down alongside heritage pieces including the Popover, reflecting GANT's 1960s archival popovers without claiming invention of the cut."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[3] 1980s-present Preppy and Ralph Lauren",
+      "verdict": "no_better_source",
+      "finding": "No canonical historical source, period archive, or Ralph Lauren record was found dating when Polo Ralph Lauren first produced popovers or confirming continuous popularity through the 1980s preppy revival. Secondary writeups (Put This On, Ivy Style) document Ralph Lauren's modern seasonal madras and classic popovers and note that specialist makers like Mercer & Sons (founded 1982) revived 1950s-style pullover oxfords, while the InsideHook reference is a contemporary shopping roundup.",
+      "suggested_text": "Specialist makers such as Mercer & Sons (founded 1982) kept the 1950s-style pullover oxford in production, and heritage brands including Polo Ralph Lauren, Brooks Brothers, J. Press, and Drake's continue to issue seasonal oxford and madras popovers as warm-weather preppy staples.",
+      "evidence": [
+        {
+          "title": "The Popover Shirt – Put This On",
+          "url": "https://putthison.com/the-popover-shirt-summer-is-a-great-time-for/",
+          "kind": "writeup",
+          "says": "Describes the modern popover as a casual warm-weather hybrid between a dress shirt and a polo, listing Ralph Lauren, Mercer & Sons, Gitman Brothers, and Sid Mashburn among contemporary makers."
+        },
+        {
+          "title": "Madras To The Max – Ivy Style",
+          "url": "https://www.ivy-style.com/madras-to-the-max.html",
+          "kind": "writeup",
+          "says": "Notes Ralph Lauren offering a classic-fit patchwork madras popover in its seasonal line, confirming contemporary preppy production without an 1980s origin date."
+        },
+        {
+          "title": "How We Roll: Mercer & Sons' Classic Button-Down Oxford – Ivy Style",
+          "url": "http://www.ivy-style.com/how-we-roll-mercer-sons-classic-button-down-oxford.html",
+          "kind": "writeup",
+          "says": "Notes that Mercer & Sons was founded in 1982 to make 1950s-style oxford button-down shirts, including pullover (popover) options."
+        }
+      ]
+    }
+  ]
+}

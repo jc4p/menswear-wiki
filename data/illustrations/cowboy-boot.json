@@ -1,0 +1,889 @@
+{
+  "garment_id": "cowboy-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: calf-height shaft with side seam, pull tabs, scalloped front dip, decorative flame shaft stitching, snip toe, forward-angled stacked cowboy heel, pull-on (no laces)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          110,
+          83,
+          526,
+          915
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          603,
+          89,
+          781,
+          918
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth fine-grained brown leather across the entire boot upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              225,
+              650,
+              395,
+              825
+            ],
+            "marker": [
+              315,
+              755
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              200,
+              580,
+              420,
+              895
+            ],
+            "crop_garment": 0.73
+          }
+        ]
+      },
+      {
+        "id": "roughout-leather",
+        "kind": "fabric",
+        "label": "Roughout leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "boot is rendered in smooth calfskin leather rather than textured roughout",
+        "placements": []
+      },
+      {
+        "id": "exotic-leather",
+        "kind": "fabric",
+        "label": "Exotic skin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "boot shows smooth leather with no exotic skin grain, scales, or quills",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched leather welt strip visible along the junction of the upper and outsole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              170,
+              835,
+              275,
+              882
+            ],
+            "marker": [
+              220,
+              863
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              121,
+              782,
+              422,
+              882
+            ],
+            "refined": true,
+            "crop": [
+              142,
+              744,
+              302,
+              971
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              738,
+              235,
+              771,
+              345
+            ],
+            "marker": [
+              755,
+              290
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              612,
+              105,
+              772,
+              515
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              176,
+              820,
+              404
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "tan leather outsole edge visible beneath the stitched welt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              225,
+              855,
+              325,
+              902
+            ],
+            "marker": [
+              275,
+              885
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              119,
+              810,
+              412,
+              899
+            ],
+            "refined": true,
+            "crop": [
+              195,
+              755,
+              355,
+              983
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "cowboy-heel",
+        "kind": "heel",
+        "label": "Cowboy heel",
+        "visible": true,
+        "status": "local",
+        "reason": "tall underslung heel angled forward under the foot",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              394,
+              760,
+              516,
+              897
+            ],
+            "marker": [
+              495,
+              822
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              375,
+              715,
+              535,
+              942
+            ],
+            "crop_garment": 0.627,
+            "crop_shared_with": [
+              "stacked-leather-heel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "heel constructed of visible horizontal stacked leather layers with a dark top lift",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              405,
+              762,
+              515,
+              896
+            ],
+            "marker": [
+              450,
+              835
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              380,
+              715,
+              540,
+              943
+            ],
+            "crop_garment": 0.611,
+            "crop_shared_with": [
+              "cowboy-heel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth unadorned toe and vamp with no toe cap, seam, or toe-bug stitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              129,
+              740,
+              295,
+              862
+            ],
+            "marker": [
+              210,
+              805
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              130,
+              687,
+              290,
+              915
+            ],
+            "crop_garment": 0.62,
+            "crop_shared_with": [
+              "snip-toe"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              622,
+              120,
+              760,
+              455
+            ],
+            "marker": [
+              690,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              584,
+              129,
+              798,
+              433
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "snip-toe",
+        "kind": "toe",
+        "label": "Snip toe",
+        "visible": true,
+        "status": "local",
+        "reason": "narrow western toe cut off flat at the very tip",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              122,
+              755,
+              220,
+              855
+            ],
+            "marker": [
+              152,
+              792
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              122,
+              691,
+              282,
+              919
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "plain-toe"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              636,
+              104,
+              745,
+              215
+            ],
+            "marker": [
+              690,
+              135
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              610,
+              82,
+              770,
+              309
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "closed pull-on boot with no laces, buckles, or zippers at the instep",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              295,
+              535,
+              405,
+              715
+            ],
+            "marker": [
+              325,
+              655
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              268,
+              508,
+              432,
+              742
+            ],
+            "crop_garment": 0.762
+          }
+        ]
+      },
+      {
+        "id": "pull-tabs",
+        "kind": "upper",
+        "label": "Pull tabs",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched leather pull straps mounted at each side of the top opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              399,
+              99,
+              437,
+              269
+            ],
+            "marker": [
+              418,
+              178
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              338,
+              70,
+              498,
+              298
+            ],
+            "crop_garment": 0.756
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              613,
+              668,
+              653,
+              743
+            ],
+            "marker": [
+              631,
+              705
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              560,
+              592,
+              720,
+              819
+            ],
+            "crop_garment": 0.611
+          }
+        ]
+      },
+      {
+        "id": "scalloped-boot-top",
+        "kind": "upper",
+        "label": "Scalloped boot top",
+        "visible": true,
+        "status": "local",
+        "reason": "shaft top curves high at the sides and dips lower in a scallop at front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              321,
+              112,
+              513,
+              242
+            ],
+            "marker": [
+              355,
+              145
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              316,
+              32,
+              518,
+              319
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              618,
+              533,
+              762,
+              882
+            ],
+            "marker": [
+              690,
+              542
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              578,
+              485,
+              802,
+              802
+            ],
+            "crop_garment": 0.605,
+            "primary_reason": "anatomy close-up distinct from leather-sole, cowboy-heel, snip-toe, pull-tabs, decorative-shaft-stitching"
+          }
+        ]
+      },
+      {
+        "id": "decorative-shaft-stitching",
+        "kind": "detail",
+        "label": "Decorative shaft stitching",
+        "visible": true,
+        "status": "local",
+        "reason": "multi-row flame-like western stitching sewn up both halves of the tall shaft",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              332,
+              280,
+              406,
+              535
+            ],
+            "marker": [
+              378,
+              398
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              326,
+              168,
+              508,
+              638
+            ],
+            "refined": true,
+            "crop": [
+              273,
+              271,
+              465,
+              544
+            ],
+            "crop_garment": 0.712
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "tan smooth leather lining clearly visible around the interior of the shaft opening",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              628,
+              543,
+              753,
+              868
+            ],
+            "marker": [
+              738,
+              625
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              587,
+              558,
+              794,
+              854
+            ],
+            "crop_garment": 0.637
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "roper-boot",
+        "tells": [
+          {
+            "feature": "tall mid-calf shaft rather than a short shaft stopping just above the ankle",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              321,
+              100,
+              513,
+              665
+            ],
+            "marker": [
+              420,
+              350
+            ],
+            "crop": [
+              233,
+              93,
+              732,
+              803
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "feature": "taller heel angled forward under the foot rather than a low squared flat heel",
+            "component_id": "cowboy-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              394,
+              760,
+              516,
+              897
+            ],
+            "marker": [
+              495,
+              822
+            ],
+            "crop": [
+              375,
+              715,
+              535,
+              942
+            ],
+            "crop_garment": 0.627,
+            "crop_shared_with": [
+              "harness-boot/angled cowboy heel rather than a block heel"
+            ]
+          },
+          {
+            "feature": "narrow snipped toe rather than a round toe",
+            "component_id": "snip-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              636,
+              104,
+              745,
+              215
+            ],
+            "marker": [
+              690,
+              135
+            ],
+            "crop": [
+              610,
+              82,
+              770,
+              309
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "garment_id": "engineer-boot",
+        "tells": [
+          {
+            "feature": "stitched decorative shaft rather than a plain shaft",
+            "component_id": "decorative-shaft-stitching",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              168,
+              508,
+              638
+            ],
+            "marker": [
+              368,
+              400
+            ],
+            "crop": [
+              267,
+              186,
+              567,
+              614
+            ],
+            "crop_garment": 0.599,
+            "crop_shared_with": [
+              "harness-boot/stitched decorative shaft"
+            ]
+          },
+          {
+            "feature": "scalloped top with pull straps and no buckled top strap",
+            "component_id": "scalloped-boot-top",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              321,
+              99,
+              513,
+              269
+            ],
+            "marker": [
+              355,
+              145
+            ],
+            "crop": [
+              311,
+              35,
+              523,
+              337
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "feature": "clean unbuckled instep with no buckle strap across the ankle",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              295,
+              535,
+              405,
+              715
+            ],
+            "marker": [
+              325,
+              655
+            ],
+            "crop": [
+              268,
+              508,
+              432,
+              742
+            ],
+            "crop_garment": 0.762
+          }
+        ]
+      },
+      {
+        "garment_id": "harness-boot",
+        "tells": [
+          {
+            "feature": "stitched decorative shaft",
+            "component_id": "decorative-shaft-stitching",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              168,
+              508,
+              638
+            ],
+            "marker": [
+              368,
+              400
+            ],
+            "crop": [
+              267,
+              186,
+              567,
+              614
+            ],
+            "crop_garment": 0.599,
+            "crop_shared_with": [
+              "engineer-boot/stitched decorative shaft rather than a plain shaft"
+            ]
+          },
+          {
+            "feature": "plain ankle side with no leather harness straps or metal ring",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              325,
+              540,
+              510,
+              785
+            ],
+            "marker": [
+              445,
+              670
+            ],
+            "crop": [
+              297,
+              491,
+              538,
+              834
+            ],
+            "crop_garment": 0.825
+          },
+          {
+            "feature": "angled cowboy heel rather than a block heel",
+            "component_id": "cowboy-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              394,
+              760,
+              516,
+              897
+            ],
+            "marker": [
+              495,
+              822
+            ],
+            "crop": [
+              375,
+              715,
+              535,
+              942
+            ],
+            "crop_garment": 0.627,
+            "crop_shared_with": [
+              "roper-boot/taller heel angled forward under the foot rather than a low squared flat heel"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 104.1,
+      "usage": {
+        "prompt": 4632,
+        "output": 1838,
+        "thinking": 13386
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown smooth calf for the whole boot: vamp, counter, shaft and the pull straps. The decorative rows of stitching on the shaft follow the lines in the drawing; thread as drawn, neutral, no contrast colour. Leather sole edge and stacked leather heel in natural leather tone. The leather lining shows only inside the top opening, natural leather, never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark brown smooth calf or brown roughout, a plain shaft with a few rows of stitching"
+      },
+      {
+        "field": "summary",
+        "quote": "it is best as a plain brown boot worn under jeans"
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      },
+      {
+        "field": "components.heel[1]",
+        "quote": "stacked-leather-heel"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "leather-lining"
+      }
+    ]
+  }
+}

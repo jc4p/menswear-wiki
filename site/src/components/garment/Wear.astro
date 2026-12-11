@@ -1,0 +1,344 @@
+---
+// "Wear it with": the outfit band (colour cutouts), the works/avoid table and the sourced wearing conventions.
+import Art from "../Art.astro";
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const w = p.wear;
+---
+
+<section class="wear" aria-labelledby="wearwith-h">
+  <div class="wrap">
+    <div class="side">
+      <h3 id="wearwith-h" class="h-side">Wear it with</h3>
+      <p class="rule-line" set:html={w.rule} />
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap band-inner">
+      <div class="band-head">
+        <h4 class="h-sub">An easy first outfit</h4>
+        {w.outfit.length > 2 && <span class="swipe small muted" aria-hidden="true">Swipe →</span>}
+      </div>
+      <ul class="outfit">
+        {
+          w.outfit.map((o, i) => {
+            const dw = Math.round(o.image.width * o.scale);
+            const dh = Math.round(o.image.height * o.scale);
+            // the drawing links where its name does, out of the tab order so the item is one stop
+            const Pic = o.href ? "a" : "div";
+            return (
+              <>
+                {i > 0 && (
+                  <li class="plus" aria-hidden="true">
+                    +
+                  </li>
+                )}
+                <li class="item" style={`--dw: ${dw}px; --dh: ${dh}px;`}>
+                  <Pic class="pic" href={o.href || undefined} tabindex={o.href ? -1 : undefined} aria-hidden={o.href ? "true" : undefined}>
+                    <Art image={o.image} alt={`Drawing of the ${o.name}`} display={dw} sizes={`(min-width: 960px) ${dw}px, ${Math.round(dw / 2)}px`} />
+                  </Pic>
+                  {o.href ? <a href={o.href}>{o.name}</a> : <span>{o.name}</span>}
+                </li>
+              </>
+            );
+          })
+        }
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap table-row">
+    <div class="spacer" aria-hidden="true"></div>
+    <div class="table-col">
+      <table class="slots">
+        <thead>
+          <tr>
+            <th scope="col"><span class="visually-hidden">With</span></th>
+            <th scope="col" class="label">Works</th>
+            <th scope="col" class="label">Avoid</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            w.slots.map((s) => (
+              <tr>
+                <th scope="row" class="h-sub slot">
+                  {s.slot}
+                </th>
+                <td class="pretty" set:html={s.works} />
+                <td class="avoid pretty">{s.avoid && <Fragment set:html={s.avoid} />}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+
+      {
+        w.practice.length > 0 && (
+          <div class="practice">
+            <h4 class="h-sub">In practice</h4>
+            <ul>
+              {w.practice.map((t) => (
+                <li class="pretty">{t}</li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .wear {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px 0;
+    border-top: var(--hair);
+  }
+  .side {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .band {
+    background: var(--band);
+  }
+  .band-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 20px;
+    padding-bottom: 18px;
+  }
+  .band-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .outfit {
+    display: flex;
+    align-items: flex-end;
+    gap: 28px;
+    overflow-x: auto;
+    margin-inline: calc(-1 * var(--pad));
+    padding-inline: var(--pad);
+    scrollbar-width: none;
+  }
+  .plus {
+    display: none;
+  }
+  .item {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    width: max(calc(var(--dw) / 2), 120px);
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    text-align: center;
+  }
+  .item > :last-child {
+    min-height: 40px;
+  }
+  .pic {
+    display: block;
+    width: calc(var(--dw) / 2);
+    height: calc(var(--dh) / 2);
+  }
+  .pic :global(img) {
+    width: 100%;
+    height: 100%;
+  }
+  .item:has(a.pic:hover) > a {
+    text-decoration-thickness: 2px;
+  }
+
+  /* works / avoid: stacked rows on phones */
+  .spacer {
+    display: none;
+  }
+  .slots {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .slots thead {
+    display: none;
+  }
+  .slots tr {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 0;
+    border-bottom: var(--hair);
+  }
+  .slots th,
+  .slots td {
+    padding: 0;
+    text-align: left;
+    font-weight: inherit;
+    vertical-align: top;
+  }
+  .slots .slot {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .avoid {
+    color: var(--muted);
+  }
+  .avoid:empty {
+    display: none;
+  }
+  .avoid:not(:empty)::before {
+    content: "Avoid: ";
+    font-weight: 700;
+  }
+
+  .practice {
+    display: flex;
+    flex-direction: column;
+    padding-top: 24px;
+  }
+  .practice h4 {
+    padding-bottom: 8px;
+  }
+  .practice li {
+    padding: 12px 0;
+    border-top: var(--hair);
+  }
+
+  @media (min-width: 960px) {
+    .wear {
+      gap: 40px;
+      padding: 48px 0 56px;
+      border-top: 0;
+      border-bottom: var(--hair);
+    }
+    .side {
+      gap: 16px;
+      width: 248px;
+    }
+    .band-inner {
+      gap: 24px;
+      padding-top: 40px;
+      padding-bottom: 36px;
+    }
+    .swipe {
+      display: none;
+    }
+    .outfit {
+      justify-content: space-between;
+      gap: 0;
+      overflow: visible;
+      margin: 0;
+      padding: 0 40px;
+    }
+    .plus {
+      display: block;
+      padding-bottom: 120px;
+      font-size: 32px;
+      line-height: 36px;
+      font-weight: 300;
+      color: var(--muted);
+    }
+    .item {
+      gap: 16px;
+      width: max(var(--dw), 200px);
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .item > :last-child {
+      min-height: 0;
+    }
+    .pic {
+      width: var(--dw);
+      height: var(--dh);
+    }
+
+    .table-row {
+      display: flex;
+      gap: 48px;
+    }
+    .spacer {
+      display: block;
+      flex: 0 0 248px;
+    }
+    .table-col {
+      flex: 1 1 0;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    .slots thead {
+      display: table-header-group;
+    }
+    .slots tr {
+      display: table-row;
+    }
+    .slots thead th {
+      padding-bottom: 10px;
+      border-bottom: var(--heavy);
+    }
+    .slots tbody th,
+    .slots tbody td {
+      padding: 16px 0;
+      border-bottom: var(--hair);
+    }
+    .slots th:first-child {
+      width: 168px;
+      padding-right: 28px;
+    }
+    .slots td + td {
+      padding-left: 28px;
+    }
+    .slots td:nth-child(2) {
+      width: 50%;
+    }
+    .slots .slot {
+      font-size: 18px;
+      line-height: 24px;
+    }
+    .avoid {
+      color: var(--ink);
+    }
+    .avoid:empty {
+      display: table-cell;
+    }
+    .avoid:not(:empty)::before {
+      content: none;
+    }
+
+    .practice {
+      flex-direction: row;
+      gap: 28px;
+      align-items: flex-start;
+      padding-top: 0;
+    }
+    .practice h4 {
+      flex: 0 0 140px;
+      padding: 14px 0 0;
+    }
+    .practice ul {
+      flex: 1 1 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px 28px;
+    }
+    .practice li {
+      padding: 14px 0 0;
+      border-top: var(--heavy);
+    }
+  }
+</style>

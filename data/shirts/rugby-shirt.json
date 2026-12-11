@@ -1,0 +1,565 @@
+{
+  "id": "rugby-shirt",
+  "name": "Rugby Shirt",
+  "aka": [
+    "rugby",
+    "rugger",
+    "rugby jersey",
+    "rugby jumper",
+    "rugby polo"
+  ],
+  "category": "shirt",
+  "type": "polos",
+  "lineage": [
+    "sport",
+    "rugby"
+  ],
+  "style_tags": [
+    "preppy",
+    "ivy",
+    "sportswear",
+    "heritage",
+    "hip-hop",
+    "streetwear",
+    "gorpcore",
+    "indie",
+    "casuals"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "A heavy knitted-cotton pullover with long sleeves, a short button placket and a stiff woven collar, often in broad hoops. The old playing shirt of rugby football, worn off the pitch since the 1960s. It is a sweatshirt with a collar, and looks best a little faded, with khakis or jeans.",
+  "era": {
+    "start_year": 1860,
+    "end_year": null,
+    "text": "The kit grew out of what boys wore for games at Rugby School in the mid-1800s. A school rule of 1846 said one side should wear white and the other stripes. A pupil who started there in 1861 played in 'linen duck trousers and a thin cotton jersey', and by the 1860s a knitted jersey was the accepted playing shirt. The first international match, England v Scotland in 1871, was played in jerseys based on the school kit. England wore button-up collars until 2003, when Nike's tight, collarless cotton-polyester-spandex shirt changed professional kit; other sides had already used roll necks or lace-up collars. Fashion makers never stopped making the old heavy cotton kind.",
+    "sources": [
+      "wrm-jersey",
+      "wrm-clayton",
+      "vogue-collins",
+      "boyer-drakes",
+      "countrylife-rugby"
+    ],
+    "confidence": "disputed",
+    "note": "The start date depends on what counts as the shirt. The World Rugby Museum dates the first dress rule to 1846 and quotes a 'thin cotton jersey' at Rugby School around 1861; Tony Collins (via Vogue) says a heavier jersey was standard 'by the 1860s'; Country Life puts the thick cotton shirt in the 1870s; G. Bruce Boyer says the standard shirt arrived in the 1880s. 1860 is a midpoint, not a recorded launch."
+  },
+  "origin": {
+    "text": "No one company invented it. Boys at Rugby School in Warwickshire first played in ordinary shirts with collars and cuffs, which tore and were too cold for English winters, so a sturdier knitted jersey took over. Schools and the new rugby clubs then dressed teams in their own colours, often stripes, and the first national sides copied the school kit; England's 1871 jerseys were white, following Rugby School. The World Rugby Museum says white was the default because it was easy to get and to clean by pot-boil washing. The 1846 rule that one side wear white and the other stripes is the earliest recorded striped kit.",
+    "sources": [
+      "wrm-jersey",
+      "wrm-clayton",
+      "vogue-collins",
+      "countrylife-rugby"
+    ],
+    "confidence": "disputed",
+    "note": "Sources disagree on the early fabric. Tony Collins (via Vogue) says the heavier 1860s shirt was woollen, and Country Life says wool came first with cotton taking over in the 1870s; the World Rugby Museum says cotton dominated throughout and wool was occasional. Linking the 1846 stripes rule to later hoops is our inference."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Playing rugby football. The knit had to survive being grabbed and pulled in tackles and scrums, the colours and stripes told the two sides apart, and the collar was cut small and stiff so it was harder to grab. The buttons were rubber so that, by most accounts, they would come undone rather than tear off when a shirt was pulled. Nobody has been found who claims to have invented the rubber button.",
+    "sources": [
+      "wrm-jersey",
+      "boyer-drakes",
+      "wiki-rugby-shirt"
+    ],
+    "confidence": "secondary",
+    "note": "Boyer: 'I have no idea who came up with the rubber-button idea.' Wikipedia says rubber buttons undo rather than pop off. No source dates the switch to rubber buttons."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 40,
+    "max_f": 70,
+    "note": "Traditional rugbies are heavy cotton, so they wear like a light sweatshirt. On their own they suit roughly 55-70 °F; above that they get hot. Down to about 40 °F wear one over a T-shirt or oxford shirt with a field jacket, tweed jacket or fleece on top. Cotton holds water, so it's a poor choice for wet cold."
+  },
+  "components": {
+    "collar": [
+      "rugby-collar"
+    ],
+    "closure": [
+      "half-placket"
+    ],
+    "fabric": [
+      "cotton-jersey"
+    ],
+    "pattern": [
+      "hooped-stripes"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "straight-hem"
+    ],
+    "detail": [
+      "rubber-buttons",
+      "embroidered-chest-logo"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Heavyweight cotton rugby",
+      "years": "1950s-present",
+      "differences": "The standard fashion version, worn off the pitch since mid-century: heavy knitted cotton, long sleeves, an attached woven cotton collar (white or matching the body), a short placket with rubber buttons, in a solid colour or broad stripes. The placket is often white, like the collar.",
+      "sources": [
+        "boyer-drakes",
+        "rugby-shirt-ivystyle"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Rugby School house shirt reissue (band collar)",
+      "years": "2010s-present",
+      "differences": "The early school style: a narrow band or roll collar instead of the wide white collar, an all-white placket and, unusually for a knit, buttoned cuffs. Rowing Blazers had the French maker Sports d'Époque copy an 1860 Rugby School House jersey.",
+      "sources": [
+        "rowing-blazers-original"
+      ],
+      "confidence": "primary",
+      "short_name": "House shirt reissue",
+      "swatch": []
+    },
+    {
+      "name": "Poly-cotton supporter or replica shirts",
+      "years": "1990s-present",
+      "differences": "Lighter cotton-polyester or all-polyester shirts in real team colours, closer in fit, often with sponsor logos and a small collar or none. Sponsor and maker logos on international shirts date from the professional era after 1995.",
+      "sources": [
+        "wiki-rugby-shirt",
+        "wrm-jersey"
+      ],
+      "confidence": "secondary",
+      "short_name": "Replica shirts",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1960s",
+      "scene": "Campus leisurewear, This Sporting Life, Take Ivy and Hockney",
+      "text": "Rugby World reported in 1963 that the rugby shirt was a 'fashion idea for leisure wear in America this autumn', helped by the film This Sporting Life, Lindsay Anderson's 1963 drama about a rugby league player played by Richard Harris. American college students wore them under tweed jackets, and Take Ivy (1965) shows one on an Ivy League campus. David Hockney wore them constantly from the late 1960s, including in his 1977 'Self Portrait with Blue Guitar'.",
+      "sources": [
+        "rugby-world-1963",
+        "countrylife-rugby",
+        "boyer-drakes",
+        "domus-rugby"
+      ],
+      "confidence": "secondary",
+      "who": "Ivy campuses, This Sporting Life",
+      "short": "A 1963 'fashion idea for leisure wear in America'; Take Ivy shows one on campus."
+    },
+    {
+      "decades": "1970s",
+      "scene": "Yosemite climbers and early Patagonia",
+      "text": "In 1970 Yvon Chouinard bought a rugby shirt while climbing in Scotland. The heavy cotton stood up to rock and the stiff collar kept hardware slings off his neck. Climber friends in California wanted them, so he imported them, and they became one of the first clothes sold under the Patagonia name. W. David Marx calls the rugby 'a key pillar in the 1970s outdoor clothing boom'.",
+      "sources": [
+        "gearpatrol-patagonia",
+        "countrylife-rugby",
+        "domus-rugby"
+      ],
+      "confidence": "secondary",
+      "who": "Yvon Chouinard, early Patagonia",
+      "short": "Bought in Scotland in 1970; the collar kept slings off his neck, so he imported them."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Preppy, Ralph Lauren and football casuals",
+      "text": "Prep grew out of a mix of Ivy and outdoor clothes, and W. David Marx says the rugby fitted both. Ivy Style credits Ralph Lauren with bringing the hooped rugby to wide notice in the 1980s. In Britain, football casuals took up rugby shirts such as Benetton's for the Treviso club and wore them on the terraces.",
+      "sources": [
+        "domus-rugby",
+        "ivy-style-rugby"
+      ],
+      "confidence": "secondary",
+      "who": "Preps, Ralph Lauren, casuals",
+      "short": "Fitted both Ivy and outdoor clothes; British football casuals wore Benetton's on the terraces."
+    },
+    {
+      "decades": "1980s-1990s",
+      "scene": "Hip-hop and the Lo Lifes",
+      "text": "Brooklyn's Lo Lifes made head-to-toe Polo Ralph Lauren a hip-hop uniform, and rugbies were part of it. Raekwon recalled that the Lo Lifes 'was like the leaders as far as wearing a bunch of Polo. From the sneakers, to the Rugby shirts, to the hats.'",
+      "sources": [
+        "xxl-polo"
+      ],
+      "confidence": "secondary",
+      "who": "The Lo Lifes",
+      "short": "Rugbies were part of their head-to-toe Polo, 'from the sneakers, to the Rugby shirts'."
+    },
+    {
+      "decades": "2000s",
+      "scene": "Kanye West, Rugby Ralph Lauren and indie kids",
+      "text": "Kanye West promoted The College Dropout (2004) in preppy clothes built around Ralph Lauren rugbies. The same year Ralph Lauren opened a separate youth label named Rugby. Indie kids wore rugbies with the collar popped next to Fred Perrys.",
+      "sources": [
+        "domus-rugby",
+        "vogue-collins"
+      ],
+      "confidence": "secondary",
+      "who": "Kanye West, indie kids",
+      "short": "Ralph Lauren rugbies for The College Dropout (2004); indie kids wore them collar popped."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Prep revival: Rowing Blazers, Drake's and vintage rugbies",
+      "text": "Jack Carlson's Rowing Blazers built much of its name on researched, historical rugby shirts, and Drake's and others sold slimmer versions with shrunken collars. Vintage rugbies became prized again; in New York Chloë Sevigny wore them alongside new Rowing Blazers ones.",
+      "sources": [
+        "vogue-collins",
+        "countrylife-rugby",
+        "domus-rugby"
+      ],
+      "confidence": "secondary",
+      "who": "Rowing Blazers, Drake's",
+      "short": "Researched historical rugbies and slimmer cuts with shrunken collars; vintage ones prized again."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "lacoste-polo",
+      "relation": "sibling",
+      "note": "The other knitted cotton sports shirt that moved from athletes to everyday casualwear in the mid-20th century. Boyer pairs the two.",
+      "sources": [
+        "boyer-drakes"
+      ]
+    },
+    {
+      "garment_id": "ralph-lauren-polo",
+      "relation": "sibling",
+      "note": "Ralph Lauren sold both under the Polo label. Ivy Style credits it with bringing the rugby to wide notice in the 1980s, and rugbies were part of the Lo Lifes' head-to-toe Polo.",
+      "sources": [
+        "ivy-style-rugby",
+        "xxl-polo"
+      ]
+    },
+    {
+      "garment_id": "russell-crewneck-sweatshirt",
+      "relation": "sibling",
+      "note": "Both are heavy cotton athletic pullovers worn as casualwear. Chloë Sevigny calls the rugby 'a nicer version of a sweatshirt'.",
+      "sources": [
+        "vogue-collins"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "ralph-lauren-polo",
+      "how_to_tell_apart": "Check the collar and the cloth. A polo shirt is usually short-sleeved, in piqué knit, with a soft collar of ribbed knit. A rugby has a stiffer collar of woven cotton, often white against a coloured body, heavier knitted cotton, long sleeves and rubber buttons.",
+      "sources": [
+        "wiki-polo-shirt",
+        "boyer-drakes",
+        "wiki-rugby-shirt"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Short sleeves, piqué knit** and a soft ribbed knit collar.",
+      "tell_component": "knit-collar"
+    },
+    {
+      "garment_id": "lacoste-polo",
+      "how_to_tell_apart": "Same test as any polo: the Lacoste is a short-sleeved shirt in light piqué with a soft, unstarched knit collar. A rugby's collar is woven cloth, sewn on, and the shirt is long-sleeved and much heavier.",
+      "sources": [
+        "wiki-polo-shirt",
+        "boyer-drakes"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Light piqué**, short sleeves and a soft, unstarched knit collar.",
+      "tell_component": "knit-collar"
+    },
+    {
+      "garment_id": "breton-shirt",
+      "how_to_tell_apart": "Both are striped knits, but the Breton has a plain wide neckline with no collar or placket and many narrow navy stripes on white. A rugby has a woven collar, a buttoned placket and broad stripes.",
+      "sources": [
+        "wiki-breton-shirt",
+        "boyer-drakes"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Wide collarless neckline** and many narrow navy stripes on white.",
+      "tell_component": "boat-neck"
+    }
+  ],
+  "notable_makers": [
+    "Patagonia",
+    "Ralph Lauren",
+    "Benetton",
+    "Rowing Blazers",
+    "Drake's",
+    "Sports d'Époque"
+  ],
+  "sources": [
+    {
+      "key": "wrm-jersey",
+      "kind": "museum",
+      "title": "The Evolution of the Rugby Jersey (World Rugby Museum, Twickenham)",
+      "url": "https://worldrugbymuseum.com/from-the-vaults/evolution-of-rugby/the-evolution-of-the-rugby-jersey"
+    },
+    {
+      "key": "wrm-clayton",
+      "kind": "museum",
+      "title": "The Man Who Wore the World's Oldest International Rugby Jersey (World Rugby Museum): John Henry Clayton's 1871 England jersey",
+      "url": "https://worldrugbymuseum.com/from-the-vaults/players/the-man-who-wore-the-worlds-oldest-international-rugby-jersey"
+    },
+    {
+      "key": "vogue-collins",
+      "kind": "writeup",
+      "title": "How the Rugby Shirt Became a Cool-Kid Staple (Vogue, syndicated on Yahoo), quoting historian Tony Collins",
+      "url": "https://ca.news.yahoo.com/rugby-shirt-became-cool-kid-165200196.html"
+    },
+    {
+      "key": "boyer-drakes",
+      "kind": "writeup",
+      "title": "G. Bruce Boyer On: The Rugby Shirt (Drake's, 2023)",
+      "url": "https://www.drakes.com/blogs/news/rugby-shirt-history-essay-bruce-boyer"
+    },
+    {
+      "key": "countrylife-rugby",
+      "kind": "writeup",
+      "title": "The rugby shirt is a bona fide sartorial superstar (Country Life)",
+      "url": "https://www.countrylife.co.uk/lifestyle/fashion/the-rugby-shirt-is-a-bona-fide-sartorial-superstar"
+    },
+    {
+      "key": "wiki-rugby-shirt",
+      "kind": "writeup",
+      "title": "Rugby shirt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rugby_shirt"
+    },
+    {
+      "key": "rowing-blazers-original",
+      "kind": "maker",
+      "title": "The Original Rugby Shirt (Rowing Blazers)",
+      "url": "https://rowingblazers.com/blogs/dispatches/the-original-rugby-shirt"
+    },
+    {
+      "key": "gearpatrol-patagonia",
+      "kind": "writeup",
+      "title": "Patagonia Just Brought Back the Shirt That Changed Yvon Chouinard's Climbing Gear Business Forever (Gear Patrol, 2026)",
+      "url": "https://www.gearpatrol.com/style/patagonia-rugby-shirt-fall-2026/"
+    },
+    {
+      "key": "rugby-world-1963",
+      "kind": "book",
+      "title": "Rugby World vol. 3 (1963), p. 30",
+      "url": "https://books.google.com/books?id=3iXtzv5KlIYC&q=%22This+Sporting+Life%22+%22rugby+shirt%22+fashion"
+    },
+    {
+      "key": "domus-rugby",
+      "kind": "writeup",
+      "title": "From Hockney to Kanye: the eternal charm of the rugby shirt (Domus, 2024)",
+      "url": "https://domusweb.it/en/design/2024/03/14/da-hockney-a-kanye-leterno-fascino-della-polo-da-rugby.html"
+    },
+    {
+      "key": "xxl-polo",
+      "kind": "writeup",
+      "title": "Polo and Hip-Hop, an Oral History [Pt. 1] (XXL)",
+      "url": "https://www.xxlmag.com/polo-and-hip-hop-an-oral-history-pt-1/"
+    },
+    {
+      "key": "ivy-style-rugby",
+      "kind": "writeup",
+      "title": "The Style and Cultural Heritage of The Rugby Shirt (Ivy Style, 2025)",
+      "url": "https://www.ivy-style.com/the-style-and-cultural-heritage-of-the-rugby-shirt.html"
+    },
+    {
+      "key": "wiki-polo-shirt",
+      "kind": "writeup",
+      "title": "Polo shirt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polo_shirt"
+    },
+    {
+      "key": "wiki-breton-shirt",
+      "kind": "writeup",
+      "title": "Breton shirt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Breton_shirt"
+    },
+    {
+      "key": "rugby-shirt-ivystyle",
+      "kind": "writeup",
+      "title": "Sporting Life: The Rugby Shirt, A Prep Staple Latecomer",
+      "url": "https://www.ivy-style.com/sporting-life-the-rugby-shirt-a-prep-staple-latecomer.html"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Boys at Rugby School first played in ordinary shirts with collars and cuffs. They tore, and were too cold for English winters, so a sturdier knitted jersey took over[^wrm-jersey][^vogue-collins]. Sources disagree on when, and on whether it was wool or cotton[^wrm-jersey][^vogue-collins][^countrylife-rugby][^boyer-drakes]. A school rule of 1846 put one side in white and the other in stripes[^wrm-jersey], and England wore white for the first international in 1871, following the school[^wrm-clayton]. The collar was small and stiff so it was harder to grab, and the rubber buttons, by most accounts, gave way rather than tearing off[^boyer-drakes][^wiki-rugby-shirt].\n\nIn 1963 Rugby World called it a fashion idea for American leisure wear, helped by the film This Sporting Life[^rugby-world-1963]. In 1970 Yvon Chouinard bought one while climbing in Scotland, found the collar kept gear slings off his neck, and began importing them for friends in California[^gearpatrol-patagonia]. Preps took it up, then the Lo Lifes, who wore Polo 'from the sneakers, to the Rugby shirts, to the hats'[^domus-rugby][^xxl-polo].\n\nProfessional kit moved on. England gave up the button collar in 2003 for a tight synthetic shirt[^wrm-jersey][^vogue-collins]. Fashion makers never stopped making the heavy cotton kind, and Chloë Sevigny calls it 'a nicer version of a sweatshirt'[^vogue-collins].",
+    "fit": "Cut it like a sweatshirt with a little more room: shoulder seam at or just past the shoulder, a straight body the heavy cloth can hang from, and a hem at mid-hip. Sleeves can run a touch long, because the rib cuffs are meant to be shoved up the forearm. Don't wear it tight: heavy jersey stretched over the chest looks like a replica kit.\n\nThe collar should be full-size woven twill that lies flat. A shrunken collar on a slim body looks like a skimpy polo. Oversized works well, but only if the collar grows with the body. Heavy cotton shrinks, so buy it pre-washed or a size up.",
+    "wearing": "Wear it like a better sweatshirt, with everything around it plain: [[army-khaki-chinos]] or [[levis-501xx]], [[penny-loafer]]s or [[canvas-high-top]]s, and a [[barn-jacket]], [[chore-coat]] or [[waxed-cotton-jacket]] on top. [[corduroy-trousers]] and [[duck-boot]]s take it into winter. Look for a navy body and white collar, or broad two-colour hoops: navy with green, gold or red. It looks better worn in than new. A faded body and a soft, slightly frayed collar are the goal; a bright, crisp one looks like it came off the hanger that morning.\n\nWear the collar down and the top button open; a popped collar dates it badly. Put a T-shirt under it, not a [[brooks-brothers-ocbd]]: two collars stacked at the neck look fussy. Under a tweed [[sport-coat]] choose a solid, because hoops fight the lapels. Keep it away from track pants and sports shorts, which make it fan wear, and from sharp tailoring and dress shoes, which make it look borrowed. Above about 70 °F it is too heavy; wear a [[ralph-lauren-polo]] instead.",
+    "keep": [
+      "A full-size collar of woven cotton twill sewn onto the knit, best in white against the body colour. That collar marks it as a rugby.",
+      "Heavy cotton jersey. A light knit hangs like a T-shirt and loses the shape.",
+      "A short buttoned half placket, long sleeves and rib cuffs.",
+      "A straight hem worn untucked."
+    ],
+    "fine_to_change": [
+      "Solid colours. Navy, bottle green or burgundy are easier to wear than hoops and the better choice under a jacket.",
+      "An oversized or boxy cut, as long as the collar is scaled up with it.",
+      "Narrow or uneven stripes, kept to two or three colours. More than that gets loud.",
+      "Plastic or horn buttons instead of rubber.",
+      "No chest logo. A plain shirt ages better than a badged one."
+    ],
+    "no_longer": [
+      "A knitted collar on light piqué makes it a polo shirt, like the [[lacoste-polo]] or [[ralph-lauren-polo]].",
+      "Losing the collar and placket for a boat neck and thin stripes makes it a [[breton-shirt]].",
+      "Losing the collar and placket for a plain crew neck makes it a striped sweatshirt, closer to a [[russell-crewneck-sweatshirt]].",
+      "Slick polyester, a tight cut and sponsor logos make it a replica playing shirt, which belongs at the match."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Rugby Shirt",
+      "card_line": "A heavy cotton knit pullover with a stiff woven collar.",
+      "hero_mode": "rings",
+      "origin_short": "Boys at Rugby School swapped torn, cold collared shirts for a sturdier knitted jersey, the accepted kit by the 1860s. Its collar was cut small and stiff so it was harder to grab.",
+      "wear_short": "A sweatshirt with a collar. Wear it a little faded, with khakis or jeans, and keep everything around it plain.",
+      "formality_note": "Wearable under a tweed sport coat, too casual for sharp tailoring.",
+      "weather_note": "Alone at 55-70°F; over a T-shirt, jacket on top, to 40°F.",
+      "third_fact_note": "A full-size woven twill collar sewn onto the knit, best in white.",
+      "era_note": "Rugby School's kit by the 1860s, kept alive in heavy cotton.",
+      "fit_rule": "Like a sweatshirt with a little more room: shoulder at or just past the bone, hem at mid-hip.",
+      "wearing_rule": "Keep everything around it plain; collar down, top button open, a T-shirt underneath.",
+      "buying_rule": "Its full-size woven collar marks it as a rugby, and heavy jersey, a half placket and rib cuffs matter too.",
+      "signature": "**Stiff woven collar** on a heavy cotton knit, often in broad hoops.",
+      "anatomy": [
+        {
+          "component_id": "rugby-collar",
+          "label": "White woven collar",
+          "note": "Full-size cotton twill that lies flat. A shrunken collar makes it an undecided polo."
+        },
+        {
+          "component_id": "rubber-buttons",
+          "label": "Rubber buttons",
+          "note": "By most accounts, they came undone rather than tearing off. Plastic or horn is fine."
+        },
+        {
+          "component_id": "half-placket",
+          "label": "Short half placket",
+          "note": "Faced in the same twill as the collar; wear the top button open."
+        },
+        {
+          "component_id": "knit-rib-cuff",
+          "label": "Rib cuffs",
+          "note": "Sleeves can run a touch long; the cuffs are meant to be shoved up the forearm."
+        },
+        {
+          "component_id": "straight-hem",
+          "label": "Straight hem",
+          "note": "Worn untucked, ending at mid-hip."
+        },
+        {
+          "component_id": "embroidered-chest-logo",
+          "label": "Chest badge",
+          "note": "Optional. A plain shirt ages better than a badged one."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Shoulder at or past bone",
+          "at": {
+            "view": 0,
+            "point": [
+              128,
+              265
+            ]
+          }
+        },
+        {
+          "label": "Hem at mid-hip",
+          "component_id": "straight-hem"
+        },
+        {
+          "label": "Collar lies flat",
+          "component_id": "rugby-collar"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "[[army-khaki-chinos]] or [[levis-501xx]]; [[corduroy-trousers]] in winter.",
+          "avoid": "Track pants and sports shorts, which make it fan wear."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[penny-loafer]]s or [[canvas-high-top]]s; [[duck-boot]]s in winter.",
+          "avoid": "Dress shoes, which make it look borrowed."
+        },
+        {
+          "slot": "Over it",
+          "works": "A [[barn-jacket]], [[chore-coat]] or [[waxed-cotton-jacket]]; a solid one under a tweed [[sport-coat]].",
+          "avoid": "Hoops under a [[sport-coat]]; they fight the lapels."
+        },
+        {
+          "slot": "Colour",
+          "works": "A navy body and white collar, or broad hoops: navy with green, gold or red. Better faded.",
+          "avoid": "Bright and crisp, as if off the hanger that morning."
+        },
+        {
+          "slot": "Collar",
+          "works": "Down, top button open, a T-shirt under it.",
+          "avoid": "A popped collar, or a [[brooks-brothers-ocbd]] underneath: two collars stacked look fussy."
+        },
+        {
+          "slot": "Tucked or not",
+          "works": "Untucked, on a straight hem."
+        }
+      ],
+      "outfit": [
+        "army-khaki-chinos",
+        "penny-loafer"
+      ],
+      "variants_tell": "Only the heavy cotton fashion version has the wide collar; the school reissue and replicas have small collars or none.",
+      "timeline_origin": {
+        "who": "Rugby School",
+        "short": "Boys swap torn, cold collared shirts for a sturdier knitted jersey; stripes against white from 1846."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Pair it plainly, like a sweatshirt, with khakis or jeans."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "sport-coat",
+      "note": "1960s Ivy League students wore rugbies under tweed sports coats, or seersucker ones in spring, as G. Bruce Boyer recalls from his college years; Boyer still pairs it with a tweed sports coat at weekends.",
+      "sources": [
+        "boyer-drakes"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "note": "Khakis have gone with the rugby since it moved onto campuses at mid-century, by Boyer's account; in 2025 an Ivy Style writer called rugby, khakis and loafers his weekend uniform.",
+      "sources": [
+        "boyer-drakes",
+        "ivy-style-rugby"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "levis-501xx",
+      "note": "Boyer names jeans with a rugby as the casual weekday outfit since mid-century.",
+      "sources": [
+        "boyer-drakes"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "chore-coat",
+      "note": "Boyer suggests a chore jacket over the rugby at weekends, as an alternative to tweed.",
+      "sources": [
+        "boyer-drakes"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "canvas-high-top",
+      "note": "David Hockney wore his rugbies with a pair of dirty Converse and faded green trousers.",
+      "sources": [
+        "vogue-collins"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "penny-loafer",
+      "note": "Loafers and khakis with a rugby is the weekend uniform of Ivy Style writer Karlton Miko Tyack (2025).",
+      "sources": [
+        "ivy-style-rugby"
+      ],
+      "confidence": "anecdotal"
+    }
+  ]
+}

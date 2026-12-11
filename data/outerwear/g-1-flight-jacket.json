@@ -1,0 +1,553 @@
+{
+  "id": "g-1-flight-jacket",
+  "name": "G-1 Flight Jacket",
+  "aka": [
+    "Jacket, Flyer's, Intermediate, Type G-1",
+    "Navy G-1",
+    "M-422A"
+  ],
+  "category": "jacket",
+  "type": "flight-jackets",
+  "lineage": [
+    "military",
+    "flight"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "heritage"
+  ],
+  "length": "waist",
+  "formality": 2,
+  "summary": "A waist-length US Navy flight jacket in brown goatskin with a fold-down mouton fur collar, knit cuffs and waistband, two flap pockets and pleats behind the shoulders, issued to Navy, Marine Corps and Coast Guard aircrew, never the Air Force. Worn plain, short and dark brown, without patches, it is one of the best casual leather jackets there is.",
+  "era": {
+    "start_year": 1940,
+    "end_year": null,
+    "text": "The Navy standardized the design as the M-422 in March 1940 and renamed it Type G-1 in 1947. It has been in Navy service ever since, apart from a gap after the Navy cancelled it in 1978; Navy Secretary John Lehman reinstated it in 1981 and it was being issued again by 1983. Also still made commercially.",
+    "sources": [
+      "nasm-g-1-carter",
+      "wiki-g-1",
+      "nelson-parsons-hell-bent"
+    ],
+    "confidence": "secondary",
+    "note": "Start date: Wikipedia, citing the spec documents, dates the M-422 spec to 28 March 1940. The Smithsonian's 'regulation issue since 1938' matches what Burt Avedon of Willis & Geiger told Nelson and Parsons (Hell-Bent for Leather, 1990, p. 30): the Navy began work on the spec in the late 1930s and the jacket was in use 'by 1938 or 1939'. So 1938-39 is the design and first use, and 1940 the formal spec. Gap: Hell-Bent for Leather says the Navy cancelled the G-1 in 1978, leaving the CWU-36 as the only issue jacket (pp. 11, 160), and that Lehman reinstated it in 1981, with jackets available again by 1983 (p. 73). Wikipedia's 1979 start probably reflects old stock running out, which the book says took a few years. Buzz Rickson's 1976-1984 dates are not supported."
+  },
+  "origin": {
+    "text": "Designed for the US Navy and first procured as the M-422 (1940) and M-422A from contractors including Willis & Geiger, Switlik and Monarch. A joint Army-Navy version, AN-J-3, followed in 1943. After the 1947 reorganization of the armed services it was labelled 'Type G-1' under spec 55J14, then MIL-J-7823 from 1951. Many contractors made it over the decades, including L.W. Foster, Star Sportswear, Ralph Edwards, Irvin B. Foster and Schott.",
+    "sources": [
+      "wiki-g-1",
+      "vlj-navy-intermediate",
+      "nasm-g-1-carter",
+      "mil-j-7823e"
+    ],
+    "confidence": "secondary",
+    "note": "The spec sequence and dates come from Wikipedia, which cites the spec documents. The contractor names and the link to the National Security Act of 1947 come from a collector guide on the Vintage Leather Jackets forum. The Smithsonian's example (VF-14 jacket of Vice Admiral Walter Carter Jr.) was made by Schott Bros. The 1971 spec (MIL-J-7823E) confirms it was a Naval Air Systems Command specification."
+  },
+  "spec_id": "MIL-J-7823",
+  "designed_for": {
+    "text": "A leather 'intermediate' jacket for naval flight personnel, for cool to cold weather. It has always been a sea-service jacket: the Navy, Marine Corps and Coast Guard issue it to aviators and other aircrew on flying status. The Army Air Forces and later the Air Force used the A-2 and then nylon and Nomex jackets instead.",
+    "sources": [
+      "mil-j-7823e",
+      "nasm-g-1-carter",
+      "wiki-g-1",
+      "vlj-navy-intermediate",
+      "bamf-top-gun-g-1"
+    ],
+    "confidence": "primary",
+    "note": "Section 6.1 of MIL-J-7823E (15 January 1971) says only: 'The jackets covered by this specification are intended to be worn in the intermediate temperature range by flight personnel.' It gives no numbers. The Smithsonian names Navy, Marine Corps and Coast Guard aviators. The 1943 joint Army-Navy AN-J-3 is the one exception people cite: BAMF Style says the Army Air Force 'adopted' it, but the forum guide says the AAF backed out and the AN-J-3 was never issued, and Wikipedia says the Navy never bought it either."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 30,
+    "max_f": 55,
+    "note": "The leather blocks wind well and the fur collar turns up over the neck, but the thin uninsulated lining adds little warmth. With a T-shirt it is comfortable around 45-55 °F. Near freezing, wear a heavy sweater under it. Below about 30 °F the short cut and lack of fill leave you cold."
+  },
+  "components": {
+    "collar": [
+      "mouton-fur-collar"
+    ],
+    "closure": [
+      "center-zip",
+      "inner-wind-flap"
+    ],
+    "pocket": [
+      "flap-patch-pocket"
+    ],
+    "lining": [
+      "nylon-lining"
+    ],
+    "fabric": [
+      "goatskin-leather",
+      "steerhide-leather"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "knit-rib-waistband"
+    ],
+    "detail": [
+      "bi-swing-back",
+      "collar-closing-tab",
+      "leather-name-tag"
+    ]
+  },
+  "variants": [
+    {
+      "name": "WWII M-422 / M-422A",
+      "years": "1940-1943",
+      "differences": "The wartime original. Goatskin with a wider mouton collar than later jackets, pointed or scalloped pocket flaps, and 'USN' stencilled on the inner wind flap. The model most reproduction makers copy.",
+      "sources": [
+        "vlj-navy-intermediate",
+        "wiki-g-1"
+      ],
+      "confidence": "secondary",
+      "note": "Collar width, flap shapes and stencil come from the collector guide on the Vintage Leather Jackets forum; the spec dates come from Wikipedia.",
+      "short_name": "Wartime M-422",
+      "swatch": []
+    },
+    {
+      "name": "Goatskin vs. cowhide issue G-1s",
+      "years": "1947-present",
+      "differences": "Older issue jackets are goatskin, with a pebbly grain, and real sheepskin mouton. Later issue jackets may be cattlehide embossed with a goat-like grain, and the collar may be synthetic pile. Collectors prefer goatskin with real mouton.",
+      "sources": [
+        "mil-j-7823e",
+        "mil-j-7823e-amd3",
+        "wiki-g-1",
+        "nelson-parsons-hell-bent"
+      ],
+      "confidence": "primary",
+      "note": "The specs settle it: MIL-J-7823E (1971) still calls for goatskin or kidskin (KK-L-170), and Amendment 3 replaces it with cattlehide that 'may have a goatskin grain finish'. Wikipedia dates synthetic mouton to revision D (1966) and Amendment 3 to 18 October 1984. EverySpec's index lists Amendment 3 as 1994, but Hell-Bent for Leather (1990, p. 34) already describes current G-1s made of cowhide rolled to look pebbled like goatskin, and a synthetic collar on a jacket under ten years old, so the 1984 date fits. The collector preference for goatskin with real mouton is the collectors' view quoted on the same page ('the G-1 was good until the middle '60s').",
+      "short_name": "Goatskin or cowhide",
+      "swatch": []
+    },
+    {
+      "name": "Civilian and 'Top Gun' G-1s",
+      "years": "1980s-present",
+      "differences": "Store-bought versions in goatskin or cowhide, some with a removable collar or synthetic fur in place of mouton, and some with copies of the movie patches. Many are stamped USN, USMC or USCG but were never issued.",
+      "sources": [
+        "wiki-g-1",
+        "bamf-top-gun-g-1"
+      ],
+      "confidence": "secondary",
+      "note": "BAMF Style lists removable-collar and Top Gun-patched versions and says Schott uses synthetic Dynel pile; Wikipedia covers the USN/USMC/USCG stamping.",
+      "short_name": "Civilian G-1s",
+      "swatch": []
+    },
+    {
+      "name": "Japanese and other reproductions",
+      "years": "1990s-present",
+      "differences": "Close copies of a specific contract, such as Buzz Rickson's MIL-J-7823 jacket in vegetable- and chrome-tanned goatskin with a real sheepskin mouton collar and blackened brass zip.",
+      "sources": [
+        "buzz-ricksons-g-1"
+      ],
+      "confidence": "primary",
+      "short_name": "Japanese reproductions",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s-1950s",
+      "scene": "Off duty and after the war",
+      "text": "Like the A-2, the G-1 was worn well beyond the cockpit, and some aviators talked the supply system into letting them keep their jackets when they left the service.",
+      "sources": [
+        "nelson-parsons-hell-bent"
+      ],
+      "confidence": "secondary",
+      "note": "Hell-Bent for Leather (1990) says the G-1 'wasn't shunted aside after the flight was over' (p. 75) and that some veterans kept their jackets when they mustered out while others could not (p. 117). A Vintage Leather Jackets forum guide adds that Willis & Geiger kept making the cancelled joint-service AN-J-3 and sold it through Abercrombie & Fitch; no book or catalog found confirms this, so it is left out.",
+      "who": "Aviators off duty",
+      "short": "Worn well beyond the cockpit; some talked their way into keeping it after service."
+    },
+    {
+      "decades": "1986",
+      "scene": "Top Gun",
+      "text": "Tom Cruise's Maverick wears a heavily patched G-1. In the story it belonged to his father, a naval aviator lost in 1965, and the back carries his name and a 'Far East Cruise 63-4' patch. The patches mix Navy, Marine Corps and Seabee units, so it is a costume, not an accurate record of one career. The film made the G-1 famous far beyond the Navy.",
+      "sources": [
+        "bamf-top-gun-g-1",
+        "ftwl-g-1-patches",
+        "nelson-parsons-hell-bent",
+        "adweek-1989-avirex",
+        "lhote-cuir-des-heros"
+      ],
+      "confidence": "secondary",
+      "note": "The patch reads 'FAR EAST CRUISE 63-4' (BAMF Style). The film's effect is noted in Hell-Bent for Leather (1990, p. 8), which thanks the film's procurer of G-1s for a film 'which catapulted the commercial G-1 into competition with the traditionally dominant A-2'. Still disputed is which jacket Cruise wore. A collector quoted by From Tailors With Love says the screen jacket was a vintage 1947-50 spec 55J14 G-1, probably by L.W. Foster (possibly Star Sportswear), bought second-hand in Santa Monica, with some patches already on it; the Vintage Leather Jackets 2.0 guide calls a Foster 55J14 possible but unverified. Avirex's side differs: Adweek (1989) says the producers 'bought the company's jackets to clothe the stars', and Gilles Lhote's Le Cuir des héros (1987) says the film's jackets were custom-made by Avirex. Both could be true if Avirex supplied jackets for other cast members.",
+      "who": "Top Gun",
+      "short": "Maverick's heavily patched G-1, his father's in the story, made it famous beyond the Navy."
+    },
+    {
+      "decades": "1986-1989",
+      "scene": "Mall leather stores and Avirex's Cockpit shops",
+      "text": "After Top Gun, leather shops in American malls sold many G-1 copies, in goatskin and cowhide, stamped USN, USMC or USCG. Avirex opened its first Cockpit store in New York's SoHo in 1986 and built a business on flight-jacket reissues.",
+      "sources": [
+        "wiki-g-1",
+        "adweek-1989-avirex",
+        "bamf-top-gun-g-1"
+      ],
+      "confidence": "secondary",
+      "who": "Mall leather stores, Avirex",
+      "short": "Mall shops sold many copies stamped USN, USMC or USCG; Avirex opened Cockpit in 1986."
+    },
+    {
+      "decades": "1980s-1990s",
+      "scene": "Japan",
+      "text": "Top Gun created what a 1991 trade magazine called 'an avalanche of orders' for American flight jackets in Japan. Japanese makers such as Buzz Rickson's went on to build exact goatskin reproductions of specific G-1 contracts.",
+      "sources": [
+        "export-today-1991",
+        "buzz-ricksons-g-1"
+      ],
+      "confidence": "secondary",
+      "who": "Japan",
+      "short": "'An avalanche of orders' after Top Gun; Buzz Rickson's built exact goatskin reproductions."
+    },
+    {
+      "decades": "2022",
+      "scene": "Top Gun: Maverick",
+      "text": "For the 2022 sequel, costume designer Marlene Stewart's team gathered about 40 vintage G-1s from dealers around the world and combined parts of them into one 'Franken-jacket', with hand-loomed copies of the original patches and narrower shoulders than the 1980s version.",
+      "sources": [
+        "ftwl-marlene-stewart"
+      ],
+      "confidence": "secondary",
+      "who": "Top Gun: Maverick",
+      "short": "Marlene Stewart's team combined about 40 vintage G-1s into one 'Franken-jacket'."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "a-2-flight-jacket",
+      "relation": "sibling",
+      "note": "The Army Air Forces' leather flight jacket of the same era, with a plain leather collar instead of fur. BAMF Style suggests the Air Force's 1988 reinstatement of the A-2 may have been a response to the Navy jacket's Top Gun fame.",
+      "sources": [
+        "bamf-top-gun-g-1"
+      ]
+    },
+    {
+      "garment_id": "b-15-flight-jacket",
+      "relation": "sibling",
+      "note": "A later Army Air Forces flight jacket (from 1944) with the same mouton collar and knit cuffs and waistband, but with a cloth shell of nylon or a cotton-rayon blend instead of leather.",
+      "sources": [
+        "heddels-flight-jackets"
+      ]
+    },
+    {
+      "garment_id": "cwu-36p",
+      "relation": "sibling",
+      "note": "The summer-weight green Nomex flight jacket, the same one the Air Force issued, which the Navy gave new aircrew instead of the G-1 during the 1978-81 gap.",
+      "sources": [
+        "wiki-g-1",
+        "nelson-parsons-hell-bent"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "a-2-flight-jacket",
+      "how_to_tell_apart": "Look at the collar and the back. The G-1 has a mouton fur collar and pleats behind the shoulders (a bi-swing back). The A-2 has a plain leather collar with no fur and no bi-swing back.",
+      "sources": [
+        "heddels-flight-jackets",
+        "wiki-g-1",
+        "bamf-top-gun-g-1"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Plain leather collar** with no fur, and no pleats behind the shoulders.",
+      "tell_component": "point-collar"
+    },
+    {
+      "garment_id": "b-3-shearling-jacket",
+      "how_to_tell_apart": "Look at the inside and the bulk. The B-3 is sheepskin with the fleece inside the whole jacket, a wide collar closed with two leather straps, and no knit waistband. The G-1 is thin leather with fur only on the collar, a plain lining and knit cuffs and waistband.",
+      "sources": [
+        "heddels-flight-jackets",
+        "wiki-g-1",
+        "bamf-top-gun-g-1"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Sheepskin fleece through the whole jacket**, a strapped collar, no knit waistband.",
+      "tell_component": "strapped-shearling-collar"
+    },
+    {
+      "garment_id": "b-15-flight-jacket",
+      "how_to_tell_apart": "Both have a mouton collar and knit cuffs and waistband, but the B-15 is cloth (nylon or a cotton-rayon blend), not leather, and has a pen pocket on the upper left sleeve.",
+      "sources": [
+        "heddels-flight-jackets"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Cloth shell, not leather**, and a pen pocket on the upper left sleeve.",
+      "tell_component": "sleeve-utility-pocket"
+    }
+  ],
+  "notable_makers": [
+    "Willis & Geiger",
+    "Switlik",
+    "Monarch",
+    "L.W. Foster Sportswear",
+    "Star Sportswear",
+    "Ralph Edwards",
+    "Irvin B. Foster",
+    "Schott",
+    "Avirex / Cockpit USA",
+    "Buzz Rickson's"
+  ],
+  "sources": [
+    {
+      "key": "mil-j-7823e",
+      "kind": "spec",
+      "title": "MIL-J-7823E(AS), Military Specification: Jackets, Flyer's, Intermediate, Type G-1 (15 January 1971), via EverySpec",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-7823E_9437/"
+    },
+    {
+      "key": "mil-j-7823e-amd3",
+      "kind": "spec",
+      "title": "MIL-J-7823E(AS) Amendment 3 (18 October 1984), via EverySpec",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-7823E_AMENDMENT-3_9438/"
+    },
+    {
+      "key": "nasm-g-1-carter",
+      "kind": "museum",
+      "title": "Jacket, Flying, Type G-1, United States Navy, Vice Admiral Walter Carter Jr. (Smithsonian National Air and Space Museum, A20150572000)",
+      "url": "https://airandspace.si.edu/collection-objects/jacket-flying-type-g-1-united-states-navy-vice-admiral-walter-carter-jr/nasm_A20150572000"
+    },
+    {
+      "key": "wiki-g-1",
+      "kind": "writeup",
+      "title": "G-1 military flight jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/G-1_military_flight_jacket"
+    },
+    {
+      "key": "vlj-navy-intermediate",
+      "kind": "forum",
+      "title": "'A better fighting garment...' 2.0: a revised guide to the U.S. Navy's intermediate leather flight jackets (Vintage Leather Jackets forum)",
+      "url": "https://vintageleatherjackets.org/threads/%E2%80%9Ca-better-fighting-garment%E2%80%A6%E2%80%9D-2-0-a-revised-guide-to-the-u-s-navys-intermediate-leather-flight-jackets.30031/"
+    },
+    {
+      "key": "bamf-top-gun-g-1",
+      "kind": "writeup",
+      "title": "Top Gun: Maverick's G-1 Flight Jacket (BAMF Style, 2018)",
+      "url": "https://bamfstyle.com/2018/10/27/top-gun-maverick-g1/"
+    },
+    {
+      "key": "ftwl-g-1-patches",
+      "kind": "writeup",
+      "title": "Talking G-1 jackets: studying patches with a Top Gun fanatic (From Tailors With Love, episode 164)",
+      "url": "https://fromtailorswithlove.co.uk/talking-g-1-jackets-studying-patches-with-a-top-gun-fanatic-164"
+    },
+    {
+      "key": "ftwl-marlene-stewart",
+      "kind": "writeup",
+      "title": "Marlene Stewart talks Top Gun: Maverick (From Tailors With Love, episode 159)",
+      "url": "https://fromtailorswithlove.co.uk/marlene-stewart-talks-top-gun-maverick-159"
+    },
+    {
+      "key": "adweek-1989-avirex",
+      "kind": "book",
+      "title": "Adweek's Marketing Week, vol. 30 (1989), p. 17, on Avirex (Google Books snippet)",
+      "url": "https://books.google.com/books?id=0sgNAQAAMAAJ&q=%22Top+Gun%22+Avirex+jackets+stars"
+    },
+    {
+      "key": "lhote-cuir-des-heros",
+      "kind": "book",
+      "title": "Gilles Lhote, Le Cuir des héros (1987), p. 22 (Google Books)",
+      "url": "https://books.google.com/books?id=vNn_EAAAQBAJ&pg=PA22"
+    },
+    {
+      "key": "export-today-1991",
+      "kind": "book",
+      "title": "Export Today, vol. 7 (1991), p. 24 (Google Books snippet)",
+      "url": "https://books.google.com/books?id=XO6ZAAAAIAAJ&q=%22Top+Gun%22+%22flight+jackets%22+sales+1986"
+    },
+    {
+      "key": "buzz-ricksons-g-1",
+      "kind": "maker",
+      "title": "No. BR80145 / Type G-1 'MIL-J-7823 Buzz Rickson Sportswear' (Buzz Rickson's)",
+      "url": "https://www.buzzricksons.jp/news/903/"
+    },
+    {
+      "key": "nelson-parsons-hell-bent",
+      "kind": "book",
+      "title": "Derek Nelson and Dave Parsons, Hell-Bent for Leather: The Saga of the A-2 and G-1 Flight Jackets (Motorbooks, 1990), pp. 8, 30, 34, 73, 75, 117, 160 (Google Books snippets)",
+      "url": "https://books.google.com/books?id=QGoCsYOv9xMC&pg=PA73&dq=1978"
+    },
+    {
+      "key": "heddels-flight-jackets",
+      "kind": "writeup",
+      "title": "American Flight Jackets From 1927 to 1950 - The Complete Guide (Heddels, 2017)",
+      "url": "https://www.heddels.com/2017/11/american-flight-jackets-from-1927-to-1950-the-complete-guide-2/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Naval aviators needed a leather jacket for the 'intermediate' temperature range, and by one account the Navy had one in use by 1938 or 1939.[^mil-j-7823e][^nelson-parsons-hell-bent][^nasm-g-1-carter] The formal spec, the M-422, followed in March 1940, in goatskin with a wide mouton collar.[^wiki-g-1][^vlj-navy-intermediate] It was a sea-service jacket from the start, issued to Navy, Marine Corps and Coast Guard aircrew, and in 1947 it took the name Type G-1.[^nasm-g-1-carter][^wiki-g-1]\n\nAviators wore it well beyond the cockpit, and some talked their way into keeping it when they left the service.[^nelson-parsons-hell-bent] It nearly ended in 1978, when the Navy cancelled it and left Nomex as the only issue jacket. Navy Secretary John Lehman brought it back in 1981.[^nelson-parsons-hell-bent]\n\nThen came Top Gun. Maverick's heavily patched G-1, in the story his father's, made the jacket famous far beyond the Navy, though sources still disagree on who made the one Tom Cruise wore.[^bamf-top-gun-g-1][^nelson-parsons-hell-bent][^ftwl-g-1-patches][^adweek-1989-avirex] Mall leather shops filled with copies, Japan sent what one trade magazine called 'an avalanche of orders', and Japanese makers went on to copy specific contracts closely.[^wiki-g-1][^export-today-1991][^buzz-ricksons-g-1] The Navy still issues it.[^nasm-g-1-carter][^wiki-g-1]",
+    "fit": "Shorter and closer than you think. The knit waistband should grip at your belt, with just enough leather above it to blouse a little. A G-1 that hangs to the hips with a slack band is the mall-store cut, and it looks dated and baggy. The shoulder seam sits on the shoulder bone, the back pleats lie flat until you reach forward, and there is room for a sweater and no more. Sleeves can run a little long, since the cuffs gather the extra.\n\nIf you want it oversized, go wider, not longer: a dropped shoulder and a full body over a short, tight band works, while extra length just looks like the wrong size. A slim version works only if the collar stays full. A narrow body under a thin collar looks like a cheap fashion bomber.",
+    "wearing": "Buy the plainest version: dark brown pebbled leather, a dark brown collar, no patches. Wear it over a white [[pocket-tee]] or a grey [[russell-crewneck-sweatshirt]] with straight, mid-to-dark [[levis-501xx]] or [[selvedge-jeans]], and [[service-shoe]]s, [[chukka-boot]]s or [[moc-toe-work-boot]]s. Khaki [[army-khaki-chinos]] or brown [[corduroy-trousers]] work as well as denim. The jacket carries the outfit, so keep everything under it plain.\n\nWear the collar down and the zip open or halfway up. Skip the hoodie: a hood bunched under the fur collar is two collars fighting, so wear a crewneck or a [[crewneck-sweater]] when it's cold. A back full of patches, Top Gun style, is wrong whatever you pair it with. It is the wrong jacket over anything tailored, with dress trousers, in heavy rain, or on a mild day when the fur looks heavy.",
+    "keep": [
+      "Brown leather with a visible pebbled grain. Smooth, shiny leather makes it look like a generic bomber.",
+      "A full, dark fold-down collar, fur or dense pile, with a throat tab. The collar is the jacket's character; a thin or pale one ruins it.",
+      "Knit rib cuffs and a firm waistband that holds the hem at the belt.",
+      "Two flap patch pockets on the chest and the pleats behind the shoulders.",
+      "A plain front zip with a wind flap behind it."
+    ],
+    "fine_to_change": [
+      "Synthetic pile instead of mouton, if it is dense and dark. A zip-off collar is fine; the jacket looks unfinished without it.",
+      "Cowhide or lambskin instead of goatskin, and a darker or lighter brown.",
+      "Black, but only with a black collar too. Black leather under a brown collar looks unresolved.",
+      "A slimmer body, or an oversized one cut wider rather than longer.",
+      "A cotton or lightly quilted lining instead of thin nylon.",
+      "No name tag and no patches, which is the better way to wear it."
+    ],
+    "no_longer": [
+      "A plain leather collar with no fur and a back without pleats make it an [[a-2-flight-jacket]].",
+      "A cloth shell of nylon or cotton makes it a [[b-15-flight-jacket]].",
+      "Sheepskin fleece through the whole body makes it a [[b-3-shearling-jacket]].",
+      "A Nomex shell with a collar of the same cloth makes it a [[cwu-45p]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "G-1 Flight Jacket",
+      "card_line": "Navy goatskin flight jacket with a mouton fur collar and knit waistband.",
+      "hero_mode": "rings",
+      "origin_short": "A leather 'intermediate' jacket for naval aviators, specified as the M-422 in March 1940 and renamed Type G-1 in 1947. Navy, Marine Corps and Coast Guard aircrew wore it, never the Air Force.",
+      "wear_short": "Worn plain, short and dark brown, it is one of the best casual leather jackets there is. Keep everything under it plain: a white T-shirt, straight jeans, service shoes or boots.",
+      "formality_note": "Best with chinos or jeans, and out of place over tailoring.",
+      "weather_note": "Blocks wind, adds little warmth: a T-shirt at 45-55°F, a heavy sweater near freezing.",
+      "third_fact_note": "Waist length: the knit band grips at your belt, with a little leather blousing.",
+      "era_note": "The US Navy standardised it in 1940 and issues it today.",
+      "fit_rule": "Shorter and closer than you think: a waistband gripping at your belt, room for a sweater and no more.",
+      "wearing_rule": "Plain dark brown, collar down, and no Top Gun-style patches on the back.",
+      "buying_rule": "The leather is brown and pebbled, the collar full and dark with a throat tab, the cuffs and waistband knit.",
+      "signature": "**Mouton fur collar** on pebbled brown leather, with pleats behind the shoulders.",
+      "anatomy": [
+        {
+          "component_id": "mouton-fur-collar",
+          "label": "Mouton fur collar",
+          "note": "The jacket's character. Keep it full and dark; a thin or pale one ruins it."
+        },
+        {
+          "component_id": "collar-closing-tab",
+          "label": "Throat tab",
+          "note": "Fastens across the throat to hold the collar closed; folds back out of the way."
+        },
+        {
+          "component_id": "flap-patch-pocket",
+          "label": "Flap chest pockets",
+          "note": "Two on the chest; pointed or scalloped flaps on the wartime M-422."
+        },
+        {
+          "component_id": "bi-swing-back",
+          "label": "Pleated back",
+          "note": "Pleats behind each shoulder that lie flat until you reach forward."
+        },
+        {
+          "component_id": "knit-rib-waistband",
+          "label": "Knit waistband",
+          "note": "Should grip at your belt. A slack band at the hips is the mall-store cut."
+        },
+        {
+          "component_id": "knit-rib-cuff",
+          "label": "Knit cuffs",
+          "note": "Gather a sleeve that runs a little long."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "inner-wind-flap",
+          "label": "Wind flap",
+          "note": "Sits behind the zip. Wartime jackets had 'USN' stencilled on it."
+        },
+        {
+          "component_id": "nylon-lining",
+          "label": "Nylon lining",
+          "note": "Thin and uninsulated, so it adds little warmth. Cotton or light quilting is fine."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Waistband grips at the belt",
+          "component_id": "knit-rib-waistband"
+        },
+        {
+          "label": "Back pleats lie flat",
+          "component_id": "bi-swing-back"
+        },
+        {
+          "label": "Shoulder seam on the bone",
+          "at": {
+            "view": 0,
+            "point": [
+              123,
+              269
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A white [[pocket-tee]] or grey [[russell-crewneck-sweatshirt]]; a [[crewneck-sweater]] when it's cold.",
+          "avoid": "A hoodie: a hood bunched under the fur collar is two collars fighting."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Straight, mid-to-dark [[levis-501xx]] or [[selvedge-jeans]]; khaki [[army-khaki-chinos]] or brown [[corduroy-trousers]] work as well.",
+          "avoid": "Dress trousers, or anything tailored."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[service-shoe]]s, [[chukka-boot]]s or [[moc-toe-work-boot]]s."
+        },
+        {
+          "slot": "Colour",
+          "works": "Dark brown pebbled leather with a dark brown collar. Black only with a black collar too.",
+          "avoid": "Black leather under a brown collar, which looks unresolved."
+        },
+        {
+          "slot": "Collar",
+          "works": "Worn down, with the zip open or halfway up.",
+          "avoid": "A back full of Top Gun-style patches, whatever you pair it with."
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "levis-501xx",
+        "service-shoe"
+      ],
+      "variants_tell": "Collectors want goatskin with real mouton, but later issue may be embossed cattlehide and synthetic pile.",
+      "timeline_origin": {
+        "who": "US Navy",
+        "short": "Specified as the M-422 in goatskin with a wide mouton collar; Type G-1 from 1947."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Dark brown, short and plain, with no patches."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "pocket-tee",
+      "note": "Tom Cruise's Maverick in Top Gun (1986) always wears his G-1 over a white crew-neck T-shirt with a breast pocket; BAMF Style credits the film with repopularizing the white T-shirt, jeans and half-zipped jacket look.",
+      "sources": [
+        "bamf-top-gun-g-1"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "levis-501xx",
+      "note": "Off duty in Top Gun (1986), Maverick pairs the G-1 with stonewashed button-fly Levi's 501 jeans.",
+      "sources": [
+        "bamf-top-gun-g-1"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "cowboy-boot",
+      "note": "Maverick wears cowboy boots with the jacket and jeans in Top Gun (1986), and again in Top Gun: Maverick (2022), where his jeans were cut wider at the hem to go over them.",
+      "sources": [
+        "bamf-top-gun-g-1",
+        "ftwl-marlene-stewart"
+      ],
+      "confidence": "secondary"
+    }
+  ]
+}

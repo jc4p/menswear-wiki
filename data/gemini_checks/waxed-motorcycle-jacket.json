@@ -1,0 +1,63 @@
+{
+  "garment_id": "waxed-motorcycle-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:27:46+00:00",
+  "seconds": 73.9,
+  "usage": {
+    "prompt": 1007,
+    "output": 2223,
+    "thinking": 4379
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "fashion_history[1] 1960s-70s Steve McQueen and the 1964 ISDT",
+      "verdict": "supported",
+      "finding": "Barbour's archive and Bell's 2023 partnership with the Steve McQueen Estate identify McQueen's 1964 ISDT jacket in Erfurt as a Barbour International. Independently, Bonhams' November 2006 Steve McQueen estate auction (Lot 64) confirms McQueen personally owned and wore a black Belstaff Trialmaster Professional, which sold for $32,760 and entered Belstaff's archive; Forbes and CBC News report that McQueen's heirs sued Belstaff in 2008 over its unauthorized McQueen-branded line, whereas Barbour launched an authorized collection in 2011.",
+      "suggested_text": "Steve McQueen rode for the US team at the 1964 International Six Days Trial in Erfurt, East Germany, and photographs of him in a waxed jacket there made the garment famous outside motorcycling. Barbour says the whole US team, including Bud Ekins, wore the International. McQueen also personally owned a black Belstaff Trialmaster Professional—sold from his widow's estate at Bonhams in 2006 for $32,760—and Belstaff repeats a legend that he cancelled a date with Ali MacGraw to stay home and rewax it. Both brands have sold McQueen-themed collections since (Belstaff's 2007 line drew a trademark lawsuit from his estate in 2008, while Barbour launched a licensed collection in 2011).",
+      "evidence": [
+        {
+          "title": "A Belstaff motorcycle jacket (Lot 64, The Steve McQueen Sale, 11 November 2006) - Bonhams Cars",
+          "url": "https://cars.bonhams.com/auction/14037/lot/64/a-belstaff-motorcycle-jacket/",
+          "kind": "archive",
+          "says": "Catalogues McQueen's personal black cotton motorcycle jacket labeled 'Trialmaster/Professional/by Belstaff/Made in England,' noted as worn by McQueen when motorcycling, sold for US$32,760 inc. premium."
+        },
+        {
+          "title": "A History of Barbour International - Barbour",
+          "url": "https://www.barbour.com/us/barbour-international-history.html",
+          "kind": "maker",
+          "says": "States that the Barbour International was worn exclusively by the American ISDT team in Erfurt, East Germany in 1964, including Steve McQueen and Bud Ekins, and that Barbour launched its Steve McQueen collection in 2011."
+        },
+        {
+          "title": "McQueen Kin Fight Unwanted Image Use - Forbes",
+          "url": "https://www.forbes.com/2008/03/28/steve-mcqueen-belstaff-face-markets-cx_mp_0326autofacescan01.html",
+          "kind": "writeup",
+          "says": "Reports that in March 2008 Steve McQueen's heirs filed suit in Manhattan federal court against Belstaff USA for using McQueen's name and likeness without authorization to market clothing."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1950s- Che Guevara legend",
+      "verdict": "no_better_source",
+      "finding": "Mainstream press accounts such as The Guardian (2012) and The Independent (2017) repeat Belstaff's claim that Che Guevara wore a Trialmaster on his 1951–1952 South American motorcycle journey, with The Independent explicitly attributing it as a brand claim. No contemporary photograph, diary mention, or archival record was found to verify the story, so the entry's current framing as unverified brand lore remains accurate.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Petrochemical company Ineos set to buy fashion brand Belstaff - The Independent",
+          "url": "https://www.independent.co.uk/news/business/news/ineos-belstaff-takeover-buy-fashion-brand-petrochemical-company-a8028881.html",
+          "kind": "writeup",
+          "says": "Reports that 'Belstaff claims an illustrious line of customers for its motorcycle jackets, including ... Che Guevara,' without citing independent historical proof."
+        },
+        {
+          "title": "British label Belstaff makes debut at New York fashion week - The Guardian",
+          "url": "https://www.theguardian.com/fashion/2012/sep/10/british-label-belstaff-new-york",
+          "kind": "writeup",
+          "says": "Repeats Belstaff's heritage narrative that Che Guevara wore a signature Belstaff jacket during his travels around South America, citing no primary source."
+        }
+      ]
+    }
+  ]
+}

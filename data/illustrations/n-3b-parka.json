@@ -1,0 +1,713 @@
+{
+  "garment_id": "n-3b-parka",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) In the back view, remove the strap with the buckle on the back of the hood; leave the hood back plain with its centre seams. 2) Remove the curved crease squiggles at the waist sides in both views. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: attached fur-trimmed snorkel hood, CF zip under button-and-loop storm flap, 2 vertical handwarmer pockets, 2 snap-flap slash pockets, L upper-sleeve zip utility pocket with pen slots (mirrors correctly in back), knit storm cuffs, waist drawcord, elbow patches; removed invented hood strap/buckle and squiggles. Raglan sleeves drawn though not in entry (true to real garment)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9966
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          37,
+          37,
+          489,
+          963
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          37,
+          963,
+          963
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "fur-trimmed-snorkel-hood",
+        "kind": "collar",
+        "label": "Fur-trimmed snorkel hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Attached hood with fur ruff and high zip-up snorkel collar visible in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              176,
+              50,
+              350,
+              343
+            ],
+            "marker": [
+              263,
+              115
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              177,
+              51,
+              349,
+              342
+            ],
+            "refined": true,
+            "crop": [
+              152,
+              62,
+              374,
+              329
+            ],
+            "crop_garment": 0.667
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              650,
+              50,
+              823,
+              305
+            ],
+            "marker": [
+              736,
+              175
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              651,
+              51,
+              821,
+              306
+            ],
+            "refined": true,
+            "crop": [
+              619,
+              40,
+              854,
+              322
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Top section of center-front zipper exposed along the snorkel throat above the storm flap",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              262,
+              270,
+              342
+            ],
+            "marker": [
+              263,
+              302
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              206,
+              343,
+              398
+            ],
+            "crop_garment": 0.958
+          }
+        ]
+      },
+      {
+        "id": "button-loop-storm-flap",
+        "kind": "closure",
+        "label": "Button-and-loop storm flap",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide outer front storm flap fastened with five buttons through fabric loops",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              342,
+              282,
+              876
+            ],
+            "marker": [
+              233,
+              488
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              172,
+              453,
+              332,
+              645
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "inner-wind-flap",
+        "kind": "closure",
+        "label": "Inner wind flap",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Hidden inside behind the closed front zipper and outer storm flap",
+        "placements": []
+      },
+      {
+        "id": "vertical-handwarmer-pocket",
+        "kind": "pocket",
+        "label": "Vertical handwarmer pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of upright welt-edged handwarmer pockets on the front chest-to-waist area",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              466,
+              196,
+              628
+            ],
+            "marker": [
+              176,
+              547
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              96,
+              451,
+              256,
+              643
+            ],
+            "crop_garment": 0.995
+          }
+        ]
+      },
+      {
+        "id": "snap-flap-slash-pocket",
+        "kind": "pocket",
+        "label": "Flapped slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled lower front hip pockets with snap-down flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              133,
+              705,
+              218,
+              787
+            ],
+            "marker": [
+              170,
+              752
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              96,
+              650,
+              256,
+              842
+            ],
+            "crop_garment": 0.912
+          }
+        ]
+      },
+      {
+        "id": "sleeve-utility-pocket",
+        "kind": "pocket",
+        "label": "Sleeve utility pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Zippered utility pocket with pen slots sewn onto the upper left sleeve",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              393,
+              425,
+              455,
+              545
+            ],
+            "marker": [
+              424,
+              485
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              344,
+              389,
+              504,
+              581
+            ],
+            "crop_garment": 0.633
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              545,
+              425,
+              583,
+              535
+            ],
+            "marker": [
+              564,
+              480
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              491,
+              384,
+              651,
+              576
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining is enclosed and no quilting pattern is visible",
+        "placements": []
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth outer shell fabric seen across the entire body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              288,
+              355,
+              350,
+              455
+            ],
+            "marker": [
+              318,
+              405
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              239,
+              309,
+              399,
+              501
+            ],
+            "crop_garment": 0.991
+          }
+        ]
+      },
+      {
+        "id": "inner-knit-storm-cuff",
+        "kind": "cuff",
+        "label": "Inner knit storm cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Rib-knit wristlets peeking out from inside the plain outer sleeve cuffs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              55,
+              856,
+              105,
+              879
+            ],
+            "marker": [
+              80,
+              868
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              26,
+              752,
+              186,
+              944
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              529,
+              856,
+              579,
+              879
+            ],
+            "marker": [
+              554,
+              868
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              503,
+              759,
+              663,
+              951
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "drawcord-waist",
+        "kind": "waistband",
+        "label": "Drawcord waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Horizontal topstitched internal drawcord casing across the waist in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              660,
+              383,
+              686
+            ],
+            "marker": [
+              345,
+              673
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              214,
+              577,
+              374,
+              769
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              615,
+              660,
+              858,
+              686
+            ],
+            "marker": [
+              736,
+              673
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              656,
+              577,
+              816,
+              769
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "elbow-patches",
+        "kind": "detail",
+        "label": "Elbow reinforcement patches",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of elongated hexagonal reinforcement patches stitched onto the back of the elbows",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              533,
+              544,
+              606,
+              729
+            ],
+            "marker": [
+              569,
+              636
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              475,
+              523,
+              664,
+              750
+            ],
+            "crop_garment": 0.666
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-65-fishtail-parka",
+        "tells": [
+          {
+            "feature": "Straight back hem with no split fishtail",
+            "component_id": "drawcord-hem",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              912,
+              867,
+              949
+            ],
+            "marker": [
+              736,
+              933
+            ],
+            "crop": [
+              656,
+              808,
+              816,
+              1000
+            ],
+            "crop_garment": 0.725
+          },
+          {
+            "feature": "Fur-trimmed snorkel hood built into the shell",
+            "component_id": "fur-trimmed-snorkel-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              177,
+              51,
+              349,
+              342
+            ],
+            "marker": [
+              263,
+              115
+            ],
+            "crop": [
+              129,
+              44,
+              397,
+              366
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "feature": "Front storm flap fastened with buttons through loops",
+            "component_id": "button-loop-storm-flap",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              342,
+              282,
+              876
+            ],
+            "marker": [
+              233,
+              488
+            ],
+            "crop": [
+              172,
+              453,
+              332,
+              645
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "n-2b-parka",
+        "tells": [
+          {
+            "feature": "Mid-thigh length extending well below the waist",
+            "component_id": "drawcord-hem",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              686,
+              867,
+              949
+            ],
+            "marker": [
+              736,
+              830
+            ],
+            "crop": [
+              592,
+              643,
+              881,
+              989
+            ],
+            "crop_garment": 0.788
+          },
+          {
+            "feature": "Internal drawcord waist instead of a knit waistband",
+            "component_id": "drawcord-hem",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              615,
+              660,
+              858,
+              686
+            ],
+            "marker": [
+              736,
+              673
+            ],
+            "crop": [
+              656,
+              577,
+              816,
+              769
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Plain outer sleeves with knit cuffs hidden inside",
+            "component_id": "inner-knit-storm-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              47,
+              828,
+              114,
+              879
+            ],
+            "marker": [
+              80,
+              868
+            ],
+            "crop": [
+              24,
+              744,
+              184,
+              936
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 67.9,
+      "usage": {
+        "prompt": 4403,
+        "output": 1473,
+        "thinking": 8727
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Sage-green nylon over the whole outside: hood, body, raglan sleeves, the front button flap, the sleeve utility pocket and the snap-flap pockets. The inside of the hood sage-green synthetic mouton. The body lining is shell-coloured (sage green) and shows only where the inside is visible. Zips, buttons and snaps as drawn, neutral. The synthetic fur ruff round the hood is white: soft off-white tufts with light grey shading, clearly paler than the sage shell. The knit cuffs set just inside the sleeve ends in sage-green knit, dyed to their own sage shade, in a matte rib-knit texture. The elbow patches are cut from the shell fabric, the same sage green, their stitched outline read through shading only.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "sage-green nylon"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Sage green is the one to start with"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Plain sage green, with a shell-coloured lining over thick insulation"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "a sage-green synthetic mouton hood lining"
+      },
+      {
+        "field": "coloursrc:csa-mil-dtl-6279m",
+        "quote": "The hood trimming shall conform to MIL-C-43824 except that the color shall be white.",
+        "source": "csa-mil-dtl-6279m",
+        "title": "MIL-DTL-6279M, Detailed Specification: Parka, Extreme Cold Weather, Type N-3B (9 December 2003)",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-DTL/MIL-DTL-6279M_39241/"
+      },
+      {
+        "field": "coloursrc:csa-mil-dtl-6279m",
+        "quote": "The wristlets shall conform to type I, Class 2, size 2 of MIL-C-3735. The color shall be AF Shade 1525.",
+        "source": "csa-mil-dtl-6279m",
+        "title": "MIL-DTL-6279M, Detailed Specification: Parka, Extreme Cold Weather, Type N-3B (9 December 2003)",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-DTL/MIL-DTL-6279M_39241/"
+      },
+      {
+        "field": "coloursrc:csa-mil-j-8279g",
+        "quote": "The color (shade) of the knit wool shall match sage green USAF color shade No. 1525 (see 6.3).",
+        "source": "csa-mil-j-8279g",
+        "title": "MIL-J-8279G, Military Specification: Jacket, Flyer's, Intermediate, Type MA-1",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-8279G_9439/"
+      },
+      {
+        "field": "coloursrc:csa-mil-dtl-6279m",
+        "quote": "Reinforcement patches constructed of the outer-shell fabric shall be provided at the elbows of the sleeves",
+        "source": "csa-mil-dtl-6279m",
+        "title": "MIL-DTL-6279M, Detailed Specification: Parka, Extreme Cold Weather, Type N-3B (9 December 2003)",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-DTL/MIL-DTL-6279M_39241/"
+      }
+    ]
+  }
+}

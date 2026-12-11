@@ -1,0 +1,844 @@
+{
+  "garment_id": "safari-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) Remove the wrinkle squiggle lines at the elbows on both sleeves in the front and back views. 2) Make the two lower pockets clear bellows pockets: show folded side gussets along their left and right edges, and remove the vertical pleat lines down their fronts.",
+    "Make the two lower pockets read as bellows pockets: draw a narrow folded side gusset strip along both the left and right edges of each lower pocket. Also remove the vertical centre-back seam in the back view (keep the shoulder yoke)."
+  ],
+  "status": "approved",
+  "notes": "checked: convertible collar worn open, button front, 2 epaulets, 2 box-pleat flap chest pockets, 2 lower bellows flap pockets with side gussets, self-fabric belt with buckle and loops, button cuffs; edits removed elbow wrinkles, back CB seam, made lower pockets bellows. Note: faint grey fill inside the gussets",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9965
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          47,
+          73,
+          481,
+          929
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          520,
+          73,
+          953,
+          927
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "convertible-collar",
+        "kind": "collar",
+        "label": "Convertible collar",
+        "visible": true,
+        "status": "local",
+        "reason": "open fold-over collar without a separate stand visible at the neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              88,
+              337,
+              310
+            ],
+            "marker": [
+              315,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              190,
+              88,
+              338,
+              300
+            ],
+            "refined": true,
+            "crop": [
+              162,
+              55,
+              365,
+              343
+            ],
+            "crop_garment": 0.772
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              672,
+              88,
+              801,
+              153
+            ],
+            "marker": [
+              736,
+              120
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              672,
+              88,
+              801,
+              151
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              17,
+              816,
+              245
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "center-front buttoned placket with five buttons down the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              292,
+              278,
+              911
+            ],
+            "marker": [
+              264,
+              456
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              415,
+              344,
+              643
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "box-pleat-flap-pocket",
+        "kind": "pocket",
+        "label": "Box-pleat flap pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of chest patch pockets with central vertical box pleats and buttoned flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              161,
+              331,
+              237,
+              487
+            ],
+            "marker": [
+              199,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              119,
+              295,
+              279,
+              523
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "bellows-flap-pocket",
+        "kind": "pocket",
+        "label": "Bellows flap pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of large lower hip pockets with folded side gussets and buttoned flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              651,
+              393,
+              864
+            ],
+            "marker": [
+              343,
+              775
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              246,
+              619,
+              440,
+              896
+            ],
+            "crop_garment": 0.891
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              847,
+              652,
+              867,
+              850
+            ],
+            "marker": [
+              858,
+              790
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              777,
+              637,
+              937,
+              865
+            ],
+            "crop_garment": 0.892
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is drawn buttoned closed so interior lining construction is not visible",
+        "placements": []
+      },
+      {
+        "id": "cotton-drill",
+        "kind": "fabric",
+        "label": "Cotton drill/twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / cotton-gabardine / cotton-poplin / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              392,
+              380,
+              448,
+              570
+            ],
+            "marker": [
+              420,
+              475
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              340,
+              361,
+              500,
+              589
+            ],
+            "crop_garment": 0.653,
+            "crop_shared_with": [
+              "cotton-poplin",
+              "cotton-gabardine",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-gabardine",
+          "cotton-poplin",
+          "linen"
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / cotton-gabardine / cotton-poplin / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              392,
+              380,
+              448,
+              570
+            ],
+            "marker": [
+              420,
+              475
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              340,
+              361,
+              500,
+              589
+            ],
+            "crop_garment": 0.653,
+            "crop_shared_with": [
+              "cotton-drill",
+              "cotton-gabardine",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-drill",
+          "cotton-gabardine",
+          "linen"
+        ]
+      },
+      {
+        "id": "cotton-gabardine",
+        "kind": "fabric",
+        "label": "Cotton gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / cotton-gabardine / cotton-poplin / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              392,
+              380,
+              448,
+              570
+            ],
+            "marker": [
+              420,
+              475
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              340,
+              361,
+              500,
+              589
+            ],
+            "crop_garment": 0.653,
+            "crop_shared_with": [
+              "cotton-drill",
+              "cotton-poplin",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-drill",
+          "cotton-poplin",
+          "linen"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / cotton-gabardine / cotton-poplin / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              392,
+              380,
+              448,
+              570
+            ],
+            "marker": [
+              420,
+              475
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              340,
+              361,
+              500,
+              589
+            ],
+            "crop_garment": 0.653,
+            "crop_shared_with": [
+              "cotton-drill",
+              "cotton-poplin",
+              "cotton-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-drill",
+          "cotton-gabardine",
+          "cotton-poplin"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "shirt-style band cuffs closed with a button and placket visible from the back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              56,
+              790,
+              115,
+              871
+            ],
+            "marker": [
+              85,
+              830
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              28,
+              690,
+              188,
+              917
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              529,
+              790,
+              588,
+              871
+            ],
+            "marker": [
+              551,
+              832
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              500,
+              690,
+              660,
+              917
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "self-belt",
+        "kind": "hem",
+        "label": "Self-fabric belt",
+        "visible": true,
+        "status": "local",
+        "reason": "matching waist belt running through belt loops with a rectangular front buckle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              576,
+              377,
+              647
+            ],
+            "marker": [
+              298,
+              612
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              181,
+              498,
+              341,
+              725
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              624,
+              575,
+              849,
+              643
+            ],
+            "marker": [
+              736,
+              610
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              656,
+              495,
+              816,
+              723
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "buttoned shoulder straps along both shoulders",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              125,
+              148,
+              193,
+              225
+            ],
+            "marker": [
+              156,
+              178
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              86,
+              83,
+              246,
+              311
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              598,
+              148,
+              665,
+              223
+            ],
+            "marker": [
+              630,
+              174
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              565,
+              83,
+              725,
+              310
+            ],
+            "crop_garment": 0.619
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "khaki-drill-bush-shirt",
+        "tells": [
+          {
+            "feature": "large lower bellows pockets below the waist",
+            "component_id": "bellows-flap-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              651,
+              393,
+              864
+            ],
+            "marker": [
+              343,
+              775
+            ],
+            "crop": [
+              246,
+              619,
+              440,
+              896
+            ],
+            "crop_garment": 0.891,
+            "crop_shared_with": [
+              "norfolk-jacket/expanding lower bellows pockets",
+              "overshirt/expanding flapped bellows pockets"
+            ]
+          },
+          {
+            "feature": "buckled self-fabric waist belt",
+            "component_id": "self-belt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              576,
+              377,
+              647
+            ],
+            "marker": [
+              298,
+              612
+            ],
+            "crop": [
+              181,
+              498,
+              341,
+              725
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "overshirt/buckled self-fabric waist belt"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "norfolk-jacket",
+        "tells": [
+          {
+            "feature": "buttoned shoulder epaulets",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              125,
+              148,
+              193,
+              225
+            ],
+            "marker": [
+              156,
+              178
+            ],
+            "crop": [
+              86,
+              83,
+              246,
+              311
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "overshirt/buttoned shoulder epaulets"
+            ]
+          },
+          {
+            "feature": "expanding lower bellows pockets",
+            "component_id": "bellows-flap-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              651,
+              393,
+              864
+            ],
+            "marker": [
+              343,
+              775
+            ],
+            "crop": [
+              246,
+              619,
+              440,
+              896
+            ],
+            "crop_garment": 0.891,
+            "crop_shared_with": [
+              "khaki-drill-bush-shirt/large lower bellows pockets below the waist",
+              "overshirt/expanding flapped bellows pockets"
+            ]
+          },
+          {
+            "feature": "plain body with no vertical box pleats running down the back",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              618,
+              268,
+              855,
+              578
+            ],
+            "marker": [
+              736,
+              420
+            ],
+            "crop": [
+              582,
+              204,
+              891,
+              642
+            ],
+            "crop_garment": 0.973
+          }
+        ]
+      },
+      {
+        "garment_id": "overshirt",
+        "tells": [
+          {
+            "feature": "buckled self-fabric waist belt",
+            "component_id": "self-belt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              576,
+              377,
+              647
+            ],
+            "marker": [
+              298,
+              612
+            ],
+            "crop": [
+              181,
+              498,
+              341,
+              725
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "khaki-drill-bush-shirt/buckled self-fabric waist belt"
+            ]
+          },
+          {
+            "feature": "buttoned shoulder epaulets",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              125,
+              148,
+              193,
+              225
+            ],
+            "marker": [
+              156,
+              178
+            ],
+            "crop": [
+              86,
+              83,
+              246,
+              311
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "norfolk-jacket/buttoned shoulder epaulets"
+            ]
+          },
+          {
+            "feature": "expanding flapped bellows pockets",
+            "component_id": "bellows-flap-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              651,
+              393,
+              864
+            ],
+            "marker": [
+              343,
+              775
+            ],
+            "crop": [
+              246,
+              619,
+              440,
+              896
+            ],
+            "crop_garment": 0.891,
+            "crop_shared_with": [
+              "khaki-drill-bush-shirt/large lower bellows pockets below the waist",
+              "norfolk-jacket/expanding lower bellows pockets"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.7,
+      "usage": {
+        "prompt": 4567,
+        "output": 1480,
+        "thinking": 8260
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-khaki dry, matte cotton drill over the whole jacket: body, back yoke, collar, epaulets, the four flapped pockets (bellows lower ones), cuffs and the self-fabric belt. Unlined, so the inside of the collar and neck opening is the same khaki cloth. Buttons and belt buckle as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with mid-khaki or stone in a dry, matte cotton drill or cotton-linen"
+      },
+      {
+        "field": "summary",
+        "quote": "with a self-fabric belt"
+      },
+      {
+        "field": "editorial.keep[4]",
+        "quote": "Light, unlined cloth"
+      }
+    ]
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "id": "ammo-boot",
+  "name": "Ammo Boot (Hobnailed Ankle Boot)",
+  "aka": [
+    "ammunition boot",
+    "ammo boots",
+    "Boots, Ankle, General Service",
+    "BGS",
+    "hobnail boots",
+    "crunchies",
+    "parade boots"
+  ],
+  "category": "footwear",
+  "type": "military-boots",
+  "lineage": [
+    "military",
+    "infantry"
+  ],
+  "style_tags": [
+    "military",
+    "skinhead",
+    "heritage"
+  ],
+  "length": "ankle",
+  "formality": 2,
+  "summary": "The British Army's marching boot for about a century: an unlined, ankle-high leather lace-up with a toe cap, a hobnailed leather sole and iron plates at heel and toe. Still issued for parades. Off the parade ground it is the plainest, hardest-looking boot you can wear with jeans, and it looks best black, low and shown off under a short hem.",
+  "era": {
+    "start_year": 1855,
+    "end_year": null,
+    "text": "The term 'ammunition boots' was in official use during the Crimean War: in a House of Commons debate on 19 June 1855 an MP complained that the army 'had contract ammunition boots, not worth wearing'. Wikipedia dates the boot as the standard combat boot from 'at least the mid-1860s'. The numbered patterns run from Pattern 1037 (1887) through the black Boot, General Service of 1927. From 1958 the British Army phased it out as a combat boot in favour of the rubber-soled DMS boot. A Goodyear-welted leather version is still in the Ministry of Defence's clothing catalogue as 'Boots, Ankle, General Service (Ammunition)', issued tri-service for ceremonial and parade use, so issue has never fully stopped.",
+    "sources": [
+      "hansard-1855",
+      "wikipedia-ammo-boot",
+      "tfsd-dms-boots",
+      "mod-clothing-catalogue-2020"
+    ],
+    "confidence": "primary",
+    "note": "Hansard (1855) gives the earliest attested use of the name, not a design date. Tales from the Supply Depot dates the gradual end of combat issue to 1958; the MoD's 2020 Defence Clothing Catalogue still lists it for ceremonial use, hence end_year null."
+  },
+  "origin": {
+    "text": "A British Army issue boot for other ranks, made by many contract bootmakers in a long series of official patterns. Wikipedia describes it as an unlined ankle boot, usually with leather laces, an iron heel plate and toe plate and an iron-studded leather sole, often combining pebble-grained (dimpled) leather with smooth leather. The name is older than the boot's best-known form. In the 19th century 'ammunition' could mean anything supplied to soldiers: Weekley's etymological dictionary (1921) says the word was 'formerly applied to all mil. stores, e.g. ammunition boots (bread, etc.)'. Two other explanations circulate: Wikipedia says the boots were supposedly bought by the Master Gunner and the Board at Woolwich rather than Horse Guards, and were of 'ammunition quality'; the Imperial War Museum's record for a pair of the boots calls it 'plausible' that the name came from toe caps like those on earlier munitions workers' boots, fitted from the 1930s.",
+    "sources": [
+      "weekley-1921",
+      "iwm-ammo-boots",
+      "wikipedia-ammo-boot"
+    ],
+    "confidence": "disputed",
+    "note": "Weekley (1921) gives the old sense of 'ammunition' as military stores, which fits the 1855 Hansard usage. Wikipedia's Woolwich procurement story is unsourced; the IWM record (UNI 13150) offers a 1930s toe-cap theory that postdates the name by about 80 years."
+  },
+  "spec_id": "Pattern 1037 (1887); Pattern 9902 (1918); Pattern 4055 (1924); Pattern 10085, Boot, General Service (1927)",
+  "designed_for": {
+    "text": "Marching and general field service for infantry and other ranks. The boot was built to be hard-wearing and long-lasting rather than comfortable. The hobnails and iron plates saved the leather sole from wearing through on roads and gave grip in mud. In 1912 an army medical journal noted that a spare pair weighed 3 lb 14 oz, as much as 62 rounds of ammunition. Soldiers spent hours polishing the boots for drill and inspection.",
+    "sources": [
+      "wikipedia-ammo-boot",
+      "ramc-journal-1912",
+      "iwm-ammo-boots"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 30,
+    "max_f": 75,
+    "note": "An unlined leather ankle boot, so wear thick wool socks below about 45 °F; around freezing the iron studs and plates draw cold up from the ground. Leather soles and the low shaft let water in during long rain or slush, as soldiers found with its successor. The bare iron studs grip mud and grass but skid on wet stone, tile and metal, and they are loud on hard floors."
+  },
+  "components": {
+    "fabric": [
+      "pebble-grain-leather"
+    ],
+    "sole": [
+      "hobnail-sole"
+    ],
+    "toe": [
+      "cap-toe"
+    ],
+    "lacing": [
+      "open-lacing",
+      "eyelet-lacing"
+    ],
+    "lining": []
+  },
+  "variants": [
+    {
+      "name": "Victorian and Edwardian patterns",
+      "years": "1887-1914",
+      "differences": "Pattern 1037 and its successors, issued in brown leather that soldiers had to polish black. From 1908 to 1914 soldiers got one black pair for parade and one raw brown pair for fatigues and field service.",
+      "sources": [
+        "wikipedia-ammo-boot"
+      ],
+      "confidence": "secondary",
+      "short_name": "Victorian and Edwardian",
+      "swatch": []
+    },
+    {
+      "name": "B5 wartime economy boot",
+      "years": "1915-1918",
+      "differences": "A First World War pattern made to save leather and speed up production: no separate toe cap, a plain counter, cotton laces, and rivets between the vamp and quarters. William Lennon still makes a B5 replica.",
+      "sources": [
+        "wikipedia-ammo-boot",
+        "william-lennon"
+      ],
+      "confidence": "secondary",
+      "short_name": "B5 economy boot",
+      "swatch": []
+    },
+    {
+      "name": "Boot, General Service (black)",
+      "years": "1927-1950s",
+      "differences": "The best-known form: black leather from the factory, smooth toe cap and heel counter, pebble-grained vamp and quarters, iron toe and heel plates. It had 25 studs per boot, cut to 15 in April 1942 and 13 later that year to save metal.",
+      "sources": [
+        "wikipedia-ammo-boot",
+        "iwm-ammo-boots"
+      ],
+      "confidence": "primary",
+      "short_name": "General Service (black)",
+      "swatch": [
+        {
+          "name": "black",
+          "hex": "#424240",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Studless and rubber-soled versions",
+      "years": "1940s",
+      "differences": "Drivers, tank crews and boat crews were banned from studded boots because they damaged pedals and could spark. Ammunition storemen and commandos wore the same boot with rubber crepe soles and rubber heels, for silence and to avoid sparks near explosives.",
+      "sources": [
+        "wikipedia-ammo-boot",
+        "iwm-ammo-boots"
+      ],
+      "confidence": "secondary",
+      "short_name": "Studless, rubber-soled",
+      "swatch": []
+    },
+    {
+      "name": "Ceremonial parade boot",
+      "years": "1958-present",
+      "differences": "The hobnailed boot kept for parades after the DMS boot replaced it in the field, worn by all three services and by the Household Division. It has 13 studs per boot in a 4-4-3-2 pattern, steel toe and heel plates, and a toe cap that is bulled to a mirror shine. Re-enactors often wear it in place of scarce wartime pairs.",
+      "sources": [
+        "tfsd-parade-boots",
+        "wikipedia-ammo-boot"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1960s-1970s",
+      "scene": "British skinheads",
+      "text": "Early skinheads wore heavy army-surplus boots before Dr. Martens took over. A 1971 article in The Critic describes skinheads with 'ammunition boots on their feet', some so worn that the metal toe-cap reinforcement showed through the leather. These were among the original 'bovver boots'.",
+      "sources": [
+        "critic-1971",
+        "wikipedia-bovver-boot"
+      ],
+      "confidence": "secondary",
+      "note": "The Critic (1971) names ammunition boots; Wikipedia's Bovver boot article says only 'heavy black army surplus boots'.",
+      "who": "British skinheads",
+      "short": "Army-surplus ammunition boots, some worn till the metal toe-cap showed through, before Dr. Martens took over."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage menswear",
+      "text": "With the heritage-boot boom, makers revived the name and shape as a civilian boot. In 2019 Canadian bootmaker Viberg and Toronto's Himel Bros. released a limited 'Ammunition Boot' in smooth horsebutt, stitchdown-built on a rubber sole without hobnails, followed by later runs including a 2022 re-release.",
+      "sources": [
+        "heddels-viberg-himel-2019",
+        "stitchdown-viberg-himel-2022"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels (2019) covers the first release; Stitchdown (2022), quoting Dave Himel, credits WWI-era Canadian infantry boots as the inspiration.",
+      "who": "Heritage menswear",
+      "short": "Viberg and Himel Bros. revived the name in 2019: smooth horsebutt, rubber sole, no hobnails."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "dms-boot",
+      "relation": "successor",
+      "note": "The Boot, Direct Moulded Sole (introduced 1958) was essentially the same pebbled-leather ankle boot with a moulded rubber sole. Soldiers found it let in water and caused trench foot, and it was replaced by the Boot, Combat High after the Falklands War.",
+      "sources": [
+        "tfsd-dms-boots",
+        "wikipedia-ammo-boot"
+      ]
+    },
+    {
+      "garment_id": "dr-martens-1460",
+      "relation": "successor",
+      "note": "Among skinheads, yellow-stitched Dr. Martens replaced heavy army-surplus boots as the boot of choice.",
+      "sources": [
+        "wikipedia-bovver-boot"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "british-battledress-trousers",
+      "note": "Second World War British and Commonwealth soldiers: hobnailed ammunition boots were standard wear with battledress, in the Canadian Army from 1939.",
+      "sources": [
+        "summers-chartrand-1981"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "levis-501xx",
+      "note": "Late-1960s skinheads wore army-surplus boots, ammunition boots among them, with Levi's jeans hemmed or rolled short to show the boots off.",
+      "sources": [
+        "wikipedia-skinhead",
+        "critic-1971"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "ben-sherman-shirt",
+      "note": "Late-1960s skinheads paired army-surplus boots with Ben Sherman button-down shirts.",
+      "sources": [
+        "wikipedia-skinhead",
+        "critic-1971"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "harrington-jacket",
+      "note": "Part of the late-1960s skinhead look, worn with army-surplus boots and short jeans.",
+      "sources": [
+        "wikipedia-skinhead",
+        "critic-1971"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "crombie-coat",
+      "note": "Late-1960s skinheads wore Crombie-style overcoats over the same look of short jeans and army-surplus boots.",
+      "sources": [
+        "wikipedia-skinhead",
+        "critic-1971"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "dms-boot",
+      "how_to_tell_apart": "Turn it over. An ammo boot has a leather sole studded with iron hobnails and iron plates at heel and toe. A DMS boot has a rubber sole moulded directly onto the upper.",
+      "sources": [
+        "wikipedia-ammo-boot",
+        "tfsd-dms-boots"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Rubber sole moulded on**, where the ammo boot has hobnails and iron plates."
+    },
+    {
+      "garment_id": "dr-martens-1460",
+      "how_to_tell_apart": "Dr. Martens have yellow welt stitching. The ammo boot has no yellow stitch, and its leather sole is studded with iron hobnails, with iron plates at heel and toe.",
+      "sources": [
+        "wikipedia-bovver-boot",
+        "wikipedia-ammo-boot"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Yellow welt stitching** and a cushioned sole; no hobnails.",
+      "tell_component": "contrast-welt-stitching"
+    }
+  ],
+  "notable_makers": [
+    "William Lennon & Co",
+    "Viberg"
+  ],
+  "sources": [
+    {
+      "key": "wikipedia-ammo-boot",
+      "kind": "writeup",
+      "title": "Ammunition boot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ammunition_boot"
+    },
+    {
+      "key": "iwm-ammo-boots",
+      "kind": "museum",
+      "title": "Boots, ankle length ('ammunition boots'), O/Rs, UNI 13150 (Imperial War Museums)",
+      "url": "https://www.iwm.org.uk/collections/item/object/30100925"
+    },
+    {
+      "key": "tfsd-parade-boots",
+      "kind": "writeup",
+      "title": "Parade Boots (Tales from the Supply Depot, Edward Hallett, 2016)",
+      "url": "https://talesfromthesupplydepot.blog/2016/07/08/parade-boots/"
+    },
+    {
+      "key": "tfsd-dms-boots",
+      "kind": "writeup",
+      "title": "DMS Boots (Tales from the Supply Depot, Edward Hallett, 2016)",
+      "url": "https://talesfromthesupplydepot.blog/2016/06/15/dms-boots/"
+    },
+    {
+      "key": "ramc-journal-1912",
+      "kind": "book",
+      "title": "Journal of the Royal Army Medical Corps, vol. 19 (1912), p. 75, snippet",
+      "url": "https://books.google.com/books?id=9fY1AQAAMAAJ&pg=PA75"
+    },
+    {
+      "key": "critic-1971",
+      "kind": "book",
+      "title": "The Critic, vol. 30 (1971), p. 11, snippet",
+      "url": "https://books.google.com/books?id=PWLpAAAAMAAJ&q=%22ammunition+boots%22+skinheads"
+    },
+    {
+      "key": "wikipedia-bovver-boot",
+      "kind": "writeup",
+      "title": "Bovver boot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bovver_boot"
+    },
+    {
+      "key": "hansard-1855",
+      "kind": "archive",
+      "title": "Lancaster Shot Manufactory, House of Commons debate, 19 June 1855 (Hansard)",
+      "url": "https://hansard.parliament.uk/commons/1855-06-19/debates/e3fdfc5e-81a9-4694-a997-32150fe8139c/LancasterShotManufactory"
+    },
+    {
+      "key": "mod-clothing-catalogue-2020",
+      "kind": "spec",
+      "title": "1eidos Defence Clothing Catalogue, Section 2-5: Footwear (Ministry of Defence, Sept 2020), p. 60",
+      "url": "https://assets.publishing.service.gov.uk/media/5feca3c7e90e0712058039a4/s_2-5.pdf"
+    },
+    {
+      "key": "weekley-1921",
+      "kind": "book",
+      "title": "An Etymological Dictionary of Modern English (Ernest Weekley, 1921), 'ammunition' (Internet Archive full text)",
+      "url": "https://archive.org/stream/cu31924027421712/cu31924027421712_djvu.txt"
+    },
+    {
+      "key": "heddels-viberg-himel-2019",
+      "kind": "writeup",
+      "title": "Himel and Viberg Fire Off a Smoothout Ammunition Boot (Heddels, 20 May 2019)",
+      "url": "https://www.heddels.com/2019/05/himel-viberg-fire-off-smoothout-ammunition-boot/"
+    },
+    {
+      "key": "stitchdown-viberg-himel-2022",
+      "kind": "writeup",
+      "title": "Viberg and Himel Bros. Reload the Ammunition Boot (Stitchdown, 2022)",
+      "url": "https://www.stitchdown.com/brands/viberg-boots/viberg-himel-bros-ammunition-boot/"
+    },
+    {
+      "key": "william-lennon",
+      "kind": "maker",
+      "title": "William Lennon & Co Ltd (maker's homepage)",
+      "url": "https://www.williamlennon.co.uk/"
+    },
+    {
+      "key": "wikipedia-skinhead",
+      "kind": "writeup",
+      "title": "Skinhead (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Skinhead"
+    },
+    {
+      "key": "summers-chartrand-1981",
+      "kind": "book",
+      "title": "Military Uniforms in Canada, 1665-1970 (Jack L. Summers and René Chartrand, Canadian War Museum, 1981), p. 148, snippet",
+      "url": "https://books.google.com/books?id=b5jfAAAAMAAJ&q=%22ammunition+boots%22+%22battledress%22"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In June 1855 an MP stood up in the Commons to complain that the army had 'contract ammunition boots, not worth wearing'.[^hansard-1855] In those days 'ammunition' could mean any military stores, bread and boots included.[^weekley-1921] Other stories about the name circulate, and none is settled.[^wikipedia-ammo-boot][^iwm-ammo-boots] The boot itself was built to last, not to be comfortable: unlined leather, a sole studded with iron hobnails, and iron plates at heel and toe to save the leather on roads and grip in mud.[^wikipedia-ammo-boot] A spare pair weighed as much as 62 rounds.[^ramc-journal-1912]\n\nIts best-known form, the black Boot, General Service of 1927, paired a smooth toe cap with pebble-grained quarters.[^wikipedia-ammo-boot][^iwm-ammo-boots] From 1958 the rubber-soled DMS boot took over in the field.[^tfsd-dms-boots] The old boot stayed on the parade ground, its toe cap bulled to a mirror shine, and it is still issued.[^tfsd-parade-boots][^mod-clothing-catalogue-2020]\n\nSurplus pairs went to the early skinheads, who wore them before Dr. Martens took over.[^critic-1971][^wikipedia-bovver-boot] In 2019 Viberg and Himel Bros. revived the name in smooth horsebutt on a rubber sole, with no hobnails at all.[^heddels-viberg-himel-2019]",
+    "fit": "The low shaft and the shine of the toe cap against the grained leather give this boot its look. Keep the round, broad toe and the flat, low heel; a sleek or chiselled toe makes it a dress boot pretending to be army issue. Size for a thick wool sock and let the open lacing pull it snug across the instep.\n\nThe hem decides the outfit. Trousers should be straight or gently tapered and stop at the top of the boot, with no break or a single turn-up. Long or wide legs bury a boot this low and hide the toe cap. If you want a wider trouser, crop it so the boot still shows.",
+    "wearing": "Buy black pebble-grain with a smooth toe cap. Polish the cap hard and leave the grain matte; that contrast is what separates it from a generic black lace-up. A full mirror bull on both cap and quarters belongs on the parade ground.\n\nIt is at its best with heavy, plain cloth: turned-up [[selvedge-jeans]] or [[levis-501xx]], [[british-battledress-trousers]], [[army-khaki-chinos]] or [[corduroy-trousers]], with a [[crewneck-sweater]], [[chore-coat]] or [[peacoat]] on top. Take one or two pieces from the skinhead kit, a [[harrington-jacket]] or a [[ben-sherman-shirt]], not the full set of boots, braces, short jeans and a cropped head. It is wrong with tailoring, wrong with shorts and wrong in summer. For daily wear choose a studless leather or thin rubber sole; real hobnails are loud indoors and skid on wet stone, so wear them only if you want the noise. Smooth brown is a fair second choice and works with denim and canvas, but it loses the hard edge of black.",
+    "keep": [
+      "A low shaft that stops just above the ankle bone. Taller and it becomes a different boot.",
+      "A separate, smooth toe cap stitched straight across.",
+      "A plain, heavy upper: no broguing, no padded collar, no pull tab.",
+      "Open lacing through a short row of plain eyelets.",
+      "A flat sole and low heel with a round, broad toe."
+    ],
+    "fine_to_change": [
+      "Losing the hobnails. A plain leather or thin rubber sole is the better everyday choice.",
+      "Brown or smooth leather all over. It softens the boot towards a heritage work boot; black pebble-grain stays the strongest version.",
+      "A leather lining, which makes it warmer and easier to break in at no cost to the look.",
+      "Waxed cotton laces in place of leather ones."
+    ],
+    "no_longer": [
+      "A moulded rubber sole with deep tread makes it a [[dms-boot]].",
+      "Eight eyelets, yellow welt stitching and a cushioned sole make it a [[dr-martens-1460]].",
+      "Roughout leather on a flat rubber sole moves it towards the [[service-shoe]].",
+      "A buckled leather cuff above the ankle makes it a [[double-buckle-boot]].",
+      "A chiselled toe, slim last and stacked heel make it a dress boot with a military name."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Ammo Boot",
+      "card_line": "The British Army's unlined, hobnailed marching boot, still issued for parades.",
+      "hero_mode": "rings",
+      "origin_short": "The British Army's marching boot: unlined leather, a hobnailed sole and iron plates at heel and toe. An MP complained of 'contract ammunition boots' in 1855.",
+      "wear_short": "The plainest, hardest-looking boot you can wear with jeans. Buy it black, keep it low, and wear a short hem that shows it off.",
+      "formality_note": "Belongs with heavy, plain cloth and jeans, and nowhere near tailoring.",
+      "weather_note": "Thick wool socks in the cold; leather soles let water in.",
+      "third_fact_note": "A low shaft that stops just above the ankle bone.",
+      "era_note": "British Army issue, named in 1855 and still worn on parade.",
+      "fit_rule": "Size for a thick wool sock; keep the round, broad toe and the flat, low heel.",
+      "wearing_rule": "Black, low and shown off under a short hem, with heavy, plain cloth: jeans, chinos or cord.",
+      "buying_rule": "Modern pairs can drop the hobnails, but not the low shaft, smooth toe cap or plain, heavy upper.",
+      "signature": "**Smooth toe cap** on grained leather, over a hobnailed leather sole.",
+      "anatomy": [
+        {
+          "component_id": "cap-toe",
+          "label": "Smooth toe cap",
+          "note": "Stitched straight across and polished hard against matte grain."
+        },
+        {
+          "component_id": "hobnail-sole",
+          "label": "Hobnailed sole",
+          "note": "Iron studs and plates. Loud indoors and skids on wet stone; a plain sole suits daily wear."
+        },
+        {
+          "component_id": "open-lacing",
+          "label": "Open lacing",
+          "note": "Eyelet panels sit on the vamp and pull the boot snug across the instep."
+        },
+        {
+          "component_id": "eyelet-lacing",
+          "label": "Plain eyelets",
+          "note": "A short row of plain eyelets, usually with leather laces. Waxed cotton laces are fine."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Low shaft",
+          "at": {
+            "view": 0,
+            "point": [
+              515,
+              420
+            ]
+          }
+        },
+        {
+          "label": "Toe cap shines",
+          "component_id": "cap-toe"
+        },
+        {
+          "label": "Snug across the instep",
+          "component_id": "open-lacing"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "Turned-up [[selvedge-jeans]] or [[levis-501xx]], [[british-battledress-trousers]], [[army-khaki-chinos]] or [[corduroy-trousers]], stopping at the top of the boot.",
+          "avoid": "Long or wide legs that bury the boot and hide the toe cap. Crop a wider trouser."
+        },
+        {
+          "slot": "Up top",
+          "works": "A [[crewneck-sweater]], [[chore-coat]] or [[peacoat]]; one skinhead piece, a [[harrington-jacket]] or [[ben-sherman-shirt]].",
+          "avoid": "Boots, braces, short jeans and a cropped head all at once."
+        },
+        {
+          "slot": "Socks",
+          "works": "A thick wool sock; size the boot for it."
+        },
+        {
+          "slot": "Colour",
+          "works": "Black pebble-grain with a smooth toe cap: polish the cap hard, leave the grain matte. Smooth brown is a fair second.",
+          "avoid": "A full mirror bull on cap and quarters, which belongs on the parade ground."
+        },
+        {
+          "slot": "Sole",
+          "works": "A studless leather or thin rubber sole for daily wear.",
+          "avoid": "Real hobnails, unless you want the noise: they are loud indoors and skid on wet stone."
+        }
+      ],
+      "outfit": [
+        "peacoat",
+        "crewneck-sweater",
+        "levis-501xx"
+      ],
+      "variants_tell": "Stud counts differ between patterns, and the wartime B5 lost its separate toe cap.",
+      "timeline_origin": {
+        "who": "British Army",
+        "short": "'Contract ammunition boots, not worth wearing', an MP complained in the Commons in 1855."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Shined toe cap, shown off under a short hem."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

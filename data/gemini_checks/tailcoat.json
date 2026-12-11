@@ -1,0 +1,69 @@
+{
+  "garment_id": "tailcoat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:12:22+00:00",
+  "seconds": 87.4,
+  "usage": {
+    "prompt": 1194,
+    "output": 2754,
+    "thinking": 5805
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Met's Costume Institute confirms that the late-18th-century dress coat was worn for both day and formal evening occasions before being 'relegated solely to formal evening wear by the middle of the century,' and Edward B. Giles (1887) similarly notes it was 'formerly used for general [wear, and is] now reserved for dress occasions only.' FIT's Fashion History Timeline corroborates the gradual transition: the frock coat became standard daywear in the 1840s, the tailcoat became strictly evening wear in the 1860s, and by the 1870s evening dress meant a black tailcoat with matching black trousers.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Suit, 1830–40 (Object 2009.300.218a, b) — The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/156987",
+          "kind": "museum",
+          "says": "The dress coat was worn for day and formal evening occasions in the late 18th and early 19th centuries and 'was relegated solely to formal evening wear by the middle of the century.'"
+        },
+        {
+          "title": "1840–1849 & 1860–1869 & 1870–1879 — Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/1860-1869/",
+          "kind": "museum",
+          "says": "The frock coat became standard daywear in the 1840s; 'The tailcoat became completely reserved for formal evening occasions in the 1860s, worn with a matching waistcoat and trousers,' and in the 1870s evening wear called for a formal black tailcoat and matching black trousers."
+        },
+        {
+          "title": "Edward B. Giles, The History of the Art of Cutting in England (1887)",
+          "url": "https://archive.org/details/historyofartofcu00gile",
+          "kind": "book",
+          "says": "Notes that the dress coat, formerly used for general wear, had become 'reserved for dress occasions only, such as dinners, evening parties, and balls.'"
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Regency dress coat",
+      "verdict": "disputed",
+      "finding": "The Met, FIT's Fashion History Timeline, and Edward B. Giles (1887) support that Regency dress coats were worn day and night, often in dark blue with gilt buttons and contrasting breeches, pantaloons, or trousers, and that earlier/day dress coats could button closed. However, the claim that it kept flapped side pockets until about the 1840s is contradicted by period evidence: Giles notes hip flaps on the earliest late-18th-century dress coats, but by 1830 The Gentleman's Magazine of Fashion already described fashionable dress coats with no outside flaps or hip pockets and pockets hidden in the tail pleats. Moreover, Valerie Cumming and the Cunningtons' Dictionary of Fashion History notes that evening-dress coats were cut not to button closed while day-dress coats could still button, though secondary sources disagree on the exact decade closure disappeared.",
+      "suggested_text": "The ancestor, worn day and night. Often in a colour such as dark blue, with gilt buttons and non-matching breeches, pantaloons or trousers. Early and daytime dress coats could still be buttoned, and early examples had hip pocket flaps before pockets moved into the tail pleats in the early 19th century. The modern evening coat has matching trousers, silk-faced lapels, no outside hip pockets, and a front that does not close.",
+      "evidence": [
+        {
+          "title": "1800–1809 — Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/1800-1809/",
+          "kind": "museum",
+          "says": "It was rare for coat, waistcoat, and breeches or pantaloons to match; dress coats were made in dark wool such as blue, black, brown, red, and green, with a black or blue dress coat and cream breeches standard for evening."
+        },
+        {
+          "title": "Suit, 1830–40 (Object 2009.300.218a, b) — The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/156987",
+          "kind": "museum",
+          "says": "In the late 18th and early 19th centuries the dress coat was paired with contrasting knee breeches or trousers and vest, though by the 1820s a matching suit became more common."
+        },
+        {
+          "title": "Edward B. Giles, The History of the Art of Cutting in England (1887)",
+          "url": "https://archive.org/details/historyofartofcu00gile",
+          "kind": "book",
+          "says": "Notes that when the dress-coat style was introduced it had flaps on the hips, and cites an 1826 evening plate showing a 'blue dress coat with gilt buttons' worn with contrasting waistcoat and black trousers."
+        }
+      ]
+    }
+  ]
+}

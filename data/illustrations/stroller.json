@@ -1,0 +1,359 @@
+{
+  "garment_id": "stroller",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "no edits. checked: British City version (SB two-button, notch lapels), flap hip pockets, welt breast pocket, ventless back with CB seam, sleeve buttons, hip length",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9965
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          52,
+          62,
+          479,
+          938
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          522,
+          62,
+          946,
+          938
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "tailored collar and lapels meet at a clear V-shaped notch on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              160,
+              346,
+              535
+            ],
+            "marker": [
+              313,
+              250
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              258,
+              163,
+              344,
+              525
+            ],
+            "refined": true,
+            "crop": [
+              184,
+              177,
+              418,
+              509
+            ],
+            "crop_garment": 0.995
+          }
+        ]
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket has notch lapels rather than peak lapels",
+        "placements": []
+      },
+      {
+        "id": "one-button-front",
+        "kind": "closure",
+        "label": "One-button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front closure has two buttons rather than one",
+        "placements": []
+      },
+      {
+        "id": "two-button-front",
+        "kind": "closure",
+        "label": "Two-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "single-breasted front with two buttons, the top button fastened",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              538,
+              285,
+              686
+            ],
+            "marker": [
+              269,
+              551
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              498,
+              348,
+              726
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket has a single-breasted front closure",
+        "placements": []
+      },
+      {
+        "id": "jetted-pockets",
+        "kind": "pocket",
+        "label": "Jetted pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hip pockets have flaps rather than plain jetted slits",
+        "placements": []
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of hip pockets finished with topstitched rectangular flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              323,
+              648,
+              389,
+              714
+            ],
+            "marker": [
+              356,
+              682
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              276,
+              567,
+              436,
+              795
+            ],
+            "crop_garment": 0.92
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "straight stitched welt pocket on the left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              309,
+              330,
+              369,
+              372
+            ],
+            "marker": [
+              340,
+              350
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              288,
+              237,
+              448,
+              465
+            ],
+            "crop_garment": 0.924
+          }
+        ]
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": true,
+        "status": "local",
+        "reason": "uninterrupted back hem with no center or side vents",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              780,
+              864,
+              922
+            ],
+            "marker": [
+              734,
+              885
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              624,
+              686,
+              844,
+              1000
+            ],
+            "crop_garment": 0.739
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth dark suiting wool cloth across the entire jacket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              730,
+              238,
+              875
+            ],
+            "marker": [
+              195,
+              802
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              115,
+              689,
+              275,
+              916
+            ],
+            "crop_garment": 0.881
+          }
+        ]
+      },
+      {
+        "id": "cashmere-stripe",
+        "kind": "pattern",
+        "label": "Cashmere stripe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows only the solid dark jacket with no striped trousers",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "morning-coat",
+        "tells": [
+          {
+            "feature": "suit-length back hem with no tails",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              810,
+              864,
+              922
+            ],
+            "marker": [
+              734,
+              902
+            ],
+            "crop": [
+              647,
+              741,
+              821,
+              989
+            ],
+            "crop_garment": 0.723
+          }
+        ]
+      },
+      {
+        "garment_id": "dinner-jacket",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 48.4,
+      "usage": {
+        "prompt": 4276,
+        "output": 724,
+        "thinking": 6021
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Plain black cloth jacket throughout: body, plain cloth lapels (no silk), collar, flap pockets, sleeves and back. Front and cuff buttons dark.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with plain black cloth, a single-breasted two-button jacket"
+      },
+      {
+        "field": "summary",
+        "quote": "A plain black suit-length jacket"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Plain cloth lapels and dark buttons."
+      }
+    ]
+  }
+}

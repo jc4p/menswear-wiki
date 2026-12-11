@@ -1,0 +1,117 @@
+{
+  "garment_id": "saddle-shoe",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:10:32+00:00",
+  "seconds": 108.9,
+  "usage": {
+    "prompt": 1316,
+    "output": 4359,
+    "thinking": 6309
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 5,
+  "results": [
+    {
+      "field": "designed_for",
+      "verdict": "disputed",
+      "finding": "Canonical sources do not agree on the original 1906 sporting purpose, confirming the dispute noted in the entry. The Metropolitan Museum of Art describes A. G. Spalding's 1906 introduction as a 'gym oxford,' whereas footwear historian Thomas Turner in The Sports Shoe: A History from Field to Fashion (Bloomsbury, 2019) writes that 'it is said' Spalding introduced them in 1906 as tennis shoes before repurposing them as golf shoes.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Hurd Shoe Co. - Shoes (2009.300.1520a–d) - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/156244",
+          "kind": "museum",
+          "says": "The style was introduced by A. G. Spalding in 1906 as a gym oxford, with the saddle providing added reinforcement around the instep."
+        },
+        {
+          "title": "The Sports Shoe: A History from Field to Fashion (Thomas Turner, Bloomsbury, 2019)",
+          "url": "https://www.bloomsbury.com/uk/sports-shoe-9781474281805/",
+          "kind": "book",
+          "says": "It is said they were introduced in 1906 by the American sporting goods company A. G. Spalding as tennis shoes, but they proved unpopular with tennis players and were designated golfing shoes, at which they achieved moderate success."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Black-and-white saddle oxford",
+      "verdict": "supported",
+      "finding": "The classic white-and-black rubber-soled oxford and the youth trend of deliberately scuffing and dirtying saddle shoes are backed by museum and period sources, including the Goldstein Museum of Design (University of Minnesota) and Elizabeth Hawes's 1939 book Men Can Take It (quoted on Ivy Style), though the dirty-shoe fad spanned the late 1930s through the late 1940s rather than only the early 1940s. No canonical museum, book, or period catalog source was found specifically confirming that red rubber soles and spotless white leather became a distinct 1950s rule.",
+      "suggested_text": "The best-known version: smooth white leather with a black saddle, white or black laces, and a rubber sole (often brick-red by mid-century). From the late 1930s through the late 1940s, American students and teenagers often deliberately scuffed and dirtied new pairs to make them look worn in.",
+      "evidence": [
+        {
+          "title": "Collections Exhibit | Goldstein Museum of Design (University of Minnesota)",
+          "url": "https://goldsteincollection.rediscoverysoftware.com/MExhibit.aspx?rID=743&dir=GOLDSTEIN",
+          "kind": "museum",
+          "says": "In the late 1940s it was fashionable to have scuffed and dirty saddle shoes and girls would stay up at night scuffing up their shoes."
+        },
+        {
+          "title": "Brooks Clothes & White Shoes: Harvard Blues, 1941 - Ivy Style (quoting Elizabeth Hawes, Men Can Take It, 1939)",
+          "url": "https://www.ivy-style.com/brooks-clothes-white-shoes-harvard-blues-1941.html",
+          "kind": "writeup",
+          "says": "Quotes Elizabeth Hawes's 1939 book describing Harvard 'white-shoe boys' wearing 'dirty black and white shoes which turn up at the toes.'"
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Saddle buck (brown-and-white)",
+      "verdict": "no_better_source",
+      "finding": "Thomas Turner's The Sports Shoe (2019) confirms that classic saddle oxfords were made with white buckskin uppers and brown saddles on rubber soles, and Ivy Style notes saddle bucks as a traditional Ivy variant. However, no canonical period press, book, or museum source was found substantiating that Walk-Over's saddle buck specifically was 'everywhere in the 1980s preppy revival'; The Official Preppy Handbook (1980) highlighted plain white bucks rather than saddle bucks.",
+      "suggested_text": "A white or off-white buckskin (suede) upper with a brown smooth-leather saddle, usually on a brick-red rubber sole—effectively a white buck with a contrasting saddle panel added, long associated with traditional Ivy style and American makers such as Walk-Over.",
+      "evidence": [
+        {
+          "title": "The Sports Shoe: A History from Field to Fashion (Thomas Turner, Bloomsbury, 2019)",
+          "url": "https://www.bloomsbury.com/uk/sports-shoe-9781474281805/",
+          "kind": "book",
+          "says": "Describes saddle oxfords as having 'lightweight uppers of white canvas or buckskin with a black or brown saddle around the instep' on a welted rubber sole."
+        },
+        {
+          "title": "Shoes Make The Man - Ivy Style (discussing The Official Preppy Handbook, 1980, p. 139)",
+          "url": "https://www.ivy-style.com/shoes-make-the-man.html",
+          "kind": "writeup",
+          "says": "Notes that The Official Preppy Handbook's 1980 men's footwear canon featured Sperry Top-Siders, L.L. Bean moccasins, and white suede bucks."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Canvas saddle",
+      "verdict": "no_better_source",
+      "finding": "Thomas Turner's The Sports Shoe (2019) confirms that interwar saddle oxfords were made with white canvas uppers and contrasting saddles on rubber soles, and the Bata Shoe Museum's WANT exhibition documents a 1929 Bally saddle shoe with a crepe rubber sole. However, no canonical catalog, museum, or book source was found confirming the Vintage Dancer claim that fabric or rubber saddles on cotton duck were specifically a cheap Depression-era summer substitute.",
+      "suggested_text": "A lightweight white canvas upper with a contrasting leather or fabric saddle, often set on a rubber or crepe sole; white canvas saddle oxfords were worn as casual and warm-weather footwear in the 1920s and 1930s.",
+      "evidence": [
+        {
+          "title": "The Sports Shoe: A History from Field to Fashion (Thomas Turner, Bloomsbury, 2019)",
+          "url": "https://www.bloomsbury.com/uk/sports-shoe-9781474281805/",
+          "kind": "book",
+          "says": "Notes that interwar saddle oxfords had 'lightweight uppers of white canvas or buckskin with a black or brown saddle around the instep' on rubber soles."
+        },
+        {
+          "title": "WANT Exhibition - Bata Shoe Museum",
+          "url": "https://batashoemuseum.ca/want/",
+          "kind": "museum",
+          "says": "Displays a 1929 Swiss Bally saddle shoe featuring a crepe rubber sole, noting saddle shoes became popular in the 1920s and ubiquitous on campuses in the 1930s."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[4] 1980s-1990s Preppy revival and the 'nerd' image",
+      "verdict": "supported",
+      "finding": "Steve Urkel's use of saddle shoes on Family Matters (1989–1998) as a defining part of his 1990s TV nerd costume is well-supported by mainstream criticism and reporting, including Vinson Cunningham in The New Yorker (Pulitzer Prize finalist archive) and press coverage of Jaleel White's 2024 memoir. By contrast, no canonical period source was found specifically tying the early-1980s preppy boom to a revival of Walk-Over's saddle oxfords (as distinct from bucks and loafers).",
+      "suggested_text": "The early-1980s preppy revival renewed interest in traditional American campus footwear such as bucks and saddle oxfords. By the 1990s, however, the saddle shoe also read as square and outmoded: Jaleel White's character Steve Urkel wore them on the sitcom 'Family Matters' (1989–1998) alongside suspenders and flood pants as part of his signature nerd costume.",
+      "evidence": [
+        {
+          "title": "Finalist: Vinson Cunningham of The New Yorker - The Pulitzer Prizes",
+          "url": "https://www.pulitzer.org/node/vinson-cunningham-new-yorker-0",
+          "kind": "writeup",
+          "says": "Describes Steve Urkel as wearing 'suspenders and saddle shoes and improbably tight jeans' as a defining TV nerd archetype."
+        },
+        {
+          "title": "Jaleel White, a.k.a. TV's Urkel, looks back fondly on the character that changed his career (Nov. 22, 2024)",
+          "url": "https://www.latimes.com/entertainment-arts/story/2024-11-22/growing-up-urkel-jaleel-white-memoir",
+          "kind": "writeup",
+          "says": "Notes that Steve Urkel on Family Matters (1989–1998) 'defined the Black nerd for TV watchers: saddle shoes, suspenders, thick glasses, high, nasal voice.'"
+        }
+      ]
+    }
+  ]
+}

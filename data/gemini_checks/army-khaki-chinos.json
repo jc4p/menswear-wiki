@@ -1,0 +1,120 @@
+{
+  "garment_id": "army-khaki-chinos",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:19:01+00:00",
+  "seconds": 94.9,
+  "usage": {
+    "prompt": 1144,
+    "output": 3171,
+    "thinking": 5088
+  },
+  "search_queries": [
+    "\"chino\" etymology \"Oxford English Dictionary\" OR \"Merriam-Webster\" OR \"1943\"",
+    "\"1898\" \"khaki\" \"cotton\" \"uniform\" site:history.army.mil OR site:si.edu",
+    "\"AR 600-35\" \"1941\" \"Trousers\" khaki cotton",
+    "\"PQD\" \"officers'\" \"cotton, khaki\" trousers OR shirt",
+    "\"Buzz Rickson\" \"Original Spec\" chino Talon zip",
+    "\"41 khaki\" OR \"1941\" chino \"Warehouse\" OR \"Jelado\" OR \"Cushman\" OR \"Real McCoy\"",
+    "\"Warehouse\" \"1082\" OR \"41 khaki\" chino AND \"Cushman\" \"41\" chino",
+    "\"Quartermaster\" \"officers'\" \"8.2\" \"khaki\" trousers 1942 OR 1943",
+    "\"Trousers, Cotton, Khaki, Officers\" OR \"Trousers, Officers, Cotton, Khaki\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "army.mil",
+      "url": "https://history.army.mil/portals/143/Images/Publications/catalog/10-12.pdf"
+    },
+    {
+      "title": "govinfo.gov",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1942-08-15/pdf/FR-1942-08-15.pdf"
+    },
+    {
+      "title": "army.mil",
+      "url": "https://history.army.mil/Publications/Publications-Catalog/The-American-Soldier-Print-Set-2/"
+    },
+    {
+      "title": "merriam-webster.com",
+      "url": "https://www.merriam-webster.com/dictionary/chino"
+    },
+    {
+      "title": "oed.com",
+      "url": "https://www.oed.com/dictionary/chino_n2"
+    },
+    {
+      "title": "rodeo-japan-pine-avenue.com",
+      "url": "https://rodeo-japan-pine-avenue.com/products/buzz-rickson-trousers-mens-zip-fly-slimmer-fit-us-army-chino-pants-br40025a-beige"
+    },
+    {
+      "title": "therealmccoys.com",
+      "url": "https://therealmccoys.com/products/trousers-cotton-khaki-1941_khaki"
+    },
+    {
+      "title": "permanentstyle.com",
+      "url": "https://www.permanentstyle.com/2021/11/clutch-chinos-review-soundman-pherrows-warehouse.html"
+    },
+    {
+      "title": "neochart.com",
+      "url": "https://www.neochart.com/catalog/cases/f-supp/volume_101/0885_01/index.html"
+    },
+    {
+      "title": "govinfo.gov",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1942-01-01/pdf/FR-1942-01-01.pdf"
+    }
+  ],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Primary government and lexicographical sources corroborate the claim. U.S. Army Center of Military History records confirm the 1898 adoption of khaki tropical service dress for Cuba and the Philippines and the late-1930s replacement of breeches with full-length trousers (standardized across all arms by 1939), while the Federal Register confirms wartime procurement of 8.2-ounce cotton khaki trousers under Quartermaster Tentative Specification P.Q.D. No. 19A. On the name 'chino', the Oxford English Dictionary dates the earliest English use to 1943 (from Spanish chino) and Merriam-Webster lists the origin as unknown, supporting the statement that the etymology is uncertain.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Quartermaster Corps: Organization, Supply, and Services, Volume I (U.S. Army Center of Military History)",
+          "url": "https://history.army.mil/portals/143/Images/Publications/catalog/10-12.pdf",
+          "kind": "book",
+          "says": "Official Quartermaster history documenting that full-length trousers replaced breeches as a standard uniform item and were authorized for all arms and services on 1 February 1939."
+        },
+        {
+          "title": "Federal Register — Order No. 1 on Quartermaster Corps Tentative Specification P.Q.D. No. 19A (GovInfo)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1942-08-15/pdf/FR-1942-08-15.pdf",
+          "kind": "spec",
+          "says": "Refers to '8.2 ounce cotton khaki trousers fabricated in accordance with Quartermaster Corps Tentative Specification P. Q. D. No. 19A'."
+        },
+        {
+          "title": "chino, n.² — Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/chino_n2",
+          "kind": "book",
+          "says": "Records the earliest known use of 'chino' for the cloth/trousers in 1943 (T. R. St. George), noting it as a borrowing from Spanish chino."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Japanese reproductions ('41 khaki, officer chinos)",
+      "verdict": "contradicted",
+      "finding": "The details on Japanese reproductions are accurate—The Real McCoy's, Buzz Rickson's, Warehouse, Jelado, and Cushman produce high-rise, wide-leg '41 models (with Buzz Rickson's Original Spec BR40025A using a slimmer cut and Talon zip fly). However, the final sentence ('No period source found describes a separate officer's issue pattern') is contradicted by primary government records: AR 600-35 (codified in the Federal Register at 10 CFR § 79.16) prescribed officers' Khaki Shade No. 1 service trousers 'cut on the lines of civilian trousers, without cuffs and without plaits', and MacLaren Sportswear Co. v. United States (101 F. Supp. 885) documents a 1943 Quartermaster contract (W669 qm-26646) specifically for 90,000 pairs of 'trousers, cotton, khaki, officers', 8.2 oz. (unfinished bottoms)'.",
+      "suggested_text": "Close copies by The Real McCoy's, Buzz Rickson's, Warehouse, Jelado, Cushman and others: high rise, wide straight leg, heavy twill that shrinks, metal or urea buttons. Several makers sell an 'officer' model, and Buzz Rickson's 'Original Spec' has a Talon zip fly and a slimmer leg. Officers bought rather than received free-issue uniforms, though period Army regulations (AR 600-35) prescribed officers' khaki service trousers cut on civilian lines without cuffs or pleats, and the Quartermaster Corps contracted for 8.2-ounce officers' cotton khaki trousers with unfinished bottoms for sale to officers.",
+      "evidence": [
+        {
+          "title": "MacLaren Sportswear Co. v. United States, 101 F. Supp. 885 (U.S. Court of Claims, 1952)",
+          "url": "https://www.neochart.com/catalog/cases/f-supp/volume_101/0885_01/index.html",
+          "kind": "archive",
+          "says": "Documents Quartermaster contract W669 qm-26646 (24 February 1943) for '90,000 pairs of trousers, cotton, khaki, officers', 8.2 oz. (unfinished bottoms)'."
+        },
+        {
+          "title": "Federal Register — 10 CFR § 79.16 (AR 600-35, Trousers, service) (GovInfo)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1942-01-01/pdf/FR-1942-01-01.pdf",
+          "kind": "spec",
+          "says": "Prescribes officers' service trousers (including 8.2-ounce cotton in Khaki Shade No. 1) as 'cut on the lines of civilian trousers, without cuffs and without plaits'."
+        },
+        {
+          "title": "TROUSERS, COTTON, KHAKI, 1941 — The Real McCoy's",
+          "url": "https://therealmccoys.com/products/trousers-cotton-khaki-1941_khaki",
+          "kind": "maker",
+          "says": "Maker specification for its high-rise, wide-leg Japanese reproduction of the 1941 PQD 19A cotton khaki trousers with button fly and metal/urea buttons."
+        }
+      ]
+    }
+  ]
+}

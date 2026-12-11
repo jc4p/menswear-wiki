@@ -1,0 +1,865 @@
+{
+  "garment_id": "logger-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the lug-sole logger boot, about 9 inches tall. Plain toe with a plain leather kiltie flap lying over the lower laces. Lacing runs far down toward the toe: about six pairs of round eyelets from near the toe up to the ankle, then four pairs of open metal speed hooks (small J-shaped hooks with the lace wrapped around them) on the upper shaft to the top. Tall stacked heel, clearly higher than a normal work boot, its front face slanting forward under the arch. Thick rubber lug sole.",
+  "edits": [
+    "Remove the pull loop at the back of the shaft in the side view and the tab sticking out at the heel in the top view. Keep everything else."
+  ],
+  "status": "approved",
+  "notes": "checked: ~9in shaft, plain toe, plain kiltie over lower laces, lacing run low toward toe, upper lacing points drawn as hook knobs (read as speed hooks only loosely), tall stacked logger heel with forward-slanted face, lug sole, triple stitching; removed invented pull loop. Calked-sole variant not drawn (lug-sole version chosen)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          68,
+          155,
+          622,
+          855
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          665,
+          91,
+          908,
+          877
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth lustrous brown leather with rich pull-up shading shown across the upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              440,
+              330,
+              562,
+              535
+            ],
+            "marker": [
+              500,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              376,
+              299,
+              626,
+              566
+            ],
+            "crop_garment": 0.796
+          }
+        ]
+      },
+      {
+        "id": "roughout-leather",
+        "kind": "fabric",
+        "label": "Roughout leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows smooth grain oil-tanned leather rather than napped flesh-side roughout",
+        "placements": []
+      },
+      {
+        "id": "stitchdown",
+        "kind": "construction",
+        "label": "Stitchdown",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper tucks cleanly into a separate lighter-colored stitched welt strip rather than flaring outward",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "distinct lighter-tan stitched welt strip running around the sole perimeter between upper and midsole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              145,
+              748,
+              305,
+              796
+            ],
+            "marker": [
+              195,
+              772
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              84,
+              716,
+              505,
+              792
+            ],
+            "refined": true,
+            "crop": [
+              145,
+              687,
+              305,
+              857
+            ],
+            "crop_garment": 0.858
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              698,
+              118,
+              788,
+              195
+            ],
+            "marker": [
+              735,
+              140
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              680,
+              116,
+              892,
+              525
+            ],
+            "refined": true,
+            "crop": [
+              668,
+              71,
+              828,
+              242
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick dark rubber outsole with deep chunky lug tread blocks under forepart and heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              138,
+              786,
+              362,
+              845
+            ],
+            "marker": [
+              240,
+              822
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              78,
+              746,
+              595,
+              842
+            ],
+            "refined": true,
+            "crop": [
+              167,
+              730,
+              327,
+              901
+            ],
+            "crop_garment": 0.612
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              672,
+              205,
+              702,
+              375
+            ],
+            "marker": [
+              680,
+              272
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              673,
+              104,
+              898,
+              525
+            ],
+            "refined": true,
+            "crop": [
+              614,
+              205,
+              774,
+              375
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "calk-sole",
+        "kind": "sole",
+        "label": "Calked sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows a rubber lug sole with no metal spikes",
+        "placements": []
+      },
+      {
+        "id": "logger-heel",
+        "kind": "heel",
+        "label": "Logger heel",
+        "visible": true,
+        "status": "local",
+        "reason": "tall stacked leather heel with tapered back and forward-slanted breast under the arch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              430,
+              686,
+              610,
+              840
+            ],
+            "marker": [
+              520,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              403,
+              638,
+              637,
+              888
+            ],
+            "crop_garment": 0.626
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded toe with no cap, moccasin seam, or decorative stitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              97,
+              648,
+              250,
+              770
+            ],
+            "marker": [
+              155,
+              695
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              74,
+              603,
+              273,
+              815
+            ],
+            "crop_garment": 0.703
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              693,
+              136,
+              875,
+              355
+            ],
+            "marker": [
+              780,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              651,
+              103,
+              917,
+              388
+            ],
+            "crop_garment": 0.661
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "eyelet panels stitched on top of the vamp with open front flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              262,
+              212,
+              442,
+              688
+            ],
+            "marker": [
+              308,
+              618
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              263,
+              195,
+              444,
+              692
+            ],
+            "refined": true,
+            "crop": [
+              169,
+              270,
+              566,
+              694
+            ],
+            "crop_garment": 0.612,
+            "crop_shared_with": [
+              "lace-to-toe"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              352,
+              860,
+              648
+            ],
+            "marker": [
+              722,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              701,
+              354,
+              864,
+              690
+            ],
+            "refined": true,
+            "crop": [
+              623,
+              336,
+              930,
+              664
+            ],
+            "crop_garment": 0.607,
+            "crop_shared_with": [
+              "lace-to-toe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "speed-hooks",
+        "kind": "lacing",
+        "label": "Speed hooks",
+        "visible": true,
+        "status": "local",
+        "reason": "four pairs of open metal speed hooks along the upper shaft below the top eyelet",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              378,
+              268,
+              434,
+              468
+            ],
+            "marker": [
+              420,
+              340
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              326,
+              286,
+              486,
+              457
+            ],
+            "crop_garment": 0.669
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              550,
+              836,
+              635
+            ],
+            "marker": [
+              825,
+              588
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              700,
+              507,
+              860,
+              678
+            ],
+            "crop_garment": 0.978
+          }
+        ]
+      },
+      {
+        "id": "lace-to-toe",
+        "kind": "lacing",
+        "label": "Lace-to-toe",
+        "visible": true,
+        "status": "local",
+        "reason": "lacing extends far down the forepart toward the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              212,
+              435,
+              640
+            ],
+            "marker": [
+              330,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              192,
+              250,
+              567,
+              650
+            ],
+            "crop_garment": 0.599,
+            "crop_shared_with": [
+              "open-lacing"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              724,
+              365,
+              838,
+              655
+            ],
+            "marker": [
+              780,
+              465
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              634,
+              352,
+              931,
+              668
+            ],
+            "crop_garment": 0.622,
+            "crop_shared_with": [
+              "open-lacing"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kiltie",
+        "kind": "upper",
+        "label": "Kiltie",
+        "visible": true,
+        "status": "local",
+        "reason": "plain rounded leather protective flap sitting under the lowest laces across the vamp",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              211,
+              605,
+              275,
+              678
+            ],
+            "marker": [
+              238,
+              650
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              163,
+              556,
+              323,
+              727
+            ],
+            "crop_garment": 0.657
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              722,
+              290,
+              836,
+              390
+            ],
+            "marker": [
+              780,
+              330
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              699,
+              255,
+              859,
+              425
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": true,
+        "status": "local",
+        "reason": "three parallel rows of stitching along the heel counter and vamp-to-quarter seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              468,
+              565,
+              548,
+              642
+            ],
+            "marker": [
+              495,
+              605
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              430,
+              550,
+              595,
+              720
+            ],
+            "refined": true,
+            "crop": [
+              428,
+              518,
+              588,
+              689
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "moc-toe-work-boot",
+        "tells": [
+          {
+            "feature": "Plain smooth toe without a U-shaped stitched moccasin seam",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              693,
+              136,
+              875,
+              355
+            ],
+            "marker": [
+              780,
+              220
+            ],
+            "crop": [
+              651,
+              103,
+              917,
+              388
+            ],
+            "crop_garment": 0.661
+          },
+          {
+            "feature": "Tall tapered stacked logger heel instead of a flat wedge",
+            "component_id": "logger-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              430,
+              686,
+              610,
+              840
+            ],
+            "marker": [
+              520,
+              765
+            ],
+            "crop": [
+              403,
+              638,
+              637,
+              888
+            ],
+            "crop_garment": 0.626,
+            "crop_shared_with": [
+              "engineer-boot/Taller tapered logger heel rather than a low block heel",
+              "hiking-boot/Tapered Western-style stacked logger heel"
+            ]
+          },
+          {
+            "feature": "Thick rubber lug sole rather than a flat wedge sole",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              78,
+              746,
+              595,
+              842
+            ],
+            "marker": [
+              240,
+              822
+            ],
+            "crop": [
+              198,
+              669,
+              432,
+              919
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      },
+      {
+        "garment_id": "engineer-boot",
+        "tells": [
+          {
+            "feature": "Full lace-up front closure instead of pull-on construction with buckles",
+            "component_id": "lace-to-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              212,
+              435,
+              640
+            ],
+            "marker": [
+              330,
+              560
+            ],
+            "crop": [
+              192,
+              250,
+              567,
+              650
+            ],
+            "crop_garment": 0.599
+          },
+          {
+            "feature": "Taller tapered logger heel rather than a low block heel",
+            "component_id": "logger-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              430,
+              686,
+              610,
+              840
+            ],
+            "marker": [
+              520,
+              765
+            ],
+            "crop": [
+              403,
+              638,
+              637,
+              888
+            ],
+            "crop_garment": 0.626,
+            "crop_shared_with": [
+              "moc-toe-work-boot/Tall tapered stacked logger heel instead of a flat wedge",
+              "hiking-boot/Tapered Western-style stacked logger heel"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "hiking-boot",
+        "tells": [
+          {
+            "feature": "Tall shaft extending well above the ankle rather than an ankle-height cut",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              365,
+              168,
+              594,
+              580
+            ],
+            "marker": [
+              500,
+              340
+            ],
+            "crop": [
+              304,
+              204,
+              655,
+              579
+            ],
+            "crop_garment": 0.606
+          },
+          {
+            "feature": "Tapered Western-style stacked logger heel",
+            "component_id": "logger-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              430,
+              686,
+              610,
+              840
+            ],
+            "marker": [
+              520,
+              765
+            ],
+            "crop": [
+              403,
+              638,
+              637,
+              888
+            ],
+            "crop_garment": 0.626,
+            "crop_shared_with": [
+              "moc-toe-work-boot/Tall tapered stacked logger heel instead of a flat wedge",
+              "engineer-boot/Taller tapered logger heel rather than a low block heel"
+            ]
+          },
+          {
+            "feature": "Open metal speed hooks on the upper shaft rather than D-rings",
+            "component_id": "speed-hooks",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              378,
+              268,
+              434,
+              468
+            ],
+            "marker": [
+              420,
+              340
+            ],
+            "crop": [
+              326,
+              286,
+              486,
+              457
+            ],
+            "crop_garment": 0.669
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 115.5,
+      "usage": {
+        "prompt": 4657,
+        "output": 1773,
+        "thinking": 14787
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (vamp, quarters, tall laced shaft, heel counter) and the leather kiltie flap over the laces in smooth brown oil-tanned leather. Black rubber lug sole. The tall stacked logger heel above the lugs: colour not named, keep as drawn, neutral. Laces, eyelets and speed hooks as drawn, neutral. Inside of the shaft opening as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with an 8-inch boot in smooth brown oil-tanned leather on a black lug sole, plain toe, no steel cap."
+      },
+      {
+        "field": "components.json:kiltie",
+        "quote": "Flap of leather over the laces or across the vamp."
+      }
+    ]
+  }
+}

@@ -1,0 +1,671 @@
+{
+  "garment_id": "british-battledress-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) The small pleated pocket on the viewer's left hip: remove its flap and button so it is an open-top patch pocket with a single vertical pleat. 2) The large map pocket: keep the flap but remove the visible button on it (the button is hidden under the flap). Keep everything else the same.",
+    "1) At each ankle, replace the dangling drawcords with a small buttoned tab on the outer side of the hem (a short strap with one button), in both front and back views. 2) On the front waistband, make the braces buttons symmetric: two buttons on each side of the fly (currently only the viewer's left side has them). Keep everything else the same."
+  ],
+  "status": "approved",
+  "notes": "1937 pattern: map pocket on wearer's left thigh with flap (hidden button), open-top pleated dressing pocket on right hip (no flap), slant pockets, button fly, belt loops, braces buttons, buttoned ankle tabs, high rise, straight leg.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9964
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          145,
+          44,
+          465,
+          955
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          534,
+          44,
+          854,
+          955
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Concealed front fly with J-stitching below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              134,
+              333,
+              306
+            ],
+            "marker": [
+              318,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              135,
+              398,
+              305
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "map-pocket",
+        "kind": "pocket",
+        "label": "Thigh map pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single large flapped patch pocket on the left thigh",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              302,
+              439,
+              481
+            ],
+            "marker": [
+              388,
+              395
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              279,
+              275,
+              498,
+              508
+            ],
+            "crop_garment": 0.742
+          }
+        ]
+      },
+      {
+        "id": "field-dressing-pocket",
+        "kind": "pocket",
+        "label": "Field dressing pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small open-top pleated patch pocket high on the right hip",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              247,
+              251,
+              367
+            ],
+            "marker": [
+              218,
+              308
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              138,
+              222,
+              298,
+              392
+            ],
+            "crop_garment": 0.822
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled front side pocket openings on both hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              399,
+              125,
+              444,
+              276
+            ],
+            "marker": [
+              422,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              342,
+              115,
+              502,
+              286
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "wool-serge",
+        "kind": "fabric",
+        "label": "Wool serge",
+        "visible": true,
+        "status": "global",
+        "reason": "Uniform khaki wool cloth throughout the trousers",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              460,
+              278,
+              650
+            ],
+            "marker": [
+              224,
+              555
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              108,
+              432,
+              340,
+              678
+            ],
+            "crop_garment": 0.668
+          }
+        ]
+      },
+      {
+        "id": "ankle-button-tabs",
+        "kind": "hem",
+        "label": "Buttoned ankle tabs",
+        "visible": true,
+        "status": "local",
+        "reason": "Short buttoned strap tab on the outer side of each ankle hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              856,
+              200,
+              897
+            ],
+            "marker": [
+              180,
+              877
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              105,
+              783,
+              265,
+              954
+            ],
+            "crop_garment": 0.601
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              544,
+              856,
+              588,
+              897
+            ],
+            "marker": [
+              568,
+              877
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              493,
+              783,
+              653,
+              954
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Tall front rise from the high waistband to the crotch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              68,
+              365,
+              352
+            ],
+            "marker": [
+              275,
+              190
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              149,
+              44,
+              461,
+              376
+            ],
+            "crop_garment": 0.802
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttons mounted around the front and back waistband for braces",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              90,
+              216,
+              109
+            ],
+            "marker": [
+              208,
+              99
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              143,
+              25,
+              303,
+              195
+            ],
+            "crop_garment": 0.59
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              660,
+              70,
+              675,
+              89
+            ],
+            "marker": [
+              667,
+              80
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "crop": [
+              588,
+              0,
+              748,
+              171
+            ],
+            "crop_garment": 0.639
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical belt loops stitched across the waistband front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              353,
+              80,
+              368,
+              147
+            ],
+            "marker": [
+              360,
+              114
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              280,
+              29,
+              440,
+              199
+            ],
+            "crop_garment": 0.761
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              687,
+              58,
+              700,
+              126
+            ],
+            "marker": [
+              694,
+              92
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              614,
+              8,
+              774,
+              179
+            ],
+            "crop_garment": 0.685
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Straight, full-cut leg running evenly from knee to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              540,
+              454,
+              941
+            ],
+            "marker": [
+              388,
+              720
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              213,
+              552,
+              561,
+              924
+            ],
+            "crop_garment": 0.618
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-1942-paratrooper-trousers",
+        "tells": [
+          {
+            "feature": "single flapped map pocket on the left thigh",
+            "component_id": "map-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              302,
+              439,
+              481
+            ],
+            "marker": [
+              388,
+              395
+            ],
+            "crop": [
+              279,
+              275,
+              498,
+              508
+            ],
+            "crop_garment": 0.742,
+            "crop_shared_with": [
+              "french-m47-trousers/large flapped pocket on the left thigh only",
+              "m-65-field-trousers/asymmetric thigh map pocket layout"
+            ]
+          },
+          {
+            "feature": "small pleated pocket on the right hip",
+            "component_id": "field-dressing-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              247,
+              251,
+              367
+            ],
+            "marker": [
+              218,
+              308
+            ],
+            "crop": [
+              138,
+              222,
+              298,
+              392
+            ],
+            "crop_garment": 0.822,
+            "crop_shared_with": [
+              "french-m47-trousers/small pocket high on the right hip"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "french-m47-trousers",
+        "tells": [
+          {
+            "feature": "large flapped pocket on the left thigh only",
+            "component_id": "map-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              302,
+              439,
+              481
+            ],
+            "marker": [
+              388,
+              395
+            ],
+            "crop": [
+              279,
+              275,
+              498,
+              508
+            ],
+            "crop_garment": 0.742,
+            "crop_shared_with": [
+              "m-1942-paratrooper-trousers/single flapped map pocket on the left thigh",
+              "m-65-field-trousers/asymmetric thigh map pocket layout"
+            ]
+          },
+          {
+            "feature": "small pocket high on the right hip",
+            "component_id": "field-dressing-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              247,
+              251,
+              367
+            ],
+            "marker": [
+              218,
+              308
+            ],
+            "crop": [
+              138,
+              222,
+              298,
+              392
+            ],
+            "crop_garment": 0.822,
+            "crop_shared_with": [
+              "m-1942-paratrooper-trousers/small pleated pocket on the right hip"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-field-trousers",
+        "tells": [
+          {
+            "feature": "asymmetric thigh map pocket layout",
+            "component_id": "map-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              302,
+              439,
+              481
+            ],
+            "marker": [
+              388,
+              395
+            ],
+            "crop": [
+              279,
+              275,
+              498,
+              508
+            ],
+            "crop_garment": 0.742,
+            "crop_shared_with": [
+              "m-1942-paratrooper-trousers/single flapped map pocket on the left thigh",
+              "french-m47-trousers/large flapped pocket on the left thigh only"
+            ]
+          },
+          {
+            "feature": "high-rise waist",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              68,
+              365,
+              352
+            ],
+            "marker": [
+              275,
+              190
+            ],
+            "crop": [
+              149,
+              44,
+              461,
+              376
+            ],
+            "crop_garment": 0.802
+          },
+          {
+            "feature": "waistband brace buttons",
+            "component_id": "suspender-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              90,
+              216,
+              109
+            ],
+            "marker": [
+              208,
+              99
+            ],
+            "crop": [
+              143,
+              25,
+              303,
+              195
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of suspender-buttons and belt-loops within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 75.9,
+      "usage": {
+        "prompt": 4422,
+        "output": 1356,
+        "thinking": 9806
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in brown-khaki wool serge with a dry, nubbly matte face: both legs, waistband, belt loops, the large flapped map pocket on the left thigh, the small pleated dressing pocket on the right hip and the ankle tabs all the same brown-khaki. The inside of the waistband visible at the top in the same colour. The exposed buttons (waistband brace buttons, ankle-tab buttons) as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "High-waisted, roomy khaki wool serge trousers"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "start with the original brown-khaki wool serge. Nothing else has that colour and dry, nubbly face"
+      }
+    ]
+  }
+}

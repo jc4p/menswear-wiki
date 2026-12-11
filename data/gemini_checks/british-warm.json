@@ -1,0 +1,63 @@
+{
+  "garment_id": "british-warm",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:15:12+00:00",
+  "seconds": 81.1,
+  "usage": {
+    "prompt": 1273,
+    "output": 2926,
+    "thinking": 6514
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Primary sources confirm that no single maker invented the British warm, and they push its origin well before 1914: UK Parliamentary records (Hansard, 14 February 1901) mention \"British-warm\" coats supplied during the Second Boer War, and W. D. F. Vincent's The Cutter's Practical Guide (c. 1902–1906) already lists a \"Khaki 'British Warm' Great Coat\" for British officers. Current British Army Dress Regulations likewise note that the coat evolved from an officer's optional pea-jacket, while Lynda Mugglestone's study of Andrew Clark's First World War notebooks confirms Clark defined it generically as a knee-length warm overcoat worn by British Army officers, refuting Crombie's claim to have coined the term in 1914.",
+      "suggested_text": "No single maker invented it, and both the coat and the name predate the First World War. British Army Dress Regulations describe it as an officer's optional informal overcoat evolved from a pea-jacket. Parliamentary records (Hansard, February 1901) mention \"British-warm\" coats sent up-country during the Second Boer War, and W. D. F. Vincent's tailoring manual The Cutter's Practical Guide (c. 1902–1906) already lists a \"Khaki 'British Warm' Great Coat\" for officers. In 1914, when officers still bought their own kit, outfitters including Jaeger, Burberrys, and Aquascutum all advertised British warms; the Aberdeen woollen mill Crombie supplied cloth for many wartime coats, while lexicographer Andrew Clark's First World War notebooks recorded the term generically as a warm knee-length overcoat worn by British Army officers.",
+      "evidence": [
+        {
+          "title": "Commons Chamber, 14 February 1901 — Hansard (UK Parliament)",
+          "url": "https://hansard.parliament.uk/html/Commons/1901-02-14/CommonsChamber",
+          "kind": "archive",
+          "says": "Debate on Second Boer War kit in South Africa mentions '\"British-warm\" coats which had been sent up country for the Malta Mounted Infantry.'"
+        },
+        {
+          "title": "W. D. F. Vincent, The Cutters' Practical Guide (1902), Part 13 — Wikisource",
+          "url": "https://en.wikisource.org/wiki/The_Cutters%27_Practical_Guide_(1902)/Part_13",
+          "kind": "book",
+          "says": "Lists 'Khaki \"British Warm\" Great Coat, lined serge' at £3 0s 0d among standard British officers' military dress."
+        },
+        {
+          "title": "Army Dress Regulations (All Ranks) — GOV.UK (Ministry of Defence)",
+          "url": "https://assets.publishing.service.gov.uk/media/5a8236df40f0b62305b93169/2017-03109.pdf",
+          "kind": "spec",
+          "says": "Section 01.127 defines BRITISH WARM as 'a pattern of officer's optional informal overcoat, evolved from a pea-jacket, and fitted with leather buttons, this later largely displaced the formal khaki greatcoat.'"
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1940s Churchill and Montgomery",
+      "verdict": "supported",
+      "finding": "The association with Churchill and Montgomery is well supported, though maker attributions for Churchill's Yalta coat remain self-reported: Henry Poole & Co. confirms it tailored for Churchill from 1905 to 1965 and displayed a copy of \"the British Warm overcoat as worn by Churchill at the Yalta Conference in 1945,\" while Crombie was a woollen cloth mill rather than a bespoke tailor, making the two claims potentially compatible (cloth vs. tailoring) rather than mutually exclusive. For Montgomery, M. E. Clifton James's own 1946 account in The Royal Army Pay Corps Journal clarifies a small detail: he did not pass as Montgomery on stage in a British warm, but borrowed a beret and a British warm in his dressing room at the Comedy Theatre for a press photograph that led the War Office to recruit him as Montgomery's double.",
+      "suggested_text": "In the Second World War, the British warm became tied to Britain's two most photographed leaders. Churchill wore a British warm during wartime inspections and at the Yalta Conference in February 1945; the cloth mill Crombie links its fabric to his Normandy, Rhine, and Yalta coats, while his Savile Row tailor Henry Poole & Co. (who dressed him from 1905 to 1965) has displayed a copy of \"the British Warm overcoat as worn by Churchill at the Yalta Conference in 1945.\" Montgomery wore one too. In his 1946 account in The Royal Army Pay Corps Journal, actor M. E. Clifton James recalled borrowing a beret and a \"British Warm\" in his dressing room at London's Comedy Theatre for a press photograph that prompted the War Office to recruit him as Montgomery's double for a 1944 deception operation.",
+      "evidence": [
+        {
+          "title": "An Evening at No15 to honour Sir Winston Churchill — Henry Poole & Co.",
+          "url": "https://henrypoole.com/an-evening-at-no15-to-celebrate-sir-winston-churchill/",
+          "kind": "maker",
+          "says": "States Henry Poole was Churchill's tailor from 1905 until 1965 and displayed 'a copy [of] the British Warm overcoat as worn by Churchill at the Yalta Conference in 1945.'"
+        },
+        {
+          "title": "Lieut. M. E. C. James, 'I Was Monty's Double', The Royal Army Pay Corps Journal (Autumn 1946), p. 220",
+          "url": "https://www.scribd.com/document/254675033/1946-Autumn",
+          "kind": "archive",
+          "says": "Firsthand account: while making up at the Comedy Theatre, London, for a troop show, 'We borrowed a beret and a \"British Warm,\" I adopted one of the general's characteristic poses' for a newspaper photo that led the War Office to recruit him."
+        }
+      ]
+    }
+  ]
+}

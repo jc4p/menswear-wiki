@@ -1,0 +1,95 @@
+{
+  "garment_id": "jungle-fatigue-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:20:06+00:00",
+  "seconds": 90.6,
+  "usage": {
+    "prompt": 1086,
+    "output": 3650,
+    "thinking": 5681
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "variants[1] Ripstop trousers, button fly then zip fly",
+      "verdict": "disputed",
+      "finding": "Shelby Stanton's U.S. Army Uniforms of the Vietnam War (1989) confirms TCU trousers were issued with either a five-button fly or a slide-fastener (zip) fly alongside hem drawcords, and MIL-T-43217 NSN records confirm button-front ripstop poplin trousers. However, Vietnam-era MIL-T-43217 revision sheets are not publicly archived online to settle whether ripstop preceded the zip fly (as VietnamGear holds) or arrived in the same late-1967/1968 transition (as Moore Militaria and KommandoPost state), and no canonical source verifies The Real McCoy's claim of a lower rise on the 1968 model.",
+      "suggested_text": "The most common pair. Cotton ripstop poplin with its small visible grid, issued in both button-fly and zip-fly versions (sources disagree on whether ripstop preceded the zip fly or arrived alongside it in 1967–68; the Real McCoy's also attributes a lower rise to the 1968 model). Side waist adjusters and hem drawcords stay, and late zip-fly pairs reintroduce small drain holes in the cargo pockets.",
+      "evidence": [
+        {
+          "title": "U.S. Army Uniforms of the Vietnam War (Shelby Stanton, 1989)",
+          "url": "https://id.scribd.com/document/470212943/mxdoc-com-us-army-uniforms-of-the-vietnam-war-pdf",
+          "kind": "book",
+          "says": "The trousers had either a slide-fastener fly or a five-button fly, with tunneled draw cords at the bottom of the trouser legs."
+        },
+        {
+          "title": "NSN 8415-00-945-9249 TROUSERS, CAMOUFLAGE PATTERN (MIL-T-43217) - LogiQuest Lite",
+          "url": "https://www.lqlite.com/NSN/8415-00-945-9249",
+          "kind": "spec",
+          "says": "Lists MIL-T-43217 wind-resistant poplin trousers with button front, buckle-and-strap waist adjustment, and leg-bottom drawcords."
+        },
+        {
+          "title": "Tropical Combat Trousers 6th Pattern - Vietnam Gear",
+          "url": "https://www.vietnamgear.com/kit.aspx?kit=702",
+          "kind": "writeup",
+          "says": "Classifies the zip-fly ripstop model separately as the 6th pattern and notes that cargo pocket drain holes were reintroduced on it."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[4] 2010s-2020s Fatigue and cargo pant revival, gorpcore",
+      "verdict": "supported",
+      "finding": "Menswear writeups such as Put This On and Ape to Gentleman document the late-2010s and 2020s revival of military-surplus fatigue and ripstop cargo trousers alongside gorpcore. Maker catalogs confirm the commercial riffs, with one minor caveat: Buck Mason sells a 'Jungle Cargo Pant' explicitly based on Vietnam-era cargo pants, whereas Stan Ray sells ripstop military cargo pants (while its 'Jungle Pant' is an elasticated-waist fatigue pant without cargo pockets).",
+      "suggested_text": "As fatigue and cargo trousers came back into menswear, original Vietnam ripstop pairs became sought-after vintage, and brands from Stan Ray (with olive ripstop cargo pants) to Buck Mason (with its 'Jungle Cargo Pant') sold styles loosely based on them. Their light cloth and big pockets suit the outdoor-practical look of gorpcore.",
+      "evidence": [
+        {
+          "title": "Summer Nights - Buck Mason",
+          "url": "https://www.buckmason.com/collections/summer-nights",
+          "kind": "maker",
+          "says": "Describes the Buck Mason Jungle Cargo Pant as 'Vietnam-era cargo pants reimagined in lightweight cotton poplin.'"
+        },
+        {
+          "title": "Cargo Pant (Olive Ripstop) - Stan Ray",
+          "url": "https://www.stanray.com/products/cargo-pant-olive-ripstop-fw23",
+          "kind": "maker",
+          "says": "Offers a relaxed-fit cargo pant in olive ripstop with large hidden-button bellows pockets and articulated knees."
+        },
+        {
+          "title": "Gorpcore: A Complete Guide To The Most Practical Fashion Trend - Ape to Gentleman",
+          "url": "https://www.apetogentleman.com/gorpcore-trend/",
+          "kind": "writeup",
+          "says": "Notes that gorpcore gained widespread popularity in the late 2010s and highlights ripstop fabrics, baggy cargos, and plentiful pockets as core elements of the look."
+        }
+      ]
+    },
+    {
+      "field": "often_confused_with[1] bdu-trousers",
+      "verdict": "supported",
+      "finding": "U.S. Army Technical Manual TM 10-227 and military specification MIL-T-44047E confirm that BDU trousers have sewn-on seat and knee reinforcement patches and were standardized in 50/50 cotton-nylon Woodland camouflage twill (alongside a 100% cotton ripstop Hot Weather BDU). By contrast, Vietnam-era TCU trousers (MIL-T-43217) were unreinforced 100% cotton poplin or ripstop in plain OG-107 olive green or ERDL camouflage.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "TM 10-227 Fitting of Army Uniforms and Footwear - CIE Hub",
+          "url": "https://ciehub.info/ref/TM/10-227_2016.pdf",
+          "kind": "spec",
+          "says": "States that BDU trousers have 'a button front fly, two waist adjustment straps, right and left hip pockets with flaps, two side hanging pockets, right and left cargo pockets with flaps, seat and knee patches, and leg hem draw cords.'"
+        },
+        {
+          "title": "MIL-T-44047: TROUSERS, CAMOUFLAGE PATTERN, COMBAT - CIE Hub",
+          "url": "https://ciehub.info/spec/DTL/MIL-T-44047.html",
+          "kind": "spec",
+          "says": "Specifies Type I Temperate BDU trousers in Woodland camouflage cotton/nylon twill cloth (and Type III Hot Weather BDU in Woodland cotton poplin)."
+        },
+        {
+          "title": "Temperate Battle Dress Uniform - CIE Hub (citing U.S. Army Historical Summary, FY 1981–1984)",
+          "url": "https://ciehub.info/glossary/TBDU.html",
+          "kind": "archive",
+          "says": "Notes that the temperate BDU introduced on 1 October 1981 has Woodland camouflage and 'reinforced elbows, knees, and seat in a 50-50 cotton-nylon fabric.'"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "garment_id": "inverness-cape",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the three buttons on the front edge of the left cape wing and the three buttonholes on the right cape wing, so both cape front edges are plain. Make the coat's four front buttons plain circles with no marks inside. On the back view, remove the short diagonal dashed line near the hem (there is no vent)."
+  ],
+  "status": "approved",
+  "notes": "Drawn as the classic sleeveless Inverness. checked: notch lapels, collar-closing tab, SB 4-button front, cape wings over front and sides only (back body shows between wings), no sleeves visible, no vent. Fixed: removed invented buttons/buttonholes on cape edges, glyphs in buttons, stray back vent mark.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9985
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          50,
+          35,
+          470,
+          965
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          529,
+          35,
+          949,
+          965
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "four-button center-front placket visible down the front body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              270,
+              272,
+              950
+            ],
+            "marker": [
+              260,
+              407
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              178,
+              372,
+              338,
+              564
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "solid smooth dark grey cloth without tweed pattern or rough texture",
+        "placements": []
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "heavy matte solid charcoal wool with felt-like surface across the coat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              700,
+              235,
+              890
+            ],
+            "marker": [
+              195,
+              795
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              92,
+              672,
+              298,
+              918
+            ],
+            "crop_garment": 0.731
+          }
+        ]
+      },
+      {
+        "id": "rubberised-cotton",
+        "kind": "fabric",
+        "label": "Rubberised cotton",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "matte wool finish with topstitched rather than taped waterproof seams",
+        "placements": []
+      },
+      {
+        "id": "waterproof-breathable-membrane",
+        "kind": "fabric",
+        "label": "Waterproof-breathable membrane",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "traditional tailored heavy wool coat rather than laminated technical shell",
+        "placements": []
+      },
+      {
+        "id": "houndstooth",
+        "kind": "pattern",
+        "label": "Houndstooth",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "solid charcoal cloth with no houndstooth check pattern",
+        "placements": []
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "tailored collar and lapels meeting at a V-shaped notch on front view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              122,
+              262,
+              268
+            ],
+            "marker": [
+              226,
+              180
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              188,
+              50,
+              258,
+              265
+            ],
+            "refined": true,
+            "crop": [
+              151,
+              99,
+              311,
+              291
+            ],
+            "crop_garment": 0.977
+          }
+        ]
+      },
+      {
+        "id": "cape-wings",
+        "kind": "detail",
+        "label": "Inverness cape wings",
+        "visible": true,
+        "status": "local",
+        "reason": "split front cape wings attached at side seams and open across the back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              60,
+              96,
+              235,
+              662
+            ],
+            "marker": [
+              148,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              0,
+              194,
+              318,
+              576
+            ],
+            "crop_garment": 0.71
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              539,
+              136,
+              639,
+              656
+            ],
+            "marker": [
+              588,
+              420
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              478,
+              263,
+              700,
+              528
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "sleeveless-armholes",
+        "kind": "detail",
+        "label": "Sleeveless armholes",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "armholes are hidden beneath the hanging cape wings in both views",
+        "placements": []
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": true,
+        "status": "local",
+        "reason": "pointed buttoned throat tab hanging beneath the wearer's left collar tip",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              301,
+              146,
+              330,
+              240
+            ],
+            "marker": [
+              316,
+              212
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              300,
+              150,
+              330,
+              240
+            ],
+            "refined": true,
+            "crop": [
+              236,
+              97,
+              396,
+              289
+            ],
+            "crop_garment": 0.931
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "ulster-coat",
+        "tells": [
+          {
+            "feature": "long cape wings extending past elbow length",
+            "component_id": "cape-wings",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              60,
+              96,
+              235,
+              662
+            ],
+            "marker": [
+              148,
+              420
+            ],
+            "crop": [
+              0,
+              194,
+              318,
+              576
+            ],
+            "crop_garment": 0.71
+          },
+          {
+            "feature": "no sleeves emerging beneath the cape wings",
+            "component_id": "cape-wings",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              538,
+              530,
+              642,
+              670
+            ],
+            "marker": [
+              590,
+              625
+            ],
+            "crop": [
+              510,
+              504,
+              670,
+              696
+            ],
+            "crop_garment": 0.624
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 67.9,
+      "usage": {
+        "prompt": 4323,
+        "output": 749,
+        "thinking": 8329
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Charcoal tweed, plain with no visible pattern, over the whole coat: body, cape (inside and out), collar, lapels and the throat tab. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with charcoal or dark brown herringbone tweed"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "plain dark tweed is the easiest to wear"
+      }
+    ]
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "garment_id": "levis-505",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: 5-pocket layout, watch pocket wearer's right, front rivets, back yoke, zip fly, belt loops, straight leg, plain hem; no tab/arcuate.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9963
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          229,
+          52,
+          469,
+          948
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          531,
+          52,
+          771,
+          948
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure below the waistband top button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              344,
+              134,
+              369,
+              284
+            ],
+            "marker": [
+              356,
+              208
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              276,
+              95,
+              436,
+              323
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "Two front scoop pockets with right coin pocket and two back patch pockets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              128,
+              313,
+              192
+            ],
+            "marker": [
+              279,
+              161
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              202,
+              43,
+              362,
+              270
+            ],
+            "crop_garment": 0.635
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              559,
+              180,
+              633,
+              323
+            ],
+            "marker": [
+              595,
+              250
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              516,
+              138,
+              676,
+              365
+            ],
+            "crop_garment": 0.816
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Faded indigo twill cotton denim rendered throughout the coloured drawing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              340,
+              330,
+              520
+            ],
+            "marker": [
+              289,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              207,
+              313,
+              371,
+              547
+            ],
+            "crop_garment": 0.707
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Five waistband belt loops, two on the front and three across the back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              375,
+              92,
+              386,
+              155
+            ],
+            "marker": [
+              380,
+              123
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              300,
+              12,
+              460,
+              239
+            ],
+            "crop_garment": 0.701
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              646,
+              68,
+              656,
+              130
+            ],
+            "marker": [
+              651,
+              99
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              571,
+              0,
+              731,
+              228
+            ],
+            "crop_garment": 0.698
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Leg runs straight at consistent width from knee to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              362,
+              540,
+              459,
+              926
+            ],
+            "marker": [
+              412,
+              730
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              273,
+              539,
+              526,
+              897
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "rivets",
+        "kind": "detail",
+        "label": "Copper rivets",
+        "visible": true,
+        "status": "local",
+        "reason": "Small copper rivets at front scoop and coin pocket corners",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              436,
+              176,
+              447,
+              189
+            ],
+            "marker": [
+              441,
+              182
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              354,
+              71,
+              514,
+              298
+            ],
+            "crop_garment": 0.612
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under stitched trouser hems without turn-ups",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              908,
+              326,
+              934
+            ],
+            "marker": [
+              283,
+              922
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              240,
+              748,
+              400,
+              976
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              543,
+              908,
+              629,
+              934
+            ],
+            "marker": [
+              586,
+              922
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              543,
+              748,
+              703,
+              976
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-501xx",
+        "tells": [
+          {
+            "feature": "zip fly rather than button fly",
+            "component_id": "zip-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              344,
+              134,
+              369,
+              284
+            ],
+            "marker": [
+              356,
+              208
+            ],
+            "crop": [
+              276,
+              95,
+              436,
+              323
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-517",
+        "tells": [
+          {
+            "feature": "straight leg from knee to hem rather than bootcut flare",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              362,
+              540,
+              459,
+              926
+            ],
+            "marker": [
+              412,
+              730
+            ],
+            "crop": [
+              273,
+              539,
+              526,
+              897
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "garment_id": "lee-101-riders",
+        "tells": [
+          {
+            "feature": "back pocket stitching differs from Lee's lazy S",
+            "component_id": "five-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              559,
+              180,
+              633,
+              323
+            ],
+            "marker": [
+              595,
+              250
+            ],
+            "crop": [
+              516,
+              138,
+              676,
+              365
+            ],
+            "crop_garment": 0.816,
+            "crop_shared_with": [
+              "wrangler-13mwz/back pocket stitching differs from Wrangler's W"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "wrangler-13mwz",
+        "tells": [
+          {
+            "feature": "back pocket stitching differs from Wrangler's W",
+            "component_id": "five-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              559,
+              180,
+              633,
+              323
+            ],
+            "marker": [
+              595,
+              250
+            ],
+            "crop": [
+              516,
+              138,
+              676,
+              365
+            ],
+            "crop_garment": 0.816,
+            "crop_shared_with": [
+              "lee-101-riders/back pocket stitching differs from Lee's lazy S"
+            ]
+          },
+          {
+            "feature": "standard copper rivets rather than Wrangler's flat-topped rivets",
+            "component_id": "rivets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              436,
+              176,
+              447,
+              189
+            ],
+            "marker": [
+              441,
+              182
+            ],
+            "crop": [
+              354,
+              71,
+              514,
+              298
+            ],
+            "crop_garment": 0.612
+          },
+          {
+            "feature": "five belt loops rather than Wrangler's seven",
+            "component_id": "belt-loops",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              646,
+              68,
+              656,
+              130
+            ],
+            "marker": [
+              651,
+              99
+            ],
+            "crop": [
+              571,
+              0,
+              731,
+              228
+            ],
+            "crop_garment": 0.698
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.0,
+      "usage": {
+        "prompt": 4268,
+        "output": 1103,
+        "thinking": 8426
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-blue faded indigo denim over the whole jean: legs, waistband, belt loops, front pockets, coin pocket, back yoke and back pockets. The small rivets at the front pocket corners copper. The waistband button as drawn, neutral metal. No tab is drawn; add none.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a mid-blue, faded wash: it's what the 505 looks right in"
+      },
+      {
+        "field": "summary",
+        "quote": "It looks best rigid, faded and taken in a little"
+      },
+      {
+        "field": "editorial.keep[2]",
+        "quote": "Five pockets and copper rivets."
+      }
+    ]
+  }
+}

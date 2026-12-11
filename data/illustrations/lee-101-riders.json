@@ -1,0 +1,768 @@
+{
+  "garment_id": "lee-101-riders",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: 5-pocket layout, watch pocket on wearer's right, copper rivets, back yoke, leather waist patch (blank), belt loops, zip fly (101Z), straight leg. Lazy-S back-pocket stitch deliberately omitted (trademark rule).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          119,
+          59,
+          464,
+          942
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          535,
+          58,
+          880,
+          942
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              287,
+              139,
+              322,
+              301
+            ],
+            "marker": [
+              304,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              224,
+              135,
+              384,
+              305
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              287,
+              139,
+              322,
+              301
+            ],
+            "marker": [
+              304,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              224,
+              135,
+              384,
+              305
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "two front scoop pockets, watch pocket, and two back patch pockets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              340,
+              120,
+              431,
+              198
+            ],
+            "marker": [
+              386,
+              158
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              306,
+              74,
+              466,
+              244
+            ],
+            "crop_garment": 0.794
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              185,
+              683,
+              338
+            ],
+            "marker": [
+              628,
+              258
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              536,
+              162,
+              723,
+              361
+            ],
+            "crop_garment": 0.888,
+            "primary_reason": "anatomy close-up distinct from zip-fly, rivets, saddle-crotch, leather-waist-patch"
+          }
+        ]
+      },
+      {
+        "id": "watch-pocket",
+        "kind": "pocket",
+        "label": "Watch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "small riveted watch pocket set inside the wearer's right front scoop pocket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              142,
+              223,
+              188
+            ],
+            "marker": [
+              194,
+              166
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              114,
+              80,
+              274,
+              250
+            ],
+            "crop_garment": 0.777
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell denim / left-hand-twill-denim / selvedge-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              360,
+              442,
+              520
+            ],
+            "marker": [
+              382,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              284,
+              336,
+              480,
+              544
+            ],
+            "crop_garment": 0.738,
+            "crop_shared_with": [
+              "selvedge-denim",
+              "left-hand-twill-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "left-hand-twill-denim",
+          "selvedge-denim"
+        ]
+      },
+      {
+        "id": "selvedge-denim",
+        "kind": "fabric",
+        "label": "Selvedge denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell denim / left-hand-twill-denim / selvedge-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              360,
+              442,
+              520
+            ],
+            "marker": [
+              382,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              284,
+              336,
+              480,
+              544
+            ],
+            "crop_garment": 0.738,
+            "crop_shared_with": [
+              "denim",
+              "left-hand-twill-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "denim",
+          "left-hand-twill-denim"
+        ]
+      },
+      {
+        "id": "left-hand-twill-denim",
+        "kind": "fabric",
+        "label": "Left-hand twill denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell denim / left-hand-twill-denim / selvedge-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              360,
+              442,
+              520
+            ],
+            "marker": [
+              382,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              284,
+              336,
+              480,
+              544
+            ],
+            "crop_garment": 0.738,
+            "crop_shared_with": [
+              "denim",
+              "selvedge-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "denim",
+          "selvedge-denim"
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "five belt loops sewn around waistband, two in front and three in back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              241,
+              99,
+              255,
+              161
+            ],
+            "marker": [
+              248,
+              130
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              168,
+              42,
+              328,
+              213
+            ],
+            "crop_garment": 0.812
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              701,
+              73,
+              714,
+              134
+            ],
+            "marker": [
+              707,
+              104
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              628,
+              16,
+              788,
+              186
+            ],
+            "crop_garment": 0.659
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth unpleated trouser front below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              220,
+              145,
+              286,
+              260
+            ],
+            "marker": [
+              255,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              173,
+              117,
+              333,
+              288
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "legs run at a uniform width from knee to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              128,
+              520,
+              258,
+              928
+            ],
+            "marker": [
+              192,
+              720
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              55,
+              517,
+              393,
+              877
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "legs remain straight from knee to hem without narrowing",
+        "placements": []
+      },
+      {
+        "id": "rivets",
+        "kind": "detail",
+        "label": "Copper rivets",
+        "visible": true,
+        "status": "local",
+        "reason": "copper rivets reinforcing front scoop, watch, and back patch pocket corners",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              416,
+              183,
+              428,
+              196
+            ],
+            "marker": [
+              422,
+              189
+            ],
+            "primary": true,
+            "count_in_view": 6,
+            "crop": [
+              342,
+              104,
+              502,
+              275
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              825,
+              188,
+              837,
+              201
+            ],
+            "marker": [
+              831,
+              194
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "crop": [
+              751,
+              109,
+              911,
+              280
+            ],
+            "crop_garment": 0.639
+          }
+        ]
+      },
+      {
+        "id": "back-pocket-stitching",
+        "kind": "detail",
+        "label": "Back-pocket stitching",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "back pockets are plain with no decorative stitched design",
+        "placements": []
+      },
+      {
+        "id": "saddle-crotch",
+        "kind": "detail",
+        "label": "Saddle crotch",
+        "visible": true,
+        "status": "local",
+        "reason": "rounded U-shaped crotch arch seam with continuous double topstitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              268,
+              336,
+              314,
+              385
+            ],
+            "marker": [
+              291,
+              347
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              211,
+              275,
+              371,
+              446
+            ],
+            "crop_garment": 0.933
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              688,
+              338,
+              728,
+              388
+            ],
+            "marker": [
+              708,
+              350
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              628,
+              278,
+              788,
+              448
+            ],
+            "crop_garment": 0.928
+          }
+        ]
+      },
+      {
+        "id": "selvedge-outseam",
+        "kind": "detail",
+        "label": "Selvedge outseam",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hems are uncuffed so the inside of the outseam is not shown",
+        "placements": []
+      },
+      {
+        "id": "leather-waist-patch",
+        "kind": "detail",
+        "label": "Leather waist patch",
+        "visible": true,
+        "status": "local",
+        "reason": "rectangular patch sewn onto the right back waistband",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              757,
+              73,
+              818,
+              132
+            ],
+            "marker": [
+              787,
+              102
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              708,
+              21,
+              868,
+              191
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-501xx",
+        "tells": [
+          {
+            "feature": "back pocket without Levi's Arcuate stitching or red tab",
+            "component_id": "five-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              733,
+              185,
+              839,
+              338
+            ],
+            "marker": [
+              786,
+              258
+            ],
+            "crop": [
+              693,
+              162,
+              879,
+              361
+            ],
+            "crop_garment": 0.893
+          }
+        ]
+      },
+      {
+        "garment_id": "wrangler-13mwz",
+        "tells": [
+          {
+            "feature": "five belt loops around waistband instead of seven",
+            "component_id": "belt-loops",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              72,
+              839,
+              140
+            ],
+            "marker": [
+              707,
+              104
+            ],
+            "crop": [
+              624,
+              15,
+              790,
+              192
+            ],
+            "crop_garment": 0.665
+          },
+          {
+            "feature": "front rise proportion",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              235,
+              72,
+              345,
+              355
+            ],
+            "marker": [
+              291,
+              318
+            ],
+            "crop": [
+              147,
+              61,
+              433,
+              366
+            ],
+            "crop_garment": 0.941
+          },
+          {
+            "feature": "back pocket without Wrangler W stitching",
+            "component_id": "five-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              185,
+              683,
+              338
+            ],
+            "marker": [
+              628,
+              258
+            ],
+            "crop": [
+              536,
+              162,
+              723,
+              361
+            ],
+            "crop_garment": 0.888
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 151.8,
+      "usage": {
+        "prompt": 4417,
+        "output": 1428,
+        "thinking": 21879
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark indigo denim over the whole jean: legs, waistband, belt loops, front pockets, coin pocket, back yoke and back pockets, one even dark indigo. The small rivets at the pocket corners copper. The fly button as drawn, neutral metal. The rectangular waist patch on the back waistband left plain and neutral, no lettering.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "wear it dark, straight and with boots"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Dark indigo denim with some weight to it"
+      },
+      {
+        "field": "components.detail[0]",
+        "quote": "rivets"
+      },
+      {
+        "field": "components.json:rivets",
+        "quote": "Small copper rivets hammered through pocket corners"
+      }
+    ]
+  }
+}

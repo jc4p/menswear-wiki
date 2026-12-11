@@ -1,0 +1,377 @@
+{
+  "garment_id": "b-3-shearling-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "The sleeve ends and the front hem must be plain leather edges: remove the fluffy shearling turn-back cuffs on all four sleeves and remove the fluffy shearling trim along the bottom hem in both views. Keep the shearling collar, the two collar straps and the side hem buckle straps."
+  ],
+  "status": "approved",
+  "notes": "1 edit: removed invented shearling turn-back cuffs and hem trim. checked: tall shearling collar with two strap/buckle closures, CF zip, side hem buckle straps, panel seams",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          48,
+          107,
+          488,
+          893
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          107,
+          951,
+          893
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "strapped-shearling-collar",
+        "kind": "collar",
+        "label": "Strapped shearling collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Tall cream shearling collar with two hanging leather straps and a mating buckle underneath in front, visible across the back neck.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              188,
+              120,
+              349,
+              372
+            ],
+            "marker": [
+              215,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              190,
+              121,
+              346,
+              369
+            ],
+            "refined": true,
+            "crop": [
+              153,
+              82,
+              384,
+              410
+            ],
+            "crop_garment": 0.736
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              652,
+              122,
+              810,
+              221
+            ],
+            "marker": [
+              730,
+              170
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              652,
+              122,
+              809,
+              219
+            ],
+            "refined": true,
+            "crop": [
+              641,
+              44,
+              821,
+              301
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Single full-length metal zipper running vertically up the center front from hem to collar base.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              275,
+              281,
+              831
+            ],
+            "marker": [
+              268,
+              550
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              436,
+              348,
+              664
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No exterior patch pockets are drawn; only subtle vertical side-seam slash pocket openings appear.",
+        "placements": []
+      },
+      {
+        "id": "shearling-lining",
+        "kind": "lining",
+        "label": "Shearling lining",
+        "visible": true,
+        "status": "global",
+        "reason": "Cream wool shearling interior lining is visible inside the open neckline beneath the hanger loop.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              189,
+              300,
+              276
+            ],
+            "marker": [
+              268,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              119,
+              348,
+              346
+            ],
+            "crop_garment": 0.89
+          }
+        ]
+      },
+      {
+        "id": "sheepskin-shearling",
+        "kind": "fabric",
+        "label": "Sheepskin shearling",
+        "visible": true,
+        "status": "global",
+        "reason": "Brown leather outer face of sheepskin shearling forms the body and sleeves, paired with the wool face at the collar and interior.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              292,
+              425,
+              360,
+              665
+            ],
+            "marker": [
+              326,
+              545
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              419,
+              414,
+              671
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      },
+      {
+        "id": "buckle-hem-straps",
+        "kind": "hem",
+        "label": "Buckle hem straps",
+        "visible": true,
+        "status": "local",
+        "reason": "Short leather cinch straps with buckles at both sides of the front waistband, wrapping onto stitched tabs at the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              143,
+              744,
+              190,
+              791
+            ],
+            "marker": [
+              166,
+              768
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              86,
+              654,
+              246,
+              881
+            ],
+            "crop_garment": 0.753
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              744,
+              653,
+              791
+            ],
+            "marker": [
+              630,
+              768
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              550,
+              654,
+              710,
+              881
+            ],
+            "crop_garment": 0.741
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "irvin-jacket",
+        "tells": [
+          {
+            "feature": "Tall shearling collar closing with two buckled straps",
+            "component_id": "strapped-shearling-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              121,
+              346,
+              369
+            ],
+            "marker": [
+              215,
+              225
+            ],
+            "crop": [
+              155,
+              84,
+              381,
+              406
+            ],
+            "crop_garment": 0.744
+          }
+        ]
+      },
+      {
+        "garment_id": "b-6-flight-jacket",
+        "tells": [
+          {
+            "feature": "Two leather collar straps under the collar",
+            "component_id": "strapped-shearling-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              280,
+              249,
+              369
+            ],
+            "marker": [
+              220,
+              335
+            ],
+            "crop": [
+              150,
+              211,
+              310,
+              438
+            ],
+            "crop_garment": 0.986
+          }
+        ]
+      },
+      {
+        "garment_id": "an-j-4",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.2,
+      "usage": {
+        "prompt": 4330,
+        "output": 936,
+        "thinking": 8598
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "All the leather (body panels, yoke, sleeves, back, waist band, the collar straps and side tabs) in dark brown leather. The deep shearling collar cream wool, front and back; the same cream wool shows inside the neck opening, since the hide is its own lining. Buckles and zip as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Buy it in dark brown with cream wool"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark brown leather and cream wool."
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Sheepskin worn wool-in, so the hide is its own lining."
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Shearling showing at the collar, cuffs and front edge, in contrast to the leather."
+      }
+    ]
+  }
+}

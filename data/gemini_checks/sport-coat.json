@@ -1,0 +1,95 @@
+{
+  "garment_id": "sport-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:12:51+00:00",
+  "seconds": 74.3,
+  "usage": {
+    "prompt": 1557,
+    "output": 3304,
+    "thinking": 4979
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Encyclopedia of Clothing and Fashion (2005) traces the sports jacket's precursor to the 1860s tweed Norfolk shooting jacket and dates its simplified, non-suit form to the early 20th century, worn with flannel trousers. The Museum at FIT's Ivy Style exhibition (2012) dates American collegiate adoption to the 1920s, and a 1954 Sports Illustrated feature (corroborated by Elizabeth Hawes's 1939 book Men Can Take It) confirms tweed jackets with flannel trousers were standard campus uniform by 1932.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Sports Jacket — Encyclopedia of Clothing and Fashion (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/sports-jacket",
+          "kind": "book",
+          "says": "Dates the Norfolk shooting jacket ancestor to the 1860s and notes that by the early 20th century its belt and box pleats were removed, becoming a weekend and casual alternative to the suit jacket worn with flannel trousers."
+        },
+        {
+          "title": "Ivy Style: Princeton — The Museum at FIT",
+          "url": "https://sites.fitnyc.edu/depts/museum/ivy_style/exhibition/princeton.html",
+          "kind": "museum",
+          "says": "States that rigid expectations around sports clothes loosened during the 1920s and credits interwar Princetonians with pairing pared-down Norfolk jackets with non-matching trousers."
+        },
+        {
+          "title": "The Not-So-Odd Jacket, 1954 (quoting Sports Illustrated) — Ivy Style",
+          "url": "https://www.ivy-style.com/the-not-so-odd-jacket-1954.html",
+          "kind": "writeup",
+          "says": "Quotes the 1954 Sports Illustrated article stating that by 1932 tweed jackets and flannel slacks were college uniforms from East to West."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Canonical sources confirm both the British countrywear lineage (simplified Norfolk shooting jackets and riding/hacking jackets per the Encyclopedia of Clothing and Fashion) and the genuinely competing American origin accounts. The Museum at FIT's Ivy Style exhibition records both the Princeton pared-down Norfolk story (with Brooks Brothers coining 'odd jacket') and Jacobi Press's post-WWI surplus tweed story, while Sports Illustrated (1954) recounts the possibly apocryphal Yale class of '28 torn-trousers legend.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Sports Jacket — Encyclopedia of Clothing and Fashion (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/sports-jacket",
+          "kind": "book",
+          "says": "Traces the sports jacket to the 1860s Norfolk jacket stripped of its belt and pleats by the early 20th century, adding that the urban sports jacket was 'cut in a style more akin to that designed for horse riding and was usually worn with flannel trousers.'"
+        },
+        {
+          "title": "Ivy Style: J. Press — The Museum at FIT",
+          "url": "https://sites.fitnyc.edu/depts/museum/ivy_style/exhibition/j-press.html",
+          "kind": "museum",
+          "says": "Notes that Brooks Brothers would eventually call it the 'odd jacket,' while others credit Jacobi Press with pairing 'odd' tweed jackets with 'odd' flannel trousers after WWI to clear surplus English tweeds."
+        },
+        {
+          "title": "The Not-So-Odd Jacket, 1954 (quoting Sports Illustrated) — Ivy Style",
+          "url": "https://www.ivy-style.com/the-not-so-odd-jacket-1954.html",
+          "kind": "writeup",
+          "says": "Quotes the 1954 Sports Illustrated account of an unnamed Yale student, class of '28, who ripped the trousers of his brown tweed suit and paired the jacket with flannel 'bags,' noting the story 'may be in part apocryphal.'"
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1920s-1930s Ivy League campuses",
+      "verdict": "supported",
+      "finding": "The Museum at FIT's Ivy Style exhibition confirms Princeton's leading role in interwar collegiate style and records the competing J. Press post-WWI surplus tweed account. Sports Illustrated (1954) is the exact source for the Yale torn-trousers legend, the displacement of the F. Scott Fitzgerald-era four-piece knickerbocker suit, and the quote that tweed jackets and flannel slacks were college uniforms 'from East to West' by 1932; Elizabeth Hawes (Men Can Take It, 1939) corroborates the unmatched tweed-and-flannel campus uniform.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Ivy Style: Princeton — The Museum at FIT",
+          "url": "https://sites.fitnyc.edu/depts/museum/ivy_style/exhibition/princeton.html",
+          "kind": "museum",
+          "says": "Identifies Princeton as the pre-war Ivy style leader and credits Princetonians with introducing the modern sports jacket worn with non-matching trousers during the interwar years."
+        },
+        {
+          "title": "The Not-So-Odd Jacket, 1954 (quoting Sports Illustrated) — Ivy Style",
+          "url": "https://www.ivy-style.com/the-not-so-odd-jacket-1954.html",
+          "kind": "writeup",
+          "says": "Quotes Sports Illustrated (1954): 'by 1932 tweed jackets and flannel slacks were college uniforms from East to West, superseding the four-piece suit (knickers, long pants, vest and jacket) of Scott Fitzgerald's heyday.'"
+        },
+        {
+          "title": "The Rise And Fall Of The Ivy League Look (quoting Elizabeth Hawes, 1939) — Ivy Style",
+          "url": "https://www.ivy-style.com/the-rise-and-fall-of-the-ivy-league-look.html",
+          "kind": "writeup",
+          "says": "Quotes Elizabeth Hawes's 1939 book Men Can Take It observing that on Ivy League campuses, 'The conventional costume for all the right people is a pair of flannel or tweed trousers and a coat that does not match.'"
+        }
+      ]
+    }
+  ]
+}

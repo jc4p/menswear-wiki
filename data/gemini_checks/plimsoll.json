@@ -1,0 +1,115 @@
+{
+  "garment_id": "plimsoll",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:11:45+00:00",
+  "seconds": 123.1,
+  "usage": {
+    "prompt": 1714,
+    "output": 4202,
+    "thinking": 6951
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 4,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Period trade advertising in India Rubber World confirms the Liverpool Rubber Company was established in 1859, ruling out the widely repeated 1830s date. Rebecca Shawcross's Shoes: An Illustrated History (2014) dates canvas-and-rubber sand shoes to the late 1860s, the 'plimsoll' name to 1876 following the Merchant Shipping Act (confirmed by Royal Museums Greenwich), and the 'Universal Plimsoll' trademark registration to 15 May 1885 (also cited by the OED from the August 1885 Trade Marks Journal).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "India Rubber World — Liverpool Rubber Company Ltd. advertisement",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/India_rubber_world_%28IA_indiarubberworld33phil%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "kind": "archive",
+          "says": "Lists 'ESTABLISHED 1859. THE LIVERPOOL RUBBER COMPANY, Ltd. LIVERPOOL, ENGLAND' producing rubber boots, shoes, and canvas shoes."
+        },
+        {
+          "title": "Shoes: An Illustrated History by Rebecca Shawcross (Bloomsbury, 2014)",
+          "url": "https://www.scribd.com/document/836827387/Shoes-an-Illustrated-History-Rebecca-Shawcross",
+          "kind": "book",
+          "says": "Dates canvas-upper rubber-soled sand shoes to the late 1860s, the 'plimsoll' renaming to 1876, and the Universal Plimsoll trademark registration to 15 May 1885."
+        },
+        {
+          "title": "Samuel Plimsoll and ship safety — Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/stories/maritime-history/samuel-plimsoll-ship-safety",
+          "kind": "museum",
+          "says": "Confirms that the Merchant Shipping Act of 1876 made load lines compulsory on British merchant ships."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Footwear historian Rebecca Shawcross (Shoes: An Illustrated History, 2014), the Oxford English Dictionary (quoting G. H. Peters's 1975 biography The Plimsoll Line), and National Museums Liverpool all support the British rubber-trade origin and the Plimsoll-line naming by Liverpool Rubber Company representative Philip Lace in 1876. Grace's Guide confirms that the New Liverpool Rubber Co. was acquired by Dunlop Rubber Co. in 1925.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Shoes: An Illustrated History by Rebecca Shawcross (Bloomsbury, 2014)",
+          "url": "https://www.scribd.com/document/836827387/Shoes-an-Illustrated-History-Rebecca-Shawcross",
+          "kind": "book",
+          "says": "Credits Philip Lace of the Liverpool Rubber Co. Ltd. with renaming sand shoes 'plimsolls' in 1876 because the coloured horizontal rubber band resembled the ship's Plimsoll Line."
+        },
+        {
+          "title": "New Liverpool Rubber Co — Grace's Guide",
+          "url": "https://www.gracesguide.co.uk/New_Liverpool_Rubber_Co",
+          "kind": "archive",
+          "says": "Records that the New Liverpool Rubber Co. was acquired by Dunlop Rubber Co. in 1925 as part of Dunlop's expansion into general rubber goods."
+        },
+        {
+          "title": "Plimsoll cup shines again — National Museums Liverpool",
+          "url": "https://www.liverpoolmuseums.org.uk/stories/plimsoll-cup-shines-again",
+          "kind": "museum",
+          "says": "Notes that Samuel Plimsoll's safe loading line is the origin of the name for plimsoll shoes."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Dunlop Green Flash",
+      "verdict": "disputed",
+      "finding": "Dunlop's own brand timeline (1929) and museum exhibitions such as the Design Museum's Sneakers Unboxed (1933) state that the Green Flash debuted before Fred Perry's 1934–36 Wimbledon wins. However, footwear historian Thomas Turner (Entreprises et histoire, 2022; The Sports Shoe, 2019), drawing on contemporary trade press and Dunlop annual reports, documents that Dunlop introduced its white 'Flash' tennis range in 1930 while the 'Green Flash' itself—with a green rubber sole and mechanised construction—launched in the late 1950s; Northampton Museums likewise states more cautiously that Perry wore 'Dunlop tennis shoes'.",
+      "suggested_text": "Dunlop's best-known tennis plimsoll: white canvas with green trim and a herringbone grip sole. Dunlop and several museum accounts date the Green Flash to 1929 or 1933 and credit Fred Perry with wearing it for his 1934–36 Wimbledon titles, though archival footwear historian Thomas Turner notes that Dunlop's 1930s line was the white 'Flash' range and dates the Green Flash model itself to the late 1950s. It stayed a standard tennis shoe for decades before becoming a cheap school and street shoe.",
+      "evidence": [
+        {
+          "title": "Sneaker design, production, and marketing in post-war Britain, West Germany, and the United States, 1940s-1979 — Thomas Turner (Entreprises et histoire, 2022)",
+          "url": "https://shs.cairn.info/revue-entreprises-et-histoire-2022-1-page-119?lang=fr",
+          "kind": "book",
+          "says": "States that Dunlop introduced its white 'Flash' tennis shoes in 1930 and launched the Green Flash—with white canvas uppers, white foxing, and a green rubber sole—in the late 1950s."
+        },
+        {
+          "title": "Shoe of the Month — Anyone for Tennis? — Northampton Museums",
+          "url": "https://northamptonmuseums.wordpress.com/2020/06/01/shoe-of-the-month-anyone-for-tennis/",
+          "kind": "museum",
+          "says": "Notes that Dunlop made tennis shoes from the 1930s and that Fred Perry wore Dunlop tennis shoes to win Wimbledon in 1934, 1935, and 1936."
+        },
+        {
+          "title": "Brand Story — Dunlop Protective Footwear",
+          "url": "https://www.dunlopboots.com/why-dunlop/brand-story",
+          "kind": "maker",
+          "says": "Dates the introduction of the 'Green Flash' Dunlop tennis shoes worn by Fred Perry to 1929."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1960s Off the court: Lennon and Paris artists",
+      "verdict": "no_better_source",
+      "finding": "Lifestyle and fashion press (including NUVO Magazine and a Financial Times feature referenced by The Material Review) routinely repeat that John Lennon wore white Spring Court G2s on the Abbey Road cover and at his 1969 wedding, alongside wearers like Serge Gainsbourg, Jane Birkin, and David Hockney. However, no museum record, period 1960s source, or scholarly footwear history was found to independently verify the Abbey Road attribution beyond Spring Court's own brand narrative, which the entry already appropriately qualifies.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Beatles' Closet Secrets: Decoding a 60-Year Style Legacy — NUVO Magazine",
+          "url": "https://nuvomagazine.com/daily-edit/the-beatles-closet-secrets-decoding-a-60-year-style-legacy",
+          "kind": "writeup",
+          "says": "Repeats that John Lennon wore white Spring Court G2 tennis shoes with his white suit on the 1969 Abbey Road cover."
+        },
+        {
+          "title": "Issue 201 — The Material Review (citing Financial Times)",
+          "url": "https://www.thematerialreview.com/p/the-material-review-fc0",
+          "kind": "writeup",
+          "says": "Cites a Financial Times article describing Spring Court as 'the makers of David Hockney's favourite sneaker'."
+        }
+      ]
+    }
+  ]
+}

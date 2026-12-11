@@ -1,0 +1,496 @@
+{
+  "garment_id": "aloha-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: flat camp collar, button front, single open chest patch pocket with print running across it, short sleeves, straight untucked hem, all-over printed fabric drawn as line motifs. Coconut buttons and button loop not visible at flat scale.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "per_view_affine",
+      "warped_iou": 0.9947,
+      "views": [
+        {
+          "line_box": [
+            31,
+            125,
+            492,
+            877
+          ],
+          "colour_box": [
+            32,
+            61,
+            491,
+            948
+          ],
+          "sx": 0.9957,
+          "sy": 1.1795,
+          "tx": 1.13,
+          "ty": -86.44
+        },
+        {
+          "line_box": [
+            508,
+            125,
+            968,
+            876
+          ],
+          "colour_box": [
+            507,
+            61,
+            968,
+            946
+          ],
+          "sx": 1.0022,
+          "sy": 1.1784,
+          "tx": -2.1,
+          "ty": -86.3
+        }
+      ]
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          31,
+          125,
+          492,
+          877
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          125,
+          968,
+          876
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "camp-collar",
+        "kind": "collar",
+        "label": "Camp collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Open flat camp collar with notched lapels and top button loop shown on front and collar back on rear view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              177,
+              123,
+              347,
+              320
+            ],
+            "marker": [
+              205,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              179,
+              125,
+              345,
+              324
+            ],
+            "refined": true,
+            "crop": [
+              152,
+              87,
+              372,
+              353
+            ],
+            "crop_garment": 0.755
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              668,
+              123,
+              808,
+              177
+            ],
+            "marker": [
+              738,
+              151
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              669,
+              125,
+              807,
+              177
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              73,
+              818,
+              266
+            ],
+            "crop_garment": 0.656
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front buttoned closure running from the V-neck opening down to the bottom hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              315,
+              271,
+              877
+            ],
+            "marker": [
+              258,
+              490
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              455,
+              340,
+              648
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "pattern-matched-pocket",
+        "kind": "pocket",
+        "label": "Pattern-matched chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Open chest patch pocket on the wearer's left with the hibiscus print aligned continuously across the seam.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              366,
+              367,
+              498
+            ],
+            "marker": [
+              330,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              250,
+              336,
+              410,
+              528
+            ],
+            "crop_garment": 0.989
+          }
+        ]
+      },
+      {
+        "id": "rayon",
+        "kind": "fabric",
+        "label": "Rayon",
+        "visible": true,
+        "status": "global",
+        "reason": "Lightweight all-over tropical printed woven fabric depicted throughout the garment body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              425,
+              246,
+              610
+            ],
+            "marker": [
+              195,
+              515
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              89,
+              397,
+              289,
+              638
+            ],
+            "crop_garment": 0.895
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, even topstitched bottom hem designed to be worn untucked, visible on both front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              123,
+              848,
+              399,
+              877
+            ],
+            "marker": [
+              195,
+              863
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              166,
+              728,
+              327,
+              921
+            ],
+            "crop_garment": 0.759
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              600,
+              848,
+              876,
+              876
+            ],
+            "marker": [
+              738,
+              868
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              658,
+              729,
+              818,
+              922
+            ],
+            "crop_garment": 0.755
+          }
+        ]
+      },
+      {
+        "id": "coconut-buttons",
+        "kind": "detail",
+        "label": "Coconut buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Five flat round two-hole buttons spaced evenly along the center-front closure.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              335,
+              269,
+              351
+            ],
+            "marker": [
+              262,
+              343
+            ],
+            "primary": true,
+            "count_in_view": 5,
+            "crop": [
+              182,
+              247,
+              342,
+              439
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "aloha-print",
+        "kind": "pattern",
+        "label": "Aloha print",
+        "visible": true,
+        "status": "global",
+        "reason": "Hibiscus and monstera-leaf print drawn over the whole shirt in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              135,
+              520,
+              245,
+              715
+            ],
+            "marker": [
+              190,
+              620
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              491,
+              296,
+              744
+            ],
+            "crop_garment": 0.807
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "camp-collar-shirt",
+        "tells": [
+          {
+            "feature": "Large all-over tropical hibiscus and leaf print across the shirt",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              425,
+              246,
+              610
+            ],
+            "marker": [
+              195,
+              515
+            ],
+            "crop": [
+              89,
+              397,
+              289,
+              638
+            ],
+            "crop_garment": 0.895
+          },
+          {
+            "feature": "Chest patch pocket cut to match the surrounding floral print seamlessly",
+            "component_id": "pattern-matched-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              366,
+              367,
+              498
+            ],
+            "marker": [
+              330,
+              430
+            ],
+            "crop": [
+              250,
+              336,
+              410,
+              528
+            ],
+            "crop_garment": 0.989
+          }
+        ]
+      },
+      {
+        "garment_id": "bowling-shirt",
+        "tells": [
+          {
+            "feature": "Continuous all-over tropical print with no colour-block panel seams or contrast piping",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              425,
+              246,
+              785
+            ],
+            "marker": [
+              185,
+              645
+            ],
+            "crop": [
+              38,
+              429,
+              334,
+              785
+            ],
+            "crop_garment": 0.748
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 61.5,
+      "usage": {
+        "prompt": 2968,
+        "output": 824,
+        "thinking": 7962
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark navy ground over the whole shirt: body, sleeves, collar, back yoke and the pattern-matched chest pocket all in the same printed fabric. The hibiscus and leaf print follows the motif lines already in the drawing, kept even across every panel; the hibiscus flowers and the leaves are a soft beige on the deep navy ground, with light pencil shading, no other hues. Coconut-shell buttons, brown with a fibrous grain. Topstitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a dark ground (navy, black, brown, deep green)"
+      },
+      {
+        "field": "summary",
+        "quote": "Wear it in rayon, on a dark ground"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "A muted, reverse or tonal print instead of a loud one; usually an improvement"
+      },
+      {
+        "field": "components.json:coconut-buttons",
+        "quote": "Flat buttons cut from coconut shell, brown with a fibrous grain"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants (rayon): print colours",
+        "quote": "simple beige hibiscus flowers and foliage on a deep navy background",
+        "source": "aloha-shirt-pf-hibiscus-twilight-beige",
+        "title": "Hibiscus Twilight - Beige",
+        "url": "https://paradisefoundshirts.com/products/hibiscus-twilight-beige"
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+---
+// The five sections side by side, one drawing each, with their types. Home and the no-results search page.
+import Art from "../Art.astro";
+import { sectionUrl } from "../../lib/data";
+import { illustration } from "../../lib/data";
+import { lineup } from "./browse";
+
+interface Props {
+  /** heading level of the section names */
+  level?: "h2" | "h3";
+}
+const { level = "h2" } = Astro.props;
+const H = level;
+const items = lineup().map((it) => {
+  const img = illustration(it.g.id).hero;
+  const a = img.width / img.height;
+  const w = Math.round(it.h * a);
+  // phones: 46% height in a 104x112 box; wide shoes go by width
+  const wm = Math.round(a > 1.2 ? 100 : Math.min(100, it.h * 0.46 * a));
+  return { ...it, img, w, wm };
+});
+---
+
+<ul class="lineup">
+  {
+    items.map((it) => (
+      <li class="col">
+        <a class="pic" href={sectionUrl(it.section)} tabindex="-1" aria-hidden="true" style={`--w: ${it.w}px; --wm: ${it.wm}px;`}>
+          <Art image={it.img} alt="" display={it.w} sizes={`(min-width: 960px) ${it.w}px, ${it.wm}px`} />
+        </a>
+        <div class="body">
+          <H class="display name">
+            <a href={sectionUrl(it.section)}>{it.title}</a>
+          </H>
+          <ul class="types">
+            {it.types.map((t) => (
+              <li>{t.label}</li>
+            ))}
+          </ul>
+        </div>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .lineup {
+    display: flex;
+    flex-direction: column;
+  }
+  .col {
+    display: flex;
+    gap: 16px;
+    padding: 16px 0 18px;
+    border-top: var(--hair);
+  }
+  .col:first-child {
+    border-top: var(--heavy);
+  }
+  .pic {
+    flex: 0 0 104px;
+    height: 112px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .pic :global(img) {
+    width: var(--wm);
+    height: auto;
+  }
+  .col:has(.pic:hover) .name a {
+    text-decoration-thickness: 2px;
+  }
+  .body {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .name {
+    font-size: 24px;
+    line-height: 28px;
+  }
+  .types {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .types li {
+    display: inline;
+  }
+  .types li + li::before {
+    content: "\00a0\00a0·\00a0 ";
+    color: var(--muted);
+  }
+
+  @media (min-width: 960px) {
+    .lineup {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 32px;
+    }
+    .col,
+    .col:first-child {
+      flex-direction: column;
+      gap: 0;
+      padding: 0;
+      border: 0;
+    }
+    .pic {
+      flex: none;
+      height: 260px;
+      justify-content: flex-start;
+      align-items: flex-end;
+      padding-bottom: 20px;
+      border-bottom: var(--heavy);
+    }
+    .pic :global(img) {
+      width: min(var(--w), 100%);
+    }
+    .body {
+      gap: 12px;
+      padding-top: 18px;
+    }
+    .name {
+      font-size: 32px;
+      line-height: 36px;
+      letter-spacing: -0.025em;
+    }
+    .types {
+      font-size: 16px;
+      line-height: 26px;
+    }
+    .types li {
+      display: block;
+    }
+    .types li + li::before {
+      content: none;
+    }
+  }
+</style>

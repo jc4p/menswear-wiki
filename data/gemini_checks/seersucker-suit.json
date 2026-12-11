@@ -1,0 +1,95 @@
+{
+  "garment_id": "seersucker-suit",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:10:59+00:00",
+  "seconds": 112.5,
+  "usage": {
+    "prompt": 1318,
+    "output": 3136,
+    "thinking": 5634
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Museum records and historical research confirm that seersucker suits predate the 1907 (Senate Historical Office) and 1909 (Haspel) invention claims by decades. The RISD Museum holds an unlined American cotton seersucker suit from ca. 1880 worn by Boston leather merchant James Adams Woolson (58.166.20), the Met holds striped cotton/seersucker men's coats from 1795–99 and ca. 1845, and Historic New Orleans Collection curator Lydia Blackmore documented New Orleans ads for seersucker suits from 1867.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Suit worn by James Adams Woolson (1829–1904), RISD Museum (58.166.20)",
+          "url": "https://risdmuseum.org/art-design/collection/suit-worn-james-adams-woolson-1829-1904-5816620",
+          "kind": "museum",
+          "says": "1880 American summer suit in cotton seersucker worn by Boston leather merchant James Adams Woolson, left unlined for summer heat and humidity."
+        },
+        {
+          "title": "Coat, 1795–99, American or European, The Metropolitan Museum of Art (C.I.46.82.16)",
+          "url": "https://www.metmuseum.org/art/collection/search/84235",
+          "kind": "museum",
+          "says": "Notes that blue-and-white striped cotton summer menswear, most often in seersucker, goes back at least to the eighteenth century."
+        },
+        {
+          "title": "About Traditions & Symbols | Seersucker Thursday, U.S. Senate Historical Office",
+          "url": "https://www.senate.gov/about/traditions-symbols/seersucker-thursday.htm",
+          "kind": "archive",
+          "says": "Repeats the traditional claim that a New Orleans clothier designed the seersucker suit in 1907."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Museum and costume-history sources confirm no single maker invented the seersucker suit: the Met notes Indian seersucker ('sirsakas', OED 1757) was imported to Europe and later imitated in Europe and America for washable menswear, and Lydia Edwards (How to Read a Suit) documents 1880s American seersucker lounge suits. While Haspel's company history credits founder Joseph Haspel with originating the suit in New Orleans in 1909, HNOC archival research shows seersucker was used in the South for enslaved people's clothing and sold as men's suits in New Orleans by 1867, making Haspel a popularizer rather than inventor.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Coat, ca. 1845, French, The Metropolitan Museum of Art (1984.83)",
+          "url": "https://www.metmuseum.org/art/collection/search/83934",
+          "kind": "museum",
+          "says": "Notes that Indian crimped/puckered 'sirsakas' (1757) was imported to Europe and later imitated in European and American cotton manufacture for washable menswear."
+        },
+        {
+          "title": "Lydia Edwards, How to Read a Suit (Bloomsbury, 2019)",
+          "url": "https://dokumen.pub/how-to-read-a-suit-a-guide-to-changing-mens-fashion-from-the-17th-to-the-20th-century-9781350071162-9781350071209-9781350071193-9781350071179.html",
+          "kind": "book",
+          "says": "Documents c. 1880s American seersucker lounge suits (RISD Museum and Philadelphia carte de visite) woven with Indian-origin slack-tension cotton."
+        },
+        {
+          "title": "Over 100 Years Of Men's Fashion | History, Haspel",
+          "url": "https://www.haspel.com/pages/history",
+          "kind": "maker",
+          "says": "States Joseph Haspel founded his brand in 1909 to turn seersucker from a laborer's outfit into a hot-weather suit."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Faux or flat-printed seersucker",
+      "verdict": "no_better_source",
+      "finding": "No canonical textile or menswear source defines 'flat-printed seersucker' suits with padded shoulders and full linings as a standard variant (in menswear, 'printed seersucker' usually means a decorative print on puckered cloth). Instead, textile manuals, patents (US3089747A), and Gentleman's Gazette distinguish true slack-tension woven seersucker from plissé—an imitation made by printing caustic soda onto flat fabric to chemically shrink and pucker it, which tends to flatten with washing or ironing.",
+      "suggested_text": "Imitation seersucker (plissé) is made by printing a chemical such as caustic soda onto flat cotton or synthetic cloth to shrink alternating stripes into a crinkle, rather than weaving in permanent pucker via slack-tension warp yarns. Unlike woven seersucker, chemically induced plissé tends to lose its pucker with repeated washing or ironing.",
+      "evidence": [
+        {
+          "title": "US3089747A – Method of preparing rayon plisse (Google Patents)",
+          "url": "https://patents.google.com/patent/US3089747A/en",
+          "kind": "spec",
+          "says": "Explains that cotton fabric is given a plissé surface with the appearance of seersucker by printing a pattern with caustic soda to shrink treated areas and crinkle untreated ones."
+        },
+        {
+          "title": "Textile Handbook (RexResearch1)",
+          "url": "https://rexresearch1.com/TextilesLibrary/TextileHandbook.pdf",
+          "kind": "book",
+          "says": "Defines true seersucker as having permanent, woven-in crinkled stripes via slack warp tension, distinguishing it from plissé crepe produced by plissé printing."
+        },
+        {
+          "title": "Stripes In Menswear: Different Types And How To Wear Them, Gentleman's Gazette",
+          "url": "https://www.gentlemansgazette.com/stripes-menswear-different-types/",
+          "kind": "writeup",
+          "says": "Notes that true seersucker is self-striped via tight and loose warp yarns, whereas plissé achieves a similar wrinkled texture through a chemical coating."
+        }
+      ]
+    }
+  ]
+}

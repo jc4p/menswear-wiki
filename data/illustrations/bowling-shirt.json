@@ -1,0 +1,539 @@
+{
+  "garment_id": "bowling-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, add a bi-swing back: one deep vertical action pleat set into the yoke seam behind each shoulder, close to each armhole, drawn as a folded pleat about 15 cm long opening downward. Keep everything else unchanged.",
+    "In the back view, replace the two long vertical lines that run from the yoke down to the hem with a proper bi-swing: at each outer end of the yoke seam, just inside the armhole, draw one inverted folded pleat that starts at the yoke seam and runs straight down only about 12 cm, drawn as two close parallel lines meeting in a small V at the bottom. Keep the front view unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: camp collar with loop, button front, single open chest patch pocket, vertical contrast panels either side of placket, bi-swing pleats behind each shoulder at yoke seam, short sleeves, straight hem. Chain-stitch embroidery omitted (no text/logos rule).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          22,
+          115,
+          498,
+          885
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          502,
+          115,
+          978,
+          885
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "camp-collar",
+        "kind": "collar",
+        "label": "Camp collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Open flat camp collar with V neckline and loop closure drawn on front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              128,
+              342,
+              346
+            ],
+            "marker": [
+              205,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              178,
+              128,
+              342,
+              326
+            ],
+            "refined": true,
+            "crop": [
+              142,
+              95,
+              378,
+              379
+            ],
+            "crop_garment": 0.767
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              668,
+              128,
+              811,
+              185
+            ],
+            "marker": [
+              738,
+              158
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              669,
+              128,
+              809,
+              185
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              70,
+              820,
+              262
+            ],
+            "crop_garment": 0.606
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front vertical closure with five buttons down the placket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              322,
+              272,
+              868
+            ],
+            "marker": [
+              260,
+              546
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              179,
+              503,
+              339,
+              695
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single open-top patch pocket with angled lower corners on the left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              370,
+              354,
+              484
+            ],
+            "marker": [
+              319,
+              428
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              239,
+              331,
+              399,
+              523
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "rayon",
+        "kind": "fabric",
+        "label": "Rayon",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth draped woven cloth rendered throughout the shirt body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              72,
+              365,
+              120,
+              465
+            ],
+            "marker": [
+              96,
+              415
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              14,
+              319,
+              174,
+              511
+            ],
+            "crop_garment": 0.736
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat topstitched hem running evenly across the bottom of front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              832,
+              397,
+              870
+            ],
+            "marker": [
+              228,
+              856
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              177,
+              751,
+              337,
+              943
+            ],
+            "crop_garment": 0.614
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              832,
+              876,
+              870
+            ],
+            "marker": [
+              740,
+              856
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              660,
+              751,
+              820,
+              943
+            ],
+            "crop_garment": 0.618
+          }
+        ]
+      },
+      {
+        "id": "bi-swing-back",
+        "kind": "detail",
+        "label": "Bi-swing back",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of short vertical action pleats descending from the back yoke seam behind each shoulder.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              625,
+              292,
+              639,
+              434
+            ],
+            "marker": [
+              632,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              552,
+              267,
+              712,
+              459
+            ],
+            "crop_garment": 0.967
+          }
+        ]
+      },
+      {
+        "id": "contrast-color-panels",
+        "kind": "detail",
+        "label": "Contrast colour panels",
+        "visible": true,
+        "status": "local",
+        "reason": "Two vertical tan contrast panels stitched into the front on either side of the placket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              200,
+              213,
+              867
+            ],
+            "marker": [
+              184,
+              540
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              94,
+              428,
+              266,
+              634
+            ],
+            "crop_garment": 0.901
+          }
+        ]
+      },
+      {
+        "id": "chain-stitch-embroidery",
+        "kind": "detail",
+        "label": "Chain-stitch embroidery",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No embroidered script name or back lettering is drawn on this garment.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "camp-collar-shirt",
+        "tells": [
+          {
+            "feature": "Vertical contrast-colour stripe panels on the front",
+            "component_id": "contrast-color-panels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              200,
+              213,
+              867
+            ],
+            "marker": [
+              184,
+              540
+            ],
+            "crop": [
+              94,
+              428,
+              266,
+              634
+            ],
+            "crop_garment": 0.901,
+            "crop_shared_with": [
+              "aloha-shirt/Solid body with vertical colour-block stripe panels"
+            ]
+          },
+          {
+            "feature": "Bi-swing action pleats behind the shoulders",
+            "component_id": "bi-swing-back",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              625,
+              292,
+              639,
+              434
+            ],
+            "marker": [
+              632,
+              360
+            ],
+            "crop": [
+              552,
+              267,
+              712,
+              459
+            ],
+            "crop_garment": 0.967
+          }
+        ]
+      },
+      {
+        "garment_id": "aloha-shirt",
+        "tells": [
+          {
+            "feature": "Solid body with vertical colour-block stripe panels",
+            "component_id": "contrast-color-panels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              200,
+              213,
+              867
+            ],
+            "marker": [
+              184,
+              540
+            ],
+            "crop": [
+              94,
+              428,
+              266,
+              634
+            ],
+            "crop_garment": 0.901,
+            "crop_shared_with": [
+              "camp-collar-shirt/Vertical contrast-colour stripe panels on the front"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "rockmount-snap-shirt",
+        "tells": [
+          {
+            "feature": "Ordinary button-front closure instead of snaps",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              322,
+              272,
+              868
+            ],
+            "marker": [
+              260,
+              546
+            ],
+            "crop": [
+              179,
+              503,
+              339,
+              695
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Flat open camp collar",
+            "component_id": "camp-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              128,
+              342,
+              326
+            ],
+            "marker": [
+              205,
+              220
+            ],
+            "crop": [
+              153,
+              98,
+              367,
+              356
+            ],
+            "crop_garment": 0.77
+          },
+          {
+            "feature": "Short sleeves",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              386,
+              236,
+              489,
+              541
+            ],
+            "marker": [
+              428,
+              410
+            ],
+            "crop": [
+              304,
+              228,
+              571,
+              549
+            ],
+            "crop_garment": 0.619
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 66.2,
+      "usage": {
+        "prompt": 4360,
+        "output": 1078,
+        "thinking": 8475
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Two-tone in quiet, close colours: cream rayon for the main body, sleeves, collar, chest pocket, back yoke and the whole back. The two vertical contrast panels on the front, one either side of the placket, running from the shoulder seam to the hem between the parallel seam lines already in the drawing, in brown. Keep the panel edges crisp and straight. No lettering or embroidery. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a two-tone in quiet, close colours: cream with brown, black with charcoal, navy with sky."
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "The front is split into contrasting colour panels, usually vertical stripes running down each side of the placket"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "No lettering at all, which is the easiest way to wear it now"
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+---
+// "Often confused with": line art for every lookalike, a circle on the part that tells it apart.
+// Lookalikes the guide has no entry for yet get a text row underneath (no picture, so no mixed row).
+import Art from "../Art.astro";
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const items = p.lookalikes;
+const MAX_W = 300, MAX_H = 320, MAX_W_M = 110, MAX_H_M = 150;
+const sized = items.map((it) => {
+  const a = it.image.width / it.image.height;
+  const w = Math.round(Math.min(MAX_W, MAX_H * a));
+  const wm = Math.round(Math.min(MAX_W_M, MAX_H_M * a));
+  return { ...it, a, w, h: Math.round(w / a), wm, hm: Math.round(wm / a) };
+});
+const hMax = Math.max(...sized.map((s) => s.h));
+const show = items.length > 1 || p.shortLookalikes.length > 0;
+const ellipse = (b: [number, number, number, number]) => {
+  const cx = ((b[0] + b[2]) / 2) * 100, cy = ((b[1] + b[3]) / 2) * 100;
+  const rx = Math.max(((b[2] - b[0]) / 2) * 125, 6), ry = Math.max(((b[3] - b[1]) / 2) * 125, 4);
+  return { cx: cx.toFixed(2), cy: cy.toFixed(2), rx: rx.toFixed(2), ry: ry.toFixed(2) };
+};
+---
+
+{
+  show && (
+    <section id="lookalikes" class="lookalikes wrap" aria-labelledby="lookalikes-h">
+      <header class="head">
+        <h2 id="lookalikes-h" class="h-chapter">
+          Often confused with
+        </h2>
+      </header>
+      <ul class="cards" style={`--n: ${items.length}; --h-max: ${hMax}px;`}>
+        {sized.map((it) => {
+          const e = it.ellipse && ellipse(it.ellipse);
+          const Pic = it.href ? "a" : "div"; // links where the name does, out of the tab order
+          return (
+            <li class:list={["card", { this: it.this }]}>
+              <div class="pic-box">
+                <Pic
+                  class="pic"
+                  href={it.href || undefined}
+                  tabindex={it.href ? -1 : undefined}
+                  aria-hidden={it.href ? "true" : undefined}
+                  style={`--w: ${it.w}px; --wm: ${it.wm}px; --a: ${it.a.toFixed(4)};`}
+                >
+                  <Art image={it.image} alt={`Line drawing of the ${it.name}`} display={it.w} sizes={`(min-width: 960px) ${it.w}px, ${it.wm}px`} />
+                  {e && (
+                    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                      <ellipse cx={e.cx} cy={e.cy} rx={e.rx} ry={e.ry} />
+                    </svg>
+                  )}
+                </Pic>
+              </div>
+              <div class="body">
+                <h3 class="h-sub name">{it.href ? <a href={it.href}>{it.name}</a> : it.name}</h3>
+                <p class="small muted">{it.tag}</p>
+                <p class="tell pretty" set:html={it.tell} />
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+      {p.shortLookalikes.length > 0 && (
+        <div class="also">
+          <h3 class="h-sub">Also mistaken for</h3>
+          <ul>
+            {p.shortLookalikes.map((s) => (
+              <li>
+                <span class="also-name">{s.name}</span>
+                <span class="pretty" set:html={s.tell} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+  )
+}
+
+<style>
+  .lookalikes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    border-top: var(--heavy);
+  }
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .card {
+    display: flex;
+    gap: 16px;
+    padding: 16px 0;
+    border-top: var(--hair);
+  }
+  .card.this {
+    border-top: var(--heavy);
+  }
+  .pic-box {
+    flex: 0 0 var(--wm, 110px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 110px;
+  }
+  .pic {
+    display: block;
+    position: relative;
+    width: var(--wm);
+    aspect-ratio: var(--a);
+  }
+  .pic :global(img) {
+    width: 100%;
+    height: 100%;
+    mix-blend-mode: multiply;
+  }
+  .pic svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .pic ellipse {
+    fill: none;
+    stroke: var(--verm);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+  }
+  .card:has(a.pic:hover) .name a {
+    text-decoration-thickness: 2px;
+  }
+  .body {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .tell {
+    padding-top: 4px;
+  }
+
+  .also {
+    display: flex;
+    flex-direction: column;
+    padding-top: 16px;
+  }
+  .also h3 {
+    padding-bottom: 8px;
+  }
+  .also li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 12px 0;
+    border-top: var(--hair);
+  }
+  .also-name {
+    font-weight: 700;
+  }
+
+  @media (min-width: 960px) {
+    .lookalikes {
+      gap: 32px;
+      padding-top: 72px;
+      padding-bottom: 72px;
+    }
+    .head {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+      gap: 24px;
+    }
+    .card {
+      flex-direction: column;
+      gap: 16px;
+      padding: 20px 0 0;
+    }
+    .pic-box {
+      flex: none;
+      width: auto;
+      height: var(--h-max);
+      align-items: flex-end;
+    }
+    .pic {
+      width: min(var(--w), 100%);
+    }
+    .pic ellipse {
+      stroke-width: 2;
+    }
+    .body {
+      gap: 2px;
+    }
+    .name {
+      padding-bottom: 0;
+    }
+    .tell {
+      padding-top: 14px;
+    }
+    .also {
+      flex-direction: row;
+      gap: 48px;
+      padding-top: 0;
+    }
+    .also h3 {
+      flex: 0 0 248px;
+      padding: 14px 0 0;
+    }
+    .also ul {
+      flex: 1 1 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0 28px;
+    }
+    .also li {
+      padding: 14px 0 20px;
+    }
+  }
+</style>

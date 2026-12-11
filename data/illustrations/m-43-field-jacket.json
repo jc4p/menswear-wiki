@@ -1,0 +1,748 @@
+{
+  "garment_id": "m-43-field-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: point collar with throat tab, fly front (hidden buttons), 2 flap chest patch pockets, 2 flap-covered hanging hip pockets (flaps only), epaulets, waist drawcord channel, buttoned cuff tabs, hood buttons under collar (back)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          51,
+          82,
+          483,
+          918
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          516,
+          82,
+          950,
+          917
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over pointed shirt-style collar visible at neck front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              98,
+              330,
+              264
+            ],
+            "marker": [
+              224,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              204,
+              98,
+              329,
+              263
+            ],
+            "refined": true,
+            "crop": [
+              185,
+              65,
+              349,
+              297
+            ],
+            "crop_garment": 0.747
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              669,
+              98,
+              797,
+              174
+            ],
+            "marker": [
+              733,
+              126
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              669,
+              98,
+              796,
+              159
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              27,
+              813,
+              255
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "button-on-hood"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fly-front",
+        "kind": "closure",
+        "label": "Fly front",
+        "visible": true,
+        "status": "local",
+        "reason": "Covered vertical front placket concealing the buttons down the center front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              252,
+              214,
+              281,
+              900
+            ],
+            "marker": [
+              267,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              439,
+              346,
+              667
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two external gusseted chest patch pockets with pointed flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              164,
+              345,
+              239,
+              511
+            ],
+            "marker": [
+              201,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              122,
+              314,
+              282,
+              542
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-flap-hanging-pocket",
+        "kind": "pocket",
+        "label": "Button-flap hanging pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two lower hip pockets indicated only by pointed flaps without external patch bags",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              143,
+              651,
+              226,
+              731
+            ],
+            "marker": [
+              184,
+              690
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              104,
+              577,
+              264,
+              805
+            ],
+            "crop_garment": 0.943
+          }
+        ]
+      },
+      {
+        "id": "cotton-lining",
+        "kind": "lining",
+        "label": "Cotton lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is drawn closed so the interior lining is not visible",
+        "placements": []
+      },
+      {
+        "id": "cotton-sateen",
+        "kind": "fabric",
+        "label": "Cotton sateen",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth olive drab woven cotton shell fabric throughout the jacket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              285,
+              740,
+              382,
+              865
+            ],
+            "marker": [
+              333,
+              802
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              254,
+              689,
+              414,
+              916
+            ],
+            "crop_garment": 0.838
+          }
+        ]
+      },
+      {
+        "id": "button-sleeve-tab",
+        "kind": "cuff",
+        "label": "Buttoned sleeve tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Pointed buttoned adjustment tab at each cuff end, with outer tip and button also visible at back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              60,
+              762,
+              121,
+              813
+            ],
+            "marker": [
+              90,
+              785
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              26,
+              663,
+              186,
+              891
+            ],
+            "crop_garment": 0.6
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              524,
+              762,
+              557,
+              804
+            ],
+            "marker": [
+              546,
+              787
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              490,
+              659,
+              650,
+              886
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      },
+      {
+        "id": "drawcord-waist",
+        "kind": "waistband",
+        "label": "Drawcord waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched horizontal internal waist drawcord channel across front and back waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              149,
+              599,
+              384,
+              634
+            ],
+            "marker": [
+              190,
+              616
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              161,
+              503,
+              321,
+              730
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              616,
+              599,
+              849,
+              634
+            ],
+            "marker": [
+              775,
+              616
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              651,
+              503,
+              811,
+              730
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Small pointed cloth throat tab with buttonhole hanging under the right collar point",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              280,
+              218,
+              312,
+              307
+            ],
+            "marker": [
+              297,
+              268
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              280,
+              215,
+              311,
+              307
+            ],
+            "refined": true,
+            "crop": [
+              216,
+              149,
+              376,
+              376
+            ],
+            "crop_garment": 0.97
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned shoulder straps along both shoulders visible from front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              161,
+              200,
+              240
+            ],
+            "marker": [
+              165,
+              198
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              91,
+              97,
+              251,
+              325
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              597,
+              161,
+              667,
+              236
+            ],
+            "marker": [
+              632,
+              195
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              565,
+              95,
+              725,
+              323
+            ],
+            "crop_garment": 0.621
+          }
+        ]
+      },
+      {
+        "id": "button-on-hood",
+        "kind": "detail",
+        "label": "Button-on hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Row of three attachment buttons for the separate hood visible under the back collar",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              673,
+              150,
+              793,
+              175
+            ],
+            "marker": [
+              733,
+              162
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              653,
+              52,
+              813,
+              280
+            ],
+            "crop_garment": 0.692,
+            "crop_shared_with": [
+              "point-collar"
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-51-field-jacket",
+        "tells": [
+          {
+            "feature": "Hidden-button fly front with no zip or snaps",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              252,
+              214,
+              281,
+              900
+            ],
+            "marker": [
+              267,
+              480
+            ],
+            "crop": [
+              186,
+              439,
+              346,
+              667
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "m-65-field-jacket/Buttoned fly front with no zip",
+              "m-41-field-jacket/Buttoned fly front with no zip"
+            ]
+          },
+          {
+            "feature": "Internal hip pockets sitting inside the body behind flaps",
+            "component_id": "button-flap-hanging-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              143,
+              651,
+              226,
+              731
+            ],
+            "marker": [
+              184,
+              690
+            ],
+            "crop": [
+              104,
+              577,
+              264,
+              805
+            ],
+            "crop_garment": 0.943,
+            "crop_shared_with": [
+              "m-41-field-jacket/Flapped hip pockets instead of slash hand pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-field-jacket",
+        "tells": [
+          {
+            "feature": "Fold-down shirt collar instead of a stand collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              98,
+              329,
+              263
+            ],
+            "marker": [
+              224,
+              188
+            ],
+            "crop": [
+              185,
+              65,
+              348,
+              296
+            ],
+            "crop_garment": 0.747
+          },
+          {
+            "feature": "Buttoned cuff tabs instead of hook-and-loop tabs",
+            "component_id": "button-sleeve-tab",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              60,
+              762,
+              121,
+              813
+            ],
+            "marker": [
+              90,
+              785
+            ],
+            "crop": [
+              26,
+              663,
+              186,
+              891
+            ],
+            "crop_garment": 0.6
+          },
+          {
+            "feature": "Buttoned fly front with no zip",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              252,
+              214,
+              281,
+              900
+            ],
+            "marker": [
+              267,
+              480
+            ],
+            "crop": [
+              186,
+              439,
+              346,
+              667
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "m-51-field-jacket/Hidden-button fly front with no zip or snaps",
+              "m-41-field-jacket/Buttoned fly front with no zip"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-41-field-jacket",
+        "tells": [
+          {
+            "feature": "Flapped chest patch pockets absent on the M-41",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              164,
+              345,
+              239,
+              511
+            ],
+            "marker": [
+              201,
+              435
+            ],
+            "crop": [
+              122,
+              314,
+              282,
+              542
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Flapped hip pockets instead of slash hand pockets",
+            "component_id": "button-flap-hanging-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              143,
+              651,
+              226,
+              731
+            ],
+            "marker": [
+              184,
+              690
+            ],
+            "crop": [
+              104,
+              577,
+              264,
+              805
+            ],
+            "crop_garment": 0.943,
+            "crop_shared_with": [
+              "m-51-field-jacket/Internal hip pockets sitting inside the body behind flaps"
+            ]
+          },
+          {
+            "feature": "Buttoned fly front with no zip",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              252,
+              214,
+              281,
+              900
+            ],
+            "marker": [
+              267,
+              480
+            ],
+            "crop": [
+              186,
+              439,
+              346,
+              667
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "m-51-field-jacket/Hidden-button fly front with no zip or snaps",
+              "m-65-field-jacket/Buttoned fly front with no zip"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 92.8,
+      "usage": {
+        "prompt": 4450,
+        "output": 1552,
+        "thinking": 12119
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Olive drab cotton sateen over the whole jacket: body, collar and throat tab, four flapped pockets, epaulets, cuff tabs and the waist drawstring channel, all one flat olive drab. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "in olive drab cotton sateen"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Olive drab shade 7 cotton sateen"
+      }
+    ]
+  }
+}

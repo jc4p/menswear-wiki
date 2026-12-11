@@ -1,0 +1,771 @@
+{
+  "garment_id": "chelsea-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic ankle-height Chelsea boot with elastic side gussets, a pull tab at the back, a plain round toe and a low heel.",
+  "edits": [],
+  "status": "approved",
+  "notes": "Pilot set, reviewed by Claude and the user on 2026-12-10.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side",
+        "box": [
+          35,
+          302,
+          481,
+          698
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          510,
+          431,
+          965,
+          674
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper shows a matte napped suede finish rather than smooth calfskin",
+        "placements": []
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "matte velvety napped texture across the brown upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              160,
+              530,
+              290,
+              630
+            ],
+            "marker": [
+              225,
+              580
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              140,
+              490,
+              310,
+              670
+            ],
+            "crop_garment": 0.847
+          }
+        ]
+      },
+      {
+        "id": "full-grain-leather",
+        "kind": "fabric",
+        "label": "Full-grain leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper is napped suede rather than smooth full-grain leather",
+        "placements": []
+      },
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper is matte suede rather than oil-tanned leather",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "global",
+        "reason": "protruding stitched leather welt visible around the sole junction",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              80,
+              620,
+              350,
+              666
+            ],
+            "marker": [
+              240,
+              651
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              138,
+              558,
+              298,
+              728
+            ],
+            "crop_garment": 0.713
+          }
+        ]
+      },
+      {
+        "id": "blake-stitch",
+        "kind": "construction",
+        "label": "Blake stitch",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "exterior stitched welt indicates Goodyear welt rather than Blake stitch",
+        "placements": []
+      },
+      {
+        "id": "cemented-sole",
+        "kind": "construction",
+        "label": "Cemented sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "stitched welt construction rather than a glued cemented sole",
+        "placements": []
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth flat tanned leather outsole beneath the stitched welt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              125,
+              648,
+              260,
+              686
+            ],
+            "marker": [
+              185,
+              672
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              45,
+              615,
+              356,
+              685
+            ],
+            "refined": true,
+            "crop": [
+              112,
+              574,
+              272,
+              745
+            ],
+            "crop_garment": 0.619
+          }
+        ]
+      },
+      {
+        "id": "composition-sole",
+        "kind": "sole",
+        "label": "Composition sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "boot has a tanned leather outsole rather than a molded rubber composition sole",
+        "placements": []
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "sole profile is smooth and flat with no lug tread blocks",
+        "placements": []
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "low straight-backed heel built from horizontal stacked leather layers with a dark top lift",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              334,
+              620,
+              471,
+              684
+            ],
+            "marker": [
+              415,
+              655
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              322,
+              567,
+              482,
+              737
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      },
+      {
+        "id": "cuban-heel",
+        "kind": "heel",
+        "label": "Cuban heel",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "heel is a low straight-backed stacked heel rather than a taller tapered Cuban heel",
+        "placements": []
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth round toe with no cap seam or decoration",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              53,
+              555,
+              180,
+              650
+            ],
+            "marker": [
+              115,
+              598
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              39,
+              517,
+              199,
+              688
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              530,
+              462,
+              645,
+              642
+            ],
+            "marker": [
+              585,
+              552
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              478,
+              435,
+              697,
+              669
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth unbroken laceless vamp and instep with no eyelets or fastenings",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              175,
+              358,
+              338,
+              560
+            ],
+            "marker": [
+              283,
+              475
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              145,
+              341,
+              391,
+              603
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "elastic-side-gussets",
+        "kind": "upper",
+        "label": "Elastic side gussets",
+        "visible": true,
+        "status": "local",
+        "reason": "vertically ribbed U-shaped elastic panels set into both sides of the ankle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              304,
+              388,
+              411,
+              572
+            ],
+            "marker": [
+              360,
+              478
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              304,
+              390,
+              412,
+              571
+            ],
+            "refined": true,
+            "crop": [
+              245,
+              360,
+              470,
+              600
+            ],
+            "crop_garment": 0.843
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              782,
+              476,
+              882,
+              513
+            ],
+            "marker": [
+              830,
+              492
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              784,
+              476,
+              878,
+              508
+            ],
+            "refined": true,
+            "crop": [
+              752,
+              409,
+              912,
+              580
+            ],
+            "crop_garment": 0.629
+          }
+        ]
+      },
+      {
+        "id": "pull-tabs",
+        "kind": "upper",
+        "label": "Pull tabs",
+        "visible": true,
+        "status": "local",
+        "reason": "rear leather pull loop attached at the top back of the ankle collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              437,
+              316,
+              465,
+              376
+            ],
+            "marker": [
+              454,
+              321
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              320,
+              315,
+              480,
+              486
+            ],
+            "crop_garment": 0.577,
+            "crop_shared_with": [
+              "leather-lining"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              922,
+              529,
+              955,
+              575
+            ],
+            "marker": [
+              939,
+              552
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              831,
+              467,
+              991,
+              637
+            ],
+            "crop_garment": 0.585,
+            "primary_reason": "anatomy close-up distinct from leather-sole, stacked-leather-heel, plain-toe, elastic-side-gussets"
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "light tan leather lining visible along the inside of the ankle collar and opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              396,
+              367,
+              444,
+              397
+            ],
+            "marker": [
+              418,
+              381
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              318,
+              320,
+              478,
+              491
+            ],
+            "crop_garment": 0.61,
+            "crop_shared_with": [
+              "pull-tabs"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              775,
+              502,
+              924,
+              603
+            ],
+            "marker": [
+              916,
+              552
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              753,
+              449,
+              946,
+              656
+            ],
+            "crop_garment": 0.721
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "jodhpur-boot",
+        "tells": [
+          {
+            "feature": "elastic side gusset panel at the ankle instead of a buckled strap",
+            "component_id": "elastic-side-gussets",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              304,
+              390,
+              412,
+              571
+            ],
+            "marker": [
+              360,
+              478
+            ],
+            "crop": [
+              248,
+              363,
+              468,
+              598
+            ],
+            "crop_garment": 0.858,
+            "crop_shared_with": [
+              "chukka-boot/elastic side panel at the ankle",
+              "desert-boot/elastic side panel instead of laces"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "chukka-boot",
+        "tells": [
+          {
+            "feature": "smooth laceless front instep with no eyelets or laces",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              175,
+              358,
+              338,
+              560
+            ],
+            "marker": [
+              283,
+              475
+            ],
+            "crop": [
+              145,
+              341,
+              391,
+              603
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "feature": "elastic side panel at the ankle",
+            "component_id": "elastic-side-gussets",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              304,
+              390,
+              412,
+              571
+            ],
+            "marker": [
+              360,
+              478
+            ],
+            "crop": [
+              248,
+              363,
+              468,
+              598
+            ],
+            "crop_garment": 0.858,
+            "crop_shared_with": [
+              "jodhpur-boot/elastic side gusset panel at the ankle instead of a buckled strap",
+              "desert-boot/elastic side panel instead of laces"
+            ]
+          },
+          {
+            "feature": "pull tab loop at the back of the ankle",
+            "component_id": "pull-tabs",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              437,
+              316,
+              465,
+              376
+            ],
+            "marker": [
+              454,
+              321
+            ],
+            "crop": [
+              320,
+              315,
+              480,
+              486
+            ],
+            "crop_garment": 0.577
+          }
+        ]
+      },
+      {
+        "garment_id": "desert-boot",
+        "tells": [
+          {
+            "feature": "elastic side panel instead of laces",
+            "component_id": "elastic-side-gussets",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              304,
+              390,
+              412,
+              571
+            ],
+            "marker": [
+              360,
+              478
+            ],
+            "crop": [
+              248,
+              363,
+              468,
+              598
+            ],
+            "crop_garment": 0.858,
+            "crop_shared_with": [
+              "jodhpur-boot/elastic side gusset panel at the ankle instead of a buckled strap",
+              "chukka-boot/elastic side panel at the ankle"
+            ]
+          },
+          {
+            "feature": "smooth leather sole rather than a soft crepe sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              45,
+              615,
+              356,
+              685
+            ],
+            "marker": [
+              185,
+              672
+            ],
+            "crop": [
+              115,
+              559,
+              286,
+              741
+            ],
+            "crop_garment": 0.656
+          },
+          {
+            "feature": "distinct stacked leather heel",
+            "component_id": "stacked-leather-heel",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              334,
+              620,
+              471,
+              684
+            ],
+            "marker": [
+              415,
+              655
+            ],
+            "crop": [
+              322,
+              567,
+              482,
+              737
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of pull-tabs and leather-lining within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 113.5,
+      "usage": {
+        "prompt": 4617,
+        "output": 1607,
+        "thinking": 14850
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown suede for the whole leather upper: front, quarters and back. Slim leather sole edge and stacked leather heel in natural leather tone. The leather lining shows only inside the top opening, natural leather, never on the outside. The ribbed elastic side gussets follow the lines in the drawing; they are tonal elastic, the same dark brown as the suede but must stay clearly legible as gussets: a slightly deeper value of that dark brown with a fine vertical ribbed-elastic texture and a faint sheen, contrasting with the soft suede nap, never a new hue. The pull tab at the back in the same dark brown, with a smooth webbing or leather texture.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark brown suede."
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Dark brown suede is the easiest"
+      },
+      {
+        "field": "summary",
+        "quote": "Made slim in dark calf or suede on a leather sole"
+      },
+      {
+        "field": "components.heel[0]",
+        "quote": "stacked-leather-heel"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "leather-lining"
+      },
+      {
+        "field": "coloursrc:csa-grenson-shoe11",
+        "quote": "This pair is in dark brown suede with tonal elastic, single leather sole and a leather stacked heel.",
+        "source": "csa-grenson-shoe11",
+        "title": "Shoe 11 - Men's Chelsea Boots in Dark Brown Suede",
+        "url": "https://www.grenson.com/shoe-11-mens-chelsea-boots-in-dark-brown-suede/"
+      }
+    ]
+  }
+}

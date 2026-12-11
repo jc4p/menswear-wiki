@@ -1,0 +1,635 @@
+{
+  "garment_id": "eisenhower-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, replace the two long vertical lines running from the shoulders down to the waistband with a bi-swing back: one short vertical action pleat just behind each armhole, starting at the shoulder seam and ending about a third of the way down the back. Keep everything else unchanged.",
+    "In the back view, remove the grey shading inside the two shoulder action pleats; draw each pleat as plain black outline and stitch lines only, on white. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: notched buttoning lapels with buttonhole, fly front, 2 flap chest pockets, epaulets, cloth waistband with side adjusters, button cuffs, bi-swing action pleats behind shoulders (redrawn; removed grey fill).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          37,
+          90,
+          493,
+          910
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          507,
+          90,
+          963,
+          910
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "fly-front",
+        "kind": "closure",
+        "label": "Fly front",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical stitched placket conceals the front closure buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              368,
+              279,
+              758
+            ],
+            "marker": [
+              264,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              446,
+              344,
+              674
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angular chest patch pockets with pointed buttoned flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              157,
+              371,
+              237,
+              537
+            ],
+            "marker": [
+              197,
+              445
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              117,
+              340,
+              277,
+              568
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-lining",
+        "kind": "lining",
+        "label": "Cotton lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth light-grey woven interior lining visible inside the open neckline.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              228,
+              154,
+              302,
+              341
+            ],
+            "marker": [
+              265,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              126,
+              350,
+              369
+            ],
+            "crop_garment": 0.943
+          }
+        ]
+      },
+      {
+        "id": "wool-serge",
+        "kind": "fabric",
+        "label": "Wool serge",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth olive-drab worsted twill shell fabric throughout the jacket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              560,
+              380,
+              720
+            ],
+            "marker": [
+              338,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              258,
+              526,
+              418,
+              754
+            ],
+            "crop_garment": 0.96
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style buttoned cuffs with pointed button tabs visible on the back view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              46,
+              811,
+              109,
+              893
+            ],
+            "marker": [
+              77,
+              852
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              30,
+              673,
+              190,
+              901
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              515,
+              811,
+              580,
+              893
+            ],
+            "marker": [
+              541,
+              853
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              434,
+              696,
+              594,
+              924
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "cloth-waistband",
+        "kind": "hem",
+        "label": "Cloth waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Woven shell-fabric waistband at the hem with two-button side adjuster tabs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              747,
+              251,
+              820
+            ],
+            "marker": [
+              215,
+              785
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              138,
+              741,
+              392,
+              820
+            ],
+            "refined": true,
+            "crop": [
+              132,
+              670,
+              292,
+              897
+            ],
+            "crop_garment": 0.614
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              695,
+              750,
+              775,
+              821
+            ],
+            "marker": [
+              735,
+              785
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              608,
+              741,
+              861,
+              820
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              672,
+              815,
+              899
+            ],
+            "crop_garment": 0.645
+          }
+        ]
+      },
+      {
+        "id": "wide-notch-lapels",
+        "kind": "lapel",
+        "label": "Broad buttoning lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Broad open notched lapels with a buttonhole on the left lapel.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              212,
+              335,
+              406
+            ],
+            "marker": [
+              294,
+              290
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              252,
+              200,
+              345,
+              392
+            ],
+            "refined": true,
+            "crop": [
+              204,
+              183,
+              381,
+              435
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned shoulder straps stitched from armhole seam toward the collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              168,
+              193,
+              250
+            ],
+            "marker": [
+              158,
+              204
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              84,
+              106,
+              244,
+              333
+            ],
+            "crop_garment": 0.6
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              591,
+              168,
+              661,
+              240
+            ],
+            "marker": [
+              623,
+              201
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              559,
+              101,
+              719,
+              328
+            ],
+            "crop_garment": 0.616
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "battledress-blouse",
+        "tells": [
+          {
+            "feature": "Side button adjustment tabs on waistband instead of front buckle",
+            "component_id": "cloth-waistband",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              746,
+              658,
+              806
+            ],
+            "marker": [
+              629,
+              778
+            ],
+            "crop": [
+              553,
+              662,
+              713,
+              890
+            ],
+            "crop_garment": 0.65
+          },
+          {
+            "feature": "Concealed fly-front button closure",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              368,
+              279,
+              758
+            ],
+            "marker": [
+              264,
+              560
+            ],
+            "crop": [
+              184,
+              446,
+              344,
+              674
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Open notched lapels",
+            "component_id": "wide-notch-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              252,
+              200,
+              345,
+              392
+            ],
+            "marker": [
+              294,
+              290
+            ],
+            "crop": [
+              211,
+              171,
+              386,
+              421
+            ],
+            "crop_garment": 0.989
+          }
+        ]
+      },
+      {
+        "garment_id": "m-43-field-jacket",
+        "tells": [
+          {
+            "feature": "Short waist-length cut ending in a cloth waistband",
+            "component_id": "cloth-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              741,
+              392,
+              820
+            ],
+            "marker": [
+              215,
+              785
+            ],
+            "crop": [
+              186,
+              667,
+              346,
+              894
+            ],
+            "crop_garment": 0.67
+          },
+          {
+            "feature": "Only two outside flapped chest pockets and no lower skirt pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              157,
+              371,
+              237,
+              537
+            ],
+            "marker": [
+              197,
+              445
+            ],
+            "crop": [
+              117,
+              340,
+              277,
+              568
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "harrington-jacket/Flapped chest pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "harrington-jacket",
+        "tells": [
+          {
+            "feature": "Cloth waistband with side button adjusters instead of knit rib hem",
+            "component_id": "cloth-waistband",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              741,
+              861,
+              820
+            ],
+            "marker": [
+              735,
+              785
+            ],
+            "crop": [
+              655,
+              667,
+              815,
+              894
+            ],
+            "crop_garment": 0.668
+          },
+          {
+            "feature": "Buttoned shirt-style cuffs instead of ribbed cuffs",
+            "component_id": "button-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              515,
+              811,
+              580,
+              893
+            ],
+            "marker": [
+              541,
+              853
+            ],
+            "crop": [
+              434,
+              696,
+              594,
+              924
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "feature": "Flapped chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              157,
+              371,
+              237,
+              537
+            ],
+            "marker": [
+              197,
+              445
+            ],
+            "crop": [
+              117,
+              340,
+              277,
+              568
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "m-43-field-jacket/Only two outside flapped chest pockets and no lower skirt pockets"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 84.8,
+      "usage": {
+        "prompt": 4344,
+        "output": 1298,
+        "thinking": 11093
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Olive drab wool serge over the whole jacket: body, sleeves, notched lapels and collar, flapped chest pockets, waistband with its side adjuster tabs, cuffs and epaulets, all one flat olive drab. The small area of the inside visible in the open neck below the collar: leave as drawn, neutral (the cotton lining's colour is not named; never on the outside). Buttons and buckles as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with olive wool and treat it as a short sport coat"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "in 18-ounce olive drab serge with a cotton lining"
+      }
+    ]
+  }
+}

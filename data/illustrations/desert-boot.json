@@ -1,0 +1,461 @@
+{
+  "garment_id": "desert-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Change the lacing to exactly two pairs of eyelets: in the side view show only two eyelets on the facing, and in the top view only two eyelets on each side, with the laces running through just those two pairs."
+  ],
+  "status": "approved",
+  "notes": "checked: ankle height, plain toe, open lacing with 2 eyelet pairs (was 3), stitchdown edge, thick crepe sole",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          71,
+          334,
+          625,
+          729
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          663,
+          113,
+          898,
+          892
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "Napped tan suede texture rendered across the entire upper in the coloured view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              385,
+              445,
+              510,
+              595
+            ],
+            "marker": [
+              448,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              356,
+              422,
+              539,
+              618
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "stitchdown",
+        "kind": "construction",
+        "label": "Stitchdown",
+        "visible": true,
+        "status": "global",
+        "reason": "Outward-turned upper flange stitched straight down to the midsole along the sole edge.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              84,
+              610,
+              400,
+              682
+            ],
+            "marker": [
+              235,
+              662
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              155,
+              552,
+              331,
+              740
+            ],
+            "crop_garment": 0.831
+          }
+        ]
+      },
+      {
+        "id": "crepe-sole",
+        "kind": "sole",
+        "label": "Crepe sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Honey-colored crinkled natural crepe rubber outsole and heel block seen in profile.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              440,
+              618,
+              618,
+              716
+            ],
+            "marker": [
+              540,
+              675
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              82,
+              624,
+              614,
+              714
+            ],
+            "refined": true,
+            "crop": [
+              431,
+              562,
+              627,
+              772
+            ],
+            "crop_garment": 0.628
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth rounded toe and forepart of the vamp with no cap, seams or decoration.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              95,
+              530,
+              295,
+              665
+            ],
+            "marker": [
+              185,
+              600
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              480,
+              306,
+              715
+            ],
+            "crop_garment": 0.635
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              688,
+              147,
+              872,
+              425
+            ],
+            "marker": [
+              778,
+              275
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              636,
+              132,
+              924,
+              440
+            ],
+            "crop_garment": 0.614
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Two-eyelet quarter flaps sewn on top of the vamp that open over the tongue.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              312,
+              440,
+              382,
+              521
+            ],
+            "marker": [
+              332,
+              486
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              286,
+              405,
+              390,
+              580
+            ],
+            "refined": true,
+            "crop": [
+              267,
+              395,
+              427,
+              566
+            ],
+            "crop_garment": 0.727
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              714,
+              472,
+              836,
+              554
+            ],
+            "marker": [
+              776,
+              503
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              695,
+              410,
+              864,
+              570
+            ],
+            "refined": true,
+            "crop": [
+              695,
+              428,
+              855,
+              598
+            ],
+            "crop_garment": 0.983
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": true,
+        "status": "global",
+        "reason": "Single-layer upper leather visible inside the ankle opening with no separate lining.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              714,
+              628,
+              840,
+              845
+            ],
+            "marker": [
+              776,
+              735
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              645,
+              591,
+              909,
+              873
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "chukka-boot",
+        "tells": [
+          {
+            "feature": "crepe rubber sole",
+            "component_id": "crepe-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              82,
+              624,
+              614,
+              714
+            ],
+            "marker": [
+              540,
+              675
+            ],
+            "crop": [
+              360,
+              552,
+              579,
+              786
+            ],
+            "crop_garment": 0.649,
+            "crop_shared_with": [
+              "creeper/thinner crepe sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "wallabee",
+        "tells": [
+          {
+            "feature": "plain toe with no moccasin seam",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              688,
+              147,
+              872,
+              425
+            ],
+            "marker": [
+              778,
+              275
+            ],
+            "crop": [
+              636,
+              132,
+              924,
+              440
+            ],
+            "crop_garment": 0.614
+          }
+        ]
+      },
+      {
+        "garment_id": "creeper",
+        "tells": [
+          {
+            "feature": "ankle-high shaft",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              355,
+              348,
+              595,
+              520
+            ],
+            "marker": [
+              505,
+              415
+            ],
+            "crop": [
+              319,
+              268,
+              631,
+              600
+            ],
+            "crop_garment": 0.602
+          },
+          {
+            "feature": "thinner crepe sole",
+            "component_id": "crepe-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              82,
+              624,
+              614,
+              714
+            ],
+            "marker": [
+              540,
+              675
+            ],
+            "crop": [
+              360,
+              552,
+              579,
+              786
+            ],
+            "crop_garment": 0.649,
+            "crop_shared_with": [
+              "chukka-boot/crepe rubber sole"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 89.1,
+      "usage": {
+        "prompt": 4172,
+        "output": 850,
+        "thinking": 11865
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Sand-coloured suede for the whole upper: vamp, quarters and eyestays. The flat crepe sole, including its stitched-down edge, in natural crepe honey colour. Unlined: the inside shows the same sand suede, only through the opening. Laces, eyelets and stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with sand or mid-brown suede. Sand is the original"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Sand-coloured suede from Charles F. Stead, a natural crepe sole, two pairs of eyelets and no lining."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Black suede on a honey crepe sole looks harsh"
+      },
+      {
+        "field": "components.json:crepe-sole",
+        "quote": "honey-colored"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "garment_id": "morning-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:12:05+00:00",
+  "seconds": 66.3,
+  "usage": {
+    "prompt": 1193,
+    "output": 2361,
+    "thinking": 3324
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Canonical dress-history references confirm the early-to-mid 19th-century timeline and refute The Rake's 'late 19th century' claim. FIT's Fashion History Timeline (citing Norah Waugh's The Cut of Men's Clothes, Phyllis Tortora, and Valerie Cumming) traces the morning coat to the 1840s 'newmarket' or riding coat and notes the distinct cutaway morning coat as an established daytime alternative by the 1850s. Primary tailoring press confirms the split by 1870, with The Gentleman's Magazine of Fashion (1870) already indexing both 'MORNING COAT' and 'Newmarket' as separate terms.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "1840-1849 | Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/1840-1849/",
+          "kind": "museum",
+          "says": "In the 1840s, the 'newmarket' or riding coat—a tailcoat with a gradual slope to the tails—was worn informally and 'would develop into the morning coat of later decades (Waugh 113)'."
+        },
+        {
+          "title": "1850-1859 | Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/1850-1859/",
+          "kind": "museum",
+          "says": "By the 1850s, an alternative to the frock coat for daytime wear 'was the morning coat, or cutaway, that also featured a waistline seam, but cut sharply away towards the back'."
+        },
+        {
+          "title": "The Gentleman's Magazine of Fashion (1870) - Google Books",
+          "url": "https://books.google.com/books/about/The_Gentleman_s_Magazine_of_Fashion.html?id=wRcGAAAAQAAJ",
+          "kind": "archive",
+          "says": "The 1870 volume of the London tailoring journal already prints patterns and references for both 'MORNING COAT' and 'Newmarket'."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Authoritative costume histories resolve the dispute in favor of the riding tailcoat ('Newmarket') lineage rather than a modified frock coat. Cumming and the Cunningtons' The Dictionary of Fashion History explicitly defines the morning coat as 'Originally a riding coat or Newmarket coat' with sloping single-breasted fronts, and FIT's Fashion History Timeline (citing Norah Waugh and Phyllis Tortora) confirms that the Newmarket riding tailcoat developed into the morning coat, which then gradually supplanted the frock coat for formal daywear around the turn of the century.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Dictionary of Fashion History - Valerie Cumming, C. W. Cunnington, P. E. Cunnington",
+          "url": "https://books.google.com/books/about/The_Dictionary_of_Fashion_History.html?id=glBf_El4Qd4C",
+          "kind": "book",
+          "says": "Defines the morning coat (19th century onwards) as 'Originally a riding coat or Newmarket coat. The fronts sloped off from the bottom button near the waist... Usually single-breasted'."
+        },
+        {
+          "title": "1840-1849 | Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/1840-1849/",
+          "kind": "museum",
+          "says": "Identifies the 'newmarket' or riding coat as 'a type of tailcoat that featured a gradual slope to the tails that began above the waist' which developed into the morning coat (citing Waugh, The Cut of Men's Clothes, p. 113)."
+        },
+        {
+          "title": "1890-1899 | Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/1890-1899/",
+          "kind": "museum",
+          "says": "'The frock coat remained fashionable for formal daywear until the turn of the century, as the morning coat slowly supplanted it (Tortora 401).'"
+        }
+      ]
+    }
+  ]
+}

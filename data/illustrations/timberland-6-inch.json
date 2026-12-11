@@ -1,0 +1,784 @@
+{
+  "garment_id": "timberland-6-inch",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: padded collar, 6 hex eyelets with open lacing, multi-row stitched panels, chunky lug sole, plain toe, no logo",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          51,
+          244,
+          634,
+          852
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          679,
+          89,
+          928,
+          912
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "nubuck-leather",
+        "kind": "fabric",
+        "label": "Nubuck leather",
+        "visible": true,
+        "status": "global",
+        "reason": "matte, softly textured wheat nubuck leather rendered across the entire upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              450,
+              575,
+              580
+            ],
+            "marker": [
+              495,
+              515
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              391,
+              404,
+              599,
+              626
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "full-grain-leather",
+        "kind": "fabric",
+        "label": "Full-grain leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper is rendered in matte nubuck leather rather than smooth full-grain leather",
+        "placements": []
+      },
+      {
+        "id": "direct-molded-sole",
+        "kind": "construction",
+        "label": "Direct-molded sole",
+        "visible": true,
+        "status": "local",
+        "reason": "rubber sole unit directly bonded along the lower edge of the upper without through-stitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              315,
+              725,
+              525,
+              838
+            ],
+            "marker": [
+              425,
+              752
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              62,
+              708,
+              623,
+              795
+            ],
+            "refined": true,
+            "crop": [
+              284,
+              639,
+              556,
+              931
+            ],
+            "crop_garment": 0.619
+          }
+        ]
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick rubber sole with deep chunky tread lugs visible in profile and around the top-view perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              438,
+              738,
+              624,
+              842
+            ],
+            "marker": [
+              535,
+              792
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              61,
+              708,
+              624,
+              840
+            ],
+            "refined": true,
+            "crop": [
+              428,
+              680,
+              634,
+              900
+            ],
+            "crop_garment": 0.632
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              888,
+              225,
+              922,
+              415
+            ],
+            "marker": [
+              910,
+              305
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              688,
+              101,
+              918,
+              900
+            ],
+            "refined": true,
+            "crop": [
+              816,
+              235,
+              976,
+              406
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded toe box with no cap, moccasin seam, or decoration across it",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              78,
+              615,
+              275,
+              775
+            ],
+            "marker": [
+              165,
+              695
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              48,
+              558,
+              305,
+              832
+            ],
+            "crop_garment": 0.639
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              704,
+              125,
+              901,
+              415
+            ],
+            "marker": [
+              800,
+              255
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              650,
+              110,
+              950,
+              430
+            ],
+            "crop_garment": 0.635
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "separate eyestay panels sewn over the vamp with open flaps along the laced throat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              268,
+              548,
+              360,
+              676
+            ],
+            "marker": [
+              305,
+              620
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              277,
+              308,
+              458,
+              655
+            ],
+            "refined": true,
+            "crop": [
+              234,
+              527,
+              394,
+              697
+            ],
+            "crop_garment": 0.83
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              712,
+              378,
+              882,
+              468
+            ],
+            "marker": [
+              746,
+              406
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              712,
+              385,
+              882,
+              682
+            ],
+            "refined": true,
+            "crop": [
+              687,
+              306,
+              907,
+              540
+            ],
+            "crop_garment": 0.932
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "plain row of hexagonal metal eyelets running all the way up the opening with no speed hooks",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              285,
+              326,
+              442,
+              606
+            ],
+            "marker": [
+              410,
+              448
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              285,
+              328,
+              442,
+              606
+            ],
+            "refined": true,
+            "crop": [
+              193,
+              296,
+              534,
+              660
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              728,
+              414,
+              864,
+              650
+            ],
+            "marker": [
+              847,
+              476
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              726,
+              414,
+              868,
+              654
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              379,
+              942,
+              685
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "padded-collar",
+        "kind": "upper",
+        "label": "Padded collar",
+        "visible": true,
+        "status": "local",
+        "reason": "thick double-roll foam-padded collar cushioning the top rim of the ankle opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              446,
+              305,
+              610,
+              448
+            ],
+            "marker": [
+              535,
+              365
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              448,
+              306,
+              610,
+              446
+            ],
+            "refined": true,
+            "crop": [
+              421,
+              263,
+              635,
+              490
+            ],
+            "crop_garment": 0.685
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              710,
+              660,
+              882,
+              897
+            ],
+            "marker": [
+              856,
+              775
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              710,
+              660,
+              882,
+              882
+            ],
+            "refined": true,
+            "crop": [
+              673,
+              648,
+              919,
+              909
+            ],
+            "crop_garment": 0.633
+          }
+        ]
+      },
+      {
+        "id": "seam-sealed",
+        "kind": "detail",
+        "label": "Seam-sealed",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal seam sealant or tape is inside the boot and not visible on exterior views",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "moc-toe-work-boot",
+        "tells": [
+          {
+            "feature": "plain toe with no moccasin seam",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              704,
+              125,
+              901,
+              415
+            ],
+            "marker": [
+              800,
+              255
+            ],
+            "crop": [
+              650,
+              110,
+              950,
+              430
+            ],
+            "crop_garment": 0.635
+          },
+          {
+            "feature": "thick lugged rubber sole with defined heel",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              61,
+              708,
+              624,
+              840
+            ],
+            "marker": [
+              535,
+              792
+            ],
+            "crop": [
+              271,
+              600,
+              593,
+              943
+            ],
+            "crop_garment": 0.649,
+            "crop_shared_with": [
+              "dr-martens-1460/chunky lugged rubber sole",
+              "chukka-boot/thick lugged rubber sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "hiking-boot",
+        "tells": [
+          {
+            "feature": "row of hexagonal eyelets without trail hooks",
+            "component_id": "eyelet-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              285,
+              328,
+              442,
+              606
+            ],
+            "marker": [
+              410,
+              448
+            ],
+            "crop": [
+              194,
+              298,
+              533,
+              660
+            ],
+            "crop_garment": 0.59,
+            "crop_shared_with": [
+              "chukka-boot/taller shaft with seven pairs of eyelets"
+            ]
+          },
+          {
+            "feature": "direct-molded lug sole bonded to the upper",
+            "component_id": "direct-molded-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              62,
+              708,
+              623,
+              795
+            ],
+            "marker": [
+              425,
+              752
+            ],
+            "crop": [
+              251,
+              638,
+              463,
+              865
+            ],
+            "crop_garment": 0.782,
+            "crop_shared_with": [
+              "dr-martens-1460/direct-molded sole bonded to the upper without through-stitching"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "dr-martens-1460",
+        "tells": [
+          {
+            "feature": "thick padded ankle collar",
+            "component_id": "padded-collar",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              448,
+              306,
+              610,
+              446
+            ],
+            "marker": [
+              535,
+              365
+            ],
+            "crop": [
+              424,
+              264,
+              634,
+              488
+            ],
+            "crop_garment": 0.684,
+            "crop_shared_with": [
+              "chukka-boot/thick padded ankle collar"
+            ]
+          },
+          {
+            "feature": "chunky lugged rubber sole",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              61,
+              708,
+              624,
+              840
+            ],
+            "marker": [
+              535,
+              792
+            ],
+            "crop": [
+              271,
+              600,
+              593,
+              943
+            ],
+            "crop_garment": 0.649,
+            "crop_shared_with": [
+              "moc-toe-work-boot/thick lugged rubber sole with defined heel",
+              "chukka-boot/thick lugged rubber sole"
+            ]
+          },
+          {
+            "feature": "direct-molded sole bonded to the upper without through-stitching",
+            "component_id": "direct-molded-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              62,
+              708,
+              623,
+              795
+            ],
+            "marker": [
+              425,
+              752
+            ],
+            "crop": [
+              251,
+              638,
+              463,
+              865
+            ],
+            "crop_garment": 0.782,
+            "crop_shared_with": [
+              "hiking-boot/direct-molded lug sole bonded to the upper"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "chukka-boot",
+        "tells": [
+          {
+            "feature": "taller shaft with seven pairs of eyelets",
+            "component_id": "eyelet-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              285,
+              328,
+              442,
+              606
+            ],
+            "marker": [
+              410,
+              448
+            ],
+            "crop": [
+              194,
+              298,
+              533,
+              660
+            ],
+            "crop_garment": 0.59,
+            "crop_shared_with": [
+              "hiking-boot/row of hexagonal eyelets without trail hooks"
+            ]
+          },
+          {
+            "feature": "thick padded ankle collar",
+            "component_id": "padded-collar",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              448,
+              306,
+              610,
+              446
+            ],
+            "marker": [
+              535,
+              365
+            ],
+            "crop": [
+              424,
+              264,
+              634,
+              488
+            ],
+            "crop_garment": 0.684,
+            "crop_shared_with": [
+              "dr-martens-1460/thick padded ankle collar"
+            ]
+          },
+          {
+            "feature": "thick lugged rubber sole",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              61,
+              708,
+              624,
+              840
+            ],
+            "marker": [
+              535,
+              792
+            ],
+            "crop": [
+              271,
+              600,
+              593,
+              943
+            ],
+            "crop_garment": 0.649,
+            "crop_shared_with": [
+              "moc-toe-work-boot/thick lugged rubber sole with defined heel",
+              "dr-martens-1460/chunky lugged rubber sole"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 108.8,
+      "usage": {
+        "prompt": 4403,
+        "output": 1523,
+        "thinking": 14164
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Upper (vamp, quarters, tongue and the panel round the eyelets) in wheat-coloured nubuck, a soft golden tan, kept clean and even. Eyelets brass. The padded collar is tonal with the upper: the same wheat colour in smooth, slightly glossier leather with a soft padded roll. The thick lug sole in the same wheat hue as moulded rubber, its lugs and cleats read through shading, never a new hue. Laces in the same wheat hue, with a round-cord texture.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "in wheat-coloured nubuck"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "wheat-coloured nubuck upper, padded leather collar, hex-shaped brass eyelets"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Wheat nubuck is the one to buy first"
+      }
+    ]
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "garment_id": "down-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Add a short drawcord end with a small cord-lock toggle coming out of the hem at each side seam on the front view. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: stand collar with stowed-hood zip compartment on back collar, CF zip, 2 zip slash pockets, sewn-through horizontal baffles, elastic cuffs, hem drawcord toggles (added).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          49,
+          98,
+          491,
+          926
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          98,
+          951,
+          902
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Short upright collar that does not fold over, visible on front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              110,
+              334,
+              246
+            ],
+            "marker": [
+              236,
+              190
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              209,
+              113,
+              331,
+              243
+            ],
+            "refined": true,
+            "crop": [
+              187,
+              60,
+              353,
+              296
+            ],
+            "crop_garment": 0.662
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              665,
+              110,
+              795,
+              200
+            ],
+            "marker": [
+              730,
+              180
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              668,
+              113,
+              791,
+              197
+            ],
+            "refined": true,
+            "crop": [
+              648,
+              47,
+              812,
+              281
+            ],
+            "crop_garment": 0.606,
+            "crop_shared_with": [
+              "stowable-hood-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stowable-hood-collar",
+        "kind": "collar",
+        "label": "Collar with stowed hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Horizontal zipper across the back of the collar for a stowed hood compartment",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              665,
+              110,
+              795,
+              200
+            ],
+            "marker": [
+              730,
+              154
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              668,
+              113,
+              791,
+              197
+            ],
+            "refined": true,
+            "crop": [
+              648,
+              47,
+              812,
+              281
+            ],
+            "crop_garment": 0.606,
+            "crop_shared_with": [
+              "stand-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length vertical center-front zipper running from hem to top of collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              262,
+              167,
+              278,
+              873
+            ],
+            "marker": [
+              270,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              408,
+              350,
+              635
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-slash-pocket",
+        "kind": "pocket",
+        "label": "Zip slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled zippered slash pockets on the lower front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              581,
+              196,
+              769
+            ],
+            "marker": [
+              177,
+              675
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              97,
+              561,
+              257,
+              789
+            ],
+            "crop_garment": 0.951
+          }
+        ]
+      },
+      {
+        "id": "down-fill",
+        "kind": "lining",
+        "label": "Down fill",
+        "visible": true,
+        "status": "global",
+        "reason": "Lofted puffy volume bulging out within the horizontal chambers throughout",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              390,
+              396,
+              460,
+              508
+            ],
+            "marker": [
+              425,
+              452
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              345,
+              338,
+              505,
+              566
+            ],
+            "crop_garment": 0.694
+          }
+        ]
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth wind-resistant outer shell fabric across the jacket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              263,
+              258,
+              336
+            ],
+            "marker": [
+              202,
+              300
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              122,
+              186,
+              282,
+              413
+            ],
+            "crop_garment": 0.926
+          }
+        ]
+      },
+      {
+        "id": "elastic-cuff",
+        "kind": "cuff",
+        "label": "Elastic cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Gathered elasticated cuffs at the ends of both sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              64,
+              856,
+              120,
+              887
+            ],
+            "marker": [
+              92,
+              873
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              45,
+              710,
+              205,
+              937
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              880,
+              856,
+              936,
+              887
+            ],
+            "marker": [
+              908,
+              873
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              795,
+              710,
+              955,
+              937
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Hem drawcord with short cord ends and cord-lock toggles protruding at each side seam on front view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              846,
+              402,
+              911
+            ],
+            "marker": [
+              148,
+              877
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              119,
+              721,
+              279,
+              948
+            ],
+            "crop_garment": 0.599
+          }
+        ]
+      },
+      {
+        "id": "sewn-through-baffles",
+        "kind": "detail",
+        "label": "Sewn-through baffles",
+        "visible": true,
+        "status": "global",
+        "reason": "Rows of horizontal through-stitching dividing the body and sleeves into stacked tubes",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              332,
+              392,
+              560
+            ],
+            "marker": [
+              335,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              233,
+              298,
+              441,
+              594
+            ],
+            "crop_garment": 0.992
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "quilted-jacket",
+        "tells": [
+          {
+            "feature": "thick puffed-out chambers between seams (versus thin flat silhouette of a quilted jacket)",
+            "component_id": "down-fill",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              390,
+              396,
+              460,
+              508
+            ],
+            "marker": [
+              425,
+              452
+            ],
+            "crop": [
+              345,
+              338,
+              505,
+              566
+            ],
+            "crop_garment": 0.694
+          },
+          {
+            "feature": "horizontal sewn-through baffles (versus diamond quilting)",
+            "component_id": "sewn-through-baffles",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              332,
+              392,
+              560
+            ],
+            "marker": [
+              335,
+              410
+            ],
+            "crop": [
+              233,
+              298,
+              441,
+              594
+            ],
+            "crop_garment": 0.992
+          },
+          {
+            "feature": "center-front zip closure (versus snap front)",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              262,
+              167,
+              278,
+              873
+            ],
+            "marker": [
+              270,
+              480
+            ],
+            "crop": [
+              190,
+              408,
+              350,
+              635
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of stand-collar and stowable-hood-collar within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 95.2,
+      "usage": {
+        "prompt": 4218,
+        "output": 1031,
+        "thinking": 12194
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Matte black nylon shell over the whole jacket: body, sleeves, stand collar (inside and out), quilted baffles and the elastic cuffs, all the same flat black with no sheen. Zips, zip pullers and the hem cord toggles as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black, navy or olive in a matte shell"
+      },
+      {
+        "field": "summary",
+        "quote": "Buy it matte and dark"
+      },
+      {
+        "field": "summary",
+        "quote": "a thin nylon shell and lining"
+      }
+    ]
+  }
+}

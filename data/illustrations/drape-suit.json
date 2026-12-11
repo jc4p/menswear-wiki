@@ -1,0 +1,891 @@
+{
+  "garment_id": "drape-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw only the jacket, no trousers: jacket front view and jacket back view side by side. Single-breasted two-button front (top button fastened), notch lapels, welt breast pocket, flap hip pockets, front darts, a few soft vertical drape lines in the chest beside each armhole, four buttons at each cuff, side vents at the back hem, centre-back seam.",
+  "edits": [],
+  "status": "approved",
+  "notes": "redo as jacket only; drew one version: SB 2-button, notch lapels, side vents. checked: welt breast, 2 flap pockets, front darts, 4 cuff buttons, side vents, CB seam. Drape folds/high armholes not visible (style bans fold lines).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          53,
+          52,
+          480,
+          948
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          522,
+          52,
+          946,
+          950
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "two-button-front",
+        "kind": "closure",
+        "label": "Two-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-breasted front with two buttons, the top button fastened and bottom unfastened",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              542,
+              289,
+              699
+            ],
+            "marker": [
+              269,
+              561
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              507,
+              348,
+              734
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "three-button-front",
+        "kind": "closure",
+        "label": "Three-button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a two-button single-breasted front",
+        "placements": []
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a single-breasted front",
+        "placements": []
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of jetted hip pockets with rectangular flaps at the front waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              652,
+              391,
+              726
+            ],
+            "marker": [
+              358,
+              689
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              278,
+              575,
+              438,
+              803
+            ],
+            "crop_garment": 0.922
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Straight stitched welt pocket on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              310,
+              330,
+              373,
+              378
+            ],
+            "marker": [
+              342,
+              354
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              262,
+              240,
+              422,
+              468
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              745,
+              240,
+              885
+            ],
+            "marker": [
+              192,
+              812
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              114,
+              701,
+              274,
+              929
+            ],
+            "crop_garment": 0.871,
+            "crop_shared_with": [
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              745,
+              240,
+              885
+            ],
+            "marker": [
+              192,
+              812
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              114,
+              701,
+              274,
+              929
+            ],
+            "crop_garment": 0.871,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "working-sleeve-buttons",
+        "kind": "cuff",
+        "label": "Working sleeve buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Four buttons with stitched buttonholes visible at each cuff on the back view and in profile on the front",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              534,
+              756,
+              558,
+              838
+            ],
+            "marker": [
+              547,
+              797
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              488,
+              673,
+              648,
+              900
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              59,
+              755,
+              71,
+              836
+            ],
+            "marker": [
+              65,
+              796
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              21,
+              682,
+              181,
+              909
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "full-canvas",
+        "kind": "construction",
+        "label": "Full canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "Structured tailored front construction shaping the jacket body from chest to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              278,
+              450,
+              334,
+              625
+            ],
+            "marker": [
+              306,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              226,
+              424,
+              386,
+              651
+            ],
+            "crop_garment": 0.985
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Tailored collar and lapels meeting at a V-shaped notch on each side",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              182,
+              155,
+              270,
+              514
+            ],
+            "marker": [
+              215,
+              230
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              183,
+              115,
+              267,
+              515
+            ],
+            "refined": true,
+            "crop": [
+              112,
+              171,
+              340,
+              497
+            ],
+            "crop_garment": 0.995
+          }
+        ]
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows notched lapels rather than peak lapels",
+        "placements": []
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows side vents at the back hem",
+        "placements": []
+      },
+      {
+        "id": "side-vents",
+        "kind": "vent",
+        "label": "Side vents",
+        "visible": true,
+        "status": "local",
+        "reason": "Two vertical vent slits with stitched underlaps at each side of the back hem",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              620,
+              694,
+              650,
+              926
+            ],
+            "marker": [
+              634,
+              810
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              555,
+              696,
+              715,
+              924
+            ],
+            "crop_garment": 0.86
+          }
+        ]
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "Gently sloping, lightly padded shoulder line following the natural shoulder",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              118,
+              114,
+              208,
+              225
+            ],
+            "marker": [
+              162,
+              165
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              88,
+              57,
+              248,
+              285
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              586,
+              114,
+              672,
+              225
+            ],
+            "marker": [
+              628,
+              165
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              554,
+              65,
+              714,
+              293
+            ],
+            "crop_garment": 0.611
+          }
+        ]
+      },
+      {
+        "id": "draped-chest",
+        "kind": "detail",
+        "label": "Draped chest",
+        "visible": true,
+        "status": "local",
+        "reason": "Extra fullness with soft vertical drape beside the armholes at the chest and shoulder blades",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              215,
+              205,
+              430
+            ],
+            "marker": [
+              168,
+              320
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              84,
+              199,
+              259,
+              446
+            ],
+            "crop_garment": 0.911
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              200,
+              685,
+              440
+            ],
+            "marker": [
+              642,
+              315
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              546,
+              178,
+              747,
+              462
+            ],
+            "crop_garment": 0.895
+          }
+        ]
+      },
+      {
+        "id": "high-armholes",
+        "kind": "detail",
+        "label": "High armholes",
+        "visible": true,
+        "status": "local",
+        "reason": "Small, high-cut armholes set close under the arm",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              377,
+              176,
+              410,
+              440
+            ],
+            "marker": [
+              386,
+              405
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              314,
+              218,
+              474,
+              446
+            ],
+            "crop_garment": 0.757
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              844,
+              176,
+              878,
+              465
+            ],
+            "marker": [
+              853,
+              415
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              781,
+              228,
+              941,
+              456
+            ],
+            "crop_garment": 0.768
+          }
+        ]
+      },
+      {
+        "id": "darted-front",
+        "kind": "detail",
+        "label": "Darted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of vertical darts running from the chest to the flap pockets to shape the waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              432,
+              203,
+              662
+            ],
+            "marker": [
+              196,
+              545
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              115,
+              431,
+              275,
+              659
+            ],
+            "crop_garment": 0.953
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "teddy-boy-suit",
+        "tells": [
+          {
+            "feature": "normal hip-length jacket hem rather than a long fingertip-length Edwardian coat",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              825,
+              402,
+              936
+            ],
+            "marker": [
+              190,
+              905
+            ],
+            "crop": [
+              153,
+              711,
+              356,
+              1000
+            ],
+            "crop_garment": 0.729,
+            "crop_shared_with": [
+              "zoot-suit/hip-length hem rather than a thigh-to-knee length zoot jacket"
+            ]
+          },
+          {
+            "feature": "full draped chest beside the armholes",
+            "component_id": "draped-chest",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              215,
+              205,
+              430
+            ],
+            "marker": [
+              168,
+              320
+            ],
+            "crop": [
+              84,
+              199,
+              259,
+              446
+            ],
+            "crop_garment": 0.911,
+            "crop_shared_with": [
+              "zoot-suit/soft drape folds only at the chest and back",
+              "sack-suit/extra cloth falling in soft vertical folds beside the chest armholes"
+            ]
+          },
+          {
+            "feature": "shaped darted waist rather than a loose straight body",
+            "component_id": "darted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              445,
+              388,
+              660
+            ],
+            "marker": [
+              196,
+              545
+            ],
+            "crop": [
+              105,
+              325,
+              425,
+              780
+            ],
+            "crop_garment": 0.957,
+            "crop_shared_with": [
+              "sack-suit/darted and shaped narrow waist rather than an undarted boxy sack waist"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "zoot-suit",
+        "tells": [
+          {
+            "feature": "hip-length hem rather than a thigh-to-knee length zoot jacket",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              825,
+              402,
+              936
+            ],
+            "marker": [
+              190,
+              905
+            ],
+            "crop": [
+              153,
+              711,
+              356,
+              1000
+            ],
+            "crop_garment": 0.729,
+            "crop_shared_with": [
+              "teddy-boy-suit/normal hip-length jacket hem rather than a long fingertip-length Edwardian coat"
+            ]
+          },
+          {
+            "feature": "natural lightly padded shoulders rather than huge padded shoulders",
+            "component_id": "natural-shoulder",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              118,
+              114,
+              208,
+              225
+            ],
+            "marker": [
+              162,
+              165
+            ],
+            "crop": [
+              88,
+              57,
+              248,
+              285
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "feature": "soft drape folds only at the chest and back",
+            "component_id": "draped-chest",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              215,
+              205,
+              430
+            ],
+            "marker": [
+              168,
+              320
+            ],
+            "crop": [
+              84,
+              199,
+              259,
+              446
+            ],
+            "crop_garment": 0.911,
+            "crop_shared_with": [
+              "teddy-boy-suit/full draped chest beside the armholes",
+              "sack-suit/extra cloth falling in soft vertical folds beside the chest armholes"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "sack-suit",
+        "tells": [
+          {
+            "feature": "darted and shaped narrow waist rather than an undarted boxy sack waist",
+            "component_id": "darted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              445,
+              388,
+              660
+            ],
+            "marker": [
+              196,
+              545
+            ],
+            "crop": [
+              105,
+              325,
+              425,
+              780
+            ],
+            "crop_garment": 0.957,
+            "crop_shared_with": [
+              "teddy-boy-suit/shaped darted waist rather than a loose straight body"
+            ]
+          },
+          {
+            "feature": "extra cloth falling in soft vertical folds beside the chest armholes",
+            "component_id": "draped-chest",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              215,
+              205,
+              430
+            ],
+            "marker": [
+              168,
+              320
+            ],
+            "crop": [
+              84,
+              199,
+              259,
+              446
+            ],
+            "crop_garment": 0.911,
+            "crop_shared_with": [
+              "teddy-boy-suit/full draped chest beside the armholes",
+              "zoot-suit/soft drape folds only at the chest and back"
+            ]
+          },
+          {
+            "feature": "extra drape cloth across the shoulder blades beside the back armholes",
+            "component_id": "draped-chest",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              200,
+              685,
+              440
+            ],
+            "marker": [
+              642,
+              315
+            ],
+            "crop": [
+              546,
+              178,
+              747,
+              462
+            ],
+            "crop_garment": 0.895
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 106.9,
+      "usage": {
+        "prompt": 4658,
+        "output": 1880,
+        "thinking": 13850
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark grey wool flannel jacket throughout: body, sleeves, lapels, collar, flap pockets and back, plain with no pattern. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a dark grey or navy flannel, single-breasted with two buttons."
+      }
+    ]
+  }
+}

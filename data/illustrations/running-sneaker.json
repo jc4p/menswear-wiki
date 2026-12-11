@@ -1,0 +1,703 @@
+{
+  "garment_id": "running-sneaker",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the small rectangular label on the tongue in the top view; leave the tongue plain.",
+    "In the top view, delete the small vertical rectangle sitting in the middle of the laces; the laces cross over a plain tongue there."
+  ],
+  "status": "approved",
+  "notes": "checked: low lace-up, mesh upper with suede overlays at toe/eyestay/heel, EVA midsole thicker at heel, studded rubber outsole, eyelet lacing; removed tongue label",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9963
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          62,
+          311,
+          642,
+          694
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          679,
+          104,
+          917,
+          896
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "nylon-mesh",
+        "kind": "fabric",
+        "label": "Nylon/polyester mesh",
+        "visible": true,
+        "status": "local",
+        "reason": "Open-weave mesh panels drawn across the toe box, midfoot and quarter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              390,
+              426,
+              560,
+              540
+            ],
+            "marker": [
+              468,
+              478
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              364,
+              365,
+              586,
+              601
+            ],
+            "crop_garment": 0.91
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              708,
+              166,
+              882,
+              366
+            ],
+            "marker": [
+              795,
+              238
+            ],
+            "primary": true,
+            "count_in_view": 5,
+            "crop": [
+              673,
+              136,
+              917,
+              396
+            ],
+            "crop_garment": 0.751
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "local",
+        "reason": "Napped suede overlays stitched at the mudguard, eyestay, midfoot saddle and heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              76,
+              498,
+              359,
+              631
+            ],
+            "marker": [
+              215,
+              580
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "box_first_pass": [
+              76,
+              508,
+              358,
+              631
+            ],
+            "refined": true,
+            "crop": [
+              83,
+              418,
+              358,
+              711
+            ],
+            "crop_garment": 0.662
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              124,
+              868,
+              196
+            ],
+            "marker": [
+              795,
+              146
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "box_first_pass": [
+              698,
+              124,
+              896,
+              448
+            ],
+            "refined": true,
+            "crop": [
+              713,
+              75,
+              873,
+              245
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      },
+      {
+        "id": "textile-lining",
+        "kind": "lining",
+        "label": "Textile lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Padded light textile lining visible inside the shoe opening and along the collar rim",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              448,
+              365,
+              595,
+              448
+            ],
+            "marker": [
+              512,
+              434
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              420,
+              305,
+              611,
+              508
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              716,
+              548,
+              870,
+              846
+            ],
+            "marker": [
+              792,
+              720
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              666,
+              560,
+              920,
+              831
+            ],
+            "crop_garment": 0.672
+          }
+        ]
+      },
+      {
+        "id": "cemented-sole",
+        "kind": "construction",
+        "label": "Cemented sole",
+        "visible": true,
+        "status": "global",
+        "reason": "Upper is bonded cleanly to the midsole with no welt or sole stitching visible",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              320,
+              590,
+              495,
+              632
+            ],
+            "marker": [
+              405,
+              607
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              325,
+              526,
+              485,
+              696
+            ],
+            "crop_garment": 0.87
+          }
+        ]
+      },
+      {
+        "id": "eva-midsole",
+        "kind": "sole",
+        "label": "EVA foam midsole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thick wedge-shaped foam midsole rising at the heel and tapering toward the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              445,
+              580,
+              629,
+              660
+            ],
+            "marker": [
+              520,
+              632
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              78,
+              578,
+              630,
+              661
+            ],
+            "refined": true,
+            "crop": [
+              440,
+              516,
+              634,
+              724
+            ],
+            "crop_garment": 0.711
+          }
+        ]
+      },
+      {
+        "id": "waffle-sole",
+        "kind": "sole",
+        "label": "Waffle sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thin rubber outsole with spaced square lugs running along the bottom profile",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              655,
+              415,
+              679
+            ],
+            "marker": [
+              340,
+              668
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              72,
+              542,
+              633,
+              681
+            ],
+            "refined": true,
+            "crop": [
+              260,
+              574,
+              420,
+              745
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat laces threaded through parallel rows of punched eyelets with no speed hooks",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              220,
+              362,
+              426,
+              502
+            ],
+            "marker": [
+              306,
+              426
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              218,
+              363,
+              426,
+              499
+            ],
+            "refined": true,
+            "crop": [
+              189,
+              289,
+              457,
+              575
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              724,
+              340,
+              864,
+              597
+            ],
+            "marker": [
+              795,
+              455
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              722,
+              338,
+              864,
+              600
+            ],
+            "refined": true,
+            "crop": [
+              638,
+              301,
+              951,
+              636
+            ],
+            "crop_garment": 0.616
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "court-sneaker",
+        "tells": [
+          {
+            "feature": "Wedge-shaped sole thicker at the heel and curving up at the toe",
+            "component_id": "eva-midsole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              72,
+              542,
+              633,
+              681
+            ],
+            "marker": [
+              535,
+              625
+            ],
+            "crop": [
+              257,
+              431,
+              596,
+              792
+            ],
+            "crop_garment": 0.671
+          },
+          {
+            "feature": "Mesh panels forming the base of the upper",
+            "component_id": "nylon-mesh",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              708,
+              166,
+              882,
+              366
+            ],
+            "marker": [
+              795,
+              238
+            ],
+            "crop": [
+              673,
+              136,
+              917,
+              396
+            ],
+            "crop_garment": 0.751,
+            "crop_shared_with": [
+              "skate-shoe/Mesh panels on the upper"
+            ]
+          },
+          {
+            "feature": "Layered suede overlays stitched over the upper",
+            "component_id": "suede-leather",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              76,
+              508,
+              358,
+              631
+            ],
+            "marker": [
+              215,
+              580
+            ],
+            "crop": [
+              67,
+              410,
+              367,
+              729
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "garment_id": "basketball-sneaker",
+        "tells": [
+          {
+            "feature": "Low-cut collar dipping below the ankle",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              438,
+              364,
+              606,
+              456
+            ],
+            "marker": [
+              512,
+              434
+            ],
+            "crop": [
+              429,
+              311,
+              615,
+              509
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "hiking-boot/Low-cut collar below the ankle"
+            ]
+          },
+          {
+            "feature": "Foam midsole tapering up at the toe",
+            "component_id": "eva-midsole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              76,
+              575,
+              630,
+              662
+            ],
+            "marker": [
+              170,
+              628
+            ],
+            "crop": [
+              132,
+              505,
+              344,
+              732
+            ],
+            "crop_garment": 0.72
+          }
+        ]
+      },
+      {
+        "garment_id": "skate-shoe",
+        "tells": [
+          {
+            "feature": "Thick foam midsole",
+            "component_id": "eva-midsole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              78,
+              578,
+              630,
+              661
+            ],
+            "marker": [
+              445,
+              630
+            ],
+            "crop": [
+              279,
+              512,
+              481,
+              727
+            ],
+            "crop_garment": 0.753
+          },
+          {
+            "feature": "Mesh panels on the upper",
+            "component_id": "nylon-mesh",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              708,
+              166,
+              882,
+              366
+            ],
+            "marker": [
+              795,
+              238
+            ],
+            "crop": [
+              673,
+              136,
+              917,
+              396
+            ],
+            "crop_garment": 0.751,
+            "crop_shared_with": [
+              "court-sneaker/Mesh panels forming the base of the upper"
+            ]
+          },
+          {
+            "feature": "Raised heel stack",
+            "component_id": "eva-midsole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              465,
+              540,
+              633,
+              668
+            ],
+            "marker": [
+              568,
+              618
+            ],
+            "crop": [
+              440,
+              488,
+              658,
+              720
+            ],
+            "crop_garment": 0.665
+          }
+        ]
+      },
+      {
+        "garment_id": "hiking-boot",
+        "tells": [
+          {
+            "feature": "Low-cut collar below the ankle",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              438,
+              364,
+              606,
+              456
+            ],
+            "marker": [
+              512,
+              434
+            ],
+            "crop": [
+              429,
+              311,
+              615,
+              509
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "basketball-sneaker/Low-cut collar dipping below the ankle"
+            ]
+          },
+          {
+            "feature": "Open-mesh upper panels",
+            "component_id": "nylon-mesh",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              390,
+              426,
+              560,
+              540
+            ],
+            "marker": [
+              468,
+              478
+            ],
+            "crop": [
+              364,
+              365,
+              586,
+              601
+            ],
+            "crop_garment": 0.91
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 95.8,
+      "usage": {
+        "prompt": 4315,
+        "output": 1369,
+        "thinking": 12528
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Upper in grey: the stippled mesh panels grey nylon mesh, and the suede overlays (toe, eyestay, side panels and heel) grey suede. The foam midsole and rubber outsole: colour not named, keep as drawn, neutral. Laces and eyelets as drawn, neutral. The textile lining shows only inside the shoe opening in the top view, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with grey suede and mesh, or navy."
+      },
+      {
+        "field": "summary",
+        "quote": "best in grey or navy suede and mesh"
+      }
+    ]
+  }
+}

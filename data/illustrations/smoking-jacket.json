@@ -1,0 +1,796 @@
+{
+  "garment_id": "smoking-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the frogged version: shawl collar with quilted contrast facings, three braided frog fastenings, no buttons and no sash, cord piping on edges, quilted turnback cuffs, ventless back.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: shawl collar with quilted facings; 3 frog fastenings; cord piping; quilted turnback cuffs; open patch pockets (chest + 2 hip); ventless back. Patch breast pocket comes from the listed open-patch-pocket type.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          48,
+          63,
+          482,
+          939
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          517,
+          63,
+          952,
+          939
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "shawl-lapels",
+        "kind": "lapel",
+        "label": "Shawl lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "continuous rounded shawl collar and lapels with no notch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              193,
+              80,
+              267,
+              466
+            ],
+            "marker": [
+              218,
+              250
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              194,
+              78,
+              337,
+              526
+            ],
+            "refined": true,
+            "crop": [
+              134,
+              138,
+              326,
+              412
+            ],
+            "crop_garment": 0.973
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              663,
+              77,
+              806,
+              150
+            ],
+            "marker": [
+              705,
+              108
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              78,
+              804,
+              150
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              10,
+              814,
+              238
+            ],
+            "crop_garment": 0.59,
+            "crop_shared_with": [
+              "silk-faced-lapels",
+              "cord-piping"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "silk-faced-lapels",
+        "kind": "lapel",
+        "label": "Silk-faced lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "shawl lapels faced in contrasting lustrous silk satin",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              243,
+              80,
+              337,
+              526
+            ],
+            "marker": [
+              295,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              194,
+              78,
+              337,
+              526
+            ],
+            "refined": true,
+            "crop": [
+              168,
+              135,
+              412,
+              483
+            ],
+            "crop_garment": 0.966
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              663,
+              77,
+              806,
+              150
+            ],
+            "marker": [
+              765,
+              108
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              78,
+              804,
+              150
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              10,
+              814,
+              238
+            ],
+            "crop_garment": 0.59,
+            "crop_shared_with": [
+              "shawl-lapels",
+              "cord-piping"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "frogging",
+        "kind": "closure",
+        "label": "Frog fastenings",
+        "visible": true,
+        "status": "local",
+        "reason": "three horizontal braided cord frog fastenings down the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              213,
+              599,
+              318,
+              657
+            ],
+            "marker": [
+              272,
+              628
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              186,
+              514,
+              346,
+              742
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "one-button-front",
+        "kind": "closure",
+        "label": "One-button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front fastens with three frogs instead of a single button",
+        "placements": []
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "single-breasted frogged front with no double row of buttons",
+        "placements": []
+      },
+      {
+        "id": "tie-sash",
+        "kind": "hem",
+        "label": "Tie sash",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no waist sash; front closes with braided frogs",
+        "placements": []
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "open external patch pockets at both hips and left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              323,
+              673,
+              394,
+              859
+            ],
+            "marker": [
+              358,
+              775
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              273,
+              645,
+              444,
+              887
+            ],
+            "crop_garment": 0.897
+          }
+        ]
+      },
+      {
+        "id": "jetted-pockets",
+        "kind": "pocket",
+        "label": "Jetted pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "garment has open patch pockets rather than jetted slit pockets",
+        "placements": []
+      },
+      {
+        "id": "turnback-cuffs",
+        "kind": "cuff",
+        "label": "Turnback cuffs",
+        "visible": true,
+        "status": "local",
+        "reason": "wide folded-back cuffs at both sleeve ends",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              405,
+              755,
+              473,
+              856
+            ],
+            "marker": [
+              439,
+              808
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              346,
+              683,
+              506,
+              910
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              526,
+              755,
+              595,
+              856
+            ],
+            "marker": [
+              560,
+              808
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              494,
+              683,
+              654,
+              910
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "velvet",
+        "kind": "fabric",
+        "label": "Velvet",
+        "visible": true,
+        "status": "global",
+        "reason": "body and sleeves rendered in plush dark green velvet",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              270,
+              215,
+              430
+            ],
+            "marker": [
+              182,
+              350
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              104,
+              236,
+              264,
+              464
+            ],
+            "crop_garment": 0.988
+          }
+        ]
+      },
+      {
+        "id": "silk",
+        "kind": "fabric",
+        "label": "Silk",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "body is rendered in plush velvet rather than drapey loungewear silk",
+        "placements": []
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": true,
+        "status": "local",
+        "reason": "continuous unbroken back hem with no vent",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              604,
+              860,
+              865,
+              924
+            ],
+            "marker": [
+              734,
+              902
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              654,
+              772,
+              814,
+              1000
+            ],
+            "crop_garment": 0.653
+          }
+        ]
+      },
+      {
+        "id": "quilted-facings",
+        "kind": "detail",
+        "label": "Quilted facings",
+        "visible": true,
+        "status": "local",
+        "reason": "diamond-quilted contrast facings on shawl collar, lapels, and cuffs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              194,
+              78,
+              337,
+              526
+            ],
+            "marker": [
+              315,
+              165
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              83,
+              39,
+              455,
+              568
+            ],
+            "crop_garment": 0.732
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              875,
+              755,
+              943,
+              856
+            ],
+            "marker": [
+              909,
+              810
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              816,
+              683,
+              976,
+              910
+            ],
+            "crop_garment": 0.584,
+            "primary_reason": "anatomy close-up distinct from shawl-lapels, frogging, turnback-cuffs, ventless-back, cord-piping"
+          }
+        ]
+      },
+      {
+        "id": "cord-piping",
+        "kind": "detail",
+        "label": "Cord piping",
+        "visible": true,
+        "status": "local",
+        "reason": "twisted cord piping along lapel, front edge, pocket openings, and cuff tops",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              709,
+              200,
+              726
+            ],
+            "marker": [
+              174,
+              718
+            ],
+            "primary": true,
+            "count_in_view": 6,
+            "box_first_pass": [
+              140,
+              710,
+              208,
+              728
+            ],
+            "refined": true,
+            "crop": [
+              94,
+              604,
+              254,
+              831
+            ],
+            "crop_garment": 0.922
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              704,
+              136,
+              764,
+              150
+            ],
+            "marker": [
+              734,
+              143
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "box_first_pass": [
+              663,
+              126,
+              804,
+              150
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              29,
+              814,
+              257
+            ],
+            "crop_garment": 0.673,
+            "crop_shared_with": [
+              "shawl-lapels",
+              "silk-faced-lapels"
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "dinner-jacket",
+        "tells": [
+          {
+            "feature": "braided frog fastenings instead of a plain button front",
+            "component_id": "frogging",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              213,
+              503,
+              318,
+              756
+            ],
+            "marker": [
+              272,
+              628
+            ],
+            "crop": [
+              150,
+              465,
+              381,
+              794
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "sport-coat/braided frog fastenings instead of ordinary buttons"
+            ]
+          },
+          {
+            "feature": "cord piping edging the pockets, lapels, and cuffs",
+            "component_id": "cord-piping",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              710,
+              208,
+              728
+            ],
+            "marker": [
+              174,
+              719
+            ],
+            "crop": [
+              94,
+              605,
+              254,
+              833
+            ],
+            "crop_garment": 0.922
+          },
+          {
+            "feature": "turned-back cuffs at the sleeve ends",
+            "component_id": "turnback-cuffs",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              405,
+              755,
+              473,
+              856
+            ],
+            "marker": [
+              439,
+              808
+            ],
+            "crop": [
+              346,
+              683,
+              506,
+              910
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "garment_id": "dressing-gown",
+        "tells": [
+          {
+            "feature": "short hip-length jacket hem rather than a long robe",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              860,
+              397,
+              926
+            ],
+            "marker": [
+              320,
+              905
+            ],
+            "crop": [
+              189,
+              772,
+              349,
+              1000
+            ],
+            "crop_garment": 0.653
+          }
+        ]
+      },
+      {
+        "garment_id": "sport-coat",
+        "tells": [
+          {
+            "feature": "continuous shawl collar instead of notch or peak lapels",
+            "component_id": "shawl-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              194,
+              78,
+              337,
+              526
+            ],
+            "marker": [
+              218,
+              250
+            ],
+            "crop": [
+              83,
+              39,
+              455,
+              568
+            ],
+            "crop_garment": 0.732
+          },
+          {
+            "feature": "braided frog fastenings instead of ordinary buttons",
+            "component_id": "frogging",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              213,
+              503,
+              318,
+              756
+            ],
+            "marker": [
+              272,
+              628
+            ],
+            "crop": [
+              150,
+              465,
+              381,
+              794
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "dinner-jacket/braided frog fastenings instead of a plain button front"
+            ]
+          },
+          {
+            "feature": "unbroken ventless back hem with no vent",
+            "component_id": "ventless-back",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              604,
+              860,
+              865,
+              924
+            ],
+            "marker": [
+              734,
+              902
+            ],
+            "crop": [
+              654,
+              772,
+              814,
+              1000
+            ],
+            "crop_garment": 0.653
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 93.7,
+      "usage": {
+        "prompt": 4529,
+        "output": 1539,
+        "thinking": 12687
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Bottle green velvet body, sleeves, patch pockets and back. The quilted shawl collar is faced in black satin, following the quilting lines in the drawing, with a smooth satin sheen against the soft velvet pile, and edged with black braid. The corded frog fastenings are black, with a twisted-cord texture and a slight sheen. The turned-back quilted cuffs are faced in satin of the same bottle green, following the quilting lines, distinguished only by a smooth, shinier satin sheen. The cord piping on the front edge below the collar, the pocket tops and the cuff edges is the same bottle green, with a twisted-cord texture and a slight sheen.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Buy the buttoned kind in bottle green or claret velvet"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Bottle green and claret are the best places to start"
+      },
+      {
+        "field": "summary",
+        "quote": "a shawl collar faced in satin"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "the lapels, cuffs and pockets are edged with cord piping"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[0] (bottle green): collar and edging",
+        "quote": "a contrasting black velvet shawl lapel edged with black braid",
+        "source": "smoking-jacket-favourbrook-bottle-db",
+        "title": "Bottle Green Velvet Double Breasted Smoking Jacket",
+        "url": "https://favourbrook.com/products/bottle-green-velvet-double-breasted-smoking-jacket"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): components.json:silk-faced-lapels: satin collar",
+        "quote": "Black Satin Shawl Collar with Rope Trim",
+        "source": "smoking-jacket-cordings-blackwatch",
+        "title": "Black Watch Velvet Smoking Jacket",
+        "url": "https://www.cordings.co.uk/black-watch-velvet-smoking-jacket.html"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[0] (bottle green): frogs",
+        "quote": "the traditional black frogging detail at the waist",
+        "source": "smoking-jacket-favourbrook-bottle-grosvenor",
+        "title": "Bottle Green Velvet Single Breasted Grosvenor Smoking Jacket",
+        "url": "https://favourbrook.com/products/bottle-green-velvet-single-breasted-grosvenor-smoking-jacket"
+      }
+    ]
+  }
+}

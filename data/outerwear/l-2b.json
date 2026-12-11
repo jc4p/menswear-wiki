@@ -1,0 +1,581 @@
+{
+  "id": "l-2b",
+  "name": "L-2B Flight Jacket",
+  "aka": [
+    "Type L-2B",
+    "Jacket, Flying, Light, Type L-2B",
+    "Jacket, Flyers, Man, Light Zone",
+    "Jacket, Utility L-2B"
+  ],
+  "category": "jacket",
+  "type": "flight-jackets",
+  "lineage": [
+    "military",
+    "flight"
+  ],
+  "style_tags": [
+    "military",
+    "streetwear",
+    "americana",
+    "heritage"
+  ],
+  "length": "waist",
+  "formality": 2,
+  "summary": "The US Air Force's lightweight nylon flight jacket for mild weather: sage green nylon twill, a thin lining, knit collar, cuffs and waist, and a pen pocket on the left sleeve. It is the MA-1 without the padding, and the better choice for spring and early autumn.",
+  "era": {
+    "start_year": 1952,
+    "end_year": 1979,
+    "text": "Introduced in the early-to-mid 1950s as the sage green replacement for the blue L-2A, and made under spec revisions A through J, the last dated 16 April 1969. The Nomex CWU-36/P replaced it as a flight jacket in the 1970s. In February 1979 the Air Force reinstated the 1969 spec as revision K and renamed the garment 'Jacket, Utility L-2B' for nonflying personnel.",
+    "sources": [
+      "mil-j-7448k",
+      "alpha-l2b-history",
+      "buzzricksons-l2b-tops",
+      "vlj-earliest-l2b",
+      "vlj-l2b-variations",
+      "realmccoys-l2b"
+    ],
+    "confidence": "disputed",
+    "note": "Alpha says 'early 1950s' and Buzz Rickson's 'mid-1950s'. The Real McCoy's says MIL-J-7448 was written in 1952 but no orders were placed until 1955, so 7448A was the first jacket actually made. Collector-forum posters suggest about 1952 or a first Blue Anchor contract in 1955, without dated labels. MIL-J-7448K (cover, para. 6.5) says it reinstates revision J (16 April 1969) as K, so 1979 is the last spec date, not a documented last-issue date."
+  },
+  "origin": {
+    "text": "Issued by the US Air Force under military specification MIL-J-7448 and made by many contractors (Alpha Industries, Blue Anchor, Rolen, Skyline and others). It is the third model in the L-2 line: the L-2 (1945) was the Army Air Forces' nylon replacement for the leather A-2, the L-2A (around 1950) was essentially the same jacket in Air Force blue, and the L-2B changed the color to sage green.",
+    "sources": [
+      "mil-j-7448k",
+      "buzzricksons-l2",
+      "buzzricksons-l2b-tops",
+      "heddels-flight-jackets",
+      "vlj-l2b-variations",
+      "vlj-earliest-l2b"
+    ],
+    "confidence": "secondary"
+  },
+  "spec_id": "MIL-J-7448",
+  "designed_for": {
+    "text": "Aircrew in mild weather, the 'light zone' of the USAF's temperature-zone system, as a lighter alternative to the MA-1. By the 1979 revision of the spec it was described as a utility jacket for non-flying personnel, reversible for emergency use.",
+    "sources": [
+      "mil-j-7448k",
+      "alpha-l2b-history"
+    ],
+    "confidence": "primary"
+  },
+  "temp_spec": {
+    "min_f": 50,
+    "max_f": 86,
+    "label": "USAF light temperature zone",
+    "sources": [
+      "mil-j-7448k",
+      "buzzricksons-l2",
+      "alpha-l2b-history"
+    ],
+    "confidence": "primary",
+    "note": "MIL-J-7448K para. 6.1 gives 'the light temperature zone (+50° to +86° Fahrenheit)', and Buzz Rickson's gives the same light-zone range as 10-30°C. Alpha Industries gives 42-65°F on its own site, which does not match the spec."
+  },
+  "temp_practical": {
+    "min_f": 50,
+    "max_f": 70,
+    "note": "The thin lining blocks wind but adds little warmth. At 50°F wear a sweater or flannel shirt under it. Above about 70°F the nylon gets clammy."
+  },
+  "components": {
+    "collar": [
+      "knit-rib-collar"
+    ],
+    "closure": [
+      "center-zip"
+    ],
+    "pocket": [
+      "snap-flap-slash-pocket",
+      "sleeve-utility-pocket"
+    ],
+    "lining": [
+      "wool-rayon-lining",
+      "reversible-orange-lining"
+    ],
+    "fabric": [
+      "nylon-shell"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "knit-rib-waistband"
+    ],
+    "detail": [
+      "epaulets",
+      "oxygen-hose-tab"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Original issue, sage green lining",
+      "years": "1950s-1960",
+      "differences": "Sage green nylon shell with a matching sage green wool-rayon lining, epaulets, a tab for the oxygen-mask clip, and often a winged-star USAF decal on the left shoulder. Not reversible.",
+      "sources": [
+        "buzzricksons-l2b-tops",
+        "vlj-l2b-variations",
+        "heddels-flight-jackets"
+      ],
+      "confidence": "secondary",
+      "note": "Buzz Rickson's says the sage lining came first; the epaulet, oxygen-tab and decal details come from a collector forum.",
+      "short_name": "Sage-lined original",
+      "swatch": [
+        {
+          "name": "sage green",
+          "hex": "#899481",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Original issue, orange reversible lining",
+      "years": "1960-1970s",
+      "differences": "Rescue-orange lining so a downed airman could wear it inside out to be seen. The oxygen-mask tab is gone, and epaulets were dropped in 1965. Most surviving vintage L-2Bs look like this. The 1979 utility-jacket spec keeps it 'reversible for emergency use' but defaults the lining to sage green 'unless otherwise specified', with no epaulets.",
+      "sources": [
+        "mil-j-7448k",
+        "buzzricksons-l2b-tops",
+        "alpha-l2b-history",
+        "vlj-l2b-variations",
+        "realmccoys-l2b"
+      ],
+      "confidence": "secondary",
+      "note": "Buzz Rickson's and Alpha only say the orange lining came in later versions; the 1960 date (revision D) and 1965 epaulet removal come from a collector-forum post quoting spec dates, and The Real McCoy's dates the orange lining to the D type from 1961. The 1979 details are from MIL-J-7448K paras. 3.1.2.1, 3.3 and 6.1.",
+      "short_name": "Orange-lined reversible",
+      "swatch": [
+        {
+          "name": "rescue orange",
+          "hex": "#E67E4C",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Japanese reproductions",
+      "years": "1990s-present",
+      "differences": "Close copies of specific original contracts, down to the contractor label (for example Buzz Rickson's 'Tops Apparel Mfg. Co.' model or The Real McCoy's own-label version), with heavy 2/2 nylon twill, a wool-rayon lining and period-style aluminum zippers and snaps.",
+      "sources": [
+        "buzzricksons-l2b-tops",
+        "toyo-enterprise",
+        "realmccoys-l2b"
+      ],
+      "confidence": "primary",
+      "note": "Construction details are from Buzz Rickson's own listing.",
+      "swatch": []
+    },
+    {
+      "name": "Alpha Industries commercial L-2B",
+      "years": "1970s-present",
+      "differences": "The version most people own. Often a matte nylon shell with a thin nylon lining reversible to a print or orange, in many colors and cuts, such as cropped and cotton-shell versions and collaboration prints.",
+      "sources": [
+        "hypebeast-bait-alpha-l2b",
+        "wikipedia-alpha-industries",
+        "alpha-l2b-history"
+      ],
+      "confidence": "secondary",
+      "note": "Wikipedia gives 1970 for Alpha's move into the consumer market; no source dates the first commercial L-2B. The nylon-lining detail comes from one 2017 collaboration jacket; the cropped and cotton versions are from Alpha's own history page.",
+      "short_name": "Alpha commercial L-2B",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1970s-1980s",
+      "scene": "Army surplus and Alpha Industries' civilian line",
+      "text": "Alpha Industries, which made L-2Bs for the Air Force, started selling to civilians in 1970, and its jackets also reached the public through army-surplus stores after the Vietnam War. Alpha says the L-2B, like the MA-1 and B-15, was picked up from surplus stores by youth subcultures in the US and Europe.",
+      "sources": [
+        "wikipedia-alpha-industries",
+        "alpha-l2b-history",
+        "hypebeast-bait-alpha-l2b",
+        "vlj-l2b-variations"
+      ],
+      "confidence": "secondary",
+      "note": "Alpha's own history page makes the subculture claim without naming a group or decade; the surplus-store and 1970 dates are from Wikipedia.",
+      "who": "Surplus stores, Alpha Industries",
+      "short": "Alpha began selling to civilians in 1970 and says youth subcultures found it in surplus stores."
+    },
+    {
+      "decades": "1990s-2010s",
+      "scene": "Japanese reproduction makers such as Buzz Rickson's",
+      "text": "Toyo Enterprise launched Buzz Rickson's in 1993 after its earlier flight-jacket copies sold out and vintage originals got expensive. Its L-2Bs reproduce named original contracts, such as Tops Apparel. In 2017 it made an all-black L-2B with the novelist William Gibson as a follow-up to their black MA-1.",
+      "sources": [
+        "toyo-enterprise",
+        "buzzricksons-l2b-tops",
+        "hypebeast-gibson-l2b"
+      ],
+      "confidence": "primary",
+      "who": "Buzz Rickson's",
+      "short": "Copies of named contracts like Tops Apparel; an all-black L-2B with William Gibson in 2017."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Streetwear collaborations",
+      "text": "Alpha kept the L-2B in its line as a lighter alternative to the MA-1 and used it for streetwear collaborations, such as a G.I. Joe jacket in 2017.",
+      "sources": [
+        "hypebeast-bait-alpha-l2b",
+        "alpha-l2b-history"
+      ],
+      "confidence": "secondary",
+      "note": "No source discusses the L-2B's streetwear role directly; this is Alpha's own framing and a Hypebeast release report.",
+      "who": "Streetwear collaborations",
+      "short": "Alpha kept it as a lighter MA-1 and made a G.I. Joe jacket in 2017."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "l-2a",
+      "relation": "predecessor",
+      "note": "The same jacket in Air Force blue, around 1950. The L-2B changed the color to sage green.",
+      "sources": [
+        "heddels-flight-jackets",
+        "buzzricksons-l2b-tops"
+      ]
+    },
+    {
+      "garment_id": "ma-1",
+      "relation": "sibling",
+      "note": "The heavier intermediate-zone flight jacket issued at the same time. Alpha calls the L-2B its lightweight alternative.",
+      "sources": [
+        "alpha-l2b-history",
+        "heddels-flight-jackets"
+      ]
+    },
+    {
+      "garment_id": "cwu-36p",
+      "relation": "successor",
+      "note": "The Nomex light-zone flight jacket that replaced it in the 1970s.",
+      "sources": [
+        "buzzricksons-l2b-tops",
+        "heddels-flight-jackets"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "flight-suit",
+      "note": "Its service pairing: collectors note that from the 1950s the L-2B was cut short because aircrew wore it over a one-piece flight suit or coverall, not over shirt and tie.",
+      "sources": [
+        "vlj-l2b-vs-ma1",
+        "vlj-l2b-variations"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "navy-issue-t-shirt",
+      "note": "A collector on the Vintage Leather Jackets forum (2018) wears an L-2B over a T-shirt on cool evenings, and Alpha Industries' 2021 summer guide layers its L-2B over a tee.",
+      "sources": [
+        "vlj-l2b-vs-ma1",
+        "alpha-weekend-2021"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "levis-501xx",
+      "note": "The same 2018 forum post pairs it with jeans, and Alpha's 2021 guide lists jeans among the trousers to wear with its L-2B; neither names a make or cut.",
+      "sources": [
+        "vlj-l2b-vs-ma1",
+        "alpha-weekend-2021"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "sweatpants",
+      "note": "Alpha Industries' 2021 summer guide styles its cotton L-2B with jogger pants.",
+      "sources": [
+        "alpha-weekend-2021"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "crewneck-sweater",
+      "note": "For colder evenings, the 2018 forum collector puts a sweater under it; Alpha's 2021 guide suggests a sweatshirt underneath.",
+      "sources": [
+        "vlj-l2b-vs-ma1",
+        "alpha-weekend-2021"
+      ],
+      "confidence": "anecdotal"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "ma-1",
+      "how_to_tell_apart": "Feel the weight: the MA-1 is the heavier intermediate-zone jacket and the L-2B the lightweight one. The MA-1 has no shoulder epaulets; L-2Bs made before 1965 have them.",
+      "sources": [
+        "heddels-flight-jackets",
+        "alpha-l2b-history",
+        "vlj-l2b-variations"
+      ],
+      "tell_short": "**Quilted padding** and no epaulets: the heavier intermediate-zone jacket."
+    },
+    {
+      "garment_id": "l-2a",
+      "how_to_tell_apart": "Nearly the same cut. The L-2A is Air Force blue with inch-based sizes on the label. The L-2B is sage green with S/M/L sizes.",
+      "sources": [
+        "buzzricksons-l2b-tops"
+      ],
+      "tell_short": "**Air Force blue**, with inch-based sizes on the label."
+    },
+    {
+      "garment_id": "l-2",
+      "how_to_tell_apart": "The L-2 was made from 1945 to about 1949 and is the rarest of the Air Force nylon jackets, in olive drab rather than sage green. Read the label: it says 'Type L-2' with no letter.",
+      "sources": [
+        "buzzricksons-l2",
+        "heddels-flight-jackets"
+      ],
+      "tell_short": "**Olive drab**, labelled 'Type L-2' with no letter."
+    },
+    {
+      "garment_id": "cwu-36p",
+      "how_to_tell_apart": "The CWU-36/P that replaced it is made of Nomex, with a rounded fold-down collar where the L-2B has a knit one, and large cargo pockets. The label says CWU-36/P.",
+      "sources": [
+        "heddels-flight-jackets",
+        "buzzricksons-l2b-tops"
+      ],
+      "tell_short": "**Rounded fold-down collar** in Nomex, with large cargo pockets.",
+      "tell_component": "rounded-shell-collar"
+    }
+  ],
+  "notable_makers": [
+    "Alpha Industries",
+    "Blue Anchor",
+    "Rolen",
+    "Skyline",
+    "Tops Apparel",
+    "Buzz Rickson's",
+    "The Real McCoy's"
+  ],
+  "sources": [
+    {
+      "key": "mil-j-7448k",
+      "kind": "spec",
+      "title": "MIL-J-7448K (USAF), Military Specification: Jacket, Utility L-2B, 15 Feb 1979 (EverySpec scan)",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-7448K_9436/"
+    },
+    {
+      "key": "alpha-l2b-history",
+      "kind": "maker",
+      "title": "A History of the L-2B Bomber (Alpha Industries)",
+      "url": "https://www.alphaindustries.com/blogs/alpha-stories/history-of-the-l-2b-bomber"
+    },
+    {
+      "key": "buzzricksons-l2b-tops",
+      "kind": "maker",
+      "title": "Buzz Rickson's: Type L-2B 'Tops Apparel Mfg. Co.' (history notes)",
+      "url": "https://www.buzzricksons.jp/news/699/"
+    },
+    {
+      "key": "buzzricksons-l2",
+      "kind": "maker",
+      "title": "Buzz Rickson's: Type L-2 'American Pad & Textile Co.' (L-2 history)",
+      "url": "https://www.buzzricksons.jp/news/3012/"
+    },
+    {
+      "key": "heddels-flight-jackets",
+      "kind": "writeup",
+      "title": "Heddels: American Flight Jackets from 1947 to Present, the Complete Guide",
+      "url": "https://heddels-newsletter.beehiiv.com/p/american-flight-jackets-from-1947-to-present-the-complete-guide"
+    },
+    {
+      "key": "vlj-l2b-variations",
+      "kind": "forum",
+      "title": "Vintage Leather Jackets forum: L-2B variations",
+      "url": "https://www.vintageleatherjackets.org/threads/l-2b-variations.5932/"
+    },
+    {
+      "key": "vlj-earliest-l2b",
+      "kind": "forum",
+      "title": "Vintage Leather Jackets forum: Earliest L-2B / 7448A year of production",
+      "url": "https://www.vintageleatherjackets.org/threads/earliest-l-2b-7448a-year-of-production.20796/"
+    },
+    {
+      "key": "wikipedia-alpha-industries",
+      "kind": "writeup",
+      "title": "Wikipedia: Alpha Industries",
+      "url": "https://en.wikipedia.org/wiki/Alpha_Industries"
+    },
+    {
+      "key": "toyo-enterprise",
+      "kind": "maker",
+      "title": "Toyo Enterprise: About us (company history, Buzz Rickson's launch 1993)",
+      "url": "https://toyo-enterprise.co.jp/aboutus"
+    },
+    {
+      "key": "hypebeast-gibson-l2b",
+      "kind": "writeup",
+      "title": "Hypebeast: William Gibson and Buzz Rickson's Drop Updated Repro Flight Jacket (2017)",
+      "url": "https://hypebeast.com/2017/11/william-gibson-buzz-rickson-l-2b-jacket"
+    },
+    {
+      "key": "hypebeast-bait-alpha-l2b",
+      "kind": "writeup",
+      "title": "Hypebeast: Alpha Industries Teamed up with Hasbro & BAIT for a 'G.I. Joe' Military L-2B Flight Jacket (2017)",
+      "url": "https://hypebeast.com/2017/7/bait-alpha-industries-hasbro-g-i-joe-l-2b-flight-jacket-duke-collectible-figure"
+    },
+    {
+      "key": "realmccoys-l2b",
+      "kind": "maker",
+      "title": "The Real McCoy's: Type L-2B Real McCoy Mfg. Co. (product history notes)",
+      "url": "https://therealmccoys.com/products/type-l-2b-real-mccoy-mfg-co-_154-sage-green"
+    },
+    {
+      "key": "vlj-l2b-vs-ma1",
+      "kind": "forum",
+      "title": "Vintage Leather Jackets forum: L-2B vs MA-1 (2018)",
+      "url": "https://vintageleatherjackets.org/threads/l-2b-vs-ma-1.21422/"
+    },
+    {
+      "key": "alpha-weekend-2021",
+      "kind": "maker",
+      "title": "Alpha Industries: All Your Weekend Essentials for Summer 2021",
+      "url": "https://alphaindustries.com/blogs/alpha-stories/weekend-essentials"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Not every flight was cold. For aircrew in the mild 'light zone', 50 to 86°F, the US Air Force wanted something thinner than the padded MA-1[^mil-j-7448k][^alpha-l2b-history]. The pattern already existed: the nylon L-2 of 1945 had replaced the leather A-2, and the L-2A carried it on in Air Force blue[^buzzricksons-l2][^heddels-flight-jackets]. The L-2B turned it sage green, sometime in the early or mid 1950s; sources disagree on the year[^alpha-l2b-history][^buzzricksons-l2b-tops][^vlj-earliest-l2b].\n\nThe first ones were sage inside too[^buzzricksons-l2b-tops]. Later ones got a rescue-orange lining, so a downed airman could wear the jacket inside out and be seen[^buzzricksons-l2b-tops][^alpha-l2b-history]. Nomex replaced it in the cockpit in the 1970s, and in 1979 the spec came back for nonflying personnel as a utility jacket[^mil-j-7448k][^alpha-l2b-history].\n\nAlpha Industries, one of its contractors, began selling to civilians in 1970, and surplus stores did the rest[^wikipedia-alpha-industries][^alpha-l2b-history]. In Japan, Buzz Rickson's copies named contracts down to the label, and in 2017 it made an all-black one with William Gibson[^buzzricksons-l2b-tops][^hypebeast-gibson-l2b]. It is still the thin one next to the MA-1[^alpha-l2b-history].",
+    "fit": "Size it close. With no padding the body hangs instead of puffing, and the look depends on a short, fairly full body that blouses over a waistband sitting right at the belt. Leave room for a flannel shirt or a thin sweater and no more; sized up for an MA-1 silhouette it just goes slack and flaps. If it falls past the belt it stops looking like a flight jacket and starts looking like a [[windbreaker]].\n\nCropped and oversized versions work when they commit: a cropped one should end well above the belt, an oversized one should have a dropped shoulder, not just be a size too big.",
+    "wearing": "Buy sage green in a dull, dry nylon twill. Sage makes thin nylon look like a service jacket; shiny nylon in any colour looks like a cheap windbreaker. Black is the one alternative that holds up as well. Keep the orange lining on the inside.\n\nWear it over a [[navy-issue-t-shirt]], [[us-navy-chambray-shirt]] or [[flannel-shirt]], with straight [[levis-501xx]], [[army-khaki-chinos]] or [[baker-pants]] and [[desert-boot]]s, [[service-shoe]]s or [[canvas-high-top]]s. A straight leg balances the full blouson; skinny trousers make it look top-heavy. A thick [[hooded-sweatshirt]] under it fights the knit collar, so put the hoodie under an [[ma-1]] instead. It goes over a [[brooks-brothers-ocbd]] at most, never over tailoring.",
+    "keep": [
+      "The knit rib collar standing up around the neck. A fold-down collar makes it a different jacket.",
+      "Knit cuffs and a knit waistband that grip at the belt line; the short blousing body depends on them.",
+      "A thin, unpadded nylon shell, light enough for spring.",
+      "The sleeve pen pocket and snap-flap slash pockets, which carry the military look without any badges."
+    ],
+    "fine_to_change": [
+      "Black instead of sage green. Navy works less well; bright colours lose the service look.",
+      "Any lining: wool-rayon, plain nylon, orange or not, reversible or not.",
+      "Epaulets or no epaulets.",
+      "A cropped or oversized cut, and modern zips and snaps."
+    ],
+    "no_longer": [
+      "Quilted, padded fill makes it an [[ma-1]].",
+      "A Nomex shell and a fold-down fabric collar make it a [[cwu-36p]].",
+      "A cotton poplin shell and a two-button stand collar make it a [[harrington-jacket]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "L-2B Flight Jacket",
+      "card_line": "The US Air Force's unpadded sage nylon flight jacket for mild weather.",
+      "hero_mode": "rings",
+      "origin_short": "The US Air Force's lightweight nylon jacket for the mild 'light zone', after the L-2 and the blue L-2A. It turned sage green in the early or mid 1950s; sources disagree on the year.",
+      "wear_short": "The MA-1 without the padding, and the better jacket for spring and early autumn. Wear dull sage green nylon over a T-shirt, with straight jeans or chinos.",
+      "formality_note": "Jeans and chinos, or an oxford shirt at the smart end.",
+      "weather_note": "The thin lining blocks wind; a sweater or flannel shirt under it when cool.",
+      "third_fact_note": "Waist length. Falling past the belt, it looks like a windbreaker.",
+      "era_note": "Alpha Industries sells this 1950s US Air Force jacket commercially.",
+      "fit_rule": "Size it close: a short, full body blousing over a waistband right at the belt, room for a flannel shirt.",
+      "wearing_rule": "Dull sage nylon, orange lining inside, a straight leg below. Skinny trousers make it top-heavy.",
+      "buying_rule": "Thin and unpadded, with a knit collar, cuffs and waistband and a sleeve pen pocket; the lining can be anything.",
+      "signature": "**Knit rib collar** on thin, unpadded sage nylon; a sleeve pen pocket.",
+      "anatomy": [
+        {
+          "component_id": "knit-rib-collar",
+          "label": "Knit rib collar",
+          "note": "Stands up around the neck. A fold-down collar makes it a different jacket."
+        },
+        {
+          "component_id": "sleeve-utility-pocket",
+          "label": "Sleeve pen pocket",
+          "note": "A zip pocket on the upper left sleeve; carries the military look without any badges."
+        },
+        {
+          "component_id": "snap-flap-slash-pocket",
+          "label": "Snap-flap slash pockets",
+          "note": "Angled hand pockets, each with a snap-down flap over the opening."
+        },
+        {
+          "component_id": "epaulets",
+          "label": "Epaulets",
+          "note": "Dropped in 1965, so only earlier jackets have them. Fine either way."
+        },
+        {
+          "component_id": "oxygen-hose-tab",
+          "label": "Oxygen-mask tab",
+          "note": "Held the mask clip on the early sage-lined jackets; gone on the orange-lined ones."
+        },
+        {
+          "component_id": "knit-rib-waistband",
+          "label": "Rib waistband",
+          "note": "Grips at the belt so the short, full body blouses over it."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "wool-rayon-lining",
+          "label": "Wool-rayon lining",
+          "note": "Thin and sage green on early issue. Blocks wind but adds little warmth."
+        },
+        {
+          "component_id": "reversible-orange-lining",
+          "label": "Orange lining",
+          "note": "Rescue orange, so a downed airman could be seen. Keep it inside."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Sized close, not up",
+          "at": {
+            "view": 0,
+            "point": [
+              150,
+              540
+            ]
+          }
+        },
+        {
+          "label": "Waistband at the belt",
+          "component_id": "knit-rib-waistband"
+        },
+        {
+          "label": "Room for a flannel shirt",
+          "at": {
+            "view": 0,
+            "point": [
+              190,
+              370
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A [[navy-issue-t-shirt]], [[us-navy-chambray-shirt]] or [[flannel-shirt]]; a [[brooks-brothers-ocbd]] at most.",
+          "avoid": "A thick [[hooded-sweatshirt]], which fights the knit collar. Put it under an [[ma-1]] instead."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Straight [[levis-501xx]], [[army-khaki-chinos]] or [[baker-pants]], to balance the full blouson.",
+          "avoid": "Skinny trousers, which make it look top-heavy."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[desert-boot]]s, [[service-shoe]]s or [[canvas-high-top]]s."
+        },
+        {
+          "slot": "Colour",
+          "works": "Sage green in a dull, dry nylon twill first; black holds up as well.",
+          "avoid": "Shiny nylon in any colour, which looks like a cheap windbreaker."
+        },
+        {
+          "slot": "Lining",
+          "works": "Keep the orange lining on the inside."
+        }
+      ],
+      "outfit": [
+        "navy-issue-t-shirt",
+        "levis-501xx",
+        "desert-boot"
+      ],
+      "variants_tell": "Sage linings with epaulets and a mask tab came first; orange reversible linings arrived around 1960.",
+      "timeline_origin": {
+        "who": "US Air Force",
+        "short": "The sage green replacement for the blue L-2A; reinstated in 1979 for nonflying personnel."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Short and full, bloused over a waistband at the belt."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "deepened": true,
+  "verified": false
+}

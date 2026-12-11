@@ -1,0 +1,43 @@
+{
+  "garment_id": "coach-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:02:40+00:00",
+  "seconds": 59.8,
+  "usage": {
+    "prompt": 794,
+    "output": 2067,
+    "thinking": 3450
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "no_better_source",
+      "finding": "No museum record, patent, or 1950s–1960s manufacturer catalog was found to establish a definitive first date or resolve the 1950s vs. 1960s split in modern editorial writeups (such as Permanent Style). Archival print sources on the Internet Archive—specifically Recreation Management (August 1974) and The Magazine of Elon (1974–1978)—confirm the nylon and pile-lined 'coach's jacket' was an established athletic and collegiate garment by the mid-1970s, while the existing text already appropriately hedges the origin to the 1950s or 1960s.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Recreation Management and Employee Services Management Journals 1958-2004 (August 1974 issue) - Internet Archive",
+          "url": "https://archive.org/stream/1958and1959vol.1and2rm/1974%20%28Vol.%2017%29%20E_djvu.txt",
+          "kind": "archive",
+          "says": "August 1974 'New Products' listing describes a 'pile-lined, \"coach's\" jacket' with raglan sleeves, acrylic pile lining, slash pockets, and hidden hood for fall and winter sports."
+        },
+        {
+          "title": "The Magazine of Elon (July 1974–December 1978) - Internet Archive",
+          "url": "https://archive.org/stream/magazineofelon353395elon/magazineofelon353395elon_djvu.txt",
+          "kind": "archive",
+          "says": "Mid-1970s college merchandise listing advertises a 'Coaches' Jacket — 100% nylon, navy' in adult and child sizes."
+        },
+        {
+          "title": "The coach jacket: A practical weekend layer - Permanent Style",
+          "url": "https://www.permanentstyle.com/2025/10/the-coach-jacket-a-practical-weekend-layer.html",
+          "kind": "writeup",
+          "says": "States coach jackets were worn by American football coaches on sidelines, popular from the 1950s to the 1970s before more technical outerwear replaced them, and revived in the 1990s by streetwear brands, skaters, and hip-hop artists such as N.W.A."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "garment_id": "m-65-fishtail-parka",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:42:42+00:00",
+  "seconds": 74.9,
+  "usage": {
+    "prompt": 969,
+    "output": 2640,
+    "thinking": 5469
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "contradicted",
+      "finding": "DLA ASSIST and CIE Hub records for MIL-P-43496 confirm that the M-65 parka replaced the M-1951 and was revised through Revision F on April 16, 1990, before the specification was formally canceled on December 8, 2020 (with no superseding document). However, MIL-P-43496 was already at Amendment 2 by May 16, 1967, and surviving contract labels show the nomenclature shifted from 'PARKA, MAN'S, M-65' (1968–1970 contracts) to 'PARKA, EXTREME COLD WEATHER' by 1971–1973—matching Revision A (December 31, 1970)—rather than in the late 1970s; no military specification confirms a factory-added chest name tape.",
+      "suggested_text": "Replacing the M-1951 parka under military specification MIL-P-43496 (at Amendment 2 by May 1967, with early production contracts dated 1968), the garment initially carried 'Parka, Man's, M-65' labels before shifting to 'Parka, Extreme Cold Weather' in the early 1970s following Revision A (December 1970). The specification was last revised in April 1990 (Revision F) and formally canceled by the Defense Logistics Agency in December 2020, though commercial reproductions remain in production.",
+      "evidence": [
+        {
+          "title": "ASSIST-QuickSearch Document Details: MIL-P-43496",
+          "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=23661",
+          "kind": "spec",
+          "says": "Lists MIL-P-43496 ('Parka, Extreme Cold Weather') as Canceled on 08-DEC-2020 with no superseding document."
+        },
+        {
+          "title": "MIL-P-43496: PARKA, EXTREME COLD WEATHER - CIE Hub",
+          "url": "https://ciehub.info/spec/DTL/MIL-P-43496.html",
+          "kind": "archive",
+          "says": "Records MIL-P-43496 revision history from 1967-05-16 (Amendment 2) and 1970-12-31 (Revision A) through 1990-04-16 (Revision F)."
+        },
+        {
+          "title": "MIL-P-43496 F PARKA EXTREME COLD WEATHER - EverySpec",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-P/MIL-P-43496F_49261/",
+          "kind": "spec",
+          "says": "Hosts MIL-P-43496F dated 16-APR-1990 for cotton-nylon oxford cloth extreme cold weather parka (still marked Active on EverySpec, outdated relative to DLA ASSIST)."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Reproductions and mod-brand versions",
+      "verdict": "disputed",
+      "finding": "Official maker pages confirm that Buzz Rickson's (Lot No. BR14719) and The Real McCoy's (MJ21111) produce close Japanese reproductions of the M-65 parka, Alpha Industries sells modernized commercial versions (such as the M-65 Mod Fishtail Field Coat), and British mod-heritage label Pretty Green sells fashion fishtail parkas (though in regular and oversized as well as trimmer cuts). However, no canonical source verifies that M-65 surplus ran out in the 1980s—MIL-P-43496 remained in military revision through 1990, and the retailer account cited actually refers to M-51 surplus drying up during the early-1980s mod revival.",
+      "suggested_text": "Today Japanese makers such as Buzz Rickson's and The Real McCoy's produce close reproductions of the original M-65 parka, Alpha Industries sells modernized commercial fishtail versions, and British mod-heritage labels like Pretty Green offer fashion interpretations.",
+      "evidence": [
+        {
+          "title": "Lot No. BR14719 / Type M-65 (NO HOOD) - Buzz Rickson's",
+          "url": "https://www.buzzricksons.jp/news/1156/",
+          "kind": "maker",
+          "says": "Official Buzz Rickson's product page for BR14719 Type M-65 (No Hood) reproduction in cotton-warp/nylon-weft oxford weave with wool pocket bags and Crown aluminum zipper."
+        },
+        {
+          "title": "PARKA, MAN'S M-65 - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/parka-mans-m-65?variant=40575072469153",
+          "kind": "maker",
+          "says": "Official product page for MJ21111 replicating the early-model 'PARKA, MAN'S M-65' in cotton-nylon blend with relaxed fit and wool pocket bags."
+        },
+        {
+          "title": "M-65 Mod Fishtail Field Coat - Alpha Industries",
+          "url": "https://www.alphaindustries.com/products/mjm55503c1-m-65-mod-fishtail-field-coat",
+          "kind": "maker",
+          "says": "Official Alpha Industries commercial fishtail coat in a 60% cotton / 40% polyester blend with fishtail hem and epaulettes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+---
+// Guide hero: crumbs, title, the body's first sentence, the rule, and the parts this guide covers.
+import { SECTION_TITLES, sectionUrl } from "../../lib/data";
+import type { GuidePage } from "./guide-page";
+
+interface Props {
+  page: GuidePage;
+}
+const { page: p } = Astro.props;
+// long titles step down the display scale so they set in two or three lines
+const len = p.guide.title.length;
+const sizeD = len <= 20 ? 112 : len <= 40 ? 88 : 64;
+const sizeM = len <= 20 ? 56 : 40;
+---
+
+<div class="top wrap">
+  <div class="text">
+    <p class="crumbs small">
+      <a href={sectionUrl(p.section)}>{SECTION_TITLES[p.section]}</a><span class="sep" aria-hidden="true">›</span><a href="/guides/">Guides</a>
+    </p>
+    <h1 class="display title" style={`--size-d: ${sizeD}px; --size-m: ${sizeM}px;`}>{p.guide.title}</h1>
+    <p class="dek pretty">{p.dek}</p>
+    {p.rule && <p class="rule-line pretty">{p.rule}</p>}
+  </div>
+  <nav class="toc" aria-label="In this guide">
+    {
+      p.toc.map((t) => (
+        <div class="toc-group">
+          <p class="label">{t.label}</p>
+          <ul>
+            {t.items.map((i) => (
+              <li>
+                <a href={i.href}>{i.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </nav>
+</div>
+{
+  p.jump.length > 0 && (
+    <nav class="jump" aria-label="Jump to">
+      {p.jump.map((j) => (
+        <a href={j.href}>{j.label}</a>
+      ))}
+    </nav>
+  )
+}
+
+<style>
+  .top {
+    display: flex;
+    flex-direction: column;
+    padding-top: 16px;
+    padding-bottom: 32px;
+  }
+  .text {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .sep {
+    color: var(--muted);
+    padding-inline: 0.45em;
+  }
+  .title {
+    font-size: var(--size-m);
+    line-height: 0.93;
+    letter-spacing: -0.04em;
+  }
+  .dek {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .rule-line {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .toc {
+    display: none;
+  }
+  .jump {
+    display: flex;
+    gap: 15px;
+    padding: 12px var(--pad);
+    border-top: var(--heavy);
+    border-bottom: var(--hair);
+    overflow-x: auto;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  @media (min-width: 960px) {
+    .top {
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 64px;
+      padding-top: 32px;
+      padding-bottom: 56px;
+    }
+    .text {
+      gap: 20px;
+      flex: 0 1 860px;
+    }
+    .title {
+      font-size: var(--size-d);
+      line-height: 0.9;
+    }
+    .dek {
+      max-width: 760px;
+      font-size: 22px;
+      line-height: 32px;
+    }
+    .rule-line {
+      max-width: 760px;
+      padding-top: 8px;
+      font-size: 18px;
+      line-height: 26px;
+    }
+    .toc {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      flex: 0 0 300px;
+      padding-top: 56px;
+    }
+    .toc-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .toc ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-weight: 500;
+    }
+    .jump {
+      display: none;
+    }
+  }
+</style>

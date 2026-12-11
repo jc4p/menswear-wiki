@@ -1,0 +1,851 @@
+{
+  "garment_id": "detroit-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view: give the collar the same fine corduroy rib hatching as the front collar, and add a bi-swing back: a vertical inverted action pleat behind each shoulder, running down from the back yoke seam beside each armhole. Remove the vertical center-back seam."
+  ],
+  "status": "approved",
+  "notes": "1 edit: corduroy hatch on back collar, bi-swing pleats added, CB seam removed. checked: cord collar, CF zip, zip chest pocket, 2 welt slash pockets, snap cuffs, snap waist tabs. Pleats run yoke to waistband with light grey fill; real Detroit pleats are shorter",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9976
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          21,
+          108,
+          493,
+          892
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          507,
+          108,
+          979,
+          892
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "corduroy-collar",
+        "kind": "collar",
+        "label": "Corduroy collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over brown corduroy collar with vertical rib hatching visible on both front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              123,
+              319,
+              295
+            ],
+            "marker": [
+              290,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              195,
+              124,
+              318,
+              294
+            ],
+            "refined": true,
+            "crop": [
+              176,
+              94,
+              338,
+              324
+            ],
+            "crop_garment": 0.768,
+            "crop_shared_with": [
+              "blanket-lining"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              680,
+              123,
+              805,
+              189
+            ],
+            "marker": [
+              743,
+              155
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              681,
+              124,
+              805,
+              188
+            ],
+            "refined": true,
+            "crop": [
+              662,
+              58,
+              822,
+              285
+            ],
+            "crop_garment": 0.607
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front metal zipper running from collar base to bottom hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              262,
+              266,
+              841
+            ],
+            "marker": [
+              256,
+              510
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              438,
+              336,
+              665
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-chest-pocket",
+        "kind": "pocket",
+        "label": "Zip chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single horizontal zippered welt pocket with hanging pull tab on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              281,
+              376,
+              359,
+              419
+            ],
+            "marker": [
+              320,
+              391
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              284,
+              400,
+              511
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "welt-slash-pocket",
+        "kind": "pocket",
+        "label": "Welt slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled set-in welt hand pockets without flaps or closures on the lower front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              572,
+              188,
+              735
+            ],
+            "marker": [
+              163,
+              653
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              83,
+              540,
+              243,
+              767
+            ],
+            "crop_garment": 0.993
+          }
+        ]
+      },
+      {
+        "id": "blanket-lining",
+        "kind": "lining",
+        "label": "Blanket lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Horizontal striped blanket lining visible inside the neck opening below the collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              223,
+              173,
+              290,
+              263
+            ],
+            "marker": [
+              256,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              104,
+              336,
+              332
+            ],
+            "crop_garment": 0.81,
+            "crop_shared_with": [
+              "corduroy-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows horizontal striped blanket lining inside the neck rather than quilted lining",
+        "placements": []
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "Stiff tan plain-weave cotton duck canvas texture rendered across the entire jacket shell",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              360,
+              238,
+              520
+            ],
+            "marker": [
+              191,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              112,
+              326,
+              272,
+              554
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shell is rendered as tan cotton duck canvas rather than indigo denim",
+        "placements": []
+      },
+      {
+        "id": "snap-tab-cuff",
+        "kind": "cuff",
+        "label": "Snap-adjustable cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Sleeve cuffs with overlapping placket and two-position metal snap adjustment best seen from the back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              29,
+              791,
+              108,
+              876
+            ],
+            "marker": [
+              75,
+              846
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              14,
+              684,
+              174,
+              911
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              515,
+              791,
+              594,
+              876
+            ],
+            "marker": [
+              560,
+              848
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              503,
+              684,
+              663,
+              911
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "id": "snap-waist-tabs",
+        "kind": "hem",
+        "label": "Snap waist tabs",
+        "visible": true,
+        "status": "local",
+        "reason": "Short side waist tabs wrapping from front to back with two metal snap positions shown on the rear waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              787,
+              149,
+              823
+            ],
+            "marker": [
+              135,
+              805
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              56,
+              691,
+              216,
+              919
+            ],
+            "crop_garment": 0.641,
+            "primary_reason": "anatomy close-up distinct from corduroy-collar, zip-chest-pocket, welt-slash-pocket, snap-tab-cuff, bi-swing-back"
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              785,
+              662,
+              825
+            ],
+            "marker": [
+              636,
+              808
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              555,
+              691,
+              715,
+              919
+            ],
+            "crop_garment": 0.629
+          }
+        ]
+      },
+      {
+        "id": "bi-swing-back",
+        "kind": "detail",
+        "label": "Bi-swing back",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of vertical inverted action pleats running down from the back yoke beside each armhole",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              638,
+              315,
+              658,
+              788
+            ],
+            "marker": [
+              648,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              568,
+              439,
+              728,
+              667
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": true,
+        "status": "global",
+        "reason": "Parallel multi-row topstitching running along the main structural seams including shoulders, armholes, yoke, and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              176,
+              200,
+              261
+            ],
+            "marker": [
+              160,
+              216
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              87,
+              115,
+              247,
+              342
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "chore-coat",
+        "tells": [
+          {
+            "feature": "Waist-length banded hem rather than sport-coat length",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              778,
+              391,
+              842
+            ],
+            "marker": [
+              200,
+              812
+            ],
+            "crop": [
+              171,
+              696,
+              331,
+              924
+            ],
+            "crop_garment": 0.639,
+            "crop_shared_with": [
+              "barn-jacket/Waist-length hem instead of upper-thigh length"
+            ]
+          },
+          {
+            "feature": "Center-front zipper rather than a buttoned front",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              262,
+              266,
+              841
+            ],
+            "marker": [
+              256,
+              510
+            ],
+            "crop": [
+              176,
+              438,
+              336,
+              665
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "barn-jacket/Center-front zipper closure",
+              "levis-type-iii-trucker/Center-front zipper instead of a buttoned front",
+              "eisenhower-jacket/Exposed zip front instead of a buttoned fly front"
+            ]
+          },
+          {
+            "feature": "Slanted welt hand pockets instead of patch pockets",
+            "component_id": "welt-slash-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              572,
+              188,
+              735
+            ],
+            "marker": [
+              163,
+              653
+            ],
+            "crop": [
+              83,
+              540,
+              243,
+              767
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "barn-jacket/Set-in slanted hand pockets instead of large front pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "barn-jacket",
+        "tells": [
+          {
+            "feature": "Waist-length hem instead of upper-thigh length",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              778,
+              391,
+              842
+            ],
+            "marker": [
+              200,
+              812
+            ],
+            "crop": [
+              171,
+              696,
+              331,
+              924
+            ],
+            "crop_garment": 0.639,
+            "crop_shared_with": [
+              "chore-coat/Waist-length banded hem rather than sport-coat length"
+            ]
+          },
+          {
+            "feature": "Center-front zipper closure",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              262,
+              266,
+              841
+            ],
+            "marker": [
+              256,
+              510
+            ],
+            "crop": [
+              176,
+              438,
+              336,
+              665
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "chore-coat/Center-front zipper rather than a buttoned front",
+              "levis-type-iii-trucker/Center-front zipper instead of a buttoned front",
+              "eisenhower-jacket/Exposed zip front instead of a buttoned fly front"
+            ]
+          },
+          {
+            "feature": "Set-in slanted hand pockets instead of large front pockets",
+            "component_id": "welt-slash-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              572,
+              188,
+              735
+            ],
+            "marker": [
+              163,
+              653
+            ],
+            "crop": [
+              83,
+              540,
+              243,
+              767
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "chore-coat/Slanted welt hand pockets instead of patch pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-type-iii-trucker",
+        "tells": [
+          {
+            "feature": "Center-front zipper instead of a buttoned front",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              262,
+              266,
+              841
+            ],
+            "marker": [
+              256,
+              510
+            ],
+            "crop": [
+              176,
+              438,
+              336,
+              665
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "chore-coat/Center-front zipper rather than a buttoned front",
+              "barn-jacket/Center-front zipper closure",
+              "eisenhower-jacket/Exposed zip front instead of a buttoned fly front"
+            ]
+          },
+          {
+            "feature": "Contrasting ribbed corduroy collar",
+            "component_id": "corduroy-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              124,
+              318,
+              294
+            ],
+            "marker": [
+              290,
+              225
+            ],
+            "crop": [
+              176,
+              95,
+              336,
+              323
+            ],
+            "crop_garment": 0.771,
+            "crop_shared_with": [
+              "eisenhower-jacket/Fold-over corduroy collar instead of notch lapels"
+            ]
+          },
+          {
+            "feature": "Single horizontal zip chest pocket without V-shaped front seams",
+            "component_id": "zip-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              281,
+              376,
+              359,
+              419
+            ],
+            "marker": [
+              320,
+              391
+            ],
+            "crop": [
+              240,
+              284,
+              400,
+              511
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "eisenhower-jacket",
+        "tells": [
+          {
+            "feature": "Exposed zip front instead of a buttoned fly front",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              262,
+              266,
+              841
+            ],
+            "marker": [
+              256,
+              510
+            ],
+            "crop": [
+              176,
+              438,
+              336,
+              665
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "chore-coat/Center-front zipper rather than a buttoned front",
+              "barn-jacket/Center-front zipper closure",
+              "levis-type-iii-trucker/Center-front zipper instead of a buttoned front"
+            ]
+          },
+          {
+            "feature": "Fold-over corduroy collar instead of notch lapels",
+            "component_id": "corduroy-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              124,
+              318,
+              294
+            ],
+            "marker": [
+              290,
+              225
+            ],
+            "crop": [
+              176,
+              95,
+              336,
+              323
+            ],
+            "crop_garment": 0.771,
+            "crop_shared_with": [
+              "levis-type-iii-trucker/Contrasting ribbed corduroy collar"
+            ]
+          },
+          {
+            "feature": "Plain shoulders with no epaulets",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              176,
+              200,
+              261
+            ],
+            "marker": [
+              160,
+              216
+            ],
+            "crop": [
+              87,
+              115,
+              247,
+              342
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 70.2,
+      "usage": {
+        "prompt": 4525,
+        "output": 1787,
+        "thinking": 8581
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Body, sleeves, back, waistband and the pocket welts in brown cotton duck. The corduroy collar a contrasting brown corduroy (a different brown from the body), following the cord ribs already drawn. Zips and snaps as drawn, neutral. The striped blanket lining shows only inside the neck opening; its stripe colours are not given, keep it neutral there and never on the outside.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "brown duck, a contrasting collar"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with brown duck and a contrasting corduroy collar."
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "a contrasting brown corduroy collar"
+      }
+    ]
+  }
+}

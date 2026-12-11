@@ -1,0 +1,69 @@
+{
+  "garment_id": "dinner-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:11:37+00:00",
+  "seconds": 75.5,
+  "usage": {
+    "prompt": 1529,
+    "output": 2554,
+    "thinking": 4316
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Henry Poole & Co.'s archive dates its prototype to an 1865 order for the Prince of Wales, though the firm's own heritage page notes the ledger entry was for a 'short silk smoking jacket with matching trousers.' Museum records place the dinner jacket's broader emergence in the mid-to-late 1880s—the Met cites the mid-1880s and the V&A's Morris & Co. evening suit record states it was introduced in 1888—while the OED's earliest written attestation of 'tuxedo' is from the Sartorial Art Journal in 1889.",
+      "suggested_text": "Henry Poole & Co. date their prototype to 1865, from an order for the Prince of Wales recorded in their archive as a short silk smoking jacket with matching trousers. By the mid-to-late 1880s the dinner jacket was established on both sides of the Atlantic: the V&A dates its introduction for informal evening wear to 1888, and American trade journals such as the Sartorial Art Journal and The Clothier and Furnisher were writing about the 'Tuxedo' by 1888–1889. It is a generic type, still made by tailors and ready-to-wear makers everywhere, including Henry Poole.",
+      "evidence": [
+        {
+          "title": "220 Years of Henry Poole & Co. - Henry Poole Savile Row",
+          "url": "https://henrypoole.com/220-years-of-henry-poole-co/",
+          "kind": "maker",
+          "says": "In 1865, the Prince placed an order for a short silk smoking jacket with matching trousers, recorded in our archives as the earliest example of the modern dinner suit."
+        },
+        {
+          "title": "Evening suit - Morris & Co. (Victoria and Albert Museum via Google Arts & Culture)",
+          "url": "https://artsandculture.google.com/asset/evening-suit-morris-co/gwFvZ4_N0UcQhQ?hl=en",
+          "kind": "museum",
+          "says": "In 1888 the dinner jacket was introduced for more informal evening wear. Unlike the evening dress suit, which was cut with tails, the back of the dinner jacket was cut whole."
+        },
+        {
+          "title": "tuxedo, n. - Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/tuxedo_n",
+          "kind": "book",
+          "says": "The earliest known use of the noun tuxedo is in the 1880s; OED's earliest evidence is from 1889 in Sartorial Art Journal."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Museum records (including the Met) agree on the broad outline—a tailless evening jacket linked to the Prince of Wales in England that took its American name from Tuxedo Park—but the specific anecdotes are contested. Henry Poole & Co. explicitly calls the James Brown Potter story apocryphal because no customer by that name appears in its ledgers, while menswear historians dispute whether Griswold Lorillard's 'tailless dress coat' reported by Town Topics in October 1886 was a true dinner jacket or a waist-length mess jacket.",
+      "suggested_text": "The British side of the story: Savile Row tailor Henry Poole & Co. says the Prince of Wales (the future Edward VII) asked them in 1865 for a short coat to wear at informal dinners at Sandringham—recorded in their archive as a blue silk smoking jacket with matching trousers—and popularized the style. The American side has two rival versions centered on Tuxedo Park, the private club enclave in New York State opened in 1886. One, recalled by club founder Grenville Kane in 1929, credits James Brown Potter with bringing the jacket back from Sandringham via the Prince's tailor in summer 1886, though Henry Poole notes no James Potter appears in its ledgers and suggests Tuxedo Club founders who were already Poole clients in the 1860s introduced it earlier. The other rests on an October 1886 Town Topics report that Griswold Lorillard, son of club founder Pierre Lorillard IV, wore a 'tailless dress coat and waistcoat of scarlet satin' to the Autumn Ball, though historians debate whether that garment was a dinner jacket or a waist-length mess jacket. Either way, the name 'Tuxedo' came from the club, which is why Americans call it a tuxedo and Britons a dinner jacket.",
+      "evidence": [
+        {
+          "title": "The Dinner Suit - Henry Poole Savile Row",
+          "url": "https://henrypoole.com/heritage-savile-row/the-dinner-suit/",
+          "kind": "maker",
+          "says": "Credits Henry Poole's 1865 celestial blue coat for the Prince of Wales, but states no record of James Potter survives in its ledgers, calling the Potter story apocryphal and noting Tuxedo Club founders were Poole clients in the 1860s."
+        },
+        {
+          "title": "Fallan & Harvey - Ensemble - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/627078",
+          "kind": "museum",
+          "says": "The tuxedo emerged as semi-formal eveningwear in the mid-1880s, based on a design for a tailless dinner jacket commissioned by the Prince of Wales; the term derives from Tuxedo Park."
+        },
+        {
+          "title": "Late Victorian Dinner Jacket Debut - 1880s - Gentleman's Gazette",
+          "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/black-tie-tuxedo-history/dinner-jacket-debut/",
+          "kind": "writeup",
+          "says": "Quotes the 1886 Town Topics report describing Griswold Lorillard in 'a tailless dress coat and waistcoat of scarlet satin, looking for all the world like a royal footman' and notes the dispute over whether it was a true dinner jacket."
+        }
+      ]
+    }
+  ]
+}

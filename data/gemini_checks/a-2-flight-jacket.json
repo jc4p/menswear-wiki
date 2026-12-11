@@ -1,0 +1,135 @@
+{
+  "garment_id": "a-2-flight-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:41:38+00:00",
+  "seconds": 99.4,
+  "usage": {
+    "prompt": 2029,
+    "output": 5549,
+    "thinking": 6222
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 5,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Declassified National Archives (NARA) copies of Air Corps Specification No. 94-3040 (hosted by Good Wear Leather) confirm the May 9, 1931 adoption, a May 24, 1943 reclassification to Limited Standard (the Type Designation Sheet lists April 27, 1943), and formal cancellation in 1951 in favor of MIL-J-6251. Air & Space Forces Magazine confirms the USAF approved the A-2's return in 1987 with first contract deliveries in May 1988, and the Smithsonian National Air and Space Museum notes it remains issued today.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Reproduced from the Unclassified / Declassified Holdings of the National Archives - Spec. 94-3040 (Good Wear Leather Coat Company)",
+          "url": "https://goodwearleather.com/acmedepot/a2jacket/A2_SpecDocuments.pdf",
+          "kind": "spec",
+          "says": "Documents Spec. 94-3040 (cleared Aug 18, 1932), the May 24, 1943 change from Standard to Limited Standard classification, and cancellation in favor of MIL-J-6251."
+        },
+        {
+          "title": "The Jacket That Lives Forever | Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/article/0993jacket/",
+          "kind": "writeup",
+          "says": "Records May 9, 1931 production approval and the USAF's 1987 decision to revive the A-2 for its 40th anniversary, with Cooper Sportswear winning the first goatskin contract."
+        },
+        {
+          "title": "Jacket, Flying, Type A-2, United States Army Air Forces, Gen. Claire Chennault | Smithsonian National Air and Space Museum",
+          "url": "https://www.si.edu/object/jacket-flying-type-2-united-states-army-air-forces-gen-claire-chennault%3Anasm_A19781378000",
+          "kind": "museum",
+          "says": "Notes the U.S. Air Corps updated the Type A-1 into the Type A-2 in 1931 and that the jacket is still issued by the U.S. Air Force today."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] WWII original (horsehide, cowhide or goatskin)",
+      "verdict": "disputed",
+      "finding": "The lining material is genuinely disputed across primary and secondary records: declassified NARA paper copies of Spec. 94-3040 show 'silk lined' struck out (supporting findings that wartime issue contracts used cotton), whereas Air & Space Forces Magazine (following the Type Designation Sheet also cited in C.G. Sweeting's Combat Flying Clothing) states spun silk was specified initially before cotton and rayon. The Smithsonian National Air and Space Museum's record for Gen. Claire Chennault's A-2 (A19781378000) specifically documents a brown rayon lining.",
+      "suggested_text": "Seal brown (dark) or russet (reddish light brown) leather, slim and short by modern standards, with snaps hidden under the collar points and pocket flaps. Horsehide came first; cowhide was approved in 1940 and goatskin in 1941, so wartime jackets vary by contractor. Wartime issue linings were typically cotton (with rayon also documented on some jackets, such as Gen. Claire Chennault's at the Smithsonian), though early Air Corps paperwork led to a persistent belief that the earliest jackets were silk-lined; leather and lining shades vary widely.",
+      "evidence": [
+        {
+          "title": "Reproduced from the Unclassified / Declassified Holdings of the National Archives - Spec. 94-3040 (Good Wear Leather Coat Company)",
+          "url": "https://goodwearleather.com/acmedepot/a2jacket/A2_SpecDocuments.pdf",
+          "kind": "spec",
+          "says": "NARA Spec. 94-3040 documents show 'horsehide leather' with silk-lining language removed/struck out on subsequent specification paperwork."
+        },
+        {
+          "title": "Jacket, Flying, Type A-2, United States Army Air Forces, Gen. Claire Chennault | Smithsonian National Air and Space Museum",
+          "url": "https://www.si.edu/object/jacket-flying-type-2-united-states-army-air-forces-gen-claire-chennault%3Anasm_A19781378000",
+          "kind": "museum",
+          "says": "Catalogs Gen. Claire Chennault's wartime Type A-2 as seal brown horsehide with knit wool cuffs and waistband, hidden-snap pockets and collar, and a 'brown rayon lining'."
+        },
+        {
+          "title": "The Jacket That Lives Forever | Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/article/0993jacket/",
+          "kind": "writeup",
+          "says": "States the original lining was light brown spun silk and later made of rayon and cotton, reflecting the Wright Field Type Designation Sheet."
+        }
+      ]
+    },
+    {
+      "field": "variants[4] Fashion and mall A-2s",
+      "verdict": "no_better_source",
+      "finding": "The Washington Post (1988) and Heddels (2024) independently confirm that Jeff and Jacky Clyman founded Avirex in 1975 and popularized civilian WWII-style flight jackets, though both note Avirex started by recreating vintage military jackets rather than making 'A-2 in name only' fashion pieces. No canonical archival or museum source documents the generalized list of 'mall A-2' alterations (looser cut, side hand pockets, zip-out liners, fur collars), which remains an editorial summary.",
+      "suggested_text": "Civilian takes in cowhide or lambskin, often modified for casual wear with a looser cut, side handwarmer pockets, zip-out liners, or a fur collar. Avirex, founded in 1975 to reproduce WWII flight jackets for civilians, helped popularize the style commercially, though many later mass-market versions are A-2 in name only.",
+      "evidence": [
+        {
+          "title": "Back to Bombers | The Washington Post (January 7, 1988)",
+          "url": "https://www.washingtonpost.com/archive/lifestyle/1988/01/07/back-to-bombers/bb36fe18-2095-41d2-b851-a99c52de8769/",
+          "kind": "archive",
+          "says": "Reports that Jeff Clyman's Avirex had been selling military-style flight jackets to civilians since 1975 after he began recreating old surplus flight jackets as a hobby."
+        },
+        {
+          "title": "Cockpit USA - 50 Years of Flight Jackets for Fighter Pilots, Movie Stars and You | Heddels",
+          "url": "https://www.heddels.com/2024/04/cockpit-usa-50-years-of-flight-jackets-for-fighter-pilots-movie-stars-and-you/",
+          "kind": "writeup",
+          "says": "Confirms Jeff and Jacky Clyman debuted Avirex in 1975 to reproduce WWII A-2, B-3, and G-1 flight jackets, later supplying initial reissue A-2s for the USAF."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[3] 1981-2000s Indiana Jones (A-2-inspired, not an A-2)",
+      "verdict": "supported",
+      "finding": "The Smithsonian National Museum of American History (which holds Harrison Ford's Last Crusade jacket, based on Deborah Nadoolman Landis's Raiders original and made by Peter Botwright for Berman's and Nathan's in London) describes it as a custom brown lambskin jacket rather than a military A-2. Lucasfilm's official archive feature confirms the A-2 was the chosen starting style before Botwright made extensive modifications to fit Ford's build and accommodate his gun-belt and bullwhip.",
+      "suggested_text": "Indiana Jones's brown lambskin jacket in Raiders of the Lost Ark (1981), designed by Deborah Nadoolman Landis and made by Peter Botwright in London, is often called an A-2, but it is a custom design rather than a military A-2. It took the A-2 as a starting point before dropping the knit cuffs and waistband and adding back action pleats and waist adjusters, keeping the brown flight-jacket silhouette prominent in 1980s menswear.",
+      "evidence": [
+        {
+          "title": "Jacket worn by Harrison Ford in Indiana Jones and the Last Crusade | Smithsonian National Museum of American History",
+          "url": "https://www.si.edu/object/jacket-worn-harrison-ford-indiana-jones-and-last-crusade%3Anmah_1322672",
+          "kind": "museum",
+          "says": "Identifies the screen-worn piece as a custom brown lambskin leather jacket based on Deborah Nadoolman Landis's original design and made by Peter Botwright for Berman's and Nathan's."
+        },
+        {
+          "title": "History in Objects: Indy's Leather Jacket | Lucasfilm.com",
+          "url": "https://www.lucasfilm.com/news/history-in-objects-indys-leather-jacket/",
+          "kind": "archive",
+          "says": "States the A-2 was the chosen starting style, and that Peter Botwright made extensive modifications to match Ford's build and allow the gun-belt and whip to hang cleanly at the waist."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[4] 1970s-2020s Japan: collectors and reproduction makers",
+      "verdict": "contradicted",
+      "finding": "The claim misattributes the original founding of The Real McCoy's and its first A-2 reproductions to Hitoshi Tsujimoto. Multiple brand histories (including Japonista and Denim World) document that Tokyo illustrator Hiroshi Okamoto launched The Real McCoy's with a 300-jacket A-2 run for Popeye magazine in 1987–1988 (incorporated 1990); after that company went bankrupt in 2001, vintage dealer Hitoshi Tsujimoto (head of Kobe's NYLON, who began selling U.S. vintage in Osaka after a 1978 trip) acquired and relaunched the brand, while Heddels confirms Toyo Enterprise launched Buzz Rickson's in 1993.",
+      "suggested_text": "Japanese collectors began buying wartime A-2s—especially painted originals—in the late 1970s and 1980s, driving up vintage prices. In 1987–1988, Tokyo illustrator Hiroshi Okamoto launched The Real McCoy's (incorporated 1990) with a limited A-2 reproduction run for Popeye magazine; after that original company went bankrupt in 2001, vintage dealer Hitoshi Tsujimoto (whose business grew out of Osaka and Kobe) acquired and relaunched the label, keeping the A-2 as its signature piece. Toyo Enterprise followed with Buzz Rickson's in 1993, making contract-specific horsehide reproductions and helping build the reputation that Japan perfected heritage Americana.",
+      "evidence": [
+        {
+          "title": "The A-2 Reborn: Japan's Flight Jacket Revival | Japonista",
+          "url": "https://japonista.com/blogs/news/japanese-heritage-flight-jackets-amekaji-guide",
+          "kind": "writeup",
+          "says": "Documents Hiroshi Okamoto's late-1980s founding of The Real McCoy's, its ~2001 failure, Hitoshi Tsujimoto's Kobe takeover, and Toyo Enterprise's 1993 launch of Buzz Rickson's."
+        },
+        {
+          "title": "The Real McCoy's: Modern authenticity, casual luxury | Permanent Style",
+          "url": "https://www.permanentstyle.com/2022/01/the-real-mccoys-modern-authenticity-casual-luxury.html",
+          "kind": "writeup",
+          "says": "Interviews Emika Tsujimoto (daughter of Hitoshi Tsujimoto), noting that the current Kobe-based Real McCoy's started over 20 years ago focusing on the horsehide A-2 jacket."
+        },
+        {
+          "title": "Franklin and Poe Welcomes Buzz Rickson's | Heddels",
+          "url": "https://www.heddels.com/2024/10/franklin-and-poe-welcomes-buzz-ricksons/",
+          "kind": "writeup",
+          "says": "Confirms Toyo Enterprise established Buzz Rickson's in 1993 and produces contract-specific horsehide Type A-2 reproductions such as Rough Wear Clothing Co. patterns."
+        }
+      ]
+    }
+  ]
+}

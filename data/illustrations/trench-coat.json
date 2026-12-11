@@ -1,0 +1,822 @@
+{
+  "garment_id": "trench-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic double-breasted, knee-length trench coat with the belt fastened.",
+  "edits": [
+    "Remove the small curved squiggle marks at the sides of the body near the elbows in both views. Keep everything else exactly."
+  ],
+  "status": "approved",
+  "notes": "Pilot set, reviewed by Claude and the user on 2026-12-10.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9964
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          90,
+          33,
+          469,
+          967
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          531,
+          33,
+          908,
+          967
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "storm-collar",
+        "kind": "collar",
+        "label": "Storm collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Turn-down collar curves around the neck above the lapels in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              216,
+              47,
+              343,
+              187
+            ],
+            "marker": [
+              232,
+              118
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              216,
+              48,
+              342,
+              187
+            ],
+            "refined": true,
+            "crop": [
+              197,
+              0,
+              362,
+              235
+            ],
+            "crop_garment": 0.687
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              657,
+              47,
+              783,
+              113
+            ],
+            "marker": [
+              720,
+              80
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              659,
+              48,
+              781,
+              112
+            ],
+            "refined": true,
+            "crop": [
+              640,
+              0,
+              800,
+              228
+            ],
+            "crop_garment": 0.684
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide overlapping front fastened with two parallel columns of buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              265,
+              330,
+              690
+            ],
+            "marker": [
+              280,
+              615
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              161,
+              330,
+              405,
+              678
+            ],
+            "crop_garment": 0.944
+          }
+        ]
+      },
+      {
+        "id": "button-flap-slash-pocket",
+        "kind": "pocket",
+        "label": "Button-flap slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled slash pockets with single-button flaps on the lower front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              341,
+              534,
+              385,
+              694
+            ],
+            "marker": [
+              360,
+              618
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              283,
+              500,
+              443,
+              728
+            ],
+            "crop_garment": 0.903
+          }
+        ]
+      },
+      {
+        "id": "tartan-lining",
+        "kind": "lining",
+        "label": "Tartan lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining visible at the neck is plain with no tartan pattern",
+        "placements": []
+      },
+      {
+        "id": "button-in-liner",
+        "kind": "lining",
+        "label": "Button-in liner",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Coat is closed and no removable button-in liner is visible",
+        "placements": []
+      },
+      {
+        "id": "cotton-gabardine",
+        "kind": "fabric",
+        "label": "Cotton gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-gabardine / wool-gabardine apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              730,
+              375,
+              880
+            ],
+            "marker": [
+              318,
+              805
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              691,
+              398,
+              919
+            ],
+            "crop_garment": 0.986,
+            "crop_shared_with": [
+              "wool-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-gabardine"
+        ]
+      },
+      {
+        "id": "wool-gabardine",
+        "kind": "fabric",
+        "label": "Wool gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-gabardine / wool-gabardine apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              730,
+              375,
+              880
+            ],
+            "marker": [
+              318,
+              805
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              691,
+              398,
+              919
+            ],
+            "crop_garment": 0.986,
+            "crop_shared_with": [
+              "cotton-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-gabardine"
+        ]
+      },
+      {
+        "id": "buckled-cuff-strap",
+        "kind": "cuff",
+        "label": "Buckled cuff strap",
+        "visible": true,
+        "status": "local",
+        "reason": "Self-fabric buckled straps encircling each sleeve cuff in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              99,
+              603,
+              165,
+              653
+            ],
+            "marker": [
+              130,
+              628
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              59,
+              514,
+              219,
+              742
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              540,
+              603,
+              605,
+              653
+            ],
+            "marker": [
+              572,
+              628
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              499,
+              504,
+              659,
+              731
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "d-ring-belt",
+        "kind": "hem",
+        "label": "D-ring belt",
+        "visible": true,
+        "status": "local",
+        "reason": "Self-fabric buckled waist belt with metal D-rings through belt loops",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              181,
+              471,
+              378,
+              556
+            ],
+            "marker": [
+              280,
+              508
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              200,
+              400,
+              360,
+              627
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              624,
+              471,
+              816,
+              554
+            ],
+            "marker": [
+              690,
+              505
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              639,
+              399,
+              799,
+              626
+            ],
+            "crop_garment": 1.0,
+            "primary_reason": "anatomy close-up distinct from double-breasted-front, buckled-cuff-strap, epaulets, gun-flap, umbrella-yoke"
+          }
+        ]
+      },
+      {
+        "id": "wide-notch-lapels",
+        "kind": "lapel",
+        "label": "Broad buttoning lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Broad notched lapels with buttonholes and a button beneath the collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              154,
+              334,
+              365
+            ],
+            "marker": [
+              292,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              241,
+              148,
+              333,
+              356
+            ],
+            "refined": true,
+            "crop": [
+              190,
+              122,
+              382,
+              397
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned shoulder straps along the top of both shoulders in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              163,
+              103,
+              217,
+              162
+            ],
+            "marker": [
+              190,
+              128
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              125,
+              26,
+              285,
+              254
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              604,
+              102,
+              658,
+              159
+            ],
+            "marker": [
+              631,
+              127
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              566,
+              26,
+              726,
+              253
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "gun-flap",
+        "kind": "detail",
+        "label": "Gun flap",
+        "visible": true,
+        "status": "local",
+        "reason": "Extra buttoned cloth flap over the wearer's right upper chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              182,
+              160,
+              252,
+              313
+            ],
+            "marker": [
+              216,
+              275
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              137,
+              123,
+              297,
+              350
+            ],
+            "crop_garment": 0.93
+          }
+        ]
+      },
+      {
+        "id": "umbrella-yoke",
+        "kind": "detail",
+        "label": "Umbrella back yoke",
+        "visible": true,
+        "status": "local",
+        "reason": "Loose curved cape panel buttoned across the upper back",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              621,
+              103,
+              819,
+              322
+            ],
+            "marker": [
+              720,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              622,
+              102,
+              818,
+              322
+            ],
+            "refined": true,
+            "crop": [
+              591,
+              29,
+              849,
+              396
+            ],
+            "crop_garment": 0.81
+          }
+        ]
+      },
+      {
+        "id": "raglan-sleeves",
+        "kind": "detail",
+        "label": "Raglan sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "Sleeves joined by diagonal seams running from underarms to collar",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              540,
+              103,
+              683,
+              701
+            ],
+            "marker": [
+              610,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              426,
+              130,
+              797,
+              659
+            ],
+            "crop_garment": 0.639
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              340,
+              115,
+              460,
+              702
+            ],
+            "marker": [
+              392,
+              250
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              244,
+              170,
+              556,
+              614
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No throat latch or closing tab is drawn under the collar",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "balmacaan",
+        "tells": [
+          {
+            "feature": "Double-breasted front with exposed parallel button rows instead of a single-breasted fly front",
+            "component_id": "double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              265,
+              330,
+              690
+            ],
+            "marker": [
+              280,
+              615
+            ],
+            "crop": [
+              161,
+              330,
+              405,
+              678
+            ],
+            "crop_garment": 0.944,
+            "crop_shared_with": [
+              "duster-coat/Double-breasted buttoned front whereas a duster coat is single-breasted"
+            ]
+          },
+          {
+            "feature": "Buttoned shoulder epaulets absent on a balmacaan",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              163,
+              103,
+              217,
+              162
+            ],
+            "marker": [
+              190,
+              128
+            ],
+            "crop": [
+              125,
+              26,
+              285,
+              254
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "duster-coat/Shoulder epaulets absent on a duster coat"
+            ]
+          },
+          {
+            "feature": "Buttoned gun flap over the upper chest absent on a balmacaan",
+            "component_id": "gun-flap",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              182,
+              160,
+              252,
+              313
+            ],
+            "marker": [
+              216,
+              275
+            ],
+            "crop": [
+              137,
+              123,
+              297,
+              350
+            ],
+            "crop_garment": 0.93
+          }
+        ]
+      },
+      {
+        "garment_id": "duster-coat",
+        "tells": [
+          {
+            "feature": "Double-breasted buttoned front whereas a duster coat is single-breasted",
+            "component_id": "double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              265,
+              330,
+              690
+            ],
+            "marker": [
+              280,
+              615
+            ],
+            "crop": [
+              161,
+              330,
+              405,
+              678
+            ],
+            "crop_garment": 0.944,
+            "crop_shared_with": [
+              "balmacaan/Double-breasted front with exposed parallel button rows instead of a single-breasted fly front"
+            ]
+          },
+          {
+            "feature": "Waist belt fitted with metal D-rings absent on a duster coat",
+            "component_id": "d-ring-belt",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              624,
+              471,
+              816,
+              554
+            ],
+            "marker": [
+              690,
+              505
+            ],
+            "crop": [
+              639,
+              399,
+              799,
+              626
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Shoulder epaulets absent on a duster coat",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              163,
+              103,
+              217,
+              162
+            ],
+            "marker": [
+              190,
+              128
+            ],
+            "crop": [
+              125,
+              26,
+              285,
+              254
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "balmacaan/Buttoned shoulder epaulets absent on a balmacaan"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 70.4,
+      "usage": {
+        "prompt": 4626,
+        "output": 2044,
+        "thinking": 8446
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Stone cotton gabardine over the whole coat: body, raglan sleeves, collar and lapels, gun flap, back cape, epaulets, pocket flaps, cuff straps and the belt (the belt in the coat's own cloth). Metal D-rings on the belt. Buttons and buckles as drawn, neutral. The check lining showing inside the neck opening: colours not named; never on the outside. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with stone or khaki cotton gabardine"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Tight, dry-handed cotton gabardine in stone or khaki as the starting point"
+      },
+      {
+        "field": "editorial.keep[2]",
+        "quote": "A belt in the coat's own cloth"
+      },
+      {
+        "field": "summary",
+        "quote": "a belt with metal D-rings"
+      }
+    ]
+  }
+}

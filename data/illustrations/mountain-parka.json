@@ -1,0 +1,673 @@
+{
+  "garment_id": "mountain-parka",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the curved crease squiggles at the elbows/waist sides in both views, and remove the single vertical line drawn inside each chest pocket so the chest pockets are plain flat patch pockets. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: attached drawcord hood, CF zip under snap storm flap, raglan sleeves, 2 snap-flap chest pockets, 2 snap-flap lower patch pockets with vertical handwarmer openings, waist drawcord, hook-and-loop cuff tabs, zipped rear map pocket; removed squiggles and pocket pleat lines",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9973
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          49,
+          48,
+          494,
+          954
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          46,
+          951,
+          952
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "drawcord-hood",
+        "kind": "collar",
+        "label": "Attached drawcord hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Attached hood sewn to the neckline with a drawcord hanging from the face opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              60,
+              336,
+              435
+            ],
+            "marker": [
+              272,
+              110
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              208,
+              62,
+              335,
+              432
+            ],
+            "refined": true,
+            "crop": [
+              131,
+              60,
+              413,
+              462
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              664,
+              60,
+              792,
+              314
+            ],
+            "marker": [
+              728,
+              185
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              665,
+              62,
+              792,
+              310
+            ],
+            "refined": true,
+            "crop": [
+              647,
+              72,
+              809,
+              303
+            ],
+            "crop_garment": 0.684
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Concealed beneath the closed snap storm flap.",
+        "placements": []
+      },
+      {
+        "id": "snap-storm-flap",
+        "kind": "closure",
+        "label": "Snap storm flap",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front fabric placket fastened with seven snaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              282,
+              287,
+              937
+            ],
+            "marker": [
+              266,
+              492
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              192,
+              451,
+              352,
+              679
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of flat patch chest pockets with single-snap flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              181,
+              453,
+              248,
+              583
+            ],
+            "marker": [
+              214,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              134,
+              404,
+              294,
+              632
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of large lower hip patch pockets with single-snap flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              695,
+              248,
+              882
+            ],
+            "marker": [
+              214,
+              795
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              118,
+              667,
+              288,
+              910
+            ],
+            "crop_garment": 0.906
+          }
+        ]
+      },
+      {
+        "id": "vertical-handwarmer-pocket",
+        "kind": "pocket",
+        "label": "Vertical handwarmer pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Near-vertical welt handwarmer openings integrated into the outer sides of the lower patch pockets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              359,
+              746,
+              382,
+              851
+            ],
+            "marker": [
+              370,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              290,
+              685,
+              450,
+              912
+            ],
+            "crop_garment": 0.859
+          }
+        ]
+      },
+      {
+        "id": "rear-map-pocket",
+        "kind": "pocket",
+        "label": "Rear map pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide horizontal zippered pocket across the lower back.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              635,
+              695,
+              821,
+              745
+            ],
+            "marker": [
+              728,
+              710
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              648,
+              606,
+              808,
+              834
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "sixty-forty-cloth",
+        "kind": "fabric",
+        "label": "60/40 cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte tan cotton-nylon parka cloth used throughout the shell.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              296,
+              586,
+              378,
+              648
+            ],
+            "marker": [
+              336,
+              617
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              257,
+              503,
+              417,
+              731
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      },
+      {
+        "id": "hook-and-loop-cuff-tab",
+        "kind": "cuff",
+        "label": "Hook-and-loop cuff tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Adjustable cuff straps with hook-and-loop strips at both wrists.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              61,
+              796,
+              127,
+              862
+            ],
+            "marker": [
+              98,
+              830
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              35,
+              689,
+              195,
+              916
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "drawcord-waist",
+        "kind": "waistband",
+        "label": "Drawcord waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Parallel stitched internal drawcord channel running across the waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              648,
+              389,
+              678
+            ],
+            "marker": [
+              200,
+              662
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              171,
+              549,
+              331,
+              777
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              611,
+              647,
+              845,
+              677
+            ],
+            "marker": [
+              728,
+              662
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              648,
+              548,
+              808,
+              776
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "raglan-sleeves",
+        "kind": "detail",
+        "label": "Raglan sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "One-piece sleeves extending to the neckline with diagonal seams from underarm to collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              282,
+              486,
+              866
+            ],
+            "marker": [
+              352,
+              385
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              178,
+              258,
+              623,
+              890
+            ],
+            "crop_garment": 0.673
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              282,
+              692,
+              866
+            ],
+            "marker": [
+              646,
+              385
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              372,
+              245,
+              834,
+              903
+            ],
+            "crop_garment": 0.67
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Sources put a second drawcord in the hem; the drawing shows a plain hem with no cord.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-65-field-jacket",
+        "tells": [
+          {
+            "feature": "Attached exterior hood",
+            "component_id": "drawcord-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              62,
+              335,
+              432
+            ],
+            "marker": [
+              272,
+              110
+            ],
+            "crop": [
+              131,
+              60,
+              412,
+              459
+            ],
+            "crop_garment": 0.58,
+            "crop_shared_with": [
+              "m-65-fishtail-parka/Attached hood"
+            ]
+          },
+          {
+            "feature": "Raglan sleeves",
+            "component_id": "raglan-sleeves",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              282,
+              486,
+              866
+            ],
+            "marker": [
+              352,
+              385
+            ],
+            "crop": [
+              178,
+              258,
+              623,
+              890
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-fishtail-parka",
+        "tells": [
+          {
+            "feature": "Straight back hem",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              892,
+              853,
+              938
+            ],
+            "marker": [
+              728,
+              920
+            ],
+            "crop": [
+              648,
+              772,
+              808,
+              1000
+            ],
+            "crop_garment": 0.713
+          },
+          {
+            "feature": "Attached hood",
+            "component_id": "drawcord-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              62,
+              335,
+              432
+            ],
+            "marker": [
+              272,
+              110
+            ],
+            "crop": [
+              131,
+              60,
+              412,
+              459
+            ],
+            "crop_garment": 0.58,
+            "crop_shared_with": [
+              "m-65-field-jacket/Attached exterior hood"
+            ]
+          },
+          {
+            "feature": "Four flapped front pockets",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              453,
+              386,
+              882
+            ],
+            "marker": [
+              203,
+              728
+            ],
+            "crop": [
+              79,
+              392,
+              471,
+              949
+            ],
+            "crop_garment": 0.813
+          }
+        ]
+      },
+      {
+        "garment_id": "anorak",
+        "tells": [
+          {
+            "feature": "Full-length front closure",
+            "component_id": "snap-storm-flap",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              282,
+              287,
+              937
+            ],
+            "marker": [
+              266,
+              598
+            ],
+            "crop": [
+              192,
+              495,
+              352,
+              722
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "hardshell-jacket",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 72.5,
+      "usage": {
+        "prompt": 4505,
+        "output": 1367,
+        "thinking": 9428
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Tan matte 60/40 cotton-nylon cloth over the whole outside: hood, body, raglan sleeves, the four flapped front pockets, the snap storm flap, the back zip pocket area and the cuff tabs. Snaps, the hood drawcord and its ends, zips and the hook-and-loop patches on the cuff tabs as drawn, neutral. The inside face of the hood: colour not named. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Tan 60/40 is the colour to start with"
+      },
+      {
+        "field": "summary",
+        "quote": "in matte 60/40 cotton-nylon cloth"
+      },
+      {
+        "field": "summary",
+        "quote": "Buy it long, roomy and in tan or navy"
+      }
+    ]
+  }
+}

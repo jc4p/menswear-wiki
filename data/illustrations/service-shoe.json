@@ -1,0 +1,610 @@
+{
+  "garment_id": "service-shoe",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: late Type III plain toe (most-reproduced version), ankle height, open lacing ~7 eyelets, flat composition sole, no rivets/cap",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          79,
+          278,
+          622,
+          726
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          668,
+          120,
+          894,
+          884
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "roughout-leather",
+        "kind": "fabric",
+        "label": "Roughout leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte textured tan roughout leather upper across the boot",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              435,
+              370,
+              550,
+              535
+            ],
+            "marker": [
+              495,
+              455
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              392,
+              345,
+              593,
+              560
+            ],
+            "crop_garment": 0.981
+          }
+        ]
+      },
+      {
+        "id": "composition-sole",
+        "kind": "sole",
+        "label": "Composition sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat molded rubber composition sole with a separate flat heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              88,
+              617,
+              614,
+              714
+            ],
+            "marker": [
+              310,
+              690
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              89,
+              619,
+              612,
+              712
+            ],
+            "refined": true,
+            "crop": [
+              235,
+              539,
+              471,
+              792
+            ],
+            "crop_garment": 0.639
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth unseamed toe box with no cap or stitching across it",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              102,
+              545,
+              255,
+              668
+            ],
+            "marker": [
+              175,
+              605
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              79,
+              500,
+              278,
+              713
+            ],
+            "crop_garment": 0.59
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              688,
+              148,
+              872,
+              395
+            ],
+            "marker": [
+              780,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              652,
+              135,
+              908,
+              408
+            ],
+            "crop_garment": 0.641
+          }
+        ]
+      },
+      {
+        "id": "cap-toe",
+        "kind": "toe",
+        "label": "Cap toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Boot has a plain toe with no stitched leather cap across the front",
+        "placements": []
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Derby quarters with seven pairs of eyelets sewn atop the vamp and open at the base",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              284,
+              342,
+              439,
+              536
+            ],
+            "marker": [
+              377,
+              456
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              276,
+              335,
+              452,
+              588
+            ],
+            "refined": true,
+            "crop": [
+              243,
+              313,
+              480,
+              565
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              723,
+              406,
+              822,
+              603
+            ],
+            "marker": [
+              775,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              698,
+              390,
+              852,
+              608
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              376,
+              893,
+              633
+            ],
+            "crop_garment": 0.744
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "double-buckle-boot",
+        "tells": [
+          {
+            "feature": "Ankle-height collar stopping just above the ankle bone with no tall buckled cuff",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              395,
+              315,
+              588,
+              430
+            ],
+            "marker": [
+              505,
+              365
+            ],
+            "crop": [
+              366,
+              239,
+              617,
+              506
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "chukka-boot/Higher ankle-length shaft than a low chukka",
+              "jump-boot/Ankle-height shaft rather than a tall 10-inch boot shaft"
+            ]
+          },
+          {
+            "feature": "Laces extending all the way up to the top of the collar",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              276,
+              335,
+              442,
+              545
+            ],
+            "marker": [
+              415,
+              391
+            ],
+            "crop": [
+              231,
+              308,
+              487,
+              581
+            ],
+            "crop_garment": 0.592,
+            "crop_shared_with": [
+              "desert-boot/Seven pairs of eyelets lacing high up the ankle rather than two or three"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "desert-boot",
+        "tells": [
+          {
+            "feature": "Seven pairs of eyelets lacing high up the ankle rather than two or three",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              276,
+              335,
+              442,
+              545
+            ],
+            "marker": [
+              398,
+              426
+            ],
+            "crop": [
+              231,
+              308,
+              487,
+              581
+            ],
+            "crop_garment": 0.592,
+            "crop_shared_with": [
+              "double-buckle-boot/Laces extending all the way up to the top of the collar"
+            ]
+          },
+          {
+            "feature": "Full rubber composition sole with a separate rubber heel",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              89,
+              619,
+              612,
+              712
+            ],
+            "marker": [
+              520,
+              675
+            ],
+            "crop": [
+              334,
+              545,
+              561,
+              786
+            ],
+            "crop_garment": 0.646,
+            "crop_shared_with": [
+              "moc-toe-work-boot/Full rubber sole with a separate heel instead of a wedge sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "chukka-boot",
+        "tells": [
+          {
+            "feature": "Higher ankle-length shaft than a low chukka",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              395,
+              315,
+              592,
+              475
+            ],
+            "marker": [
+              510,
+              385
+            ],
+            "crop": [
+              365,
+              258,
+              622,
+              532
+            ],
+            "crop_garment": 0.642,
+            "crop_shared_with": [
+              "double-buckle-boot/Ankle-height collar stopping just above the ankle bone with no tall buckled cuff",
+              "jump-boot/Ankle-height shaft rather than a tall 10-inch boot shaft"
+            ]
+          },
+          {
+            "feature": "Seven pairs of eyelets instead of two or three",
+            "component_id": "open-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              698,
+              390,
+              852,
+              608
+            ],
+            "marker": [
+              775,
+              495
+            ],
+            "crop": [
+              642,
+              357,
+              908,
+              641
+            ],
+            "crop_garment": 0.675
+          },
+          {
+            "feature": "Full composition rubber sole",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              89,
+              619,
+              612,
+              712
+            ],
+            "marker": [
+              310,
+              685
+            ],
+            "crop": [
+              238,
+              545,
+              465,
+              786
+            ],
+            "crop_garment": 0.646
+          }
+        ]
+      },
+      {
+        "garment_id": "jump-boot",
+        "tells": [
+          {
+            "feature": "Ankle-height shaft rather than a tall 10-inch boot shaft",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              395,
+              315,
+              592,
+              475
+            ],
+            "marker": [
+              510,
+              385
+            ],
+            "crop": [
+              365,
+              258,
+              622,
+              532
+            ],
+            "crop_garment": 0.642,
+            "crop_shared_with": [
+              "double-buckle-boot/Ankle-height collar stopping just above the ankle bone with no tall buckled cuff",
+              "chukka-boot/Higher ankle-length shaft than a low chukka"
+            ]
+          },
+          {
+            "feature": "Plain toe with no stitched toe cap",
+            "component_id": "plain-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              102,
+              545,
+              255,
+              668
+            ],
+            "marker": [
+              175,
+              605
+            ],
+            "crop": [
+              79,
+              500,
+              278,
+              713
+            ],
+            "crop_garment": 0.59
+          },
+          {
+            "feature": "Straight-breasted flat heel rather than an angled heel",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              445,
+              622,
+              612,
+              712
+            ],
+            "marker": [
+              530,
+              675
+            ],
+            "crop": [
+              420,
+              551,
+              637,
+              783
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "garment_id": "moc-toe-work-boot",
+        "tells": [
+          {
+            "feature": "Smooth plain toe without a raised U-shaped moc seam",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              688,
+              148,
+              872,
+              395
+            ],
+            "marker": [
+              780,
+              270
+            ],
+            "crop": [
+              652,
+              135,
+              908,
+              408
+            ],
+            "crop_garment": 0.641
+          },
+          {
+            "feature": "Full rubber sole with a separate heel instead of a wedge sole",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              89,
+              619,
+              612,
+              712
+            ],
+            "marker": [
+              520,
+              675
+            ],
+            "crop": [
+              334,
+              545,
+              561,
+              786
+            ],
+            "crop_garment": 0.646,
+            "crop_shared_with": [
+              "desert-boot/Full rubber composition sole with a separate rubber heel"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 63.5,
+      "usage": {
+        "prompt": 4181,
+        "output": 1228,
+        "thinking": 8344
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (plain-toe vamp, quarters, shaft and heel counter) in tan roughout leather, flesh side out, greased. The flat rubber sole and heel: colour not named, keep as drawn, neutral. Laces and eyelets as drawn, neutral. Inside of the shaft opening as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Start with the plain-toe version in tan, greased, under khaki chinos."
+      },
+      {
+        "field": "summary",
+        "quote": "flesh-side-out leather, a flat rubber sole"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Tan roughout with khaki and olive is the combination to beat."
+      }
+    ]
+  }
+}

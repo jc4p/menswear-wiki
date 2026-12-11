@@ -1,0 +1,127 @@
+{
+  "garment_id": "canvas-high-top",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:48:25+00:00",
+  "seconds": 96.3,
+  "usage": {
+    "prompt": 1351,
+    "output": 3299,
+    "thinking": 7601
+  },
+  "search_queries": [
+    "\"canvas\" \"leather\" \"1970s\" \"basketball\" \"All Star\" OR \"Superstar\" site:si.edu OR site:smithsonianmag.com OR site:books.google.com",
+    "\"Chuck Taylor, All Star\" Aamidor \"Non-Skid\" OR \"1917\" OR \"1932\" OR \"1921\"",
+    "\"Out of the Box: The Rise of Sneaker Culture\" \"Converse\" \"1917\" OR \"Non-Skid\" OR \"1934\" OR \"1932\"",
+    "\"Converse\" \"Non-Skid\" 1917 OR 1918 patent OR catalog OR trademark",
+    "\"SPALDING CANVAS TOP GYMNASIUM AND BASKET BALL SHOES\" OR \"No. HH\" \"Spalding\" \"canvas\"",
+    "site:patents.google.com \"US1938127\" OR \"1938127\" \"Whitman\"",
+    "\"United States Rubber\" \"Keds\" 1916 OR 1917 catalog OR trademark OR museum",
+    "\"PF Flyers\" \"1937\" OR \"1933\" \"Posture Foundation\" patent \"B.F. Goodrich\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "nike.com",
+      "url": "https://about.nike.com/en/magazine/converse-chuck-taylor-all-star-iconic-sneaker-true-history"
+    },
+    {
+      "title": "speedmuseum.org",
+      "url": "https://www.speedmuseum.org/exhibitions/out-of-the-box-the-rise-of-the-sneaker-culture/"
+    },
+    {
+      "title": "cbsnews.com",
+      "url": "https://www.cbsnews.com/pictures/the-rise-of-sneaker-culture/"
+    },
+    {
+      "title": "wikimedia.org",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/How_to_bowl_%28IA_howtobowl01newy%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "title": "scribd.com",
+      "url": "https://www.scribd.com/document/730906553/Dumbell-Exercises-Spalding"
+    },
+    {
+      "title": "converse.com",
+      "url": "https://www.converse.com/c/converse-history"
+    },
+    {
+      "title": "pfflyers.com",
+      "url": "https://pfflyers.com/pages/posture-foundation"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US2054151A/en"
+    },
+    {
+      "title": "thehenryford.org",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/41121?AssetId=THF723217"
+    },
+    {
+      "title": "kinokuniya.com",
+      "url": "https://usa.kinokuniya.com/products/9780253030061"
+    },
+    {
+      "title": "smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/innovation/how-chuck-taylor-taught-america-how-play-basketball-180960050/"
+    },
+    {
+      "title": "smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/innovation/how-chuck-taylor-taught-america-how-play-basketball-180960050/"
+    }
+  ],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Converse's maker archive (via Nike) and the Bata Shoe Museum's 'Out of the Box: The Rise of Sneaker Culture' exhibition confirm that Converse introduced its canvas-and-rubber Non-Skid/All Star basketball shoe in 1917 and that it set the enduring pattern for the type until leather basketball shoes took over in the 1970s. However, period A.G. Spalding & Bros. catalogs from 1914 and 1915 contradict the note's assumption that pre-1917 basketball shoes lacked canvas uppers, listing 'Spalding Canvas Top Gymnasium and Basket Ball Shoes, No. HH' with high-cut white canvas uppers and thick rubber soles.",
+      "suggested_text": "Converse brought out its canvas-and-rubber 'Non-Skid' basketball shoe in 1917, the shoe the Chuck Taylor All Star grew out of. Earlier rubber-soled basketball shoes existed—including Spalding's early-1900s leather models and its high-cut canvas-top basketball shoes advertised by 1914—but the 1917 Converse shoe set the lasting pattern for the type. Canvas high-tops were the standard basketball shoe until the 1970s, when players moved to leather. Converse still makes the All Star, and Keds and PF Flyers make similar shoes, so the type has no end date.",
+      "evidence": [
+        {
+          "title": "How to bowl (A.G. Spalding & Bros. catalog, prices in effect July 5, 1914) - Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/How_to_bowl_%28IA_howtobowl01newy%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+          "kind": "archive",
+          "says": "Lists 'Spalding Canvas Top Gymnasium and Basket Ball Shoes, No. HH. High cut, white canvas uppers' with thick white rubber soles as of July 1914."
+        },
+        {
+          "title": "The True History of the Chuck Taylor All Star - About Nike",
+          "url": "https://about.nike.com/en/magazine/converse-chuck-taylor-all-star-iconic-sneaker-true-history",
+          "kind": "maker",
+          "says": "Converse introduced its canvas-and-rubber 'Non-Skid' basketball shoe in 1917, establishing the leading performance basketball shoe silhouette for the next half-century."
+        },
+        {
+          "title": "Out of the Box: The Rise of Sneaker Culture - Speed Art Museum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXG-7WqLu0j3PSxDuMccYq_3XhJMFK8EWA-VCRWeCgp9dzz69Hh_urkfCO-kQZQCbuE3Oqywc7EG8so95t3ANKKX13c7J5mKU_17kJBq3l5bjpiyQsMPHw7wKwe15miizXjy4o6bWgP2eoo0OKmAQaJfIoVsWO2IXJgqo7om7zsgps_CpfmIxrggpVH3M=",
+          "kind": "museum",
+          "says": "Bata Shoe Museum / American Federation of Arts touring exhibition highlighting an original 1917 Converse All Star/Non Skid from the Converse Archives."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "The 1908 Malden founding, 1910 move into summer canvas shoes, 1917 Non-Skid debut, U.S. Rubber's 1916 Keds consolidation, and B.F. Goodrich/Hood Rubber's 1933 Posture Foundation patent (launched as PF Flyers in 1937) are well supported by maker archives, The Henry Ford Museum, and U.S. Patent 2,054,151. However, the intermediate dates and attributions remain disputed across authoritative sources: Converse's current history dates the brown 'All Star' naming to 1919, whereas the Bata Shoe Museum exhibition (citing Converse Archives) says both the brown All Star and white Non-Skid debuted in 1917; Abraham Aamidor's biography dates Chuck Taylor's hiring to 1921 while Smithsonian Magazine gives 1922; and Converse head archivist Sam Smallidge told Smithsonian Magazine that Taylor signed the contract adding his name in 1933, taking effect in 1934 (contradicting common 1923 and 1932 claims).",
+      "suggested_text": "The Converse Rubber Shoe Company of Malden, Massachusetts, founded in 1908 to make rubber galoshes, added canvas sports shoes in 1910 to keep its factory busy in summer. In 1917 it launched the 'Non-Skid', a canvas basketball shoe with a diamond-tread rubber sole marketed as the 'All-American Basket-Ball Shoe'; a dark brown canvas version became the 'All Star' (dated to 1917 in some museum records and to 1919 in Converse's current history). Chuck Taylor, a semi-pro player, joined Converse as a salesman in 1921–1922, promoted the shoe through clinics nationwide, and offered feedback on its development, though Converse's archivist notes no patent bears his name. He signed an agreement in 1933 to put his signature on the round ankle patch, which appeared in 1934 and gave the shoe its common name. U.S. Rubber's Keds (1916) and B.F. Goodrich's PF Flyers (1937, built on a 1933 patented arch-support insole) made the main rival canvas sneakers.",
+      "evidence": [
+        {
+          "title": "How Chuck Taylor Taught America How to Play Basketball - Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/innovation/how-chuck-taylor-taught-america-how-play-basketball-180960050/",
+          "kind": "writeup",
+          "says": "Quotes Converse head archivist Sam Smallidge that Taylor signed a contract to add his name in 1933, taking effect in 1934, and quotes biographer Abraham Aamidor on Taylor's promotional basketball clinics."
+        },
+        {
+          "title": "\"Keds-Dandy New Shoes for Fun-Loving Feet,\" 1917 - Henry Ford Museum",
+          "url": "https://www.thehenryford.org/collections/explore/artifact/41121?AssetId=THF723217",
+          "kind": "museum",
+          "says": "Documents that the United States Rubber Company consolidated its multiple shoe brands under the Keds name in 1916."
+        },
+        {
+          "title": "US2054151A - Unified sole arch support (Hyman L. Whitman, assignor to Hood Rubber Company, citing US Patent 1,938,127) - Google Patents",
+          "url": "https://patents.google.com/patent/US2054151A/en",
+          "kind": "spec",
+          "says": "Patented Sept. 15, 1936 as an improvement on Whitman's Dec. 5, 1933 U.S. Patent No. 1,938,127 for an arch supporter applied to rubber-soled canvas/tennis shoes, assigned to B.F. Goodrich subsidiary Hood Rubber Co."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "garment_id": "madras-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:31:27+00:00",
+  "seconds": 76.6,
+  "usage": {
+    "prompt": 1256,
+    "output": 3069,
+    "thinking": 4441
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Primary legal and newspaper records (such as United States v. McConnell, 1910, and 1920 US retail ads) confirm that turn-of-the-century 'madras shirting'—including the 1897 Sears, Roebuck catalog—referred to fine striped or figured cotton rather than Indian plaid. Brooks Brothers' own modern product pages conflict, variously dating its introduction of Indian madras to 1902 and the 1920s, while archival fashion surveys (such as Christopher Sharp in Ivy Style) find plaid madras resortwear first documented in Esquire in 1937 and at J. Press in 1939.",
+      "suggested_text": "While fine striped 'madras shirting' was sold in the US by the late 1890s (including in the 1897 Sears, Roebuck catalogue), brightly colored plaid Indian madras entered American resort wear in the 1920s and 1930s; Brooks Brothers' own copy variously dates its introduction to 1902 or the 1920s, and period fashion magazines such as Esquire began documenting plaid madras resortwear in the late 1930s. Plaid madras shirts became a mass summer fashion in the late 1950s and 1960s and are still made by most American and Ivy-minded shirtmakers.",
+      "evidence": [
+        {
+          "title": "United States v. McConnell (1 Ct. Cust. 73, Nov. 30, 1910)",
+          "url": "https://www.cetient.com/case/united-states-v-mcconnell-6728806",
+          "kind": "archive",
+          "says": "The US Court of Customs Appeals identifies imported shirting as 'cotton cloth, commonly called striped or madras shirting.'"
+        },
+        {
+          "title": "Lowell Courier-Citizen, Aug. 11, 1920, p. 3",
+          "url": "https://newspaperarchive.com/lowell-courier-citizen-evening-aug-11-1920-p-3/",
+          "kind": "archive",
+          "says": "Period US dry-goods ad offering 'Madras Shirting — In neat stripe patterns, fine grade.'"
+        },
+        {
+          "title": "Cotton Madras Pants — Brooks Brothers",
+          "url": "https://www.brooksbrothers.com/cotton-madras-pants/MR00720.html",
+          "kind": "maker",
+          "says": "States that 'In the 1920s, Brooks Brothers began importing the brightly colored plaid fabric' from Madras, though another Brooks Brothers shirt page cites 'the original Madras introduced in 1902.'"
+        },
+        {
+          "title": "Dye Another Day: The Spread of Madras Madness in the 20th Century — Ivy Style",
+          "url": "http://www.ivy-style.com/dye-another-day-the-spread-of-madras-madness-in-the-20th-century.html",
+          "kind": "writeup",
+          "says": "Notes that plain and striped madras appeared in the 1897 Sears catalog and 1919 NYT, while plaid madras resortwear first appeared in Esquire in 1937 and at J. Press in 1939."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1950s-60s Ivy League summer staple and the 'guaranteed to bleed' craze",
+      "verdict": "disputed",
+      "finding": "Accounts of the 1957–1958 Jacobson–Nair–Brooks Brothers shipment conflict on whether David Ogilvy, C.P. Krishnan Nair, or a Seventeen magazine caption coined 'guaranteed to bleed.' Crucially, pitching non-colorfast Indian madras dyes as a selling point predates 1958: David Ogilvy's 1954 print ad for Hathaway shirts already marketed fading in the wash and sun as giving the cloth 'a look of good breeding and maturity,' and by 1960–1966 'guaranteed to bleed' was widespread in US retail ads and press commentary.",
+      "suggested_text": "In the late 1950s madras became the Ivy summer shirt and then a national fad. Brooks Brothers, J. Press and Trimingham's in Bermuda sold rivers of it, and the running vegetable dyes were turned into a selling point: 'guaranteed to bleed' into softer colours. Popular accounts variably credit the slogan to a 1957–1958 shipment imported by William Jacobson from C.P. Krishnan Nair for Brooks Brothers, a Seventeen magazine feature, or adman David Ogilvy—though Ogilvy had already marketed non-colorfast Indian madras fading as a virtue in a 1954 Hathaway shirt ad. By the early-to-mid 1960s, 'guaranteed to bleed' was standard retail copy across American newspapers, and women's magazines and university extension bulletins were explaining how to wash it.",
+      "evidence": [
+        {
+          "title": "Check republic — Business Standard",
+          "url": "https://www.business-standard.com/article/beyond-business/check-republic-115061201252_1.html",
+          "kind": "writeup",
+          "says": "Quotes David Ogilvy's 1954 Hathaway India Madras ad stating that 'the natural dye-stuffs used by these Indian cottagers aren't completely colour-fast — they fade a little, with washing and sunshine,' giving the shirts 'a look of good breeding and maturity.'"
+        },
+        {
+          "title": "Madras madness in 20th Century US — Madras Musings (reprinting Ivy Style)",
+          "url": "https://madrasmusings.com/vol-26-no-11/madras-madness-in-20th-century-us/",
+          "kind": "writeup",
+          "says": "Quotes syndicated columnist Robert Ruark in 1960: 'My Madras shirts and shorts are guaranteed to \"bleed,\" another Madison Avenue dramatization of simple color instability.'"
+        },
+        {
+          "title": "The Plainsman, Nov. 21, 1962 — Auburn University Digital Collections",
+          "url": "https://cdm17353.contentdm.oclc.org/digital/collection/plainsman/id/1903/",
+          "kind": "archive",
+          "says": "1962 college newspaper retail ad advertising 'madras, guaranteed to bleed and mellow.'"
+        }
+      ]
+    }
+  ]
+}

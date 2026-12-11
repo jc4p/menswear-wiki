@@ -1,0 +1,115 @@
+{
+  "garment_id": "n-3b-parka",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:43:33+00:00",
+  "seconds": 115.1,
+  "usage": {
+    "prompt": 1379,
+    "output": 4549,
+    "thinking": 5436
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 4,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "EverySpec confirms that the N-3B specification was still being revised on December 9, 2003 (MIL-DTL-6279M, superseding MIL-P-6279L from 1993 and MIL-P-6279K from 1987). No 1950s MIL-J-6279A–C specification is archived online to pinpoint the exact introduction year—The Real McCoy's places the N-3B's arrival roughly two years after the 1951 N-3A, Heddels cites 1958, and Alpha Industries cites 1959 for its first DoD contract—so the claim's hedged 1950s development and late-1950s issue wording is well supported.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "MIL-DTL-6279 M DETAILED PARKA EXTREME COLD WEATHER TYPE - EverySpec",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-DTL/MIL-DTL-6279M_39241/",
+          "kind": "spec",
+          "says": "MIL-DTL-6279M, Detailed Specification: Parka, Extreme Cold Weather, Type N-3B, dated 09-DEC-2003, superseding MIL-P-6279L."
+        },
+        {
+          "title": "6 US Military Cold Weather Jackets - Heddels",
+          "url": "https://www.heddels.com/2019/01/6-us-military-cold-weather-jackets/",
+          "kind": "writeup",
+          "says": "States the USAF N-3B snorkel parka was originally issued in 1958 and remains in commercial production."
+        },
+        {
+          "title": "TYPE N-3A REAL McCOY MFG. CO. - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/type-n-3a-real-mccoy-mfg-co-_-navy",
+          "kind": "maker",
+          "says": "Notes the Air Force Blue N-3A succeeded the olive N-3 in 1951 and was made for only two years before the N-3B entered production."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Alpha Industries and other fashion N-3Bs",
+      "verdict": "no_better_source",
+      "finding": "Alpha Industries' product specifications directly confirm that its commercial N-3B parkas use a water-resistant 100% flight nylon shell, 100% polyester fill, synthetic fur hood trim, multiple colorways including black, and slimmer cuts. However, no canonical or technical source verifies that commercial versions are consistently less heavily insulated than military-issue N-3Bs, particularly since later military specifications (such as MIL-DTL-6279M) also transitioned from wool pile to polyester batting.",
+      "suggested_text": "Commercial versions with a water-resistant nylon shell, polyester fill, and a synthetic fur-trimmed hood. They are sold in black and other colours, often in slimmer contemporary cuts.",
+      "evidence": [
+        {
+          "title": "Men's N-3B Slim Fit Parka - Alpha Industries",
+          "url": "https://www.alphaindustries.com/products/mjn31210c1-mens-slim-fit-n-3b-parka",
+          "kind": "maker",
+          "says": "Lists a slim fit, water-resistant 100% flight nylon shell, 100% nylon lining, 100% polyester fill, and removable faux fur trim, offered in black and other colors."
+        },
+        {
+          "title": "MIL-DTL-6279M (PDF) - EverySpec",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-DTL/download.php?spec=MIL-DTL-6279M.039241.pdf",
+          "kind": "spec",
+          "says": "Specifies polyester batting interlining (A-A-55127, Type II, Class 4) and sage green outer shell (MIL-C-484 or MIL-C-43191) for late military-issue N-3B parkas."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[0] late 1970s-1980s Schoolkids in the northern US and Britain",
+      "verdict": "no_better_source",
+      "finding": "A V&A Museum of Childhood exhibition release (2008) confirms the 1970s 'snorkel' parka was a memorable childhood staple in Britain, and Mashable (2017) notes orange linings and fake fur trim as defining features of 1980s civilian snorkel parkas. However, no canonical sources or period catalogs were found to verify the specific anecdotes about Sears' schoolkid dominance, the orange lining turning grey, or British children confusing it with the mod fishtail parka.",
+      "suggested_text": "Inexpensive civilian 'snorkel parkas' with faux-fur hoods and bright orange quilted linings became a widespread winter coat for children and teenagers in the US and Britain during the 1970s and 1980s, sold through mass-market retailers such as Sears in the US and high-street chains in the UK.",
+      "evidence": [
+        {
+          "title": "Top to Toe: Fashion for Kids - V&A Museum of Childhood Press Release",
+          "url": "http://media.vam.ac.uk/media/documents/legacy_documents/file_upload/48729_file.pdf",
+          "kind": "museum",
+          "says": "Highlights the '1970s \"snorkel\" parka coat' among memorable British childhood must-haves in its children's fashion exhibition."
+        },
+        {
+          "title": "The 1980s did winter coats better than anyone else - Mashable",
+          "url": "https://mashable.com/article/1980s-winter-coats",
+          "kind": "writeup",
+          "says": "Notes that 'orange lining and fake fur trims were the defining characteristic of the 1980s snorkel parka.'"
+        },
+        {
+          "title": "England, my England | Gordon Burn - The Guardian",
+          "url": "https://www.theguardian.com/theobserver/2001/oct/21/life1.lifemagazine6",
+          "kind": "archive",
+          "says": "Quotes British artist George Shaw recalling wearing a snorkel parka as an adolescent in England."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1990s-2010s Japanese reproduction and street labels",
+      "verdict": "supported",
+      "finding": "Buzz Rickson's official Toyo Enterprise archive confirms its Type N-3B reproductions use 2/2 heavy nylon twill and 60% wool / 40% cotton pile interlining, and Heddels highlights both Buzz Rickson's and The Real McCoy's as key N-3B makers (with stockists confirming The Real McCoy's wool-pile interlining). Hypebeast documents WTAPS releasing N-3B parkas in 2011 and 2016 (alongside Alpha Industries N-3B collaborations by Japanese street labels such as mastermind JAPAN in 2012 and BAPE in 2017, as well as a WTAPS x Alpha Industries N-3B carried by END.), though Neighborhood's N-3B appears only in retailer/resale archives.",
+      "suggested_text": "In Japan, reproduction makers like Buzz Rickson's and The Real McCoy's copied early N-3Bs down to the nylon twill shell and wool-pile interlining. By the 2010s, Japanese street labels including WTAPS (both solo and with Alpha Industries) and Neighborhood made their own versions.",
+      "evidence": [
+        {
+          "title": "Lot No. BR14925 / Type N-3B “BUZZ RICKSON MFG. CO. SLENDER ORIGINAL SPEC.” - Toyo Enterprise",
+          "url": "https://www.buzzricksons.jp/news/3178/",
+          "kind": "maker",
+          "says": "Specifies 2/2 heavy nylon twill shell and '60% Wool 40% Cotton Pile' interlining for Buzz Rickson's Type N-3B reproduction."
+        },
+        {
+          "title": "WTAPS 2011 Fall/Winter N-3B Parka - Hypebeast",
+          "url": "https://hypebeast.com/2011/12/wtaps-2011-fallwinter-n-3b-parka",
+          "kind": "writeup",
+          "says": "Documents WTAPS releasing an N-3B parka in its Fall/Winter 2011 'Way of Life' collection."
+        },
+        {
+          "title": "WTAPS X Alpha Industries N-3B Parka Jacket - Lyst (END.)",
+          "url": "https://www.lyst.com/clothing/wtaps-x-alpha-industries-n-3b-parka-jacket-1/",
+          "kind": "retailer",
+          "says": "Lists the collaborative WTAPS x Alpha Industries N-3B parka stocked by END."
+        }
+      ]
+    }
+  ]
+}

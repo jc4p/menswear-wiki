@@ -1,0 +1,580 @@
+{
+  "id": "zoot-suit",
+  "name": "Zoot Suit",
+  "aka": [
+    "zoot",
+    "drapes",
+    "tacuche"
+  ],
+  "category": "tailoring",
+  "type": "suits",
+  "lineage": [
+    "tailoring",
+    "suit"
+  ],
+  "style_tags": [
+    "swing",
+    "chicano",
+    "tailored"
+  ],
+  "length": "thigh",
+  "formality": 3,
+  "summary": "A swing-era wool suit with every proportion pushed further: a long jacket with huge padded shoulders and a pinched waist, over high-waisted trousers with deep pleats that balloon at the knee and peg in hard at the ankle. It started among young Black men in Harlem's dance halls and became the uniform of Mexican American pachucos in wartime Los Angeles. Wear it in a dark striped cloth, with the hem pegged tight, and wear it knowing what it stands for.",
+  "era": {
+    "start_year": 1938,
+    "end_year": null,
+    "text": "The zoot grew out of the full-cut 'drape' suits worn in Harlem dance halls in the mid-to-late 1930s and spread across the US by about 1940-42. Wartime cloth rules from 1942 made new ones hard to buy, and the 1943 Zoot Suit Riots made it notorious. The craze faded after the war, by the early 1950s at the latest. It has no single originator. Tailors and shops still make zoot suits for Chicano celebrations, proms and weddings, so the type is still in production.",
+    "sources": [
+      "smithsonian-zoot",
+      "pbs-zoot-swag",
+      "lacma-zoot-blog",
+      "wikipedia-zoot-suit",
+      "peiss-p27",
+      "fullerton-observer-el-pachuco"
+    ],
+    "confidence": "disputed",
+    "note": "No one can date the first zoot. Smithsonian says it grew from Harlem drape suits of the mid-1930s; PBS (Lisby) says Harlem in the late 1930s; LACMA's curators say its exact origin is unknown and tie it to swing clubs of the 1930s and early 1940s. Wikipedia traces baggy comic suits back to 1920s Chitlin' Circuit comedians. A 1943 New York Times story (summarised by Peiss) credited the 'first' zoot to a suit ordered by a busboy in Gainesville, Georgia. 1938 stands for 'late 1930s'. On the end: PBS says it fell out of favour after the war; Smithsonian says the craze faded in the 1950s."
+  },
+  "origin": {
+    "text": "Nobody designed it. Young Black men in Harlem, and soon in Chicago, Detroit and other cities, took the fashionable full-cut drape suit and pushed every proportion further. Many bought ordinary suits two sizes too large and had them recut, or altered hand-me-downs at home, because tailoring was out of reach. Several men later claimed to have invented it, among them Chicago clothier and bandleader Harold C. Fox, New York tailors Charles Klein and Vito Bagnato, Memphis tailor Louis Lettes and Detroit retailer Nathan 'Toddy' Elkus. By one 1943 New York Times account, the first was ordered by a busboy in Gainesville, Georgia. The name comes from African American slang, probably a rhyming play on 'suit'.",
+    "sources": [
+      "smithsonian-zoot",
+      "pbs-zoot-swag",
+      "lacma-zoot-blog",
+      "wikipedia-zoot-suit",
+      "peiss-p27"
+    ],
+    "confidence": "disputed",
+    "note": "Smithsonian (citing Peiss) and LACMA say there was no single designer and the origin is unknown. Wikipedia lists the tailors who claimed credit; Fox himself said it 'came right off the street and out of the ghetto'. Peiss (p. 27) gives the Gainesville busboy story as reporter Meyer Berger's 1943 New York Times account, one origin story among several."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Dancing and being seen. The cut was meant for swing dancing like the jitterbug and Lindy hop: big armholes and a roomy jacket let the arms move, and the full trousers were narrowed at the ankle so a dancer's feet wouldn't catch in the cloth while spinning. Above all it was meant to be noticed, as extreme dandyism by young men who were otherwise ignored.",
+    "sources": [
+      "smithsonian-zoot",
+      "lacma-zoot-blog",
+      "pbs-zoot-swag"
+    ],
+    "confidence": "secondary",
+    "note": "LACMA's curators say the cut 'allowed for ease of movement while creating an image of extreme dandyism'. Smithsonian says the trousers were tapered so jitterbugging couples wouldn't trip. PBS (Lisby) credits the wider armholes and roomier trousers for letting performers move."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 40,
+    "max_f": 70,
+    "note": "A wool suit with a long jacket covers more of you than a normal suit, so it is warm. Fine from about 50-70 °F on its own. Near 40 °F you need an overcoat, and the long jacket and huge shoulders make that awkward. Above 70 °F it gets hot, especially in heavy gabardine; lighter tropical wool helps a little."
+  },
+  "components": {
+    "closure": [
+      "single-breasted-front",
+      "three-button-front",
+      "zip-fly"
+    ],
+    "pocket": [
+      "flap-pockets",
+      "welt-breast-pocket"
+    ],
+    "lapel": [
+      "notch-lapels",
+      "peak-lapels"
+    ],
+    "shoulder": [
+      "padded-shoulder"
+    ],
+    "fabric": [
+      "worsted-wool"
+    ],
+    "pattern": [
+      "pinstripe",
+      "chalk-stripe"
+    ],
+    "waistband": [
+      "high-rise",
+      "belt-loops",
+      "suspender-buttons"
+    ],
+    "leg": [
+      "pegged-leg"
+    ],
+    "detail": [
+      "pegged-sleeves",
+      "front-pleats",
+      "zoot-chain",
+      "fingertip-length-jacket"
+    ],
+    "vent": [
+      "ventless-back"
+    ],
+    "cuff": [
+      "sleeve-buttons",
+      "turn-ups"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Hepcat zoot (East Coast and Midwest)",
+      "years": "1930s-1940s",
+      "differences": "The Black jazz-club version from Harlem, Chicago and Detroit. Brighter colours and bold chalk stripes, often with a wide-brimmed 'floppy' hat and a long dangling chain.",
+      "sources": [
+        "wikipedia-zoot-suit",
+        "smithsonian-zoot"
+      ],
+      "confidence": "secondary",
+      "short_name": "Hepcat zoot",
+      "swatch": []
+    },
+    {
+      "name": "Pachuco zoot (Los Angeles and the Southwest)",
+      "years": "1930s-1940s",
+      "differences": "The Mexican American version, darker and more sober: black, charcoal grey, navy or brown, sharkskin or pinstripe, worn with a matching fedora or pork-pie hat.",
+      "sources": [
+        "wikipedia-zoot-suit"
+      ],
+      "confidence": "secondary",
+      "short_name": "Pachuco zoot",
+      "swatch": [
+        {
+          "name": "black",
+          "hex": "#1C1C1C",
+          "from_drawing": false
+        },
+        {
+          "name": "charcoal grey",
+          "hex": "#535355",
+          "from_drawing": true
+        },
+        {
+          "name": "navy",
+          "hex": "#1F2A44",
+          "from_drawing": false
+        },
+        {
+          "name": "brown",
+          "hex": "#5A4030",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Altered store suit vs. tailor-made zoot",
+      "years": "1940s",
+      "differences": "Many original zoots were ordinary ready-made suits bought two sizes too big and recut, so the jacket is long but the shoulders less extreme. A tailor-made zoot has its exaggerated shape built in. LACMA's 1940-42 example has crescent shoulder pads about 2 inches thick, a fitted waist, a long coat, wide pegged sleeves let out with contrasting gores, free-hanging flapped bag pockets that swung out when the wearer danced, four-button sleeve vents, no back vent on the pattern, and high-waisted trousers with deep pleats, a 17-inch zip fly and cuffs at a narrow pegged hem.",
+      "sources": [
+        "smithsonian-zoot",
+        "pbs-zoot-swag",
+        "lacma-zoot-pattern"
+      ],
+      "confidence": "secondary",
+      "note": "Smithsonian and PBS describe the bought-large-and-altered suits. The construction details come from LACMA's pattern sheet for its suit (M.2011.94a-b), which also notes later alterations to the sleeves and waist.",
+      "short_name": "Altered or tailor-made",
+      "swatch": []
+    },
+    {
+      "name": "Modern Chicano zoot suit",
+      "years": "1978-present",
+      "differences": "New-made suits in the 1940s pachuco shape, rented or bought for proms, weddings and Zoot Suit Riot memorials, usually sold as a full outfit with hat and chain.",
+      "sources": [
+        "fullerton-observer-el-pachuco",
+        "wikipedia-zoot-suit"
+      ],
+      "confidence": "secondary",
+      "note": "The Fullerton Observer piece is the shop's own 45th-anniversary announcement, so El Pachuco's founding in 1978 is its own claim. Wikipedia records zoots worn for proms and Chicano memorial events today.",
+      "short_name": "Modern Chicano zoot",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1930s-1940s",
+      "scene": "Harlem swing, hepcats and jazz bandleaders",
+      "text": "The zoot began in Harlem's ballrooms, worn for the Lindy hop, and spread from there to Italian American and Jewish American youths in New York. Cab Calloway, Count Basie and Lionel Hampton wore zoots on stage, and Calloway, in his 1944 Hepster's Dictionary, called it 'the ultimate in clothes. The only totally and truly American civilian suit.' He wore one in the film Stormy Weather (1943). It was worn with two-tone spectator shoes and a wide 'belly-warmer' tie. A young Malcolm X bought one on credit.",
+      "sources": [
+        "pbs-zoot-swag",
+        "ww2museum-zoot-riots",
+        "smithsonian-zoot",
+        "lacma-zoot-blog",
+        "ripm-hepsters-dictionary",
+        "wikipedia-zoot-suit"
+      ],
+      "confidence": "secondary",
+      "note": "The Calloway definition is in the 1944 edition of the Hepster's Dictionary, which RIPM Jazz reproduces ('the sixth edition since 1938'); Peiss also quotes it from the 1944 edition. Wikipedia's '1938' is the date of the first edition, and no source shows the entry was in it. Basie and Hampton from PBS and the National WWII Museum; Stormy Weather from Wikipedia; the spectators and belly-warmer tie from LACMA's display of its suit; Malcolm X from Smithsonian.",
+      "who": "Harlem swing, hepcats, bandleaders",
+      "short": "Born in Harlem's ballrooms; Cab Calloway called it 'the ultimate in clothes'."
+    },
+    {
+      "decades": "1940s",
+      "scene": "Pachucos and pachucas in Los Angeles",
+      "text": "The pachuco subculture of young Mexican Americans began in El Paso in the late 1930s and spread to Los Angeles, where the zoot became its uniform. Filipino American and Japanese American youths wore it too, and pachucas wore zoot trousers or their own versions. LA papers made 'zoot suiter' a code word for gang member, especially after the Sleepy Lagoon case of August 1942. Historians note that LA pachucos mostly called their suits 'drapes', the word from African American jive, rather than the caló 'tacuches'.",
+      "sources": [
+        "wikipedia-zoot-suit",
+        "ww2museum-zoot-riots",
+        "pbssocal-pachucos"
+      ],
+      "confidence": "secondary",
+      "who": "Pachucos and pachucas, Los Angeles",
+      "short": "The pachuco uniform; LA papers made 'zoot suiter' a code word for gang member."
+    },
+    {
+      "decades": "1942-1943",
+      "scene": "Wartime cloth rationing and the Zoot Suit Riots",
+      "text": "Wartime cloth rules hit the zoot head-on. The War Production Board's wool order M-73-a, issued on 2 March 1942 and in force from 30 March, capped a size 37 jacket at 29 3/4 inches long and trousers at 22 inches round the knee for a 32-inch waist, and banned trouser cuffs, pleats, patch pockets and vented or fancy backs. In September 1942 the board's clothing official Frank Walton declared that zoot suits broke the rules and announced an amendment aimed at them; the order that replaced M-73-a, L-224 of 26 October 1942, kept those limits and added an outright ban on 'high-rise' trousers. Wearing a zoot became a sign of not doing your bit. In June 1943, white sailors, soldiers and civilians in Los Angeles hunted down young Mexican American men, and some Black and Filipino men, stripping off their suits, beating them and burning the clothes, while police arrested the victims. Military officials ended the main violence by putting the city off limits to servicemen on 8 June. The City Council then debated making the zoot suit a jail offence, but no ban ever took effect.",
+      "sources": [
+        "federal-register-m73a",
+        "wpb-press-release-1942",
+        "federal-register-l224",
+        "lacma-zoot-blog",
+        "ww2museum-zoot-riots",
+        "latimes-riot-timeline",
+        "wikipedia-zoot-suit"
+      ],
+      "confidence": "disputed",
+      "note": "M-73-a as issued 2 March 1942 (Federal Register, 4 March 1942, pp. 1670-71; in force 30 March, and 30 May for tailors-to-the-trade and merchant tailors) has the jacket, knee, cuff, pleat, patch-pocket and back limits but no 'high-rise' clause. L-224 (Federal Register, 27 October 1942, issued 26 October) revokes M-73-a 'as amended April 27, 1942 and revised May 8, 1942 and July 10, 1942' the same day and adds the definition and ban of high-rise trousers. The WPB press release of 10-11 September 1942 (WPB-1833) quotes Walton announcing a zoot-suit amendment; LACMA dates the first restrictions to March 1942. Riot dates: the National WWII Museum ('five days'), the LA Times timeline and Wikipedia's Zoot Suit Riots article give 3-8 June; the LA Times records scattered clashes to about 10 June, Wikipedia's Zoot suit article says 'ten days', and PBS (Lisby) says '10 nights in May and June'. The ban is disputed: the National WWII Museum says the City Council banned zoot suits; the LA Times timeline says the council approved Norris Nelson's resolution but the ordinance never went into effect, and Wikipedia says no ordinance was ever passed.",
+      "who": "Cloth rationing, Zoot Suit Riots",
+      "short": "Cloth rules banned its pleats and high rise; in 1943 LA servicemen stripped Mexican American men."
+    },
+    {
+      "decades": "1940s",
+      "scene": "Abroad: Trinidad, Canada, France and beyond",
+      "text": "The look travelled. In Trinidad the 'saga boys' wore zoots as a rejection of British ideas of dress and manhood, and versions turned up in Canada, France, the Soviet Union and South Africa.",
+      "sources": [
+        "wikipedia-zoot-suit",
+        "smithsonian-zoot"
+      ],
+      "confidence": "secondary",
+      "who": "Trinidad, Canada, France, beyond",
+      "short": "Trinidad's 'saga boys' wore it to reject British ideas of dress and manhood."
+    },
+    {
+      "decades": "1970s-present",
+      "scene": "The Chicano Movement and Luis Valdez's Zoot Suit",
+      "text": "The Chicano Movement took the pachuco and his zoot as a symbol of pride and resistance; Cesar Chavez had worn one as a young man. In 1978 Luis Valdez wrote the play Zoot Suit, the first Chicano play on Broadway. Today zoots are worn for riot anniversaries, proms and weddings, and specialist shops such as El Pachuco in Fullerton, California (founded 1978) make and rent them.",
+      "sources": [
+        "wikipedia-zoot-suit",
+        "smithsonian-zoot",
+        "fullerton-observer-el-pachuco"
+      ],
+      "confidence": "secondary",
+      "note": "Valdez's play from Smithsonian. Chavez from Wikipedia (citing Bruns); El Pachuco's founding year is the shop's own claim.",
+      "who": "Chicano Movement, Luis Valdez",
+      "short": "A symbol of pride; Valdez's 1978 Zoot Suit was the first Chicano play on Broadway."
+    },
+    {
+      "decades": "1980s-1990s",
+      "scene": "Japanese designers and the swing revival",
+      "text": "In the 1980s Japanese avant-garde designers sent out swollen, oversized suiting that echoed its shape. The swing revival of roughly 1989-1998 brought the zoot back as nostalgia dress; the Cherry Poppin' Daddies' 1997 hit 'Zoot Suit Riot' mostly ignored the race history behind the name.",
+      "sources": [
+        "smithsonian-zoot",
+        "wikipedia-zoot-suit"
+      ],
+      "confidence": "secondary",
+      "who": "Japanese designers, swing revival",
+      "short": "The swing revival brought it back as nostalgia; 'Zoot Suit Riot' mostly ignored the history."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "drape-suit",
+      "relation": "derived_from",
+      "note": "The zoot exaggerated the London drape cut, with its full chest and shoulder blades, that was fashionable in the mid-1930s.",
+      "sources": [
+        "smithsonian-zoot",
+        "pbs-zoot-swag",
+        "lacma-zoot-pattern"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "zoot-suit-trousers",
+      "note": "The suit's own trousers, worn by zoot suiters of the early 1940s. LACMA's 1940-42 zoot suit (M.2011.94a-b) pairs the long jacket with high-waisted, deeply pleated trousers pegged to a narrow cuff, both in beige striped wool.",
+      "sources": [
+        "lacma-zoot-pattern",
+        "smithsonian-zoot"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "spectator-shoe",
+      "note": "LACMA displays its 1940-42 zoot suit with a pair of 1935-42 two-tone spectators and a belly-warmer tie.",
+      "sources": [
+        "lacma-zoot-blog"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "tab-collar-shirt",
+      "note": "The V&A's 1994 recreation of an early-1940s zoot outfit, modelled on Cab Calloway's suits in Stormy Weather (1943), puts a white cotton shirt with an exaggerated tab collar under the suit, with a bow tie and braces.",
+      "sources": [
+        "vam-zoot-shirt"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "drape-suit",
+      "how_to_tell_apart": "Look at the jacket length and the trouser hem. A drape suit has a normal hip-length jacket with soft fullness across the chest, and full trousers that hang straight to the shoe. A zoot jacket reaches mid-thigh or lower, the shoulders are padded far past the body, and the trousers balloon at the knee and then pinch in tight at the ankle.",
+      "sources": [
+        "pbs-zoot-swag",
+        "lacma-zoot-pattern",
+        "lacma-zoot-blog"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Hip length, soft chest fullness**, and full trousers straight to the shoe.",
+      "tell_component": "draped-chest"
+    },
+    {
+      "garment_id": "teddy-boy-suit",
+      "how_to_tell_apart": "Look at the shoulders and trousers. Both have a long jacket, but the Teddy boy's is an Edwardian-style cut, often trimmed with velvet, without the zoot's huge padded shoulders. The zoot's trousers are full and high-waisted, pegged in tight at the ankle.",
+      "sources": [
+        "wikipedia-zoot-suit",
+        "lacma-zoot-pattern"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A velvet collar** on a long Edwardian-style jacket, without the huge padded shoulders.",
+      "tell_component": "velvet-collar"
+    }
+  ],
+  "notable_makers": [
+    "Harold C. Fox (Chicago)",
+    "Charles Klein and Vito Bagnato (New York)",
+    "Louis Lettes (Memphis)",
+    "Nathan 'Toddy' Elkus (Detroit)",
+    "El Pachuco Zoot Suits (Fullerton, California)"
+  ],
+  "sources": [
+    {
+      "key": "lacma-zoot-blog",
+      "kind": "museum",
+      "title": "The Search for an Authentic Zoot Suit (LACMA Unframed, Sharon S. Takeda and Clarissa M. Esguerra, 2016)",
+      "url": "https://unframed.lacma.org/node/1691"
+    },
+    {
+      "key": "smithsonian-zoot",
+      "kind": "writeup",
+      "title": "A Brief History of the Zoot Suit (Alice Gregory, Smithsonian Magazine, April 2016)",
+      "url": "https://www.smithsonianmag.com/arts-culture/brief-history-zoot-suit-180958507/"
+    },
+    {
+      "key": "pbs-zoot-swag",
+      "kind": "writeup",
+      "title": "How the Zoot Suit Got So Much Swag (Darnell-Jamal Lisby, PBS American Experience, 2022)",
+      "url": "https://www.pbs.org/wgbh/amex/zoot/eng_sfeature/sf_zoot_text.html"
+    },
+    {
+      "key": "ww2museum-zoot-riots",
+      "kind": "museum",
+      "title": "The Zoot Suit Riots and Wartime Los Angeles (Stephanie Hinnershitz, The National WWII Museum, 2023)",
+      "url": "https://www.nationalww2museum.org/war/articles/zoot-suit-riots-and-wartime-los-angeles"
+    },
+    {
+      "key": "wikipedia-zoot-suit",
+      "kind": "writeup",
+      "title": "Zoot suit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zoot_suit"
+    },
+    {
+      "key": "peiss-p27",
+      "kind": "book",
+      "title": "Kathy Peiss, Zoot Suit: The Enigmatic Career of an Extreme Style (University of Pennsylvania Press, 2011), p. 27",
+      "url": "https://books.google.com/books?id=1ITTsyI6scQC&pg=PA27"
+    },
+    {
+      "key": "fullerton-observer-el-pachuco",
+      "kind": "maker",
+      "title": "El Pachuco Zoot Suits Celebrates 45 Years of Preserving Pachuco and Zoot Suit Culture in Fullerton (Fullerton Observer, 2023; the shop's anniversary announcement)",
+      "url": "https://fullertonobserver.com/2023/09/15/el-pachuco-zoot-suits-celebrates-45-years-of-preserving-pachuco-and-zoot-suit-culture-in-fullerton"
+    },
+    {
+      "key": "federal-register-l224",
+      "kind": "spec",
+      "title": "War Production Board, General Limitation Order L-224, Clothing for Men and Boys (Federal Register, vol. 7, no. 211, 27 October 1942, pp. 8648-8650)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1942-10-27/pdf/FR-1942-10-27.pdf"
+    },
+    {
+      "key": "wpb-press-release-1942",
+      "kind": "book",
+      "title": "War Production Board, Press Release WPB-1833 (10-11 September 1942): Frank Walton announces an amendment against wool 'zoot suits'",
+      "url": "https://books.google.com/books?id=6qxtnkzBre0C&q=%22zoot+suits%22+%22Frank+Walton%22+1942+September"
+    },
+    {
+      "key": "latimes-riot-timeline",
+      "kind": "writeup",
+      "title": "Christian Orozco, 'Where and how the Zoot Suit Riots swept across L.A.' (Los Angeles Times, 2 June 2023)",
+      "url": "https://www.latimes.com/california/list/zoot-suit-riot-timeline-sleepy-lagoon-murder-trial"
+    },
+    {
+      "key": "ripm-hepsters-dictionary",
+      "kind": "archive",
+      "title": "Cab Calloway's Hepster's Dictionary, 1944 edition (RIPM Jazz reproduction)",
+      "url": "https://ripmjazz.org/search-help/cab-calloways-hepsters-dictionary"
+    },
+    {
+      "key": "lacma-zoot-pattern",
+      "kind": "museum",
+      "title": "LACMA Costume and Textiles Pattern Project: Man's Zoot Suit, United States, 1940-42, M.2011.94a-b (Reigning Men)",
+      "url": "https://www-images.lacma.org/s3fs-public/module-uploads/Reigning_Men_Patterns_Zoot_Suit.pdf"
+    },
+    {
+      "key": "federal-register-m73a",
+      "kind": "spec",
+      "title": "War Production Board, General Conservation Order M-73-a, to Conserve the Supply of Wool Cloth Entering into the Production of Men's and Boys' Clothing (issued 2 March 1942), Federal Register 7 FR 1670-71 (4 March 1942)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1942-03-04/pdf/FR-1942-03-04.pdf"
+    },
+    {
+      "key": "pbssocal-pachucos",
+      "kind": "writeup",
+      "title": "Gerardo Licón, 'Pachucos: Not Just Mexican-American Males or Juvenile Delinquents' (PBS SoCal Artbound, 8 February 2017)",
+      "url": "https://www.pbssocal.org/shows/artbound/pachucos-not-just-mexican-american-males-or-juvenile-delinquents"
+    },
+    {
+      "key": "vam-zoot-shirt",
+      "kind": "museum",
+      "title": "V&A, Shirt, white cotton, Chris Ruocco Tailors (from 1943 design), London, 1994, part of a recreated zoot suit outfit for 'Streetstyle' (O138265)",
+      "url": "https://collections.vam.ac.uk/item/O138265/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In Harlem's dance halls in the 1930s, young Black men took the fashionable full-cut drape suit and pushed every proportion further, often buying ordinary suits two sizes too big and having them recut.[^smithsonian-zoot][^pbs-zoot-swag] Big armholes let the arms swing in the Lindy hop, and the trousers pinched in at the ankle so a spinning dancer's feet wouldn't catch.[^smithsonian-zoot][^pbs-zoot-swag][^lacma-zoot-blog] Sources disagree on when the first one appeared, and several tailors later claimed the credit.[^lacma-zoot-blog][^wikipedia-zoot-suit][^peiss-p27]\n\nCab Calloway wore one on stage and called it 'the ultimate in clothes'.[^pbs-zoot-swag][^ripm-hepsters-dictionary] In Los Angeles it became the uniform of young Mexican American pachucos.[^wikipedia-zoot-suit][^ww2museum-zoot-riots] Then the war made it a provocation. From 1942 the War Production Board's cloth rules capped jacket length, banned pleats and cuffs, and finally banned high-rise trousers outright.[^federal-register-m73a][^wpb-press-release-1942][^federal-register-l224] In June 1943 servicemen and civilians in Los Angeles hunted down young Mexican American men, stripped off their suits and burned them.[^ww2museum-zoot-riots][^latimes-riot-timeline]\n\nThe Chicano Movement took it back as a badge of pride, and in 1978 Luis Valdez put it at the centre of Zoot Suit, the first Chicano play on Broadway.[^smithsonian-zoot][^wikipedia-zoot-suit] Shops still make and rent them for proms, weddings and riot anniversaries.[^wikipedia-zoot-suit][^fullerton-observer-el-pachuco]",
+    "fit": "A zoot needs a strong V and a tight peg. The shoulders go well past your own, but the waist has to come in hard and the sleeve has to fall clean from the pad, or the jacket goes boxy and you look like you're wearing your father's suit. Fingertip length or a little below is enough; knee-length jackets swallow anyone under six foot.\n\nThe trousers sit above the natural waist on braces, with deep pleats and plenty of room through the thigh and knee, and then narrow sharply to a turned-up hem that rests on the shoe with no break. Leave the legs full to the floor and you have an oversized suit, not a zoot. Do the fitting in the shoes you'll wear, raise your arms and kick: the jacket shouldn't ride up and the knees shouldn't pull.",
+    "wearing": "It's an occasion suit: a wedding, a prom, a swing night, a Chicano celebration or riot anniversary. It carries Black and Mexican American history. Don't wear it as a joke; it looks cheap and lands badly. Stick to the pachuco palette: charcoal, black, navy or brown, ideally with a chalk stripe. It looks sharp and serious anywhere. Keep bright mustard, purple or red for a dance floor or a stage.\n\nPut a white or pale [[spread-collar-dress-shirt]] under it with a wide tie in a strong colour; a skinny tie looks lost under those lapels. A wide-brimmed hat finishes it, and one long chain looped to the knee is enough. Shoes should be polished leather with some weight, because the pegged hem frames them: two-tone [[spectator-shoe]]s are best, a black cap-toe [[oxford-shoe]] is the quieter choice, and sneakers kill it. Wear dark socks that match the trousers, never no socks.",
+    "keep": [
+      "A long jacket, well below the hip, with padded shoulders extended past the wearer's own and a waist that comes in hard.",
+      "High-rise trousers with deep pleats, full at the knee and pegged tight at a turned-up ankle with no break.",
+      "Jacket and trousers in the same cloth, worn together."
+    ],
+    "fine_to_change": [
+      "Any suiting colour, but dark with a stripe looks best; bright shades are for the dance floor.",
+      "Notch or peak lapels: peaks suit the big shoulders better.",
+      "A jacket at fingertip length rather than the knee, which suits most people better.",
+      "Lighter tropical wool, a belt instead of braces, and no chain or hat for a quieter version."
+    ],
+    "no_longer": [
+      "Trousers that hang straight and full to the shoe lose the silhouette, and with a hip-length jacket it's a [[drape-suit]].",
+      "A narrow Edwardian jacket with a velvet collar over skinny trousers is a [[teddy-boy-suit]].",
+      "A normal-length jacket over slim modern trousers leaves only a big-shouldered suit."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Zoot Suit",
+      "card_line": "A long, padded-shoulder swing suit over high trousers pegged at the ankle.",
+      "hero_mode": "rings",
+      "origin_short": "Nobody designed it. Young Black men in Harlem's dance halls took the full-cut drape suit and pushed every proportion further, often recutting ordinary suits bought two sizes too big.",
+      "wear_short": "An occasion suit that carries Black and Mexican American history. Wear it in charcoal, black, navy or brown, ideally chalk-striped and pegged tight at the hem, and know what it stands for.",
+      "formality_note": "For weddings, proms, swing nights and Chicano celebrations.",
+      "weather_note": "Warm: fine about 50-70°F; an overcoat near 40°F is awkward.",
+      "third_fact_value": "Notch or peak lapels",
+      "third_fact_note": "Single-breasted front on a long jacket with padded shoulders.",
+      "era_note": "Out of 1930s Harlem dance halls, and made for proms and weddings.",
+      "fit_rule": "Shoulders past your own, the waist in hard; trousers full at the knee, pegged tight at the ankle.",
+      "wearing_rule": "Dark striped cloth, a pale shirt, a wide strong tie, polished spectators, dark socks. Never as a joke.",
+      "buying_rule": "A long jacket with big padded shoulders and a hard waist, over high, pleated, pegged trousers of the same cloth.",
+      "signature": "**Huge padded shoulders** and trousers pegged tight at the ankle.",
+      "anatomy": [
+        {
+          "component_id": "padded-shoulder",
+          "label": "Huge padded shoulders",
+          "note": "Well past your own, with the sleeve falling clean from the pad."
+        },
+        {
+          "component_id": "pegged-sleeves",
+          "label": "Pegged sleeves",
+          "note": "Wide at the armhole so the arms swing in the Lindy hop, narrowing to a close wrist."
+        },
+        {
+          "component_id": "front-pleats",
+          "label": "Deep front pleats",
+          "note": "Real room through the thigh and knee, then a sharp narrowing to a turned-up hem."
+        },
+        {
+          "component_id": "suspender-buttons",
+          "label": "Brace buttons",
+          "note": "The trousers sit above the natural waist on braces; a belt is fine for a quieter version."
+        },
+        {
+          "component_id": "zoot-chain",
+          "label": "Long chain",
+          "note": "One chain looped to the knee is enough; leave it off for a quieter version."
+        },
+        {
+          "component_id": "peak-lapels",
+          "label": "Peak lapels",
+          "note": "Peaks suit the big shoulders better; notch lapels are fine too."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "zip-fly",
+          "label": "Zip fly",
+          "note": "LACMA's tailor-made example has a 17-inch zip fly."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Shoulders past your own",
+          "component_id": "padded-shoulder"
+        },
+        {
+          "label": "Waist comes in hard",
+          "at": {
+            "view": 0,
+            "point": [
+              140,
+              500
+            ]
+          }
+        },
+        {
+          "label": "Pegged tight at the ankle"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Shirt & tie",
+          "works": "A white or pale [[spread-collar-dress-shirt]] with a wide tie in a strong colour.",
+          "avoid": "A skinny tie, which looks lost under those lapels."
+        },
+        {
+          "slot": "Trousers",
+          "works": "The suit's own, above the natural waist on braces, turned up and resting on the shoe with no break.",
+          "avoid": "Legs left full to the floor: an oversized suit, not a zoot."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Two-tone [[spectator-shoe]]s are best; a black cap-toe [[oxford-shoe]] is quieter. Dark socks matching the trousers.",
+          "avoid": "Sneakers, or no socks."
+        },
+        {
+          "slot": "Colour",
+          "works": "The pachuco palette: charcoal, black, navy or brown, ideally with a chalk stripe.",
+          "avoid": "Bright mustard, purple or red away from a dance floor or stage."
+        },
+        {
+          "slot": "Occasion",
+          "works": "A wedding, a prom, a swing night, a Chicano celebration or riot anniversary.",
+          "avoid": "As a joke, where it looks cheap and lands badly."
+        },
+        {
+          "slot": "Hat & chain",
+          "works": "A wide-brimmed hat finishes it; one long chain looped to the knee is enough."
+        }
+      ],
+      "outfit": [
+        "spread-collar-dress-shirt",
+        "spectator-shoe"
+      ],
+      "timeline_origin": {
+        "who": "Harlem dance halls",
+        "short": "Young Black men push the drape suit's proportions further for the Lindy hop."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Peg the trousers tight at the ankle."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

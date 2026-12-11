@@ -1,0 +1,424 @@
+{
+  "garment_id": "gingham-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: button-down collar (classic over the spread-collar version), CF button placket, one open patch chest pocket, back box pleat, button cuffs, shirttail hem; gingham shown as a light grid",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          45,
+          73,
+          488,
+          927
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          513,
+          74,
+          955,
+          927
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-down-collar",
+        "kind": "collar",
+        "label": "Button-down collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Pointed collar with small buttons securing the tips to the shirt front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              88,
+              324,
+              243
+            ],
+            "marker": [
+              239,
+              216
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              210,
+              88,
+              323,
+              243
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              52,
+              346,
+              279
+            ],
+            "crop_garment": 0.74
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              675,
+              89,
+              792,
+              149
+            ],
+            "marker": [
+              734,
+              118
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              676,
+              91,
+              792,
+              148
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              22,
+              814,
+              250
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front placket with seven evenly spaced buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              188,
+              278,
+              886
+            ],
+            "marker": [
+              266,
+              466
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              425,
+              346,
+              653
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Open-top pentagonal patch pocket sewn onto the left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              296,
+              348,
+              363,
+              486
+            ],
+            "marker": [
+              330,
+              415
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              250,
+              303,
+              410,
+              531
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "gingham",
+        "kind": "pattern",
+        "label": "Gingham",
+        "visible": true,
+        "status": "global",
+        "reason": "Even two-colour check of alternating dyed and white stripes forming solid squares throughout",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              350,
+              245,
+              550
+            ],
+            "marker": [
+              205,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              114,
+              320,
+              296,
+              580
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Rounded shirt cuffs fastened with a single button at each wrist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              53,
+              788,
+              116,
+              876
+            ],
+            "marker": [
+              84,
+              832
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              38,
+              693,
+              198,
+              920
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              788,
+              583,
+              875
+            ],
+            "marker": [
+              548,
+              831
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              500,
+              683,
+              660,
+              911
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved lower hem rising at the side seams and dipping longer at front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              835,
+              391,
+              912
+            ],
+            "marker": [
+              315,
+              877
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              760,
+              344,
+              988
+            ],
+            "crop_garment": 0.644
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              835,
+              859,
+              912
+            ],
+            "marker": [
+              734,
+              905
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              654,
+              760,
+              814,
+              988
+            ],
+            "crop_garment": 0.643
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "madras-shirt",
+        "tells": [
+          {
+            "feature": "Even-interval two-colour square check blocks rather than uneven multi-colour bands",
+            "component_id": "gingham",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              350,
+              245,
+              550
+            ],
+            "marker": [
+              205,
+              450
+            ],
+            "crop": [
+              114,
+              320,
+              296,
+              580
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "tattersall-shirt/Solid square blocks of colour rather than thin crossing lines on a pale ground"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "flannel-shirt",
+        "tells": []
+      },
+      {
+        "garment_id": "tattersall-shirt",
+        "tells": [
+          {
+            "feature": "Solid square blocks of colour rather than thin crossing lines on a pale ground",
+            "component_id": "gingham",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              350,
+              245,
+              550
+            ],
+            "marker": [
+              205,
+              450
+            ],
+            "crop": [
+              114,
+              320,
+              296,
+              580
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "madras-shirt/Even-interval two-colour square check blocks rather than uneven multi-colour bands"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 45.0,
+      "usage": {
+        "prompt": 4104,
+        "output": 806,
+        "thinking": 5456
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Small blue-and-white gingham over the whole shirt: body, sleeves, button-down collar, cuffs, placket, chest pocket and back yoke. The check follows the grid lines already in the drawing, kept small, even and regular: white squares, mid-blue squares, and a darker blue square where the blue stripes cross. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "The best version is blue and white, small check, button-down"
+      },
+      {
+        "field": "summary",
+        "quote": "an even check of one colour and white, woven from dyed yarns so the crossings make a darker middle tone"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "An even check of one colour plus white, with a darker square where the coloured stripes cross"
+      }
+    ]
+  }
+}

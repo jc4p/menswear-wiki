@@ -1,0 +1,698 @@
+{
+  "garment_id": "footbed-sandal",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: two-strap (Arizona) open-back slide, two metal buckle straps, contoured footbed with toe ridge and heel cup, shallow-tread EVA outsole, open toe. Note: top view buckles sit on viewer's right (inner side of a left shoe); minor.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          74,
+          344,
+          627,
+          672
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          669,
+          105,
+          926,
+          895
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell birko-flor / oil-tanned-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              300,
+              550,
+              500,
+              628
+            ],
+            "marker": [
+              400,
+              590
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              305,
+              488,
+              495,
+              690
+            ],
+            "crop_garment": 0.813,
+            "crop_shared_with": [
+              "birko-flor"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "birko-flor"
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "straps are smooth leather rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "nubuck-leather",
+        "kind": "fabric",
+        "label": "Nubuck leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "straps show smooth leather sheen rather than sanded nubuck",
+        "placements": []
+      },
+      {
+        "id": "birko-flor",
+        "kind": "fabric",
+        "label": "Birko-Flor",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell birko-flor / oil-tanned-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              300,
+              550,
+              500,
+              628
+            ],
+            "marker": [
+              400,
+              590
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              305,
+              488,
+              495,
+              690
+            ],
+            "crop_garment": 0.813,
+            "crop_shared_with": [
+              "oil-tanned-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "oil-tanned-leather"
+        ]
+      },
+      {
+        "id": "cemented-sole",
+        "kind": "construction",
+        "label": "Cemented sole",
+        "visible": true,
+        "status": "global",
+        "reason": "outsole glued cleanly to footbed and upper with no stitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              200,
+              612,
+              415,
+              658
+            ],
+            "marker": [
+              305,
+              632
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              225,
+              550,
+              385,
+              720
+            ],
+            "crop_garment": 0.628
+          }
+        ]
+      },
+      {
+        "id": "contoured-footbed",
+        "kind": "sole",
+        "label": "Contoured footbed",
+        "visible": true,
+        "status": "local",
+        "reason": "molded cork footbed with raised toe bar, arch contours, and heel cup",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              456,
+              494,
+              618,
+              619
+            ],
+            "marker": [
+              575,
+              575
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              85,
+              492,
+              616,
+              631
+            ],
+            "refined": true,
+            "crop": [
+              428,
+              444,
+              639,
+              669
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "open-back-slide"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              696,
+              348,
+              892,
+              486
+            ],
+            "marker": [
+              785,
+              415
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              684,
+              118,
+              898,
+              882
+            ],
+            "refined": true,
+            "crop": [
+              667,
+              281,
+              921,
+              553
+            ],
+            "crop_garment": 0.85
+          }
+        ]
+      },
+      {
+        "id": "eva-outsole",
+        "kind": "sole",
+        "label": "EVA outsole",
+        "visible": true,
+        "status": "local",
+        "reason": "dark molded foam outsole with shallow serrated tread under the footbed",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              395,
+              612,
+              565,
+              655
+            ],
+            "marker": [
+              480,
+              636
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              84,
+              573,
+              616,
+              659
+            ],
+            "refined": true,
+            "crop": [
+              400,
+              548,
+              560,
+              719
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "open-toe",
+        "kind": "toe",
+        "label": "Open toe",
+        "visible": true,
+        "status": "local",
+        "reason": "uncovered toe bed extending in front of the forefoot strap",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              85,
+              514,
+              202,
+              595
+            ],
+            "marker": [
+              145,
+              545
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              64,
+              469,
+              224,
+              640
+            ],
+            "crop_garment": 0.654
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              684,
+              118,
+              896,
+              285
+            ],
+            "marker": [
+              775,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              673,
+              77,
+              907,
+              326
+            ],
+            "crop_garment": 0.622
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "laceless slip-on entry held by two adjustable straps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              240,
+              435,
+              485,
+              570
+            ],
+            "marker": [
+              315,
+              528
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              203,
+              333,
+              522,
+              672
+            ],
+            "crop_garment": 0.627
+          }
+        ]
+      },
+      {
+        "id": "open-back-slide",
+        "kind": "upper",
+        "label": "Open-back slide",
+        "visible": true,
+        "status": "local",
+        "reason": "open heel with no back strap or heel counter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              445,
+              485,
+              616,
+              615
+            ],
+            "marker": [
+              550,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              436,
+              449,
+              625,
+              651
+            ],
+            "crop_garment": 0.679,
+            "crop_shared_with": [
+              "contoured-footbed"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              698,
+              535,
+              886,
+              882
+            ],
+            "marker": [
+              790,
+              815
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              590,
+              556,
+              886,
+              872
+            ],
+            "crop_garment": 0.56
+          }
+        ]
+      },
+      {
+        "id": "buckle-straps",
+        "kind": "upper",
+        "label": "Buckle straps",
+        "visible": true,
+        "status": "local",
+        "reason": "two wide leather straps across the forefoot and instep with rectangular metal pin buckles",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              310,
+              357,
+              480,
+              549
+            ],
+            "marker": [
+              370,
+              452
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              278,
+              332,
+              512,
+              582
+            ],
+            "crop_garment": 0.593,
+            "primary_reason": "anatomy close-up distinct from contoured-footbed, eva-outsole, open-back-slide"
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              680,
+              253,
+              916,
+              403
+            ],
+            "marker": [
+              855,
+              334
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              645,
+              164,
+              951,
+              492
+            ],
+            "crop_garment": 0.679
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "sport-sandal",
+        "tells": [
+          {
+            "feature": "straps with metal buckles",
+            "component_id": "buckle-straps",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              680,
+              253,
+              916,
+              403
+            ],
+            "marker": [
+              855,
+              334
+            ],
+            "crop": [
+              645,
+              164,
+              951,
+              492
+            ],
+            "crop_garment": 0.679,
+            "crop_shared_with": [
+              "huarache/plain, wide straps"
+            ]
+          },
+          {
+            "feature": "shaped cork footbed",
+            "component_id": "contoured-footbed",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              85,
+              492,
+              616,
+              631
+            ],
+            "marker": [
+              575,
+              575
+            ],
+            "crop": [
+              339,
+              372,
+              627,
+              679
+            ],
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "huarache/thick, shaped cork footbed"
+            ]
+          },
+          {
+            "feature": "raised toe bar",
+            "component_id": "contoured-footbed",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              708,
+              188,
+              845,
+              275
+            ],
+            "marker": [
+              765,
+              230
+            ],
+            "crop": [
+              687,
+              137,
+              866,
+              326
+            ],
+            "crop_garment": 0.935,
+            "crop_shared_with": [
+              "huarache/raised ridge under the toes"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "huarache",
+        "tells": [
+          {
+            "feature": "plain, wide straps",
+            "component_id": "buckle-straps",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              680,
+              253,
+              916,
+              403
+            ],
+            "marker": [
+              755,
+              312
+            ],
+            "crop": [
+              645,
+              164,
+              951,
+              492
+            ],
+            "crop_garment": 0.679,
+            "crop_shared_with": [
+              "sport-sandal/straps with metal buckles"
+            ]
+          },
+          {
+            "feature": "thick, shaped cork footbed",
+            "component_id": "contoured-footbed",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              85,
+              492,
+              616,
+              631
+            ],
+            "marker": [
+              575,
+              575
+            ],
+            "crop": [
+              339,
+              372,
+              627,
+              679
+            ],
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "sport-sandal/shaped cork footbed"
+            ]
+          },
+          {
+            "feature": "raised ridge under the toes",
+            "component_id": "contoured-footbed",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              708,
+              188,
+              845,
+              275
+            ],
+            "marker": [
+              765,
+              230
+            ],
+            "crop": [
+              687,
+              137,
+              866,
+              326
+            ],
+            "crop_garment": 0.935,
+            "crop_shared_with": [
+              "sport-sandal/raised toe bar"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 88.5,
+      "usage": {
+        "prompt": 4354,
+        "output": 1479,
+        "thinking": 11733
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Brown oiled leather for both wide straps. The two buckles in plain metal. The thick contoured footbed, top surface and visible edge, in natural cork. The thin outsole as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with brown oiled leather"
+      },
+      {
+        "field": "summary",
+        "quote": "Get the two-strap in brown oiled leather or dark suede"
+      },
+      {
+        "field": "summary",
+        "quote": "on a thick cork footbed"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "each with its own metal buckle"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "The visible cork edge above a thin outsole."
+      }
+    ]
+  }
+}

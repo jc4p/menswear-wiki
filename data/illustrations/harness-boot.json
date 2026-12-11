@@ -1,0 +1,591 @@
+{
+  "garment_id": "harness-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: tall pull-on shaft, square toe, harness straps meeting at O-rings on both sides of the ankle, pull tabs (front and back), welted lug sole, no laces.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          126,
+          75,
+          574,
+          925
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          648,
+          75,
+          836,
+          925
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, supple dark grey-brown leather with soft creasing across the shaft and vamp",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              465,
+              240,
+              535,
+              460
+            ],
+            "marker": [
+              500,
+              350
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              409,
+              221,
+              591,
+              479
+            ],
+            "crop_garment": 0.73
+          }
+        ]
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "Prominent stitched welt strip running around the perimeter between upper and outsole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              198,
+              834,
+              315,
+              871
+            ],
+            "marker": [
+              255,
+              858
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              139,
+              776,
+              552,
+              872
+            ],
+            "refined": true,
+            "crop": [
+              176,
+              742,
+              336,
+              970
+            ],
+            "crop_garment": 0.695
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              654,
+              205,
+              680,
+              345
+            ],
+            "marker": [
+              665,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              657,
+              90,
+              826,
+              560
+            ],
+            "refined": true,
+            "crop": [
+              602,
+              161,
+              762,
+              389
+            ],
+            "crop_garment": 0.627,
+            "primary_reason": "anatomy close-up distinct from lug-sole, square-toe, harness-ring-strap, pull-tabs"
+          }
+        ]
+      },
+      {
+        "id": "composition-sole",
+        "kind": "sole",
+        "label": "Composition sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Boot has a chunky lugged rubber outsole rather than a flat composition sole",
+        "placements": []
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thick rubber outsole and low heel with chunky lug tread blocks",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              195,
+              854,
+              355,
+              911
+            ],
+            "marker": [
+              275,
+              892
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              135,
+              795,
+              553,
+              910
+            ],
+            "refined": true,
+            "crop": [
+              195,
+              767,
+              355,
+              995
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "square-toe",
+        "kind": "toe",
+        "label": "Square toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Broad, flat-fronted squared toe profile clearly visible from above and the side",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              146,
+              728,
+              250,
+              845
+            ],
+            "marker": [
+              190,
+              772
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              118,
+              673,
+              278,
+              900
+            ],
+            "crop_garment": 0.598
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              662,
+              90,
+              818,
+              235
+            ],
+            "marker": [
+              740,
+              155
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              654,
+              39,
+              826,
+              284
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "Open tubular shaft with unbroken vamp and no laces, zips, or adjustable buckles",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              353,
+              320,
+              438,
+              550
+            ],
+            "marker": [
+              395,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              290,
+              286,
+              501,
+              584
+            ],
+            "crop_garment": 0.707
+          }
+        ]
+      },
+      {
+        "id": "harness-ring-strap",
+        "kind": "upper",
+        "label": "Harness ring strap",
+        "visible": true,
+        "status": "local",
+        "reason": "Fixed leather straps around instep, heel, and ankle meeting at metal O-rings on the sides",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              552,
+              547,
+              808
+            ],
+            "marker": [
+              441,
+              624
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              293,
+              476,
+              580,
+              884
+            ],
+            "crop_garment": 0.796
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              663,
+              468,
+              817,
+              705
+            ],
+            "marker": [
+              740,
+              495
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              632,
+              432,
+              848,
+              741
+            ],
+            "crop_garment": 0.671
+          }
+        ]
+      },
+      {
+        "id": "pull-tabs",
+        "kind": "upper",
+        "label": "Pull tabs",
+        "visible": true,
+        "status": "local",
+        "reason": "Leather pull loops stitched at the side seams and rear top edge of the shaft",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              425,
+              138,
+              470,
+              305
+            ],
+            "marker": [
+              448,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              368,
+              108,
+              528,
+              335
+            ],
+            "crop_garment": 0.82
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              865,
+              757,
+              910
+            ],
+            "marker": [
+              738,
+              888
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              658,
+              706,
+              818,
+              934
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "engineer-boot",
+        "tells": [
+          {
+            "feature": "Fixed straps meeting at a metal ring on the ankle with no adjustable buckle",
+            "component_id": "harness-ring-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              552,
+              547,
+              808
+            ],
+            "marker": [
+              441,
+              624
+            ],
+            "crop": [
+              293,
+              476,
+              580,
+              884
+            ],
+            "crop_garment": 0.796,
+            "crop_shared_with": [
+              "cowboy-boot/Ring-and-strap harness around the ankle"
+            ]
+          },
+          {
+            "feature": "Pull tabs at the top of the shaft instead of a buckled top strap",
+            "component_id": "pull-tabs",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              425,
+              138,
+              470,
+              305
+            ],
+            "marker": [
+              448,
+              220
+            ],
+            "crop": [
+              368,
+              108,
+              528,
+              335
+            ],
+            "crop_garment": 0.82
+          },
+          {
+            "feature": "Square toe instead of a rounded toe",
+            "component_id": "square-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              662,
+              90,
+              818,
+              235
+            ],
+            "marker": [
+              740,
+              155
+            ],
+            "crop": [
+              654,
+              39,
+              826,
+              284
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "cowboy-boot/Square toe instead of a rounded or pointed toe"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "cowboy-boot",
+        "tells": [
+          {
+            "feature": "Ring-and-strap harness around the ankle",
+            "component_id": "harness-ring-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              552,
+              547,
+              808
+            ],
+            "marker": [
+              441,
+              624
+            ],
+            "crop": [
+              293,
+              476,
+              580,
+              884
+            ],
+            "crop_garment": 0.796,
+            "crop_shared_with": [
+              "engineer-boot/Fixed straps meeting at a metal ring on the ankle with no adjustable buckle"
+            ]
+          },
+          {
+            "feature": "Square toe instead of a rounded or pointed toe",
+            "component_id": "square-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              662,
+              90,
+              818,
+              235
+            ],
+            "marker": [
+              740,
+              155
+            ],
+            "crop": [
+              654,
+              39,
+              826,
+              284
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "engineer-boot/Square toe instead of a rounded toe"
+            ]
+          },
+          {
+            "feature": "Low, fairly flat block heel with rubber tread instead of a tall angled heel",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              420,
+              785,
+              553,
+              909
+            ],
+            "marker": [
+              490,
+              855
+            ],
+            "crop": [
+              400,
+              722,
+              573,
+              968
+            ],
+            "crop_garment": 0.625
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 57.2,
+      "usage": {
+        "prompt": 4307,
+        "output": 1479,
+        "thinking": 6724
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black oiled leather, matte rather than polished, for the whole boot: vamp, shaft, pull tabs and the harness straps. The harness rings in brass. Sole and stacked heel as drawn, neutral. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black oiled leather, matte rather than polished, with plain rings"
+      },
+      {
+        "field": "origin.text",
+        "quote": "The leather straps and brass ring at the ankle come from horse harness"
+      },
+      {
+        "field": "editorial.fine_to_change[4]",
+        "quote": "Nickel instead of brass rings"
+      }
+    ]
+  }
+}

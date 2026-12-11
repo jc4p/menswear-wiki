@@ -1,0 +1,43 @@
+{
+  "garment_id": "desert-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:57:53+00:00",
+  "seconds": 185.0,
+  "usage": {
+    "prompt": 1007,
+    "output": 1721,
+    "thinking": 3676
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "The Guardian's 2011 obituary of Nathan Clark, the Alfred Gillett Trust (Clarks' museum archive), and Clarks' own historical records corroborate the core narrative: posted to Burma in 1941, Clark saw officers transferred from North Africa wearing suede boots commissioned in Cairo's Khan el-Khalili souk from South African veldskoen models, cut newspaper patterns, built prototypes with pattern-cutter Bill Tuxhill after Clarks initially rejected them, and launched the boot via the Chicago Shoe Fair, Esquire/Apparel Arts coverage, and US agent Bronson Davis, using suede from Charles F. Stead. Minor chronological details vary across accounts (The Guardian dates the Chicago fair to 1947, while the Alfred Gillett Trust and Clarks date the design to 1949 and the official debut to 1950, and trade accounts note Oscar Schoeffler's 1950 feature ran in Esquire's sister magazine Apparel Arts).",
+      "suggested_text": "Nathan Clark (1916-2011), a great-grandson of one of the founders of C. & J. Clark of Street, Somerset, was posted to Burma with the British Army in 1941. There he saw off-duty officers transferred from the North Africa campaigns wearing rough, crepe-soled suede ankle boots made in the bazaars of Cairo, themselves adapted from the South African veldskoen, or field shoe. Clark sent newspaper patterns home and, after the war, made prototypes with pattern-cutter Bill Tuxhill. When the company's stock committee dismissed the boot, he took it to the Chicago shoe fair (usually dated to 1949, ahead of its 1950 launch). Esquire fashion editor Oscar Schoeffler championed it—featuring Clarks' designs in Esquire or its sister magazine Apparel Arts—and American agent Bronson Davis set up US distribution through Clarks of England Inc. The boot was made in sand-coloured suede from the Leeds tannery Charles F. Stead.",
+      "evidence": [
+        {
+          "title": "Nathan Clark obituary | Fashion | The Guardian",
+          "url": "https://www.theguardian.com/theguardian/2011/jul/03/nathan-clark-obituary",
+          "kind": "archive",
+          "says": "Confirms Clark (great-grandson of James Clark) was sent to Burma in 1941, saw boots commissioned in Cairo's Khan el-Khalili souk by South Africans replacing worn-out veldtschoen, cut newspaper patterns, made prototypes with Bill Tuxhill after Clarks rejected them, and gained US success via the Chicago shoe fair and Esquire."
+        },
+        {
+          "title": "Major Exhibition Opens at the Museum of Bath at Work - Alfred Gillett Trust",
+          "url": "https://alfredgilletttrust.org/2015/04/13/major-exhibition-opens-at-the-museum-of-bath-at-work/",
+          "kind": "museum",
+          "says": "States the Desert Boot was designed in 1949 by Nathan Clark, modelled on a style made in the bazaars of Cairo, and launched at the Chicago Shoe Fair ahead of its 1950 debut."
+        },
+        {
+          "title": "Clarks Desert Boots Collection",
+          "url": "https://www.clarks.com/en-us/desert-boots-collection",
+          "kind": "maker",
+          "says": "Confirms the Desert Boot launched in 1950 after Clark's 1949 design inspired by Cairo bazaar boots seen in Burma, and that UK tannery Charles F. Stead has supplied its suede since launch."
+        }
+      ]
+    }
+  ]
+}

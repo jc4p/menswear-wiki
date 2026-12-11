@@ -1,0 +1,20 @@
+---
+import Base from "../../layouts/Base.astro";
+import GuideTop from "../../components/guide/GuideTop.astro";
+import GuideGroup from "../../components/guide/GuideGroup.astro";
+import GuideEnd from "../../components/guide/GuideEnd.astro";
+import { guides } from "../../lib/data";
+import { guidePage } from "../../components/guide/guide-page";
+
+export function getStaticPaths() {
+  return guides.map((gd) => ({ params: { id: gd.id }, props: { id: gd.id } }));
+}
+const { id } = Astro.props;
+const page = guidePage(guides.find((gd) => gd.id === id)!);
+---
+
+<Base title={page.guide.title} description={page.dek} section={page.section} index>
+  <GuideTop page={page} />
+  {page.groups.map((g, i) => <GuideGroup group={g} first={i === 0} afterJump={i === 0 && page.jump.length > 0} />)}
+  <GuideEnd page={page} />
+</Base>

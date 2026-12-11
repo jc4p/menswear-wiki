@@ -1,0 +1,429 @@
+{
+  "garment_id": "henley",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the faint knit texture on the front body so the front is plain white like the back view. Keep the ribbed neckband and ribbed cuffs as they are."
+  ],
+  "status": "approved",
+  "notes": "checked: long-sleeved jersey version, ribbed crew neckband, 3-button henley placket, knit rib cuffs, straight hem, plain body",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.996
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          52,
+          78,
+          482,
+          922
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          517,
+          79,
+          947,
+          922
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "Round close-fitting neckline finished with a narrow ribbed band visible on front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              93,
+              332,
+              214
+            ],
+            "marker": [
+              228,
+              168
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              204,
+              94,
+              330,
+              212
+            ],
+            "refined": true,
+            "crop": [
+              182,
+              33,
+              352,
+              274
+            ],
+            "crop_garment": 0.69
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              668,
+              93,
+              798,
+              140
+            ],
+            "marker": [
+              732,
+              122
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              667,
+              95,
+              797,
+              139
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              16,
+              813,
+              244
+            ],
+            "crop_garment": 0.604
+          }
+        ]
+      },
+      {
+        "id": "henley-placket",
+        "kind": "closure",
+        "label": "Henley placket",
+        "visible": true,
+        "status": "local",
+        "reason": "Short narrow front placket with four buttons and a box-stitched base below the neckband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              202,
+              282,
+              415
+            ],
+            "marker": [
+              267,
+              316
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              254,
+              204,
+              281,
+              415
+            ],
+            "refined": true,
+            "crop": [
+              188,
+              195,
+              348,
+              422
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-jersey",
+        "kind": "fabric",
+        "label": "Cotton jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "Plain smooth knit body and sleeves without raised surface texture.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              480,
+              350,
+              680
+            ],
+            "marker": [
+              267,
+              580
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              160,
+              427,
+              375,
+              733
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "waffle-knit",
+        "kind": "fabric",
+        "label": "Waffle knit",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The garment body is drawn as smooth plain jersey with no waffle grid texture.",
+        "placements": []
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed stretch-knit cuffs closing both long sleeve wrists on front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              63,
+              825,
+              119,
+              906
+            ],
+            "marker": [
+              90,
+              864
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              44,
+              719,
+              204,
+              947
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              880,
+              825,
+              936,
+              906
+            ],
+            "marker": [
+              908,
+              864
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              799,
+              712,
+              959,
+              940
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat twin-needle stitched bottom hem running straight across front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              143,
+              855,
+              391,
+              900
+            ],
+            "marker": [
+              267,
+              882
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              187,
+              761,
+              347,
+              988
+            ],
+            "crop_garment": 0.605
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              855,
+              856,
+              900
+            ],
+            "marker": [
+              732,
+              882
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              652,
+              767,
+              812,
+              994
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "vintage-knit-polo",
+        "tells": [
+          {
+            "feature": "Round ribbed neckband with no fold-over collar",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              94,
+              330,
+              212
+            ],
+            "marker": [
+              228,
+              168
+            ],
+            "crop": [
+              185,
+              34,
+              349,
+              267
+            ],
+            "crop_garment": 0.686,
+            "crop_shared_with": [
+              "ivy-popover/Collarless round ribbed neckband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "waffle-thermal",
+        "tells": [
+          {
+            "feature": "Short buttoned front placket below the neckline",
+            "component_id": "henley-placket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              204,
+              281,
+              415
+            ],
+            "marker": [
+              267,
+              316
+            ],
+            "crop": [
+              188,
+              196,
+              348,
+              423
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "ivy-popover",
+        "tells": [
+          {
+            "feature": "Collarless round ribbed neckband",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              94,
+              330,
+              212
+            ],
+            "marker": [
+              228,
+              168
+            ],
+            "crop": [
+              185,
+              34,
+              349,
+              267
+            ],
+            "crop_garment": 0.686,
+            "crop_shared_with": [
+              "vintage-knit-polo/Round ribbed neckband with no fold-over collar"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 42.9,
+      "usage": {
+        "prompt": 4098,
+        "output": 1359,
+        "thinking": 4659
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Oatmeal heavy cotton jersey over the whole shirt: body, long sleeves, the rib neckband, the short placket and the rib cuffs all the same oatmeal, a soft warm light-beige heathered tone. No pattern, no logo. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with long sleeves in oatmeal, grey marl, navy or olive."
+      },
+      {
+        "field": "summary",
+        "quote": "Best long-sleeved, in heavy cotton or waffle"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+---
+// Fact-strip scales: segmented (formality, length, leg, height) and a range bar (weather).
+import type { Scale } from "../lib/garment-page";
+
+interface Props {
+  scale: Scale;
+}
+const { scale: s } = Astro.props;
+const pct = (v: number) => (s.kind === "range" ? `${(((Math.min(Math.max(v, s.lo), s.hi) - s.lo) / (s.hi - s.lo)) * 100).toFixed(2)}%` : "0");
+---
+
+{
+  s.kind === "segments" ? (
+    <div class="scale" aria-hidden="true">
+      <div class="bars">
+        {Array.from({ length: s.n }, (_, i) => (
+          <span class:list={{ on: s.active.includes(i) }} />
+        ))}
+      </div>
+      <div class="ends">
+        {s.labels.map((l, i) => (
+          <span class:list={{ bold: i === s.bold }}>{l}</span>
+        ))}
+      </div>
+    </div>
+  ) : (
+    <div class="scale range" aria-hidden="true">
+      <span class="track" />
+      <span class="fill" style={`left: ${pct(s.a)}; width: calc(${pct(s.b)} - ${pct(s.a)})`} />
+      {s.mark && <span class="tick" style={`left: ${pct(s.mark.v)}`} />}
+      {s.ticks.map((t, i) => (
+        <span class:list={["t", { first: i === 0, last: i === s.ticks.length - 1 }]} style={i && i < s.ticks.length - 1 ? `left: ${pct(t.v)}` : undefined}>
+          {t.label}
+        </span>
+      ))}
+      {s.mark && (
+        <span class="t bold" style={`left: ${pct(s.mark.v)}`}>
+          {s.mark.label}
+        </span>
+      )}
+    </div>
+  )
+}
+
+<style>
+  .scale {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 256px;
+    font-size: 12px;
+    line-height: 16px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .bars {
+    display: flex;
+    gap: 3px;
+  }
+  .bars span {
+    flex: 1 1 0;
+    height: 8px;
+    background: var(--track);
+  }
+  .bars span.on {
+    background: var(--ink);
+  }
+  .ends {
+    display: flex;
+    justify-content: space-between;
+  }
+  .bold {
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  .range {
+    position: relative;
+    font-variant-numeric: tabular-nums;
+    display: block;
+    height: 30px;
+  }
+  .range > span {
+    position: absolute;
+  }
+  .track {
+    left: 0;
+    right: 0;
+    top: 4px;
+    height: 8px;
+    background: var(--track);
+  }
+  .fill {
+    top: 4px;
+    height: 8px;
+    background: var(--ink);
+  }
+  .tick {
+    top: 0;
+    width: 2px;
+    height: 16px;
+    margin-left: -1px;
+    background: var(--ink);
+  }
+  .t {
+    top: 15px;
+    white-space: nowrap;
+    transform: translateX(-50%);
+  }
+  .t.first {
+    left: 0;
+    transform: none;
+  }
+  .t.last {
+    right: 0;
+    transform: none;
+  }
+</style>

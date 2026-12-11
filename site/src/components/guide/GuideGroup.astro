@@ -1,0 +1,141 @@
+---
+// A stretch of the guide: an optional chapter head, then the body's prose, comparison drawings and part cards in body order.
+import Drawing from "./Drawing.astro";
+import PartCard from "./PartCard.astro";
+import type { Group } from "./guide-page";
+
+interface Props {
+  group: Group;
+  /** the first group after the hero opens with the heavy rule */
+  first: boolean;
+  /** on phones the jump bar above already draws it */
+  afterJump: boolean;
+}
+const { group: g, first, afterJump } = Astro.props;
+---
+
+<section id={g.anchor ?? undefined} class:list={["group", { first, titled: !!g.title, "after-jump": afterJump }]} aria-label={g.title ?? undefined}>
+  <div class="wrap inner">
+    {
+      g.title && (
+        <header class="chapter">
+          <h2 class="h-chapter">{g.title}</h2>
+          {g.aside.length > 0 && <p class="aside muted pretty">{g.aside.join(" ")}</p>}
+        </header>
+      )
+    }
+    {
+      g.blocks.map((b) =>
+        b.kind === "prose" ? (
+          <p class="prose pretty">{b.text.join(" ")}</p>
+        ) : b.kind === "figures" ? (
+          <div class:list={["figures", { pair: b.figures.length > 1 }]}>
+            {b.figures.map((f) => (
+              <Drawing
+                figure={f}
+                display={b.figures.length > 1 ? 628 : 1312}
+                sizes={b.figures.length > 1 ? "(min-width: 960px) 46vw, 100vw" : "(min-width: 960px) 92vw, 100vw"}
+                maxH={b.figures.length > 1 ? 320 : 420}
+                fixed={b.figures.length > 1}
+              />
+            ))}
+          </div>
+        ) : (
+          <div class:list={["cards", { wide: b.wide }]}>
+            {b.cards.map((c) => (
+              <PartCard card={c} wide={b.wide} />
+            ))}
+          </div>
+        ),
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .group.first {
+    border-top: var(--heavy);
+  }
+  .group.after-jump {
+    border-top: 0;
+  }
+  .group.titled:not(.first) {
+    border-top: var(--heavy);
+  }
+  .group:not(.first):not(.titled) .inner {
+    border-top: var(--hair);
+  }
+  .inner {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+  .group:not(.first):not(.titled) .inner {
+    padding-top: 28px;
+  }
+  .chapter {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .aside,
+  .prose {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .prose {
+    max-width: 760px;
+  }
+  .figures {
+    display: grid;
+    gap: 28px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  @media (min-width: 960px) {
+    .group.after-jump {
+      border-top: var(--heavy);
+    }
+    .inner {
+      gap: 48px;
+      padding-top: 64px;
+      padding-bottom: 72px;
+    }
+    .group:not(.first):not(.titled) .inner {
+      padding-top: 48px;
+      padding-bottom: 64px;
+    }
+    .chapter {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 48px;
+      padding-bottom: 8px;
+    }
+    .aside {
+      flex: 0 0 420px;
+    }
+    .prose {
+      font-size: 20px;
+      line-height: 30px;
+    }
+    .figures.pair {
+      grid-template-columns: 1fr 1fr;
+      column-gap: 56px;
+    }
+    .cards {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 56px 32px;
+    }
+    .cards.wide {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 64px 56px;
+    }
+  }
+</style>

@@ -1,0 +1,821 @@
+{
+  "garment_id": "harrington-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "Pilot set, reviewed by Claude and the user on 2026-12-10.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          30,
+          169,
+          496,
+          831
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          503,
+          169,
+          970,
+          831
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "dog-ear-collar",
+        "kind": "collar",
+        "label": "Two-button dog-ear collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Short stand collar with a two-button throat tab at the front and clean band at the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              194,
+              181,
+              332,
+              304
+            ],
+            "marker": [
+              257,
+              275
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              196,
+              182,
+              330,
+              302
+            ],
+            "refined": true,
+            "crop": [
+              173,
+              147,
+              353,
+              338
+            ],
+            "crop_garment": 0.706,
+            "crop_shared_with": [
+              "tartan-lining"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              667,
+              181,
+              805,
+              247
+            ],
+            "marker": [
+              737,
+              214
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              669,
+              182,
+              804,
+              246
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              128,
+              816,
+              300
+            ],
+            "crop_garment": 0.588,
+            "primary_reason": "anatomy close-up distinct from button-flap-slash-pocket, tartan-lining, knit-rib-waistband, umbrella-yoke, raglan-sleeves"
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length central zipper with top puller running from collar base to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              302,
+              271,
+              787
+            ],
+            "marker": [
+              263,
+              322
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              291,
+              343,
+              462
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-flap-slash-pocket",
+        "kind": "pocket",
+        "label": "Button-flap slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled slash pockets on the lower front, each with a single-button flap.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              540,
+              191,
+              685
+            ],
+            "marker": [
+              174,
+              619
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              84,
+              527,
+              244,
+              698
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "tartan-lining",
+        "kind": "lining",
+        "label": "Tartan lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Red tartan check lining visible inside the back neckline opening in the coloured view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              227,
+              224,
+              299,
+              252
+            ],
+            "marker": [
+              263,
+              243
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              153,
+              343,
+              323
+            ],
+            "crop_garment": 0.731,
+            "crop_shared_with": [
+              "dog-ear-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, flat matte woven outer shell rendered across the entire jacket body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              285,
+              355,
+              370,
+              485
+            ],
+            "marker": [
+              328,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              248,
+              335,
+              408,
+              505
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit cuffs finishing both wrists in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              43,
+              755,
+              106,
+              817
+            ],
+            "marker": [
+              73,
+              786
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              22,
+              670,
+              182,
+              840
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              516,
+              755,
+              579,
+              817
+            ],
+            "marker": [
+              546,
+              786
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              447,
+              670,
+              607,
+              840
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Rib-knit hem band across the front flanks and continuously along the back waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              728,
+              224,
+              787
+            ],
+            "marker": [
+              180,
+              759
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              132,
+              729,
+              394,
+              787
+            ],
+            "refined": true,
+            "crop": [
+              98,
+              672,
+              258,
+              843
+            ],
+            "crop_garment": 0.611
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              692,
+              732,
+              780,
+              788
+            ],
+            "marker": [
+              736,
+              759
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              605,
+              729,
+              868,
+              787
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              675,
+              816,
+              845
+            ],
+            "crop_garment": 0.657
+          }
+        ]
+      },
+      {
+        "id": "umbrella-yoke",
+        "kind": "detail",
+        "label": "Umbrella back yoke",
+        "visible": true,
+        "status": "local",
+        "reason": "Scalloped, caped upper-back yoke panel spanning between the rear raglan seams.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              601,
+              240,
+              872,
+              484
+            ],
+            "marker": [
+              736,
+              458
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              602,
+              236,
+              871,
+              484
+            ],
+            "refined": true,
+            "crop": [
+              560,
+              174,
+              913,
+              550
+            ],
+            "crop_garment": 0.818
+          }
+        ]
+      },
+      {
+        "id": "raglan-sleeves",
+        "kind": "detail",
+        "label": "Raglan sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "One-piece sleeves extending to the collar with diagonal seams from underarm to neck.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              41,
+              227,
+              209,
+              772
+            ],
+            "marker": [
+              158,
+              330
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              0,
+              246,
+              437,
+              712
+            ],
+            "crop_garment": 0.815
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              229,
+              692,
+              772
+            ],
+            "marker": [
+              628,
+              330
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              372,
+              241,
+              834,
+              735
+            ],
+            "crop_garment": 0.792
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "ma-1",
+        "tells": [
+          {
+            "feature": "two-button fabric stand collar",
+            "component_id": "dog-ear-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              182,
+              330,
+              302
+            ],
+            "marker": [
+              257,
+              275
+            ],
+            "crop": [
+              176,
+              149,
+              350,
+              335
+            ],
+            "crop_garment": 0.711,
+            "crop_shared_with": [
+              "ma-1/tartan lining visible at the neckline",
+              "mcgregor-drizzler/short stand collar with two buttons",
+              "mcgregor-drizzler/tartan lining visible at the neckline",
+              "coach-jacket/two-button dog-ear stand collar",
+              "racer-jacket/dog-ear collar fastened with two buttons",
+              "racer-jacket/tartan lining visible at the neckline"
+            ]
+          },
+          {
+            "feature": "tartan lining visible at the neckline",
+            "component_id": "tartan-lining",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              227,
+              224,
+              299,
+              252
+            ],
+            "marker": [
+              263,
+              243
+            ],
+            "crop": [
+              183,
+              153,
+              343,
+              323
+            ],
+            "crop_garment": 0.731,
+            "crop_shared_with": [
+              "ma-1/two-button fabric stand collar",
+              "mcgregor-drizzler/short stand collar with two buttons",
+              "mcgregor-drizzler/tartan lining visible at the neckline",
+              "coach-jacket/two-button dog-ear stand collar",
+              "racer-jacket/dog-ear collar fastened with two buttons",
+              "racer-jacket/tartan lining visible at the neckline"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "mcgregor-drizzler",
+        "tells": [
+          {
+            "feature": "short stand collar with two buttons",
+            "component_id": "dog-ear-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              182,
+              330,
+              302
+            ],
+            "marker": [
+              257,
+              275
+            ],
+            "crop": [
+              176,
+              149,
+              350,
+              335
+            ],
+            "crop_garment": 0.711,
+            "crop_shared_with": [
+              "ma-1/two-button fabric stand collar",
+              "ma-1/tartan lining visible at the neckline",
+              "mcgregor-drizzler/tartan lining visible at the neckline",
+              "coach-jacket/two-button dog-ear stand collar",
+              "racer-jacket/dog-ear collar fastened with two buttons",
+              "racer-jacket/tartan lining visible at the neckline"
+            ]
+          },
+          {
+            "feature": "tartan lining visible at the neckline",
+            "component_id": "tartan-lining",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              227,
+              224,
+              299,
+              252
+            ],
+            "marker": [
+              263,
+              243
+            ],
+            "crop": [
+              183,
+              153,
+              343,
+              323
+            ],
+            "crop_garment": 0.731,
+            "crop_shared_with": [
+              "ma-1/two-button fabric stand collar",
+              "ma-1/tartan lining visible at the neckline",
+              "mcgregor-drizzler/short stand collar with two buttons",
+              "coach-jacket/two-button dog-ear stand collar",
+              "racer-jacket/dog-ear collar fastened with two buttons",
+              "racer-jacket/tartan lining visible at the neckline"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "coach-jacket",
+        "tells": [
+          {
+            "feature": "center-front zip closure",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              302,
+              271,
+              787
+            ],
+            "marker": [
+              263,
+              322
+            ],
+            "crop": [
+              183,
+              291,
+              343,
+              462
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "two-button dog-ear stand collar",
+            "component_id": "dog-ear-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              182,
+              330,
+              302
+            ],
+            "marker": [
+              257,
+              275
+            ],
+            "crop": [
+              176,
+              149,
+              350,
+              335
+            ],
+            "crop_garment": 0.711,
+            "crop_shared_with": [
+              "ma-1/two-button fabric stand collar",
+              "ma-1/tartan lining visible at the neckline",
+              "mcgregor-drizzler/short stand collar with two buttons",
+              "mcgregor-drizzler/tartan lining visible at the neckline",
+              "racer-jacket/dog-ear collar fastened with two buttons",
+              "racer-jacket/tartan lining visible at the neckline"
+            ]
+          },
+          {
+            "feature": "knit ribbed waistband",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              729,
+              394,
+              787
+            ],
+            "marker": [
+              180,
+              759
+            ],
+            "crop": [
+              151,
+              673,
+              311,
+              843
+            ],
+            "crop_garment": 0.671
+          }
+        ]
+      },
+      {
+        "garment_id": "racer-jacket",
+        "tells": [
+          {
+            "feature": "dog-ear collar fastened with two buttons",
+            "component_id": "dog-ear-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              182,
+              330,
+              302
+            ],
+            "marker": [
+              257,
+              275
+            ],
+            "crop": [
+              176,
+              149,
+              350,
+              335
+            ],
+            "crop_garment": 0.711,
+            "crop_shared_with": [
+              "ma-1/two-button fabric stand collar",
+              "ma-1/tartan lining visible at the neckline",
+              "mcgregor-drizzler/short stand collar with two buttons",
+              "mcgregor-drizzler/tartan lining visible at the neckline",
+              "coach-jacket/two-button dog-ear stand collar",
+              "racer-jacket/tartan lining visible at the neckline"
+            ]
+          },
+          {
+            "feature": "caped scalloped umbrella yoke across the back",
+            "component_id": "umbrella-yoke",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              236,
+              871,
+              484
+            ],
+            "marker": [
+              736,
+              458
+            ],
+            "crop": [
+              562,
+              173,
+              911,
+              547
+            ],
+            "crop_garment": 0.817
+          },
+          {
+            "feature": "tartan lining visible at the neckline",
+            "component_id": "tartan-lining",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              227,
+              224,
+              299,
+              252
+            ],
+            "marker": [
+              263,
+              243
+            ],
+            "crop": [
+              183,
+              153,
+              343,
+              323
+            ],
+            "crop_garment": 0.731,
+            "crop_shared_with": [
+              "ma-1/two-button fabric stand collar",
+              "ma-1/tartan lining visible at the neckline",
+              "mcgregor-drizzler/short stand collar with two buttons",
+              "mcgregor-drizzler/tartan lining visible at the neckline",
+              "coach-jacket/two-button dog-ear stand collar",
+              "racer-jacket/dog-ear collar fastened with two buttons"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 69.1,
+      "usage": {
+        "prompt": 4321,
+        "output": 1563,
+        "thinking": 8683
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy cotton poplin over the body, raglan sleeves, two-button stand collar, slanted pocket flaps and the caped back yoke. Knit rib cuffs and waistband navy to match. A red Fraser tartan lining shows only where the inside is visible (inside the neck opening); never on the outside. The Fraser tartan is a red ground crossed by dark navy-blue and green stripes and a thin white line; keep its checks even and regular. Zip and buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy or stone poplin: navy goes with everything"
+      },
+      {
+        "field": "summary",
+        "quote": "a red Fraser tartan lining"
+      },
+      {
+        "field": "components.json:tartan-lining",
+        "quote": "on the Baracuta G9 it is the red Fraser clan tartan"
+      },
+      {
+        "field": "coloursrc:csa-gbs-harper-fraser",
+        "quote": "Fraser tartan is red with two blue and two green stripes and a thin white stripe or hackle .",
+        "source": "csa-gbs-harper-fraser",
+        "title": "Short History of the Old 78th Regiment (p. 33), J. Russell Harper, 1966",
+        "url": "https://books.google.com/books?id=ntsDAAAAMAAJ&q=%22Fraser+tartan+is+red+with+two+blue+and+two+green+stripes%22"
+      }
+    ]
+  }
+}

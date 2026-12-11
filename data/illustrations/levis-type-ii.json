@@ -1,0 +1,568 @@
+{
+  "garment_id": "levis-type-ii",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the vertical centre seam and the four faint diagonal crease lines below the yoke; leave the back panel plain between the side seams."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, button front with front pleats beside placket, 2 pointed flap chest pockets, button cuffs, button waist tabs (back view), plain back, no branding",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          31,
+          126,
+          493,
+          874
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          507,
+          126,
+          969,
+          874
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt-style collar with pointed tips visible at the neckline in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              125,
+              322,
+              287
+            ],
+            "marker": [
+              225,
+              216
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              201,
+              126,
+              323,
+              286
+            ],
+            "refined": true,
+            "crop": [
+              181,
+              92,
+              341,
+              320
+            ],
+            "crop_garment": 0.756,
+            "crop_shared_with": [
+              "unlined"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              677,
+              125,
+              799,
+              187
+            ],
+            "marker": [
+              738,
+              156
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              678,
+              126,
+              798,
+              186
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              58,
+              818,
+              285
+            ],
+            "crop_garment": 0.604
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front placket fastened with five metal shank buttons from collar to waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              244,
+              275,
+              810
+            ],
+            "marker": [
+              262,
+              524
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              410,
+              342,
+              638
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of straight-set chest patch pockets closed with buttoned horizontal flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              444,
+              218,
+              597
+            ],
+            "marker": [
+              182,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              102,
+              407,
+              262,
+              634
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": true,
+        "status": "global",
+        "reason": "Plain underside of the single-layer denim shell is visible inside the back neckline with no separate lining.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              229,
+              171,
+              295,
+              244
+            ],
+            "marker": [
+              262,
+              206
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              94,
+              342,
+              321
+            ],
+            "crop_garment": 0.766,
+            "crop_shared_with": [
+              "point-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Indigo-dyed twill denim with contrast topstitching shown throughout the garment.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              610,
+              384,
+              742
+            ],
+            "marker": [
+              344,
+              676
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              264,
+              562,
+              424,
+              790
+            ],
+            "crop_garment": 0.962
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style buttoned cuffs on both sleeves, with the cuff buttons and plackets clearly shown on the back view.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              507,
+              790,
+              575,
+              874
+            ],
+            "marker": [
+              530,
+              830
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              435,
+              682,
+              595,
+              910
+            ],
+            "crop_garment": 0.598
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              31,
+              790,
+              99,
+              874
+            ],
+            "marker": [
+              65,
+              834
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              20,
+              664,
+              180,
+              892
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "button-waist-adjusters",
+        "kind": "hem",
+        "label": "Button waist adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of buttoned adjuster tabs with twin adjustment buttons at the sides of the rear waistband.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              609,
+              757,
+              667,
+              798
+            ],
+            "marker": [
+              641,
+              778
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              558,
+              664,
+              718,
+              891
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "id": "front-pleats",
+        "kind": "detail",
+        "label": "Front pleats",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of vertical knife pleats secured by horizontal bar-tack stitches running beside the front placket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              278,
+              370,
+              301,
+              758
+            ],
+            "marker": [
+              289,
+              559
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              210,
+              445,
+              370,
+              673
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-type-i",
+        "tells": [
+          {
+            "feature": "two flapped chest pockets across the front",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              444,
+              377,
+              597
+            ],
+            "marker": [
+              182,
+              520
+            ],
+            "crop": [
+              122,
+              322,
+              402,
+              719
+            ],
+            "crop_garment": 0.997
+          },
+          {
+            "feature": "buttoned adjuster tabs at the sides of the back waistband",
+            "component_id": "button-waist-adjusters",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              609,
+              757,
+              667,
+              798
+            ],
+            "marker": [
+              641,
+              778
+            ],
+            "crop": [
+              558,
+              664,
+              718,
+              891
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-type-iii-trucker",
+        "tells": [
+          {
+            "feature": "vertical knife pleats beside the front button placket",
+            "component_id": "front-pleats",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              278,
+              370,
+              301,
+              758
+            ],
+            "marker": [
+              289,
+              559
+            ],
+            "crop": [
+              210,
+              445,
+              370,
+              673
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "lee-101j/horizontal bar-tack stitching on the front pleats rather than zig-zag stitching"
+            ]
+          },
+          {
+            "feature": "flat-bottomed chest pocket flaps rather than pointed flaps",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              444,
+              218,
+              498
+            ],
+            "marker": [
+              182,
+              476
+            ],
+            "crop": [
+              102,
+              357,
+              262,
+              585
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "lee-101j",
+        "tells": [
+          {
+            "feature": "straight-set horizontal chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              444,
+              218,
+              597
+            ],
+            "marker": [
+              182,
+              520
+            ],
+            "crop": [
+              102,
+              407,
+              262,
+              634
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "horizontal bar-tack stitching on the front pleats rather than zig-zag stitching",
+            "component_id": "front-pleats",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              278,
+              370,
+              301,
+              758
+            ],
+            "marker": [
+              289,
+              559
+            ],
+            "crop": [
+              210,
+              445,
+              370,
+              673
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "levis-type-iii-trucker/vertical knife pleats beside the front button placket"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 73.5,
+      "usage": {
+        "prompt": 4260,
+        "output": 1183,
+        "thinking": 9478
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark rigid indigo denim over the whole jacket: body, collar, yoke, pleats, two flapped chest pockets, waistband with side tabs, and cuffs. Unlined, so the inside of the neck is the same denim. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark rigid or one-wash indigo"
+      },
+      {
+        "field": "editorial.keep[4]",
+        "quote": "Indigo denim, heavy enough to hold the pleats"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      }
+    ]
+  }
+}

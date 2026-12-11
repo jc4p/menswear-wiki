@@ -1,0 +1,648 @@
+{
+  "garment_id": "gramicci-pants",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: elastic waist with integrated webbing belt and buckle, zip fly, side-seam pockets, 2 jetted back pockets, diamond crotch gusset front and back, tapered leg, plain hem; no logo on the belt tip.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9972
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          121,
+          59,
+          458,
+          942
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          542,
+          59,
+          878,
+          941
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure visible below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              133,
+              318,
+              286
+            ],
+            "marker": [
+              302,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              222,
+              124,
+              382,
+              295
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical front pocket openings set along both side seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              123,
+              178,
+              276
+            ],
+            "marker": [
+              159,
+              198
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              80,
+              114,
+              240,
+              285
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal jetted welt pockets cut into the seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              585,
+              172,
+              681,
+              200
+            ],
+            "marker": [
+              633,
+              186
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              553,
+              101,
+              713,
+              271
+            ],
+            "crop_garment": 0.917
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Structured matte woven twill cloth across the trousers",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              340,
+              250,
+              560
+            ],
+            "marker": [
+              200,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              75,
+              311,
+              335,
+              589
+            ],
+            "crop_garment": 0.701
+          }
+        ]
+      },
+      {
+        "id": "elastic-waist",
+        "kind": "waistband",
+        "label": "Elastic waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Waistband gathered with elastic around the front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              71,
+              423,
+              140
+            ],
+            "marker": [
+              205,
+              104
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              175,
+              15,
+              343,
+              195
+            ],
+            "crop_garment": 0.665
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              71,
+              843,
+              122
+            ],
+            "marker": [
+              710,
+              96
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              630,
+              9,
+              790,
+              180
+            ],
+            "crop_garment": 0.616
+          }
+        ]
+      },
+      {
+        "id": "integrated-webbing-belt",
+        "kind": "waistband",
+        "label": "Integrated webbing belt",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat webbing belt sewn into the waistband with front buckle and hanging end",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              102,
+              347,
+              257
+            ],
+            "marker": [
+              295,
+              118
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              205,
+              79,
+              393,
+              280
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "low-rise",
+        "kind": "waistband",
+        "label": "Low rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Short hip-sitting rise between the waistband and crotch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              71,
+              380,
+              345
+            ],
+            "marker": [
+              250,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              123,
+              30,
+              457,
+              387
+            ],
+            "crop_garment": 0.767
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Trouser legs narrow steadily from the thigh down to the ankle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              300,
+              330,
+              449,
+              928
+            ],
+            "marker": [
+              385,
+              630
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              181,
+              423,
+              568,
+              837
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under open leg hems with single topstitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              900,
+              249,
+              929
+            ],
+            "marker": [
+              195,
+              916
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              114,
+              782,
+              274,
+              953
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              560,
+              900,
+              670,
+              929
+            ],
+            "marker": [
+              615,
+              916
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              535,
+              782,
+              695,
+              953
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "crotch-gusset",
+        "kind": "detail",
+        "label": "Crotch gusset",
+        "visible": true,
+        "status": "local",
+        "reason": "Diamond-shaped inset gusset panel stitched along the crotch and upper inseams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              328,
+              320,
+              512
+            ],
+            "marker": [
+              289,
+              353
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              260,
+              328,
+              319,
+              510
+            ],
+            "refined": true,
+            "crop": [
+              208,
+              322,
+              370,
+              494
+            ],
+            "crop_garment": 0.939
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              682,
+              331,
+              738,
+              520
+            ],
+            "marker": [
+              710,
+              356
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              684,
+              333,
+              736,
+              514
+            ],
+            "refined": true,
+            "crop": [
+              630,
+              325,
+              790,
+              496
+            ],
+            "crop_garment": 0.938
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "army-khaki-chinos",
+        "tells": [
+          {
+            "feature": "Flat webbing belt sewn into the waistband with front buckle",
+            "component_id": "integrated-webbing-belt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              102,
+              347,
+              257
+            ],
+            "marker": [
+              295,
+              118
+            ],
+            "crop": [
+              205,
+              79,
+              393,
+              280
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "sweatpants/Sewn-in webbing belt with buckle at the waist"
+            ]
+          },
+          {
+            "feature": "Elasticated gathered waistband at the back",
+            "component_id": "elastic-waist",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              71,
+              843,
+              122
+            ],
+            "marker": [
+              710,
+              96
+            ],
+            "crop": [
+              630,
+              9,
+              790,
+              180
+            ],
+            "crop_garment": 0.616
+          },
+          {
+            "feature": "Diamond-shaped crotch gusset panel where the inseams meet",
+            "component_id": "crotch-gusset",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              328,
+              319,
+              510
+            ],
+            "marker": [
+              289,
+              353
+            ],
+            "crop": [
+              210,
+              322,
+              370,
+              493
+            ],
+            "crop_garment": 0.94
+          }
+        ]
+      },
+      {
+        "garment_id": "sweatpants",
+        "tells": [
+          {
+            "feature": "Sewn-in webbing belt with buckle at the waist",
+            "component_id": "integrated-webbing-belt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              102,
+              347,
+              257
+            ],
+            "marker": [
+              295,
+              118
+            ],
+            "crop": [
+              205,
+              79,
+              393,
+              280
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "army-khaki-chinos/Flat webbing belt sewn into the waistband with front buckle"
+            ]
+          },
+          {
+            "feature": "Stitched front zip fly",
+            "component_id": "zip-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              133,
+              318,
+              286
+            ],
+            "marker": [
+              302,
+              210
+            ],
+            "crop": [
+              222,
+              124,
+              382,
+              295
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Open plain hem instead of an elastic cuff",
+            "component_id": "plain-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              900,
+              249,
+              929
+            ],
+            "marker": [
+              195,
+              916
+            ],
+            "crop": [
+              114,
+              782,
+              274,
+              953
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 49.0,
+      "usage": {
+        "prompt": 4204,
+        "output": 1313,
+        "thinking": 5882
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in faded olive mid-weight cotton twill, a little washed out: both legs, the elasticated waistband, the diamond crotch gusset and the back-pocket welts all the same faded olive. The inside of the waistband visible at the top in the same olive. The flat nylon webbing belt sewn into the front of the waistband is tonal: the same faded olive, with a visible woven-webbing texture and a faint nylon sheen. Its buckle in the same olive, plain and matte.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with faded olive, tan or stone. They look best a little washed out"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "olive, tan and stone look best, faded better still"
+      },
+      {
+        "field": "editorial.keep[2]",
+        "quote": "ideally a mid-weight cotton twill that softens and fades"
+      },
+      {
+        "field": "components.json:integrated-webbing-belt",
+        "quote": "A flat nylon webbing belt sewn into the waistband instead of belt loops"
+      }
+    ]
+  }
+}

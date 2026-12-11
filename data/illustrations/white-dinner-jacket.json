@@ -1,0 +1,612 @@
+{
+  "garment_id": "white-dinner-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic single-breasted one-button version with a shawl collar in the jacket's own cloth (self-faced, no silk hatch), jetted hip pockets, welt breast pocket, ventless back.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: SB 1-button; self-faced shawl collar, no silk hatch; jetted hip pockets; welt breast pocket; ventless back; cuff buttons.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9952
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          77,
+          73,
+          484,
+          926
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          517,
+          73,
+          921,
+          925
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "shawl-lapels",
+        "kind": "lapel",
+        "label": "Shawl lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "continuous rounded shawl collar and lapels with no notch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              209,
+              95,
+              282,
+              556
+            ],
+            "marker": [
+              226,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              209,
+              89,
+              352,
+              588
+            ],
+            "refined": true,
+            "crop": [
+              151,
+              186,
+              340,
+              456
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows shawl lapels instead of peak lapels",
+        "placements": []
+      },
+      {
+        "id": "self-faced-lapels",
+        "kind": "lapel",
+        "label": "Self-faced lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "lapels rendered in the same ivory cloth as the jacket body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              271,
+              95,
+              351,
+              586
+            ],
+            "marker": [
+              323,
+              310
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              272,
+              92,
+              352,
+              586
+            ],
+            "refined": true,
+            "crop": [
+              237,
+              227,
+              397,
+              455
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "one-button-front",
+        "kind": "closure",
+        "label": "One-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "single-breasted front fastened by one button at the waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              266,
+              560,
+              304,
+              624
+            ],
+            "marker": [
+              294,
+              594
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              205,
+              478,
+              365,
+              706
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "mother-of-pearl-buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows a single-breasted one-button front",
+        "placements": []
+      },
+      {
+        "id": "jetted-pockets",
+        "kind": "pocket",
+        "label": "Jetted pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of narrow flapless jetted hip pockets on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              336,
+              648,
+              394,
+              676
+            ],
+            "marker": [
+              365,
+              662
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              285,
+              548,
+              445,
+              776
+            ],
+            "crop_garment": 0.927
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "angled stitched welt pocket on the left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              334,
+              336,
+              385,
+              377
+            ],
+            "marker": [
+              360,
+              356
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              280,
+              243,
+              440,
+              470
+            ],
+            "crop_garment": 0.99
+          }
+        ]
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": true,
+        "status": "local",
+        "reason": "unbroken back hem with no center or side vents",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              594,
+              745,
+              845,
+              912
+            ],
+            "marker": [
+              719,
+              888
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              612,
+              677,
+              826,
+              981
+            ],
+            "crop_garment": 0.755
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell linen / palm-beach-cloth / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              390,
+              240,
+              535
+            ],
+            "marker": [
+              206,
+              462
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              126,
+              349,
+              286,
+              576
+            ],
+            "crop_garment": 0.986,
+            "crop_shared_with": [
+              "linen",
+              "palm-beach-cloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen",
+          "palm-beach-cloth"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell linen / palm-beach-cloth / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              390,
+              240,
+              535
+            ],
+            "marker": [
+              206,
+              462
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              126,
+              349,
+              286,
+              576
+            ],
+            "crop_garment": 0.986,
+            "crop_shared_with": [
+              "worsted-wool",
+              "palm-beach-cloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "palm-beach-cloth",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "palm-beach-cloth",
+        "kind": "fabric",
+        "label": "Palm Beach cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell linen / palm-beach-cloth / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              390,
+              240,
+              535
+            ],
+            "marker": [
+              206,
+              462
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              126,
+              349,
+              286,
+              576
+            ],
+            "crop_garment": 0.986,
+            "crop_shared_with": [
+              "worsted-wool",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "mother-of-pearl-buttons",
+        "kind": "detail",
+        "label": "Mother-of-pearl buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "rimmed shell buttons at the front waist and sleeve cuffs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              580,
+              292,
+              608
+            ],
+            "marker": [
+              283,
+              594
+            ],
+            "primary": false,
+            "count_in_view": 9,
+            "crop": [
+              204,
+              480,
+              364,
+              708
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "one-button-front"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              532,
+              750,
+              553,
+              820
+            ],
+            "marker": [
+              543,
+              785
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              484,
+              661,
+              644,
+              888
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "mess-jacket",
+        "tells": [
+          {
+            "feature": "hip-length back covering the seat",
+            "component_id": "ventless-back",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              594,
+              630,
+              845,
+              912
+            ],
+            "marker": [
+              719,
+              840
+            ],
+            "crop": [
+              556,
+              536,
+              883,
+              1000
+            ],
+            "crop_garment": 0.719
+          },
+          {
+            "feature": "jetted hip pockets",
+            "component_id": "jetted-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              336,
+              648,
+              394,
+              676
+            ],
+            "marker": [
+              365,
+              662
+            ],
+            "crop": [
+              285,
+              548,
+              445,
+              776
+            ],
+            "crop_garment": 0.927
+          }
+        ]
+      },
+      {
+        "garment_id": "dinner-jacket",
+        "tells": [
+          {
+            "feature": "self-faced lapels in the jacket's own cloth",
+            "component_id": "self-faced-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              272,
+              92,
+              352,
+              586
+            ],
+            "marker": [
+              323,
+              310
+            ],
+            "crop": [
+              208,
+              189,
+              416,
+              485
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "mother-of-pearl buttons",
+            "component_id": "mother-of-pearl-buttons",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              532,
+              750,
+              553,
+              820
+            ],
+            "marker": [
+              543,
+              785
+            ],
+            "crop": [
+              484,
+              661,
+              644,
+              888
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of one-button-front and mother-of-pearl-buttons within 3% in view 0"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 85.3,
+      "usage": {
+        "prompt": 4375,
+        "output": 1063,
+        "thinking": 12171
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole jacket in ivory tropical wool: body, sleeves, back and the shawl collar all the same ivory cloth (the shawl collar is self-faced, no silk, no contrast facing). Warm off-white ivory, never stark bright white. Jetted pocket welts and breast-pocket welt in the same ivory cloth. The front button and the four cuff buttons on each sleeve are mother-of-pearl: shiny, softly iridescent off-white. The small area of the jacket's inside visible at the neck opening and between the front edges stays a light, plain neutral tone; nothing dark there.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "The single-breasted shawl collar in ivory tropical wool is the one to own"
+      },
+      {
+        "field": "summary",
+        "quote": "stark white cloth and matching white trousers are the usual ways to get it wrong"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Ivory or cream, not stark white."
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "Self-faced lapels. Silk facings on a pale jacket look like costume trim."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "a rounded shawl collar in the jacket's own cloth, no silk anywhere"
+      },
+      {
+        "field": "components.json:mother-of-pearl-buttons",
+        "quote": "Shiny, iridescent buttons cut from shell, used on ivory dinner jackets"
+      },
+      {
+        "field": "editorial.fit",
+        "quote": "Keep the shoulder natural with little padding and the lining light."
+      }
+    ]
+  }
+}

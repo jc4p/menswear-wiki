@@ -1,0 +1,674 @@
+{
+  "garment_id": "dickies-874",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: high rise flat front, zip fly with no visible waist button (hook-and-eye), slant pockets, welt back pockets, wide tunnel belt loops, permanent crease, straight leg, plain hem.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9959
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          196,
+          54,
+          430,
+          946
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          570,
+          54,
+          804,
+          946
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure drawn below the center waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              309,
+              135,
+              334,
+              286
+            ],
+            "marker": [
+              321,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              242,
+              97,
+              402,
+              324
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled side pocket openings with topstitching on both front hips.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              212,
+              125,
+              241,
+              264
+            ],
+            "marker": [
+              226,
+              192
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              154,
+              81,
+              314,
+              308
+            ],
+            "crop_garment": 0.621
+          }
+        ]
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two narrow horizontal welt slits cut into the seat below the back darts.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              600,
+              172,
+              665,
+              198
+            ],
+            "marker": [
+              632,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              552,
+              72,
+              712,
+              300
+            ],
+            "crop_garment": 0.759
+          }
+        ]
+      },
+      {
+        "id": "poly-cotton-twill",
+        "kind": "fabric",
+        "label": "Poly-cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, crisp twill cloth holding sharp creases throughout the trousers.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              376,
+              380,
+              415,
+              540
+            ],
+            "marker": [
+              396,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              316,
+              346,
+              476,
+              574
+            ],
+            "crop_garment": 0.617
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under hems with single topstitching and no cuffs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              894,
+              293,
+              930
+            ],
+            "marker": [
+              248,
+              912
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              204,
+              749,
+              364,
+              976
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              578,
+              894,
+              667,
+              930
+            ],
+            "marker": [
+              622,
+              912
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              578,
+              749,
+              738,
+              976
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Deep vertical distance from the crotch fork up to the waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              274,
+              72,
+              351,
+              345
+            ],
+            "marker": [
+              312,
+              112
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              212,
+              66,
+              413,
+              351
+            ],
+            "crop_garment": 0.942
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth unpleated upper front panel below the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              135,
+              310,
+              285
+            ],
+            "marker": [
+              275,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              194,
+              96,
+              354,
+              324
+            ],
+            "crop_garment": 0.876
+          }
+        ]
+      },
+      {
+        "id": "tunnel-belt-loops",
+        "kind": "waistband",
+        "label": "Tunnel belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Extra-wide, long belt loops sewn flat across the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              348,
+              85,
+              366,
+              146
+            ],
+            "marker": [
+              357,
+              115
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              277,
+              11,
+              437,
+              238
+            ],
+            "crop_garment": 0.598
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              679,
+              69,
+              695,
+              131
+            ],
+            "marker": [
+              687,
+              100
+            ],
+            "primary": false,
+            "count_in_view": 5,
+            "crop": [
+              607,
+              0,
+              767,
+              228
+            ],
+            "crop_garment": 0.674
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Legs fall cleanly at a near-uniform width from thigh to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              323,
+              520,
+              422,
+              929
+            ],
+            "marker": [
+              352,
+              720
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              232,
+              542,
+              490,
+              908
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "crease",
+        "kind": "detail",
+        "label": "Permanent crease",
+        "visible": true,
+        "status": "local",
+        "reason": "Sharp vertical pressed crease running down the center of each leg front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              244,
+              530,
+              264,
+              710
+            ],
+            "marker": [
+              254,
+              620
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              244,
+              320,
+              263,
+              929
+            ],
+            "refined": true,
+            "crop": [
+              174,
+              506,
+              334,
+              734
+            ],
+            "crop_garment": 0.629
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              619,
+              530,
+              639,
+              710
+            ],
+            "marker": [
+              629,
+              620
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              618,
+              328,
+              640,
+              930
+            ],
+            "refined": true,
+            "crop": [
+              549,
+              506,
+              709,
+              734
+            ],
+            "crop_garment": 0.634
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "army-khaki-chinos",
+        "tells": [
+          {
+            "feature": "heat-set permanent leg crease",
+            "component_id": "crease",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              244,
+              320,
+              263,
+              929
+            ],
+            "marker": [
+              254,
+              620
+            ],
+            "crop": [
+              174,
+              506,
+              334,
+              734
+            ],
+            "crop_garment": 0.629,
+            "crop_shared_with": [
+              "carhartt-b01-double-knee/pressed vertical crease down the leg"
+            ]
+          },
+          {
+            "feature": "extra-wide tunnel belt loops",
+            "component_id": "tunnel-belt-loops",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              348,
+              85,
+              366,
+              146
+            ],
+            "marker": [
+              357,
+              115
+            ],
+            "crop": [
+              277,
+              11,
+              437,
+              238
+            ],
+            "crop_garment": 0.598,
+            "crop_shared_with": [
+              "levis-sta-prest/extra-wide tunnel belt loops"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "carhartt-b01-double-knee",
+        "tells": [
+          {
+            "feature": "plain front leg with no double-knee layer, tool pockets, or hammer loop",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              460,
+              420,
+              780
+            ],
+            "marker": [
+              352,
+              580
+            ],
+            "crop": [
+              240,
+              435,
+              500,
+              805
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "feature": "pressed vertical crease down the leg",
+            "component_id": "crease",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              244,
+              320,
+              263,
+              929
+            ],
+            "marker": [
+              254,
+              620
+            ],
+            "crop": [
+              174,
+              506,
+              334,
+              734
+            ],
+            "crop_garment": 0.629,
+            "crop_shared_with": [
+              "army-khaki-chinos/heat-set permanent leg crease"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-sta-prest",
+        "tells": [
+          {
+            "feature": "extra-wide tunnel belt loops",
+            "component_id": "tunnel-belt-loops",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              348,
+              85,
+              366,
+              146
+            ],
+            "marker": [
+              357,
+              115
+            ],
+            "crop": [
+              277,
+              11,
+              437,
+              238
+            ],
+            "crop_garment": 0.598,
+            "crop_shared_with": [
+              "army-khaki-chinos/extra-wide tunnel belt loops"
+            ]
+          },
+          {
+            "feature": "high rise waist",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              274,
+              72,
+              351,
+              345
+            ],
+            "marker": [
+              312,
+              112
+            ],
+            "crop": [
+              212,
+              66,
+              413,
+              351
+            ],
+            "crop_garment": 0.942
+          },
+          {
+            "feature": "roomy seat and thigh cut",
+            "component_id": "straight-leg",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              581,
+              195,
+              792,
+              450
+            ],
+            "marker": [
+              635,
+              265
+            ],
+            "crop": [
+              549,
+              127,
+              824,
+              518
+            ],
+            "crop_garment": 0.731
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 65.5,
+      "usage": {
+        "prompt": 4364,
+        "output": 2267,
+        "thinking": 7216
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in black polyester-cotton twill with a faint, subdued sheen: both legs, waistband, the wide tunnel belt loops and back-pocket welts all the same black. The pressed centre creases are drawn lines, not a colour change. The inside of the waistband visible at the top in the same black. No visible hardware to colour.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black: it hides the sheen of the cloth best and goes furthest."
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Stiff poly-cotton twill that holds a sharp centre crease without ironing"
+      }
+    ]
+  }
+}

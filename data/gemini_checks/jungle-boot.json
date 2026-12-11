@@ -1,0 +1,63 @@
+{
+  "garment_id": "jungle-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:56:00+00:00",
+  "seconds": 71.7,
+  "usage": {
+    "prompt": 1090,
+    "output": 2422,
+    "thinking": 4893
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "contradicted",
+      "finding": "Official military sources contradict two details: Wellco Enterprises declared bankruptcy in 2014 and no longer manufactures boots (its assets were bought by Original Footwear, which owns Altama, while McRae still makes classic jungle boots), and the Vietnam-era leather-and-canvas boot was officially the Tropical Combat Boot (MIL-B-43154), not 'M-1966', with early DMS patterns fielded from 1962 before the 1966 integral spike-plate revision. U.S. Army Center of Military History records confirm the first canvas-and-rubber jungle boot was standardized in 1942, MIL-B-43154 records show the switch from OG-107 green to all-black in 1989 (and spec cancellation in 1999), and National Guard/USAF records show the Army wore out the BDU and black boots on April 30, 2008 while the Air Force barred black boots with the ABU in 2007.",
+      "suggested_text": "The US Army standardized its first canvas-and-rubber jungle boot in 1942 after tests in Panama. The classic Vietnam-era design—officially the Tropical Combat Boot (MIL-B-43154), with a leather foot and canvas shaft—entered limited production in 1962 and was refined with an integral steel spike-protective insole in 1966 and the Panama sole in 1967–68. It stayed in issue for decades, shifting from olive-drab to all-black uppers in 1989. The Army phased out black combat boots with the Battle Dress Uniform by April 2008 in favor of tan rough-out boots for the Army Combat Uniform, and the Air Force similarly barred black boots with its Airman Battle Uniform from 2007. Makers such as McRae Footwear and Altama still produce classic jungle boots, though longtime contractor Wellco liquidated in 2014.",
+      "evidence": [
+        {
+          "title": "MIL-B-43154: BOOTS, HOT WEATHER - CIE Hub",
+          "url": "https://ciehub.info/spec/DTL/MIL-B-43154.html",
+          "kind": "spec",
+          "says": "Documents MIL-B-43154 ('Boot, Combat, Tropical' in 1967; OG-107 cotton/nylon duck in Rev. K, May 1988; all-black in Rev. K Amdt., Sept. 1989; tan Type II in Rev. M, June 1992; canceled May 15, 1999)."
+        },
+        {
+          "title": "Nevada Soldiers mark end of era with retro-BDU days - The National Guard",
+          "url": "https://www.nationalguard.mil/News/State-Partnership-Program/Article/573231/nevada-soldiers-mark-end-of-era-with-retro-bdu-days/",
+          "kind": "archive",
+          "says": "Official National Guard release noting the Pentagon's April 30, 2008 wear-out date for the Battle Dress Uniform and black combat boots."
+        },
+        {
+          "title": "Editorial: Give military boot scammers swift kick - HeraldNet.com",
+          "url": "https://www.heraldnet.com/2016/09/26/editorial-give-military-boot-scammers-swift-kick/",
+          "kind": "writeup",
+          "says": "Reports that longtime Vietnam-era jungle boot contractor Wellco Enterprises declared bankruptcy in 2014 and its assets were purchased by Original Footwear Holding, Inc."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[0] 1980s American punk and new wave",
+      "verdict": "no_better_source",
+      "finding": "No canonical fashion history, museum collection record, or 1980s period press source was found specifically documenting jungle boots as a staple of 1980s American punk or new wave style. Available references remain limited to boot-review blogs (Stridewise), user forums (Reddit), and subculture wikis that mention jungle boots alongside general surplus combat boots in punk and later industrial/rivethead dress.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The McRae Panama-Sole Jungle Boot Review - Dress Like It's 'Nam | Stridewise",
+          "url": "https://stridewise.com/mcrae-jungle-boot-review/",
+          "kind": "writeup",
+          "says": "Calls jungle boots 'a staple of rebel punk bands, angsty teens in the 1980s' without citing primary or archival sources."
+        },
+        {
+          "title": "boot recommendations? : r/punk - Reddit",
+          "url": "https://originalfootwear.com/blogs/news/my-experience-with-the-legacy",
+          "kind": "forum",
+          "says": "User forum discussions recommend surplus McRae, Altama, and Wellco jungle boots for punk wear, reflecting anecdotal rather than archival evidence."
+        }
+      ]
+    }
+  ]
+}

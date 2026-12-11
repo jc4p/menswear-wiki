@@ -1,0 +1,604 @@
+---
+// Search results. The page is static; the query comes from ?q= and the results are drawn from /search/index.json
+// (names and nicknames) and /search/g/<id>.json (the top garment's drawing and lookalike).
+import Base from "../../layouts/Base.astro";
+import SearchBox from "../../components/search/SearchBox.astro";
+import Lineup from "../../components/browse/Lineup.astro";
+import { SECTIONS, guideUrl } from "../../lib/data";
+import { guideShort, guidesOf } from "../../components/browse/browse";
+
+const TRY = ["bomber", "trucker jacket", "Gucci loafer", "cords"];
+const details = SECTIONS.flatMap((s) => guidesOf(s)).slice(0, 4);
+---
+
+<Base search={false} title="Search" description="Find a garment in menswear.wiki by its name or nickname.">
+  <SearchBox title="Search">
+    <span data-try>
+      Try {
+        TRY.map((q, i) => (
+          <Fragment>
+            {i > 0 && (i === TRY.length - 1 ? " or " : ", ")}
+            <a href={`/search/?q=${encodeURIComponent(q)}`}>{q}</a>
+          </Fragment>
+        ))
+      }.
+    </span>
+    <span data-count hidden></span>
+  </SearchBox>
+
+  <div class="sr" data-results aria-live="polite"></div>
+
+  <div class="sr-none wrap" data-sr-none hidden>
+    <div class="sr-msg">
+      <h2 class="display sr-msg-h" data-sr-none-h></h2>
+      <p class="sr-msg-p pretty">This guide covers outerwear, shirts, trousers, footwear and tailoring. Try another name for the same thing, or start from a section below.</p>
+      <p class="sr-msg-d muted">
+        Looking for a detail rather than a garment? Read about {
+          details.map((gd, i) => (
+            <Fragment>
+              {i > 0 && (i === details.length - 1 ? " or " : ", ")}
+              <a href={guideUrl(gd.id)}>{guideShort(gd).toLowerCase()}</a>
+            </Fragment>
+          ))
+        }.
+      </p>
+    </div>
+  </div>
+
+  <section class="sr-lineup wrap" aria-label="Sections" data-lineup>
+    <Lineup />
+  </section>
+</Base>
+
+<script>
+  import { esc, plural, results, type Entry, type Hit, type Pic } from "../../components/search/match";
+
+  type Side = { name: string; url: string | null; tell: string; line: Pic; ellipse: [number, number, number, number] | null };
+  type Detail = {
+    id: string;
+    name: string;
+    aka: string[];
+    lead: string;
+    more: string;
+    hero: Pic;
+    look: null | { title: string; note: string; pair: [Side, Side]; also: { name: string; url: string | null }[] };
+  };
+
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const out = $("[data-results]");
+  const none = $("[data-sr-none]");
+  const lineup = $("[data-lineup]");
+  const count = $("[data-count]");
+  const tryLine = $("[data-try]");
+  const input = $<HTMLInputElement>("[data-input]");
+
+  const list = (xs: string[], last = " and ") => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")}${last}${xs.at(-1)}` : (xs[0] ?? ""));
+  const img = (p: Pic, w: number, sizes: string, extra = "") =>
+    `<img src="${p.src}" srcset="${p.srcset}" sizes="${sizes}" width="${p.w}" height="${p.h}" alt="" style="width:${w}px" loading="lazy" decoding="async"${extra}>`;
+  const ell = (b: [number, number, number, number]) => {
+    const cx = ((b[0] + b[2]) / 2) * 100, cy = ((b[1] + b[3]) / 2) * 100;
+    const rx = Math.max(((b[2] - b[0]) / 2) * 125, 6), ry = Math.max(((b[3] - b[1]) / 2) * 125, 4);
+    return `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="${cx.toFixed(2)}" cy="${cy.toFixed(2)}" rx="${rx.toFixed(2)}" ry="${ry.toFixed(2)}"/></svg>`;
+  };
+  const ELL_ICON = `<svg class="sr-ell" viewBox="0 0 28 16" aria-hidden="true"><ellipse cx="14" cy="8" rx="12" ry="6.5"/></svg>`;
+
+  function top(e: Entry, d: Detail) {
+    const a = d.hero.w / d.hero.h;
+    const w = Math.round(Math.min(660, 440 * a));
+    const aka = d.aka.length ? `<p class="sr-aka muted">also called the ${list(d.aka.map((x) => `<span>${esc(x)}</span>`), " or ")}</p>` : "";
+    return (
+      `<div class="sr-top wrap">` +
+      `<div class="sr-top-text">` +
+      `<p class="small sr-crumbs"><a href="${e.sectionUrl}">${esc(e.section)}</a><span class="sr-sep" aria-hidden="true">›</span><a href="${e.typeUrl}">${esc(e.type)}</a></p>` +
+      `<h2 class="display sr-name"><a href="${e.url}">${esc(d.name)}</a></h2>${aka}` +
+      `<p class="sr-lead pretty">${esc(d.lead)}</p>` +
+      (d.more ? `<p class="sr-more muted pretty">${esc(d.more)}</p>` : "") +
+      `</div>` +
+      `<a class="sr-hero" href="${e.url}" tabindex="-1" aria-hidden="true" style="--w:${w}px">${img(d.hero, w, `(min-width: 960px) ${w}px, 100vw`, ` loading="eager"`)}</a>` +
+      `</div>`
+    );
+  }
+
+  function look(d: Detail) {
+    const l = d.look!;
+    const pair = l.pair
+      .map((s, i) => {
+        const a = s.line.w / s.line.h;
+        const w = Math.round(Math.min(360, 170 * a));
+        const wm = Math.round(Math.min(150, 110 * a));
+        const name = s.url ? `<a href="${s.url}">${esc(s.name)}</a>` : esc(s.name);
+        return (
+          `<li class="sr-side${i === 0 ? " this" : ""}" style="--w:${w}px;--wm:${wm}px">` +
+          (s.url ? `<a class="sr-side-pic" href="${s.url}" tabindex="-1" aria-hidden="true">` : `<div class="sr-side-pic">`) +
+          `<div class="sr-line">${img(s.line, w, `(min-width: 960px) ${w}px, ${wm}px`)}${s.ellipse ? ell(s.ellipse) : ""}</div>` +
+          (s.url ? `</a>` : `</div>`) +
+          `<div class="sr-side-body"><h3 class="h-sub">${name}</h3><p class="pretty">${s.tell}</p></div></li>`
+        );
+      })
+      .join("");
+    const also = l.also.length ? `<p class="sr-also">Also mistaken for ${list(l.also.map((x) => "the " + (x.url ? `<a href="${x.url}">${esc(x.name)}</a>` : esc(x.name))))}.</p>` : "";
+    return (
+      `<section class="sr-look" aria-labelledby="sr-look-h"><div class="wrap sr-look-in">` +
+      `<div class="sr-look-head"><h2 id="sr-look-h" class="display sr-h">Often confused with the ${esc(l.title)}</h2>` +
+      `<p class="sr-note">${ELL_ICON}<span>${l.note}</span></p>${also}</div>` +
+      `<ul class="sr-pair">${pair}</ul></div></section>`
+    );
+  }
+
+  function rows(title: string, hits: Hit[], q: string, link: { href: string; label: string } | null) {
+    const rs = hits
+      .map(({ e, via }) => {
+        const a = e.thumb.w / e.thumb.h;
+        const w = Math.round(Math.min(240, 150 * a));
+        const wm = Math.round(Math.min(120, 80 * a));
+        const meta = esc(e.type) + (via ? ` · also called <b>${esc(via)}</b>` : "");
+        return (
+          `<li class="sr-row" style="--w:${w}px;--wm:${wm}px">` +
+          `<a class="sr-thumb" href="${e.url}" tabindex="-1" aria-hidden="true">${img(e.thumb, w, `(min-width: 960px) ${w}px, ${wm}px`)}</a>` +
+          `<div class="sr-row-name"><h3 class="display"><a href="${e.url}">${esc(e.name)}</a></h3><p class="small muted">${meta}</p></div>` +
+          `<p class="sr-dek pretty">${esc(e.dek)}</p></li>`
+        );
+      })
+      .join("");
+    const more = link ? `<a class="sr-all" href="${link.href}">${esc(link.label)}</a>` : "";
+    return `<section class="sr-more-list wrap"><div class="sr-list-head"><h2 class="display sr-h">${title}</h2>${more}</div><ul class="sr-rows">${rs}</ul>${more ? `<p class="sr-all-m">${more}</p>` : ""}</section>`;
+  }
+
+  const allOf = (e: Entry) => {
+    const t = e.type.replace(/ & /g, " and ");
+    return { href: e.typeUrl, label: `All ${/^[A-Z][a-z]/.test(t) ? t[0].toLowerCase() + t.slice(1) : t}` };
+  };
+
+  async function run() {
+    const q = (new URLSearchParams(location.search).get("q") ?? "").trim();
+    if (!q) {
+      input.focus();
+      return;
+    }
+    input.value = q;
+    document.title = `${q} · Search · menswear.wiki`;
+    const index: Entry[] = await fetch("/search/index.json").then((r) => r.json());
+    const { direct, head } = results(index, q);
+    tryLine.hidden = true;
+    count.hidden = false;
+
+    if (!direct.length) {
+      $("[data-sr-none-h]").textContent = `No garment called “${q}”`;
+      none.hidden = false;
+      count.hidden = true;
+      if (head) {
+        lineup.hidden = true;
+        out.innerHTML = rows(plural(head.word)[0].toUpperCase() + plural(head.word).slice(1), head.hits, q, null);
+      }
+      return;
+    }
+
+    lineup.hidden = true;
+    const [first, ...rest] = direct;
+    const d: Detail = await fetch(`/search/g/${first.e.id}.json`).then((r) => r.json());
+    count.textContent =
+      `${direct.length} garment${direct.length === 1 ? "" : "s"} called ${q}` + (head ? `, and ${head.hits.length} other ${plural(head.word)}` : "") + ".";
+    let html = top(first.e, d);
+    if (d.look) html += look(d);
+    if (rest.length) html += rows(`More called “${esc(q)}”`, rest, q, head ? null : allOf(first.e));
+    if (head) html += rows(`Other ${esc(plural(head.word))}`, head.hits, q, allOf(first.e));
+    out.innerHTML = html;
+  }
+  run();
+</script>
+
+<style is:global>
+  .sr-lineup {
+    padding-top: 28px;
+    padding-bottom: 40px;
+  }
+  .sr-lineup[hidden],
+  .sr-none[hidden] {
+    display: none;
+  }
+  .sr-msg {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 32px;
+  }
+  .sr-msg-h {
+    font-size: 28px;
+    line-height: 32px;
+    letter-spacing: -0.03em;
+  }
+  .sr-msg-d {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  /* top garment */
+  .sr-top {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 24px;
+    padding-bottom: 32px;
+  }
+  .sr-top-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .sr-crumbs {
+    padding-top: 12px;
+  }
+  .sr-sep {
+    color: var(--muted);
+    padding-inline: 0.45em;
+  }
+  .sr-name {
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -0.04em;
+  }
+  .sr-name a {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+  /* a drawing links where the name beside it does: hovering it marks the name */
+  .sr-name a:hover,
+  .sr-top:has(.sr-hero:hover) .sr-name a {
+    text-decoration-thickness: 3px;
+  }
+  .sr-row:has(.sr-thumb:hover) .sr-row-name a,
+  .sr-side:has(a.sr-side-pic:hover) .sr-side-body a {
+    text-decoration-thickness: 2px;
+  }
+  .sr-aka span {
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .sr-lead {
+    padding-top: 4px;
+  }
+  .sr-more {
+    display: none;
+  }
+  .sr-hero {
+    order: -1;
+    display: flex;
+    justify-content: center;
+  }
+  .sr-hero img {
+    max-width: 100%;
+    max-height: 320px;
+    width: auto !important;
+    height: auto;
+    object-fit: contain;
+  }
+
+  /* lookalike */
+  .sr-look {
+    background: var(--band);
+  }
+  .sr-look-in {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 32px;
+    padding-bottom: 28px;
+  }
+  .sr-look-head {
+    display: contents;
+  }
+  .sr-h {
+    font-size: 28px;
+    line-height: 30px;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  .sr-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .sr-ell {
+    flex-shrink: 0;
+    width: 24px;
+    height: 14px;
+    margin-top: 5px;
+    fill: none;
+    stroke: var(--verm);
+    stroke-width: 1.5;
+  }
+  .sr-also {
+    order: 3;
+  }
+  .sr-pair {
+    display: flex;
+    flex-direction: column;
+    padding-top: 4px;
+  }
+  .sr-side {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 16px 0;
+    border-top: var(--hair);
+  }
+  .sr-side.this {
+    border-top: var(--heavy);
+  }
+  .sr-side-pic {
+    flex: 0 0 150px;
+    display: flex;
+    justify-content: center;
+  }
+  .sr-line {
+    position: relative;
+    width: var(--wm);
+  }
+  .sr-line img {
+    width: 100% !important;
+    height: auto;
+    mix-blend-mode: multiply;
+  }
+  .sr-line svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .sr-line ellipse {
+    fill: none;
+    stroke: var(--verm);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+  }
+  .sr-side-body {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  /* lists */
+  .sr-more-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+  .sr-list-head .sr-all {
+    display: none;
+  }
+  .sr-all-m,
+  .sr-all {
+    font-weight: 500;
+  }
+  .sr-all-m {
+    padding-top: 8px;
+  }
+  .sr-rows {
+    border-bottom: var(--hair);
+  }
+  .sr-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 0;
+    border-top: var(--hair);
+  }
+  .sr-thumb {
+    flex: 0 0 120px;
+    display: flex;
+    justify-content: center;
+  }
+  .sr-thumb img {
+    width: var(--wm) !important;
+    height: auto;
+  }
+  .sr-row-name {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .sr-row-name h3 {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+  }
+  .sr-row-name b {
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .sr-dek {
+    display: none;
+  }
+
+  @media (min-width: 960px) {
+    .sr-lineup {
+      padding-top: 56px;
+      padding-bottom: 72px;
+    }
+    .sr-msg {
+      gap: 12px;
+      margin-top: 72px;
+      margin-left: 460px;
+      padding-top: 24px;
+      border-top: var(--heavy);
+    }
+    .sr-msg-h {
+      font-size: 40px;
+      line-height: 44px;
+    }
+    .sr-msg-p {
+      max-width: 640px;
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .sr-msg-d {
+      max-width: 640px;
+      padding-top: 4px;
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .sr-msg-d a {
+      color: inherit;
+    }
+
+    .sr-top {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      gap: 48px;
+      padding-top: 48px;
+      padding-bottom: 56px;
+    }
+    .sr-top-text {
+      flex: 0 0 520px;
+      gap: 14px;
+    }
+    .sr-crumbs {
+      padding-top: 0;
+    }
+    .sr-name {
+      font-size: 64px;
+      line-height: 60px;
+    }
+    .sr-aka {
+      max-width: 480px;
+      font-size: 18px;
+      line-height: 28px;
+      text-wrap: pretty;
+    }
+    .sr-lead {
+      padding-top: 8px;
+      font-size: 20px;
+      line-height: 30px;
+    }
+    .sr-more {
+      display: block;
+    }
+    .sr-hero {
+      order: 0;
+      flex: 0 1 var(--w);
+    }
+    .sr-hero img {
+      max-height: 440px;
+    }
+
+    .sr-look-in {
+      flex-direction: row;
+      gap: 48px;
+      padding-top: 40px;
+      padding-bottom: 56px;
+    }
+    .sr-look-head {
+      flex: 0 0 520px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .sr-h {
+      font-size: 40px;
+      line-height: 42px;
+    }
+    .sr-note {
+      align-items: center;
+      gap: 12px;
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .sr-ell {
+      width: 28px;
+      height: 16px;
+      margin: 0;
+      stroke-width: 2;
+    }
+    .sr-also {
+      padding-top: 8px;
+    }
+    .sr-pair {
+      flex: 1 1 0;
+      flex-direction: row;
+      gap: 40px;
+      padding-top: 4px;
+    }
+    .sr-side,
+    .sr-side.this {
+      flex: 0 1 360px;
+      flex-direction: column;
+      gap: 18px;
+      padding: 0;
+      border: 0;
+    }
+    .sr-side-pic {
+      flex: none;
+      align-self: stretch;
+      height: 170px;
+      align-items: flex-end;
+      justify-content: flex-start;
+    }
+    .sr-line {
+      width: min(var(--w), 100%);
+    }
+    .sr-line ellipse {
+      stroke-width: 2;
+    }
+    .sr-side-body {
+      gap: 6px;
+      padding-top: 16px;
+      border-top: var(--hair);
+    }
+    .sr-side.this .sr-side-body {
+      border-top: var(--heavy);
+    }
+    .sr-side .h-sub {
+      font-size: 20px;
+    }
+
+    .sr-more-list {
+      gap: 20px;
+      padding-top: 56px;
+      padding-bottom: 64px;
+    }
+    .sr-list-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+    .sr-list-head .sr-all {
+      display: inline;
+    }
+    .sr-all-m {
+      display: none;
+    }
+    .sr-h {
+      font-size: 40px;
+      line-height: 42px;
+    }
+    .sr-row {
+      gap: 48px;
+      padding: 20px 0;
+    }
+    .sr-thumb {
+      flex: 0 0 240px;
+    }
+    .sr-thumb img {
+      width: var(--w) !important;
+    }
+    .sr-row-name {
+      flex: 0 0 300px;
+      gap: 4px;
+    }
+    .sr-row-name h3 {
+      font-size: 22px;
+      line-height: 28px;
+      letter-spacing: -0.015em;
+    }
+    .sr-dek {
+      display: block;
+      flex: 0 1 520px;
+    }
+  }
+</style>

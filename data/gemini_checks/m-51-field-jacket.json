@@ -1,0 +1,65 @@
+{
+  "garment_id": "m-51-field-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:20:28+00:00",
+  "seconds": 94.0,
+  "usage": {
+    "prompt": 858,
+    "output": 2668,
+    "thinking": 6072
+  },
+  "search_queries": [
+    "\"M-1951\" \"field jacket\" \"Korea\" \"1951\" OR \"1952\" OR \"1953\" site:archive.org",
+    "\"MIL-C-11448\" \"1951\" \"1953\" \"1956\" OR \"1965\"",
+    "\"M-1951\" \"field jacket\" \"M-1950\" site:books.google.com OR site:archive.org",
+    "\"Survey of U.S. Army Uniforms, Weapons and Accoutrements\" \"M-1951\" OR \"M1951\" \"field jacket\" OR \"field coat\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "ciehub.info",
+      "url": "https://ciehub.info/spec/DTL/MIL-J-11448.html"
+    },
+    {
+      "title": "archive.org",
+      "url": "https://archive.org/stream/DTIC_AD0022438/DTIC_AD0022438_djvu.txt"
+    },
+    {
+      "title": "archive.org",
+      "url": "https://archive.org/stream/DTIC_AD0022438/DTIC_AD0022438_djvu.txt"
+    },
+    {
+      "title": "scribd.com",
+      "url": "https://www.scribd.com/document/778021236/survey-of-usa-army-101-133"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Primary military records resolve the Korean War entry dispute against Sims's 'late 1953' claim: MIL-J-11448(QMC) was issued on 13 September 1951, and the U.S. Army Medical Research Laboratory's 1951–52 Korea cold-injury report (DTIC AD0022438) already lists 'Jacket, shell, field, M-1951' in theater. However, the specification history contradicts the November 1956 rename date—the spec shifted from Jacket (MIL-J-11448) to Coat (MIL-C-11448 Rev. A) on 27 March 1953, and to 'COAT, MAN'S, FIELD, OLIVE GREEN 107, M-1951' in Rev. B on 1 May 1956 (Rev. B Amdt. 1 was 16 November 1956). Finally, the U.S. Army Center of Military History's 'Survey of U.S. Army Uniforms, Weapons and Accoutrements' (David Cole, 2007) states that the M-65 entered the inventory beginning in 1966 and that M-1951 jackets continued to be worn well into the mid-1970s, while MIL-C-11448 remained active until Notice 1 on 14 May 1968.",
+      "suggested_text": "Adopted in September 1951 (MIL-J-11448) as the Korean War update of the M-1943 field jacket, following the short-lived M-1950, and documented in Korea by the winter of 1951–52. Its specification was redesignated as a field coat (MIL-C-11448) in March 1953, with the Olive Green 107 field coat title formalized in 1956. The M-1965 field coat began replacing it in the Army inventory in 1965–66 (MIL-C-11448 was canceled in May 1968), but existing M-1951 stocks remained in use through the Vietnam War and into the mid-1970s. Reproductions are still made.",
+      "evidence": [
+        {
+          "title": "MIL-C-11448: COAT, MAN'S, FIELD, OLIVE GREEN 107, M-1951 (CIE Hub)",
+          "url": "https://ciehub.info/spec/DTL/MIL-J-11448.html",
+          "kind": "spec",
+          "says": "Lists spec history: 1951-09-13 MIL-J-11448(QMC) JACKET SHELL, FIELD M-1951; 1953-03-27 MIL-C-11448 Revision A; 1954-02-23 Rev. A Amdt. 1 COAT, MAN'S, FIELD, M-1951; 1956-05-01 Rev. B COAT, MAN'S, FIELD, OLIVE GREEN 107, M-1951; 1956-11-16 Rev. B Amdt. 1; 1968-05-14 Rev. E Notice 1."
+        },
+        {
+          "title": "DTIC AD0022438: Summary of Activities, Cold Injury Research Team, Army Medical Research Laboratory, Korea, 1951–52 (Internet Archive)",
+          "url": "https://archive.org/stream/DTIC_AD0022438/DTIC_AD0022438_djvu.txt",
+          "kind": "archive",
+          "says": "Contemporary U.S. Army medical survey of combat troops in Korea in 1951–52 that lists 'Jacket, shell, field, M-1951' alongside M-1950 and other cold-weather issue garments."
+        },
+        {
+          "title": "David Cole, Survey of U.S. Army Uniforms, Weapons and Accoutrements (U.S. Army Center of Military History, 2007)",
+          "url": "https://history.army.mil/html/museums/uniforms/survey_uwa.pdf",
+          "kind": "book",
+          "says": "States that 'Beginning in 1966, a cold weather field coat, sometimes referred to as the M65 \"field jacket\", became part of the clothing inventory, replacing the M1951 field jacket,' and that 'Many of the older jackets were still being worn well into the mid-1970s,' including a 1973 photograph at Fort Jackson, SC."
+        }
+      ]
+    }
+  ]
+}

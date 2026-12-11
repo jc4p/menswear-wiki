@@ -1,0 +1,650 @@
+{
+  "garment_id": "tanker-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the stray small curved squiggle line in the middle of the shaft below the crossing strap. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: ~10in plain-toe laceless boot, front overlap V opening, wrap strap buckling near top plus ankle strap and buckle, welted sole; edit 1 removed stray squiggle. Sole drawn smooth (composition), no lugs",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9972
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          84,
+          126,
+          635,
+          875
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          694,
+          124,
+          916,
+          876
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "dark brown waxed leather with matte sheen and pull-up shading throughout upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              445,
+              510,
+              565,
+              615
+            ],
+            "marker": [
+              515,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              425,
+              477,
+              585,
+              648
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "rugged matte waxy boot leather shown rather than fine-grained dress calfskin",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "flat stitched leather welt strip visible along the sole perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              380,
+              772,
+              495,
+              810
+            ],
+            "marker": [
+              420,
+              793
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              98,
+              751,
+              623,
+              838
+            ],
+            "refined": true,
+            "crop": [
+              358,
+              706,
+              518,
+              876
+            ],
+            "crop_garment": 0.795
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              752,
+              135,
+              838,
+              180
+            ],
+            "marker": [
+              795,
+              146
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              703,
+              137,
+              905,
+              524
+            ],
+            "refined": true,
+            "crop": [
+              720,
+              96,
+              880,
+              266
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "storm-welt",
+        "kind": "construction",
+        "label": "Storm welt",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "flat stitched welt without a raised sealing ridge against the upper",
+        "placements": []
+      },
+      {
+        "id": "composition-sole",
+        "kind": "sole",
+        "label": "Composition sole",
+        "visible": true,
+        "status": "local",
+        "reason": "flat smooth rubber compound sole and heel block with no tread lugs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              165,
+              812,
+              415,
+              861
+            ],
+            "marker": [
+              290,
+              847
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              94,
+              765,
+              624,
+              862
+            ],
+            "refined": true,
+            "crop": [
+              210,
+              751,
+              370,
+              922
+            ],
+            "crop_garment": 0.624
+          }
+        ]
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth flat sole edge with no chunky lug tread blocks",
+        "placements": []
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth unadorned rounded toe with no cap seam or decoration",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              108,
+              672,
+              305,
+              818
+            ],
+            "marker": [
+              195,
+              745
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              98,
+              629,
+              315,
+              861
+            ],
+            "crop_garment": 0.664
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              715,
+              150,
+              894,
+              420
+            ],
+            "marker": [
+              804,
+              275
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              665,
+              136,
+              944,
+              434
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "wraparound-strap-closure",
+        "kind": "lacing",
+        "label": "Wrap-around strap closure",
+        "visible": true,
+        "status": "local",
+        "reason": "laceless overlapping shaft closed by a long leather strap wrapping around the shaft and instep",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              334,
+              395,
+              605,
+              707
+            ],
+            "marker": [
+              485,
+              472
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              279,
+              348,
+              660,
+              754
+            ],
+            "crop_garment": 0.699
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              719,
+              469,
+              895,
+              795
+            ],
+            "marker": [
+              795,
+              544
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              668,
+              477,
+              946,
+              774
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      },
+      {
+        "id": "buckle-straps",
+        "kind": "upper",
+        "label": "Buckle straps",
+        "visible": true,
+        "status": "local",
+        "reason": "leather straps fastened with rectangular metal buckles at the top of the shaft and across the instep",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              438,
+              224,
+              612,
+              297
+            ],
+            "marker": [
+              528,
+              261
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              436,
+              166,
+              614,
+              355
+            ],
+            "crop_garment": 0.987
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              719,
+              469,
+              895,
+              595
+            ],
+            "marker": [
+              866,
+              525
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              693,
+              410,
+              921,
+              654
+            ],
+            "crop_garment": 0.765
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "engineer-boot",
+        "tells": [
+          {
+            "feature": "split overlapping front shaft",
+            "component_id": "wraparound-strap-closure",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              365,
+              139,
+              455,
+              540
+            ],
+            "marker": [
+              398,
+              320
+            ],
+            "crop": [
+              293,
+              218,
+              527,
+              468
+            ],
+            "crop_garment": 0.621
+          },
+          {
+            "feature": "long strap wrapping all the way around the shaft",
+            "component_id": "wraparound-strap-closure",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              334,
+              395,
+              605,
+              707
+            ],
+            "marker": [
+              485,
+              472
+            ],
+            "crop": [
+              279,
+              348,
+              660,
+              754
+            ],
+            "crop_garment": 0.699,
+            "crop_shared_with": [
+              "harness-boot/functional wrap-around strap closing the boot"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "jodhpur-boot",
+        "tells": [
+          {
+            "feature": "tall shaft extending well above the ankle",
+            "component_id": "wraparound-strap-closure",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              362,
+              139,
+              624,
+              580
+            ],
+            "marker": [
+              545,
+              340
+            ],
+            "crop": [
+              305,
+              158,
+              681,
+              559
+            ],
+            "crop_garment": 0.607
+          },
+          {
+            "feature": "chunky rounded plain toe",
+            "component_id": "plain-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              108,
+              672,
+              305,
+              818
+            ],
+            "marker": [
+              195,
+              745
+            ],
+            "crop": [
+              98,
+              629,
+              315,
+              861
+            ],
+            "crop_garment": 0.664
+          },
+          {
+            "feature": "flat rubber composition sole",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              94,
+              765,
+              624,
+              862
+            ],
+            "marker": [
+              290,
+              847
+            ],
+            "crop": [
+              237,
+              689,
+              473,
+              941
+            ],
+            "crop_garment": 0.625
+          }
+        ]
+      },
+      {
+        "garment_id": "double-buckle-boot",
+        "tells": [
+          {
+            "feature": "laceless instep with no laces or eyelets",
+            "component_id": "wraparound-strap-closure",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              719,
+              415,
+              895,
+              595
+            ],
+            "marker": [
+              795,
+              455
+            ],
+            "crop": [
+              693,
+              383,
+              921,
+              627
+            ],
+            "crop_garment": 0.783
+          },
+          {
+            "feature": "single top buckle strap on continuous shaft without a separate two-buckle cuff",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              376,
+              150,
+              624,
+              370
+            ],
+            "marker": [
+              528,
+              261
+            ],
+            "crop": [
+              363,
+              114,
+              637,
+              406
+            ],
+            "crop_garment": 0.727
+          }
+        ]
+      },
+      {
+        "garment_id": "harness-boot",
+        "tells": [
+          {
+            "feature": "functional wrap-around strap closing the boot",
+            "component_id": "wraparound-strap-closure",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              334,
+              395,
+              605,
+              707
+            ],
+            "marker": [
+              485,
+              472
+            ],
+            "crop": [
+              279,
+              348,
+              660,
+              754
+            ],
+            "crop_garment": 0.699,
+            "crop_shared_with": [
+              "engineer-boot/long strap wrapping all the way around the shaft"
+            ]
+          },
+          {
+            "feature": "metal buckle fastening the ankle strap instead of harness rings",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              334,
+              545,
+              511,
+              707
+            ],
+            "marker": [
+              421,
+              632
+            ],
+            "crop": [
+              307,
+              503,
+              538,
+              749
+            ],
+            "crop_garment": 0.915
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 105.3,
+      "usage": {
+        "prompt": 4393,
+        "output": 1354,
+        "thinking": 14000
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (vamp, quarters, split shaft) and all the buckle straps in oiled dark brown leather. Buckles in brass. The flat composition sole and low heel: colour not named, keep as drawn, neutral. Inside of the shaft opening as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with oiled dark brown"
+      },
+      {
+        "field": "summary",
+        "quote": "Best in oiled dark brown on a flat sole"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "blackened buckles in place of brass"
+      }
+    ]
+  }
+}

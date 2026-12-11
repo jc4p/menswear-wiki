@@ -1,0 +1,598 @@
+{
+  "garment_id": "tailcoat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw only the tailcoat itself, front view and back view: no trousers, no waistcoat, no shirt. Front cut away square just below the waist, peak lapels with a light hatch on the silk facings, three buttons a side in two rows on fronts that do not meet. Back: two tails divided by a vent up to the waist seam, ending at the back of the knee, a pair of buttons on the back waist seam. No outside hip pockets.",
+  "edits": [],
+  "status": "approved",
+  "notes": "redo to drop trousers (entry's braid/suspender-button components pulled them in). checked: square cutaway just below waist, peak lapels with silk hatch, 3x2 buttons on fronts that don't meet, no hip pockets, back tails split by vent to waist seam, 2 back waist buttons, knee length, sleeve buttons",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9954
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          113,
+          49,
+          425,
+          948
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          577,
+          49,
+          885,
+          951
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "open-double-breasted-front",
+        "kind": "closure",
+        "label": "Open double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Two rows of three decorative buttons on short open fronts that do not meet.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              328,
+              352,
+              528
+            ],
+            "marker": [
+              222,
+              412
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              160,
+              274,
+              377,
+              582
+            ],
+            "crop_garment": 0.944
+          }
+        ]
+      },
+      {
+        "id": "tail-pockets",
+        "kind": "pocket",
+        "label": "Tail pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Hidden inside the back pleats or lining and not shown externally.",
+        "placements": []
+      },
+      {
+        "id": "wool-barathea",
+        "kind": "fabric",
+        "label": "Wool barathea",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              260,
+              178,
+              390
+            ],
+            "marker": [
+              154,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              75,
+              211,
+              235,
+              439
+            ],
+            "crop_garment": 0.596,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              260,
+              178,
+              390
+            ],
+            "marker": [
+              154,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              75,
+              211,
+              235,
+              439
+            ],
+            "crop_garment": 0.596,
+            "crop_shared_with": [
+              "wool-barathea"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-barathea"
+        ]
+      },
+      {
+        "id": "evening-tails",
+        "kind": "hem",
+        "label": "Evening tails",
+        "visible": true,
+        "status": "local",
+        "reason": "Square cutaway front below the waist with two long tails hanging to the back of the knee.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              488,
+              367,
+              935
+            ],
+            "marker": [
+              225,
+              740
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              95,
+              465,
+              442,
+              958
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              632,
+              472,
+              830,
+              936
+            ],
+            "marker": [
+              675,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              551,
+              448,
+              911,
+              960
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Lapel tips sweep upward and outward toward the shoulders.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              194,
+              136,
+              260,
+              424
+            ],
+            "marker": [
+              212,
+              178
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              195,
+              134,
+              260,
+              420
+            ],
+            "refined": true,
+            "crop": [
+              141,
+              134,
+              313,
+              378
+            ],
+            "crop_garment": 0.963
+          }
+        ]
+      },
+      {
+        "id": "silk-faced-lapels",
+        "kind": "lapel",
+        "label": "Silk-faced lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Diagonal hatching and satin sheen indicate silk facings on the lapels.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              277,
+              136,
+              344,
+              424
+            ],
+            "marker": [
+              305,
+              260
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              278,
+              134,
+              343,
+              420
+            ],
+            "refined": true,
+            "crop": [
+              223,
+              159,
+              398,
+              407
+            ],
+            "crop_garment": 0.975
+          }
+        ]
+      },
+      {
+        "id": "back-waist-buttons",
+        "kind": "detail",
+        "label": "Back waist buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of decorative buttons placed on the back waist seam above the pleats.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              693,
+              463,
+              707,
+              487
+            ],
+            "marker": [
+              700,
+              475
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              620,
+              361,
+              780,
+              589
+            ],
+            "crop_garment": 0.947
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Single central slit dividing the two tails from the hem up to the back waist seam.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              730,
+              475,
+              744,
+              935
+            ],
+            "marker": [
+              737,
+              690
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              657,
+              587,
+              817,
+              814
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              274,
+              488,
+              290,
+              933
+            ],
+            "marker": [
+              278,
+              560
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              202,
+              519,
+              362,
+              747
+            ],
+            "crop_garment": 0.982
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "morning-coat",
+        "tells": [
+          {
+            "feature": "Front cut straight across below the waist so tails start abruptly",
+            "component_id": "evening-tails",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              184,
+              480,
+              353,
+              530
+            ],
+            "marker": [
+              224,
+              508
+            ],
+            "crop": [
+              188,
+              391,
+              348,
+              619
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Two rows of decorative buttons on an open front",
+            "component_id": "open-double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              328,
+              352,
+              528
+            ],
+            "marker": [
+              316,
+              412
+            ],
+            "crop": [
+              160,
+              274,
+              377,
+              582
+            ],
+            "crop_garment": 0.944,
+            "crop_shared_with": [
+              "dinner-jacket/Open double-breasted front that does not button closed"
+            ]
+          },
+          {
+            "feature": "Silk-faced peak lapels",
+            "component_id": "silk-faced-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              278,
+              134,
+              343,
+              420
+            ],
+            "marker": [
+              305,
+              260
+            ],
+            "crop": [
+              226,
+              162,
+              395,
+              402
+            ],
+            "crop_garment": 0.983
+          }
+        ]
+      },
+      {
+        "garment_id": "dinner-jacket",
+        "tells": [
+          {
+            "feature": "Long tails at the back extending to the knee",
+            "component_id": "evening-tails",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              632,
+              472,
+              830,
+              936
+            ],
+            "marker": [
+              675,
+              740
+            ],
+            "crop": [
+              551,
+              448,
+              911,
+              960
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "mess-jacket/Long tails extending below the waist seam"
+            ]
+          },
+          {
+            "feature": "Open double-breasted front that does not button closed",
+            "component_id": "open-double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              328,
+              352,
+              528
+            ],
+            "marker": [
+              222,
+              412
+            ],
+            "crop": [
+              160,
+              274,
+              377,
+              582
+            ],
+            "crop_garment": 0.944,
+            "crop_shared_with": [
+              "morning-coat/Two rows of decorative buttons on an open front"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "mess-jacket",
+        "tells": [
+          {
+            "feature": "Long tails extending below the waist seam",
+            "component_id": "evening-tails",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              632,
+              472,
+              830,
+              936
+            ],
+            "marker": [
+              675,
+              740
+            ],
+            "crop": [
+              551,
+              448,
+              911,
+              960
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "dinner-jacket/Long tails at the back extending to the knee"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 70.4,
+      "usage": {
+        "prompt": 4530,
+        "output": 1127,
+        "thinking": 9044
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Midnight blue wool tailcoat throughout: body, square-cut fronts, tails, sleeves and back. The hatched peak-lapel facings are black silk, smooth with a slight sheen against the matte wool. The cloth- or silk-covered buttons in the same midnight blue, with the same low sheen.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start in midnight blue if you're having one made"
+      },
+      {
+        "field": "summary",
+        "quote": "black or midnight-blue wool"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Peak lapels faced in silk."
+      },
+      {
+        "field": "editorial.fine_to_change[3]",
+        "quote": "cloth- or silk-covered buttons"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[1] (midnight blue): facings",
+        "quote": "the Duke of Windsor's midnight blue swallow-tail coat had black silk facings",
+        "source": "tailcoat-storey-books",
+        "title": "History of Men's Fashion: What the Well Dressed Man is Wearing (Nicholas Storey, 2009), Google Books snippet",
+        "url": "https://books.google.com/books?id=_QPMDwAAQBAJ&pg=PT125"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "garment_id": "flares",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:35:04+00:00",
+  "seconds": 63.9,
+  "usage": {
+    "prompt": 1010,
+    "output": 2702,
+    "thinking": 3881
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Standard fashion histories (Fashion, Costume, and Culture) and Levi Strauss & Co. historian Tracey Panek confirm the naval-surplus and DIY-gusset origins, the 1969 launch of the Levi's 646 Bell Bottom, and the V&A documents men's flared trousers retailed in London around 1967 (Fontenoy for Vince, T.21-2006). However, Peggy Caserta's claim that she persuaded Levi's to manufacture an exclusive run of flared jeans for Mnasidika rests solely on her own later recollection; Panek explicitly noted in August 2019 that she had not confirmed the story in company records, even though she later published Caserta's account in a November 2019 interview.",
+      "suggested_text": "Nobody invented fashion flares; they came out of the sailor's bell-bottom. In the 1960s young people bought cheap navy and army surplus, and bell-bottoms were at first mostly found in surplus stores. People made their own by splitting the outseam of straight jeans and sewing in a triangle of contrasting fabric. In San Francisco, Peggy Caserta's Haight-Ashbury boutique Mnasidika (1965-68) sold jeans altered this way, first with paisley inserts. By Caserta's account—which Levi's archives have not independently confirmed—she then persuaded Levi Strauss & Co. to make a run of flared jeans for her shop, widening the flare with each order, under an exclusive deal through 1968. Levi's brought out its own 646 Bell Bottom in 1969. In London, boutiques around Carnaby Street were selling men's flared trousers by about 1967.",
+      "evidence": [
+        {
+          "title": "Peace, Love & Bell Bottoms: Celebrating 50 Years of an Iconic Style - Levi Strauss & Co",
+          "url": "https://www.levistrauss.com/2019/08/08/peace-love-bell-bottoms-celebrating-50-years-of-an-iconic-style/",
+          "kind": "maker",
+          "says": "Historian Tracey Panek confirms DIY seam-splitting with contrasting fabric and the fall 1969 launch of Levi's 646 bell bottoms, while noting of Caserta's factory-run claim: 'Although I have not confirmed her story...'"
+        },
+        {
+          "title": "The peacock revolution: 1960s UK menswear - V&A",
+          "url": "https://www.vam.ac.uk/articles/the-peacock-revolution-1960s-menswear",
+          "kind": "museum",
+          "says": "Documents wide-legged men's trousers designed by Fontenoy (made in France) and retailed by Vince in London about 1967 (Museum no. T.21-2006)."
+        },
+        {
+          "title": "Fashion, Costume, and Culture (Bell-Bottoms entry)",
+          "url": "https://www.cuttersguide.com/pdf/Misc/Fashion,%20costume,%20and%20culture%20clothing,%20headwear,%20body%20decorations,%20and%20footwear%20through%20the%20ages%20by%20Sara%20Pendergast,%20Tom%20Pendergast,%20Sarah%20Hermsen%20VOLUME%205.pdf",
+          "kind": "book",
+          "says": "Notes that 1960s counterculture youth bought surplus navy bell-bottoms at military surplus stores or cut the outside seams of straight-leg jeans to sew in a triangle of fabric."
+        }
+      ]
+    },
+    {
+      "field": "variants[5] Madchester 'baggy' flares",
+      "verdict": "supported",
+      "finding": "A 1994 Independent profile of founder Shami Ahmed and the Museum of Youth Culture's Madchester archive confirm that 25-inch-hem flares worn with trainers and baggy tops were the signature look of the late-1980s/early-1990s Madchester scene, with Manchester-based Joe Bloggs as the best-known maker.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "All mouth and trousers - the rise of Joe Bloggs | The Independent",
+          "url": "https://www.the-independent.com/news/uk/home-news/all-mouth-and-trousers-the-rise-of-joe-bloggs-1423650.html",
+          "kind": "archive",
+          "says": "Period 1994 profile noting how Shami Ahmed's Manchester-based Joe Bloggs label 'persuaded thousands of Mancunians to wear 25in flares' during the Madchester club scene."
+        },
+        {
+          "title": "Madchester Vibes - Museum of Youth Culture",
+          "url": "https://www.museumofyouthculture.com/madchester/",
+          "kind": "museum",
+          "says": "Describes Madchester clubgoers wearing 25-inch flares and trainers (such as Reeboks) alongside baggy T-shirts and outerwear from local labels like Joe Bloggs."
+        },
+        {
+          "title": "Fashion house behind iconic 'Madchester' clothing label Joe Bloggs goes into administration - Manchester Evening News",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/fashion-house-behind-iconic-madchester-14218776",
+          "kind": "writeup",
+          "says": "Notes that Manchester's Joe Bloggs was synonymous with baggy jeans, wide flares, and baggy T-shirts during the late-1980s and 1990s Madchester scene."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "garment_id": "selvedge-jeans",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Change the front to a button fly: show a row of four buttons down the fly placket below the waistband button, with no zip. On the turned-up cuffs, draw a narrow double-line band along the inside edge of the outseam to show the selvedge edge. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: button fly (changed from zip), 5-pocket with watch pocket, rivets, belt loops, blank waist patch, plain back pockets (no arcuate), straight leg, turned-up cuffs showing selvedge line.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          176,
+          32,
+          442,
+          970
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          557,
+          32,
+          823,
+          970
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Row of four exposed fly buttons down the front placket below the waistband button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              306,
+              123,
+              332,
+              292
+            ],
+            "marker": [
+              316,
+              211
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              239,
+              94,
+              399,
+              321
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a four-button fly placket instead of a zip fly.",
+        "placements": []
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "Two front scoop pockets with watch pocket and two back pentagonal patch pockets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              348,
+              100,
+              420,
+              186
+            ],
+            "marker": [
+              385,
+              146
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              304,
+              29,
+              464,
+              256
+            ],
+            "crop_garment": 0.669
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              586,
+              169,
+              670,
+              325
+            ],
+            "marker": [
+              628,
+              245
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              548,
+              133,
+              708,
+              361
+            ],
+            "crop_garment": 0.847
+          }
+        ]
+      },
+      {
+        "id": "watch-pocket",
+        "kind": "pocket",
+        "label": "Watch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small rectangular watch pocket set above the right front scoop pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              125,
+              255,
+              174
+            ],
+            "marker": [
+              232,
+              150
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              152,
+              39,
+              312,
+              266
+            ],
+            "crop_garment": 0.683
+          }
+        ]
+      },
+      {
+        "id": "selvedge-denim",
+        "kind": "fabric",
+        "label": "Selvedge denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell raw-denim / selvedge-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              330,
+              285,
+              520
+            ],
+            "marker": [
+              240,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              153,
+              302,
+              327,
+              548
+            ],
+            "crop_garment": 0.693,
+            "crop_shared_with": [
+              "raw-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "raw-denim"
+        ]
+      },
+      {
+        "id": "raw-denim",
+        "kind": "fabric",
+        "label": "Raw denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell raw-denim / selvedge-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              330,
+              285,
+              520
+            ],
+            "marker": [
+              240,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              153,
+              302,
+              327,
+              548
+            ],
+            "crop_garment": 0.693,
+            "crop_shared_with": [
+              "selvedge-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "selvedge-denim"
+        ]
+      },
+      {
+        "id": "chain-stitch-hem",
+        "kind": "hem",
+        "label": "Chain-stitched hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched hem fold visible along the top edge of the turned-up cuffs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              215,
+              889,
+              255,
+              912
+            ],
+            "marker": [
+              235,
+              902
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              186,
+              885,
+              284,
+              913
+            ],
+            "refined": true,
+            "crop": [
+              155,
+              731,
+              315,
+              958
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              595,
+              889,
+              635,
+              912
+            ],
+            "marker": [
+              615,
+              902
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              566,
+              885,
+              665,
+              913
+            ],
+            "refined": true,
+            "crop": [
+              535,
+              731,
+              695,
+              958
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Five stitched belt loops around the waistband, two at the front and three at the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              337,
+              78,
+              350,
+              145
+            ],
+            "marker": [
+              343,
+              112
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              264,
+              0,
+              424,
+              228
+            ],
+            "crop_garment": 0.767
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              684,
+              47,
+              696,
+              115
+            ],
+            "marker": [
+              690,
+              81
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              610,
+              0,
+              770,
+              228
+            ],
+            "crop_garment": 0.784
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Legs run at a consistent straight width from knee to cuffed hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              332,
+              520,
+              433,
+              895
+            ],
+            "marker": [
+              382,
+              705
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              228,
+              513,
+              491,
+              886
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs maintain a straight profile from knee to hem rather than narrowing.",
+        "placements": []
+      },
+      {
+        "id": "selvedge-outseam",
+        "kind": "detail",
+        "label": "Selvedge outseam",
+        "visible": true,
+        "status": "local",
+        "reason": "Finished white selvedge band with coloured ticker line along the outseam inside each turned-up cuff.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              414,
+              904,
+              430,
+              949
+            ],
+            "marker": [
+              422,
+              926
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              414,
+              905,
+              430,
+              951
+            ],
+            "refined": true,
+            "crop": [
+              291,
+              740,
+              451,
+              967
+            ],
+            "crop_garment": 0.558
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              802,
+              903,
+              813,
+              948
+            ],
+            "marker": [
+              807,
+              926
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              802,
+              904,
+              813,
+              950
+            ],
+            "refined": true,
+            "crop": [
+              676,
+              739,
+              836,
+              966
+            ],
+            "crop_garment": 0.561
+          }
+        ]
+      },
+      {
+        "id": "rivets",
+        "kind": "detail",
+        "label": "Copper rivets",
+        "visible": true,
+        "status": "local",
+        "reason": "Six small copper rivets reinforcing the corners of the front scoop pockets and watch pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              168,
+              212,
+              182
+            ],
+            "marker": [
+              206,
+              175
+            ],
+            "primary": true,
+            "count_in_view": 6,
+            "crop": [
+              133,
+              57,
+              293,
+              285
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "leather-waist-patch",
+        "kind": "detail",
+        "label": "Leather waist patch",
+        "visible": true,
+        "status": "local",
+        "reason": "Rectangular stitched patch sewn to the right side of the back waistband.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              729,
+              50,
+              777,
+              110
+            ],
+            "marker": [
+              753,
+              80
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              673,
+              0,
+              833,
+              228
+            ],
+            "crop_garment": 0.63
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-501xx",
+        "tells": [
+          {
+            "feature": "Finished selvedge outseam band visible on the turned-up cuff",
+            "component_id": "selvedge-outseam",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              414,
+              905,
+              430,
+              951
+            ],
+            "marker": [
+              422,
+              928
+            ],
+            "crop": [
+              291,
+              741,
+              451,
+              969
+            ],
+            "crop_garment": 0.555
+          }
+        ]
+      },
+      {
+        "garment_id": "japanese-repro-jeans",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 102.9,
+      "usage": {
+        "prompt": 4428,
+        "output": 1211,
+        "thinking": 13456
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark raw indigo denim over the whole jean: legs, waistband, belt loops, front pockets, coin pocket, back yoke and back pockets. Where the turn-ups show the inside of the outseam, the selvedge edge is white with a single red line. The small rivets at the pocket corners copper. Fly buttons as drawn, neutral metal. The rectangular waist patch on the back waistband left plain and neutral, no lettering.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark raw indigo around 13 to 15 oz in a straight cut"
+      },
+      {
+        "field": "summary",
+        "quote": "the selvedge, usually white with a coloured line"
+      },
+      {
+        "field": "origin.text",
+        "quote": "marked it with a single red thread in the white edge"
+      },
+      {
+        "field": "components.json:rivets",
+        "quote": "Small copper rivets hammered through pocket corners"
+      }
+    ]
+  }
+}

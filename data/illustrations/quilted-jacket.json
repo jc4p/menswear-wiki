@@ -1,0 +1,658 @@
+{
+  "garment_id": "quilted-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: corduroy fold-over collar, 5-snap front, corduroy-bound front edge, 2 angled open patch pockets with cord trim, elastic cuffs, snap-closing vents, diamond quilt, no logos",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9972
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          39,
+          74,
+          493,
+          926
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          507,
+          73,
+          961,
+          926
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "corduroy-collar",
+        "kind": "collar",
+        "label": "Corduroy collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed brown corduroy fold-over collar at the neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              88,
+              333,
+              256
+            ],
+            "marker": [
+              226,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              200,
+              88,
+              333,
+              256
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              49,
+              353,
+              295
+            ],
+            "crop_garment": 0.74
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              667,
+              88,
+              801,
+              159
+            ],
+            "marker": [
+              734,
+              124
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              667,
+              88,
+              801,
+              159
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              18,
+              814,
+              245
+            ],
+            "crop_garment": 0.598
+          }
+        ]
+      },
+      {
+        "id": "snap-front",
+        "kind": "closure",
+        "label": "Snap front",
+        "visible": true,
+        "status": "local",
+        "reason": "Row of six exposed metal snaps down the center front placket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              215,
+              279,
+              895
+            ],
+            "marker": [
+              267,
+              459
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              418,
+              346,
+              646
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled open flapless patch pockets at the lower front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              659,
+              227,
+              901
+            ],
+            "marker": [
+              178,
+              790
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              69,
+              623,
+              290,
+              937
+            ],
+            "crop_garment": 0.833
+          }
+        ]
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth dark navy outer shell fabric across the body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              315,
+              243,
+              520
+            ],
+            "marker": [
+              195,
+              418
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              102,
+              284,
+              289,
+              551
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "diamond-quilted-shell",
+        "kind": "fabric",
+        "label": "Diamond-quilted shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Flat all-over diamond quilt stitching across the body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              315,
+              385,
+              520
+            ],
+            "marker": [
+              338,
+              418
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              244,
+              284,
+              431,
+              551
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "elastic-cuff",
+        "kind": "cuff",
+        "label": "Elastic cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Gathered elastic cuffs at both sleeve hems",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              424,
+              835,
+              481,
+              872
+            ],
+            "marker": [
+              453,
+              854
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              351,
+              705,
+              511,
+              932
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              892,
+              835,
+              949,
+              872
+            ],
+            "marker": [
+              921,
+              854
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              811,
+              712,
+              971,
+              940
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "snap-vents",
+        "kind": "hem",
+        "label": "Snap-closing vents",
+        "visible": true,
+        "status": "local",
+        "reason": "Twin short side-back hem vents secured with double metal snaps",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              618,
+              732,
+              642,
+              904
+            ],
+            "marker": [
+              631,
+              788
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              550,
+              704,
+              710,
+              932
+            ],
+            "crop_garment": 0.769
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              389,
+              792,
+              408,
+              895
+            ],
+            "marker": [
+              395,
+              868
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              318,
+              727,
+              478,
+              955
+            ],
+            "crop_garment": 0.656
+          }
+        ]
+      },
+      {
+        "id": "corduroy-trim",
+        "kind": "detail",
+        "label": "Corduroy trim",
+        "visible": true,
+        "status": "local",
+        "reason": "Matching brown corduroy binding along the pocket mouths, front edge, and hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              323,
+              665,
+              387,
+              714
+            ],
+            "marker": [
+              355,
+              689
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "box_first_pass": [
+              310,
+              659,
+              399,
+              720
+            ],
+            "refined": true,
+            "crop": [
+              275,
+              576,
+              435,
+              803
+            ],
+            "crop_garment": 0.957
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "down-jacket",
+        "tells": [
+          {
+            "feature": "Flat diamond quilting instead of puffy baffles",
+            "component_id": "diamond-quilted-shell",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              315,
+              385,
+              520
+            ],
+            "marker": [
+              338,
+              418
+            ],
+            "crop": [
+              244,
+              284,
+              431,
+              551
+            ],
+            "crop_garment": 0.999,
+            "crop_shared_with": [
+              "barn-jacket/Exterior diamond quilting stitches across the shell",
+              "waxed-cotton-jacket/All-over diamond stitching on the shell"
+            ]
+          },
+          {
+            "feature": "Exposed metal snap front",
+            "component_id": "snap-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              215,
+              279,
+              895
+            ],
+            "marker": [
+              267,
+              459
+            ],
+            "crop": [
+              186,
+              418,
+              346,
+              646
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "waxed-cotton-jacket/Exposed snap front without a concealed zip placket"
+            ]
+          },
+          {
+            "feature": "Fold-over corduroy collar",
+            "component_id": "corduroy-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              88,
+              333,
+              256
+            ],
+            "marker": [
+              226,
+              195
+            ],
+            "crop": [
+              180,
+              49,
+              353,
+              295
+            ],
+            "crop_garment": 0.74
+          }
+        ]
+      },
+      {
+        "garment_id": "barn-jacket",
+        "tells": [
+          {
+            "feature": "Exterior diamond quilting stitches across the shell",
+            "component_id": "diamond-quilted-shell",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              315,
+              385,
+              520
+            ],
+            "marker": [
+              338,
+              418
+            ],
+            "crop": [
+              244,
+              284,
+              431,
+              551
+            ],
+            "crop_garment": 0.999,
+            "crop_shared_with": [
+              "down-jacket/Flat diamond quilting instead of puffy baffles",
+              "waxed-cotton-jacket/All-over diamond stitching on the shell"
+            ]
+          },
+          {
+            "feature": "Open flapless patch pockets instead of big flap pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              659,
+              227,
+              901
+            ],
+            "marker": [
+              178,
+              790
+            ],
+            "crop": [
+              69,
+              623,
+              290,
+              937
+            ],
+            "crop_garment": 0.833,
+            "crop_shared_with": [
+              "waxed-cotton-jacket/Flat open patch pockets instead of bellows pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "waxed-cotton-jacket",
+        "tells": [
+          {
+            "feature": "All-over diamond stitching on the shell",
+            "component_id": "diamond-quilted-shell",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              315,
+              385,
+              520
+            ],
+            "marker": [
+              338,
+              418
+            ],
+            "crop": [
+              244,
+              284,
+              431,
+              551
+            ],
+            "crop_garment": 0.999,
+            "crop_shared_with": [
+              "down-jacket/Flat diamond quilting instead of puffy baffles",
+              "barn-jacket/Exterior diamond quilting stitches across the shell"
+            ]
+          },
+          {
+            "feature": "Flat open patch pockets instead of bellows pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              659,
+              227,
+              901
+            ],
+            "marker": [
+              178,
+              790
+            ],
+            "crop": [
+              69,
+              623,
+              290,
+              937
+            ],
+            "crop_garment": 0.833,
+            "crop_shared_with": [
+              "barn-jacket/Open flapless patch pockets instead of big flap pockets"
+            ]
+          },
+          {
+            "feature": "Exposed snap front without a concealed zip placket",
+            "component_id": "snap-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              215,
+              279,
+              895
+            ],
+            "marker": [
+              267,
+              459
+            ],
+            "crop": [
+              186,
+              418,
+              346,
+              646
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "down-jacket/Exposed metal snap front"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 74.0,
+      "usage": {
+        "prompt": 4240,
+        "output": 1270,
+        "thinking": 9947
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy matte nylon over the whole outside: diamond-quilted body and sleeves, the gathered cuffs and the snap side vents. The quilting stitch lines follow the diamonds already in the drawing, even and regular, tonal navy. Brown corduroy collar; the same brown corduroy binds the front edge (continuing round the hem where drawn) and the patch pocket openings. Snaps as drawn, neutral. The lining showing inside the neck: colour not named; never on the outside. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Start with navy or olive and a brown cord collar"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "start with navy or olive in a matte shell with a brown corduroy collar"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "best in brown, with cord-trimmed pockets"
+      },
+      {
+        "field": "components.json:corduroy-trim",
+        "quote": "usually matching the corduroy collar"
+      }
+    ]
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "id": "hacking-jacket",
+  "name": "Hacking Jacket",
+  "aka": [
+    "hacking coat",
+    "riding jacket",
+    "ratcatcher"
+  ],
+  "category": "tailoring",
+  "type": "jackets",
+  "lineage": [
+    "tailoring",
+    "jacket"
+  ],
+  "style_tags": [
+    "country",
+    "heritage",
+    "tailored"
+  ],
+  "length": "hip",
+  "formality": 3,
+  "summary": "A single-breasted tweed jacket cut for riding, with steeply slanted flap pockets, usually a ticket pocket above the right one, a nipped waist, a skirt that flares over the hips and a long vent. Without the flare it is an ordinary sport coat. It is the best tweed jacket for country clothes and winter smart-casual, and the wrong one anywhere that wants a suit.",
+  "era": {
+    "start_year": 1904,
+    "end_year": null,
+    "text": "No one invented it. It grew out of English riding coats. In 1904 the London sporting weekly Land and Water described the 'hacking coat' as a garment that could be cut either 'of the lounge or skirted order'. Cut as a lounge jacket, it needed slits at the bottom of the side seams, fastened right up to the top button and had flaps over all its outside pockets, and the paper recommended West of England tweeds for hacking. By 1917 The Delineator was recommending homespuns, mixtures, checks and cheviot for the hacking coat, and in 1922 the Badminton Magazine described the riding jacket in its familiar lounge form: two or three buttons, a long waist, a full skirt with a long vent at the back, and flapped slanting pockets. The OED's first citations are 1927 for 'hacking coat' and 1935 for 'hacking jacket'. By the 1930s the three-button tweed hacking jacket was the usual jacket for everyday riding in Britain and the US, and it is still made.",
+    "sources": [
+      "land-and-water-1904",
+      "delineator-1917",
+      "badminton-1922",
+      "oed-hacking-jacket",
+      "esquire-encyclopedia-1973"
+    ],
+    "confidence": "secondary",
+    "note": "1904 is the earliest description I found of the hacking coat as a named garment with its own cut (Land and Water Illustrated, vol. 78, p. 794: 'The cut of the hacking coat may be either of the lounge or skirted order'; p. 846 recommends West of England tweeds 'for hacking purposes'). Land and Water was a sporting and country weekly, not a tailoring journal; I found no 19th-century use of 'hacking coat' or 'hacking jacket' as a garment name in Google Books. The Delineator (an American women's magazine) used 'hacking coat' for riding cloths in 1917, and its 1919 volume says 'Hacking coats will be made of tweeds, checks and mixtures'. OED's earliest evidence: 'hacking length' 1921 (Baily's Magazine), 'hacking coat' 1927 (Vogue), 'hacking jacket' 1935 (Manchester Guardian). Gentleman's Gazette's 18th-century origin describes riding coats in general and cites nothing, so it is not used. Esquire's Encyclopedia gives the 1932 three-button model as the most popular in the US."
+  },
+  "origin": {
+    "text": "A generic type with no single maker, cut by English tailors and riding outfitters for 'hacking', meaning informal riding for pleasure on a hack, a hired horse. It is the informal 'ratcatcher' jacket rather than the formal hunting coat. Tweed is the usual cloth, but riding-dress guides also allowed proofed cavalry twill, whipcord and melton.",
+    "sources": [
+      "met-man-and-the-horse",
+      "barney-laver-1953"
+    ],
+    "confidence": "secondary",
+    "note": "The Met's 1984 catalogue glossary defines hacking as 'informal riding for pleasure; derived from the word hack meaning a rented horse'. Barney and Laver (1953, p. 59) head the entry 'Hacking Jacket or \"Ratcatcher\"' and list 'proofed cavalry twill, whipcord, riding tweed, melton or derby tweed'. That corrects the earlier claim, taken from Gentleman's Gazette, that hacking jackets are always tweed and never melton or cavalry twill."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Hacking out on horseback. Period riding guides tie the cut to the saddle. In 1922 the Badminton Magazine asked for a long-waisted jacket with 'plenty of spring in the skirt', a long slit or vent at the back, and flapped slanting pockets in the skirt, which it called 'very practical'. Barney and Laver (1953) list a three- or four-button front, high-fronted short lapels, a throat tab, flapped pockets, a long centre slit or two side vents and a full skirt. Alan Oliver (1960) says the vents are there 'to help it drape correctly over the saddle'.",
+    "sources": [
+      "badminton-1922",
+      "barney-laver-1953",
+      "oliver-1960",
+      "esquire-fashion-guide-1962"
+    ],
+    "confidence": "secondary",
+    "note": "No period source I found says why the pockets slant; the Badminton Magazine only calls the flapped slanting pockets practical. The usual modern explanation, that slanted pockets are easier to reach in the saddle, comes from Gentleman's Gazette and retailer copy, so it is left out. Esquire (1962) gives the same features off the horse: longer than a regular sports coat, slight flare, deep side or centre vent, slanting pockets and a change pocket."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 38,
+    "max_f": 62,
+    "note": "A traditional 14-18 oz tweed hacking jacket is warm. Over a shirt and lambswool or Shetland sweater it works in the 40s °F, and below about 40 °F you want an overcoat or waxed jacket on top. In lighter tweeds (around 11-13 oz) it is fine up to the low 60s, but above that tweed gets hot."
+  },
+  "components": {
+    "closure": [
+      "three-button-front"
+    ],
+    "pocket": [
+      "hacking-pockets",
+      "ticket-pocket",
+      "welt-breast-pocket"
+    ],
+    "fabric": [
+      "wool-tweed"
+    ],
+    "hem": [
+      "flared-skirt"
+    ],
+    "lapel": [
+      "notch-lapels"
+    ],
+    "vent": [
+      "centre-vent"
+    ],
+    "detail": [
+      "darted-front",
+      "collar-closing-tab"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Traditional riding hacking jacket",
+      "years": "1920s-present",
+      "differences": "Cut to ride in. Usually tweed (sometimes cavalry twill, whipcord or melton), with three or four leather buttons, high-fronted short lapels, a throat tab under the collar, flapped pockets, a long centre vent or two side vents, and a full skirt.",
+      "sources": [
+        "badminton-1922",
+        "barney-laver-1953"
+      ],
+      "confidence": "secondary",
+      "short_name": "Traditional riding cut",
+      "swatch": []
+    },
+    {
+      "name": "Side-vented hacking jacket",
+      "years": "1950s-present",
+      "differences": "The same jacket with two deep side vents instead of one long centre vent. Barney and Laver's 1953 riding guide and the 1960s Esquire guides accepted either.",
+      "sources": [
+        "barney-laver-1953",
+        "esquire-fashion-guide-1962",
+        "esquire-encyclopedia-1973"
+      ],
+      "confidence": "secondary",
+      "note": "Barney and Laver: 'long centre slit or two side vents'. Esquire's 1962 glossary: 'deep side or center vent'. The 1973 Esquire Encyclopedia mentions a hacking jacket 'with saddle pockets and side slits'.",
+      "swatch": []
+    },
+    {
+      "name": "Town or fashion hacking jacket",
+      "years": "1950s-present",
+      "differences": "A sports coat that keeps the riding details (slanted flap pockets, ticket pocket, long vent) but is cut closer and is never meant for riding. It often has two buttons and narrower lapels, as on Sean Connery's 1964 Bond jacket.",
+      "sources": [
+        "bamf-goldfinger",
+        "si-1957"
+      ],
+      "confidence": "secondary",
+      "short_name": "Town hacking jacket",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1900s-1930s",
+      "scene": "British and American riders",
+      "text": "In 1904 Land and Water told riders that a lounge-cut hacking coat should have slits at the side seams and flaps on every outside pocket, and that West of England tweeds could not be beaten for hacking. In 1917 The Delineator recommended homespuns, mixtures, checks and cheviot for women's hacking coats. In 1922 the Badminton Magazine set out the English riding jacket with a long-waisted cut, a full skirt, a long back vent and slanting flapped pockets. In the US, Esquire's Encyclopedia records that in 1932, despite the Depression, more men across the country were taking up riding as a sport, and the most popular hacking jacket was the three-button model.",
+      "sources": [
+        "land-and-water-1904",
+        "delineator-1917",
+        "badminton-1922",
+        "esquire-encyclopedia-1973"
+      ],
+      "confidence": "secondary",
+      "who": "British and American riders",
+      "short": "Period magazines set out the cut; in 1932 the three-button model was the most popular."
+    },
+    {
+      "decades": "1950s-early 1960s",
+      "scene": "Sportswear off the horse",
+      "text": "Riding details moved into everyday sports jackets. Sports Illustrated in 1957 showed jackets with 'slanting pockets and slightly nipped waist, drawn right from horsedom'. In 1960 the show-jumper Alan Oliver wrote that the hacking jacket 'has become popular these days as a form of ordinary casual dress', and by 1962 Esquire's fashion guide had a glossary entry for it, with its flare, deep vent, slanting pockets and change pocket, as a sports-coat style.",
+      "sources": [
+        "si-1957",
+        "oliver-1960",
+        "esquire-fashion-guide-1962"
+      ],
+      "confidence": "secondary",
+      "who": "Sportswear off the horse",
+      "short": "Riding details moved into sports jackets; by 1960 it was ordinary casual dress."
+    },
+    {
+      "decades": "1960s",
+      "scene": "Sean Connery's James Bond",
+      "text": "In Goldfinger (1964), Connery's Bond wears a brown barleycorn tweed hacking jacket by Anthony Sinclair. It has two buttons, narrow notch lapels, slanted flapped hip pockets, a ticket pocket and a deep single vent. He wears it with cavalry twill trousers, a knit tie and brown suede derby shoes. He wore a similar country outfit in Thunderball (1965).",
+      "sources": [
+        "bamf-goldfinger"
+      ],
+      "confidence": "secondary",
+      "who": "Sean Connery's James Bond",
+      "short": "A brown barleycorn tweed by Anthony Sinclair in Goldfinger (1964), with cavalry twill and suede derbies."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Ralph Lauren and the Met's 'Man and the Horse'",
+      "text": "Ralph Lauren sold a hacking coat in his Chaps line in 1981. In December 1984, Polo/Ralph Lauren presented the Costume Institute show 'Man and the Horse' at the Metropolitan Museum of Art, organised by Diana Vreeland. Lauren said riding and classic sporting clothes inspired all his collections. The show's catalogue noted that the hacking jacket and high boots were by then 'considered appropriately stylish even for those who have never sat upon a horse'.",
+      "sources": [
+        "menswear-1981-chaps",
+        "ual-man-and-the-horse",
+        "met-man-and-the-horse"
+      ],
+      "confidence": "primary",
+      "who": "Ralph Lauren, the Met",
+      "short": "A Chaps hacking coat in 1981; Polo presented the Met's 'Man and the Horse' in 1984."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Daks and Henry Poole: 'DAKS Salutes the Horse'",
+      "text": "For its 1996 'DAKS Salutes the Horse' range Daks-Simpson asked the Savile Row tailor Henry Poole to design clothes from riding dress. Their hacking jacket, in 13 oz District check tweed, flares over the hips and has the long centre vent. The V&A has one in its collection.",
+      "sources": [
+        "vam-hacking-jacket-1996"
+      ],
+      "confidence": "primary",
+      "who": "Daks and Henry Poole",
+      "short": "The 1996 'DAKS Salutes the Horse' jacket in District check tweed, flared with a long vent."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "sport-coat",
+      "relation": "sibling",
+      "note": "The general tweed sports coat. The hacking jacket is its riding-cut form, and by the late 1950s its slanting pockets, nipped waist and long vent were being borrowed for ordinary sports coats.",
+      "sources": [
+        "si-1957",
+        "esquire-fashion-guide-1962"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "jodhpurs",
+      "note": "Riding dress for hacking. A 1927 Vogue habit 'for summer shows and hacking', quoted in the Met's 1984 catalogue, paired jodhpurs of brownish-beige gabardine and tan jodhpur boots with a coat of rough brown tweed. Esquire's Encyclopedia shows a later American riding outfit of a hacking jacket with cavalry twill jodhpurs.",
+      "sources": [
+        "met-man-and-the-horse",
+        "esquire-encyclopedia-1973"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "jodhpur-boot",
+      "note": "The short riding boot worn with jodhpurs and a rough brown tweed riding coat in the 1927 Vogue habit 'for summer shows and hacking'.",
+      "sources": [
+        "met-man-and-the-horse"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "cavalry-twill-trousers",
+      "note": "Sean Connery's Bond wore his brown tweed hacking jacket with light brown cavalry twill trousers in Goldfinger (1964), and the same country outfit again in Thunderball (1965).",
+      "sources": [
+        "bamf-goldfinger"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "derby-shoe",
+      "note": "With the same Goldfinger (1964) outfit Connery's Bond wore dark brown suede derby shoes.",
+      "sources": [
+        "bamf-goldfinger"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "sport-coat",
+      "how_to_tell_apart": "Look at the pockets and the back. A hacking jacket's hip pockets slant steeply toward the back, there is usually a ticket pocket above the right one, and it has one long vent with a skirt that flares over the hips. An ordinary sport coat has level pockets and a shorter vent or side vents.",
+      "sources": [
+        "esquire-fashion-guide-1962",
+        "si-1957"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Level pockets** and a shorter vent or side vents.",
+      "tell_component": "flap-pockets"
+    },
+    {
+      "garment_id": "norfolk-jacket",
+      "how_to_tell_apart": "Look for a belt and pleats. A Norfolk jacket has a belt of its own cloth and box pleats down the centre back and each side of the front. A hacking jacket has no belt or pleats, and its hip pockets are slanted flap pockets.",
+      "sources": [
+        "vam-norfolk-jacket",
+        "badminton-1922"
+      ],
+      "confidence": "primary",
+      "tell_short": "**Self-cloth belt and box pleats** down the back and front.",
+      "tell_component": "norfolk-pleats"
+    }
+  ],
+  "notable_makers": [
+    "Henry Poole & Co",
+    "Daks-Simpson",
+    "Anthony Sinclair",
+    "Ralph Lauren (Chaps, Polo)"
+  ],
+  "sources": [
+    {
+      "key": "vam-hacking-jacket-1996",
+      "kind": "museum",
+      "title": "Hacking jacket, Henry Poole for Daks-Simpson, 1996 (V&A, T.84:1-1997)",
+      "url": "https://collections.vam.ac.uk/item/O84436/hacking-jacket-poole-henry"
+    },
+    {
+      "key": "met-man-and-the-horse",
+      "kind": "museum",
+      "title": "Mackay-Smith, Druesedow and Ryder, Man and the Horse: An Illustrated History of Equestrian Apparel (Metropolitan Museum of Art, 1984), pp. 6, 81, 122 (glossary)",
+      "url": "https://books.google.com/books?id=9nXWVLsdNp4C&q=hacking"
+    },
+    {
+      "key": "ual-man-and-the-horse",
+      "kind": "archive",
+      "title": "Man and the Horse, Metropolitan Museum of Art, 3 Dec 1984 - 1 Sep 1985 (Exhibiting Fashion archive, Centre for Fashion Curation, UAL; quotes the Met press release)",
+      "url": "https://fashionexhibitionmaking.arts.ac.uk/man-and-the-horse/"
+    },
+    {
+      "key": "esquire-fashion-guide-1962",
+      "kind": "book",
+      "title": "Esquire Fashion Guide for All Occasions (Birmingham, 1962), p. 174 glossary: 'Hacking jacket'",
+      "url": "https://books.google.com/books?id=mUsYAQAAMAAJ&q=%22hacking+jacket%22+%22slanting+pockets%22"
+    },
+    {
+      "key": "esquire-encyclopedia-1973",
+      "kind": "book",
+      "title": "O. E. Schoeffler and William Gale, Esquire's Encyclopedia of 20th Century Men's Fashions (1973), pp. 448-449",
+      "url": "https://books.google.com/books?id=7SQsL3hM-EIC&q=%22hacking+jacket%22+1932+riding+Esquire+Schoeffler"
+    },
+    {
+      "key": "barney-laver-1953",
+      "kind": "book",
+      "title": "Sydney D. Barney and James Laver, Clothes and the Horse: A Guide to Correct Dress for All Riding Occasions (1953), pp. 36-38, 59",
+      "url": "https://books.google.com/books?id=Q4YvAQAAMAAJ&q=%22Hacking+Jacket+or+%5C%22Ratcatcher%5C%22%22"
+    },
+    {
+      "key": "si-1957",
+      "kind": "book",
+      "title": "Sports Illustrated, vol. 6 (1957), p. 46",
+      "url": "https://books.google.com/books?id=3bMRAAAAIAAJ&q=%22hacking+jacket%22+%22slanting+pockets%22"
+    },
+    {
+      "key": "menswear-1981-chaps",
+      "kind": "book",
+      "title": "Men's Wear, vol. 184 (1981), p. 8: hacking coat in the Chaps by Ralph Lauren line",
+      "url": "https://books.google.com/books?id=NtZOAAAAYAAJ&q=%22hacking+coat%22+tailor"
+    },
+    {
+      "key": "bamf-goldfinger",
+      "kind": "writeup",
+      "title": "Bond's Goldfinger Hacking Jacket and DB5 (BAMF Style, 2013)",
+      "url": "https://bamfstyle.com/2013/06/11/goldfinger-hacking-jacket-db5/"
+    },
+    {
+      "key": "oed-hacking-jacket",
+      "kind": "book",
+      "title": "Oxford English Dictionary, 'hacking jacket, n.' (earliest evidence 1935; nearby entries: 'hacking coat' 1927, 'hacking length' 1921)",
+      "url": "https://www.oed.com/dictionary/hacking-jacket_n"
+    },
+    {
+      "key": "delineator-1917",
+      "kind": "book",
+      "title": "The Delineator, vol. 91 (1917): homespuns, mixtures, checks and cheviot for the 'hacking coat'",
+      "url": "https://books.google.com/books?id=BZpJAQAAMAAJ&q=%22hacking+coat%22+homespuns+mixtures+%22novelty+coatings%22"
+    },
+    {
+      "key": "badminton-1922",
+      "kind": "book",
+      "title": "The Badminton Magazine of Sports and Pastimes (1922), p. 495: riding dress",
+      "url": "https://books.google.com/books?id=2nRgemqs2jgC&q=%22riding+jacket%2C+having+two+or+three+buttons%22"
+    },
+    {
+      "key": "oliver-1960",
+      "kind": "book",
+      "title": "Alan Oliver, Book of Horsemanship (1960), p. 24",
+      "url": "https://books.google.com/books?id=KuXX0dQ-HzsC&q=%22over+the+saddle%2C+the+jacket+should+have+either+one+or+two+vents%22"
+    },
+    {
+      "key": "land-and-water-1904",
+      "kind": "book",
+      "title": "Land and Water Illustrated, vol. 78 (1904), pp. 794, 846: 'Hacking Coat'",
+      "url": "https://books.google.com/books?id=gtMnV4BnozsC&q=%22hacking+coat%22"
+    },
+    {
+      "key": "vam-norfolk-jacket",
+      "kind": "museum",
+      "title": "Man's Norfolk jacket, Britain, 1890s (V&A, O78848)",
+      "url": "https://collections.vam.ac.uk/item/O78848/norfolk-jacket-unknown/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Hacking meant riding out for pleasure on a hack, a hired horse, and a rider doing it wanted a jacket that sat properly in the saddle.[^met-man-and-the-horse] No one designed it. It grew out of English riding coats: in 1904 a sporting weekly said a hacking coat could be cut either as a lounge jacket or as a skirted coat.[^land-and-water-1904] By 1917 The Delineator was suggesting homespuns, checks and cheviot for the hacking coat,[^delineator-1917] and in 1922 the Badminton Magazine asked for a long waist, 'plenty of spring in the skirt', a long back vent and flapped slanting pockets, which it called 'very practical'.[^badminton-1922] The vents, a show-jumper later explained, let it drape over the saddle.[^oliver-1960]\n\nBy the 1930s the three-button tweed version was the everyday riding jacket in Britain and the US.[^esquire-encyclopedia-1973] Then it left the stable. In 1957 Sports Illustrated showed sports jackets with slanting pockets and a nipped waist 'drawn right from horsedom',[^si-1957] and by 1960 the hacking jacket was popular as ordinary casual dress.[^oliver-1960] In Goldfinger, Connery's Bond drove through Switzerland in a brown tweed one with two buttons and a deep vent.[^bamf-goldfinger]\n\nBy 1984 the Met's catalogue called it stylish 'even for those who have never sat upon a horse'.[^met-man-and-the-horse] Savile Row was still cutting it in the 1990s, flare and long vent intact.[^vam-hacking-jacket-1996]",
+    "fit": "The waist comes in, the skirt kicks out over the hips, and the vent hangs closed when you stand and opens when you sit. Cut it straight and the slanted pockets look like a gimmick on an ordinary sport coat. It looks best long enough to cover the seat, with a soft, natural shoulder; heavy padding makes a country jacket look like a city one.\n\nLeave room through the chest for a lambswool sweater, because you will wear one under it most of the winter. A slim or shorter modern cut works if it keeps the waist and the flare. An oversized one works if it gets longer rather than wider, so the skirt still has a waist to flare from.",
+    "wearing": "Mid-brown or green-brown tweed in herringbone, barleycorn or a quiet check goes with the most. Loud checks look good only over plain trousers and a plain shirt; a bold check with a [[tattersall-shirt]] and a patterned tie is too much. Wear it with tan cavalry twill, [[corduroy-trousers]] or [[grey-flannels]], a [[brooks-brothers-ocbd]] with a wool knit tie, or a [[crewneck-sweater]] in place of the tie. Brown shoes only: a suede [[derby-shoe]], a [[brogue]] or a [[chukka-boot]]. Black shoes pull it toward town and fight the brown cloth. Dark [[selvedge-jeans]] work with a sweater and boots; with sneakers it looks like half an outfit.\n\nThe common mistake is wearing the whole country catalogue at once: flat cap, tweed waistcoat, tweed trousers, all of it. Let the jacket be the one country piece and keep the rest plain. Matching tweed trousers lose the contrast with the jacket. Put a [[waxed-cotton-jacket]] or [[covert-coat]] over it in the cold. It is wrong for business that wants a suit, for formal evenings and for anything much above 60°F.",
+    "keep": [
+      "A nipped waist and a skirt that flares over the hips. Without them it is a sport coat with angled pockets.",
+      "Steeply slanted flap pockets. Shallow slants look like a mistake rather than a choice.",
+      "A long single vent or two deep side vents, long enough to hang closed when you stand.",
+      "The ticket pocket above the right hip pocket; it is the detail that tells people what they are looking at."
+    ],
+    "fine_to_change": [
+      "Two buttons instead of three. Two looks better off the horse; three suits the higher, shorter lapels of a riding cut.",
+      "Cavalry twill, whipcord, flannel or a lighter 11-13 oz tweed. Lighter cloth makes it a jacket for town and early autumn.",
+      "Olive, grey-green or slate tweed instead of brown.",
+      "Dropping the throat tab under the collar. Off the horse nobody uses it.",
+      "A slimmer or shorter cut, half-lined or unstructured, as long as the skirt still flares.",
+      "Horn or leather buttons."
+    ],
+    "no_longer": [
+      "Level pockets and a straight skirt make it an ordinary [[sport-coat]].",
+      "A belt and box pleats make it a [[norfolk-jacket]].",
+      "Plain navy cloth with metal buttons makes it a [[navy-blazer]], whatever the pockets do."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Hacking Jacket",
+      "card_line": "Single-breasted tweed riding jacket with slanted flap pockets and a flared skirt.",
+      "hero_mode": "rings",
+      "origin_short": "No one designed it: it grew out of English riding coats for hacking, informal riding on a hired horse. By 1904 a sporting weekly was describing the 'hacking coat'.",
+      "wear_short": "Wear it in mid-brown or green-brown tweed over cavalry twill, cords or flannels, with brown shoes only. Let it be the one country piece and keep the rest plain.",
+      "formality_note": "Country clothes and winter smart-casual; wrong where a suit is wanted.",
+      "weather_note": "Over a sweater in the 40s°F; too warm much above 60°F.",
+      "third_fact_note": "Single-breasted, three buttons and short, high notch lapels; town cuts often have two.",
+      "era_note": "English riding coat, named in print by 1904, made ever since.",
+      "fit_rule": "A nipped waist, a skirt that kicks out over the hips, and a vent that hangs closed standing.",
+      "wearing_rule": "Let the jacket be the one country piece. Brown shoes only, everything else plain.",
+      "buying_rule": "It needs a nipped waist, a flared skirt, steep flap pockets, a long vent and a ticket pocket.",
+      "signature": "**Steeply slanted flap pockets** over a skirt that flares at the hips.",
+      "anatomy": [
+        {
+          "component_id": "hacking-pockets",
+          "label": "Slanted flap pockets",
+          "note": "Hip pockets at a steep slant. Shallow slants look like a mistake rather than a choice."
+        },
+        {
+          "component_id": "ticket-pocket",
+          "label": "Ticket pocket",
+          "note": "Above the right hip pocket; the detail that tells people what they're looking at."
+        },
+        {
+          "component_id": "flared-skirt",
+          "label": "Flared skirt",
+          "note": "Kicks out over the hips from a nipped waist. Without it, it's a sport coat."
+        },
+        {
+          "component_id": "centre-vent",
+          "label": "Long centre vent",
+          "note": "Hangs closed when you stand and opens when you sit. Two deep side vents are fine."
+        },
+        {
+          "component_id": "collar-closing-tab",
+          "label": "Throat tab",
+          "note": "Buttons across under the collar for riding. Off the horse nobody uses it; fine to drop."
+        },
+        {
+          "component_id": "three-button-front",
+          "label": "Three-button front",
+          "note": "Suits the higher, shorter lapels of a riding cut; two buttons look better off the horse."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Waist in, skirt kicks out",
+          "component_id": "flared-skirt"
+        },
+        {
+          "label": "Vent hangs closed standing",
+          "component_id": "centre-vent"
+        },
+        {
+          "label": "Room for a lambswool sweater",
+          "at": {
+            "view": 0,
+            "point": [
+              175,
+              340
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Shirt & tie",
+          "works": "A [[brooks-brothers-ocbd]] with a wool knit tie, or a [[crewneck-sweater]] in place of the tie.",
+          "avoid": "A [[tattersall-shirt]] and a patterned tie under a bold check."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Tan cavalry twill, [[corduroy-trousers]] or [[grey-flannels]]; dark [[selvedge-jeans]] with a sweater and boots.",
+          "avoid": "Matching tweed trousers, which lose the contrast that makes it work."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Brown only: a suede [[derby-shoe]], a [[brogue]] or a [[chukka-boot]].",
+          "avoid": "Black shoes, which pull it toward town. Sneakers with jeans look like half an outfit."
+        },
+        {
+          "slot": "Colour",
+          "works": "Mid-brown or green-brown tweed in herringbone, barleycorn or a quiet check. Olive, grey-green or slate are fine.",
+          "avoid": "Loud checks, unless over plain trousers and a plain shirt."
+        },
+        {
+          "slot": "Occasion",
+          "works": "Country clothes and winter smart-casual.",
+          "avoid": "Business that wants a suit, formal evenings, and the whole country catalogue at once."
+        },
+        {
+          "slot": "Over it",
+          "works": "A [[waxed-cotton-jacket]] or [[covert-coat]] in real cold."
+        }
+      ],
+      "outfit": [
+        "brooks-brothers-ocbd",
+        "corduroy-trousers",
+        "derby-shoe"
+      ],
+      "variants_tell": "Riding ones have three or four buttons and a throat tab. Town ones often have two.",
+      "timeline_origin": {
+        "who": "English tailors and outfitters",
+        "short": "A jacket for hacking out on a hired horse: the informal 'ratcatcher', not the hunting coat."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Nip the waist and let the skirt kick out."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

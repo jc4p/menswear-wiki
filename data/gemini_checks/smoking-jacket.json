@@ -1,0 +1,69 @@
+{
+  "garment_id": "smoking-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:11:49+00:00",
+  "seconds": 71.5,
+  "usage": {
+    "prompt": 1316,
+    "output": 2238,
+    "thinking": 4068
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The smoking jacket's mid-19th-century emergence and the 1852 Gentleman's Magazine of Fashion definition (standardly cited via C. Willett Cunnington's Handbook of English Costume in the Nineteenth Century) are well established in costume history, though The Metropolitan Museum of Art holds surviving smoking jackets dated earlier than the 1860s—including an American example from 1854–57 (C.I.63.7.1) and a European wool-and-flax garment catalogued as a smoking jacket dated ca. 1837 (1982.29.3), alongside numerous 1860s–80s examples.",
+      "suggested_text": "The smoking jacket emerged in Britain in the mid-19th century, as smoking took over from snuff and large houses added smoking rooms. The earliest printed definition usually quoted comes from The Gentleman's Magazine of Fashion in 1852 (cited by costume historian C. Willett Cunnington): 'a kind of short robe-de-chambre, of velvet, cashmere, plush, merino, or printed flannel; lined with bright colours, ornamented with brandenbourgs, olives or large buttons.' Museums hold isolated examples catalogued as early as ca. 1837 and the mid-1850s, and many from the 1860s on. It has never had a single maker and is still made.",
+      "evidence": [
+        {
+          "title": "Smoking jacket (ca. 1837, European, 1982.29.3) - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/90804",
+          "kind": "museum",
+          "says": "Costume Institute record for a European wool-and-flax smoking jacket dated ca. 1837 (Object Number 1982.29.3)."
+        },
+        {
+          "title": "Smoking jacket (1854–57, American, C.I.63.7.1) - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/91972",
+          "kind": "museum",
+          "says": "Costume Institute record for an American wool-and-silk smoking jacket dated 1854–57 (Object Number C.I.63.7.1)."
+        },
+        {
+          "title": "Smoking jacket (1860–80, American, 1989.246.2) - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/84637",
+          "kind": "museum",
+          "says": "Notes that in the tradition of the 18th-century banyan, 19th-century lounging robes and smoking jackets used exotic motifs matching the smoking rooms to which men retired after dinner."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1865-1890s The Prince of Wales, Henry Poole and the birth of the dinner jacket",
+      "verdict": "disputed",
+      "finding": "Henry Poole & Co.'s own archive confirms an 1865 ledger entry for a short blue ('celestial blue') silk smoking jacket with matching trousers made for the Prince of Wales for informal dinners at Sandringham, which Poole claims as the first dinner jacket. However, historians treat the 1865 silk garment as at most an early prototype alongside competing accounts (such as Lord Dupplin's Royal Yacht jacket), noting that the black-wool dinner jacket did not appear in British tailoring publications until the late 1880s; the French term 'smoking' and Yves Saint Laurent's Autumn-Winter 1966 'Le Smoking' are confirmed by the Musée Yves Saint Laurent Paris.",
+      "suggested_text": "Henry Poole & Co.'s ledgers record a short blue silk smoking jacket with matching trousers ordered in 1865 by the Prince of Wales (later Edward VII) for informal dinners at Sandringham, which Poole claims as the prototype dinner jacket—though historians debate whether it was the direct origin alongside competing accounts, and the black-wool dinner jacket with tailcoat trimmings did not appear in tailoring publications until the late 1880s. By the late 1880s it had also reached New York as the 'tuxedo'. Because the dinner jacket grew out of the smoking jacket, French and many other European languages still call a dinner jacket a 'smoking' (as in Yves Saint Laurent's 1966 'Le Smoking' for women), while in English 'smoking jacket' still refers to the velvet house jacket.",
+      "evidence": [
+        {
+          "title": "HM King Edward VII - Henry Poole & Co.",
+          "url": "https://henrypoole.com/individual/hm-king-edward-vii/",
+          "kind": "maker",
+          "says": "Cites the 1865 ledger page for the Prince of Wales recording 'the short smoking jacket in blue silk – an informal alternative to the white tie tailcoat' worn at private dinners at Sandringham, calling it 'the first dinner jacket tailored on Savile Row.'"
+        },
+        {
+          "title": "The Dinner Suit - Henry Poole Savile Row",
+          "url": "https://henrypoole.com/heritage-savile-row/the-dinner-suit/",
+          "kind": "maker",
+          "says": "Describes the 1865 celestial blue short evening coat for the Prince of Wales and notes that while no record of James Brown Potter exists in Poole's ledgers, Tuxedo Club founders (Astor, Goelet, Mills, Lorillard) were Poole clients in the 1860s."
+        },
+        {
+          "title": "First Tuxedo (1966) - Musée Yves Saint Laurent Paris",
+          "url": "https://museeyslparis.com/en/biography/premier-smoking",
+          "kind": "museum",
+          "says": "Documents Yves Saint Laurent's introduction of 'le smoking' (the tuxedo) in his Autumn-Winter 1966 collection, noting its origin as a men's garment worn in the smoking room to protect clothing from cigar smoke."
+        }
+      ]
+    }
+  ]
+}

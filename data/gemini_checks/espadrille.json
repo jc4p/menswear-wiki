@@ -1,0 +1,69 @@
+{
+  "garment_id": "espadrille",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:58:21+00:00",
+  "seconds": 81.1,
+  "usage": {
+    "prompt": 1031,
+    "output": 2881,
+    "thinking": 6070
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The 1322 Catalan attestation is confirmed by the Institut d'Estudis Catalans' Diccionari Català-Valencià-Balear (DCVB), which quotes a 1322 ordinance regulating esparto-soled 'espardenyes' down to their stitch and cord counts. Prehistoric Iberian esparto sandals from Cueva de los Murciélagos were radiocarbon-dated to ~6,200 years ago in a 2023 Science Advances study (reported by Smithsonian Magazine), supporting their treatment as earlier ancestors. While Bangladesh is a major export hub for jute and budget espadrilles (confirmed by a 2013 EIF/World Bank competitiveness report), the claim that espadrilles are 'now mostly' made there lacks an authoritative global-share source and should be softened.",
+      "suggested_text": "Rope-soled shoes under the Catalan name 'espardenya' are documented from 1322. They were ordinary peasant footwear in Catalonia, Aragon and the Basque Country from at least the 14th century and have been made continuously since. There is no single originator, and makers in Spain and France—alongside major export production in Bangladesh—still make them.",
+      "evidence": [
+        {
+          "title": "Diccionari Català-Valencià-Balear (DCVB) — espardenya",
+          "url": "https://dcvb.iec.cat/results.asp?word=Espardenya",
+          "kind": "archive",
+          "says": "Quotes a 1322 Catalan ordinance (via Balari's Diccionario) requiring espardenyes to be made of good esparto with 26 stitches, 11 cords over the foot, and 4 at the heel, or else be burned."
+        },
+        {
+          "title": "Smithsonian Magazine — Archaeologists Uncover 9,500-Year-Old Woven Baskets and Europe's Oldest Sandals",
+          "url": "https://www.smithsonianmag.com/smart-news/archaeologists-uncover-9500-year-old-woven-baskets-and-europes-oldest-sandals-180983001/",
+          "kind": "writeup",
+          "says": "Summarizes the 2023 Science Advances radiocarbon study dating esparto-grass sandals from Cueva de los Murciélagos near Granada to about 6,200 years ago."
+        },
+        {
+          "title": "Enhanced Integrated Framework (EIF) — Toward New Sources of Competitiveness in Bangladesh",
+          "url": "https://enhancedif.org/system/files/uploads/bangladesh_dtis_2015_0.pdf",
+          "kind": "archive",
+          "says": "Notes that Bangladesh exports all of its espadrille production, chiefly to European markets such as Spain and France, in the non-luxury footwear segment."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Wedge espadrille",
+      "verdict": "disputed",
+      "finding": "Castañer's official heritage timeline credits its 1970 meeting with Yves Saint Laurent with creating the first wedge espadrille, though fashion press varies on the date of the collaboration and release (1970, 1972, or 1973 in Observer). However, rival historic Barcelona workshop La Manual Alpargatera (founded 1940) disputes priority, with Permanent Style reporting that it made wedge-heel espadrilles 30 years before YSL and Castañer popularized the style on Paris runways.",
+      "suggested_text": "A raised wedge of braided jute under the heel, often with ankle ties. Castañer credits itself with making the first for Yves Saint Laurent in 1970—which popularized the style on Paris runways in the early 1970s—though Barcelona's La Manual Alpargatera claims to have made wedge-heeled espadrilles from 1940. It is almost entirely a women's shoe.",
+      "evidence": [
+        {
+          "title": "Castañer Heritage — 90 Years Creating Alpargatas",
+          "url": "https://castaner.com/en-us/pages/heritage",
+          "kind": "maker",
+          "says": "Chronology entry for 1970 states: 'We meet Yves Saint Laurent and make fashion history. Together we create the first espadrille with wedge.'"
+        },
+        {
+          "title": "Permanent Style — La Manual Alpargatera: How espadrilles are handmade",
+          "url": "https://www.permanentstyle.com/2022/07/la-manual-alpargatera-how-espadrilles-are-handmade.html",
+          "kind": "writeup",
+          "says": "Reports that Barcelona workshop La Manual Alpargatera 'made wedge-heel espadrilles 30 years before Yves Saint Laurent (working with Castañer) sent them down a Parisian runway to worldwide acclaim.'"
+        },
+        {
+          "title": "Observer — How Espadrilles Became the Ultimate Mediterranean Summer Shoe: A History",
+          "url": "https://observer.com/2026/07/espadrilles-shoes-history-spain-mediterranean/",
+          "kind": "writeup",
+          "says": "Notes that Castañer teamed up with Yves Saint Laurent in 1970, while dating the release of the Saint Laurent x Castañer wedge espadrille to 1973."
+        }
+      ]
+    }
+  ]
+}

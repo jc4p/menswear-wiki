@@ -1,0 +1,535 @@
+{
+  "garment_id": "flares",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: 5-pocket layout (coin pocket on wearer's right), zip fly, belt loops, back patch pockets with no stitching design, fitted thigh flaring from knee, plain hem. The jean back yoke isn't in the entry but is part of the five-pocket construction.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9965
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          136,
+          53,
+          450,
+          948
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          550,
+          52,
+          863,
+          948
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure visible below the waistband button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              288,
+              130,
+              320,
+              275
+            ],
+            "marker": [
+              303,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              224,
+              106,
+              384,
+              298
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "Two curved front scoop pockets with a coin pocket and two back patch pockets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              181,
+              118,
+              252,
+              187
+            ],
+            "marker": [
+              214,
+              155
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              136,
+              59,
+              296,
+              251
+            ],
+            "crop_garment": 0.688
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              176,
+              687,
+              311
+            ],
+            "marker": [
+              643,
+              242
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              565,
+              148,
+              725,
+              340
+            ],
+            "crop_garment": 0.868
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Indigo washed denim with characteristic whiskering, thigh fading and jean topstitching.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              330,
+              405,
+              510
+            ],
+            "marker": [
+              365,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              268,
+              303,
+              462,
+              537
+            ],
+            "crop_garment": 0.635
+          }
+        ]
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Smooth indigo denim fabric without ribbed corduroy wales.",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under topstitched leg hems with no cuffs or turn-ups.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              146,
+              904,
+              277,
+              935
+            ],
+            "marker": [
+              211,
+              925
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              132,
+              785,
+              292,
+              977
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              559,
+              904,
+              690,
+              935
+            ],
+            "marker": [
+              624,
+              925
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              544,
+              785,
+              704,
+              977
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical belt loops stitched across both the front and back waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              324,
+              91,
+              339,
+              149
+            ],
+            "marker": [
+              331,
+              120
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              252,
+              24,
+              412,
+              216
+            ],
+            "crop_garment": 0.73
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              700,
+              66,
+              713,
+              126
+            ],
+            "marker": [
+              706,
+              96
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              626,
+              0,
+              786,
+              192
+            ],
+            "crop_garment": 0.641
+          }
+        ]
+      },
+      {
+        "id": "low-rise",
+        "kind": "waistband",
+        "label": "Low rise",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front rise and waistband height follow standard mid-rise proportions rather than sitting low on the hips.",
+        "placements": []
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Waistband and front rise sit at standard mid-rise proportions.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              180,
+              67,
+              408,
+              325
+            ],
+            "marker": [
+              275,
+              112
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              146,
+              19,
+              442,
+              375
+            ],
+            "crop_garment": 0.678
+          }
+        ]
+      },
+      {
+        "id": "flared-leg",
+        "kind": "leg",
+        "label": "Flared leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Leg cut fitted at the knee and widening markedly down to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              535,
+              279,
+              935
+            ],
+            "marker": [
+              210,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              62,
+              518,
+              411,
+              936
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-517",
+        "tells": [
+          {
+            "feature": "Snug knee opening out markedly to a much wider flared hem",
+            "component_id": "flared-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              535,
+              279,
+              935
+            ],
+            "marker": [
+              210,
+              740
+            ],
+            "crop": [
+              62,
+              518,
+              411,
+              936
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "garment_id": "navy-13-button-trousers",
+        "tells": [
+          {
+            "feature": "Centre front zip fly instead of a full-width buttoned flap",
+            "component_id": "zip-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              288,
+              130,
+              320,
+              275
+            ],
+            "marker": [
+              303,
+              200
+            ],
+            "crop": [
+              224,
+              106,
+              384,
+              298
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Waistband with belt loops",
+            "component_id": "belt-loops",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              324,
+              91,
+              339,
+              149
+            ],
+            "marker": [
+              331,
+              120
+            ],
+            "crop": [
+              252,
+              24,
+              412,
+              216
+            ],
+            "crop_garment": 0.73
+          },
+          {
+            "feature": "Close cut through the thigh widening only from the knee down",
+            "component_id": "flared-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              315,
+              441,
+              935
+            ],
+            "marker": [
+              368,
+              560
+            ],
+            "crop": [
+              165,
+              406,
+              519,
+              830
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "oxford-bags/Leg fitted through the thigh and knee before widening below the knee"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "oxford-bags",
+        "tells": [
+          {
+            "feature": "Leg fitted through the thigh and knee before widening below the knee",
+            "component_id": "flared-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              315,
+              441,
+              935
+            ],
+            "marker": [
+              368,
+              555
+            ],
+            "crop": [
+              165,
+              420,
+              519,
+              845
+            ],
+            "crop_garment": 0.587,
+            "crop_shared_with": [
+              "navy-13-button-trousers/Close cut through the thigh widening only from the knee down"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 56.2,
+      "usage": {
+        "prompt": 4231,
+        "output": 1118,
+        "thinking": 6674
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole jean in dark rinse indigo denim, deep and even, not pale or faded: both legs including the full flare, waistband, belt loops, yoke, coin pocket, front pockets and back patch pockets all the same dark indigo. The inside of the waistband visible at the top in the same indigo. Topstitching, waist button and rivets as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Dark rinse denim is the pair to buy first"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "Colour: dark indigo is the easiest"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Cloth: denim first, then corduroy"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Pale, faded denim is the most 1970s and the hardest to wear"
+      }
+    ]
+  }
+}

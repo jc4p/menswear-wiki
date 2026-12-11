@@ -1,0 +1,528 @@
+{
+  "garment_id": "french-work-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the horizontal yoke seam across the upper back. On the front, draw the five buttons as plain round four-hole buttons with no markings or letters. Keep everything else unchanged.",
+    "On the front, the five centre-front buttons have letter-like marks inside them. Replace each with a plain round button showing only four small holes, no letters or symbols. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, 5-button front, 3 open patch pockets (1 chest, 2 hip), button cuffs. Removed invented back yoke; buttons made plain 4-hole (had letter-like marks).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9972
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          47,
+          91,
+          481,
+          909
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          519,
+          91,
+          953,
+          909
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style fold-over collar with pointed ends visible on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              107,
+              328,
+              269
+            ],
+            "marker": [
+              224,
+              198
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              201,
+              107,
+              327,
+              268
+            ],
+            "refined": true,
+            "crop": [
+              181,
+              70,
+              347,
+              306
+            ],
+            "crop_garment": 0.745
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              672,
+              107,
+              800,
+              172
+            ],
+            "marker": [
+              736,
+              138
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              673,
+              107,
+              799,
+              170
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              35,
+              816,
+              263
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front placket fastened with five round four-hole buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              227,
+              277,
+              891
+            ],
+            "marker": [
+              263,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              449,
+              344,
+              676
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Three open-top stitched patch pockets on the front: two at the hip and one on the left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              650,
+              236,
+              833
+            ],
+            "marker": [
+              191,
+              741
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              108,
+              623,
+              275,
+              860
+            ],
+            "crop_garment": 0.959
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining construction cannot be seen on this closed exterior drawing",
+        "placements": []
+      },
+      {
+        "id": "cotton-moleskin",
+        "kind": "fabric",
+        "label": "Cotton moleskin",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / cotton-moleskin apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              320,
+              236,
+              520
+            ],
+            "marker": [
+              197,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              106,
+              290,
+              288,
+              550
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "cotton-drill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-drill"
+        ]
+      },
+      {
+        "id": "cotton-drill",
+        "kind": "fabric",
+        "label": "Cotton drill/twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-drill / cotton-moleskin apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              320,
+              236,
+              520
+            ],
+            "marker": [
+              197,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              106,
+              290,
+              288,
+              550
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "cotton-moleskin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-moleskin"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style cuffs closed with a single round button visible on the back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              56,
+              812,
+              119,
+              891
+            ],
+            "marker": [
+              87,
+              854
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              28,
+              703,
+              188,
+              931
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              528,
+              812,
+              591,
+              891
+            ],
+            "marker": [
+              549,
+              851
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              500,
+              703,
+              660,
+              931
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "chore-coat",
+        "tells": [
+          {
+            "feature": "Plain collar in the same cloth as the body rather than a contrasting corduroy collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              107,
+              327,
+              268
+            ],
+            "marker": [
+              224,
+              198
+            ],
+            "crop": [
+              182,
+              71,
+              346,
+              304
+            ],
+            "crop_garment": 0.748,
+            "crop_shared_with": [
+              "barn-jacket/Plain point collar in the body cloth rather than a corduroy or leather collar"
+            ]
+          },
+          {
+            "feature": "Twin-stitched seams rather than heavy triple-stitched seams",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              725,
+              170,
+              743,
+              888
+            ],
+            "marker": [
+              734,
+              500
+            ],
+            "crop": [
+              654,
+              417,
+              814,
+              645
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Stitched patch pockets without metal rivets at the corners",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              650,
+              236,
+              833
+            ],
+            "marker": [
+              191,
+              741
+            ],
+            "crop": [
+              108,
+              623,
+              275,
+              860
+            ],
+            "crop_garment": 0.959,
+            "crop_shared_with": [
+              "overshirt/Two large open patch pockets at the hip"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "overshirt",
+        "tells": [
+          {
+            "feature": "Two large open patch pockets at the hip",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              650,
+              236,
+              833
+            ],
+            "marker": [
+              191,
+              741
+            ],
+            "crop": [
+              108,
+              623,
+              275,
+              860
+            ],
+            "crop_garment": 0.959,
+            "crop_shared_with": [
+              "chore-coat/Stitched patch pockets without metal rivets at the corners"
+            ]
+          },
+          {
+            "feature": "Single smaller open patch pocket on the left chest",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              369,
+              365,
+              510
+            ],
+            "marker": [
+              329,
+              440
+            ],
+            "crop": [
+              249,
+              326,
+              409,
+              553
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "barn-jacket",
+        "tells": [
+          {
+            "feature": "Plain point collar in the body cloth rather than a corduroy or leather collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              107,
+              327,
+              268
+            ],
+            "marker": [
+              224,
+              198
+            ],
+            "crop": [
+              182,
+              71,
+              346,
+              304
+            ],
+            "crop_garment": 0.748,
+            "crop_shared_with": [
+              "chore-coat/Plain collar in the same cloth as the body rather than a contrasting corduroy collar"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.7,
+      "usage": {
+        "prompt": 4286,
+        "output": 1201,
+        "thinking": 7433
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Faded blue cotton moleskin over the whole jacket: body, sleeves, small fold-down collar (in the body cloth), the three patch pockets and the cuffs; the blue softly uneven and pale where worn, as on faded moleskin. Unlined, so the inside of the collar and neck is the same blue cloth. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "pick faded blue moleskin"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Moleskin fades to an uneven pale blue that looks lived-in"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "A small, flat fold-down collar in the body cloth"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      }
+    ]
+  }
+}

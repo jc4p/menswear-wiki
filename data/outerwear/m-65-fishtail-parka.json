@@ -1,0 +1,545 @@
+{
+  "id": "m-65-fishtail-parka",
+  "name": "M-65 Fishtail Parka",
+  "aka": [
+    "Parka, Extreme Cold Weather",
+    "M65 parka",
+    "fishtail parka",
+    "mod parka"
+  ],
+  "category": "coat",
+  "type": "parkas-shells",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "mod",
+    "britpop",
+    "heritage"
+  ],
+  "length": "knee",
+  "formality": 2,
+  "summary": "The US Army's knee-length cold-weather parka of the late 1960s, in olive cotton-nylon with a split 'fishtail' back, a stand collar with a detachable fur-ruffed hood, and a button-in quilted liner. It replaced the M-51, the parka the first mods wore. It looks best in faded olive, sized to close over a jacket and no bigger, worn hoodless over something sharp.",
+  "era": {
+    "start_year": 1968,
+    "end_year": 2020,
+    "text": "The '65' is the design year. The federal stock number for the 'Parka, Extreme Cold Weather' was assigned in March 1966, its specification MIL-P-43496 had reached Amendment 2 by May 1967, and the first parkas were produced in 1968, replacing the M-1951 parka. Later contracts dropped 'M-65' from the label for 'PARKA, EXTREME COLD WEATHER' and added a name tape on the chest. The specification was revised up to Revision F (April 1990) and canceled on 8 December 2020, ending its procurement. Reproductions are still made.",
+    "sources": [
+      "isogroup-nsn",
+      "ciehub-spec-43496",
+      "dla-assist-43496",
+      "heddels-fishtail",
+      "ciehub-m51-parka"
+    ],
+    "confidence": "secondary",
+    "note": "The stock-number date (federal catalog record via ISO Group), the revision dates (CIE Hub) and the cancellation (DLA ASSIST) are primary records. The 1968 first-production year comes from Heddels, and Mazeys (a retailer) agrees. Retailer pages that say 'introduced in 1965' are giving the design year. Heddels puts the label change and name tape in 'later 70s contracts'. Some dealers say the label change came earlier in the 1970s, but I found no contract record that settles it. EverySpec still lists Revision F as active, but DLA ASSIST shows it was canceled on 8 December 2020. No source gives an end-of-issue date, so the end year is the 2020 cancellation."
+  },
+  "origin": {
+    "text": "Made for the US Army to military specification MIL-P-43496, 'Parka, Extreme Cold Weather', with a separate liner (MIL-L-43466) and hood (MIL-H-43555). It was the last of the US Army's fishtail parkas, which began with the experimental EX-48 and the M-48 and continued with the cheaper M-1951. The M-65 swapped the M-51's wool pile liner for a quilted nylon one and its sateen or poplin shell for cotton-nylon oxford cloth.",
+    "sources": [
+      "ciehub-m65-parka",
+      "dla-assist-43496",
+      "heddels-fishtail",
+      "wikipedia-parka"
+    ],
+    "confidence": "primary"
+  },
+  "spec_id": "MIL-P-43496 (liner MIL-L-43466, hood MIL-H-43555)",
+  "designed_for": {
+    "text": "The outermost layer of the Army's cold-dry uniform, worn over the field coat and its liner with the fur-ruffed hood up. The federal catalog describes the item as a parka 'designed to be worn over other outer clothing at mean monthly temperatures below plus 14 degrees Fahrenheit'. The drawstrings at the bottom of the split back can be tied around each thigh, which the item description says gives greater freedom of movement and a water-repellent surface to sit on.",
+    "sources": [
+      "dla-assist-43496",
+      "ciehub-m65-parka",
+      "isogroup-nsn",
+      "ciehub-m65-system"
+    ],
+    "confidence": "primary"
+  },
+  "temp_spec": {
+    "min_f": null,
+    "max_f": 14,
+    "label": "US Army cold-dry conditions (mean monthly temperature below +14°F)",
+    "sources": [
+      "isogroup-nsn",
+      "ciehub-m65-system"
+    ],
+    "confidence": "primary",
+    "note": "The federal catalog description gives 'below plus 14 degrees Fahrenheit'. CIE Hub says the cold-dry ensemble, which includes the parka, protects down to -60°F."
+  },
+  "temp_practical": {
+    "min_f": 15,
+    "max_f": 50,
+    "note": "Without the liner it's a long, roomy shell for cold rain, wind, and sleet in the 40s. At the low end you need the quilted liner, the hood, and a sweater or field jacket underneath. It was built to go over a full set of Army layers, not to keep you warm on its own."
+  },
+  "components": {
+    "collar": [
+      "stand-collar"
+    ],
+    "closure": [
+      "center-zip",
+      "snap-storm-flap"
+    ],
+    "pocket": [
+      "snap-flap-slit-pocket"
+    ],
+    "lining": [
+      "button-in-liner",
+      "quilted-lining"
+    ],
+    "fabric": [
+      "nyco-oxford"
+    ],
+    "cuff": [],
+    "hem": [
+      "fishtail-hem",
+      "drawcord-hem"
+    ],
+    "detail": [
+      "detachable-ruff-hood"
+    ],
+    "waistband": [
+      "drawcord-waist"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Early issue, labeled 'M-65'",
+      "years": "1968-1970s",
+      "differences": "Plain olive shell with no name tape, and a label that names it 'M-65'. Hoods have synthetic fur ruffs, though some early-1970s contracts went back to real fur. Most surviving parkas have lost the hood.",
+      "sources": [
+        "heddels-fishtail",
+        "wikipedia-parka"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels says 'some rare early 70s contracts' used real fur; Wikipedia narrows it to hoods made in 1972 and the year after.",
+      "short_name": "Early issue",
+      "swatch": []
+    },
+    {
+      "name": "Later issue, labeled 'Parka, Extreme Cold Weather'",
+      "years": "1970s-2020",
+      "differences": "Same coat. The label says 'PARKA, EXTREME COLD WEATHER' instead of 'M-65', and there's a name tape on the chest. The 1988 hood spec calls for a natural white synthetic fur ruff and an olive green wool-and-nylon flannel lining. The button-in liner is olive green quilted nylon with olive green bound edges.",
+      "sources": [
+        "heddels-fishtail",
+        "dla-assist-43496",
+        "mil-h-43555d",
+        "tm-10-8400-201-23-240",
+        "mil-l-43466c"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels dates the label change to later-1970s contracts. The end year is the 2020 cancellation of the specification; no source gives a last contract date.",
+      "short_name": "Later issue",
+      "swatch": []
+    },
+    {
+      "name": "Reproductions",
+      "years": "1980s-present",
+      "differences": "Japanese makers make close copies: Buzz Rickson's sells a hoodless version in cotton-nylon oxford, and The Real McCoy's copies the early 'Parka, Man's M-65'. Alpha Industries sells its own modern version.",
+      "sources": [
+        "buzzricksons-br14719",
+        "heddels-fishtail",
+        "mazeys-fishtail"
+      ],
+      "confidence": "secondary",
+      "note": "The Buzz Rickson's details come from the maker's own page. Heddels lists the Real McCoy's MJ21111. The Alpha Industries version comes only from Mazeys (a retailer), which calls Alpha-labeled parkas modern reproductions; I couldn't open Alpha's own product page. Mazeys dates the first reproductions to about 1983, when real surplus 'was drying up'.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1950s-1960s",
+      "scene": "UK mods",
+      "text": "London mods bought cheap American fishtail parkas from army surplus shops and wore them on their scooters to keep road dirt and rain off their slim suits. The parka soon became part of the mod look. Newspaper pictures of parka-clad mods at the seaside Bank Holiday riots, such as Brighton at Whitsun 1964, fixed the image. These were M-51s: the M-65 did not exist until 1968.",
+      "sources": [
+        "heddels-fishtail",
+        "wikipedia-parka",
+        "mazeys-fishtail",
+        "rake-quadrophenia"
+      ],
+      "confidence": "secondary",
+      "who": "UK mods",
+      "short": "Surplus fishtails kept road dirt off slim suits on scooters. These were M-51s."
+    },
+    {
+      "decades": "1970s",
+      "scene": "Surplus everyday wear",
+      "text": "As the first mod scene faded, the fishtail parka, now including the M-65, spread beyond the subculture and became ordinary casual wear in Britain.",
+      "sources": [
+        "wikipedia-parka",
+        "heddels-fishtail"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels says the parka became 'just another piece of casual clothing', like the M-65 after the Vietnam War. Wikipedia notes a claim that by then mods themselves didn't see the parka as fashionable, while it caught on with the general public.",
+      "who": "Britain, surplus everyday wear",
+      "short": "As the first mod scene faded, fishtails, now including the M-65, became ordinary casual wear."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "Quadrophenia and the mod revival",
+      "text": "The film Quadrophenia (1979), based on The Who's 1973 album, put its mods back in parkas and helped spark a mod revival that ran into the mid-1980s alongside bands like The Jam. Sales of surplus parkas soared, and by about 1983 real surplus was drying up and reproductions took over.",
+      "sources": [
+        "mazeys-fishtail",
+        "rake-quadrophenia"
+      ],
+      "confidence": "secondary",
+      "note": "The Rake (a writeup) covers the film and calls the M-51 fishtail parka 'the most recognisable item of mod clothing'; Mazeys (a retailer) says the lead wears an M-51. The revival's dates, the bands, the surplus shortage and the first reproductions come only from Mazeys.",
+      "who": "Quadrophenia, the mod revival",
+      "short": "After the 1979 film surplus sales soared; by about 1983 reproductions took over."
+    },
+    {
+      "decades": "1990s-2000s",
+      "scene": "Britpop (Liam Gallagher, Oasis)",
+      "text": "During Britpop, bands like Oasis, Blur and Ocean Colour Scene drew on mod imagery. Liam Gallagher wore a fishtail parka so often through 1994-95 that the style became tied to Britpop.",
+      "sources": [
+        "mazeys-fishtail"
+      ],
+      "confidence": "secondary",
+      "note": "Mazeys (a retailer) says Gallagher's parka was usually an M-65.",
+      "who": "Britpop, Liam Gallagher",
+      "short": "Gallagher wore one so often in 1994-95 that the style became tied to Britpop."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "m-51-fishtail-parka",
+      "relation": "predecessor",
+      "note": "The M-1951 parka, adopted during the Korean War and made until about 1956 (with smaller runs in West Germany into the early 1960s), was a three-piece fishtail parka: a cotton sateen or later poplin shell with its own hood, a separate fur-ruffed hood liner, and a button-in wool pile or mohair-frieze liner. It's the original mod parka. The M-65 kept its shape but changed the shell, liner and hood.",
+      "sources": [
+        "heddels-fishtail",
+        "ciehub-m51-parka",
+        "wikipedia-parka",
+        "mazeys-fishtail"
+      ]
+    },
+    {
+      "garment_id": "m-65-field-jacket",
+      "relation": "sibling",
+      "note": "Part of the same M-65 cold-weather system: the hip-length field coat is the outer layer in cold-wet weather and goes under the parka in cold-dry weather.",
+      "sources": [
+        "ciehub-m65-system",
+        "ciehub-m65-field-coat"
+      ]
+    },
+    {
+      "garment_id": "n-3b-parka",
+      "relation": "sibling",
+      "note": "The US Air Force's extreme-cold 'snorkel' parka, developed in the early 1950s for flight crews, with a hood attached to the body rather than buttoned on.",
+      "sources": [
+        "wikipedia-parka"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "m-51-fishtail-parka",
+      "how_to_tell_apart": "Check the neck, liner and label. On the M-65, a separate hood buttons onto a stand collar, and the button-in liner is quilted olive nylon. On the M-51, the outer hood is part of the shell with a separate fur-ruffed hood liner inside it, and the body liner is wool pile or mohair frieze. The labels name the model.",
+      "sources": [
+        "heddels-fishtail",
+        "wikipedia-parka"
+      ],
+      "tell_short": "**Hood built into the shell**, and a wool pile or mohair frieze liner."
+    },
+    {
+      "garment_id": "n-3b-parka",
+      "how_to_tell_apart": "The N-3B has a nylon (later cotton-nylon) shell padded with insulation, a hood fixed to the body that zips into a snorkel tunnel, and no split tail. The M-65 has a thin cotton-nylon oxford shell with a button-in quilted liner, a hood that buttons onto a stand collar, and a split fishtail back.",
+      "sources": [
+        "wikipedia-parka",
+        "ciehub-m65-parka"
+      ],
+      "tell_short": "**Padded nylon body** with a fixed snorkel hood and no split tail.",
+      "tell_component": "fur-trimmed-snorkel-hood"
+    },
+    {
+      "garment_id": "m-65-field-jacket",
+      "how_to_tell_apart": "The field coat stops at the hip, has two breast and two lower pockets, and hides a thin hood in its collar. The parka is three-quarter length, has two breast pockets and a fishtail back, and has no hood of its own: the fur-ruffed hood buttons onto the collar.",
+      "sources": [
+        "ciehub-m65-field-coat",
+        "ciehub-m65-parka"
+      ],
+      "tell_short": "**Stops at the hip**, with four pockets and a thin hood in the collar.",
+      "tell_component": "stowable-hood-collar"
+    }
+  ],
+  "notable_makers": [
+    "Alpha Industries",
+    "Buzz Rickson's",
+    "The Real McCoy's"
+  ],
+  "sources": [
+    {
+      "key": "dla-assist-43496",
+      "kind": "spec",
+      "title": "DLA ASSIST-QuickSearch: MIL-P-43496, Parka, Extreme Cold Weather (Rev F 1990, canceled 8 Dec 2020)",
+      "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=23661"
+    },
+    {
+      "key": "ciehub-spec-43496",
+      "kind": "archive",
+      "title": "CIE Hub: MIL-P-43496, Parka, Extreme Cold Weather (revision history 1967-1990)",
+      "url": "https://ciehub.info/spec/DTL/MIL-P-43496.html"
+    },
+    {
+      "key": "ciehub-m65-parka",
+      "kind": "archive",
+      "title": "CIE Hub: Parka, Extreme Cold Weather (M-65)",
+      "url": "https://ciehub.info/clothing/CW/M65/ParkaECW.html"
+    },
+    {
+      "key": "ciehub-m51-parka",
+      "kind": "archive",
+      "title": "CIE Hub: Parka-Shell and Parka-Liner, M-1951",
+      "url": "https://ciehub.info/clothing/CW/M1951/Parka.html"
+    },
+    {
+      "key": "isogroup-nsn",
+      "kind": "retailer",
+      "title": "ISO Group: NSN 8415-00-782-3216 (federal catalog item description for the parka)",
+      "url": "https://www.iso-group.com/NSN/8415-00-782-3216"
+    },
+    {
+      "key": "heddels-fishtail",
+      "kind": "writeup",
+      "title": "Heddels newsletter: The History of the Fishtail Parka - M-51, M-65, Mods, and Buyer's Guide",
+      "url": "https://heddels-newsletter.beehiiv.com/p/the-history-of-the-fishtail-parka-m-51-m-65-mods-and-buyer-s-guide"
+    },
+    {
+      "key": "wikipedia-parka",
+      "kind": "writeup",
+      "title": "Wikipedia: Parka",
+      "url": "https://en.wikipedia.org/wiki/Parka"
+    },
+    {
+      "key": "mazeys-fishtail",
+      "kind": "retailer",
+      "title": "Mazeys: Fishtail Parka History, From the Korean Frontline to the Brighton Seafront",
+      "url": "https://www.mazeys.co.uk/blogs/news/fishtail-parka-history-from-the-korean-frontline-to-the-brighton-seafront"
+    },
+    {
+      "key": "rake-quadrophenia",
+      "kind": "writeup",
+      "title": "The Rake: Celluloid Style - Quadrophenia",
+      "url": "https://therake.com/stories/style/celluloid-style-quadrophenia/"
+    },
+    {
+      "key": "buzzricksons-br14719",
+      "kind": "maker",
+      "title": "Buzz Rickson's: Lot No. BR14719 Type M-65 (No Hood)",
+      "url": "https://www.buzzricksons.jp/news/1156/"
+    },
+    {
+      "key": "ciehub-m65-system",
+      "kind": "archive",
+      "title": "CIE Hub: M-65 Cold-Wet/Cold-Dry Clothing System",
+      "url": "https://ciehub.info/clothing/CW/M65/ColdWetColdDry.html"
+    },
+    {
+      "key": "ciehub-m65-field-coat",
+      "kind": "archive",
+      "title": "CIE Hub: M-65 Cold Weather Field Coat",
+      "url": "https://ciehub.info/clothing/CW/M65/CoatCWField.html"
+    },
+    {
+      "key": "highsnobiety-desert-boot",
+      "kind": "writeup",
+      "title": "Highsnobiety: Desert boots guide",
+      "url": "https://www.highsnobiety.com/p/desert-boots-guide"
+    },
+    {
+      "key": "mil-h-43555d",
+      "kind": "spec",
+      "title": "MIL-H-43555D, Hood, Extreme Cold Weather Clothing System (ECWCS) with Synthetic Fur Ruff, OG-107 (30 March 1988)",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-H/MIL-H-43555D_49249/"
+    },
+    {
+      "key": "tm-10-8400-201-23-240",
+      "kind": "spec",
+      "title": "TM 10-8400-201-23 (FM 10-16), General Fabric Repair, ch. 12-3 Identification and description",
+      "url": "https://clothingandindividualequipment.tpub.com/TM-10-8400-201-23/css/TM-10-8400-201-23_240.htm"
+    },
+    {
+      "key": "mil-l-43466c",
+      "kind": "spec",
+      "title": "MIL-L-43466C, Liner, Extreme Cold Weather, Parka (22 June 1981)",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-L/MIL-L-43466C_49262/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "The Army wanted a coat to go over everything else. It was meant as the outermost layer of the cold-dry uniform, worn over the field coat with the fur-ruffed hood up, at mean monthly temperatures below plus 14 degrees Fahrenheit[^isogroup-nsn][^ciehub-m65-system]. Its split back tied around each thigh, for freedom of movement and a water-repellent surface to sit on[^ciehub-m65-parka]. First produced in 1968, it replaced the M-1951 parka[^heddels-fishtail], trading wool pile for a quilted nylon liner and sateen or poplin for cotton-nylon oxford[^heddels-fishtail][^ciehub-m65-parka].\n\nThe style it carried was already older. London mods had worn surplus M-51s on their scooters to keep rain and road dirt off slim suits[^heddels-fishtail][^wikipedia-parka]. Through the 1970s the parka, now including the M-65, spread past the mods and became ordinary casual wear[^heddels-fishtail][^wikipedia-parka]. After Quadrophenia in 1979, revival mods bought up surplus parkas until, by about 1983, it was running out and reproductions took over[^mazeys-fishtail][^rake-quadrophenia].\n\nBritpop brought it back again. Liam Gallagher wore a fishtail parka so often in 1994-95 that it became tied to Britpop, and by one retailer's account it was usually an M-65[^mazeys-fishtail]. The Army canceled the specification in 2020[^dla-assist-43496], but reproductions are still made[^heddels-fishtail].",
+    "fit": "Buy it to close over a sweater or a slim suit jacket with the liner in, and no bigger. Surplus sizing runs enormous because the coat was built to go over a field jacket: on a man in a sweater, a true-to-label issue parka hangs like a tent and the tail drags. The shoulder can drop a little past your own, and that slouch is right, but the sleeves should stop at the base of the thumb, not the knuckles.\n\nAt the knee, with the tail a few inches lower behind, it has the long, narrow line that looks so good over tailoring. A shorter cut works if it stops no higher than mid-thigh and keeps the split back; any shorter and it's a field jacket with a tail. A slimmer body is a good modern choice as long as it still clears a jacket.",
+    "wearing": "It works best the mod way, a rough army coat over something sharp: a slim [[mod-suit]], or a [[fred-perry-polo]] with [[levis-sta-prest]], finished with [[desert-boot]]s, [[chelsea-boot]]s or [[penny-loafer]]s. Over a [[crewneck-sweater]], [[levis-501xx]] and [[dr-martens-1460]] it's the Britpop version: fine for weekends, but closer to tribute. Keep the trousers slim and the shoes low and neat. Wide trousers and chunky trainers make the long body look shapeless.\n\nFaded olive goes with navy, grey and denim. Navy works too. In black it looks like any other city parka. Leave the fur-ruffed hood off in town unless it's freezing, and let the tail hang rather than tying the thigh cords. Take the liner out for spring rain; on its own over a shirt, the liner makes a decent light jacket. It's the wrong coat over a full-cut business suit or anything formal, where a [[crombie-coat]] or [[covert-coat]] is the better choice.",
+    "keep": [
+      "Knee length with the split fishtail back.",
+      "A stand collar with a hood that buttons on, so it can go without.",
+      "A center zip under a snap-closed storm flap.",
+      "Snap-flap front pockets.",
+      "Room and buttons for a liner."
+    ],
+    "fine_to_change": [
+      "Another matte shell cloth, or navy or another shade of green. Shiny nylon and black lose the army look.",
+      "A slimmer body, as long as it still closes over a jacket.",
+      "Mid-thigh length, if the split back stays.",
+      "Hoodless, or a synthetic ruff.",
+      "A wool, fleece or down liner in place of quilted nylon.",
+      "Modern zips and snaps."
+    ],
+    "no_longer": [
+      "A mid-thigh cut with a straight hem, a sewn-on hood and a padded nylon body makes it an [[n-3b-parka]].",
+      "Hip length with four front pockets and a hood rolled into the collar makes it an [[m-65-field-jacket]].",
+      "A sateen or poplin shell with a wool pile liner points back to the [[m-51-fishtail-parka]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "M-65 Fishtail Parka",
+      "card_line": "Knee-length Army cold-weather parka with a split fishtail back.",
+      "hero_mode": "rings",
+      "origin_short": "Made to MIL-P-43496 as the outermost layer of the US Army's cold-dry uniform. First produced in 1968, it replaced the M-1951 parka, the one the first mods wore.",
+      "wear_short": "Faded olive, sized to close over a jacket and no bigger, worn hoodless over something sharp: a slim mod suit, or a polo and Sta-Prest, with desert boots.",
+      "formality_note": "Fine over a slim suit, though not over a full-cut business suit.",
+      "weather_note": "Shell alone in the 40s; liner, hood and a sweater near 15°F.",
+      "third_fact_note": "Knee length, with the split tail a few inches lower behind.",
+      "era_note": "First produced for the US Army in 1968 and reproduced since.",
+      "fit_rule": "Big enough to close over a sweater or slim jacket, no bigger; sleeves end at the thumb's base.",
+      "wearing_rule": "A rough army coat over something sharp: slim trousers, low neat shoes, hood off in town.",
+      "buying_rule": "Knee length, the split fishtail back and a button-on hood are fixed; colour, liner and ruff are not.",
+      "signature": "**Split fishtail back** on a knee-length olive parka.",
+      "anatomy": [
+        {
+          "component_id": "fishtail-hem",
+          "label": "Fishtail back",
+          "note": "Split tails that tie round each thigh with drawstrings. In town, let them hang."
+        },
+        {
+          "component_id": "detachable-ruff-hood",
+          "label": "Button-on ruffed hood",
+          "note": "Leave it off in town unless it's freezing."
+        },
+        {
+          "component_id": "stand-collar",
+          "label": "Stand collar",
+          "note": "No hood of its own: the ruffed hood buttons on, so it can go without."
+        },
+        {
+          "component_id": "snap-flap-slit-pocket",
+          "label": "Snap-flap pockets",
+          "note": "Slit front pockets closed with snaps; the hip-length field jacket has four."
+        },
+        {
+          "component_id": "snap-storm-flap",
+          "label": "Snap storm flap",
+          "note": "Snaps closed over the centre zip. Modern zips and snaps are fine."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "button-in-liner",
+          "label": "Quilted liner",
+          "note": "Button-in quilted nylon. On its own over a shirt, it makes a decent light jacket."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Closes over a jacket",
+          "component_id": "snap-storm-flap"
+        },
+        {
+          "label": "Sleeves stop at thumb base",
+          "at": {
+            "view": 0,
+            "point": [
+              118,
+              712
+            ]
+          }
+        },
+        {
+          "label": "Knee length, tail lower",
+          "component_id": "fishtail-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A slim [[mod-suit]], or a [[fred-perry-polo]]; for the Britpop version, a [[crewneck-sweater]].",
+          "avoid": "A full-cut business suit; wear a [[crombie-coat]] or [[covert-coat]] there."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Slim: [[levis-sta-prest]] with the polo, [[levis-501xx]] with the sweater.",
+          "avoid": "Wide trousers, which make the long body look shapeless."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Low and neat: [[desert-boot]]s, [[chelsea-boot]]s or [[penny-loafer]]s; [[dr-martens-1460]] for the Britpop take.",
+          "avoid": "Chunky trainers."
+        },
+        {
+          "slot": "Colour",
+          "works": "Faded olive first; it goes with navy, grey and denim. Navy works too.",
+          "avoid": "Black, which looks like any other city parka."
+        },
+        {
+          "slot": "Hood",
+          "works": "Off unless it's freezing; let the tail hang rather than tying the thigh cords.",
+          "avoid": "The ruffed hood up in town."
+        }
+      ],
+      "outfit": [
+        "fred-perry-polo",
+        "levis-sta-prest",
+        "desert-boot"
+      ],
+      "variants_tell": "Early labels say 'M-65'. Later ones say 'Parka, Extreme Cold Weather' and add a chest name tape.",
+      "timeline_origin": {
+        "who": "US Army",
+        "short": "The last of its fishtail parkas, after the EX-48, the M-48 and the M-1951."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Sized to close over a sweater, liner in, no bigger."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "deepened": true,
+  "verified": false,
+  "worn_with": [
+    {
+      "garment_id": "mod-suit",
+      "note": "1960s mods wore surplus fishtail parkas (then M-51s) over slim mohair suits to keep them clean on the scooter; Quadrophenia (1979) showed the same look for the revival.",
+      "sources": [
+        "heddels-fishtail",
+        "mazeys-fishtail",
+        "rake-quadrophenia"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "desert-boot",
+      "note": "1960s mods finished thin-lapelled suits and parkas with desert boots; both came back with Oasis and Paul Weller in 1990s Britpop.",
+      "sources": [
+        "highsnobiety-desert-boot",
+        "mazeys-fishtail"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "fred-perry-polo",
+      "note": "First-wave mods spent their wages on Fred Perry shirts, tonic suits and loafers, and bought a cheap surplus parka to keep the suit clean on the scooter.",
+      "sources": [
+        "mazeys-fishtail"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "m-65-field-trousers",
+      "note": "US Army issue from 1968: the cold-dry uniform put the parka over the field coat, with the M-65 field trousers and their liner below.",
+      "sources": [
+        "ciehub-m65-system"
+      ],
+      "confidence": "primary"
+    }
+  ]
+}

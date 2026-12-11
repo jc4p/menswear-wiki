@@ -1,0 +1,559 @@
+{
+  "id": "m-65-field-jacket",
+  "name": "M-65 Field Jacket",
+  "aka": [
+    "M-1965 field jacket",
+    "M65",
+    "Coat, Cold Weather, Field",
+    "Coat, Cold Weather, Man's, Field"
+  ],
+  "category": "jacket",
+  "type": "field-jackets",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "hip-hop",
+    "streetwear",
+    "heritage",
+    "hippie"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "The US Army's 1965 cotton-nylon field coat: hip length, four snap-flap pockets, a zip under a snap storm flap, and a hood rolled into a stand collar. Plain and faded olive, it is the most useful casual jacket the military ever handed down.",
+  "era": {
+    "start_year": 1965,
+    "end_year": 2009,
+    "text": "Adopted in 1965 to replace the M-1951 and issued in olive drab, then in Woodland, desert and UCP camouflage. The Army planned to stop fielding it from fiscal year 2009 and replace it with the Gen II ECWCS parka. Contract production for allied forces and commercial copies continued after that.",
+    "sources": [
+      "soldiersystems-eulogy",
+      "everyspec-43455k",
+      "ciehub-m65",
+      "heddels-field-jackets",
+      "wikipedia-m65"
+    ],
+    "confidence": "disputed",
+    "note": "Soldier Systems (May 2008) reported the Army would stop fielding it from FY09, and Wikipedia gives 2009. Heddels instead dates it 1965-2005, ending with the Army Combat Uniform, and says official use ran only to 1980. EverySpec lists MIL-DTL-43455K (2007) as still active and CIE Hub shows UCP versions and a 2014 purchase description, so procurement outlasted US issue."
+  },
+  "origin": {
+    "text": "Issued by the US Army under specification MIL-C-43455 (later MIL-DTL-43455). Alpha Industries says it created the design and got the first production contracts in 1965. Many other contractors also made it.",
+    "sources": [
+      "wikipedia-m65",
+      "alpha-history",
+      "everyspec-43455k"
+    ],
+    "confidence": "secondary",
+    "note": "The 'Alpha designed it' claim comes from Alpha's own history page, which Wikipedia repeats; the spec and contract labels show many makers."
+  },
+  "spec_id": "MIL-C-43455 (later MIL-DTL-43455)",
+  "designed_for": {
+    "text": "A general-purpose field coat worn over fatigues, and later BDUs, in cool or wet weather. Army records describe it as the outer layer in cold-wet climates and a middle layer in cold-dry ones. The NYCO sateen shell is wind-resistant and water-repellent. A button-in liner and a separate fur-ruffed hood made it warmer.",
+    "sources": [
+      "ciehub-m65",
+      "wikipedia-m65"
+    ],
+    "confidence": "primary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 35,
+    "max_f": 60,
+    "note": "The shell alone handles wind and drizzle in the 50s. At the lower bound you need the button-in quilted liner or a thick sweater underneath. Below freezing it is a shell over real insulation, not a winter coat."
+  },
+  "components": {
+    "collar": [
+      "stand-collar",
+      "stowable-hood-collar"
+    ],
+    "closure": [
+      "center-zip",
+      "snap-storm-flap"
+    ],
+    "pocket": [
+      "flap-chest-pocket",
+      "snap-flap-slit-pocket"
+    ],
+    "lining": [
+      "button-in-liner"
+    ],
+    "fabric": [
+      "nyco-sateen"
+    ],
+    "cuff": [
+      "hook-and-loop-cuff-tab",
+      "cuff-gusset"
+    ],
+    "hem": [
+      "drawcord-hem"
+    ],
+    "detail": [
+      "epaulets",
+      "bi-swing-back"
+    ],
+    "waistband": [
+      "drawcord-waist"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Olive drab (OG-107)",
+      "years": "1965-1980s",
+      "differences": "The standard version and the one most people picture: plain olive green cotton-nylon with shoulder epaulets. Labels and zipper metals changed over the years, but the look stayed the same.",
+      "sources": [
+        "wikipedia-m65"
+      ],
+      "confidence": "secondary",
+      "swatch": [
+        {
+          "name": "olive drab",
+          "hex": "#99997B",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "1st pattern (no epaulets)",
+      "years": "1965-1966",
+      "differences": "The earliest coats have no shoulder epaulets and are cut shorter and slimmer than later ones.",
+      "sources": [
+        "heddels-field-jackets"
+      ],
+      "confidence": "secondary",
+      "short_name": "1st pattern",
+      "swatch": []
+    },
+    {
+      "name": "Camouflage issue (Woodland, desert, UCP)",
+      "years": "1980s-2000s",
+      "differences": "Same cut printed in M81 Woodland from 1981 to go with the BDU, later in desert camouflage, and finally in grey-green UCP. The UCP version drops the epaulets and adds hook-and-loop patch panels. Many other camo M-65s on the market are commercial and were never issued.",
+      "sources": [
+        "wikipedia-m65",
+        "ciehub-m65"
+      ],
+      "confidence": "secondary",
+      "short_name": "Camouflage issue",
+      "swatch": []
+    },
+    {
+      "name": "Modern reproductions",
+      "years": "1970s-present",
+      "differences": "Civilian versions have been made since at least the early 1970s. Alpha Industries still makes one to the original spec, Japanese makers such as The Real McCoy's and Buzz Rickson's make close copies, including the early no-epaulet pattern, and surplus-style makers such as Rothco sell versions cut to the government pattern. Some modern versions use cotton-nylon twill rather than sateen.",
+      "sources": [
+        "wikipedia-m65",
+        "alpha-history",
+        "heddels-field-jackets",
+        "complex-m65",
+        "rothco-m65"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1960s-1970s",
+      "scene": "Vietnam-era anti-war movement",
+      "text": "Veterans home from Vietnam wore their issued M-65s to protest rallies, and anti-war activists and hippies picked up surplus ones too. Army gear worn by a protester mocked the military that issued it.",
+      "sources": [
+        "heddels-field-jackets",
+        "wikipedia-m65",
+        "alpha-history",
+        "bamf-serpico"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels and Wikipedia back the protester use; the 'mocked the military' reading follows a 2015 New York Times Magazine line quoted by both Alpha and BAMF Style.",
+      "who": "Vietnam veterans, anti-war protesters",
+      "short": "Veterans wore issued M-65s to rallies; activists and hippies bought surplus ones."
+    },
+    {
+      "decades": "1970s",
+      "scene": "Film: Serpico (1973), Taxi Driver (1976), Annie Hall (1977)",
+      "text": "Al Pacino wears an olive surplus M-65 as the nonconformist cop in Serpico. In Taxi Driver, Robert De Niro's Vietnam veteran Travis Bickle wears a patched OG-107 M-65, the film version most people remember. Woody Allen wears one in Annie Hall. These films tied it to the alienated, anti-establishment New Yorker.",
+      "sources": [
+        "bamf-serpico",
+        "bamf-taxi-driver",
+        "heddels-field-jackets"
+      ],
+      "confidence": "secondary",
+      "who": "Pacino, De Niro, Woody Allen",
+      "short": "Serpico, Taxi Driver and Annie Hall tied it to the alienated New Yorker."
+    },
+    {
+      "decades": "1980s-1990s",
+      "scene": "Army surplus and hip-hop",
+      "text": "Field jackets and camo bought cheap from army surplus stores became everyday street clothes, and in the 1980s and 1990s surplus camo jackets and cargo pants became part of American hip-hop style.",
+      "sources": [
+        "godbold-military-style",
+        "alpha-history"
+      ],
+      "confidence": "secondary",
+      "note": "Godbold calls camouflage a staple 'from the hip-hop stage to the couture catwalk' and Alpha places military wear in 1980s hip-hop; neither names the M-65 or a particular artist.",
+      "who": "Army surplus and hip-hop",
+      "short": "Cheap surplus field jackets and camo became street clothes and part of hip-hop style."
+    },
+    {
+      "decades": "1990s-2010s",
+      "scene": "Streetwear (BAPE, Maharishi, Supreme)",
+      "text": "Streetwear brands such as BAPE, Maharishi and Supreme remade the M-65 in their own camo and in prints like all-over leopard, and other labels did it in bright colours.",
+      "sources": [
+        "complex-m65"
+      ],
+      "confidence": "secondary",
+      "who": "BAPE, Maharishi, Supreme",
+      "short": "Remade it in their own camo and in prints like all-over leopard."
+    },
+    {
+      "decades": "2000s",
+      "scene": "Designer versions (Junya Watanabe)",
+      "text": "Designers took the field jacket onto the runway. Junya Watanabe built a 2006 menswear collection around the M-65 Robert De Niro wears in Taxi Driver.",
+      "sources": [
+        "godbold-military-style"
+      ],
+      "confidence": "secondary",
+      "note": "Godbold's timeline says the Taxi Driver M-65 inspired Watanabe's Spring 2006 men's collection.",
+      "who": "Junya Watanabe",
+      "short": "Built a 2006 menswear collection around De Niro's Taxi Driver M-65."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "m-51-field-jacket",
+      "relation": "predecessor",
+      "note": "The M-65 replaced the M-1951 and kept its four-pocket layout, adding a stand collar with a stowed hood and Velcro cuff tabs.",
+      "sources": [
+        "heddels-field-jackets",
+        "wikipedia-m65"
+      ]
+    },
+    {
+      "garment_id": "m-43-field-jacket",
+      "relation": "predecessor",
+      "note": "The WWII field jacket that set the hip-length, four-pocket pattern the M-51 and then the M-65 kept.",
+      "sources": [
+        "heddels-field-jackets",
+        "alpha-history"
+      ]
+    },
+    {
+      "garment_id": "m-65-fishtail-parka",
+      "relation": "sibling",
+      "note": "Adopted the same year and shares the M-65 name, but a larger, longer parka rather than a hip-length field jacket.",
+      "sources": [
+        "wikipedia-m65",
+        "heddels-fishtail"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "og-107-utility-shirt",
+      "note": "US soldiers from 1965 into the 1980s wore it over the olive green OG-107 fatigues it was issued to supplement.",
+      "sources": [
+        "wikipedia-m65",
+        "heddels-field-jackets"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "bdu-trousers",
+      "note": "From 1981 it was issued in Woodland camouflage to go with the new Battle Dress Uniform, and soldiers wore the two together through the 1980s and 1990s.",
+      "sources": [
+        "wikipedia-m65",
+        "alpha-history"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "lee-101-riders",
+      "note": "Robert De Niro's Travis Bickle wears dark Lee 101 Riders under his M-65 in Taxi Driver (1976).",
+      "sources": [
+        "bamf-taxi-driver"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "cowboy-boot",
+      "note": "Travis Bickle finishes the same Taxi Driver (1976) outfit with russet-brown cowboy boots, a mix BAMF Style calls 'frontier-meets-fatigue'.",
+      "sources": [
+        "bamf-taxi-driver"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "moc-toe-work-boot",
+      "note": "Al Pacino's Frank Serpico wears his M-65 with jeans and brown moc-toe work boots in Serpico (1973).",
+      "sources": [
+        "bamf-serpico"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "m-51-field-jacket",
+      "how_to_tell_apart": "Look at the collar and cuffs. The M-51 has a flat shirt-style collar with no hood inside and buttoned cuffs. The M-65 has a thick stand collar with a zip pouch on the back holding the hood, and Velcro cuff tabs.",
+      "sources": [
+        "heddels-field-jackets"
+      ],
+      "tell_short": "**Flat shirt-style collar** with no hood inside, and buttoned cuffs.",
+      "tell_component": "point-collar"
+    },
+    {
+      "garment_id": "m-43-field-jacket",
+      "how_to_tell_apart": "The M-43 buttons up the front with no zipper and is longer and baggier. The M-65 has a zipper under a snap storm flap and a hood stowed in the collar.",
+      "sources": [
+        "heddels-field-jackets"
+      ],
+      "tell_short": "**Button front with no zipper**, on a longer, baggier body.",
+      "tell_component": "fly-front"
+    },
+    {
+      "garment_id": "m-65-fishtail-parka",
+      "how_to_tell_apart": "The parka is a long coat with a split 'fishtail' at the back. The M-65 field jacket stops at the hip and has four front pockets.",
+      "sources": [
+        "heddels-fishtail"
+      ],
+      "tell_short": "**Long coat** with a split fishtail at the back.",
+      "tell_component": "fishtail-hem"
+    }
+  ],
+  "notable_makers": [
+    "Alpha Industries",
+    "Rothco",
+    "The Real McCoy's",
+    "Buzz Rickson's"
+  ],
+  "sources": [
+    {
+      "key": "wikipedia-m65",
+      "kind": "writeup",
+      "title": "Wikipedia: M-1965 field jacket",
+      "url": "https://en.wikipedia.org/wiki/M-1965_field_jacket"
+    },
+    {
+      "key": "ciehub-m65",
+      "kind": "archive",
+      "title": "CIE Hub: Coat, Cold Weather, Field (M-65)",
+      "url": "https://ciehub.info/clothing/CW/M65/CoatCWField.html"
+    },
+    {
+      "key": "everyspec-43455k",
+      "kind": "spec",
+      "title": "EverySpec: MIL-DTL-43455K",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-DTL/MIL-DTL-43455K_43130/"
+    },
+    {
+      "key": "soldiersystems-eulogy",
+      "kind": "writeup",
+      "title": "Soldier Systems: Field Jacket - A Eulogy (2008)",
+      "url": "https://soldiersystems.net/2008/05/29/field-jacket-a-eulogy/"
+    },
+    {
+      "key": "alpha-history",
+      "kind": "maker",
+      "title": "Alpha Industries: History of the M-65 Field Jacket",
+      "url": "https://www.alphaindustries.com/blogs/alpha-stories/the-history-of-the-m65-field-jacket"
+    },
+    {
+      "key": "heddels-field-jackets",
+      "kind": "writeup",
+      "title": "Heddels: A Guide to Key U.S. Army Field Jackets - From M-41 to M-65",
+      "url": "https://www.heddels.com/2018/04/army-field-jackets-ages-m41-m65/"
+    },
+    {
+      "key": "complex-m65",
+      "kind": "writeup",
+      "title": "Complex: The history of the M-65 (2015)",
+      "url": "https://www.complex.com/style/2015/04/history-of-the-m-65/"
+    },
+    {
+      "key": "bamf-taxi-driver",
+      "kind": "writeup",
+      "title": "BAMF Style: Taxi Driver: Travis Bickle's M-65 Field Jacket",
+      "url": "https://bamfstyle.com/2026/02/09/taxi-driver-field-jacket/"
+    },
+    {
+      "key": "bamf-serpico",
+      "kind": "writeup",
+      "title": "BAMF Style: Al Pacino's Field Jacket as Serpico",
+      "url": "https://bamfstyle.com/2023/12/05/serpico-field-jacket/"
+    },
+    {
+      "key": "heddels-fishtail",
+      "kind": "writeup",
+      "title": "Heddels newsletter: The History of the Fishtail Parka - M-51, M-65, Mods, and Buyer's Guide",
+      "url": "https://heddels-newsletter.beehiiv.com/p/the-history-of-the-fishtail-parka-m-51-m-65-mods-and-buyer-s-guide"
+    },
+    {
+      "key": "godbold-military-style",
+      "kind": "book",
+      "title": "Timothy Godbold, Military Style Invades Fashion (Phaidon, 2016), full-text snippets on Internet Archive",
+      "url": "https://archive.org/search?query=identifier%3Amilitarystyleinv0000godb+AND+%28%22Taxi+Driver%22+OR+%22hip-hop%22%29&sin=TXT"
+    },
+    {
+      "key": "rothco-m65",
+      "kind": "maker",
+      "title": "Rothco: M-65 Field Jacket",
+      "url": "https://www.rothco.com/product/rothco-m-65-field-jacket"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In 1965 the US Army wanted a new field coat to replace the M-1951.[^wikipedia-m65] What it got was a hip-length shell of wind-resistant, water-repellent cotton-nylon sateen, worn over fatigues in cool or wet weather, with a button-in liner and a separate fur-ruffed hood for real cold.[^ciehub-m65][^wikipedia-m65] Alpha Industries says it drew the design and won the first contracts, though many other makers built it to the same spec.[^alpha-history][^wikipedia-m65][^everyspec-43455k]\n\nIt came home long before the Army let it go. Vietnam veterans wore their issued jackets to anti-war rallies, and protesters bought surplus ones.[^heddels-field-jackets][^wikipedia-m65] Al Pacino wore one in Serpico and Robert De Niro a patched one in Taxi Driver, and the jacket became the coat of the alienated New Yorker.[^bamf-serpico][^bamf-taxi-driver][^heddels-field-jackets] Cheap surplus field jackets and camo then turned into street clothes and part of hip-hop style,[^godbold-military-style][^alpha-history] and streetwear labels and designers kept remaking it.[^complex-m65][^godbold-military-style]\n\nSources disagree on when US issue ended: one puts the end of official use at 1980, others at 2009.[^heddels-field-jackets][^soldiersystems-eulogy][^wikipedia-m65] Contract production carried on regardless.[^everyspec-43455k][^ciehub-m65] Labels and zippers changed over the decades, but the look stayed the same, and it is still easy to recognise.[^wikipedia-m65]",
+    "fit": "Get the shoulders and the length right first. An issue coat in your shirt size was cut to go over a uniform and a liner, so it hangs off you; most men should take one size down, or their true size in a civilian version. The shoulder seam belongs at the edge of the shoulder or just past it, and the hem should cover the belt and most of the seat. Cut it shorter and the four pockets crowd together into a square, which is the usual failure of slim fashion versions.\n\nGoing oversized works if you commit: a long, roomy body with the drawcord pulled in a little and the sleeves held at the wrist by the cuff tabs. Loose everywhere with sleeves past the knuckles looks borrowed.",
+    "wearing": "Plain olive drab in the original sateen gets better the more it fades; the slight sheen goes soft and chalky with wear. In black or navy it looks like an anonymous zip jacket. Camo is a statement, so keep everything under it plain. Wear it open, collar standing, cuffs tabbed, and leave the patches off unless you earned them.\n\nThe best pairing is the simplest: a white [[pocket-tee]] or a [[waffle-thermal]], mid-blue [[levis-501xx]] or [[selvedge-jeans]], and rough leather boots like [[moc-toe-work-boot]]s or suede [[desert-boot]]s. Plain [[canvas-high-top]]s work too. For the smart end, put it over a [[brooks-brothers-ocbd]] and a navy [[crewneck-sweater]] with [[grey-flannels]]; the contrast of cloth makes that work. Don't wear it with olive [[m-65-field-trousers]] or cargo trousers, which make a matched set of fatigues. Don't put it over a suit or with shined shoes.",
+    "keep": [
+      "The stand collar with the hood stowed inside; a flat collar loses the shape that makes it an M-65.",
+      "Four snap-flap pockets, two at the chest and two at the hip, at full size.",
+      "A center zip under a snap storm flap.",
+      "Hip length with a waist drawcord.",
+      "Tab cuffs, which let the sleeves run long and still sit at the wrist."
+    ],
+    "fine_to_change": [
+      "Cut: slimmer or oversized both work, as long as the length still covers the belt.",
+      "Cloth: twill or all-cotton instead of sateen, so long as it is stiff enough to hold the collar up.",
+      "Epaulets: leaving them off makes it cleaner, and nothing is lost.",
+      "Lining: a sewn-in or zip-in lining instead of the button-in liner.",
+      "Colour: camo or a dark neutral is fine, but olive is where it looks best."
+    ],
+    "no_longer": [
+      "A flat shirt collar with no hood and buttoned cuffs makes it an [[m-51-field-jacket]].",
+      "A button front with no zip and a longer, baggier body takes it back to the [[m-43-field-jacket]].",
+      "Lengthened to the knee with a split back, it becomes an [[m-65-fishtail-parka]].",
+      "Cropped above the belt, it is a blouson with field-jacket pockets, not an M-65."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "M-65 Field Jacket",
+      "card_line": "The US Army's hip-length cotton-nylon field coat, hood in the collar.",
+      "hero_mode": "rings",
+      "origin_short": "Adopted in 1965 to replace the M-1951: a hip-length cotton-nylon sateen shell, worn over fatigues in cool or wet weather. Alpha Industries says it drew the design.",
+      "wear_short": "Plain and faded olive, it's the most useful casual jacket the military ever handed down. Wear it open over a white pocket tee, with mid-blue jeans and rough leather boots.",
+      "formality_note": "From jeans and boots up to an oxford and flannels.",
+      "weather_note": "Shell alone in the 50s; liner or thick sweater nearer 35°F.",
+      "third_fact_note": "Covers the belt and most of the seat. Cropped above the belt, a blouson.",
+      "era_note": "US Army issue from 1965; Alpha Industries still makes it to spec.",
+      "fit_rule": "Shoulder seam at or just past your shoulder's edge; hem covering the belt and most of the seat.",
+      "wearing_rule": "Simplest is best: plain olive, a white tee, blue jeans, rough boots. Never matching olive trousers.",
+      "buying_rule": "Keep the hood-in stand collar, four full-size snap pockets and hip length. Cut, cloth and epaulets can change.",
+      "signature": "**Stand collar with a stowed hood**; four snap-flap pockets, Velcro cuffs.",
+      "anatomy": [
+        {
+          "component_id": "stowable-hood-collar",
+          "label": "Hood-in stand collar",
+          "note": "A zippered compartment holds a thin roll-out hood. A flat collar loses the M-65 shape."
+        },
+        {
+          "component_id": "flap-chest-pocket",
+          "label": "Snap-flap chest pockets",
+          "note": "Two of the four, at full size. Cut the jacket short and they crowd into a square."
+        },
+        {
+          "component_id": "hook-and-loop-cuff-tab",
+          "label": "Velcro cuff tabs",
+          "note": "Let the sleeves run long and still sit at the wrist."
+        },
+        {
+          "component_id": "epaulets",
+          "label": "Shoulder epaulets",
+          "note": "Missing on the first pattern. Leaving them off makes it cleaner, and nothing is lost."
+        },
+        {
+          "component_id": "bi-swing-back",
+          "label": "Bi-swing back",
+          "note": "Pleats behind each shoulder let the arms reach forward without the back pulling tight."
+        },
+        {
+          "component_id": "drawcord-waist",
+          "label": "Waist drawcord",
+          "note": "Pull it in a little when you wear it oversized."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "button-in-liner",
+          "label": "Button-in liner",
+          "note": "Quilted, for real cold. A sewn-in or zip-in lining instead is fine."
+        },
+        {
+          "component_id": "cuff-gusset",
+          "label": "Hand shield",
+          "note": "A fabric triangle inside the cuff that can cover the back of the hand."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Shoulder seam at shoulder edge",
+          "at": {
+            "view": 0,
+            "point": [
+              118,
+              215
+            ]
+          }
+        },
+        {
+          "label": "Hem covers belt and seat",
+          "at": {
+            "view": 0,
+            "point": [
+              335,
+              895
+            ]
+          }
+        },
+        {
+          "label": "Cuff tabs hold the sleeves",
+          "component_id": "hook-and-loop-cuff-tab"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A white [[pocket-tee]] or a [[waffle-thermal]]; for the smart end, a [[brooks-brothers-ocbd]] and a navy [[crewneck-sweater]].",
+          "avoid": "A suit."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Mid-blue [[levis-501xx]] or [[selvedge-jeans]]; [[grey-flannels]] with the oxford and sweater.",
+          "avoid": "Olive [[m-65-field-trousers]] or cargo trousers, which make a matched set of fatigues."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Rough leather boots like [[moc-toe-work-boot]]s or suede [[desert-boot]]s; plain [[canvas-high-top]]s work too.",
+          "avoid": "Shined shoes."
+        },
+        {
+          "slot": "Colour",
+          "works": "Plain olive drab sateen, the more faded the better. Camo is a statement, so keep everything under it plain.",
+          "avoid": "Black or navy, which make it look like an anonymous zip jacket."
+        },
+        {
+          "slot": "Patches",
+          "works": "Wear it open, collar standing, cuffs tabbed.",
+          "avoid": "Patches, unless you earned them."
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "levis-501xx",
+        "moc-toe-work-boot"
+      ],
+      "variants_tell": "Besides the standard olive drab there are Woodland, desert and UCP prints, and an early run without epaulets.",
+      "timeline_origin": {
+        "who": "US Army, Alpha Industries",
+        "short": "Replaces the M-1951; Alpha says it drew the design and won the first contracts."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Shoulder seam at the shoulder's edge, hem covering the seat."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

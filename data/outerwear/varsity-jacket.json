@@ -1,0 +1,558 @@
+{
+  "id": "varsity-jacket",
+  "name": "Varsity Jacket",
+  "aka": [
+    "letterman jacket",
+    "letter jacket",
+    "award jacket",
+    "stadium jumper (Japan)",
+    "sutajan",
+    "college jacket"
+  ],
+  "category": "jacket",
+  "type": "casual-jackets",
+  "lineage": [
+    "sport",
+    "letterman"
+  ],
+  "style_tags": [
+    "americana",
+    "ivy",
+    "preppy",
+    "hip-hop",
+    "streetwear",
+    "sportswear"
+  ],
+  "length": "waist",
+  "formality": 2,
+  "summary": "A waist-length American school sports jacket: a matte wool body in one colour, leather sleeves in another, a snap front, and striped knit rib at the collar, cuffs and waist. It began as an award for making the varsity team. Worn now, it looks best in muted colours with no letter, over sweatshirts and jeans.",
+  "era": {
+    "start_year": 1930,
+    "end_year": null,
+    "text": "The wool-body, leather-sleeve jacket with a snap front and chenille letter had taken its familiar form by the 1930s. Before that, athletes wore lettered shirts, pullover sweaters and button-front cardigans. It is still made by school-award suppliers and fashion brands.",
+    "sources": [
+      "wiki-letterman",
+      "analogshift-varsity",
+      "heddels-varsity",
+      "collateral-varsity"
+    ],
+    "confidence": "secondary",
+    "note": "Wikipedia and Analog Shift say the wool jacket with leather sleeves had arrived 'by the 1930s', and Collater.al says it 'was born' in 1930; none names a first maker or year. Heddels never mentions the 1930s: it credits the Roaring Twenties and shows 1928 photos of Gehrig, Speaker, Cobb and Ruth in all-cloth button jackets with the classic jacket 'on the horizon'. 1930 stands in for 'around 1930'."
+  },
+  "origin": {
+    "text": "It grew out of the Harvard 'H'. Harvard's first University Nine wore a magenta Old English 'H' in spring 1865, embroidered on the breast of a grey flannel shirt. The football eleven first wore an 'H', on a white jersey, against Tufts in spring 1875. Sweaters with the letter came later: the crew took them up in the early 1880s and the baseball nine from 1891, and in 1896 Harvard's Athletic Committee ruled that a sweater with the 'H' be issued to each team member. Other colleges and then high schools copied the system. Lettered sweaters and cardigans turned into button-up wool jackets with leather sleeves in the 1930s. No single maker invented it. Butwin Sportswear of St. Paul, Minnesota, was a prominent mid-century maker.",
+    "sources": [
+      "h-book-1923",
+      "harvard-gazette-2021",
+      "analogshift-varsity",
+      "heddels-varsity",
+      "patent-us2462361",
+      "collateral-varsity"
+    ],
+    "confidence": "secondary",
+    "note": "The Harvard dates come from The H Book of Harvard Athletics (1923), which with the Harvard Gazette puts letter sweaters in the 1880s; Analog Shift and Heddels wrongly date sweaters to the 1860s, when the 'H' was on a shirt. Wikipedia, Analog Shift and Collater.al place the move to jackets in the 1930s (see era). Analog Shift and Heddels caption Butwin's 1949 patent as the 'classic varsity jacket', but the patent itself covers reflective safety trim, so the entry doesn't repeat that."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "A wearable award. The school letter marked an athlete who had played at the varsity level, and stripes, stars, pins and patches on the jacket counted letters won, captaincies and championships. The wool body and leather sleeves made it a warm outer jacket for autumn and winter, which the earlier letter sweaters were not.",
+    "sources": [
+      "wiki-letterman",
+      "analogshift-varsity",
+      "collateral-varsity"
+    ],
+    "confidence": "secondary",
+    "note": "Wikipedia describes sleeve stripes for each letter won and a star for a captain; Analog Shift says only varsity-level athletes earned one. Collater.al says athletes demanded heavier clothing against the cold, a popular-writeup claim left as background."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 30,
+    "max_f": 58,
+    "note": "Wool melton and leather block wind well, so over a T-shirt it is comfortable around 50-58 °F. Down to about 30 °F you need a heavy sweater or hoodie underneath. The open rib collar and waist-length cut leave the neck and hips exposed, so add a scarf at the low end. Fashion versions in thin wool or satin are 10-15 °F less warm."
+  },
+  "components": {
+    "collar": [
+      "knit-rib-collar"
+    ],
+    "closure": [
+      "snap-front"
+    ],
+    "pocket": [
+      "leather-welt-pocket"
+    ],
+    "lining": [
+      "quilted-lining"
+    ],
+    "fabric": [
+      "wool-melton",
+      "steerhide-leather"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "knit-rib-waistband"
+    ],
+    "detail": [
+      "chenille-patch",
+      "striped-rib-trim"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Wool body, leather sleeves",
+      "years": "1930s-present",
+      "differences": "The original form. A melton wool body in one school colour and leather sleeves in another, with a snap front, two pockets, and knit rib collar, cuffs and waistband, often striped in two colours. School-award jackets carry the chenille letter, the owner's name, the graduation year and sport patches. The leather trims match the sleeves, and the body and sleeves are often lined in quilted satin, navy on a navy jacket.",
+      "sources": [
+        "analogshift-varsity",
+        "heddels-varsity",
+        "wiki-letterman",
+        "varsity-jacket-goldenbear-albany-navy-dkbrown"
+      ],
+      "confidence": "secondary",
+      "short_name": "Wool and leather",
+      "swatch": []
+    },
+    {
+      "name": "All-leather letterman",
+      "years": "1990s-present",
+      "differences": "Body and sleeves both in leather. Heddels points to the leather-body letterman made by Cockpit USA, the later label of Avirex's founder, as a tribute to the felt letters and logos of 1990s hip-hop jackets.",
+      "sources": [
+        "heddels-varsity"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels describes the current Cockpit USA jacket and its 1990s inspiration; no source gives a first year for all-leather versions.",
+      "swatch": []
+    },
+    {
+      "name": "Satin or nylon 'stadium' versions",
+      "years": "1980s-present",
+      "differences": "Same cut, snaps and rib trim, but in shiny satin with no wool or leather. In the 1980s the suppliers making pro-team merchandise switched to satin to cut costs.",
+      "sources": [
+        "collateral-varsity"
+      ],
+      "confidence": "secondary",
+      "short_name": "Satin stadium version",
+      "swatch": []
+    },
+    {
+      "name": "Slim designer version with wool sleeves",
+      "years": "2013-present",
+      "differences": "A slim cut. Hedi Slimane introduced the Saint Laurent Teddy in 2013. It has a wool body and usually wool sleeves, with leather reduced to trim at the shoulders and pockets (black body with white trim is the best-known colourway). It keeps the snap front and rib collar, cuffs and hem.",
+      "sources": [
+        "grailed-teddy",
+        "hbx-ysl-teddy"
+      ],
+      "confidence": "secondary",
+      "note": "Grailed says the Teddy was 'first introduced in 2013' as Slimane's take on the varsity jacket, with leather trim at shoulders and pockets and black-with-white the most popular combination. HBX's listing gives the construction: 90% virgin wool, snap front, ribbed collar, cuffs and hem.",
+      "short_name": "Slim designer Teddy",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1930s-1950s",
+      "scene": "American high schools and postwar teen culture",
+      "text": "High schools took up the jacket alongside colleges. After the Second World War it was everywhere: Analog/Shift calls it 'as quintessentially American as apple pie' by the 1950s. In that decade it joined the rock and roll and hot-rod teenager look.",
+      "sources": [
+        "analogshift-varsity",
+        "heddels-varsity",
+        "collateral-varsity"
+      ],
+      "confidence": "secondary",
+      "who": "High schools, postwar teens",
+      "short": "Everywhere after the war; in the 1950s part of the rock and roll and hot-rod look."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "Fifties nostalgia on film and TV",
+      "text": "Happy Days (1974-1984) put the 1950s jacket back on screen as nostalgia. In the 1980s it marked the jock in films like Teen Wolf (1985) and The Breakfast Club (1985). Michael Jackson's red-and-gold jacket with an 'M' in the 'Thriller' video (1983) brought it back into the public eye outside sport.",
+      "sources": [
+        "heddels-varsity",
+        "analogshift-varsity",
+        "collateral-varsity"
+      ],
+      "confidence": "secondary",
+      "note": "Collater.al dates 'Thriller' to 1983 and Heddels to 1984. The video premiered in December 1983.",
+      "who": "Happy Days, Thriller",
+      "short": "Fifties nostalgia on TV, the jock in 1980s films; Michael Jackson's red-and-gold jacket in 1983."
+    },
+    {
+      "decades": "late 1980s-1990s",
+      "scene": "Hip-hop",
+      "text": "Hip-hop took the jacket from the jocks. Run-DMC and N.W.A wore them, and artists piled on more and bigger patches, repping local pro teams instead of schools. Salt-N-Pepa wore versions by Dapper Dan in the 'Push It' video (1987). Avirex sold jackets with made-up team insignia.",
+      "sources": [
+        "collateral-varsity",
+        "analogshift-varsity",
+        "heddels-varsity"
+      ],
+      "confidence": "secondary",
+      "who": "Hip-hop",
+      "short": "Run-DMC and N.W.A wore them; patches grew, for pro teams; Dapper Dan dressed Salt-N-Pepa in 1987."
+    },
+    {
+      "decades": "late 1980s-2010s",
+      "scene": "Stüssy, Supreme and streetwear",
+      "text": "Stüssy made wool-and-leather varsity jackets for its circle in the late 1980s, using traditional makers and materials. They are now collectors' pieces. Streetwear brands have kept making it since.",
+      "sources": [
+        "farfetch-varsity",
+        "collateral-varsity",
+        "analogshift-varsity"
+      ],
+      "confidence": "secondary",
+      "who": "Stüssy and streetwear",
+      "short": "Stüssy made wool-and-leather ones for its circle in the late 1980s; streetwear has kept it."
+    },
+    {
+      "decades": "2000s-2020s",
+      "scene": "Hedi Slimane, Virgil Abloh and the runway",
+      "text": "Hedi Slimane brought the varsity jacket into high fashion at Dior Homme, Saint Laurent (where his slim 'Teddy' became a fixture of the house) and Celine. Virgil Abloh made it a personal signature at Off-White and is credited with its streetwear revival. By the early 2020s most of the big luxury houses sold a version.",
+      "sources": [
+        "farfetch-varsity",
+        "grailed-teddy",
+        "analogshift-varsity"
+      ],
+      "confidence": "secondary",
+      "note": "Farfetch's menswear editor credits Slimane and Abloh, without years; Grailed calls the Teddy 'Saint Laurent canon'.",
+      "who": "Slimane, Abloh, the runway",
+      "short": "Slimane's slim Teddy at Saint Laurent; Abloh made it his signature at Off-White."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "letter-sweater",
+      "relation": "predecessor",
+      "note": "Knit pullovers and cardigans carrying the school letter. They were the award garment before the jacket took over in the 1930s, and Harvard still awards them.",
+      "sources": [
+        "harvard-gazette-2021"
+      ]
+    },
+    {
+      "garment_id": "baseball-jacket",
+      "relation": "sibling",
+      "note": "The satin team jacket. Wikipedia lists 'baseball jacket' as another name for the letter jacket, and Collater.al says pro-team suppliers of the 1980s made satin versions of the varsity jacket.",
+      "sources": [
+        "wiki-letterman",
+        "collateral-varsity"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "baseball-jacket",
+      "how_to_tell_apart": "Look at the fabric. The names overlap, and the satin pro-team versions sold from the 1980s keep the cut, snaps and rib trim, but they are shiny satin all over with no wool or leather. The varsity jacket proper has a matte wool body and leather sleeves.",
+      "sources": [
+        "wiki-letterman",
+        "collateral-varsity",
+        "analogshift-varsity"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Shiny satin** all over, with no wool or leather."
+    },
+    {
+      "garment_id": "stadium-jacket",
+      "how_to_tell_apart": "In Japan 'sutajan', short for 'stadium jumper', is simply the local name for the varsity jacket: a Japanese-made English term from the 1960s for the waist-length American team jacket with contrasting body and sleeves and big letters or numbers. It is a name, not a different garment.",
+      "sources": [
+        "fashionsnap-stadium-jumper"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**The same jacket**: 'sutajan' is simply the Japanese name for it."
+    },
+    {
+      "garment_id": "souvenir-jacket",
+      "how_to_tell_apart": "The names are close in Japanese (sutajan and sukajan), but the jackets look different. The souvenir jacket is shiny satin embroidered with tigers, dragons, hawks and other creatures. The varsity jacket is matte wool and leather with snaps and a chenille letter.",
+      "sources": [
+        "fashionsnap-stadium-jumper",
+        "nippon-sukajan",
+        "analogshift-varsity"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Shiny satin** embroidered with tigers, dragons and hawks.",
+      "tell_component": "yokofuri-embroidery"
+    },
+    {
+      "garment_id": "ma-1",
+      "how_to_tell_apart": "Both are waist-length with a knit collar. The MA-1 is one-colour sage-green or blue nylon, and later ones have a bright orange lining. The varsity jacket is two-colour wool and leather with snaps, often with striped trim and a letter.",
+      "sources": [
+        "london-museum-bombers",
+        "analogshift-varsity",
+        "heddels-varsity"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**One-colour nylon**, sage green or blue, often with an orange lining."
+    }
+  ],
+  "notable_makers": [
+    "Butwin Sportswear",
+    "Avirex",
+    "Cockpit USA",
+    "Stüssy",
+    "Saint Laurent"
+  ],
+  "sources": [
+    {
+      "key": "wiki-letterman",
+      "kind": "writeup",
+      "title": "Letterman jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Letterman_jacket"
+    },
+    {
+      "key": "harvard-gazette-2021",
+      "kind": "archive",
+      "title": "Harvard athletes receive their varsity letter sweaters (Harvard Gazette, 2021)",
+      "url": "https://news.harvard.edu/gazette/story/2021/09/harvard-athletes-receive-their-varsity-letter-sweaters/"
+    },
+    {
+      "key": "analogshift-varsity",
+      "kind": "writeup",
+      "title": "The History of the Varsity Jacket (Analog/Shift)",
+      "url": "https://www.analogshift.com/blogs/transmissions/varsity-jacket-history"
+    },
+    {
+      "key": "heddels-varsity",
+      "kind": "writeup",
+      "title": "The History of Varsity Jackets (Heddels, 2023)",
+      "url": "https://www.heddels.com/2023/07/the-history-of-varsity-jackets/"
+    },
+    {
+      "key": "collateral-varsity",
+      "kind": "writeup",
+      "title": "A brief history of the varsity jacket (Collater.al)",
+      "url": "https://www.collater.al/en/history-varsity-jacket-style/"
+    },
+    {
+      "key": "farfetch-varsity",
+      "kind": "retailer",
+      "title": "Varsity jackets: style and care guide (Farfetch, 2022)",
+      "url": "https://www.farfetch.com/style-guide/how-to/varsity-jackets-style-and-care-guide"
+    },
+    {
+      "key": "hbx-ysl-teddy",
+      "kind": "retailer",
+      "title": "Saint Laurent Wool Teddy Jacket (HBX)",
+      "url": "https://hbx.com/men/brands/saint-laurent/wool-teddy-jacket"
+    },
+    {
+      "key": "h-book-1923",
+      "kind": "book",
+      "title": "The H Book of Harvard Athletics 1852-1922 (ed. John A. Blanchard, Harvard Varsity Club, 1923), Internet Archive full text",
+      "url": "https://archive.org/details/hbookofharvardat013538mbp"
+    },
+    {
+      "key": "patent-us2462361",
+      "kind": "archive",
+      "title": "US Patent 2,462,361, 'Jacket construction' (Bruno F. Cassens, assigned to Butwin Sportswear Co., 1949)",
+      "url": "https://patents.google.com/patent/US2462361A/en"
+    },
+    {
+      "key": "grailed-teddy",
+      "kind": "writeup",
+      "title": "Iconic leather jackets (Grailed, Dry Clean Only)",
+      "url": "https://www.grailed.com/drycleanonly/iconic-leather-jackets"
+    },
+    {
+      "key": "fashionsnap-stadium-jumper",
+      "kind": "writeup",
+      "title": "Sutajan (stadium jumper / award jacket) (Fashionsnap fashion dictionary)",
+      "url": "https://www.fashionsnap.com/dictionary/stadium-jumper/"
+    },
+    {
+      "key": "nippon-sukajan",
+      "kind": "writeup",
+      "title": "'Sukajan': Yokosuka and the Roots of Japan's Dazzling Bomber Jackets (Nippon.com, 2023)",
+      "url": "https://www.nippon.com/en/guide-to-japan/gu900245/"
+    },
+    {
+      "key": "london-museum-bombers",
+      "kind": "museum",
+      "title": "Bomber jackets: from military gear to fashion icon (London Museum blog, Beatrice Behlen, 2016)",
+      "url": "https://www.londonmuseum.org.uk/blog/bomber-jackets-from-military-gear-to-fashion-icon/"
+    },
+    {
+      "key": "putthison-nb",
+      "kind": "writeup",
+      "title": "'N' Is For Dad: New Balance's Classic Runners (Pete Anderson, Put This On, 24 Jan 2019)",
+      "url": "https://putthison.com/?p=44236"
+    },
+    {
+      "key": "nss-pharrell-timberland",
+      "kind": "writeup",
+      "title": "The love affair between Pharrell and Timberland (nss magazine)",
+      "url": "https://www.nssmag.com/en/fashion/35501/vuitton-timberland"
+    },
+    {
+      "key": "varsity-jacket-goldenbear-albany-navy-dkbrown",
+      "kind": "maker",
+      "title": "THE ALBANY - Navy Melton Wool/Dark Brown NakedCowhide Leather Classic Fit",
+      "url": "https://www.goldenbearsportswear.com/products/the-albany-navy-melton-wool-dark-brown-nakedcowhide-leather-classic-fit"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In spring 1865 Harvard's first University Nine took the field with a magenta 'H' stitched on the breast of their grey flannel shirts.[^h-book-1923] The letter moved to sweaters in the 1880s, and in 1896 Harvard ruled that every team member be issued one.[^h-book-1923][^harvard-gazette-2021] Other colleges copied the idea, then high schools.[^h-book-1923][^collateral-varsity]\n\nBy the 1930s the sweater had become a jacket: a wool body in one school colour, leather sleeves in another.[^wiki-letterman][^analogshift-varsity] Nobody can name the first maker.[^wiki-letterman][^analogshift-varsity] It was still an award, earned only at varsity level, with stripes and stars to count letters and captaincies, but now it was warm enough for autumn and winter.[^wiki-letterman][^analogshift-varsity] After the Second World War it was everywhere, and in the 1950s it joined the rock and roll teenager's wardrobe.[^analogshift-varsity][^heddels-varsity][^collateral-varsity]\n\nThen hip-hop took it from the jocks. Run-DMC wore them,[^collateral-varsity] and Salt-N-Pepa wore versions by Dapper Dan in their 1987 'Push It' video.[^analogshift-varsity] Streetwear kept it, and Hedi Slimane and Virgil Abloh carried it onto the runway.[^farfetch-varsity][^grailed-teddy] School-award suppliers still make it too, so the same jacket lives two lives at once.[^wiki-letterman][^analogshift-varsity]",
+    "fit": "Short and full, gathered by the rib. The waistband belongs at the belt or just below it; once it slides over the seat the jacket loses its blouson and starts looking like a borrowed coat. The body should close over a sweatshirt without the snaps straining, so size for a layer, not for a T-shirt.\n\nThe slim, shorter designer cut is a good choice if you only wear it over a T-shirt or a fine knit and want it to look sharper. It fails the moment you put a hoodie under it. An oversized one works when it is wide in the body and still short; long and oversized together doesn't work.",
+    "wearing": "Its home is casual American clothes: a [[russell-crewneck-sweatshirt]] or grey [[hooded-sweatshirt]] under it, [[levis-501xx]] in mid-blue below, and [[canvas-high-top]]s or [[court-sneaker]]s. That is the best way to wear it and needs nothing added. Keep the rest of the outfit plain, because the jacket already supplies two colours and a stripe.\n\nOn a grown man, wear navy, bottle green, burgundy or black wool with cream or ecru sleeves, and skip bright school colours like red-and-gold or royal-and-white. Skip the letter and the patches unless they are yours. It also does a good Ivy weekend over a [[brooks-brothers-ocbd]] with [[army-khaki-chinos]] and [[penny-loafer]]s. Never wear it over tailoring or with smart trousers that have a crease: the rib waist and a pressed trouser fight each other.",
+    "keep": [
+      "The rib waistband, sitting at the belt and gathering the full body above it.",
+      "A snap front. A zip makes it look like a different, cheaper jacket.",
+      "Two colours with a clear contrast between body and sleeves.",
+      "A matte body. Wool melton is the right starting point; it holds the puffed shape and takes the wear well."
+    ],
+    "fine_to_change": [
+      "No chenille letter and no patches. For most adults this is the better version.",
+      "Wool sleeves with leather only as trim. Lighter and softer, and it looks sharper in the slim cut.",
+      "Plain, unstriped rib. Quieter, and good when the body colours are already strong.",
+      "All-leather body and sleeves. It reads more hip-hop than campus; keep everything else in the outfit simple."
+    ],
+    "no_longer": [
+      "A zip front in one-colour shiny nylon makes it an [[ma-1]].",
+      "Shiny satin with big embroidery makes it a [[souvenir-jacket]].",
+      "Satin or nylon all over, with a team logo in place of a letter, makes it a [[baseball-jacket]].",
+      "A fold-down shirt collar on a nylon body makes it a [[coach-jacket]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Varsity Jacket",
+      "card_line": "School sports jacket: wool body, leather sleeves, snap front.",
+      "hero_mode": "rings",
+      "origin_short": "It grew out of the Harvard 'H', first worn in 1865 and issued on sweaters from 1896. By the 1930s the lettered sweater had become a wool jacket with leather sleeves.",
+      "wear_short": "Muted colours and no letter, over a sweatshirt or hoodie with mid-blue jeans and canvas high-tops. Keep the rest plain: the jacket already supplies two colours and a stripe.",
+      "formality_note": "An Ivy weekend is its smartest setting. Skip tailoring and creased trousers.",
+      "weather_note": "Over a T-shirt at 50-58°F; a heavy sweater or hoodie down to 30°F.",
+      "third_fact_note": "Waist length: the rib sits at the belt or just below it.",
+      "era_note": "An American school jacket by the 1930s, made by award suppliers.",
+      "fit_rule": "Short and full: the rib at the belt or just below, snaps closing over a sweatshirt without strain.",
+      "wearing_rule": "Keep the rest plain. The jacket already brings two colours and a stripe.",
+      "buying_rule": "The rib waistband, snap front, two contrasting colours and matte body stay; letter and patches don't have to.",
+      "signature": "**Leather sleeves** against a matte wool body; snap front, striped rib.",
+      "anatomy": [
+        {
+          "component_id": "steerhide-leather",
+          "label": "Leather sleeves",
+          "note": "A second colour with clear contrast against the wool body."
+        },
+        {
+          "component_id": "snap-front",
+          "label": "Snap front",
+          "note": "A zip makes it look like a different, cheaper jacket."
+        },
+        {
+          "component_id": "striped-rib-trim",
+          "label": "Striped rib",
+          "note": "School colours knitted in. Plain rib is quieter when the body colours are strong."
+        },
+        {
+          "component_id": "leather-welt-pocket",
+          "label": "Leather-welt pockets",
+          "note": "Hand pockets edged in leather to match the sleeves."
+        },
+        {
+          "component_id": "knit-rib-collar",
+          "label": "Knit rib collar",
+          "note": "Leaves the neck open; add a scarf at the cold end."
+        },
+        {
+          "component_id": "knit-rib-waistband",
+          "label": "Rib waistband",
+          "note": "Sits at the belt. It gives the jacket its shape."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "quilted-lining",
+          "label": "Quilted lining",
+          "note": "Batting quilted into the lining for insulation."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Rib at the belt",
+          "component_id": "knit-rib-waistband"
+        },
+        {
+          "label": "Snaps close over sweatshirt",
+          "component_id": "snap-front"
+        },
+        {
+          "label": "Short and full",
+          "at": {
+            "view": 0,
+            "point": [
+              330,
+              680
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A [[russell-crewneck-sweatshirt]] or grey [[hooded-sweatshirt]]; a [[brooks-brothers-ocbd]] for an Ivy weekend.",
+          "avoid": "Tailoring of any kind."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Mid-blue [[levis-501xx]]; [[army-khaki-chinos]] for the Ivy version.",
+          "avoid": "Smart trousers with a crease: the rib waist and a pressed trouser fight each other."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[canvas-high-top]]s or [[court-sneaker]]s; [[penny-loafer]]s with chinos."
+        },
+        {
+          "slot": "Colour",
+          "works": "Navy, bottle green, burgundy or black wool with cream or ecru sleeves.",
+          "avoid": "Bright school colours like red-and-gold or royal-and-white."
+        },
+        {
+          "slot": "Letter",
+          "works": "No letter and no patches: for most adults the better version.",
+          "avoid": "A letter or patches that aren't yours."
+        }
+      ],
+      "outfit": [
+        "hooded-sweatshirt",
+        "levis-501xx",
+        "canvas-high-top"
+      ],
+      "variants_tell": "Look at the sleeves and the body cloth first.",
+      "timeline_origin": {
+        "years": "1865",
+        "who": "Harvard athletes",
+        "short": "A magenta 'H' on the baseball nine's shirts; a jacket by the 1930s."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Pick a dark body with cream sleeves and no letter."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "running-sneaker",
+      "note": "1990s straight-edge hardcore kids wore New Balance 574 runners with camo pants and varsity jackets.",
+      "sources": [
+        "putthison-nb"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "timberland-6-inch",
+      "note": "Early-to-mid 2010s, around Pharrell's Timberland collaborations: a buttoned shirt worn out under a varsity jacket or puffer, with long trousers creased over the boots.",
+      "sources": [
+        "nss-pharrell-timberland"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "hooded-sweatshirt",
+      "note": "Streetwear dressing of the early 2020s: Farfetch's senior menswear editor (2022) pairs the jacket with hoodies, T-shirts and oversized denim.",
+      "sources": [
+        "farfetch-varsity"
+      ],
+      "confidence": "anecdotal"
+    }
+  ]
+}

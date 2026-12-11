@@ -1,0 +1,43 @@
+{
+  "garment_id": "bib-overalls",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:28:29+00:00",
+  "seconds": 62.0,
+  "usage": {
+    "prompt": 876,
+    "output": 1508,
+    "thinking": 4057
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Dress scholarship—including Ann R. Hemken's 1993 thesis and the peer-reviewed follow-up by Susan Strawn, Jane Farrell-Beck, and Hemken in Dress (2005)—confirms bib overalls had no single inventor and evolved from 19th-century continuous-bib protective garments to separate-bib designs around 1900. U.S. patents such as Alfred Rosenberg's 1874 overall patent (No. 156,381) and Hamilton Carhartt's 1915 bib overall patent (US1152289A) refute the common web claim that Lee patented the first mass-produced bib overall in 1921; Lee's own history notes it wholesaled bib overalls in 1899 before opening its first factory in 1912. The 1889 Carhartt and 1895 Grove Manufacturing (OshKosh B'Gosh) railroad-workwear origins are confirmed by the Detroit Historical Society and OshKosh B'gosh's company timeline.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "US Patent 1,152,289: Overalls (Hamilton Carhartt, Hamilton Carhartt Jr., and Oscar E. Kratz, 1915)",
+          "url": "https://patents.google.com/patent/US1152289A/en",
+          "kind": "spec",
+          "says": "Patents a pair of bib overalls with a bib secured to the front section, reinforced edges, front and rear waistbands, side openings, and pockets, granted August 31, 1915—six years before the claimed 1921 Lee patent."
+        },
+        {
+          "title": "Carhartt, Hamilton — Encyclopedia of Detroit (Detroit Historical Society)",
+          "url": "https://detroithistorical.org/learn/encyclopedia-of-detroit/carhartt-hamilton",
+          "kind": "archive",
+          "says": "Documents that after speaking with a railroad engineer, Hamilton Carhartt founded his company in 1889 with two sewing machines and five employees to make heavy-duty bib overalls of duck and denim specifically for railroad workers."
+        },
+        {
+          "title": "Susan Strawn, Jane Farrell-Beck, and Ann R. Hemken, 'Bib Overalls: Function and Fashion,' Dress 32, no. 1 (2005): 43–55",
+          "url": "https://doi.org/10.1179/036121105805253107",
+          "kind": "writeup",
+          "says": "Peer-reviewed study based on Hemken's 1993 Iowa State University thesis documenting that bib overalls had no single inventor and tracing their structural evolution in the United States from 19th-century workwear onward."
+        }
+      ]
+    }
+  ]
+}

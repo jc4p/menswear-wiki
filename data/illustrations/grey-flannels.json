@@ -1,0 +1,583 @@
+{
+  "garment_id": "grey-flannels",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the English cut: high rise at the natural waist, one forward pleat per side, NO belt loops, a buckled side adjuster on each side of the waistband, slant side pockets, zip fly, two jetted back pockets with no buttons, full straight leg with a pressed crease, finished with turn-ups.",
+  "edits": [],
+  "status": "approved",
+  "notes": "Redrawn as the English cut (draw_as); pressed creases added by markup edit (owner-approved 2026-12-10; old flat in _history/grey-flannels--01.png). checked: high rise, single forward pleats, buckled side adjusters, no belt loops, slant pockets, zip fly, 2 jetted back pockets with no buttons, sharp front and back pressed creases, full straight leg, turn-ups.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9953
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          146,
+          50,
+          424,
+          950
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          576,
+          50,
+          854,
+          950
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure at center front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              281,
+              112,
+              312,
+              274
+            ],
+            "marker": [
+              296,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              216,
+              108,
+              376,
+              278
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Brief specifies a zip fly; no fly buttons shown.",
+        "placements": []
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled front pocket openings running from waistband to side seams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              102,
+              190,
+              258
+            ],
+            "marker": [
+              169,
+              178
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              89,
+              95,
+              249,
+              265
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front pockets are angled slant pockets rather than side-seam pockets.",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two horizontal double-jetted pockets without buttons on the seat.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              154,
+              686,
+              178
+            ],
+            "marker": [
+              644,
+              166
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              564,
+              81,
+              724,
+              251
+            ],
+            "crop_garment": 0.861
+          }
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "Soft napped grey flannel texture shown across the trousers.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              380,
+              206,
+              520
+            ],
+            "marker": [
+              179,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              99,
+              365,
+              259,
+              535
+            ],
+            "crop_garment": 0.7
+          }
+        ]
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": true,
+        "status": "local",
+        "reason": "Folded-up cuffs sewn permanently at the bottom of both legs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              146,
+              896,
+              264,
+              950
+            ],
+            "marker": [
+              204,
+              926
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              125,
+              803,
+              285,
+              974
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              896,
+              694,
+              950
+            ],
+            "marker": [
+              635,
+              926
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              555,
+              803,
+              715,
+              974
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Hems are finished with turn-ups rather than plain hems.",
+        "placements": []
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No belt loops on waistband; side adjusters are used instead.",
+        "placements": []
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "Buckled waist adjuster tabs on both sides of the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              62,
+              204,
+              97
+            ],
+            "marker": [
+              174,
+              80
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              118,
+              17,
+              278,
+              188
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              579,
+              62,
+              633,
+              91
+            ],
+            "marker": [
+              606,
+              76
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              555,
+              10,
+              715,
+              180
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front features single pleats rather than a flat front.",
+        "placements": []
+      },
+      {
+        "id": "single-pleat",
+        "kind": "waistband",
+        "label": "Single pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "One forward pleat per side below the front waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              344,
+              107,
+              364,
+              275
+            ],
+            "marker": [
+              353,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              274,
+              106,
+              434,
+              276
+            ],
+            "crop_garment": 0.892
+          }
+        ]
+      },
+      {
+        "id": "double-pleat",
+        "kind": "waistband",
+        "label": "Double pleat",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Only a single pleat per side is drawn.",
+        "placements": []
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Deep rise with waistband sitting high at the natural waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              225,
+              50,
+              342,
+              338
+            ],
+            "marker": [
+              284,
+              90
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              131,
+              32,
+              436,
+              356
+            ],
+            "crop_garment": 0.807
+          }
+        ]
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Trousers are cut with a high rise.",
+        "placements": []
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Full straight leg running at even width from knee to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              460,
+              423,
+              896
+            ],
+            "marker": [
+              390,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              189,
+              493,
+              527,
+              853
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Cut is a straight leg rather than a wide leg.",
+        "placements": []
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Leg runs straight down without tapering toward the hem.",
+        "placements": []
+      },
+      {
+        "id": "crease",
+        "kind": "detail",
+        "label": "Permanent crease",
+        "visible": true,
+        "status": "local",
+        "reason": "Sharp pressed vertical crease down the center of each leg.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              194,
+              560,
+              220,
+              800
+            ],
+            "marker": [
+              207,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              198,
+              280,
+              220,
+              912
+            ],
+            "refined": true,
+            "crop": [
+              127,
+              595,
+              287,
+              765
+            ],
+            "crop_garment": 0.752
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              628,
+              430,
+              655,
+              670
+            ],
+            "marker": [
+              641,
+              550
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              630,
+              188,
+              650,
+              913
+            ],
+            "refined": true,
+            "crop": [
+              562,
+              465,
+              722,
+              635
+            ],
+            "crop_garment": 0.788
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "ivy-flat-front-trousers",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 51.0,
+      "usage": {
+        "prompt": 4471,
+        "output": 1208,
+        "thinking": 6095
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in mid-grey woollen flannel: a soft, napped, matt, heathered grey (a mix of lighter and darker grey fibres, not flat), with no visible weave. Both legs, waistband, side-adjuster tabs, pleats, back-pocket welts and turn-ups all the same heathered mid-grey. The pressed creases and pleats are drawn lines, not a colour change. The inside of the waistband visible at the top in the same grey. Side-adjuster buckles as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Start with mid-grey in a heavy cloth"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Mid-grey is the shade to buy first"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Woollen flannel with a soft, napped, matt surface where you can't see the weave."
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "Heathered grey, not flat; mid-grey is the best starting point"
+      },
+      {
+        "field": "origin.text",
+        "quote": "the grey was mixed from black, grey and white fibres in every shade 'from pearl to lead', which is why good flannel looks heathered rather than flat"
+      }
+    ]
+  }
+}

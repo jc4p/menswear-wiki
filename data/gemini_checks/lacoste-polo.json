@@ -1,0 +1,69 @@
+{
+  "garment_id": "lacoste-polo",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:25:05+00:00",
+  "seconds": 73.7,
+  "usage": {
+    "prompt": 987,
+    "output": 2848,
+    "thinking": 5612
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Sources consistently confirm the 1933 commercial launch by René Lacoste and knitwear manufacturer André Gillier as well as the continued production of the L.12.12, but the date of Lacoste's first on-court debut remains conflicting even across canonical and maker sources. Smithsonian Magazine (2013) dates it to the 1926 U.S. Championships, whereas Lacoste's own heritage page ('The polo shirt, the story of a stroke of genius') dates the short-sleeved breakthrough to the 1928 French championship final, and the International Tennis Hall of Fame simply notes he wore short-sleeved polo shirts during his late-1920s playing career before retiring in 1929.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Story Behind the Lacoste Crocodile Shirt - Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/arts-culture/the-story-behind-the-lacoste-crocodile-shirt-91276898/",
+          "kind": "writeup",
+          "says": "Dates Lacoste's first on-court wearing of his short-sleeved piqué shirt to the 1926 U.S. Championships in New York, quoting his 1979 People interview on commissioning the shirts."
+        },
+        {
+          "title": "The polo shirt, the story of a stroke of genius - Lacoste",
+          "url": "https://www.lacoste.com/us/news-fashion/lacoste-inventor-of-the-polo-shirt.html",
+          "kind": "maker",
+          "says": "Dates the breakthrough to the 1928 French championship final, when Lacoste wore a non-regulation short-sleeved shirt before having white jersey shirts made for the American tour."
+        },
+        {
+          "title": "René Lacoste - International Tennis Hall of Fame",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/rene-lacoste",
+          "kind": "museum",
+          "says": "Notes that Lacoste preferred playing in short-sleeved polo shirts during his career, wound down playing in 1929, and formed his eponymous clothing brand four years later in 1933."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1950s-2000s France: from tennis clubs to the banlieue",
+      "verdict": "supported",
+      "finding": "Lacoste's own archives, The Guardian, and French sociological and art-historical scholarship confirm the shift from French tennis/golf club and bourgeois ('BCBG') wear to adoption by suburban ('banlieue') youth and French rap culture. While Patta × Lacoste's archive history notes that French youth and b-boys began adopting the brand in the 1980s, Lacoste's 90th-anniversary heritage feature and The Guardian (2014) place the main boom of Lacoste polos, tracksuits, and caps in the banlieues and French rap scene in the 1990s.",
+      "suggested_text": "At home the shirt began as tennis and golf club wear and became part of the conventional bourgeois weekend wardrobe. From the late 1980s and especially in the 1990s, young people in the suburbs of French cities also took up Lacoste polos, tracksuits and caps, tying the crocodile to French street style and rap in sharp contrast to its club image.",
+      "evidence": [
+        {
+          "title": "French rap fans and Lacoste - Lacoste",
+          "url": "https://www.lacoste.com/br/news/fashion/french-rap-lovers.html",
+          "kind": "maker",
+          "says": "Documents how in the early 1990s French breakdancers and rap groups like Ärsenik adopted Lacoste tracksuits, caps, and accessories, 'embracing and reinterpreting the bourgeois tennis codes.'"
+        },
+        {
+          "title": "Banlieue chic designers take Paris back from the tourists - The Guardian",
+          "url": "https://www.theguardian.com/fashion/shortcuts/2014/aug/03/banlieue-chic-designers-take-paris-back-tourists-fashion",
+          "kind": "writeup",
+          "says": "Reports that 1990s banlieue ('caillera') fashion—tied to rap groups like NTM and the 1995 film La Haine—featured Lacoste polo shirts alongside sportswear and luxury accessories."
+        },
+        {
+          "title": "Staging masculinity for the lens: performing 'les jeunes de banlieues' in Mohamed Bourouissa's directorial photography - Contemporary French Civilization (Liverpool University Press)",
+          "url": "https://www.liverpooluniversitypress.co.uk/doi/pdf/10.3828/cfc.2016.4?download=true",
+          "kind": "archive",
+          "says": "Notes that Bourouissa's 2003 Châtelet-Les Halles photographic series documented banlieue youths clad in Lacoste clothing as a dominant French urban youth fashion trend."
+        }
+      ]
+    }
+  ]
+}

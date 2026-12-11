@@ -1,0 +1,69 @@
+{
+  "garment_id": "levis-sta-prest",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:35:21+00:00",
+  "seconds": 81.1,
+  "usage": {
+    "prompt": 1100,
+    "output": 2884,
+    "thinking": 6273
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "contradicted",
+      "finding": "Primary sources contradict the claim that Mel Bacharach invented a separate process or that resin was coated onto finished garments. U.S. Patent 2,974,432 (1961, assigned to Koret of California) describes a post-cure method in which fabric is impregnated with resin and catalyst at the mill, sewn into garments, creased, and baked; 1964 Levi's Sta-Prest newspaper ads explicitly state 'Licensed under Patent No. 2974432,' and former Levi's CEO Peter Haas confirmed in his UC Berkeley oral history that Bacharach licensed the Koret process and trademarked it as Sta-Prest.",
+      "suggested_text": "Made by Levi Strauss & Co. of San Francisco. The permanent-crease technology came from Koret of California, a San Francisco women's clothing maker that patented the post-cure Koratron process (U.S. Patent 2,974,432) in 1961: fabric is impregnated at the mill with a thermosetting resin and catalyst, sewn into garments, pressed into creases, and then baked in an oven to cure the resin. Levi's sportswear merchandise manager Mel Bacharach licensed Koret's patent—early Sta-Prest ads explicitly cited Patent No. 2,974,432—and Levi's installed curing ovens in its Knoxville, Tennessee factory in 1963. The first Sta-Prest trousers, sold for 1964, were 100% cotton twill and sateen slacks.",
+      "evidence": [
+        {
+          "title": "US2974432A - Press-free crease retained garments and method of manufacture thereof - Google Patents",
+          "url": "https://patents.google.com/patent/US2974432A/en",
+          "kind": "spec",
+          "says": "Patent granted March 14, 1961 to William K. Warnock and Frank G. Hubener, assignors to Koret of California, for impregnating fabric with thermosetting resins and catalyst and curing after garment manufacture and creasing."
+        },
+        {
+          "title": "The Daily Egyptian, November 11, 1964 - OpenSIUC",
+          "url": "https://opensiuc.lib.siu.edu/cgi/viewcontent.cgi?article=1006&context=de_November1964",
+          "kind": "archive",
+          "says": "Contemporaneous 1964 Levi's Sta-Prest advertisement states 'Never Needs Ironing!' and 'Licensed under Patent No. 2974432.'"
+        },
+        {
+          "title": "Peter Haas Oral History - Regional Oral History Office, UC Berkeley",
+          "url": "https://digicoll.lib.berkeley.edu/record/218129/files/haas_peter_book__w.pdf",
+          "kind": "archive",
+          "says": "Former CEO Peter Haas states: 'Mel Bacharach... got us into the business of Sta-Prest, which was our name for the Koret process, which is something we trademarked. It was some chemical process that was applied to the fabric when it was being woven before it was shipped, and then you sewed the pants together and put them through a heat...'"
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] mid-1960s Mods in Britain",
+      "verdict": "disputed",
+      "finding": "Retrospective first-hand accounts from London mods—including a 1995 Independent memoir recalling summer 1966 at John Simons's The Ivy Shop and a Criterion Collection interview with 1964 mod Jack Lyons ('Irish Jack')—place imported Sta-Prest trousers in the mid-1960s London mod wardrobe. However, UK Companies House records show Levi Strauss (U.K.) Limited was not incorporated until November 1966, and contemporary British documentation before the late 1960s is thin, leaving it unclear how widely mid-60s mods wore Sta-Prest compared to late-60s hard mods, skinheads, and suedeheads.",
+      "suggested_text": "London mods already sought out imported Levi's and American Ivy clothes, and retrospective accounts from original mods place imported Sta-Prest trousers in London specialist shops like John Simons's The Ivy Shop by the mid-1960s. Slim, flat-fronted, and permanently creased, they suited mods who valued a sharp line, though Levi Strauss (U.K.) Limited was not incorporated until November 1966 and widespread British adoption is most clearly documented from the late 1960s onward.",
+      "evidence": [
+        {
+          "title": "And so farewell, The Ivy Shop | The Independent",
+          "url": "https://www.the-independent.com/life-style/fashion/news/and-so-farewell-the-ivy-shop-1568875.html",
+          "kind": "archive",
+          "says": "1995 memoir of shopping at John Simons's The Ivy Shop in Richmond recalls that in 'the summer of '66... needlecords or Sta-prest with short sleeved Madras check shirts were de rigueur.'"
+        },
+        {
+          "title": "A Conversation with Irish Jack | Current - The Criterion Collection",
+          "url": "https://www.criterion.com/current/posts/2439-a-conversation-with-irish-jack",
+          "kind": "writeup",
+          "says": "Original 1964 Shepherd's Bush mod Jack Lyons ('Irish Jack') recalls that mods wore 'Sta-Prest jeans, usually in high-toned colors like pink, orange, and red.'"
+        },
+        {
+          "title": "LEVI STRAUSS (U.K.) LIMITED overview - Companies House (GOV.UK)",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/00892419",
+          "kind": "archive",
+          "says": "Official UK corporate registry record showing Levi Strauss (U.K.) Limited was incorporated on 22 November 1966."
+        }
+      ]
+    }
+  ]
+}

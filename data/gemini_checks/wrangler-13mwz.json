@@ -1,0 +1,69 @@
+{
+  "garment_id": "wrangler-13mwz",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:18:24+00:00",
+  "seconds": 61.1,
+  "usage": {
+    "prompt": 1085,
+    "output": 2809,
+    "thinking": 4996
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "The 1947 Blue Bell launch and 1963 move to 14 oz sanforized denim are confirmed, but the original lot number and rename date remain disputed even across maker sources: *Cult: A Visual History of Jeanswear* (1993) and Kontoor Brands' 2019 archive release identify the 1947 jean as the button-fly 11MW (with zipper-fly 11MWZ following in 1948), Wrangler's US history timeline retroactively calls it 13MWZ from 1947, and Wrangler Japan's official history places the 11MWZ-to-13MWZ transition around 1964 rather than Wikipedia's 1952. Additionally, Wrangler's current rigid 13MWZ product specification lists 14.75 oz denim, not 14.5 oz.",
+      "suggested_text": "Introduced by Blue Bell in 1947 and still made with few changes. Wrangler's US timeline retroactively calls the 1947 jean the 13MWZ, while *Cult: A Visual History of Jeanswear* (1993) and Kontoor Brands' archive notes record it launching as the button-fly 11MW in 1947 before adding a zipper as the 11MWZ (1948); accounts of when it became the 13MWZ range from the early 1950s (Wikipedia: 1952) to the early-to-mid 1960s, when 11MWZ pairs were still in production. Wrangler moved to 14 oz sanforized denim in 1963; today's rigid 13MWZ is 14.75 oz.",
+      "evidence": [
+        {
+          "title": "Cult: A Visual History of Jeanswear — American Originals (via Eric Musgrave)",
+          "url": "https://www.ericmusgrave.co.uk/wp-content/uploads/cult.pdf",
+          "kind": "book",
+          "says": "Lists '1947, Wrangler 11MW' (p. 92), '1948, Wrangler 11MJ' (p. 94), and '1948, Wrangler 11MWZ' (p. 97) in its chronological index of original American jeanswear."
+        },
+        {
+          "title": "Our History — Wrangler",
+          "url": "https://www.wrangler.com/history.html",
+          "kind": "maker",
+          "says": "Dates the launch of Wrangler western jeans to 1947 (calling the tested jean the 13MWZ) and states that in 1963 Wrangler began using sanforized 14 oz denim."
+        },
+        {
+          "title": "Rigid Wrangler® Cowboy Cut® Original Fit Jean (0013MWZ)",
+          "url": "https://www.wrangler.com/shop/rigid-wrangler-cowboy-cut-original-fit-jean-13MWZR.html",
+          "kind": "maker",
+          "says": "Specifies the current rigid 0013MWZ as '100% Cotton Heavyweight Denim, 14.75 oz.' broken twill sanforized cotton."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Early straight-twill vs. broken-twill pairs",
+      "verdict": "supported",
+      "finding": "Denim industry and archival evidence consistently supports 1964 as the introduction of broken twill—credited to Wrangler/Blue Bell technician John Neil Walker to eliminate leg twist—while surviving pre-1964 Wrangler 11MWZ and early 13MWZ pairs are woven in standard 3x1 left-hand twill. Tyler Beard's *100 Years of Western Wear* (which lists broken twill alongside 1947 features) appears to be an anachronistic outlier that conflates later signature specs with Rodeo Ben's original design.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Broken twill: a smart denim weave — Candiani Denim",
+          "url": "https://www.candianidenim.com/en/hub-activism/broken-twill-a-smart-denim-weave/390",
+          "kind": "writeup",
+          "says": "States that 'In 1964, Wrangler introduced broken-twill denim fabrics to prevent leg twisting' by alternating diagonal weave directions at regular intervals."
+        },
+        {
+          "title": "Circular Fashion Insights with David Tring — FAB L'Style",
+          "url": "https://fablstyle.com/circular-fashion-insights-david-tring-denim-sustainability/",
+          "kind": "writeup",
+          "says": "Former Wrangler, Lee, and VF Corporation product leader David Tring states: 'In 1964 a Wrangler technician called John Neil Walker invented the \"Broken twill\" weave to counter the twisting.'"
+        },
+        {
+          "title": "Second Sunrise Archive: 1960's Wrangler Blue Bell 13MWZ Jeans",
+          "url": "https://secondsunrise.se/blogs/news/second-sunrise-archive-1960s-wrangler-blue-bell-11mjz-jeans",
+          "kind": "archive",
+          "says": "Documents an early-1960s vintage Wrangler Blue Bell 13MWZ pair made from '3x1 Left hand cotton denim' prior to the switch to broken twill."
+        }
+      ]
+    }
+  ]
+}

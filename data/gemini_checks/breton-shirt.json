@@ -1,0 +1,69 @@
+{
+  "garment_id": "breton-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:25:11+00:00",
+  "seconds": 79.0,
+  "usage": {
+    "prompt": 1191,
+    "output": 2914,
+    "thinking": 4615
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "designed_for",
+      "verdict": "supported",
+      "finding": "The Musée national de la Marine and the French Navy's official magazine Cols bleus confirm the tricot rayé was a close-fitting knit undershirt reaching mid-thigh, worn by ordinary seamen under the thicker vareuse, and codified by the 27 March 1858 Bulletin officiel de la marine impériale (21 white stripes of 20 mm and 20–21 blue stripes of 10 mm on the body). Both the Musée national de la Marine and maker Saint James note that the true reason for the stripes is unknown, listing man-overboard visibility, Napoleon's victories, social-status marking, knitting-machine setup, and economizing on indigo dye as competing theories rather than documented fact. Saint James's own published history cites the general Napoleon's-victories legend rather than a fleet-over-British variant.",
+      "suggested_text": "A warm, close-fitting knit undershirt (tricot rayé) for ordinary seamen, worn under the wool vareuse at sea and codified in the French Navy's uniform regulations on 27 March 1858. Why it has stripes is not definitively known. The two stories repeated most often are that the stripes made a man overboard easier to spot in the waves and that the 21 white stripes stood for Napoleon's 21 victories, though nothing in the 1858 decree supports the Napoleon legend (and the regulation actually allowed 20 or 21 blue stripes depending on where the cloth was cut). More practical and historical explanations include marking lower-rank seamen, the setup of period knitting machinery, and economizing on expensive indigo dye by keeping the blue stripes half the width of the white.",
+      "evidence": [
+        {
+          "title": "Un vrai look de marin | Musée national de la Marine",
+          "url": "https://www.musee-marine.fr/ressources/ressources-en-ligne/mer-en-famille/un-vrai-look-de-marin.html",
+          "kind": "museum",
+          "says": "States the garment (originally called tricot rayé) was a close-fitting mid-thigh undershirt worn under a vareuse, and lists three possible reasons for the stripes: low social status of ordinary seamen, visibility from afar or overboard, and looms/machines set up to produce stripes."
+        },
+        {
+          "title": "MODE ET MARINE : les marins inspirent la mode | colsbleus - Ministère des Armées",
+          "url": "https://www.colsbleus.defense.gouv.fr/fr/mode-et-marine-les-marins-inspirent-la-mode",
+          "kind": "archive",
+          "says": "Cites the 27 March 1858 Bulletin officiel de la marine impériale specifying '21 raies blanches larges de 20 mm et 20 ou 21 raies bleues larges de 10 mm', noting the 20/21 tolerance simply depended on where the fabric was cut."
+        },
+        {
+          "title": "Women's Breton Shirts - Saint James",
+          "url": "https://eu.saint-james.com/collections/breton-striped-shirts-women",
+          "kind": "maker",
+          "says": "States that 'the true reason why sailors adopted stripes remains a mystery', citing man-overboard visibility, Napoleon's victories, and practical dye-cost theories."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[0] 1910s-1920s Coco Chanel in Deauville; the Murphys and F. Scott Fitzgerald on the Riviera",
+      "verdict": "disputed",
+      "finding": "Museum records from the V&A and Palais Galliera show that Coco Chanel's pioneering 1916 jersey marinière sold at her Deauville and Biarritz boutiques was a solid cream/ivory sailor-collared blouse, not a striped shirt; popular accounts frequently conflate the collared marinière blouse with the striped tricot rayé. Royal Museums Greenwich and fashion historian Amber Butchart (Nautical Chic) argue Chanel's role in popularizing the striped Breton shirt is overstated, crediting American expatriates Gerald and Sara Murphy—who bought striped tricots rayés in Marseille in 1923 for Riviera guests including F. Scott and Zelda Fitzgerald—with launching the trend, after which Chanel was photographed wearing one in 1924.",
+      "suggested_text": "During the First World War, Coco Chanel—who had opened seaside boutiques in Deauville and Biarritz—popularized loose, sailor-inspired jersey sportswear for women, including her landmark 1916 marinière, a solid ivory silk-jersey blouse with a sailor collar (often conflated in later accounts with the striped tricot rayé). Fashion historians including Amber Butchart and Royal Museums Greenwich credit the American expatriates Gerald and Sara Murphy with launching the striped Breton shirt itself into Riviera fashion: in 1923 Gerald bought striped sailor tops at a marine supply shop in Marseille for himself and guests at Cap d'Antibes—including F. Scott and Zelda Fitzgerald, Picasso, and Hemingway—and Chanel herself was photographed wearing one the following year.",
+      "evidence": [
+        {
+          "title": "What makes CHANEL so iconic? - V&A",
+          "url": "https://www.vam.ac.uk/articles/what-makes-chanel-so-iconic",
+          "kind": "museum",
+          "says": "Documents Chanel's Spring/Summer 1916 'Marinière blouse' (one of the earliest surviving Chanel garments) as a solid light peach-beige/cream fine-gauge silk jersey V-neck blouse with a wide sailor collar and tie belt, popular with clients in Deauville and Biarritz."
+        },
+        {
+          "title": "Stripes and the Sea: the History of the Breton Top | Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/stories/maritime-history/stripes-sea-history-breton-top",
+          "kind": "museum",
+          "says": "Credits Gerald and Sara Murphy with bringing the striped tricot rayé into fashion after Gerald bought them in Marseille in 1923 for guests including Hemingway and F. Scott and Zelda Fitzgerald, noting Chanel was photographed wearing one the following year at a Ballets Russes rehearsal."
+        },
+        {
+          "title": "Stars in stripes … why the classic Breton top is back in vogue | Fashion - The Guardian",
+          "url": "https://www.theguardian.com/fashion/2021/may/29/stars-in-stripes-why-the-classic-breton-top-is-back-in-vogue",
+          "kind": "writeup",
+          "says": "Quotes Amber Butchart, author of Nautical Chic, stating that Chanel's role 'tends to be hugely overstated in this story' and tracing the striped top's fashion status to Sara and Gerald Murphy on the Côte d'Azur in the 1920s."
+        }
+      ]
+    }
+  ]
+}

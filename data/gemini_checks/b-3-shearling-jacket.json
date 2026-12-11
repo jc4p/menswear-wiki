@@ -1,0 +1,69 @@
+{
+  "garment_id": "b-3-shearling-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:03:24+00:00",
+  "seconds": 103.4,
+  "usage": {
+    "prompt": 821,
+    "output": 3461,
+    "thinking": 6099
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "variants[0] Early raw-sheepskin B-3",
+      "verdict": "disputed",
+      "finding": "C. G. Sweeting's United States Army Aviators' Clothing, 1917–1945 (Smithsonian/McFarland) and summaries of declassified NARA Spec. 3061/94-3061 files confirm that early 1934–1937 B-3 jackets used unfinished, undyed flesh-side-out sheepskin with shoulder bellows and underarm gussets before lacquered seal-brown finishes were adopted. However, the specific pattern progression from half-belt and forearm zips to narrow hem straps and a single pocket is not established in Sweeting or published specifications, and collector taxonomies (such as Mituhiro Aota's Full Gear vs. Fedora Lounge threads) disagree on how the earliest patterns are defined and numbered.",
+      "suggested_text": "Early B-3s (c. 1934–1937) were made from pale, unfinished or undyed flesh-side-out sheepskin with a suede-like exterior before lacquered brown finishes became standard. Early patterns featured details such as shoulder bellows and underarm gussets before specification amendments simplified the cut; surviving examples are rare and collectors differ on how the earliest pattern variations are numbered.",
+      "evidence": [
+        {
+          "title": "United States Army Aviators' Clothing, 1917-1945 (C. G. Sweeting; republication of Combat Flying Clothing, Smithsonian Institution Press, 1984)",
+          "url": "https://dokumen.pub/united-states-army-aviators-clothing-1917-1945-9780786493968-0786493968.html",
+          "kind": "book",
+          "says": "Describes the 1934 Type B-3 as constructed of flesh-side-out sheep shearling with an underarm gusset, shoulder bellows, and a full-length front zipper; later pelts received a smooth seal-brown lacquer finish to resist moisture, oil, gasoline, and dirt."
+        },
+        {
+          "title": "The First U.S. Shearling Flight Suit: Type B-3 Jacket with Type A-3 Trousers (Vintage Leather Jackets Forum, citing NARA Spec. 3061/94-3061 and M. Aota's Full Gear)",
+          "url": "https://www.vintageleatherjackets.org/threads/the-first-u-s-shearling-flight-suit-type-b-3-jacket-with-type-a-3-trousers.39349/",
+          "kind": "forum",
+          "says": "Summarizes declassified NARA Spec. 3061 (1934) and 94-3061 (1935) files, noting early B-3s used undyed chrome-tanned sheepskin before transitioning to redskin and darker WWII finishes, and cites Full Gear's differing five-version classification."
+        },
+        {
+          "title": "History Preservation Associates — Eastman Leather Clothing B-3 Notes",
+          "url": "https://www.historypreservation.com/products-page/standard-editions/",
+          "kind": "maker",
+          "says": "States the Type B-3 was originally produced from unfinished raw-white sheepskin and underwent a series of specification changes culminating in the simplified late-1943 pattern."
+        }
+      ]
+    },
+    {
+      "field": "often_confused_with[2] an-j-4",
+      "verdict": "contradicted",
+      "finding": "The claim is inaccurate on two points: first, while the initial AN-J-4 specification (derived from the Navy's M-445b) specified goatskin trim, archival September 1943 correspondence documents goatskin shortages leading to horsehide and other approved smooth leathers being used on the waist, cuffs, and underarm gussets (and early AN-J-4s retained shearling-lined cuffs until Spec. AN-J-4a). Second, the B-3 is not sheepskin all over—it has smooth horsehide or steerhide reinforcement panels on the sleeves and seam taping, though its waist hem and cuffs are exposed shearling and it has a single angled pocket rather than the AN-J-4's two flapped pockets.",
+      "suggested_text": "Look at the waist, cuffs, and pockets. The AN-J-4 has smooth leather bands (goatskin, horsehide, or other approved leather) at the waist, cuffs, and underarm gussets, internal knit storm wristlets, and two flapped front pockets. The B-3 has exposed shearling at the waist hem and cuffs (with smooth leather reinforcements confined to the sleeves and seams) and a single angled front pocket.",
+      "evidence": [
+        {
+          "title": "United States Army Aviators' Clothing, 1917-1945 (C. G. Sweeting; republication of Combat Flying Clothing, Smithsonian Institution Press, 1984)",
+          "url": "https://dokumen.pub/united-states-army-aviators-clothing-1917-1945-9780786493968-0786493968.html",
+          "kind": "book",
+          "says": "Describes Spec. AN-J-4 (AN6553) as made of 3/4-inch brown shearling with a zipper front and two lower patch pockets, contrasting with the B-3's single angled patch pocket on the lower right front."
+        },
+        {
+          "title": "Aero Leather Clothing — USAAF Type AN-J-4 Flight Jacket",
+          "url": "https://www.aeroleatherclothing.com/usaaf/usaaf-type-an-j-4/military011",
+          "kind": "maker",
+          "says": "Documents the wartime AN-J-4 pattern as seal-brown sheepskin with horsehide trim, rayon-lined underarm gussets, storm cuffs, and two flapped patch pockets."
+        },
+        {
+          "title": "Spec. AN-J-4: Another Joint Army-Navy Jacket that's Mostly Navy (Vintage Leather Jackets Forum, citing archival AN-J-4 / AN-J-4a specification files)",
+          "url": "https://www.vintageleatherjackets.org/threads/spec-an-j-4-another-joint-army-navy-jacket-that%E2%80%99s-mostly-navy.43288/",
+          "kind": "forum",
+          "says": "Citing September 1943 archival correspondence, notes that goatskin shortages led to replacing goatskin trim and binding with other approved leathers, and that Spec. AN-J-4a replaced shearling-lined cuffs with leather-lined cuffs."
+        }
+      ]
+    }
+  ]
+}

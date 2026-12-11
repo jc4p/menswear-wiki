@@ -1,0 +1,69 @@
+{
+  "garment_id": "horsebit-loafer",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:09:58+00:00",
+  "seconds": 77.6,
+  "usage": {
+    "prompt": 858,
+    "output": 1424,
+    "thinking": 4718
+  },
+  "search_queries": [
+    "\"G. Bruce Boyer\" \"Gucci\" loafer 1930s OR 1953",
+    "\"Gucci\" \"horsebit\" loafer \"Aldo\" 1953 book OR archive",
+    "\"Gucci\" loafer 1953 \"Met\" OR \"Metropolitan Museum of Art\"",
+    "site:gucci.com \"history-of-gucci\" OR \"horsebit-1953\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "metmuseum.org",
+      "url": "https://www.metmuseum.org/art/collection/search/96515"
+    },
+    {
+      "title": "gucci.com",
+      "url": "https://www.gucci.com/us/en/nst/history-of-gucci"
+    },
+    {
+      "title": "scribd.com",
+      "url": "https://www.scribd.com/document/973047189/3f008a04-1251-44fa-aded-d92d8e771408"
+    },
+    {
+      "title": "ivy-style.com",
+      "url": "https://www.ivy-style.com/classic-since-1953-the-gucci-horsebit-loafers-60th-anniversary.html"
+    },
+    {
+      "title": "wmagazine.com",
+      "url": "https://www.wmagazine.com/fashion/gucci-loafers-backstory-celebrity-style"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Gucci's official history and the Metropolitan Museum of Art's Costume Institute (which holds a 1953 pair gifted by Gucci Shops Inc., object 1973.298.2a, b) corroborate that the Horsebit loafer debuted in 1953, with Gucci stating that 1953 was when the house first introduced footwear using an equestrian motif adopted earlier in the 1950s. That directly contradicts claims by menswear writer G. Bruce Boyer (1982/1985, quoted in Ivy Style) and some popular brand histories of a 1930s or 1932 Gucci precursor. Meanwhile, the story that Aldo Gucci designed the shoe specifically in answer to American Bass Weejuns is not documented in Gucci's official history or museum records and is treated by secondary sources like W Magazine as 'company lore'.",
+      "suggested_text": "Gucci began in 1921 as a Florence leather-goods and luggage house founded by Guccio Gucci, with an equestrian aesthetic. In 1953—the year Guccio died and the house opened its first New York boutique—his son Aldo Gucci introduced the Horsebit loafer for men, marking Gucci's official entry into footwear (though a few later writers, including G. Bruce Boyer, have claimed a heavier 1930s precursor). According to company lore, Aldo was responding to the casual American moccasin loafers, such as Bass Weejuns, then popular in the United States. He kept the moccasin shape, refined the lines in supple calfskin with a sleeker almond toe, and replaced the leather strap or tassels with a gilt metal snaffle bit referencing the house's equestrian roots.",
+      "evidence": [
+        {
+          "title": "Gucci — Shoes (1953), The Metropolitan Museum of Art Costume Institute",
+          "url": "https://www.metmuseum.org/art/collection/search/96515",
+          "kind": "museum",
+          "says": "Catalogs a pair of Italian leather Gucci shoes dated 1953 (Object Number 1973.298.2a, b; Gift of Gucci Shops Inc., 1973) and notes Gucci was founded in 1921."
+        },
+        {
+          "title": "History of GUCCI | GUCCI US",
+          "url": "https://www.gucci.com/us/en/nst/history-of-gucci",
+          "kind": "maker",
+          "says": "States that 1953 was when Gucci 'introduced footwear, most notably the Horsebit 1953 loafer defined by an equestrian accoutrement that Gucci began using earlier in the decade to evoke the life and style that surrounded horseback riding.'"
+        },
+        {
+          "title": "How the Gucci Horsebit Loafer Became the Original It Shoe — W Magazine",
+          "url": "https://www.wmagazine.com/fashion/gucci-loafers-backstory-celebrity-style",
+          "kind": "writeup",
+          "says": "Dates the launch to 1953 alongside Gucci's Manhattan flagship at the Savoy-Plaza Hotel and explicitly attributes the Bass Weejun inspiration to 'company lore.'"
+        }
+      ]
+    }
+  ]
+}

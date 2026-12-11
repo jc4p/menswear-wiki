@@ -1,0 +1,173 @@
+{
+  "garment_id": "b-15-flight-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:42:12+00:00",
+  "seconds": 134.2,
+  "usage": {
+    "prompt": 1963,
+    "output": 7029,
+    "thinking": 6165
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 6,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "C.G. Sweeting's Smithsonian history United States Army Aviators' Clothing, 1917–1945 confirms the Type B-15 was standardized on April 7, 1944 as an improved successor to the B-10, followed by the B-15A in fall 1944 and B-15B in May 1945. The U.S. Government Printing Office's Monthly Catalog (April 1953) records MIL-J-6251B for the Type B-15D issued January 13, 1953, and National Museum of the USAF fact sheets document B-15 service from WWII through the Korean War before knit-collar modifications and the MA-1 (MIL-J-8279) replaced it.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "United States Army Aviators' Clothing, 1917-1945 (C.G. Sweeting; republication of Smithsonian Institution Press, 1984)",
+          "url": "https://dokumen.pub/united-states-army-aviators-clothing-1917-1945-9780786493968-0786493968.html",
+          "kind": "book",
+          "says": "The Type B-15 jacket and A-11 trousers combination was standardized on April 7, 1944, improving on the B-10/A-9 suit, with the B-15A modified in fall 1944 and the B-15B standardized on May 21, 1945."
+        },
+        {
+          "title": "Monthly Catalog of United States Government Publications, April 1953 (GovInfo)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-9bdb54ebdef21c54e5a72e6d47836eb4/pdf/GOVPUB-GP3-9bdb54ebdef21c54e5a72e6d47836eb4.pdf",
+          "kind": "archive",
+          "says": "Lists MIL-J-6251B, 'Jacket, flying intermediate, type B-15D; Jan. 13, 1953,' superseding MIL-J-6251A (USAF) of Feb. 7, 1952."
+        },
+        {
+          "title": "Sabre Pilot - National Museum of the USAF",
+          "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196386/sabre-pilot/",
+          "kind": "museum",
+          "says": "Documents Korean War F-86 Sabre pilots wearing the newer B-15 flight jacket alongside post-WWII hard-shell helmets."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] WWII cotton B-15 and B-15A",
+      "verdict": "supported",
+      "finding": "C.G. Sweeting's Smithsonian book confirms the 1944 B-15 kept the B-10's cotton shell, alpaca pile lining, and mouton collar, while the fall 1944 B-15A added small triangular chest tabs for oxygen-hose clamps and a communication-wire lead tab. Maker archives (Buzz Rickson's) add the nuance that a small number of wartime B-15 contracts used a cotton-rayon 'EndZone Twill' shell alongside standard olive drab cotton.",
+      "suggested_text": "Olive drab cotton (or occasionally cotton-rayon twill) shell with an alpaca pile lining and a dark mouton collar. Introduced in fall 1944, the B-15A added small leather triangles on the chest for clipping the oxygen hose, plus snap tabs for headset wires. These are the jackets most reproductions of the 'wartime' B-15 copy.",
+      "evidence": [
+        {
+          "title": "United States Army Aviators' Clothing, 1917-1945 (C.G. Sweeting; republication of Smithsonian Institution Press, 1984)",
+          "url": "https://dokumen.pub/united-states-army-aviators-clothing-1917-1945-9780786493968-0786493968.html",
+          "kind": "book",
+          "says": "Details the fall 1944 Type B-15A modifications: small triangular tabs on the upper right and left chest for clamping the 'demand' oxygen hose, plus a communication-wire lead tab."
+        },
+        {
+          "title": "Buzz Rickson's Blog (EndZone Twill B-15 contracts)",
+          "url": "https://blog.buzzricksons.com/page:2",
+          "kind": "maker",
+          "says": "Notes that a few wartime B-15 contracts were made from EndZone Twill, a cotton-warp and rayon-weft blend, rather than all-cotton."
+        },
+        {
+          "title": "TYPE B-15 REAL McCOY MFG. CO. - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/type-b-15-real-mccoy-mfg-co-_-olive",
+          "kind": "maker",
+          "says": "Describes its 1944-pattern B-15 reproduction as 100% cotton sateen with an alpaca wool pile lining, mouton collar, and snap-button slash pockets."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Nylon B-15B",
+      "verdict": "disputed",
+      "finding": "While the B-15B became the first nylon-shelled B-15 in production (under Specs 3220-B/3220-C in the late 1940s), C.G. Sweeting's Smithsonian book notes the B-15B was initially standardized on May 21, 1945 to add a rayon lining over the alpaca interlining, and Buzz Rickson's archive documents rare pre-production rayon-cotton twill B-15B test samples. Production nylon B-15Bs also updated the pattern with a covered wool-pile lining and a single rectangular chest oxygen tab rather than keeping the exact wartime layout.",
+      "suggested_text": "Standardized in May 1945 with a lined interior and produced in the late 1940s in olive drab nylon (after rare cotton-rayon test samples). As the first nylon-shelled B-15, with a covered pile lining and revised chest tab, it is the version that begins to resemble an MA-1 with a fur collar.",
+      "evidence": [
+        {
+          "title": "United States Army Aviators' Clothing, 1917-1945 (C.G. Sweeting; republication of Smithsonian Institution Press, 1984)",
+          "url": "https://dokumen.pub/united-states-army-aviators-clothing-1917-1945-9780786493968-0786493968.html",
+          "kind": "book",
+          "says": "States that on May 21, 1945, the Type B-15B was designated standard (superseding the B-15A), incorporating a rayon lining over the alpaca interlining."
+        },
+        {
+          "title": "Lot No. BR15741 / Type B-15B TEST SAMPLE “RAYON COTTON VERSION” - Toyo Enterprise / Buzz Rickson's",
+          "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000003043/",
+          "kind": "maker",
+          "says": "Explains that while the formally adopted B-15B was normally made of nylon, a tiny pre-production run of test samples was made in rayon-cotton twill."
+        },
+        {
+          "title": "Lot No. BR15321 / Type B-15C OLIVE - Buzz Rickson's",
+          "url": "https://www.buzzricksons.jp/news/4573/",
+          "kind": "maker",
+          "says": "Notes that the B-15B was the first model in the B-15 series to adopt nylon and featured a leather oxygen tab and right-offset front zipper."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Sage green B-15D",
+      "verdict": "supported",
+      "finding": "The April 1953 U.S. Government Printing Office Monthly Catalog confirms MIL-J-6251B for the Type B-15D was issued on January 13, 1953 (superseding MIL-J-6251A of February 7, 1952). Specialist writeups and militaria archives confirm the B-15D introduced sage green flight nylon (the shade retained by the MA-1), kept the mouton collar, and was the final B-15 before the knit-collar MA-1; no specification or canonical source corroborates blue B-15D issue.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Monthly Catalog of United States Government Publications, April 1953 (GovInfo)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-9bdb54ebdef21c54e5a72e6d47836eb4/pdf/GOVPUB-GP3-9bdb54ebdef21c54e5a72e6d47836eb4.pdf",
+          "kind": "archive",
+          "says": "Records specification MIL-J-6251B for 'Jacket, flying intermediate, type B-15D; Jan. 13, 1953,' superseding MIL-J-6251A (Feb. 7, 1952)."
+        },
+        {
+          "title": "Altitude and attitude: The story of the MA-1 from cockpits to council estates – Part 1 (Creases Like Knives)",
+          "url": "https://creaseslikeknives.com/altitude-and-attitude-the-story-of-the-ma-1-from-cockpits-to-council-estates-part-1/",
+          "kind": "writeup",
+          "says": "Describes the B-15D (Spec MIL-J-6251B, circa 1953–54) as introducing the sage green flight nylon shell and lining to replace Air Force blue, serving as the direct predecessor to the MA-1."
+        },
+        {
+          "title": "MIL-J-8279G, Military Specification: Jacket, Cold Weather (EverySpec)",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-8279G_9439/",
+          "kind": "spec",
+          "says": "Documents the succeeding Type MA-1 intermediate cold-weather jacket specification series (MIL-J-8279)."
+        }
+      ]
+    },
+    {
+      "field": "variants[6] Japanese reproductions",
+      "verdict": "supported",
+      "finding": "Official maker catalogs from Buzz Rickson's (Toyo Enterprise) and The Real McCoy's confirm they manufacture contract-specific B-15 reproductions spanning 1944 cotton B-15s (such as Rough Wear Clothing Co.), B-15B/B-15B (MOD.), and B-15C/B-15C (MOD.) models. Heddels' profile of Buzz Rickson's independently corroborates the brand's stitch-for-stitch archival construction and luxury-tier pricing compared with fashion bombers.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Buzz Rickson's: Exacting Reproduction Garments - Heddels",
+          "url": "https://www.heddels.com/2019/05/buzz-ricksons-exacting-reproduction-garments/",
+          "kind": "writeup",
+          "says": "Profiles Buzz Rickson's alongside The Real McCoy's for stitch-for-stitch military flight jacket reproductions built to 1940s–50s standards at luxury-goods prices."
+        },
+        {
+          "title": "INTERMEDIATE ZONE - BUZZ RICKSON'S Official Catalog",
+          "url": "https://www.buzzricksons.jp/tag/intermediate-zone/",
+          "kind": "maker",
+          "says": "Lists contract-specific reproductions including Type B-15 'Rough Wear Clothing Co.', Type B-15B, Type B-15B (MOD.), and Type B-15C / B-15C (MOD.)."
+        },
+        {
+          "title": "TYPE B-15 REAL McCOY MFG. CO. - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/type-b-15-real-mccoy-mfg-co-_-olive",
+          "kind": "maker",
+          "says": "Offers a Japanese-made reproduction of the 1944 B-15 pattern in 100% cotton sateen with plush alpaca wool lining and mouton collar."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 2000s-2020s Fur-collar bomber as mainstream fashion",
+      "verdict": "supported",
+      "finding": "Alpha Industries' product line and mainstream retailers like Nordstrom confirm the B-15 is sold as a fashion bomber with a removable faux-mouton/faux-fur collar. Independent fashion and entertainment outlets—including Hypebeast (covering Alpha's Yeseyesee collaboration and 2026 Triple Black Pack) and ComicBook.com (covering the April 2022 Call of Duty: Vanguard x Alpha Industries B-15)—corroborate its ongoing streetwear and pop-culture collaborations.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Alpha Industries Triple Black Pack FW26 Collection Release Info - Hypebeast",
+          "url": "https://hypebeast.com/2026/10/alpha-industries-triple-black-pack-fall-winter-2026-collection-release-info",
+          "kind": "writeup",
+          "says": "Covers Alpha Industries' FW26 fashion release featuring blacked-out versions of the MA-1, B-15, and CWU-45."
+        },
+        {
+          "title": "Yeseyesee and Alpha Industries Present Debut Collaboration - Hypebeast",
+          "url": "https://hypebeast.com/2022/9/yeseyesee-alpha-industries-collab-b-15-n-3b-release-info",
+          "kind": "writeup",
+          "says": "Covers a 2022 streetwear collaboration featuring an oversized Alpha Industries B-15 bomber jacket with a fuzzy collar."
+        },
+        {
+          "title": "Call of Duty B-15 Flight Jacket Drops In Real Life and In-Game - ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/call-of-duty-b-15-flight-jacket-drops-in-real-life-and-in-game/",
+          "kind": "writeup",
+          "says": "Reports on the April 2022 limited-edition Call of Duty: Vanguard x Alpha Industries B-15 Flight Jacket ($300) featuring a removable faux-mouton collar."
+        }
+      ]
+    }
+  ]
+}

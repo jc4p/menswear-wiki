@@ -1,0 +1,716 @@
+{
+  "garment_id": "drainpipe-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make both legs much narrower and pipe-like: close-fitting from hip to hem with a narrow straight leg (hem opening about 7 inches wide flat) on both front and back views. Raise the waistband slightly so it sits at the natural waist. Keep everything else."
+  ],
+  "status": "approved",
+  "notes": "Teddy boy version. checked: flat front, slant pockets, fly, belt loops, 2 jetted back pockets, plain hem, narrow leg, short length. 1 edit narrowed the leg; it now tapers slightly rather than staying dead straight. High rise doesn't read strongly in a flat. Back darts are standard construction, left in.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9959
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          167,
+          86,
+          435,
+          916
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          564,
+          84,
+          832,
+          916
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              298,
+              153,
+              326,
+              284
+            ],
+            "marker": [
+              311,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              232,
+              133,
+              392,
+              304
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              298,
+              153,
+              326,
+              284
+            ],
+            "marker": [
+              311,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              232,
+              133,
+              392,
+              304
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled front side pockets opening diagonally from waistband to side seam.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              177,
+              143,
+              215,
+              282
+            ],
+            "marker": [
+              195,
+              208
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              123,
+              127,
+              283,
+              298
+            ],
+            "crop_garment": 0.616
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front pockets are cut at a slant rather than straight down the side seam.",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal double-jetted welt pockets cut into the seat.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              597,
+              188,
+              675,
+              212
+            ],
+            "marker": [
+              636,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              556,
+              115,
+              716,
+              285
+            ],
+            "crop_garment": 0.829
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / wool-gabardine / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              360,
+              415,
+              520
+            ],
+            "marker": [
+              368,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              271,
+              336,
+              466,
+              544
+            ],
+            "crop_garment": 0.652,
+            "crop_shared_with": [
+              "wool-gabardine",
+              "wool-barathea"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-barathea",
+          "wool-gabardine"
+        ]
+      },
+      {
+        "id": "wool-gabardine",
+        "kind": "fabric",
+        "label": "Wool gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / wool-gabardine / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              360,
+              415,
+              520
+            ],
+            "marker": [
+              368,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              271,
+              336,
+              466,
+              544
+            ],
+            "crop_garment": 0.652,
+            "crop_shared_with": [
+              "worsted-wool",
+              "wool-barathea"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-barathea",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "wool-barathea",
+        "kind": "fabric",
+        "label": "Wool barathea",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / wool-gabardine / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              360,
+              415,
+              520
+            ],
+            "marker": [
+              368,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              271,
+              336,
+              466,
+              544
+            ],
+            "crop_garment": 0.652,
+            "crop_shared_with": [
+              "worsted-wool",
+              "wool-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-gabardine",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Tailored smooth charcoal cloth with pressed creases rather than indigo denim.",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under stitched hems with no turn-ups on both legs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              876,
+              272,
+              902
+            ],
+            "marker": [
+              231,
+              889
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              191,
+              749,
+              351,
+              920
+            ],
+            "crop_garment": 0.578
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              588,
+              876,
+              671,
+              902
+            ],
+            "marker": [
+              629,
+              889
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              588,
+              749,
+              748,
+              920
+            ],
+            "crop_garment": 0.575
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Deep rise with waistband sitting high at the natural waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              98,
+              410,
+              332
+            ],
+            "marker": [
+              276,
+              132
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              158,
+              63,
+              444,
+              367
+            ],
+            "crop_garment": 0.715
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth unpleated trouser front below the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              212,
+              154,
+              298,
+              275
+            ],
+            "marker": [
+              255,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              175,
+              129,
+              335,
+              300
+            ],
+            "crop_garment": 0.942
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow stitched belt loops set around the waistband (two front, three back).",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              115,
+              360,
+              166
+            ],
+            "marker": [
+              353,
+              140
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              273,
+              55,
+              433,
+              226
+            ],
+            "crop_garment": 0.637
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              693,
+              98,
+              704,
+              150
+            ],
+            "marker": [
+              698,
+              124
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              618,
+              40,
+              778,
+              211
+            ],
+            "crop_garment": 0.645
+          }
+        ]
+      },
+      {
+        "id": "skinny-leg",
+        "kind": "leg",
+        "label": "Skinny leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Close-fitting narrow pipe-like cut from hip down to the ankle.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              340,
+              296,
+              640
+            ],
+            "marker": [
+              233,
+              485
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              90,
+              328,
+              394,
+              652
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Narrow leg running nearly straight from knee to hem with minimal taper.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              560,
+              415,
+              902
+            ],
+            "marker": [
+              370,
+              730
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              211,
+              598,
+              458,
+              862
+            ],
+            "crop_garment": 0.616
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "zoot-suit-trousers",
+        "tells": [
+          {
+            "feature": "narrow thigh and knee with no balloon fullness",
+            "component_id": "skinny-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              330,
+              298,
+              650
+            ],
+            "marker": [
+              233,
+              485
+            ],
+            "crop": [
+              90,
+              325,
+              399,
+              655
+            ],
+            "crop_garment": 0.607
+          },
+          {
+            "feature": "straight lower leg that does not pinch in at the ankle",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              620,
+              414,
+              902
+            ],
+            "marker": [
+              370,
+              760
+            ],
+            "crop": [
+              217,
+              632,
+              456,
+              888
+            ],
+            "crop_garment": 0.603,
+            "crop_shared_with": [
+              "dior-homme-skinny/straight cut below the knee without strong ankle taper"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "dior-homme-skinny",
+        "tells": [
+          {
+            "feature": "high rise sitting at the natural waist",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              98,
+              410,
+              332
+            ],
+            "marker": [
+              276,
+              132
+            ],
+            "crop": [
+              158,
+              63,
+              444,
+              367
+            ],
+            "crop_garment": 0.715
+          },
+          {
+            "feature": "straight cut below the knee without strong ankle taper",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              560,
+              415,
+              902
+            ],
+            "marker": [
+              370,
+              730
+            ],
+            "crop": [
+              211,
+              598,
+              458,
+              862
+            ],
+            "crop_garment": 0.616,
+            "crop_shared_with": [
+              "zoot-suit-trousers/straight lower leg that does not pinch in at the ankle"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 68.5,
+      "usage": {
+        "prompt": 4430,
+        "output": 1313,
+        "thinking": 9458
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in plain black worsted wool, smooth and dark: both legs, waistband, belt loops and back-pocket welts all the same black. No pattern. The inside of the waistband visible at the top in the same black. The fly button as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black or charcoal worsted, or black denim."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Dark cloth sharpens the line; pale colours and faded washes blur it."
+      },
+      {
+        "field": "summary",
+        "quote": "They look best short, plain and dark"
+      }
+    ]
+  }
+}

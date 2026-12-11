@@ -1,0 +1,69 @@
+{
+  "garment_id": "waistcoat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:13:40+00:00",
+  "seconds": 77.8,
+  "usage": {
+    "prompt": 1307,
+    "output": 2375,
+    "thinking": 5199
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Primary diaries confirm the October 1666 court launch and both quotations verbatim: Samuel Pepys (15 October 1666) and John Evelyn (18 October 1666). Dress historians (such as Diana de Marly and the chapter 'Dressing Charles II' on OpenEdition Books) note that Evelyn's 'Persian' label is misleading and debate theatrical or Ottoman influences, so attributing 'after the Persian mode' specifically to Evelyn rather than stating it as fact is accurate.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Monday 15 October 1666 - The Diary of Samuel Pepys",
+          "url": "https://www.pepysdiary.com/diary/1666/10/15/",
+          "kind": "archive",
+          "says": "Records that Charles II began to wear his vest on 15 October 1666, describing it as 'a long cassocke close to the body, of black cloth, and pinked with white silke under it, and a coat over it'."
+        },
+        {
+          "title": "The Diary of John Evelyn, Volume II (Project Gutenberg)",
+          "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+          "kind": "book",
+          "says": "Entry for 18 October 1666 notes the King's 'Eastern fashion of vest, changing doublet, stiff collar, bands and cloak, into a comely dress, after the Persian mode... resolving never to alter it, and to leave the French mode'."
+        },
+        {
+          "title": "Dressing Charles II: The King's Clothing Choices (1660–85) - OpenEdition Books",
+          "url": "https://books.openedition.org/irhis/3156?lang=en",
+          "kind": "book",
+          "says": "Confirms royal wardrobe orders for vests in 1666–67 matching Pepys's account, while noting that Evelyn's references to the vest being Persian are misleading and citing Diana de Marly's 1974 study on theatrical origins."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[3] 1900s-1940s Edwardian England and the wartime cut-backs",
+      "verdict": "disputed",
+      "finding": "The 1942 US War Production Board ban on matching vests for double-breasted suits is directly verified by the Federal Register (Order M-73-a, effective March 30, 1942, and Order L-224, October 27, 1942) and the Office for Emergency Management bulletin Victory. However, crediting the undone bottom button to Edward VII remains an unproven legend alongside competing explanations such as horseback riding, and the wristwatch/belt explanation rests on secondary menswear commentary rather than primary sources.",
+      "suggested_text": "Leaving the bottom button undone became a fixed rule of English dress; it is popularly credited to Edward VII, though dress historians treat the story as apocryphal and also point to earlier practical habits such as unbuttoning for riding. As wristwatches replaced pocket watches and belts replaced braces, two of the waistcoat's practical uses faded. In 1942 the US War Production Board (Orders M-73-a and L-224) banned matching vests with double-breasted suits to save cloth, and after the war many men wore double-breasted suits without a waistcoat.",
+      "evidence": [
+        {
+          "title": "Federal Register, April 28, 1942 (WPB Order M-73-a) - GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1942-04-28/pdf/FR-1942-04-28.pdf",
+          "kind": "spec",
+          "says": "War Production Board Order M-73-a explicitly prohibits the manufacture of '(ii) A vest for a double-breasted suit of the same or matching material'."
+        },
+        {
+          "title": "Federal Register, October 27, 1942 (WPB Order L-224) - GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1942-10-27/pdf/FR-1942-10-27.pdf",
+          "kind": "spec",
+          "says": "War Production Board Order L-224 continues the restriction banning any 'Vest for a double-breasted suit of the same or matching material'."
+        },
+        {
+          "title": "Victory: Official Weekly Bulletin of the Agencies in the Office for Emergency Management (1942) - FRASER",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5000-1a1db7cf96def9da602870961d2b58ff/pdf/GOVPUB-PR32_5000-1a1db7cf96def9da602870961d2b58ff.pdf",
+          "kind": "archive",
+          "says": "Summarizes Order M-73-a: 'A vest for a double-breasted suit is eliminated. Vests are permitted with single-breasted suits, but may not have patch pockets, collar, or lapels.'"
+        }
+      ]
+    }
+  ]
+}

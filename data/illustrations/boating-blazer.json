@@ -1,0 +1,720 @@
+{
+  "garment_id": "boating-blazer",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Add a row of three small plain button circles near the edge of each sleeve cuff, in both front and back views. Make the grey fill inside the neckline pure white."
+  ],
+  "status": "approved",
+  "notes": "1 edit: added 3 sleeve buttons per cuff, cleared grey neckline fill. checked: SB 3-button, short notch lapel above top button, 3 open patch pockets, badge on breast pocket, contrast binding on lapels/fronts/pockets/cuffs, vertical stripes, ventless back",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9955
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          31,
+          123,
+          497,
+          878
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          504,
+          123,
+          967,
+          878
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "three-button-front",
+        "kind": "closure",
+        "label": "Three-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-breasted front closure with three evenly spaced buttons below the lapel roll.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              450,
+              286,
+              688
+            ],
+            "marker": [
+              268,
+              570
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              485,
+              348,
+              655
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Three open patch pockets sewn onto the exterior at the breast and both hips.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              643,
+              207,
+              811
+            ],
+            "marker": [
+              166,
+              727
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              64,
+              618,
+              269,
+              836
+            ],
+            "crop_garment": 0.933
+          }
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "Soft matte woollen cloth rendered across the entire blazer body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              455,
+              235,
+              595
+            ],
+            "marker": [
+              188,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              103,
+              434,
+              274,
+              616
+            ],
+            "crop_garment": 0.969
+          }
+        ]
+      },
+      {
+        "id": "blazer-stripe",
+        "kind": "pattern",
+        "label": "Blazer stripe",
+        "visible": true,
+        "status": "global",
+        "reason": "Bold vertical club stripes in black, gold and white running throughout the garment.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              495,
+              385,
+              625
+            ],
+            "marker": [
+              338,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              258,
+              475,
+              418,
+              645
+            ],
+            "crop_garment": 0.95
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Standard tailored collar and lapels meeting at a crisp V-shaped notch on each side.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              214,
+              266,
+              444
+            ],
+            "marker": [
+              206,
+              262
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              177,
+              155,
+              265,
+              438
+            ],
+            "refined": true,
+            "crop": [
+              102,
+              203,
+              339,
+              455
+            ],
+            "crop_garment": 0.987
+          }
+        ]
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": true,
+        "status": "local",
+        "reason": "Straight back hem with a closed center back seam and no vents.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              595,
+              740,
+              875,
+              864
+            ],
+            "marker": [
+              735,
+              838
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              584,
+              639,
+              886,
+              961
+            ],
+            "crop_garment": 0.636
+          }
+        ]
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "Softly sloped, minimally padded shoulder line curving smoothly into the sleeve head.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              95,
+              168,
+              200,
+              285
+            ],
+            "marker": [
+              145,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              68,
+              145,
+              228,
+              316
+            ],
+            "crop_garment": 0.598
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              562,
+              173,
+              668,
+              285
+            ],
+            "marker": [
+              616,
+              208
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              539,
+              144,
+              699,
+              314
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "metal-blazer-buttons",
+        "kind": "detail",
+        "label": "Metal blazer buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Gilt metal buttons along the three-button front closure and in rows of three at each cuff.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              259,
+              459,
+              277,
+              481
+            ],
+            "marker": [
+              268,
+              470
+            ],
+            "primary": false,
+            "count_in_view": 9,
+            "crop": [
+              188,
+              385,
+              348,
+              555
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              531,
+              741,
+              547,
+              759
+            ],
+            "marker": [
+              539,
+              750
+            ],
+            "primary": true,
+            "count_in_view": 6,
+            "crop": [
+              459,
+              665,
+              619,
+              835
+            ],
+            "crop_garment": 0.677,
+            "primary_reason": "anatomy close-up distinct from three-button-front, patch-pocket, ventless-back, blazer-badge, contrast-edge-binding"
+          }
+        ]
+      },
+      {
+        "id": "blazer-badge",
+        "kind": "detail",
+        "label": "Blazer badge",
+        "visible": true,
+        "status": "local",
+        "reason": "Shield-shaped club emblem sewn onto the center of the left breast patch pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              324,
+              396,
+              363,
+              454
+            ],
+            "marker": [
+              343,
+              424
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              264,
+              340,
+              424,
+              510
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "contrast-edge-binding",
+        "kind": "detail",
+        "label": "Contrast edge binding",
+        "visible": true,
+        "status": "local",
+        "reason": "Dark contrast trim binding the edges of the collar, lapels, front closure and bottom front hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              288,
+              336,
+              372
+            ],
+            "marker": [
+              309,
+              330
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              253,
+              232,
+              350,
+              452
+            ],
+            "refined": true,
+            "crop": [
+              230,
+              245,
+              390,
+              415
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              688,
+              169,
+              782,
+              185
+            ],
+            "marker": [
+              735,
+              176
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              168,
+              807,
+              185
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              92,
+              815,
+              262
+            ],
+            "crop_garment": 0.668
+          }
+        ]
+      },
+      {
+        "id": "half-lining",
+        "kind": "lining",
+        "label": "Half lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining construction is not shown on this exterior flat drawing.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "navy-blazer",
+        "tells": [
+          {
+            "feature": "Single-breasted three-button front",
+            "component_id": "three-button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              450,
+              286,
+              688
+            ],
+            "marker": [
+              268,
+              570
+            ],
+            "crop": [
+              188,
+              485,
+              348,
+              655
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Bold vertical club stripes",
+            "component_id": "blazer-stripe",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              495,
+              385,
+              625
+            ],
+            "marker": [
+              338,
+              560
+            ],
+            "crop": [
+              258,
+              475,
+              418,
+              645
+            ],
+            "crop_garment": 0.95,
+            "crop_shared_with": [
+              "seersucker-suit/Bold wide vertical stripes",
+              "sport-coat/Bold vertical club stripes"
+            ]
+          },
+          {
+            "feature": "Open exterior patch pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              643,
+              207,
+              811
+            ],
+            "marker": [
+              166,
+              727
+            ],
+            "crop": [
+              64,
+              618,
+              269,
+              836
+            ],
+            "crop_garment": 0.933
+          }
+        ]
+      },
+      {
+        "garment_id": "seersucker-suit",
+        "tells": [
+          {
+            "feature": "Bold wide vertical stripes",
+            "component_id": "blazer-stripe",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              495,
+              385,
+              625
+            ],
+            "marker": [
+              338,
+              560
+            ],
+            "crop": [
+              258,
+              475,
+              418,
+              645
+            ],
+            "crop_garment": 0.95,
+            "crop_shared_with": [
+              "navy-blazer/Bold vertical club stripes",
+              "sport-coat/Bold vertical club stripes"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "sport-coat",
+        "tells": [
+          {
+            "feature": "Bold vertical club stripes",
+            "component_id": "blazer-stripe",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              495,
+              385,
+              625
+            ],
+            "marker": [
+              338,
+              560
+            ],
+            "crop": [
+              258,
+              475,
+              418,
+              645
+            ],
+            "crop_garment": 0.95,
+            "crop_shared_with": [
+              "navy-blazer/Bold vertical club stripes",
+              "seersucker-suit/Bold wide vertical stripes"
+            ]
+          },
+          {
+            "feature": "Metal blazer buttons",
+            "component_id": "metal-blazer-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              259,
+              459,
+              277,
+              481
+            ],
+            "marker": [
+              268,
+              470
+            ],
+            "crop": [
+              188,
+              385,
+              348,
+              555
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Shield club badge on breast pocket",
+            "component_id": "blazer-badge",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              324,
+              396,
+              363,
+              454
+            ],
+            "marker": [
+              343,
+              424
+            ],
+            "crop": [
+              264,
+              340,
+              424,
+              510
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 82.6,
+      "usage": {
+        "prompt": 4295,
+        "output": 1412,
+        "thinking": 11676
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Soft wool flannel jacket in bold, wide vertical stripes of black, yellow and white: a black ground with yellow and white bands, following the stripe lines already in the drawing on body, sleeves, collar, lapels and pockets, kept even and regular and matched at the seams and pockets. The three front buttons and the cuff buttons brass. The shield badge on the breast pocket in gold bullion wire, plain with no letters or emblem. The edge binding along the lapels, front edges and hem is black braid, smooth with a slight sheen against the soft flannel.",
+    "sources": [
+      {
+        "field": "variants[1].differences",
+        "quote": "is black, yellow and white, with three brass buttons"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Bold vertical stripes in two or three club colours"
+      },
+      {
+        "field": "summary",
+        "quote": "a dark ground with bright stripes is the easiest way in"
+      },
+      {
+        "field": "components.fabric[0]",
+        "quote": "wool-flannel"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "wide flat bands in two or three colours"
+      },
+      {
+        "field": "components.json:blazer-badge",
+        "quote": "often in gold or silver bullion wire"
+      },
+      {
+        "field": "components.json:contrast-edge-binding",
+        "quote": "Braid or piping in a contrasting colour"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): components.json:contrast-edge-binding",
+        "quote": "the collar , fronts , sleeves and tops of pockets being bound with black braid",
+        "source": "boating-blazer-books-farmer-1926",
+        "title": "The Farmer & Stock-breeder, Volume 40, Part 1, p. 669 (1926), Google Books snippet",
+        "url": "https://books.google.com/books?id=1ASh_x6q_VwC&q=%22Farmer+and+Stockbreeder%22+blazer+striped+%22black+braid%22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "garment_id": "waxed-motorcycle-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) Replace the buckled strap on the stand collar with a plain cloth tab across the throat fastened by one snap (no buckle). 2) Remove the curved wrinkle squiggle lines at the elbows and on the sleeves in both views."
+  ],
+  "status": "approved",
+  "notes": "checked: stand collar with snap throat tab, CF zip under snap storm flap, 4 flap bellows pockets with wearer's-left chest pocket slanted, self-fabric belt with buckle, snap-adjustable cuff tabs; edit replaced buckled collar strap with snap tab (entry says buttons or snaps) and removed wrinkles. Note: back yoke and CB seam not in entry",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          31,
+          109,
+          486,
+          892
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          514,
+          109,
+          969,
+          891
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": true,
+        "status": "local",
+        "reason": "short upright collar around the neck in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              123,
+              323,
+              250
+            ],
+            "marker": [
+              295,
+              215
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              195,
+              124,
+              323,
+              248
+            ],
+            "refined": true,
+            "crop": [
+              176,
+              87,
+              342,
+              286
+            ],
+            "crop_garment": 0.703
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              676,
+              123,
+              806,
+              182
+            ],
+            "marker": [
+              740,
+              152
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              676,
+              124,
+              805,
+              182
+            ],
+            "refined": true,
+            "crop": [
+              661,
+              67,
+              821,
+              259
+            ],
+            "crop_garment": 0.596,
+            "primary_reason": "anatomy close-up distinct from snap-storm-flap, bellows-flap-pocket, slanted-chest-pocket, self-belt, collar-closing-tab"
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hidden behind the closed snap storm flap",
+        "placements": []
+      },
+      {
+        "id": "snap-storm-flap",
+        "kind": "closure",
+        "label": "Snap storm flap",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical placket with five snaps running down the center front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              246,
+              278,
+              875
+            ],
+            "marker": [
+              258,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              178,
+              405,
+              338,
+              597
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "bellows-flap-pocket",
+        "kind": "pocket",
+        "label": "Bellows flap pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "four pleated bellows pockets with two-snap flaps on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              120,
+              649,
+              224,
+              838
+            ],
+            "marker": [
+              170,
+              745
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              70,
+              621,
+              274,
+              866
+            ],
+            "crop_garment": 0.905
+          }
+        ]
+      },
+      {
+        "id": "slanted-chest-pocket",
+        "kind": "pocket",
+        "label": "Slanted chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "angled two-snap flap pocket high on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              337,
+              383,
+              505
+            ],
+            "marker": [
+              336,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              244,
+              312,
+              426,
+              530
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      },
+      {
+        "id": "tartan-lining",
+        "kind": "lining",
+        "label": "Tartan lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "interior lining is not shown and visible inner collar is plain",
+        "placements": []
+      },
+      {
+        "id": "waxed-cotton",
+        "kind": "fabric",
+        "label": "Waxed cotton",
+        "visible": true,
+        "status": "global",
+        "reason": "dark mottled matte-sheen waxed cotton cloth across the jacket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              52,
+              330,
+              122,
+              510
+            ],
+            "marker": [
+              85,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              0,
+              311,
+              182,
+              529
+            ],
+            "crop_garment": 0.64
+          }
+        ]
+      },
+      {
+        "id": "snap-tab-cuff",
+        "kind": "cuff",
+        "label": "Snap-adjustable cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "sleeve cuffs with pointed two-snap adjustment tabs visible on the back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              43,
+              772,
+              109,
+              838
+            ],
+            "marker": [
+              76,
+              805
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              12,
+              691,
+              172,
+              883
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              525,
+              773,
+              591,
+              838
+            ],
+            "marker": [
+              558,
+              807
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              498,
+              692,
+              658,
+              884
+            ],
+            "crop_garment": 0.604
+          }
+        ]
+      },
+      {
+        "id": "self-belt",
+        "kind": "hem",
+        "label": "Self-fabric belt",
+        "visible": true,
+        "status": "local",
+        "reason": "matching fabric waist belt passing through loops with front buckle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              574,
+              387,
+              645
+            ],
+            "marker": [
+              255,
+              614
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              175,
+              514,
+              335,
+              706
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              613,
+              574,
+              868,
+              639
+            ],
+            "marker": [
+              740,
+              608
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              660,
+              510,
+              820,
+              702
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": true,
+        "status": "local",
+        "reason": "plain cloth tab with a single snap fastening across the front of the collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              216,
+              199,
+              268,
+              237
+            ],
+            "marker": [
+              240,
+              219
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              216,
+              200,
+              268,
+              236
+            ],
+            "refined": true,
+            "crop": [
+              162,
+              122,
+              322,
+              314
+            ],
+            "crop_garment": 0.879
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "waxed-cotton-jacket",
+        "tells": [
+          {
+            "feature": "stand collar with throat tab instead of fold-down collar",
+            "component_id": "stand-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              124,
+              323,
+              248
+            ],
+            "marker": [
+              295,
+              215
+            ],
+            "crop": [
+              176,
+              86,
+              342,
+              286
+            ],
+            "crop_garment": 0.699,
+            "crop_shared_with": [
+              "safari-jacket/closed stand collar"
+            ]
+          },
+          {
+            "feature": "slanted pocket high on the left chest",
+            "component_id": "slanted-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              337,
+              383,
+              505
+            ],
+            "marker": [
+              336,
+              425
+            ],
+            "crop": [
+              244,
+              312,
+              426,
+              530
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "m-65-field-jacket/slanted top-left chest pocket",
+              "safari-jacket/slanted chest pocket"
+            ]
+          },
+          {
+            "feature": "buckled waist belt",
+            "component_id": "self-belt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              574,
+              387,
+              645
+            ],
+            "marker": [
+              255,
+              614
+            ],
+            "crop": [
+              175,
+              514,
+              335,
+              706
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "m-65-field-jacket/buckled waist belt"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-field-jacket",
+        "tells": [
+          {
+            "feature": "slanted top-left chest pocket",
+            "component_id": "slanted-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              337,
+              383,
+              505
+            ],
+            "marker": [
+              336,
+              425
+            ],
+            "crop": [
+              244,
+              312,
+              426,
+              530
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "waxed-cotton-jacket/slanted pocket high on the left chest",
+              "safari-jacket/slanted chest pocket"
+            ]
+          },
+          {
+            "feature": "buckled waist belt",
+            "component_id": "self-belt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              574,
+              387,
+              645
+            ],
+            "marker": [
+              255,
+              614
+            ],
+            "crop": [
+              175,
+              514,
+              335,
+              706
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "waxed-cotton-jacket/buckled waist belt"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "safari-jacket",
+        "tells": [
+          {
+            "feature": "closed stand collar",
+            "component_id": "stand-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              124,
+              323,
+              248
+            ],
+            "marker": [
+              295,
+              215
+            ],
+            "crop": [
+              176,
+              86,
+              342,
+              286
+            ],
+            "crop_garment": 0.699,
+            "crop_shared_with": [
+              "waxed-cotton-jacket/stand collar with throat tab instead of fold-down collar"
+            ]
+          },
+          {
+            "feature": "slanted chest pocket",
+            "component_id": "slanted-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              337,
+              383,
+              505
+            ],
+            "marker": [
+              336,
+              425
+            ],
+            "crop": [
+              244,
+              312,
+              426,
+              530
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "waxed-cotton-jacket/slanted pocket high on the left chest",
+              "m-65-field-jacket/slanted top-left chest pocket"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.5,
+      "usage": {
+        "prompt": 4432,
+        "output": 1278,
+        "thinking": 7276
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black waxed cotton over the whole jacket: body, sleeves, stand collar and throat strap, the four flapped bellows pockets, storm flap, cuff tabs and the self-fabric belt. Brass press studs. Belt buckle as drawn, neutral. The check cotton lining showing inside the neck: colours not named; never on the outside. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black."
+      },
+      {
+        "field": "summary",
+        "quote": "in dark waxed cotton"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Usually black with brass press studs"
+      },
+      {
+        "field": "components.json:self-belt",
+        "quote": "Belt cut from the jacket's own cloth"
+      }
+    ]
+  }
+}

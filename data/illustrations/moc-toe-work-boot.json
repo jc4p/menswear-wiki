@@ -1,0 +1,745 @@
+{
+  "garment_id": "moc-toe-work-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the pull loop at the back of the shaft. Make the sole a flat wedge sole: one smooth, flat-bottomed rubber wedge from heel to toe with no separate heel and no tread bumps on the bottom edge."
+  ],
+  "status": "approved",
+  "notes": "checked: 6in shaft, U-shaped moc-toe seam (both views), open lacing, welted flat wedge sole with no separate heel, triple-stitched seams; removed invented back pull loop",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9949
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          111,
+          196,
+          592,
+          807
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          653,
+          56,
+          851,
+          944
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "matte reddish-brown oiled work leather with pull-up shading throughout the upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              420,
+              360,
+              535,
+              520
+            ],
+            "marker": [
+              475,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              398,
+              326,
+              558,
+              554
+            ],
+            "crop_garment": 0.99
+          }
+        ]
+      },
+      {
+        "id": "corrected-grain-leather",
+        "kind": "fabric",
+        "label": "Corrected-grain leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper shows matte oiled leather rather than glossy corrected-grain leather",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "flat stitched leather welt strip runs around the perimeter between upper and sole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              410,
+              676,
+              535,
+              712
+            ],
+            "marker": [
+              460,
+              694
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              125,
+              650,
+              583,
+              746
+            ],
+            "refined": true,
+            "crop": [
+              392,
+              580,
+              552,
+              808
+            ],
+            "crop_garment": 0.88
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              695,
+              71,
+              800,
+              132
+            ],
+            "marker": [
+              747,
+              87
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              74,
+              840,
+              480
+            ],
+            "refined": true,
+            "crop": [
+              668,
+              22,
+              828,
+              249
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "storm-welt",
+        "kind": "construction",
+        "label": "Storm welt",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "flat Goodyear welt shown without a raised ridge curving up against the upper",
+        "placements": []
+      },
+      {
+        "id": "wedge-sole",
+        "kind": "sole",
+        "label": "Wedge sole",
+        "visible": true,
+        "status": "local",
+        "reason": "continuous pale flat-bottomed rubber wedge sole from toe to heel with no separate heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              119,
+              668,
+              583,
+              790
+            ],
+            "marker": [
+              430,
+              748
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              119,
+              665,
+              583,
+              790
+            ],
+            "refined": true,
+            "crop": [
+              247,
+              570,
+              470,
+              888
+            ],
+            "crop_garment": 0.676
+          }
+        ]
+      },
+      {
+        "id": "moc-toe",
+        "kind": "toe",
+        "label": "Moc toe",
+        "visible": true,
+        "status": "local",
+        "reason": "raised U-shaped stitched apron seam around the top of the toe box",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              154,
+              536,
+              286,
+              625
+            ],
+            "marker": [
+              215,
+              604
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              139,
+              465,
+              301,
+              696
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              686,
+              141,
+              807,
+              385
+            ],
+            "marker": [
+              747,
+              152
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              635,
+              104,
+              858,
+              422
+            ],
+            "crop_garment": 0.701
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "separate eyelet panels sewn on top of the vamp with criss-cross laces and speed hooks",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              272,
+              294,
+              428,
+              563
+            ],
+            "marker": [
+              355,
+              435
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              274,
+              290,
+              435,
+              575
+            ],
+            "refined": true,
+            "crop": [
+              227,
+              259,
+              473,
+              609
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              392,
+              798,
+              632
+            ],
+            "marker": [
+              748,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              680,
+              371,
+              818,
+              645
+            ],
+            "refined": true,
+            "crop": [
+              639,
+              356,
+              859,
+              668
+            ],
+            "crop_garment": 0.709
+          }
+        ]
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": true,
+        "status": "local",
+        "reason": "three parallel rows of heavy stitching along the quarter-to-vamp seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              330,
+              592,
+              396,
+              665
+            ],
+            "marker": [
+              365,
+              618
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              284,
+              591,
+              415,
+              699
+            ],
+            "refined": true,
+            "crop": [
+              283,
+              515,
+              443,
+              742
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              804,
+              425,
+              826,
+              515
+            ],
+            "marker": [
+              814,
+              470
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              805,
+              384,
+              827,
+              575
+            ],
+            "refined": true,
+            "crop": [
+              735,
+              356,
+              895,
+              584
+            ],
+            "crop_garment": 0.639
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "moccasin-boot",
+        "tells": [
+          {
+            "feature": "U-shaped moc-toe seam sitting only on top of the toe",
+            "component_id": "moc-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              686,
+              141,
+              807,
+              385
+            ],
+            "marker": [
+              747,
+              152
+            ],
+            "crop": [
+              635,
+              104,
+              858,
+              422
+            ],
+            "crop_garment": 0.701,
+            "crop_shared_with": [
+              "desert-boot/U-shaped stitched seam on the toe",
+              "logger-boot/U-shaped stitched moc-toe seam"
+            ]
+          },
+          {
+            "feature": "Goodyear welt stitched around the sole edge",
+            "component_id": "goodyear-welt",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              125,
+              650,
+              583,
+              746
+            ],
+            "marker": [
+              460,
+              694
+            ],
+            "crop": [
+              316,
+              573,
+              492,
+              823
+            ],
+            "crop_garment": 0.84,
+            "crop_shared_with": [
+              "wallabee/Goodyear-welted edge above the wedge sole",
+              "desert-boot/Goodyear welt around the sole perimeter"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "wallabee",
+        "tells": [
+          {
+            "feature": "tall work-boot shaft",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              380,
+              212,
+              578,
+              680
+            ],
+            "marker": [
+              495,
+              370
+            ],
+            "crop": [
+              329,
+              235,
+              629,
+              661
+            ],
+            "crop_garment": 0.671,
+            "crop_shared_with": [
+              "desert-boot/taller boot shaft",
+              "logger-boot/shorter 6-inch shaft height"
+            ]
+          },
+          {
+            "feature": "many eyelets and speed hooks along the open lacing",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              274,
+              290,
+              435,
+              575
+            ],
+            "marker": [
+              355,
+              435
+            ],
+            "crop": [
+              224,
+              247,
+              485,
+              618
+            ],
+            "crop_garment": 0.593
+          },
+          {
+            "feature": "Goodyear-welted edge above the wedge sole",
+            "component_id": "goodyear-welt",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              125,
+              650,
+              583,
+              746
+            ],
+            "marker": [
+              460,
+              694
+            ],
+            "crop": [
+              316,
+              573,
+              492,
+              823
+            ],
+            "crop_garment": 0.84,
+            "crop_shared_with": [
+              "moccasin-boot/Goodyear welt stitched around the sole edge",
+              "desert-boot/Goodyear welt around the sole perimeter"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "desert-boot",
+        "tells": [
+          {
+            "feature": "taller boot shaft",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              380,
+              212,
+              578,
+              680
+            ],
+            "marker": [
+              495,
+              370
+            ],
+            "crop": [
+              329,
+              235,
+              629,
+              661
+            ],
+            "crop_garment": 0.671,
+            "crop_shared_with": [
+              "wallabee/tall work-boot shaft",
+              "logger-boot/shorter 6-inch shaft height"
+            ]
+          },
+          {
+            "feature": "U-shaped stitched seam on the toe",
+            "component_id": "moc-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              686,
+              141,
+              807,
+              385
+            ],
+            "marker": [
+              747,
+              152
+            ],
+            "crop": [
+              635,
+              104,
+              858,
+              422
+            ],
+            "crop_garment": 0.701,
+            "crop_shared_with": [
+              "moccasin-boot/U-shaped moc-toe seam sitting only on top of the toe",
+              "logger-boot/U-shaped stitched moc-toe seam"
+            ]
+          },
+          {
+            "feature": "Goodyear welt around the sole perimeter",
+            "component_id": "goodyear-welt",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              125,
+              650,
+              583,
+              746
+            ],
+            "marker": [
+              460,
+              694
+            ],
+            "crop": [
+              316,
+              573,
+              492,
+              823
+            ],
+            "crop_garment": 0.84,
+            "crop_shared_with": [
+              "moccasin-boot/Goodyear welt stitched around the sole edge",
+              "wallabee/Goodyear-welted edge above the wedge sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "logger-boot",
+        "tells": [
+          {
+            "feature": "U-shaped stitched moc-toe seam",
+            "component_id": "moc-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              686,
+              141,
+              807,
+              385
+            ],
+            "marker": [
+              747,
+              152
+            ],
+            "crop": [
+              635,
+              104,
+              858,
+              422
+            ],
+            "crop_garment": 0.701,
+            "crop_shared_with": [
+              "moccasin-boot/U-shaped moc-toe seam sitting only on top of the toe",
+              "desert-boot/U-shaped stitched seam on the toe"
+            ]
+          },
+          {
+            "feature": "flat wedge sole with no separate heel",
+            "component_id": "wedge-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              119,
+              665,
+              583,
+              790
+            ],
+            "marker": [
+              430,
+              748
+            ],
+            "crop": [
+              243,
+              565,
+              471,
+              890
+            ],
+            "crop_garment": 0.677
+          },
+          {
+            "feature": "shorter 6-inch shaft height",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              380,
+              212,
+              578,
+              680
+            ],
+            "marker": [
+              495,
+              370
+            ],
+            "crop": [
+              329,
+              235,
+              629,
+              661
+            ],
+            "crop_garment": 0.671,
+            "crop_shared_with": [
+              "wallabee/tall work-boot shaft",
+              "desert-boot/taller boot shaft"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 59.6,
+      "usage": {
+        "prompt": 4503,
+        "output": 1425,
+        "thinking": 6713
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (moc-toe apron, vamp, quarters, shaft and heel counter) in oiled orange-brown (reddish-orange 'Oro Russet') leather. Flat wedge sole in white. Welt and stitching as drawn, neutral. Laces and eyelets as drawn, neutral. Inside of the shaft opening as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "It looks best in oiled orange-brown leather on a white wedge"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "reddish-orange 'Oro Russet' oil-tanned leather with a white Traction Tred wedge sole"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Orange-brown is the best"
+      }
+    ]
+  }
+}

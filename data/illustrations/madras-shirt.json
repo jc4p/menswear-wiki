@@ -1,0 +1,396 @@
+{
+  "garment_id": "madras-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "On the back view, replace the long tapering pleat lines and grey shading below the yoke with a short box pleat: two parallel vertical fold lines about 2 cm apart at center back, starting at the yoke seam and running down about 8 cm. Keep the small locker loop at the yoke seam above it."
+  ],
+  "status": "approved",
+  "notes": "checked: button-down collar with button points, CF button placket, 1 open patch pocket on L chest, button cuffs with sleeve plackets, shirttail hem, back yoke, locker loop, short CB pleat (shortened by edit). Plaid shown as light grid.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9972
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          43,
+          56,
+          491,
+          946
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          509,
+          56,
+          957,
+          946
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-down-collar",
+        "kind": "collar",
+        "label": "Button-down collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Point collar with small buttons securing the tips on the front and collar visible at back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              69,
+              327,
+              232
+            ],
+            "marker": [
+              296,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              206,
+              71,
+              328,
+              232
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              37,
+              346,
+              264
+            ],
+            "crop_garment": 0.751
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              69,
+              796,
+              136
+            ],
+            "marker": [
+              733,
+              103
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              671,
+              71,
+              795,
+              135
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              0,
+              813,
+              228
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length buttoned center-front placket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              173,
+              279,
+              905
+            ],
+            "marker": [
+              267,
+              467
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              187,
+              426,
+              347,
+              654
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Open chest patch pocket with angled bottom corners and no flap",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              298,
+              342,
+              371,
+              486
+            ],
+            "marker": [
+              334,
+              414
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              254,
+              300,
+              414,
+              528
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "madras",
+        "kind": "fabric",
+        "label": "Madras",
+        "visible": true,
+        "status": "global",
+        "reason": "Multicoloured woven plaid pattern across the entire shirt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              340,
+              246,
+              560
+            ],
+            "marker": [
+              199,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              98,
+              307,
+              300,
+              593
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style barrel cuffs with button closures shown on the back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              418,
+              803,
+              482,
+              893
+            ],
+            "marker": [
+              450,
+              848
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              349,
+              696,
+              509,
+              924
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              803,
+              581,
+              893
+            ],
+            "marker": [
+              548,
+              848
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              497,
+              704,
+              657,
+              931
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved hem dipping longer at center front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              846,
+              398,
+              930
+            ],
+            "marker": [
+              200,
+              894
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              171,
+              772,
+              331,
+              1000
+            ],
+            "crop_garment": 0.664
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              846,
+              864,
+              930
+            ],
+            "marker": [
+              733,
+              918
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              653,
+              772,
+              813,
+              1000
+            ],
+            "crop_garment": 0.67
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "flannel-shirt",
+        "tells": []
+      },
+      {
+        "garment_id": "gingham-shirt",
+        "tells": [
+          {
+            "feature": "Uneven multicoloured plaid pattern rather than regular even squares",
+            "component_id": "madras",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              340,
+              246,
+              560
+            ],
+            "marker": [
+              199,
+              450
+            ],
+            "crop": [
+              98,
+              307,
+              300,
+              593
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 44.9,
+      "usage": {
+        "prompt": 4142,
+        "output": 718,
+        "thinking": 5452
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole shirt (body, sleeves, collar, placket, pocket, cuffs, back yoke and locker loop) in a faded madras plaid of navy, rust and green on light cotton, following the plaid lines already in the drawing; keep the plaid regular in repeat but with uneven stripe widths, colours soft and washed rather than bright, one colour dominating. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.fine_to_change[3]",
+        "quote": "faded navy, rust and green plaids are easier to wear than candy pink and lime"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Pick a plaid with one dominant colour, ideally faded or washed"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A plaid of several colours and uneven stripe widths"
+      },
+      {
+        "field": "summary",
+        "quote": "washed until the colours soften"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "garment_id": "m-1942-paratrooper-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:19:22+00:00",
+  "seconds": 72.8,
+  "usage": {
+    "prompt": 835,
+    "output": 2860,
+    "thinking": 4046
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "variants[3] Reproductions",
+      "verdict": "contradicted",
+      "finding": "Originals are indeed rare and expensive, and reenactor suppliers (WWII Impressions, What Price Glory, and At The Front) sell OD #3 cotton twill copies of the M-1942 paratrooper trousers in both plain and Normandy-style canvas-reinforced versions. However, Buzz Rickson's official catalog reproduces the M-42 Parachute Jumper Coat (Lot No. BR14830), not the M-42 paratrooper trousers, and Put This On's 2015 writeup likewise cited Buzz Rickson's only for the jacket while noting What Price Glory offered matching pants.",
+      "suggested_text": "Originals are rare and expensive, as the trousers were often worn out in combat or postwar civilian use. Reenactor suppliers (At The Front, WWII Impressions, What Price Glory) make close copies in OD #3 cotton twill, sold both plain and with Normandy-style canvas reinforcements; Japanese heritage makers such as Buzz Rickson's have reproduced the matching M-42 jump coat rather than the trousers.",
+      "evidence": [
+        {
+          "title": "Lot No. BR14830 / COAT, PARACHUTE JUMPER “BUZZ RICKSON MFG. CO.”",
+          "url": "https://www.buzzricksons.jp/news/3202/",
+          "kind": "maker",
+          "says": "Official Buzz Rickson's catalog lists the M-42 Coat, Parachute Jumper (Lot No. BR14830), with no corresponding M-42 paratrooper jump trousers in its pants lineup."
+        },
+        {
+          "title": "Trousers, Jumper, Parachute, OL – WWII Impressions, Inc.",
+          "url": "https://www.wwiiimpressions.com/products/755",
+          "kind": "maker",
+          "says": "Replicates the M-42 paratrooper trousers in 100% cotton twill dyed OD #3, offered in both the standard unreinforced Quartermaster (QM) model and the canvas-reinforced Overlord (OL) model."
+        },
+        {
+          "title": "US M42 Paratrooper Trousers | OM.com - What Price Glory",
+          "url": "https://onlinemilitaria.com/products/2308-us-m42-paratrooper-trousers/",
+          "kind": "maker",
+          "says": "Offers reproductions of the M1942 Trousers, Parachute Jumper in 100% cotton twill in OD #3 (sold in both standard and reinforced versions), copying original bar tacks and double-needle construction."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[4] 2010s-2020s Heritage menswear and the cargo revival",
+      "verdict": "disputed",
+      "finding": "Put This On (2015) did recommend What Price Glory's inexpensive M-42 jump jacket and matching pants for casual wear alongside Buzz Rickson's higher-end repro, but Buzz Rickson's only produced the M-42 coat rather than the full suit. For the 2020s cargo revival, Heddels (2022, 2023) documents the resurgence of military cargo pants—including Japanese repros and contemporary designer pairs with gusseted cargo pockets and drawstring hems—but links the trend broadly to Y2K nostalgia, Japanese 'Cityboy' styling, and military surplus cargos rather than specifically to M-42 airborne trousers.",
+      "suggested_text": "During the 2010s heritage menswear boom, menswear writers recommended reenactor reproductions of the M-42 uniform (alongside Japanese repro makers' versions of the M-42 jump coat) for casual everyday wear. When cargo pants returned to fashion in the early 2020s via Y2K nostalgia and looser silhouettes, contemporary and designer versions drew on military utility details—including flapped bellows thigh pockets and drawstring hems—descended from WWII airborne and postwar field trousers.",
+      "evidence": [
+        {
+          "title": "The M-42 “Jump Jacket” – Put This On",
+          "url": "https://www.putthison.com/the-m-42-jump-jacket-weve-covered-a-lot-of/",
+          "kind": "writeup",
+          "says": "Recommends the M-42 jacket for casual wear over blue jeans, citing Buzz Rickson's ~$400 repro jacket and What Price Glory's $75 version, noting 'you can even buy matching pants' from WPG."
+        },
+        {
+          "title": "Packing Away the History of Cargo Pants - Heddels",
+          "url": "https://www.heddels.com/2023/09/packing-away-the-history-of-cargo-pants/",
+          "kind": "writeup",
+          "says": "Traces cargo pants' renewed relevance in the 2010s–2020s through the Japanese 'Cityboy' aesthetic, military surplus, and high-end repros such as Buzz Rickson's."
+        },
+        {
+          "title": "Arpenteur's Tera P Are The Casual Wool Pants Of Dreams - Heddels",
+          "url": "https://www.heddels.com/2022/10/arpenteurs-tera-p-casual-wool-pants-dreams/",
+          "kind": "writeup",
+          "says": "Highlights a 2022 contemporary designer cargo trouser featuring a gusseted cargo pocket and a drawstring hem for styling versatility."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "id": "club-collar-shirt",
+  "name": "Club Collar Shirt",
+  "aka": [
+    "round collar shirt",
+    "rounded collar shirt",
+    "penny collar shirt",
+    "golf collar"
+  ],
+  "category": "shirt",
+  "type": "dress-shirts",
+  "lineage": [
+    "tailoring",
+    "dress"
+  ],
+  "style_tags": [
+    "tailored",
+    "ivy",
+    "preppy",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 4,
+  "summary": "A dress shirt whose collar ends are rounded instead of pointed. Borrowed from the Eton schoolboy collar, it was a standard men's collar in the early 1900s, a New Haven favourite pinned under the tie into the 1960s, and came back in the 2010s. Kept short, soft and pinned, it is the easiest way to make a shirt and tie look less like standard issue.",
+  "era": {
+    "start_year": 1860,
+    "end_year": null,
+    "text": "The round-cornered collar was a schoolboy collar first: Eton College's archives say junior boys wore the 'Eton collar' from about 1850. Ivy-history writer Marc Chevalier dates the men's round (golf or club) collar to the 1860s, with its peak and most variations in the 1900s and 1910s; Drake's dates its popularisation at Eton to the 1870s. It stayed common on detachable and then attached collars through the 1920s and 30s, lasted in Ivy dress into the 1960s, faded after that, and is still made.",
+    "sources": [
+      "eton-school-dress",
+      "ivy-style-chevalier",
+      "drakes-easyday",
+      "edwards-read-suit"
+    ],
+    "confidence": "disputed",
+    "note": "No primary source dates the first rounded men's collar. Eton College Collections says junior boys wore the Eton collar 'from about 1850'; Marc Chevalier (Ivy Style) says the round collar style 'originated in the 1860s'; Drake's says the club collar was 'first popularised in the 1870s' at Eton. 1860 follows Chevalier, the earliest specific claim for a men's collar, but none of these cite period evidence."
+  },
+  "origin": {
+    "text": "No single maker invented it. The shape is borrowed from the Eton collar: the broad, stiff, white collar with rounded corners that Eton schoolboys wore turned down over their jackets in the Victorian era. Shirt and collar makers put the same rounded corners on ordinary men's turndown collars, first as starched detachable collars and later sewn onto soft shirts. The usual story that Etonians rounded off their collar points to mark themselves as a 'club' apart from other schools, which gave the collar its name, is told by makers and style writers but none of them cite any evidence for it.",
+    "sources": [
+      "konop-shirt-book",
+      "eton-school-dress",
+      "flusser-clothes",
+      "drakes-easyday"
+    ],
+    "confidence": "secondary",
+    "note": "Konop's Shirt Book says the rounded collar was 'inspired by' the wide lay-down Eton collar with round corners; Flusser and Drake's say it was first popularised at Eton. The 'club membership' naming story comes from Drake's and style blogs and is best treated as lore."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "At Eton it was part of what junior boys wore with a short black jacket and black tie, a convention set by the boys themselves and only written into official rules in 1964. As a men's collar it was a dressy collar worn with a tie, often starched, and by the 1930s often held closed under the tie knot with a collar pin.",
+    "sources": [
+      "eton-school-dress",
+      "flusser-clothes",
+      "edwards-read-suit"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 45,
+    "max_f": 85,
+    "note": "A cotton poplin or broadcloth dress shirt is light. On its own it suits about 65-85 °F. Down to the mid-40s °F wear it the period way: under a waistcoat or sweater and a tweed or flannel suit, with an overcoat on top."
+  },
+  "components": {
+    "collar": [
+      "club-collar"
+    ],
+    "closure": [
+      "button-front"
+    ],
+    "fabric": [
+      "cotton-poplin"
+    ],
+    "cuff": [
+      "button-cuff",
+      "french-cuff"
+    ],
+    "hem": [
+      "shirttail-hem"
+    ],
+    "detail": [
+      "collar-pin"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Detachable starched club collar",
+      "years": "1860s-1930s",
+      "differences": "A separate stiff collar with rounded ends, fixed with front and back studs to a collarless shirt. Because the front stud holds all the layers together it is always worn buttoned to the top, with or without a tie.",
+      "sources": [
+        "gg-peaky",
+        "ivy-style-chevalier"
+      ],
+      "confidence": "secondary",
+      "short_name": "Detachable club collar",
+      "swatch": []
+    },
+    {
+      "name": "Soft attached club collar",
+      "years": "1920s-present",
+      "differences": "The rounded collar sewn onto the shirt and left soft or lightly lined. Marc Chevalier says this is the only version Ivy-style shirtmakers still offer: relatively short, with soft leaves.",
+      "sources": [
+        "edwards-read-suit",
+        "ivy-style-chevalier",
+        "drakes-easyday"
+      ],
+      "confidence": "secondary",
+      "short_name": "Soft attached collar",
+      "swatch": []
+    },
+    {
+      "name": "Pinned club collar (eyelet collar)",
+      "years": "1930s-present",
+      "differences": "A soft club collar with a safety pin or a bar through the collar under the tie knot, or small eyelets for a barbell pin. The pin lifts the knot and makes the collar arch. Arrow sold one with eyelets for a pin as the Radnor in 1954; J. Press called its version the 'Round Point'. It faded in the 1970s and was again the usual way to wear a club collar in the 2011 revival.",
+      "sources": [
+        "ivy-style-press",
+        "edwards-read-suit",
+        "arrow-radnor-1954",
+        "ivy-style-chevalier",
+        "ivy-style-join-club"
+      ],
+      "confidence": "secondary",
+      "short_name": "Pinned club collar",
+      "swatch": []
+    },
+    {
+      "name": "Contrast-collar club shirt",
+      "years": "1920s-present",
+      "differences": "A white club collar (and often white cuffs) on a striped or coloured body, sometimes called a Winchester shirt. Peaky Blinders, set in the 1920s, revived it in the 2010s.",
+      "sources": [
+        "gg-peaky"
+      ],
+      "confidence": "secondary",
+      "swatch": [
+        {
+          "name": "white",
+          "hex": "#F7F7F2",
+          "from_drawing": false
+        }
+      ]
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1900s-1930s",
+      "scene": "Edwardian and Jazz Age men; the move to soft collars",
+      "text": "Rounded collars were a standard men's style in the early 20th century, first as starched detachable collars and, after the First World War, as soft collars attached to the shirt. Lydia Edwards notes that soft, attached, less formal versions became very popular in the 1930s for men of all ages, especially when pinned.",
+      "sources": [
+        "edwards-read-suit",
+        "konop-shirt-book"
+      ],
+      "confidence": "secondary",
+      "who": "Edwardian and Jazz Age men",
+      "short": "Starched and detachable first; soft and attached after the First World War, especially pinned."
+    },
+    {
+      "decades": "1920s-1960s",
+      "scene": "Ivy League: the pinned 'Round Point' at J. Press and New Haven",
+      "text": "Alan Flusser writes that the club collar \"has been a staple of the Ivy League set\". Richard Press, of the J. Press family, recalls that in New Haven during the Ivy heyday many students passed over the oxford button-down for rounded club collars bought at J. Press, White's or Rosenberg's, secured with a jewelled safety pin or a tab. J. Press called it the Round Point. From the late 1950s the snap-tab collar took over, and the club collar ended up as discount stock in J. Press's cellar in the 1970s.",
+      "sources": [
+        "flusser-clothes",
+        "ivy-style-press"
+      ],
+      "confidence": "secondary",
+      "who": "Ivy League, J. Press",
+      "short": "Many New Haven students chose J. Press's pinned 'Round Point' over the button-down, until the snap-tab."
+    },
+    {
+      "decades": "1950s-1960s",
+      "scene": "Black Ivy",
+      "text": "Jason Jules's Black Ivy (2021), on Black Americans who took up Ivy clothing, shows the painter Charles White in a club collar shirt with a collar pin and foulard tie.",
+      "sources": [
+        "black-ivy"
+      ],
+      "confidence": "secondary",
+      "note": "Only a snippet of the book was seen; the photograph's date was not visible in it.",
+      "who": "Black Ivy",
+      "short": "The painter Charles White in a club collar with a collar pin and foulard tie."
+    },
+    {
+      "decades": "2000s-2010s",
+      "scene": "Slim club-collar shirts from New York designers and the heritage brands",
+      "text": "New York designer Patrik Ervell was, as the San Francisco Chronicle put it in 2011, 'known for giving his shirts a club collar'. After a couple of years of club-collar coverage in Esquire and T Magazine, Brooks Brothers, Ralph Lauren, Rugby and J. Crew all brought out club-collar shirts for spring 2011.",
+      "sources": [
+        "sfgate-ervell",
+        "ivy-style-join-club"
+      ],
+      "confidence": "secondary",
+      "who": "New York designers, heritage brands",
+      "short": "Patrik Ervell was known for it; the heritage brands followed for spring 2011."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Peaky Blinders and the 1920s revival",
+      "text": "Peaky Blinders (from 2013) put 1920s dress on television, with short club collars, often detachable, buttoned to the top and worn without a tie, plus white-collared striped shirts and collar bars. It helped revive collar bars and the white-collared Winchester shirt. Makers such as Drake's now sell soft club collars as a smart-casual shirt to wear with a blazer and flannels.",
+      "sources": [
+        "gg-peaky",
+        "drakes-easyday"
+      ],
+      "confidence": "secondary",
+      "who": "Peaky Blinders",
+      "short": "Short club collars buttoned up with no tie; helped revive collar bars and Winchester shirts."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "detachable-collar-shirt",
+      "relation": "predecessor",
+      "note": "The earliest round collars were detachable starched collars; softer attached collars took over in the 1920s and 1930s.",
+      "sources": [
+        "ivy-style-chevalier",
+        "gg-peaky",
+        "edwards-read-suit"
+      ]
+    },
+    {
+      "garment_id": "tab-collar-shirt",
+      "relation": "sibling",
+      "note": "The other Ivy answer to the button-down. Richard Press says J. Press's snap-tab collar overtook the pinned club collar from the late 1950s.",
+      "sources": [
+        "ivy-style-press"
+      ]
+    },
+    {
+      "garment_id": "brooks-brothers-ocbd",
+      "relation": "sibling",
+      "note": "In New Haven, Richard Press recalls, many students passed over the oxford button-down for the pinned club collar.",
+      "sources": [
+        "ivy-style-press"
+      ]
+    },
+    {
+      "garment_id": "point-collar-dress-shirt",
+      "relation": "successor",
+      "note": "At J. Press in the 1970s the plain point collar replaced the club and tab collars as the popular non-button-down shirt.",
+      "sources": [
+        "ivy-style-press"
+      ]
+    },
+    {
+      "garment_id": "wing-collar-shirt",
+      "relation": "sibling",
+      "note": "Senior boys at Eton wore the winged 'stick-up' collar while junior boys wore the round Eton collar.",
+      "sources": [
+        "eton-school-dress"
+      ]
+    },
+    {
+      "garment_id": "spread-collar-dress-shirt",
+      "relation": "sibling",
+      "note": "The same dress shirt with sharp, wide-set collar points instead of rounded ends; Wikipedia's dress-shirt article lists both among the standard collar styles.",
+      "sources": [
+        "wiki-dress-shirt"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "white-bucks",
+      "note": "New Haven students in the 1950s Ivy heyday: Richard Press recalls 'guys in dirty white bucks' choosing rounded club collars over the button-down.",
+      "sources": [
+        "ivy-style-press"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "note": "A Princeton student photographed in 1954 wore his pinned club collar with khakis.",
+      "sources": [
+        "ivy-style-join-club"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "penny-loafer",
+      "note": "The same 1954 Princeton student wore beaten-up penny loafers with his pinned club collar and khakis.",
+      "sources": [
+        "ivy-style-join-club"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "waistcoat",
+      "note": "Peaky Blinders (2010s): the characters wear short club collars under three-piece suits with high-buttoning single-breasted waistcoats.",
+      "sources": [
+        "gg-peaky"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "navy-blazer",
+      "note": "Drake's suggests its soft club collar today as a smart-casual shirt with a navy blazer.",
+      "sources": [
+        "drakes-easyday"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "grey-flannels",
+      "note": "Drake's pairs the club collar with grey flannels and a navy blazer for a modern collegiate look.",
+      "sources": [
+        "drakes-easyday"
+      ],
+      "confidence": "anecdotal"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "spread-collar-dress-shirt",
+      "how_to_tell_apart": "Look at the collar ends. A club collar's ends are curved like the edge of a coin; a spread or point collar ends in sharp corners. Today's club collars are also usually fairly short.",
+      "sources": [
+        "konop-shirt-book",
+        "ivy-style-chevalier"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Sharp corners** set wide apart, not curved like the edge of a coin.",
+      "tell_component": "spread-collar"
+    },
+    {
+      "garment_id": "tab-collar-shirt",
+      "how_to_tell_apart": "Both are worn with the collar drawn together under the tie. Lift the tie: a tab collar has two small cloth tabs that snap or button behind the knot and pointed ends; a pinned club collar has a pin or bar through the collar, or two small eyelets, and rounded ends.",
+      "sources": [
+        "ivy-style-press",
+        "ivy-style-chevalier"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Cloth tabs behind the knot** and pointed collar ends.",
+      "tell_component": "tab-collar"
+    },
+    {
+      "garment_id": "detachable-collar-shirt",
+      "how_to_tell_apart": "Many detachable collars were club-shaped, so look at the neckband instead. A detachable-collar shirt has a plain band with stud holes and the collar comes off; an attached club collar is sewn to the band.",
+      "sources": [
+        "gg-peaky",
+        "ivy-style-chevalier"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A plain neckband with stud holes**; the collar comes off.",
+      "tell_component": "tunic-neckband"
+    }
+  ],
+  "notable_makers": [
+    "Cluett, Peabody & Co. (Arrow)",
+    "J. Press",
+    "Brooks Brothers",
+    "Ralph Lauren",
+    "J. Crew",
+    "Drake's",
+    "Patrik Ervell"
+  ],
+  "sources": [
+    {
+      "key": "eton-school-dress",
+      "kind": "archive",
+      "title": "Celebrating 80 years of School Dress (Eton College Collections, 2024)",
+      "url": "https://collections.etoncollege.com/celebrating-80-years-of-school-dress/"
+    },
+    {
+      "key": "drakes-easyday",
+      "kind": "maker",
+      "title": "Collar Service: A Look at the Easyday Shirt Collection (Drake's)",
+      "url": "https://us.drakes.com/blogs/news/collar-service-a-look-at-the-easyday-shirting-collection"
+    },
+    {
+      "key": "konop-shirt-book",
+      "kind": "book",
+      "title": "The Shirt Book, Carol Konop (1995), p. 14",
+      "url": "https://books.google.com/books?id=NJLxFCvIE-QC&q=%22club+collar%22+Eton+round"
+    },
+    {
+      "key": "flusser-clothes",
+      "kind": "book",
+      "title": "Clothes and the Man: The Principles of Fine Men's Dress, Alan Flusser (1985), p. 78",
+      "url": "https://books.google.com/books?id=JZIQAQAAMAAJ&q=%22club+collar%22+pin+Ivy"
+    },
+    {
+      "key": "edwards-read-suit",
+      "kind": "book",
+      "title": "How to Read a Suit, Lydia Edwards (2020), p. 142",
+      "url": "https://books.google.com/books?id=QOjsEQAAQBAJ&pg=PA142"
+    },
+    {
+      "key": "ivy-style-press",
+      "kind": "writeup",
+      "title": "Golden Years: Hot Under The Collar, Richard Press (Ivy Style)",
+      "url": "https://www.ivy-style.com/golden-years-hot-under-the-collar.html"
+    },
+    {
+      "key": "black-ivy",
+      "kind": "book",
+      "title": "Black Ivy: A Revolt in Style, Jason Jules and Graham Marsh (2021), p. 34",
+      "url": "https://books.google.com/books?id=t0_fP7NQGuIC&q=%22club+collar%22+%22collar+pin%22+Jules+Marsh"
+    },
+    {
+      "key": "gg-peaky",
+      "kind": "writeup",
+      "title": "Menswear Expert Reviews Peaky Blinders (Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/?p=152677"
+    },
+    {
+      "key": "ivy-style-chevalier",
+      "kind": "writeup",
+      "title": "Question Marc, Marc Chevalier (Ivy Style, 2022)",
+      "url": "https://www.ivy-style.com/question-marc.html"
+    },
+    {
+      "key": "sfgate-ervell",
+      "kind": "writeup",
+      "title": "Menswear from Maas & Stacks in S.F.'s Castro (San Francisco Chronicle, 8 May 2011)",
+      "url": "https://www.sfgate.com/style/article/Menswear-from-Maas-Stacks-in-S-F-s-Castro-2372557.php"
+    },
+    {
+      "key": "ivy-style-join-club",
+      "kind": "writeup",
+      "title": "Join The Club: Round Collars Abound This Spring, Christian Chensvold (Ivy Style, 6 March 2011)",
+      "url": "https://www.ivy-style.com/join-the-club-round-collars-abound-this-spring.html"
+    },
+    {
+      "key": "arrow-radnor-1954",
+      "kind": "maker",
+      "title": "Arrow shirts advertisement, Cluett, Peabody & Co. (LIFE, 15 November 1954), p. 62",
+      "url": "https://books.google.com/books?id=YFIEAAAAMBAJ&pg=PA62"
+    },
+    {
+      "key": "wiki-dress-shirt",
+      "kind": "writeup",
+      "title": "Dress shirt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dress_shirt"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Victorian Eton had its own collar. Junior boys wore a broad, stiff white collar with rounded corners, turned down over a short black jacket, a custom the boys set themselves.[^eton-school-dress][^konop-shirt-book] No single maker invented the grown-up version. Shirt and collar makers put the same round corners on ordinary men's collars, first starched and detachable, later sewn to soft shirts.[^konop-shirt-book][^eton-school-dress] Sources disagree on when, from the 1860s to the 1870s.[^ivy-style-chevalier][^drakes-easyday] The story that Etonians rounded their points to mark themselves as a club apart is lore, told without evidence.[^drakes-easyday]\n\nIt was a standard collar in the early 1900s and went soft after the First World War.[^edwards-read-suit][^konop-shirt-book] Then New Haven adopted it. Richard Press recalls students passing over the button-down for a round collar held under the tie with a jewelled safety pin; J. Press sold it as the Round Point.[^ivy-style-press][^flusser-clothes] From the late 1950s the snap-tab took over, and by the 1970s the club collar sat as discount stock in the J. Press cellar.[^ivy-style-press]\n\nIt came back anyway. Brooks Brothers, Ralph Lauren and J. Crew all sold club collars for spring 2011,[^ivy-style-join-club] and Peaky Blinders put short ones on television, buttoned to the top with no tie.[^gg-peaky]",
+    "fit": "Keep the collar short, with the rounded ends close together and tucked inside the jacket lapels. Big round leaves that reach toward the lapels look like a child's Peter Pan collar. A soft, lightly lined collar beats a stiff fused one: the round edge should roll, not sit flat like a card.\n\nCut the body trim but not tight, long enough to stay tucked, since this shirt lives under tailoring. A slim fit suits it; an oversized, untucked version only works in oxford cloth worn open, and in poplin it just looks like a dress shirt a size too big. A detachable reproduction must match its neckband exactly and is always closed at the top.",
+    "wearing": "Wear it with a tie, and pin it. The pin or bar arches the collar and lifts the knot, which a point collar doesn't do; unpinned under a tie, the round ends spread apart and the knot looks lost. Use a small knot in a knit, grenadine or narrow repp tie. A wide tie in a fat knot swamps the short collar. In white or pale blue oxford it belongs under soft, textured tailoring: a tweed [[sport-coat]], a [[navy-blazer]] with [[grey-flannels]], a flannel [[sack-suit]]. Under a sharp, glossy business suit it looks fussy; use a [[point-collar-dress-shirt]] there.\n\nWithout a tie it is softer than any pointed collar and works under a [[crewneck-sweater]] with the round ends showing. Buttoned to the top with no tie gives a clean 1920s line, but only with a short, firm collar; a soft one crumples. Don't stack the old touches: a white contrast collar, a collar bar, a [[waistcoat]] and a cap together is too much. Pick one and keep the rest plain.",
+    "keep": [
+      "Collar ends that are rounded, not pointed.",
+      "A short collar whose ends sit close together, inside the lapels.",
+      "A full button front and long sleeves, cut to be worn with a tie.",
+      "A smooth dress-shirt cloth and a shirttail hem made for tucking."
+    ],
+    "fine_to_change": [
+      "Button cuffs or French cuffs; button cuffs are the more useful, French cuffs push it toward period dress.",
+      "White, pale blue or a fine stripe. A white contrast collar on a striped body is the loudest version, so keep everything around it plain.",
+      "Oxford cloth instead of poplin, which is better for daytime and for wearing without a tie.",
+      "A slimmer body.",
+      "Pin eyelets, a pin straight through the cloth, or no pin if you never wear a tie."
+    ],
+    "no_longer": [
+      "Pointed ends drawn together by snap tabs make it a [[tab-collar-shirt]].",
+      "Sharp points set wide apart make it a [[spread-collar-dress-shirt]].",
+      "Pointed ends that button to the shirt front make it a button-down, like the [[brooks-brothers-ocbd]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Club Collar Shirt",
+      "card_line": "Dress shirt whose collar ends are rounded instead of pointed.",
+      "hero_mode": "rings",
+      "origin_short": "Borrowed from the Eton schoolboy collar: shirt and collar makers put its rounded corners on ordinary men's collars, starched and detachable first, later sewn to soft shirts.",
+      "wear_short": "Keep it short, soft and pinned under a small knot, in white or pale blue oxford, under soft, textured tailoring.",
+      "formality_note": "Dressy, under soft tailoring; fussy under a sharp business suit.",
+      "weather_note": "Light poplin, 65-85°F alone; mid-40s under a waistcoat, tweed and overcoat.",
+      "third_fact_note": "Rounded ends, short and close together, tucked inside the lapels.",
+      "era_note": "Borrowed from the Eton collar by the 1870s; Ivy shirtmakers offer it.",
+      "fit_rule": "A short, soft collar whose round ends sit close together inside the lapels; a trim body that stays tucked.",
+      "wearing_rule": "Pin it under a small knot in a knit, grenadine or narrow repp tie.",
+      "buying_rule": "Short rounded collar ends sitting close together, on a button front cut for a tie. Cuffs and cloth vary.",
+      "signature": "**Rounded collar ends**, short and pinned under the tie.",
+      "anatomy": [
+        {
+          "component_id": "club-collar",
+          "label": "Rounded club collar",
+          "note": "Short, ends close together. Big round leaves look like a child's Peter Pan collar."
+        },
+        {
+          "component_id": "collar-pin",
+          "label": "Collar pin",
+          "note": "A pin or bar under the knot arches the collar and lifts the knot."
+        },
+        {
+          "component_id": "button-cuff",
+          "label": "Button cuffs",
+          "note": "More useful than French cuffs, which push it toward period dress."
+        },
+        {
+          "component_id": "shirttail-hem",
+          "label": "Shirttail hem",
+          "note": "Long enough to stay tucked; this shirt lives under tailoring."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Short collar, ends close",
+          "component_id": "club-collar"
+        },
+        {
+          "label": "Trim body, not tight",
+          "at": {
+            "view": 0,
+            "point": [
+              180,
+              600
+            ]
+          }
+        },
+        {
+          "label": "Long enough to stay tucked",
+          "component_id": "shirttail-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Tie",
+          "works": "Always pinned, with a small knot in a knit, grenadine or narrow repp tie.",
+          "avoid": "A wide tie in a fat knot, or no pin, so the round ends drift apart."
+        },
+        {
+          "slot": "Over it",
+          "works": "Soft, textured tailoring: a tweed [[sport-coat]], a [[navy-blazer]], a flannel [[sack-suit]]; a [[crewneck-sweater]] without a tie.",
+          "avoid": "A sharp, glossy business suit; wear a [[point-collar-dress-shirt]] there."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[grey-flannels]] under a [[navy-blazer]], or the trousers of a flannel [[sack-suit]]."
+        },
+        {
+          "slot": "Colour",
+          "works": "White or pale blue oxford, or a fine stripe.",
+          "avoid": "A white contrast collar, a collar bar, a [[waistcoat]] and a cap together: a period outfit."
+        },
+        {
+          "slot": "Tucked or not",
+          "works": "Tucked, with a tail long enough to stay in: it lives under tailoring."
+        }
+      ],
+      "outfit": [
+        "navy-blazer",
+        "grey-flannels",
+        "penny-loafer"
+      ],
+      "variants_tell": "Early club collars were studded on separately, before soft attached ones, some pinned and some white, took over.",
+      "timeline_origin": {
+        "years": "1860s",
+        "who": "Shirt and collar makers",
+        "short": "The Eton schoolboy collar's rounded corners, put on ordinary men's turndown collars."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Keep the collar short and soft, and pin it."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

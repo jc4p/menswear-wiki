@@ -1,0 +1,69 @@
+{
+  "garment_id": "chukka-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:05:04+00:00",
+  "seconds": 100.2,
+  "usage": {
+    "prompt": 1293,
+    "output": 3225,
+    "thinking": 3803
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "The Oxford English Dictionary (revised 2024) and Merriam-Webster both place the earliest known print use of 'chukka boot' / 'chukka' (as footwear) in 1939 (OED cites the Indianapolis Star, and Esquire's April 1939 issue featured 'Chukka shoes'). Maker records and period menswear press push the style itself to the mid-1930s (Crockett & Jones dates its chukka-only 200 last to 1934, and Apparel Arts illustrated buckskin chukka boots for Spring 1935), whereas the widely repeated 1924 Prince of Wales attribution lacks primary 1924 documentation confirming chukka boots specifically rather than brown suede shoes.",
+      "suggested_text": "The earliest firm evidence for the style and name comes from the mid-to-late 1930s: Northampton maker Crockett & Jones dates its chukka-specific 200 last to 1934, Apparel Arts illustrated buckskin chukka-style boots for spring 1935, and both the Oxford English Dictionary and Merriam-Webster record the first known print uses of 'chukka' / 'chukka boot' in 1939 (the same year Esquire featured 'Chukka shoes'). Secondary menswear histories frequently cite 1924, when the Prince of Wales (later the Duke of Windsor) visited the United States, as the boot's debut in the West, though primary 1924 evidence confirming chukka boots specifically rather than brown suede shoes has not been established. The style has no single originator and remains in continuous production.",
+      "evidence": [
+        {
+          "title": "chukka boot, n. — Oxford English Dictionary (revised 2024)",
+          "url": "https://www.oed.com/dictionary/chukka-boot_n",
+          "kind": "book",
+          "says": "The earliest known use of the noun chukka boot is in the 1930s; OED's earliest evidence is from 1939, in the Indianapolis Star."
+        },
+        {
+          "title": "Chukka — Merriam-Webster Dictionary",
+          "url": "https://www.merriam-webster.com/dictionary/chukka",
+          "kind": "book",
+          "says": "Records the first known use of 'chukka' (for the boot) in 1939."
+        },
+        {
+          "title": "Spring in Your Step: Low-Cut Boots — Crockett & Jones",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH94QxW49vAc8oPFZwMTjunsxaQeAlcto0Raqg7-CyJO_BQm9_R51ZB6ehdLzXyz5vtAWsqM9htMq3jLtbmLLlkjCSH6QJfCJWn0UxPXYr6DkXQou5d0irWj47arRrZ3Hp2EQwSl33KDUXe3UBsMSoXU0tObJgIRR-5McWS33_hzXb7vFal-IG0_hQ==",
+          "kind": "maker",
+          "says": "States that Crockett & Jones's Chukka is lasted on its 200 last, produced in 1934 and kept exclusively for its Chukka boots."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "The Oxford English Dictionary and Merriam-Webster confirm that 'chukka' / 'chukker' (first recorded in English in 1898 for a polo period) derives from Hindi 'chakkar' (Sanskrit 'cakra', circle or turn), and an April 1939 Esquire feature already linked 'Chukka shoes' to India ('originally worn by Indian Maharajahs'). However, no primary evidence documents who first made the boot, whether polo players wore it on or off the field, or whether the Duke of Windsor actually introduced it in 1924; likewise, while Northampton's Hutton Shoe Co. (founded 1933) patented a crepe-soled 'Play-Boy' chukka in 1936, its later trade-press claim to have coined the name 'chukka' is uncorroborated.",
+      "suggested_text": "The name 'chukka' (or 'chukker') comes from the polo term for a period of play, attested in English from 1898 and borrowed from Hindi 'chakkar' (a round or turn). Period press linked the footwear to India from its earliest appearances—Esquire in April 1939 described ankle-high reverse-calf 'Chukka shoes' as 'originally worn by Indian Maharajahs'—and later histories generally attribute its spread to British officers and polo players in India, often crediting the Duke of Windsor with popularizing it in the 1920s. Neither the original maker nor whether the boot was worn during polo matches or only off the field is documented, and competing accounts—including a 1959 trade profile crediting Northampton's Hutton Shoe Company (founded 1933) with coining the name—remain unverified.",
+      "evidence": [
+        {
+          "title": "chukka, n. — Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/chukka_n",
+          "kind": "book",
+          "says": "Chukka is borrowed from Hindi chakar, with earliest English evidence from 1898; chukka boot is recorded from 1939."
+        },
+        {
+          "title": "Esquire Middle East (December 2013, reprinting Esquire April 1939)",
+          "url": "https://www.scribd.com/document/237418018/Esquire-Middle-East-December-2013",
+          "kind": "archive",
+          "says": "Quotes April 1939 Esquire: 'Chukka shoes, of ankle-high reverse calf, were originally worn by Indian Mahara[jahs]. Unlined, with crepe soles, they are one of the most comfortable shoes known to man.'"
+        },
+        {
+          "title": "Nathan Clark obituary — The Guardian (3 July 2011)",
+          "url": "https://www.theguardian.com/theguardian/2011/jul/03/nathan-clark-obituary",
+          "kind": "writeup",
+          "says": "Notes that chukka boots were associated with polo in Egypt and India prior to WWII, when suede was otherwise frowned upon in Britain."
+        }
+      ]
+    }
+  ]
+}

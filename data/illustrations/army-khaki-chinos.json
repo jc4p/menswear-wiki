@@ -1,0 +1,667 @@
+{
+  "garment_id": "army-khaki-chinos",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: high rise flat front, button fly (hidden), slant pockets, watch pocket on wearer's right, double-welt jetted back pockets, belt loops, flat-felled outseams, straight leg, plain hem. Gas flap is internal, not shown.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9957
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          157,
+          68,
+          463,
+          932
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          537,
+          67,
+          843,
+          932
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched front fly placket with waistband button closure",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              113,
+              338,
+              285
+            ],
+            "marker": [
+              321,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              243,
+              112,
+              403,
+              283
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled front side pocket openings",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              402,
+              128,
+              437,
+              261
+            ],
+            "marker": [
+              420,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              340,
+              109,
+              500,
+              280
+            ],
+            "crop_garment": 0.616
+          }
+        ]
+      },
+      {
+        "id": "watch-pocket",
+        "kind": "pocket",
+        "label": "Watch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small horizontal slit pocket below right front waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              220,
+              131,
+              259,
+              152
+            ],
+            "marker": [
+              240,
+              142
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              160,
+              56,
+              320,
+              227
+            ],
+            "crop_garment": 0.705
+          }
+        ]
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of double-welt horizontal slit back pockets",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              582,
+              173,
+              661,
+              196
+            ],
+            "marker": [
+              622,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              542,
+              99,
+              702,
+              270
+            ],
+            "crop_garment": 0.868
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Khaki woven chino cloth throughout the trousers",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              345,
+              400,
+              425,
+              580
+            ],
+            "marker": [
+              385,
+              490
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              281,
+              379,
+              489,
+              601
+            ],
+            "crop_garment": 0.691
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Long front rise from waistband to crotch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              98,
+              348,
+              342
+            ],
+            "marker": [
+              309,
+              305
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              217,
+              139,
+              406,
+              341
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth unpleated front below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              142,
+              412,
+              280
+            ],
+            "marker": [
+              372,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              291,
+              121,
+              459,
+              301
+            ],
+            "crop_garment": 0.889
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Belt loops stitched around front and back waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              351,
+              101,
+              364,
+              155
+            ],
+            "marker": [
+              357,
+              128
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              278,
+              42,
+              438,
+              212
+            ],
+            "crop_garment": 0.734
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              583,
+              84,
+              596,
+              139
+            ],
+            "marker": [
+              589,
+              111
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              524,
+              52,
+              684,
+              223
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Full straight legs running even width to the hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              520,
+              294,
+              890
+            ],
+            "marker": [
+              232,
+              705
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              86,
+              536,
+              403,
+              874
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "flat-felled-seams",
+        "kind": "detail",
+        "label": "Flat-felled seams",
+        "visible": true,
+        "status": "local",
+        "reason": "Double-row topstitched flat-felled outseams and center back seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              166,
+              475,
+              186,
+              625
+            ],
+            "marker": [
+              176,
+              550
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              168,
+              127,
+              195,
+              910
+            ],
+            "refined": true,
+            "crop": [
+              103,
+              465,
+              263,
+              635
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              679,
+              205,
+              696,
+              275
+            ],
+            "marker": [
+              688,
+              238
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              682,
+              134,
+              694,
+              342
+            ],
+            "refined": true,
+            "crop": [
+              608,
+              155,
+              768,
+              325
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "gas-flap",
+        "kind": "detail",
+        "label": "Gas flap",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Internal flap behind the fly is hidden on external views",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under stitched hems with no turn-ups",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              891,
+              451,
+              919
+            ],
+            "marker": [
+              395,
+              907
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              311,
+              779,
+              471,
+              949
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              548,
+              891,
+              661,
+              919
+            ],
+            "marker": [
+              605,
+              907
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              524,
+              779,
+              684,
+              949
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "dickies-874",
+        "tells": [
+          {
+            "feature": "Smooth front leg with no permanent center crease",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              520,
+              294,
+              890
+            ],
+            "marker": [
+              232,
+              705
+            ],
+            "crop": [
+              86,
+              536,
+              403,
+              874
+            ],
+            "crop_garment": 0.6,
+            "crop_shared_with": [
+              "ivy-flat-front-trousers/Fuller straight leg cut rather than a slimmer cropped cut"
+            ]
+          },
+          {
+            "feature": "Button fly front closure instead of a zip fly",
+            "component_id": "button-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              113,
+              338,
+              285
+            ],
+            "marker": [
+              321,
+              205
+            ],
+            "crop": [
+              243,
+              112,
+              403,
+              283
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "ivy-flat-front-trousers",
+        "tells": [
+          {
+            "feature": "Plain stitched hem without turn-ups",
+            "component_id": "plain-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              891,
+              451,
+              919
+            ],
+            "marker": [
+              395,
+              907
+            ],
+            "crop": [
+              311,
+              779,
+              471,
+              949
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "feature": "Fuller straight leg cut rather than a slimmer cropped cut",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              520,
+              294,
+              890
+            ],
+            "marker": [
+              232,
+              705
+            ],
+            "crop": [
+              86,
+              536,
+              403,
+              874
+            ],
+            "crop_garment": 0.6,
+            "crop_shared_with": [
+              "dickies-874/Smooth front leg with no permanent center crease"
+            ]
+          },
+          {
+            "feature": "High waisted rise from waistband to crotch",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              98,
+              348,
+              342
+            ],
+            "marker": [
+              309,
+              305
+            ],
+            "crop": [
+              217,
+              139,
+              406,
+              341
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 81.6,
+      "usage": {
+        "prompt": 4289,
+        "output": 1329,
+        "thinking": 10485
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in matte tan khaki cotton twill: a mid khaki leaning slightly green-yellow, not pale stone and not brownish tan. Waistband, belt loops, pocket welts and fly all the same khaki cloth. The fly button is dull grey zinc metal. The inside of the waistband visible at the top in the same khaki.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Plain, high-waisted trousers in tan cotton twill"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A mid khaki that leans slightly green or yellow, not a pale stone or a brownish tan"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Dense, matte, all-cotton twill with no stretch"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Pre-1942 pairs have dished zinc buttons stamped 'U.S. Army'"
+      }
+    ]
+  }
+}

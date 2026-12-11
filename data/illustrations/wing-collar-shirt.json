@@ -1,0 +1,586 @@
+{
+  "garment_id": "wing-collar-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the attached soft wing collar tuxedo shirt: short stand collar with small folded-down wing tips; pleated bib of narrow vertical pleats either side of the front placket; front of the bib closed with 4 small round shirt studs (no sewn buttons visible on the bib or below it, the placket below the bib is a plain fly front); French cuffs folded back and fastened with cufflinks on both views, with no cuff buttons and no sleeve placket buttons; back view plain with a yoke seam and no pleats.",
+  "edits": [],
+  "status": "approved",
+  "notes": "redrawn as attached soft wing-collar tuxedo shirt. checked: wing collar, pleated bib with studs on bib, plain fly front below bib, French cuffs (no cuff buttons), shirttail hem, plain back with yoke",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9964
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          94,
+          492,
+          906
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          94,
+          957,
+          906
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "wing-collar",
+        "kind": "collar",
+        "label": "Wing collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Short stand collar with small folded-out pointed wing tips at the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              217,
+              110,
+              317,
+              221
+            ],
+            "marker": [
+              248,
+              182
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              217,
+              109,
+              317,
+              222
+            ],
+            "refined": true,
+            "crop": [
+              187,
+              55,
+              347,
+              283
+            ],
+            "crop_garment": 0.649
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              681,
+              110,
+              784,
+              162
+            ],
+            "marker": [
+              732,
+              135
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              682,
+              109,
+              783,
+              161
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              41,
+              812,
+              268
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "detachable-collar",
+        "kind": "collar",
+        "label": "Detachable collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Collar is attached and sewn on with a top button rather than detachable.",
+        "placements": []
+      },
+      {
+        "id": "stud-front",
+        "kind": "closure",
+        "label": "Stud front",
+        "visible": true,
+        "status": "local",
+        "reason": "Four small round shirt studs run down the front placket across the bib.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              264,
+              278,
+              550
+            ],
+            "marker": [
+              267,
+              366
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              187,
+              294,
+              347,
+              521
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              347,
+              278,
+              383
+            ],
+            "marker": [
+              267,
+              365
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              187,
+              251,
+              347,
+              479
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "fly-front",
+        "kind": "closure",
+        "label": "Fly front",
+        "visible": true,
+        "status": "local",
+        "reason": "Plain concealed placket below the bib with no buttons showing.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              568,
+              278,
+              862
+            ],
+            "marker": [
+              267,
+              715
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              187,
+              601,
+              347,
+              829
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, fine plain-weave dress-shirt cloth across the body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              294,
+              600,
+              372,
+              770
+            ],
+            "marker": [
+              333,
+              685
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              253,
+              571,
+              413,
+              799
+            ],
+            "crop_garment": 0.877
+          }
+        ]
+      },
+      {
+        "id": "french-cuff",
+        "kind": "cuff",
+        "label": "French cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide folded-back cuffs fastened with cufflinks and no sewn cuff buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              51,
+              747,
+              115,
+              843
+            ],
+            "marker": [
+              83,
+              795
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              44,
+              653,
+              204,
+              881
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              517,
+              747,
+              580,
+              843
+            ],
+            "marker": [
+              539,
+              792
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              503,
+              644,
+              663,
+              871
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "single-link-cuff",
+        "kind": "cuff",
+        "label": "Single link cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shirt shows folded French cuffs rather than single-layer link cuffs.",
+        "placements": []
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved hem dipping longer at front and back for tucking in.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              813,
+              386,
+              892
+            ],
+            "marker": [
+              200,
+              862
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              171,
+              742,
+              331,
+              970
+            ],
+            "crop_garment": 0.622
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              613,
+              813,
+              852,
+              892
+            ],
+            "marker": [
+              732,
+              882
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              652,
+              742,
+              812,
+              970
+            ],
+            "crop_garment": 0.63
+          }
+        ]
+      },
+      {
+        "id": "marcella-bib",
+        "kind": "detail",
+        "label": "Marcella bib",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front bib has narrow vertical pleats rather than waffle-textured Marcella pique.",
+        "placements": []
+      },
+      {
+        "id": "pleated-bib",
+        "kind": "detail",
+        "label": "Pleated bib",
+        "visible": true,
+        "status": "local",
+        "reason": "Panel of narrow vertical pleats sewn down either side of the upper front placket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              169,
+              339,
+              572
+            ],
+            "marker": [
+              228,
+              365
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              109,
+              452,
+              632
+            ],
+            "crop_garment": 0.781
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              280,
+              495,
+              333,
+              572
+            ],
+            "marker": [
+              306,
+              534
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              226,
+              420,
+              386,
+              647
+            ],
+            "crop_garment": 0.989,
+            "primary_reason": "anatomy close-up distinct from wing-collar, stud-front, fly-front, french-cuff"
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "spread-collar-dress-shirt",
+        "tells": [
+          {
+            "feature": "Short upright wing collar with only the two front tips bent down",
+            "component_id": "wing-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              217,
+              109,
+              317,
+              222
+            ],
+            "marker": [
+              248,
+              182
+            ],
+            "crop": [
+              187,
+              54,
+              347,
+              282
+            ],
+            "crop_garment": 0.645,
+            "crop_shared_with": [
+              "club-collar-shirt/Standing wing collar with small pointed fold-out tips instead of a folded rounded collar",
+              "detachable-collar-shirt/Attached sewn-on wing collar rather than a separate neckband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "club-collar-shirt",
+        "tells": [
+          {
+            "feature": "Standing wing collar with small pointed fold-out tips instead of a folded rounded collar",
+            "component_id": "wing-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              217,
+              109,
+              317,
+              222
+            ],
+            "marker": [
+              248,
+              182
+            ],
+            "crop": [
+              187,
+              54,
+              347,
+              282
+            ],
+            "crop_garment": 0.645,
+            "crop_shared_with": [
+              "spread-collar-dress-shirt/Short upright wing collar with only the two front tips bent down",
+              "detachable-collar-shirt/Attached sewn-on wing collar rather than a separate neckband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "detachable-collar-shirt",
+        "tells": [
+          {
+            "feature": "Attached sewn-on wing collar rather than a separate neckband",
+            "component_id": "wing-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              217,
+              109,
+              317,
+              222
+            ],
+            "marker": [
+              248,
+              182
+            ],
+            "crop": [
+              187,
+              54,
+              347,
+              282
+            ],
+            "crop_garment": 0.645,
+            "crop_shared_with": [
+              "spread-collar-dress-shirt/Short upright wing collar with only the two front tips bent down",
+              "club-collar-shirt/Standing wing collar with small pointed fold-out tips instead of a folded rounded collar"
+            ]
+          },
+          {
+            "feature": "Top collar button instead of a front neckband stud hole",
+            "component_id": "wing-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              194,
+              278,
+              218
+            ],
+            "marker": [
+              267,
+              205
+            ],
+            "crop": [
+              187,
+              92,
+              347,
+              320
+            ],
+            "crop_garment": 0.811
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 59.5,
+      "usage": {
+        "prompt": 4425,
+        "output": 1111,
+        "thinking": 7456
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White cotton over the whole shirt: body, sleeves, wing collar, the pleated bib, placket, French cuffs and back yoke all white. Studs, buttons and links as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "A white evening shirt"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "White cloth."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Choose a plain or fly front in white poplin"
+      }
+    ]
+  }
+}

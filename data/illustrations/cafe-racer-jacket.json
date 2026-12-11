@@ -1,0 +1,568 @@
+{
+  "garment_id": "cafe-racer-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: snap-tab band collar, CF zip, zip chest pocket, 2 zip slash pockets, zip cuffs (visible in back view), no lapels",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9967
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          26,
+          144,
+          493,
+          846
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          147,
+          974,
+          856
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "snap-tab-band-collar",
+        "kind": "collar",
+        "label": "Snap-tab band collar",
+        "visible": true,
+        "status": "local",
+        "reason": "short upright band collar with snap-fastened throat tab at center front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              157,
+              328,
+              268
+            ],
+            "marker": [
+              244,
+              248
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              192,
+              158,
+              327,
+              268
+            ],
+            "refined": true,
+            "crop": [
+              170,
+              118,
+              349,
+              307
+            ],
+            "crop_garment": 0.695
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              672,
+              160,
+              808,
+              215
+            ],
+            "marker": [
+              740,
+              186
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              672,
+              160,
+              807,
+              212
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              102,
+              820,
+              273
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "single exposed metal zipper running straight down center front from collar to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              268,
+              270,
+              793
+            ],
+            "marker": [
+              260,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              441,
+              340,
+              612
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "inner-wind-flap",
+        "kind": "closure",
+        "label": "Inner wind flap",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front zipper is fully closed so any interior wind flap is hidden",
+        "placements": []
+      },
+      {
+        "id": "zip-chest-pocket",
+        "kind": "pocket",
+        "label": "Zip chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "single slanted welt chest pocket with exposed zipper on wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              365,
+              378,
+              424
+            ],
+            "marker": [
+              331,
+              388
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              251,
+              309,
+              411,
+              480
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-slash-pocket",
+        "kind": "pocket",
+        "label": "Zip slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of angled zip-closed hand pockets low on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              135,
+              553,
+              178,
+              708
+            ],
+            "marker": [
+              156,
+              630
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              76,
+              545,
+              236,
+              716
+            ],
+            "crop_garment": 0.932
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is zipped closed so interior lining construction is not shown",
+        "placements": []
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is zipped closed so interior lining is hidden",
+        "placements": []
+      },
+      {
+        "id": "horsehide-leather",
+        "kind": "fabric",
+        "label": "Horsehide leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell horsehide-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              285,
+              235,
+              455
+            ],
+            "marker": [
+              188,
+              370
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              260,
+              291,
+              480
+            ],
+            "crop_garment": 0.991,
+            "crop_shared_with": [
+              "steerhide-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "steerhide-leather"
+        ]
+      },
+      {
+        "id": "steerhide-leather",
+        "kind": "fabric",
+        "label": "Steerhide/cowhide leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell horsehide-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              285,
+              235,
+              455
+            ],
+            "marker": [
+              188,
+              370
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              260,
+              291,
+              480
+            ],
+            "crop_garment": 0.991,
+            "crop_shared_with": [
+              "horsehide-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "horsehide-leather"
+        ]
+      },
+      {
+        "id": "zip-cuff",
+        "kind": "cuff",
+        "label": "Zip cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "short vertical zipper with pull tab at the back of each sleeve end",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              524,
+              691,
+              590,
+              843
+            ],
+            "marker": [
+              560,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              456,
+              662,
+              628,
+              845
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "double-rider-jacket",
+        "tells": [
+          {
+            "feature": "straight center-front zipper instead of an angled asymmetrical zip",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              268,
+              270,
+              793
+            ],
+            "marker": [
+              260,
+              480
+            ],
+            "crop": [
+              180,
+              441,
+              340,
+              612
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "short snap-tab band collar with no lapels",
+            "component_id": "snap-tab-band-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              158,
+              327,
+              268
+            ],
+            "marker": [
+              244,
+              248
+            ],
+            "crop": [
+              172,
+              119,
+              347,
+              307
+            ],
+            "crop_garment": 0.705,
+            "crop_shared_with": [
+              "a-2-flight-jacket/mandarin-style band collar with snap throat latch instead of a point collar"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "racer-jacket",
+        "tells": [
+          {
+            "feature": "plain leather waistband hem instead of a knitted ribbed bottom",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              123,
+              734,
+              396,
+              795
+            ],
+            "marker": [
+              210,
+              768
+            ],
+            "crop": [
+              181,
+              679,
+              341,
+              850
+            ],
+            "crop_garment": 0.679
+          },
+          {
+            "feature": "zipped sleeve cuffs",
+            "component_id": "zip-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              524,
+              691,
+              590,
+              843
+            ],
+            "marker": [
+              560,
+              765
+            ],
+            "crop": [
+              456,
+              662,
+              628,
+              845
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "a-2-flight-jacket/zipped sleeve cuffs instead of knit cuffs"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "a-2-flight-jacket",
+        "tells": [
+          {
+            "feature": "mandarin-style band collar with snap throat latch instead of a point collar",
+            "component_id": "snap-tab-band-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              158,
+              327,
+              268
+            ],
+            "marker": [
+              244,
+              248
+            ],
+            "crop": [
+              172,
+              119,
+              347,
+              307
+            ],
+            "crop_garment": 0.705,
+            "crop_shared_with": [
+              "double-rider-jacket/short snap-tab band collar with no lapels"
+            ]
+          },
+          {
+            "feature": "angled zipped slash pockets instead of low patch pockets",
+            "component_id": "zip-slash-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              135,
+              553,
+              178,
+              708
+            ],
+            "marker": [
+              156,
+              630
+            ],
+            "crop": [
+              76,
+              545,
+              236,
+              716
+            ],
+            "crop_garment": 0.932
+          },
+          {
+            "feature": "zipped sleeve cuffs instead of knit cuffs",
+            "component_id": "zip-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              524,
+              691,
+              590,
+              843
+            ],
+            "marker": [
+              560,
+              765
+            ],
+            "crop": [
+              456,
+              662,
+              628,
+              845
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "racer-jacket/zipped sleeve cuffs"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 50.9,
+      "usage": {
+        "prompt": 4295,
+        "output": 1129,
+        "thinking": 6019
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole jacket (body, sleeves, band collar and snap tab, hem band, back) in black leather with a matte-to-soft sheen. Zips and the collar snap as drawn, neutral. The lining shows only inside the neck opening; its colour is not given, keep neutral there and never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black, and wear it plainly"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "A close, waist-length leather body."
+      }
+    ]
+  }
+}

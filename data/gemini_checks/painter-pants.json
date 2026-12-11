@@ -1,0 +1,69 @@
+{
+  "garment_id": "painter-pants",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:28:23+00:00",
+  "seconds": 93.9,
+  "usage": {
+    "prompt": 1104,
+    "output": 3342,
+    "thinking": 6506
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Primary newspaper archives push the documented record of painters' white overalls back well before 1919–1920: U.S. retail ads list 'painters White overalls jacket and pants' by 1895 (Daily Iowa Capital), 'Painters and plasterers white overalls' by 1898 (Boulder Daily Camera), and 'Painters $1.00 White Overalls' in 1908 (Americus Times-Recorder, Library of Congress). Separate bibless and bibbed styles were already distinguished in print by 1912 (New Zealand Herald) and 1923 (Trove), though the exact date of the modern American waist-only painter's pant remains fuzzy—Dickies itself told InsideHook (2020) it introduced its waist-only painter's pant in the 1970s by pairing its dungaree cut with its unbleached bib-overall fabric.",
+      "suggested_text": "White work overalls for painters are on record in U.S. newspaper advertisements by the 1890s (including 1895 in Iowa and 1898 in Colorado), and period ads distinguished bibless painters' overalls or trousers from bibbed versions by the 1910s–1920s. A 1959 Montgomery Ward catalogue sells 'painters' and carpenters' overalls' with a hammer loop and rule pocket, while Dickies says it introduced its waist-only painter's pant in the 1970s by pairing its dungaree cut with unbleached bib-overall fabric. Still made by Dickies, Stan Ray and many others, for the trade and for fashion.",
+      "evidence": [
+        {
+          "title": "Daily Iowa Capital, June 7, 1895, p. 8",
+          "url": "https://newspaperarchive.com/daily-iowa-capital-jun-07-1895-p-8/",
+          "kind": "archive",
+          "says": "Advertises 'painters White overalls jacket and pants per suit. 30c' in Des Moines, Iowa."
+        },
+        {
+          "title": "Americus Times-Recorder (Americus, Ga.), December 13, 1908 — Library of Congress",
+          "url": "https://www.loc.gov/resource/sn89053204/1908-12-13/ed-1/?st=text",
+          "kind": "archive",
+          "says": "Lists 'Painters $1.00 White Overalls 50c' among dry-goods store bargains."
+        },
+        {
+          "title": "New Zealand Herald, 1 November 1912, p. 11 — Papers Past",
+          "url": "https://paperspast.natlib.govt.nz/newspapers/NZH19121101.2.112.1?items_per_page=50&page=6&query=rabbit+stoat&snippet=true&sort_by=byTY",
+          "kind": "archive",
+          "says": "Explicitly distinguishes waist-only and bibbed styles: 'PAINTERS' OVERALLS, 2/3, 2/11; with Bib, 4/3.'"
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Period newspaper and retail archives confirm that white painters' overalls evolved alongside other trade-specific work overalls—such as white drill carpenters' overalls and striped railroad overalls—from the late 1890s into the 1920s (Boulder Daily Camera, 1898; Sapulpa Herald, 1923). No primary 19th-century source was found to verify either the union-dress-code story or the sailcloth origin, supporting the claim that the reason for white remains unsettled between competing practical and union-tradition explanations (InsideHook, 2020).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Boulder Daily Camera, Feb 25, 1898, p. 2",
+          "url": "https://newspaperarchive.com/boulder-daily-camera-feb-25-1898-p-2/",
+          "kind": "archive",
+          "says": "Advertises 'Painters and plasterers white overalls from 40 cents to 60 cents', linking white overalls to both painting and plastering trades by 1898."
+        },
+        {
+          "title": "Sapulpa Herald (Sapulpa, Okla.), August 24, 1923",
+          "url": "https://gateway.okhistory.org/ark:/67531/metadc1519099/m1/6/",
+          "kind": "archive",
+          "says": "Lists trade-specific overalls side by side: 'Blue and white express striped overalls', 'Painters overalls made of heavy white drill', and 'Carpenters overalls, made of extra heavy white drilling'."
+        },
+        {
+          "title": "You Should Be Wearing Painter's Pants This Summer — InsideHook (2020)",
+          "url": "https://www.insidehook.com/style/dickies-painters-pants",
+          "kind": "writeup",
+          "says": "Notes that no one knows for certain why painter's pants are white, citing both the 19th-century union-painter story and Dickies Design Director Erica Tew's explanation that white was the most frequently used paint color."
+        }
+      ]
+    }
+  ]
+}

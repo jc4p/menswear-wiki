@@ -1,0 +1,513 @@
+{
+  "garment_id": "morning-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make all grey-filled areas pure white (the lining showing inside the neckline and between the cut-away fronts); keep their outlines."
+  ],
+  "status": "approved",
+  "notes": "1 edit: removed grey lining fills. checked: peak lapels, one-button front at waist, welt breast pocket, curved cutaway into knee tails, waist seam, 2 back waist buttons, centre vent between tails, sleeve buttons; plain (unbraided) edges",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          68,
+          49,
+          470,
+          951
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          533,
+          49,
+          930,
+          951
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "lapels sweep upward into sharp outward-pointing peaks on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              130,
+              362,
+              442
+            ],
+            "marker": [
+              311,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              259,
+              128,
+              361,
+              427
+            ],
+            "refined": true,
+            "crop": [
+              173,
+              144,
+              446,
+              435
+            ],
+            "crop_garment": 0.949
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows peak lapels instead of notched lapels",
+        "placements": []
+      },
+      {
+        "id": "one-button-front",
+        "kind": "closure",
+        "label": "One-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "single-breasted front fastened with one sewn-on button at the waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              438,
+              288,
+              465
+            ],
+            "marker": [
+              271,
+              451
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              193,
+              366,
+              353,
+              537
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "link-button-front",
+        "kind": "closure",
+        "label": "Link-button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows a standard one-button closure rather than a link-button fastening",
+        "placements": []
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "straight slanted welt pocket on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              319,
+              255,
+              373,
+              289
+            ],
+            "marker": [
+              347,
+              272
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              266,
+              187,
+              426,
+              357
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              520,
+              225,
+              620
+            ],
+            "marker": [
+              192,
+              570
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              112,
+              485,
+              272,
+              655
+            ],
+            "crop_garment": 0.922,
+            "crop_shared_with": [
+              "wool-barathea"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-barathea"
+        ]
+      },
+      {
+        "id": "wool-barathea",
+        "kind": "fabric",
+        "label": "Wool barathea",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              520,
+              225,
+              620
+            ],
+            "marker": [
+              192,
+              570
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              112,
+              485,
+              272,
+              655
+            ],
+            "crop_garment": 0.922,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows a hook vent rather than a plain centre vent",
+        "placements": []
+      },
+      {
+        "id": "hook-vent",
+        "kind": "vent",
+        "label": "Hook vent",
+        "visible": true,
+        "status": "local",
+        "reason": "centre back vent with a small stepped hook at the top just below the waist seam",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              729,
+              485,
+              747,
+              935
+            ],
+            "marker": [
+              742,
+              502
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              658,
+              471,
+              818,
+              642
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cutaway-front",
+        "kind": "detail",
+        "label": "Cutaway front",
+        "visible": true,
+        "status": "local",
+        "reason": "front edges curve smoothly away below the waist button into long back tails",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              462,
+              395,
+              937
+            ],
+            "marker": [
+              322,
+              720
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              20,
+              426,
+              512,
+              951
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "back-waist-buttons",
+        "kind": "detail",
+        "label": "Back waist buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of decorative buttons seated on the back waist seam at the top of the tail pleats",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              679,
+              475,
+              698,
+              497
+            ],
+            "marker": [
+              688,
+              486
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              608,
+              401,
+              768,
+              571
+            ],
+            "crop_garment": 0.911
+          }
+        ]
+      },
+      {
+        "id": "braided-edges",
+        "kind": "detail",
+        "label": "Braided edges",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "edges show plain topstitching with no flat braid trim",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "tailcoat",
+        "tells": [
+          {
+            "feature": "one-button waist fastening",
+            "component_id": "one-button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              438,
+              288,
+              465
+            ],
+            "marker": [
+              271,
+              451
+            ],
+            "crop": [
+              193,
+              366,
+              353,
+              537
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "fronts curving gradually down and back into tails",
+            "component_id": "cutaway-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              462,
+              395,
+              937
+            ],
+            "marker": [
+              322,
+              720
+            ],
+            "crop": [
+              20,
+              426,
+              512,
+              951
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "frock-coat/cutaway front skirt open over the thighs and curving back into tails",
+              "stroller/long cutaway tails extending well past lounge-jacket length"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "frock-coat",
+        "tells": [
+          {
+            "feature": "cutaway front skirt open over the thighs and curving back into tails",
+            "component_id": "cutaway-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              462,
+              395,
+              937
+            ],
+            "marker": [
+              322,
+              720
+            ],
+            "crop": [
+              20,
+              426,
+              512,
+              951
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "tailcoat/fronts curving gradually down and back into tails",
+              "stroller/long cutaway tails extending well past lounge-jacket length"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "stroller",
+        "tells": [
+          {
+            "feature": "long cutaway tails extending well past lounge-jacket length",
+            "component_id": "cutaway-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              462,
+              395,
+              937
+            ],
+            "marker": [
+              322,
+              720
+            ],
+            "crop": [
+              20,
+              426,
+              512,
+              951
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "tailcoat/fronts curving gradually down and back into tails",
+              "frock-coat/cutaway front skirt open over the thighs and curving back into tails"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 94.8,
+      "usage": {
+        "prompt": 4478,
+        "output": 1013,
+        "thinking": 12404
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black wool morning coat throughout: body, peak lapels, collar, curved fronts, tails, sleeves and back all plain matte black. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a black or Oxford grey herringbone coat"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Dark or grey plain wool, matte rather than shiny."
+      }
+    ]
+  }
+}

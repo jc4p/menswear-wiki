@@ -1,0 +1,667 @@
+{
+  "garment_id": "oxford-bags",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make both legs much wider, very full and straight from the hip to the hem so each hem is almost as wide as the hip, like 1920s Oxford bags. Make the front hand pockets straight vertical openings along the side seams. Remove the curved strokes at the crotch."
+  ],
+  "status": "approved",
+  "notes": "checked: high rise, double forward pleats, suspender buttons (no belt loops), side-seam pockets (fixed from slant), 2 jetted back pockets, front crease, very wide straight leg, turn-ups. Fly is zip-style with waistband button; summary's original was button fly - fly detail not distinguishable at this scale.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9955
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          210,
+          34,
+          486,
+          966
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          513,
+          34,
+          790,
+          966
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              84,
+              370,
+              286
+            ],
+            "marker": [
+              357,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              278,
+              71,
+              438,
+              299
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              84,
+              370,
+              286
+            ],
+            "marker": [
+              357,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              278,
+              71,
+              438,
+              299
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "straight vertical pocket openings topstitched along both front side seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              126,
+              263,
+              265
+            ],
+            "marker": [
+              250,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              179,
+              82,
+              339,
+              309
+            ],
+            "crop_garment": 0.598
+          }
+        ]
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of horizontal double-jetted slit pockets on the back seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              562,
+              157,
+              629,
+              184
+            ],
+            "marker": [
+              595,
+              170
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              516,
+              56,
+              676,
+              283
+            ],
+            "crop_garment": 0.786
+          }
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "soft grey napped flannel texture rendered across the trouser cloth",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              234,
+              460,
+              280,
+              620
+            ],
+            "marker": [
+              256,
+              540
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              177,
+              426,
+              337,
+              654
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": true,
+        "status": "local",
+        "reason": "folded-back cuffed hems stitched around the bottom of both legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              218,
+              884,
+              338,
+              952
+            ],
+            "marker": [
+              255,
+              926
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              207,
+              772,
+              367,
+              1000
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              884,
+              642,
+              952
+            ],
+            "marker": [
+              558,
+              926
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              510,
+              772,
+              670,
+              1000
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "trousers have turn-ups rather than a plain hem",
+        "placements": []
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "tall rise from crotch fork up to the high-sitting waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              50,
+              445,
+              358
+            ],
+            "marker": [
+              322,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              207,
+              4,
+              488,
+              404
+            ],
+            "crop_garment": 0.667
+          }
+        ]
+      },
+      {
+        "id": "single-pleat",
+        "kind": "waistband",
+        "label": "Single pleat",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front shows two pleats per side rather than a single pleat",
+        "placements": []
+      },
+      {
+        "id": "double-pleat",
+        "kind": "waistband",
+        "label": "Double pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "two deep pleats on each side below the front waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              391,
+              112,
+              430,
+              298
+            ],
+            "marker": [
+              418,
+              180
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              330,
+              91,
+              490,
+              319
+            ],
+            "crop_garment": 0.771
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "four buttons sewn along the front waistband and four along the back waistband for braces",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              81,
+              307,
+              102
+            ],
+            "marker": [
+              300,
+              91
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              220,
+              0,
+              380,
+              228
+            ],
+            "crop_garment": 0.637
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              620,
+              63,
+              634,
+              84
+            ],
+            "marker": [
+              627,
+              73
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "crop": [
+              547,
+              0,
+              707,
+              228
+            ],
+            "crop_garment": 0.746
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "waistband has suspender buttons and no belt loops",
+        "placements": []
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "very full straight legs that remain wide from hip through knee to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              354,
+              480,
+              474,
+              890
+            ],
+            "marker": [
+              442,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              258,
+              463,
+              570,
+              907
+            ],
+            "crop_garment": 0.761
+          }
+        ]
+      },
+      {
+        "id": "crease",
+        "kind": "detail",
+        "label": "Permanent crease",
+        "visible": true,
+        "status": "local",
+        "reason": "sharp vertical pressed crease running down the center of each leg front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              273,
+              480,
+              300,
+              720
+            ],
+            "marker": [
+              287,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              273,
+              118,
+              305,
+              948
+            ],
+            "refined": true,
+            "crop": [
+              206,
+              486,
+              366,
+              714
+            ],
+            "crop_garment": 0.793
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              578,
+              560,
+              604,
+              740
+            ],
+            "marker": [
+              591,
+              650
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              578,
+              352,
+              604,
+              948
+            ],
+            "refined": true,
+            "crop": [
+              511,
+              536,
+              671,
+              764
+            ],
+            "crop_garment": 0.786
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "flares",
+        "tells": [
+          {
+            "feature": "Leg is already wide through the thigh and knee and hangs straight to the cuff",
+            "component_id": "wide-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              352,
+              420,
+              477,
+              950
+            ],
+            "marker": [
+              440,
+              620
+            ],
+            "crop": [
+              252,
+              452,
+              577,
+              915
+            ],
+            "crop_garment": 0.771
+          }
+        ]
+      },
+      {
+        "garment_id": "zoot-suit-trousers",
+        "tells": [
+          {
+            "feature": "Leg stays wide all the way down to the hem without tapering to a pegged ankle",
+            "component_id": "wide-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              355,
+              680,
+              478,
+              952
+            ],
+            "marker": [
+              445,
+              845
+            ],
+            "crop": [
+              292,
+              640,
+              541,
+              993
+            ],
+            "crop_garment": 0.609
+          }
+        ]
+      },
+      {
+        "garment_id": "hollywood-waist-trousers",
+        "tells": [
+          {
+            "feature": "Separate sewn waistband with a distinct horizontal waist seam",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              52,
+              444,
+              120
+            ],
+            "marker": [
+              328,
+              115
+            ],
+            "crop": [
+              270,
+              0,
+              430,
+              228
+            ],
+            "crop_garment": 0.775
+          },
+          {
+            "feature": "Extra-wide leg at both knee and cuff rather than an ordinary full leg",
+            "component_id": "wide-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              218,
+              480,
+              344,
+              952
+            ],
+            "marker": [
+              248,
+              750
+            ],
+            "crop": [
+              117,
+              487,
+              445,
+              953
+            ],
+            "crop_garment": 0.614
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 61.5,
+      "usage": {
+        "prompt": 4471,
+        "output": 1350,
+        "thinking": 7669
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-grey wool flannel over the whole trouser: waistband, pleats, legs, back pockets and the turn-ups. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with mid-grey flannel, which takes anything above it."
+      },
+      {
+        "field": "summary",
+        "quote": "usually in wool flannel"
+      }
+    ]
+  }
+}

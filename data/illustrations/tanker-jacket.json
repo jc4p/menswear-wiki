@@ -1,0 +1,457 @@
+{
+  "garment_id": "tanker-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the second-model (1942) tanker jacket: TWO near-vertical welted handwarmer slash pockets high on the front, and NO patch pockets. Back view: one plain back panel with a bi-swing pleat (a vertical action pleat) behind each shoulder blade running from the shoulder seam down toward the waist. Knit rib collar, rib cuffs, rib waistband, CF zip.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: second-model version (redo), knit rib collar, CF zip, 2 near-vertical welted handwarmer pockets, no patch pockets, rib cuffs and waistband, bi-swing pleat seams behind shoulders on back",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9979
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          37,
+          114,
+          490,
+          905
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          114,
+          963,
+          905
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "knit-rib-collar",
+        "kind": "collar",
+        "label": "Knit rib collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit band collar around the neckline in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              128,
+              324,
+              274
+            ],
+            "marker": [
+              298,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              204,
+              128,
+              323,
+              271
+            ],
+            "refined": true,
+            "crop": [
+              183,
+              87,
+              343,
+              315
+            ],
+            "crop_garment": 0.715,
+            "crop_shared_with": [
+              "blanket-lining"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              677,
+              128,
+              796,
+              198
+            ],
+            "marker": [
+              736,
+              162
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              677,
+              128,
+              796,
+              196
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              61,
+              816,
+              289
+            ],
+            "crop_garment": 0.602
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front metal zipper from collar opening to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              268,
+              273,
+              849
+            ],
+            "marker": [
+              263,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              439,
+              344,
+              667
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "vertical-handwarmer-pocket",
+        "kind": "pocket",
+        "label": "Vertical handwarmer pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of near-vertical welted slash handwarmer pockets on the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              511,
+              190,
+              701
+            ],
+            "marker": [
+              168,
+              606
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              88,
+              492,
+              248,
+              720
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Second-model tanker jacket has welted slash pockets only, no patch pockets.",
+        "placements": []
+      },
+      {
+        "id": "blanket-lining",
+        "kind": "lining",
+        "label": "Blanket lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Brushed light-grey wool blanket lining visible inside the front neck opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              233,
+              186,
+              294,
+              268
+            ],
+            "marker": [
+              263,
+              222
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              113,
+              344,
+              341
+            ],
+            "crop_garment": 0.829,
+            "crop_shared_with": [
+              "knit-rib-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte olive-drab woven cotton twill outer shell across body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              310,
+              375,
+              455
+            ],
+            "marker": [
+              335,
+              382
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              255,
+              269,
+              415,
+              496
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit cuffs finishing both sleeve wrists.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              48,
+              799,
+              109,
+              889
+            ],
+            "marker": [
+              75,
+              846
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              24,
+              677,
+              184,
+              905
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              799,
+              582,
+              889
+            ],
+            "marker": [
+              548,
+              846
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              500,
+              677,
+              660,
+              905
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit waistband along the bottom hem in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              297,
+              764,
+              387,
+              849
+            ],
+            "marker": [
+              340,
+              808
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              141,
+              763,
+              386,
+              849
+            ],
+            "refined": true,
+            "crop": [
+              262,
+              693,
+              422,
+              920
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              695,
+              768,
+              777,
+              850
+            ],
+            "marker": [
+              736,
+              808
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              614,
+              765,
+              859,
+              848
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              695,
+              816,
+              923
+            ],
+            "crop_garment": 0.667
+          }
+        ]
+      },
+      {
+        "id": "bi-swing-back",
+        "kind": "detail",
+        "label": "Bi-swing back",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of vertical action pleats running down behind each shoulder on the back.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              616,
+              225,
+              654,
+              772
+            ],
+            "marker": [
+              635,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              555,
+              389,
+              715,
+              617
+            ],
+            "crop_garment": 0.992
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "ma-1",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 53.8,
+      "usage": {
+        "prompt": 4266,
+        "output": 859,
+        "thinking": 7269
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Olive drab cotton twill over the whole outside: body, sleeves and slash pocket welts. Knit rib collar, cuffs and waistband olive drab to match the shell, one colour, no stripes. Zip as drawn, neutral. The wool blanket lining showing inside the neck: colour not named; never on the outside. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "olive drab cotton twill"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Buy olive drab first"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "in one colour close to the shell"
+      }
+    ]
+  }
+}

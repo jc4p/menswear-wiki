@@ -1,0 +1,453 @@
+{
+  "garment_id": "wellington-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: laceless pull-on rubber boot to below knee, plain toe, overlay panels from rubber-piece construction, lug sole; no side buckle (Hunter variant only)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          130,
+          63,
+          534,
+          938
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          650,
+          63,
+          838,
+          937
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "natural-rubber",
+        "kind": "fabric",
+        "label": "Natural rubber",
+        "visible": true,
+        "status": "global",
+        "reason": "matte green waterproof rubber forms the entire boot from sole to top",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              345,
+              200,
+              495,
+              450
+            ],
+            "marker": [
+              420,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              306,
+              162,
+              534,
+              488
+            ],
+            "crop_garment": 0.827
+          }
+        ]
+      },
+      {
+        "id": "hand-laid-rubber",
+        "kind": "construction",
+        "label": "Hand-laid rubber",
+        "visible": true,
+        "status": "global",
+        "reason": "overlaid vulcanised rubber panels, instep reinforcement strip, heel counter, and seams throughout",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              308,
+              500,
+              510,
+              800
+            ],
+            "marker": [
+              425,
+              665
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              272,
+              455,
+              546,
+              845
+            ],
+            "crop_garment": 0.729
+          }
+        ]
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick rubber outsole and block heel with deep chunky tread lugs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              138,
+              812,
+              516,
+              924
+            ],
+            "marker": [
+              275,
+              885
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              138,
+              810,
+              516,
+              924
+            ],
+            "refined": true,
+            "crop": [
+              244,
+              742,
+              418,
+              989
+            ],
+            "crop_garment": 0.658
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              656,
+              195,
+              682,
+              330
+            ],
+            "marker": [
+              664,
+              260
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              658,
+              78,
+              830,
+              435
+            ],
+            "refined": true,
+            "crop": [
+              596,
+              162,
+              756,
+              390
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded toe with no toe cap, seams, or decoration across it",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              148,
+              685,
+              340,
+              825
+            ],
+            "marker": [
+              235,
+              765
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              138,
+              604,
+              350,
+              906
+            ],
+            "crop_garment": 0.608
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              668,
+              105,
+              818,
+              420
+            ],
+            "marker": [
+              742,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              621,
+              88,
+              865,
+              437
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "open wide shaft collar with no laces, zips, buckles, or fastenings",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              320,
+              78,
+              527,
+              152
+            ],
+            "marker": [
+              424,
+              128
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              344,
+              0,
+              504,
+              228
+            ],
+            "crop_garment": 0.643
+          }
+        ]
+      },
+      {
+        "id": "textile-lining",
+        "kind": "lining",
+        "label": "Textile lining",
+        "visible": true,
+        "status": "local",
+        "reason": "light beige textile lining visible inside the boot shaft and footbed",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              678,
+              508,
+              798,
+              902
+            ],
+            "marker": [
+              738,
+              710
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              629,
+              555,
+              847,
+              865
+            ],
+            "crop_garment": 0.617
+          }
+        ]
+      },
+      {
+        "id": "stovepipe-shaft",
+        "kind": "upper",
+        "label": "Stovepipe shaft",
+        "visible": true,
+        "status": "local",
+        "reason": "Tall plain tube shaft with no laces or opening, on the side view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              320,
+              90,
+              525,
+              640
+            ],
+            "marker": [
+              420,
+              350
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              277,
+              71,
+              780,
+              786
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "duck-boot",
+        "tells": [
+          {
+            "feature": "continuous rubber upper shaft extending all the way to the top",
+            "component_id": "natural-rubber",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              320,
+              78,
+              527,
+              655
+            ],
+            "marker": [
+              425,
+              350
+            ],
+            "crop": [
+              274,
+              50,
+              802,
+              800
+            ],
+            "crop_garment": 0.58,
+            "crop_shared_with": [
+              "riding-boot/wider shaft"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "riding-boot",
+        "tells": [
+          {
+            "feature": "thick treaded lug sole",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              138,
+              810,
+              516,
+              924
+            ],
+            "marker": [
+              275,
+              885
+            ],
+            "crop": [
+              235,
+              743,
+              412,
+              995
+            ],
+            "crop_garment": 0.64
+          },
+          {
+            "feature": "wider shaft",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              320,
+              78,
+              527,
+              645
+            ],
+            "marker": [
+              425,
+              300
+            ],
+            "crop": [
+              276,
+              56,
+              794,
+              793
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "duck-boot/continuous rubber upper shaft extending all the way to the top"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 118.7,
+      "usage": {
+        "prompt": 4158,
+        "output": 778,
+        "thinking": 15802
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole boot, shaft, foot panels, top band and treaded sole, in matte dark green rubber, one colour throughout and no shine. The textile lining visible only inside the top opening in the top view: neutral, as drawn.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "buy it tall, matte and dark green"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with matte dark green or olive"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Rubber from the sole to the top of the shaft"
+      }
+    ]
+  }
+}

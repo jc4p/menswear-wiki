@@ -1,0 +1,43 @@
+{
+  "garment_id": "duck-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:03:23+00:00",
+  "seconds": 45.3,
+  "usage": {
+    "prompt": 805,
+    "output": 1453,
+    "thinking": 2980
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Canonical sources agree on every detail stated in the claim: while American National Biography and L.L.Bean's timeline date the prototype to 1911 and Leon Gorman's 2006 company history dates it to 1912, all concur that Leon Leonwood Bean of Freeport combined leather uppers with rubber bottoms and advertised the Maine Hunting Shoe in a 1912 mailer to nonresident Maine hunting license holders. Reporting from Heddels and L.L.Bean's own archives also confirms that L.L.Bean still hand-assembles the boot in Maine (in Brunswick and Lewiston).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Bean, L. L. (1872–1967), American National Biography (Oxford University Press)",
+          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article/570890414",
+          "kind": "book",
+          "says": "Bean moved to Freeport in 1907, invented the leather-top, rubber-bottom Maine Hunting Shoe in 1911, and launched his direct-mail business in 1912 by selling the shoes to holders of nonresident Maine hunting licenses."
+        },
+        {
+          "title": "Excerpt from L.L.Bean: The Making of an American Icon by Leon Gorman (Harvard Business School Press, 2006), via L.L.Bean",
+          "url": "https://www.llbean.com/shop/bookSurvey/excerptPop.html",
+          "kind": "book",
+          "says": "Places the design and founding in 1912, noting Bean offered the leather-top, rubber-bottom Maine Hunting Shoe in a three-page catalog mailed to nonresident hunters obtained from Maine's Fish and Game Department."
+        },
+        {
+          "title": "All About Leather Footwear Being Made in Maine - Moccasins (Heddels)",
+          "url": "https://www.heddels.com/2023/10/the-maine-attraction-all-about-leather-footwear-being-made-in-maine/",
+          "kind": "writeup",
+          "says": "Notes that while L.L.Bean has outsourced most other products, its Maine Hunting Shoe (Bean Boot) remains hand-assembled domestically at the company's factory in Brunswick, Maine."
+        }
+      ]
+    }
+  ]
+}

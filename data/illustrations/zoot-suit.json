@@ -1,0 +1,930 @@
+{
+  "garment_id": "zoot-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Layout: three items side by side: the jacket front view, the jacket back view, and the trousers front view (trousers drawn separately, not under the jacket; no trousers back view). Jacket: long thigh-length, single-breasted three-button front shown buttoned, very wide notch lapels, broad padded square shoulders, pegged sleeves wide at the armhole narrowing to a close wrist, welt breast pocket, flap hip pockets, light pinstripe lines. Trousers: very high-rise waistband with belt loops and suspender buttons, zip fly, deep front pleats, very full at hip and thigh and sharply pegged to a narrow ankle, plain hem with no turn-ups, a long chain clipped at the belt hanging in a loop to below the knee and back up into the side pocket, light pinstripe lines.",
+  "edits": [
+    "Remove all grey shading: make the inside of the jacket neckline and the sleeve openings plain white, and remove the grey shadows on the jacket body. Remove the two short vertical dart lines on the jacket front chest."
+  ],
+  "status": "approved",
+  "notes": "redo as jacket front/jacket back/trousers front. Model drew wide peak lapels (listed) instead of the notch in draw_as; kept. checked: long SB 3-button jacket, padded shoulders, pegged sleeves, welt breast, 2 flap pockets, pinstripe hatch; trousers high rise, belt loops, suspender buttons, zip fly, pleats, pegged leg, no turn-ups, chain from belt loop. 1 edit (removed grey shading and chest darts).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9919
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "jacket front",
+        "box": [
+          31,
+          99,
+          339,
+          902
+        ]
+      },
+      {
+        "index": 1,
+        "name": "jacket back",
+        "box": [
+          345,
+          99,
+          655,
+          901
+        ]
+      },
+      {
+        "index": 2,
+        "name": "trousers front",
+        "box": [
+          702,
+          99,
+          935,
+          914
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "single-breasted-front",
+        "kind": "closure",
+        "label": "Single-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-breasted center front overlap with one vertical row of buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              172,
+              446,
+              199,
+              884
+            ],
+            "marker": [
+              182,
+              760
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              106,
+              573,
+              266,
+              801
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "three-button-front",
+        "kind": "closure",
+        "label": "Three-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Three buttons evenly spaced down the jacket front closure",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              176,
+              476,
+              198,
+              674
+            ],
+            "marker": [
+              185,
+              575
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              107,
+              461,
+              267,
+              689
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Topstitched J-shaped fly front on the trousers",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              818,
+              172,
+              842,
+              336
+            ],
+            "marker": [
+              830,
+              255
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              750,
+              140,
+              910,
+              368
+            ],
+            "crop_garment": 0.982
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of rectangular flap hip pockets on the jacket front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              226,
+              583,
+              277,
+              643
+            ],
+            "marker": [
+              252,
+              613
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              172,
+              499,
+              332,
+              727
+            ],
+            "crop_garment": 0.931
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Straight stitched welt pocket on the left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              220,
+              325,
+              268,
+              361
+            ],
+            "marker": [
+              245,
+              343
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              164,
+              229,
+              324,
+              457
+            ],
+            "crop_garment": 0.959
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing depicts peak lapels with upward-sweeping points rather than notch lapels",
+        "placements": []
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide peak lapels sweeping upward and outward past the collar edge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              173,
+              188,
+              262,
+              482
+            ],
+            "marker": [
+              221,
+              285
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              174,
+              216,
+              261,
+              478
+            ],
+            "refined": true,
+            "crop": [
+              102,
+              170,
+              333,
+              500
+            ],
+            "crop_garment": 0.916
+          }
+        ]
+      },
+      {
+        "id": "padded-shoulder",
+        "kind": "shoulder",
+        "label": "Padded shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "Broad, squared shoulders extended outward with padding",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              233,
+              152,
+              300,
+              212
+            ],
+            "marker": [
+              267,
+              184
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              173,
+              91,
+              333,
+              318
+            ],
+            "crop_garment": 0.609
+          },
+          {
+            "view": 1,
+            "view_name": "jacket back",
+            "box": [
+              545,
+              152,
+              615,
+              212
+            ],
+            "marker": [
+              578,
+              184
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              487,
+              91,
+              647,
+              318
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, firm tailored suiting cloth across jacket and trousers",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              100,
+              665,
+              165,
+              830
+            ],
+            "marker": [
+              132,
+              748
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              52,
+              634,
+              212,
+              861
+            ],
+            "crop_garment": 0.831
+          }
+        ]
+      },
+      {
+        "id": "pinstripe",
+        "kind": "pattern",
+        "label": "Pinstripe",
+        "visible": true,
+        "status": "global",
+        "reason": "Fine, crisp, evenly spaced vertical pinstripe lines throughout the suit",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              205,
+              665,
+              270,
+              830
+            ],
+            "marker": [
+              238,
+              748
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              158,
+              634,
+              318,
+              861
+            ],
+            "crop_garment": 0.836
+          }
+        ]
+      },
+      {
+        "id": "chalk-stripe",
+        "kind": "pattern",
+        "label": "Chalk stripe / pinstripe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows fine sharp pinstripes rather than softer, broader chalk stripes",
+        "placements": []
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Very high trouser waistband with a long rise down to the crotch",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              770,
+              125,
+              870,
+              412
+            ],
+            "marker": [
+              802,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              694,
+              84,
+              954,
+              453
+            ],
+            "crop_garment": 0.643
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Two vertical belt loops sewn across the front waistband",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              852,
+              129,
+              864,
+              185
+            ],
+            "marker": [
+              858,
+              156
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              771,
+              50,
+              931,
+              277
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Two pairs of small suspender buttons sewn along the front waistband",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              747,
+              136,
+              774,
+              159
+            ],
+            "marker": [
+              753,
+              145
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              702,
+              61,
+              862,
+              288
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "pegged-leg",
+        "kind": "leg",
+        "label": "Pegged leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Trouser legs balloon full through the hip, thigh, and knee before tapering sharply to a narrow ankle",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              823,
+              345,
+              926,
+              898
+            ],
+            "marker": [
+              882,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              732,
+              435,
+              1000,
+              816
+            ],
+            "crop_garment": 0.635
+          }
+        ]
+      },
+      {
+        "id": "pegged-sleeves",
+        "kind": "detail",
+        "label": "Pegged sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "Sleeves cut wide at the upper arm and tapered sharply to narrow wrists",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              267,
+              198,
+              331,
+              718
+            ],
+            "marker": [
+              303,
+              455
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              216,
+              337,
+              382,
+              573
+            ],
+            "crop_garment": 0.786
+          },
+          {
+            "view": 1,
+            "view_name": "jacket back",
+            "box": [
+              583,
+              198,
+              646,
+              718
+            ],
+            "marker": [
+              616,
+              455
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              533,
+              339,
+              696,
+              571
+            ],
+            "crop_garment": 0.646
+          }
+        ]
+      },
+      {
+        "id": "front-pleats",
+        "kind": "detail",
+        "label": "Front pleats",
+        "visible": true,
+        "status": "local",
+        "reason": "Deep double front pleats descending from the waistband on both sides of the fly",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              855,
+              166,
+              896,
+              390
+            ],
+            "marker": [
+              874,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              792,
+              164,
+              952,
+              392
+            ],
+            "crop_garment": 0.755
+          }
+        ]
+      },
+      {
+        "id": "zoot-chain",
+        "kind": "detail",
+        "label": "Long dangling chain",
+        "visible": true,
+        "status": "local",
+        "reason": "Long metal chain clipped to the belt loop, hanging in a deep loop and rising into the side pocket",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              710,
+              173,
+              790,
+              568
+            ],
+            "marker": [
+              733,
+              559
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              646,
+              316,
+              854,
+              612
+            ],
+            "crop_garment": 0.639
+          }
+        ]
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": true,
+        "status": "local",
+        "reason": "Continuous center back seam meeting a closed back hem with no vent",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "jacket back",
+            "box": [
+              430,
+              725,
+              570,
+              886
+            ],
+            "marker": [
+              500,
+              835
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              409,
+              676,
+              591,
+              935
+            ],
+            "crop_garment": 0.795
+          }
+        ]
+      },
+      {
+        "id": "sleeve-buttons",
+        "kind": "cuff",
+        "label": "Sleeve buttons",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Sleeve cuffs are drawn plain with no buttons",
+        "placements": []
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Trouser ankles have plain topstitched hems with no folded turn-ups",
+        "placements": []
+      },
+      {
+        "id": "fingertip-length-jacket",
+        "kind": "detail",
+        "label": "Fingertip-length jacket",
+        "visible": true,
+        "status": "global",
+        "reason": "Jacket hem falls well below the sleeve ends, past the seat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              40,
+              640,
+              330,
+              885
+            ],
+            "marker": [
+              225,
+              875
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              25,
+              520,
+              345,
+              975
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "drape-suit",
+        "tells": [
+          {
+            "feature": "Long jacket body extending to mid-thigh or lower",
+            "component_id": null,
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              88,
+              640,
+              283,
+              886
+            ],
+            "marker": [
+              130,
+              805
+            ],
+            "crop": [
+              59,
+              582,
+              312,
+              943
+            ],
+            "crop_garment": 0.697
+          },
+          {
+            "feature": "Broad shoulders padded far past the natural shoulder line",
+            "component_id": "padded-shoulder",
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              233,
+              152,
+              300,
+              212
+            ],
+            "marker": [
+              267,
+              184
+            ],
+            "crop": [
+              173,
+              91,
+              333,
+              318
+            ],
+            "crop_garment": 0.609,
+            "crop_shared_with": [
+              "teddy-boy-suit/Huge extended padded shoulders"
+            ]
+          },
+          {
+            "feature": "Trousers ballooning through the knee and pinching tightly into a narrow ankle hem",
+            "component_id": "pegged-leg",
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              825,
+              500,
+              926,
+              898
+            ],
+            "marker": [
+              873,
+              810
+            ],
+            "crop": [
+              737,
+              504,
+              1000,
+              877
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "garment_id": "teddy-boy-suit",
+        "tells": [
+          {
+            "feature": "Huge extended padded shoulders",
+            "component_id": "padded-shoulder",
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              233,
+              152,
+              300,
+              212
+            ],
+            "marker": [
+              267,
+              184
+            ],
+            "crop": [
+              173,
+              91,
+              333,
+              318
+            ],
+            "crop_garment": 0.609,
+            "crop_shared_with": [
+              "drape-suit/Broad shoulders padded far past the natural shoulder line"
+            ]
+          },
+          {
+            "feature": "Very high-waisted trouser rise",
+            "component_id": "high-rise",
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              770,
+              125,
+              870,
+              412
+            ],
+            "marker": [
+              802,
+              215
+            ],
+            "crop": [
+              694,
+              84,
+              954,
+              453
+            ],
+            "crop_garment": 0.643
+          },
+          {
+            "feature": "Full trousers pegged in tightly at the ankle",
+            "component_id": "pegged-leg",
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              823,
+              345,
+              926,
+              898
+            ],
+            "marker": [
+              882,
+              660
+            ],
+            "crop": [
+              732,
+              435,
+              1000,
+              816
+            ],
+            "crop_garment": 0.635
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 84.3,
+      "usage": {
+        "prompt": 4876,
+        "output": 1942,
+        "thinking": 10274
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Jacket and trousers in the same charcoal worsted wool, with a chalk stripe: the stripes are soft, pale chalk-white lines on the charcoal ground, following the vertical stripe lines already in the drawing, kept even and regular on jacket body, sleeves, lapels, back and both trouser legs. Lapels, pocket flaps, breast welt and waistband in the same striped charcoal cloth. Buttons as drawn, neutral and dark. The long dangling chain is plain metal, as drawn, neutral. The small inside area visible at the neck opening stays a plain neutral tone.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with the pachuco palette: charcoal, black, navy or brown, ideally with a chalk stripe."
+      },
+      {
+        "field": "summary",
+        "quote": "Wear it in a dark striped cloth"
+      },
+      {
+        "field": "editorial.keep[2]",
+        "quote": "Jacket and trousers in the same cloth, worn together."
+      },
+      {
+        "field": "components.json:chalk-stripe",
+        "quote": "chalk stripes broader and softer, like tailor's chalk"
+      }
+    ]
+  }
+}

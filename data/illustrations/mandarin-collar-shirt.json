@@ -1,0 +1,493 @@
+{
+  "garment_id": "mandarin-collar-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Redraw the neck opening on the front view: the mandarin collar is a clean standing band whose two front ends meet edge to edge at center front with no button, buttonhole or overlap on the collar. Below it the button placket runs straight down the center front from the collar seam to the hem, with the first button just below the collar. Remove the slanted line and extra buttonhole near the top of the placket and the grey fill inside the neck."
+  ],
+  "status": "approved",
+  "notes": "checked: standing mandarin band with ends meeting at CF (edit removed button/overlap on collar), CF button placket, button cuffs with plackets, shirttail hem, no pockets.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9954
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          34,
+          120,
+          492,
+          881
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          507,
+          120,
+          965,
+          881
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "mandarin-collar",
+        "kind": "collar",
+        "label": "Mandarin collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Short standing band collar whose front ends meet at center front without folding over or overlapping to button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              197,
+              132,
+              330,
+              237
+            ],
+            "marker": [
+              230,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              198,
+              134,
+              328,
+              237
+            ],
+            "refined": true,
+            "crop": [
+              177,
+              92,
+              350,
+              277
+            ],
+            "crop_garment": 0.688
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              669,
+              132,
+              803,
+              175
+            ],
+            "marker": [
+              736,
+              154
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              671,
+              134,
+              801,
+              175
+            ],
+            "refined": true,
+            "crop": [
+              656,
+              76,
+              816,
+              247
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length buttoned center-front placket running from the collar seam to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              234,
+              275,
+              839
+            ],
+            "marker": [
+              263,
+              456
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              425,
+              343,
+              596
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              320,
+              235,
+              520
+            ],
+            "marker": [
+              191,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              78,
+              299,
+              305,
+              541
+            ],
+            "crop_garment": 0.995,
+            "crop_shared_with": [
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              320,
+              235,
+              520
+            ],
+            "marker": [
+              191,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              78,
+              299,
+              305,
+              541
+            ],
+            "crop_garment": 0.995,
+            "crop_shared_with": [
+              "cotton-poplin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style wrist cuffs closed with a button, clearly detailed on the back view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              45,
+              765,
+              106,
+              833
+            ],
+            "marker": [
+              75,
+              798
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              22,
+              692,
+              182,
+              862
+            ],
+            "crop_garment": 0.59
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              766,
+              579,
+              832
+            ],
+            "marker": [
+              545,
+              799
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              490,
+              684,
+              650,
+              854
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved shirttail hem dipping lower at front and back than at the side seams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              795,
+              400,
+              866
+            ],
+            "marker": [
+              330,
+              832
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              738,
+              361,
+              923
+            ],
+            "crop_garment": 0.67
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              599,
+              795,
+              873,
+              866
+            ],
+            "marker": [
+              736,
+              856
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              649,
+              738,
+              823,
+              923
+            ],
+            "crop_garment": 0.671
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "grandad-shirt",
+        "tells": [
+          {
+            "feature": "Standing collar band whose front ends meet without an overlapping buttoned extension",
+            "component_id": "mandarin-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              134,
+              328,
+              237
+            ],
+            "marker": [
+              253,
+              222
+            ],
+            "crop": [
+              178,
+              95,
+              348,
+              276
+            ],
+            "crop_garment": 0.704
+          },
+          {
+            "feature": "Full-length center-front button placket rather than a pullover or half-placket",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              234,
+              275,
+              839
+            ],
+            "marker": [
+              263,
+              543
+            ],
+            "crop": [
+              183,
+              450,
+              343,
+              621
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "nehru-jacket",
+        "tells": [
+          {
+            "feature": "Shirt-style buttoned center-front placket",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              234,
+              275,
+              839
+            ],
+            "marker": [
+              263,
+              456
+            ],
+            "crop": [
+              183,
+              425,
+              343,
+              596
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Buttoned shirt cuffs with sleeve plackets",
+            "component_id": "button-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              766,
+              579,
+              832
+            ],
+            "marker": [
+              545,
+              799
+            ],
+            "crop": [
+              490,
+              684,
+              650,
+              854
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "feature": "Curved shirttail hem rather than a tailored hip-length jacket hem",
+            "component_id": "shirttail-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              795,
+              400,
+              866
+            ],
+            "marker": [
+              330,
+              832
+            ],
+            "crop": [
+              188,
+              738,
+              361,
+              923
+            ],
+            "crop_garment": 0.67
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 54.6,
+      "usage": {
+        "prompt": 4232,
+        "output": 934,
+        "thinking": 6696
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White linen over the whole shirt: body, sleeves, standing band collar, placket, cuffs and back yoke all white. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with white, ecru or pale blue linen"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "keep to solids or fine stripes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,834 @@
+{
+  "garment_id": "spectator-shoe",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Show the two-tone upper: fill the wingtip toe cap, the heel counter, and the eyelet facings with light, even diagonal hatching in both the side and the top view, so they read as the darker contrast leather; leave the rest of the upper plain white. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: closed-laced full-brogue wingtip oxford, broguing and medallion, leather sole with stacked heel; edit 1 added light hatch on wingtip/heel/wings to show two-tone contrast (hatch faint in top view)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          59,
+          365,
+          641,
+          708
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          673,
+          80,
+          914,
+          922
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / suede-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              505,
+              512,
+              627,
+              614
+            ],
+            "marker": [
+              575,
+              566
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              486,
+              478,
+              646,
+              648
+            ],
+            "crop_garment": 0.893,
+            "crop_shared_with": [
+              "suede-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "suede-leather"
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / suede-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              505,
+              512,
+              627,
+              614
+            ],
+            "marker": [
+              575,
+              566
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              486,
+              478,
+              646,
+              648
+            ],
+            "crop_garment": 0.893,
+            "crop_shared_with": [
+              "calfskin-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "calfskin-leather"
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth tan leather lining visible inside the collar and shoe cavity",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              427,
+              408,
+              602,
+              466
+            ],
+            "marker": [
+              512,
+              455
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              432,
+              367,
+              592,
+              538
+            ],
+            "crop_garment": 0.599
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              724,
+              598,
+              850,
+              880
+            ],
+            "marker": [
+              788,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              647,
+              590,
+              925,
+              888
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched leather welt strip clearly visible along the sole-upper junction",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              125,
+              630,
+              245,
+              672
+            ],
+            "marker": [
+              170,
+              649
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              70,
+              590,
+              630,
+              675
+            ],
+            "refined": true,
+            "crop": [
+              105,
+              566,
+              265,
+              736
+            ],
+            "crop_garment": 0.663
+          }
+        ]
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thin layered leather outsole visible beneath the welt in profile",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              215,
+              664,
+              360,
+              695
+            ],
+            "marker": [
+              285,
+              683
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              70,
+              608,
+              630,
+              695
+            ],
+            "refined": true,
+            "crop": [
+              208,
+              586,
+              368,
+              757
+            ],
+            "crop_garment": 0.612
+          }
+        ]
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "layered leather heel stack with bottom top lift clearly visible at the rear",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              463,
+              612,
+              630,
+              691
+            ],
+            "marker": [
+              558,
+              658
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              450,
+              549,
+              643,
+              754
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "id": "wingtip-toe",
+        "kind": "toe",
+        "label": "Wingtip toe",
+        "visible": true,
+        "status": "local",
+        "reason": "W-shaped toe cap with wings sweeping back along the sides of the shoe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              78,
+              528,
+              396,
+              663
+            ],
+            "marker": [
+              235,
+              625
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              95,
+              446,
+              375,
+              745
+            ],
+            "crop_garment": 0.595,
+            "crop_shared_with": [
+              "two-tone-upper"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              691,
+              105,
+              896,
+              504
+            ],
+            "marker": [
+              842,
+              230
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              593,
+              141,
+              933,
+              504
+            ],
+            "crop_garment": 0.58,
+            "crop_shared_with": [
+              "two-tone-upper"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cap-toe",
+        "kind": "toe",
+        "label": "Cap toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "shoe has a wingtip toe rather than a straight cap toe",
+        "placements": []
+      },
+      {
+        "id": "closed-lacing",
+        "kind": "lacing",
+        "label": "Closed lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "eyelet facings are sewn under the vamp and meet in a closed throat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              282,
+              391,
+              392,
+              506
+            ],
+            "marker": [
+              336,
+              450
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              266,
+              379,
+              430,
+              545
+            ],
+            "refined": true,
+            "crop": [
+              257,
+              363,
+              417,
+              534
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              748,
+              388,
+              820,
+              557
+            ],
+            "marker": [
+              784,
+              442
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              714,
+              382,
+              855,
+              602
+            ],
+            "refined": true,
+            "crop": [
+              690,
+              373,
+              878,
+              572
+            ],
+            "crop_garment": 0.965
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "shoe has closed oxford lacing rather than open derby lacing",
+        "placements": []
+      },
+      {
+        "id": "two-tone-upper",
+        "kind": "upper",
+        "label": "Two-tone upper",
+        "visible": true,
+        "status": "local",
+        "reason": "contrasting dark brown wingtip toe cap against light vamp",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              80,
+              528,
+              395,
+              662
+            ],
+            "marker": [
+              215,
+              610
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "marked": true,
+            "crop": [
+              94,
+              447,
+              372,
+              743
+            ],
+            "crop_garment": 0.598,
+            "crop_shared_with": [
+              "wingtip-toe"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              691,
+              108,
+              895,
+              500
+            ],
+            "marker": [
+              785,
+              205
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "marked": true,
+            "crop": [
+              606,
+              141,
+              940,
+              498
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "wingtip-toe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "broguing",
+        "kind": "detail",
+        "label": "Broguing",
+        "visible": true,
+        "status": "local",
+        "reason": "punched perforations along pinked seams and an ornate medallion on the toe cap",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              260,
+              492,
+              480,
+              622
+            ],
+            "marker": [
+              372,
+              548
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              227,
+              404,
+              513,
+              710
+            ],
+            "crop_garment": 0.773
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              715,
+              125,
+              860,
+              308
+            ],
+            "marker": [
+              783,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              676,
+              98,
+              899,
+              335
+            ],
+            "crop_garment": 0.706
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "saddle-shoe",
+        "tells": [
+          {
+            "feature": "dark wingtip toe cap",
+            "component_id": "wingtip-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              78,
+              528,
+              396,
+              663
+            ],
+            "marker": [
+              235,
+              625
+            ],
+            "crop": [
+              95,
+              446,
+              375,
+              745
+            ],
+            "crop_garment": 0.595,
+            "crop_shared_with": [
+              "brogue/contrasting dark wingtip toe cap",
+              "white-bucks/darker wingtip toe cap"
+            ]
+          },
+          {
+            "feature": "dark heel counter",
+            "component_id": "two-tone-upper",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              490,
+              424,
+              629,
+              616
+            ],
+            "marker": [
+              570,
+              562
+            ],
+            "crop": [
+              442,
+              395,
+              676,
+              645
+            ],
+            "crop_garment": 0.665,
+            "crop_shared_with": [
+              "brogue/contrasting dark heel counter",
+              "white-bucks/darker heel counter"
+            ]
+          },
+          {
+            "feature": "light middle body",
+            "component_id": "two-tone-upper",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              325,
+              455,
+              525,
+              638
+            ],
+            "marker": [
+              445,
+              508
+            ],
+            "crop": [
+              295,
+              408,
+              555,
+              685
+            ],
+            "crop_garment": 0.891
+          }
+        ]
+      },
+      {
+        "garment_id": "brogue",
+        "tells": [
+          {
+            "feature": "contrasting dark wingtip toe cap",
+            "component_id": "wingtip-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              78,
+              528,
+              396,
+              663
+            ],
+            "marker": [
+              235,
+              625
+            ],
+            "crop": [
+              95,
+              446,
+              375,
+              745
+            ],
+            "crop_garment": 0.595,
+            "crop_shared_with": [
+              "saddle-shoe/dark wingtip toe cap",
+              "white-bucks/darker wingtip toe cap"
+            ]
+          },
+          {
+            "feature": "contrasting dark heel counter",
+            "component_id": "two-tone-upper",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              490,
+              424,
+              629,
+              616
+            ],
+            "marker": [
+              570,
+              562
+            ],
+            "crop": [
+              442,
+              395,
+              676,
+              645
+            ],
+            "crop_garment": 0.665,
+            "crop_shared_with": [
+              "saddle-shoe/dark heel counter",
+              "white-bucks/darker heel counter"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "white-bucks",
+        "tells": [
+          {
+            "feature": "darker wingtip toe cap",
+            "component_id": "wingtip-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              78,
+              528,
+              396,
+              663
+            ],
+            "marker": [
+              235,
+              625
+            ],
+            "crop": [
+              95,
+              446,
+              375,
+              745
+            ],
+            "crop_garment": 0.595,
+            "crop_shared_with": [
+              "saddle-shoe/dark wingtip toe cap",
+              "brogue/contrasting dark wingtip toe cap"
+            ]
+          },
+          {
+            "feature": "darker heel counter",
+            "component_id": "two-tone-upper",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              490,
+              424,
+              629,
+              616
+            ],
+            "marker": [
+              570,
+              562
+            ],
+            "crop": [
+              442,
+              395,
+              676,
+              645
+            ],
+            "crop_garment": 0.665,
+            "crop_shared_with": [
+              "saddle-shoe/dark heel counter",
+              "brogue/contrasting dark heel counter"
+            ]
+          },
+          {
+            "feature": "broguing and toe medallion",
+            "component_id": "broguing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              715,
+              125,
+              860,
+              308
+            ],
+            "marker": [
+              783,
+              188
+            ],
+            "crop": [
+              676,
+              98,
+              899,
+              335
+            ],
+            "crop_garment": 0.706
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of wingtip-toe and two-tone-upper within 3% in view 0",
+      "markers of two-tone-upper and broguing within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 141.9,
+      "usage": {
+        "prompt": 4426,
+        "output": 1481,
+        "thinking": 19473
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Two-tone wingtip. The wingtip toe cap (with its medallion), the heel counter and the brogued lacing facings in polished brown calf. The light body between them (middle of the vamp and the quarters) in matte white buck. Broguing follows the perforation lines already in the drawing, kept even and regular. Leather sole and stacked leather heel in natural leather tones. Laces as drawn, neutral. The leather lining shows only inside the shoe opening in the top view, colour not named, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Start with white buck and brown calf"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "the darker on the toe cap or wingtip and on the heel counter"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A light body between the dark toe and heel."
+      },
+      {
+        "field": "era.text",
+        "quote": "dark leather on the toe, heel and facings"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "a soft, matte contrast with the polished darker leather"
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      }
+    ]
+  }
+}

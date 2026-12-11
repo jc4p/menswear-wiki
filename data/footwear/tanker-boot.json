@@ -1,0 +1,492 @@
+{
+  "id": "tanker-boot",
+  "name": "Tanker Boot",
+  "aka": [
+    "tank boot",
+    "tanker's boot"
+  ],
+  "category": "footwear",
+  "type": "military-boots",
+  "lineage": [
+    "military",
+    "armor"
+  ],
+  "style_tags": [
+    "military",
+    "punk",
+    "biker",
+    "heritage"
+  ],
+  "length": "mid-calf",
+  "formality": 2,
+  "summary": "A plain leather boot about 10 inches tall with no laces: the shaft splits down the front and one long strap wraps it and buckles near the top. Wear it so the strap shows. Best in oiled dark brown on a flat sole, with straight jeans or bloused military trousers; wrong with tailoring and in summer.",
+  "era": {
+    "start_year": 1937,
+    "end_year": null,
+    "text": "The Dehner Company of Omaha, Nebraska says its own H. E. Ketzler and George S. Patton Jr. designed the strap tank boot in 1937. By 1945 Dehner was advertising its 'Tank Boot, Strap Style' and 'Lace Style' to officers in the Army, Navy, Air Force Journal, and US tankers and some helicopter crews bought them in Vietnam. The US Army never made the strap boot standard issue: it has always been an optional, privately bought boot for armor and cavalry soldiers. Dehner still makes it, and so do other bootmakers.",
+    "sources": [
+      "dehner-tank-boot",
+      "armyjournal-1945-dehner",
+      "rottman-grunt-slang",
+      "rottman-inside-army",
+      "fedora-lounge-tankers"
+    ],
+    "confidence": "disputed",
+    "note": "The 1937 date and the Patton story come only from Dehner, the maker; the earliest independent record found is Dehner's own 1945 trade-journal ad, which proves the boot existed by the end of WWII but not who designed it. In 1937 Patton was a cavalry officer, not a general, and the US Tank Corps he had led in WWI had been disbanded in 1920. A former tanker on The Fedora Lounge says armor school taught that the idea came from French tank crews in WWI; another poster says US troops copied West German Bundeswehr tanker boots in the 1960s. Neither claim is backed by a document. Rottman calls the boots 'unofficial' and 'privately purchased'."
+  },
+  "origin": {
+    "text": "The Dehner Company was a maker of custom cavalry and riding boots. By its own history it began in 1875 as Teitzel & Dehner in Junction City, Kansas, supplying officers at nearby Fort Riley, moved to Wichita in 1914, and in 1929 Carlton Dehner and his son-in-law Harold E. Ketzler left for Omaha, shipping their first boots from there in 1930. Dehner says Ketzler designed the strap tank boot with Patton in 1937, for tank crews. Patton wanted a boot that was easy and fast to get on but still held the ankle firmly. The design is close to a cavalryman's field boot: a plain, tall leather shaft, with a long strap and buckle around it in place of laces.",
+    "sources": [
+      "dehner-tank-boot",
+      "dehner-early-years"
+    ],
+    "confidence": "anecdotal",
+    "note": "Only the maker's own pages tell the Patton story. No Army record of the 1937 design was found; Dehner ads for the tank boot appear in the Army, Navy, Air Force Journal by 1945."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Work inside tanks and other armored vehicles. Laces can come undone and catch in a tank's moving parts, nylon laces melt in a fire, and eyelets clog with mud during vehicle maintenance. The strap boot has no laces or eyelets. It goes on and comes off quickly, it is easy to loosen when caked in mud, and it is looser on the foot, which helps circulation for crews sitting at their stations for hours.",
+    "sources": [
+      "wikipedia-tanker-boot",
+      "dehner-tank-boot",
+      "standardandstrange-tanker-2020",
+      "rottman-grunt-slang",
+      "rottman-inside-army"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 25,
+    "max_f": 75,
+    "note": "A tall, heavy leather boot with no insulation. Below about 40 °F wear thick wool socks. Oiled leather and a storm welt keep out rain and slush well, but the strap wrap does not seal like a gusseted tongue, so it is not a deep-snow boot. Above about 75 °F the full leather shaft gets hot."
+  },
+  "components": {
+    "fabric": [
+      "oil-tanned-leather",
+      "calfskin-leather"
+    ],
+    "construction": [
+      "goodyear-welt",
+      "storm-welt"
+    ],
+    "sole": [
+      "composition-sole",
+      "lug-sole"
+    ],
+    "toe": [
+      "plain-toe"
+    ],
+    "lacing": [
+      "wraparound-strap-closure"
+    ],
+    "upper": [
+      "buckle-straps"
+    ],
+    "detail": []
+  },
+  "variants": [
+    {
+      "name": "Wrap-around strap tanker (standard)",
+      "years": "1937-present",
+      "differences": "The standard type. The shaft opens at the front and overlaps, and one long strap anchored on one side wraps around the shaft and buckles near the top. There may be a second, shorter strap and buckle at the ankle. Dehner's version is 10 inches tall (up to 14 to order), in black or brown calf for dress or oiled leather for the field.",
+      "sources": [
+        "dehner-tank-boot",
+        "armor-2005"
+      ],
+      "confidence": "secondary",
+      "short_name": "Wrap-around strap",
+      "swatch": []
+    },
+    {
+      "name": "Cavalry side-strap boot ('cav boot')",
+      "years": "2000s-present",
+      "differences": "Taller, cut to look like a horse-cavalry riding boot, with short buckled straps on the side instead of one wrapping strap. Worn mainly by officers in armored cavalry units. Wikipedia calls it an unauthorized variant.",
+      "sources": [
+        "armor-2005",
+        "wikipedia-tanker-boot"
+      ],
+      "confidence": "secondary",
+      "note": "No source found dates the start of this style; the earliest dated one here is Armor magazine in 2005, and it is probably older.",
+      "short_name": "Cavalry side-strap",
+      "swatch": []
+    },
+    {
+      "name": "Lace-up tank boot",
+      "years": "1940s-present",
+      "differences": "A laced boot with the same tall plain shaft. Dehner advertised a 'Lace Style' tank boot next to the 'Strap Style' by 1945 and still sells both, at 10 inches in oiled or calf leather. It lacks the wrap strap that defines the tanker look.",
+      "sources": [
+        "armyjournal-1945-dehner",
+        "dehner-tank-boot-lace"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1958-1960",
+      "scene": "Elvis Presley in the Army",
+      "text": "Elvis was drafted in 1958 and served with the 3rd Armored Division in West Germany. Historian Brian McAllister Linn writes that the singer's old taste for pink shirts and baggy peg trousers now showed in tailored khakis and shiny tanker's boots.",
+      "sources": [
+        "linn-elvis-army"
+      ],
+      "confidence": "secondary",
+      "who": "Elvis Presley",
+      "short": "Drafted in 1958, he served with the 3rd Armored Division and wore shiny tanker's boots."
+    },
+    {
+      "decades": "1960s-1990s",
+      "scene": "Armor and air cavalry swagger",
+      "text": "Because they were never issued, tanker boots became a mark of belonging. In Vietnam, tankers, armored vehicle crews and some aviators bought their own. Veterans recall that only armor soldiers were supposed to wear them, with Air Cav pilots the exception. A brigade commander at Fort Hood in 1975 remembered soldiers wearing tanker jackets and tanker boots with old brass cavalry belt buckles, in the loose uniform rules that followed the end of the draft. In the 1980s and 90s armor and cavalry officers ordered spit-shined custom pairs from Dehner. A 2005 piece in Armor magazine still questioned whether the 'distinctive' boot belonged in uniform.",
+      "sources": [
+        "rottman-grunt-slang",
+        "fedora-lounge-tankers",
+        "dehner-early-years",
+        "armor-2005",
+        "eaglehorse-fashion-forward"
+      ],
+      "confidence": "secondary",
+      "who": "Armor and air cavalry",
+      "short": "Never issued, so bought privately: a mark of belonging, from Vietnam to spit-shined Dehner pairs."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Punk and alternative boot culture",
+      "text": "Army-surplus tanker boots were part of the 1980s alternative wardrobe. A 1988 Spin article on boots in punk and skinhead dress lists motorcycle boots, tanker boots and engineer boots as the tough alternatives to Dr. Martens.",
+      "sources": [
+        "spin-1988-boots"
+      ],
+      "confidence": "secondary",
+      "note": "Seen as Google Books snippets of the page: the article is about Doc Martens and skinhead and punk boot codes (lace colors), and names tanker boots in passing as an alternative boot, without saying who wore them.",
+      "who": "Punk and alternative wardrobes",
+      "short": "Army-surplus pairs; Spin in 1988 named them a tough alternative to Dr. Martens."
+    },
+    {
+      "decades": "2000s-2020s",
+      "scene": "Motorcycle and heritage boots",
+      "text": "The strap tanker crossed into heritage menswear and work-boot circles. In 2011 Bench & Loom, an online menswear shop started by the organizers of a vintage-motorcycle show, sold Dehner strap tank boots, describing them as the military design Patton ordered for his tank crews. In 2020 the boot shop Standard & Strange reviewed Eastman's tanker boot and recommended wearing it with jeans, chinos or WWII-style trousers. Custom work-boot makers such as Nicks make their own versions.",
+      "sources": [
+        "latimes-bench-loom-2011",
+        "standardandstrange-tanker-2020",
+        "stitchdown-tankerpro-2024"
+      ],
+      "confidence": "secondary",
+      "who": "Heritage menswear",
+      "short": "Bench & Loom sold Dehner's in 2011; Standard & Strange suggested jeans or chinos in 2020."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "engineer-boot",
+      "relation": "sibling",
+      "note": "Another tall laceless leather boot with buckled straps, from workwear rather than the Army. A 1988 Spin article names tanker, engineer and motorcycle boots together as the tough alternatives to Dr. Martens.",
+      "sources": [
+        "spin-1988-boots"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "tanker-jacket",
+      "note": "US armor and cavalry soldiers: a brigade commander at Fort Hood in 1975 recalled troopers wearing tanker jackets with tanker boots.",
+      "sources": [
+        "eaglehorse-fashion-forward"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "note": "Elvis Presley with the 3rd Armored Division in West Germany, 1958-1960, wore tailored khakis with shiny tanker's boots. In 2020 Standard & Strange still recommended chinos with the boot.",
+      "sources": [
+        "linn-elvis-army",
+        "standardandstrange-tanker-2020"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "selvedge-jeans",
+      "note": "Heritage-menswear wearers in the 2020s: the denim and boot shop Standard & Strange's 2020 review says the boot pairs best with indigo or black jeans, cuffed high to show the whole boot.",
+      "sources": [
+        "standardandstrange-tanker-2020"
+      ],
+      "confidence": "anecdotal"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "engineer-boot",
+      "how_to_tell_apart": "An engineer boot is a pull-on with a closed shaft. It has one short buckled strap across the instep and another at the top of the shaft that only snugs the opening. A tanker's shaft is split down the front and overlaps, and a long strap wraps all the way around it to close it.",
+      "sources": [
+        "dehner-tank-boot",
+        "wikipedia-tanker-boot",
+        "standardandstrange-tanker-2020"
+      ],
+      "tell_short": "**Closed pull-on shaft**; short buckled straps at the instep and top only snug it.",
+      "tell_component": "buckle-straps"
+    },
+    {
+      "garment_id": "jodhpur-boot",
+      "how_to_tell_apart": "A jodhpur boot stops at the ankle, has a slim, dressy shape and usually a leather sole. Its strap wraps once around the ankle and buckles on the outside. A tanker is about 10 inches tall, chunkier, and has a rubber sole.",
+      "sources": [
+        "dehner-tank-boot",
+        "wikipedia-tanker-boot"
+      ],
+      "tell_short": "**Stops at the ankle**, slim and dressy, usually on a leather sole.",
+      "tell_component": "jodhpur-ankle-strap"
+    },
+    {
+      "garment_id": "double-buckle-boot",
+      "how_to_tell_apart": "A double-buckle boot has laces and eyelets over the foot, with a separate leather cuff and two buckles at the top. The tanker has no laces or eyelets anywhere.",
+      "sources": [
+        "dehner-tank-boot",
+        "wikipedia-tanker-boot"
+      ],
+      "tell_short": "**Laces and eyelets** over the foot, with a two-buckle cuff on top.",
+      "tell_component": "open-lacing"
+    },
+    {
+      "garment_id": "harness-boot",
+      "how_to_tell_apart": "A harness boot is a pull-on with straps meeting at metal rings around the ankle, purely decorative. The tanker's strap actually closes the boot, and has a buckle, not rings.",
+      "sources": [
+        "dehner-tank-boot",
+        "wikipedia-tanker-boot"
+      ],
+      "tell_short": "**Straps meeting at metal rings**, purely decorative, on a pull-on.",
+      "tell_component": "harness-ring-strap"
+    }
+  ],
+  "notable_makers": [
+    "Dehner",
+    "Nicks"
+  ],
+  "sources": [
+    {
+      "key": "dehner-tank-boot",
+      "kind": "maker",
+      "title": "Dehner Tank Boot (Strap) (The Dehner Company)",
+      "url": "https://dehner.com/product/dehner-tank-boot-strap/"
+    },
+    {
+      "key": "dehner-early-years",
+      "kind": "maker",
+      "title": "Read About Our History (The Dehner Company)",
+      "url": "https://dehner.com/about/dehner-history/"
+    },
+    {
+      "key": "wikipedia-tanker-boot",
+      "kind": "writeup",
+      "title": "Tanker boot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tanker_boot"
+    },
+    {
+      "key": "rottman-grunt-slang",
+      "kind": "book",
+      "title": "Gordon L. Rottman, Grunt Slang in Vietnam: Words of the War (2020), 'tanker boots', snippet",
+      "url": "https://books.google.com/books?id=f7HMDwAAQBAJ&pg=PT131"
+    },
+    {
+      "key": "rottman-inside-army",
+      "kind": "book",
+      "title": "Gordon L. Rottman, Inside the US Army (2012), snippet on privately purchased tanker's boots",
+      "url": "https://books.google.com/books?id=ybPvCwAAQBAJ&pg=PT93"
+    },
+    {
+      "key": "armor-2005",
+      "kind": "book",
+      "title": "Armor magazine (2005), p. 49: 'two basic types of tanker boots', snippet",
+      "url": "https://books.google.com/books?id=EAMuAAAAYAAJ&pg=RA2-PA49"
+    },
+    {
+      "key": "linn-elvis-army",
+      "kind": "book",
+      "title": "Brian McAllister Linn, Elvis's Army: Cold War GIs and the Atomic Battlefield (2016), p. 195, snippet",
+      "url": "https://books.google.com/books?id=GMXWEQAAQBAJ&pg=PA195"
+    },
+    {
+      "key": "spin-1988-boots",
+      "kind": "book",
+      "title": "SPIN, September 1988, vol. 4 no. 6, p. 60, snippet",
+      "url": "https://books.google.com/books?id=DYcbla8ulxkC&pg=PA60"
+    },
+    {
+      "key": "fedora-lounge-tankers",
+      "kind": "forum",
+      "title": "Tanker boots (The Fedora Lounge thread, 2007)",
+      "url": "https://www.thefedoralounge.com/threads/tanker-boots.21266/"
+    },
+    {
+      "key": "armyjournal-1945-dehner",
+      "kind": "book",
+      "title": "Army, Navy, Air Force Journal & Register (1945), p. 792, Dehner ad: 'Tank Boot, Strap Style; Lace Style', snippet",
+      "url": "https://books.google.com/books?id=pzxVAAAAYAAJ&pg=PA792"
+    },
+    {
+      "key": "dehner-tank-boot-lace",
+      "kind": "maker",
+      "title": "Dehner Tank Boot (Lace) (The Dehner Company)",
+      "url": "https://dehner.com/product/dehner-tank-boot-lace/"
+    },
+    {
+      "key": "latimes-bench-loom-2011",
+      "kind": "writeup",
+      "title": "Bench & Loom trades in classic masculinity (Los Angeles Times, All the Rage blog, Nov 2011)",
+      "url": "https://www.latimes.com/archives/blogs/all-the-rage/story/2011-11-04/bench-loom-trades-in-classic-masculinity"
+    },
+    {
+      "key": "stitchdown-tankerpro-2024",
+      "kind": "writeup",
+      "title": "Shoes 'n' Boots of the Week: ... Carl Murawski's Tanker ... (Stitchdown, Sep 13, 2024)",
+      "url": "https://www.stitchdown.com/shoes-of-the-week/nicks-tanker-pro-carl-murawski/"
+    },
+    {
+      "key": "standardandstrange-tanker-2020",
+      "kind": "retailer",
+      "title": "Review: Eastman Tanker Boots, 6 Months (Standard & Strange, 2020)",
+      "url": "https://standardandstrange.com/blogs/standard-strange-stories/review-eastman-tanker-boots-6-months"
+    },
+    {
+      "key": "eaglehorse-fashion-forward",
+      "kind": "writeup",
+      "title": "The Black Beret, Tanker's Jackets and Gunnery Qualification Patches: Scouts Out ... Fashion Forward (11th Armored Cavalry Veterans, eaglehorse.org)",
+      "url": "http://eaglehorse.org/home_station/hidden_stories/70s/beret_jacket_patches/fashion.htm"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Laces come undone and catch in a tank's moving parts, and nylon laces melt in a fire.[^wikipedia-tanker-boot][^standardandstrange-tanker-2020] The answer was a plain leather boot about 10 inches tall, split down the front, with one long strap that wraps the shaft and buckles near the top.[^dehner-tank-boot] Its maker, the Dehner Company of Omaha, says its own H. E. Ketzler designed it with George S. Patton Jr. in 1937. That story comes only from Dehner; the earliest independent trace is a Dehner ad from 1945.[^dehner-tank-boot][^armyjournal-1945-dehner]\n\nThe Army never issued it. Tankers, armored vehicle crews and some aviators in Vietnam bought their own, and that made the boot a mark of belonging.[^rottman-grunt-slang][^rottman-inside-army][^fedora-lounge-tankers] Elvis, serving with the 3rd Armored Division in West Germany, wore his shiny.[^linn-elvis-army] Armor and cavalry officers were still ordering spit-shined custom pairs in the 1980s and 90s.[^dehner-early-years][^armor-2005]\n\nArmy surplus pairs then turned up in the punk wardrobe, named alongside motorcycle and engineer boots as the tough alternative to Dr. Martens.[^spin-1988-boots] Today heritage shops sell it and custom work-boot makers build their own versions, while Dehner still makes the original.[^latimes-bench-loom-2011][^stitchdown-tankerpro-2024][^dehner-tank-boot]",
+    "fit": "Size it like a work boot, with room for a thick wool sock. The test is the shaft: strapped up with the buckle in the middle holes, it should close flat against the leg all the way round. A shaft that gaps at the top looks like a wellington and ruins the line, and that is the most common mistake, usually from buying too tall or too wide for the calf. Ten inches is right for most legs; the taller made-to-order shafts only work on slim calves.\n\nPick a plain, rounded toe and a flat composition sole. The flat sole keeps the clean cavalry-boot line; a chunky lug belongs on a hiking boot and makes the foot look heavy under jeans.",
+    "wearing": "Show the strap. If trousers hang over the shaft you have bought an expensive plain pull-on. The best way is straight-leg raw denim like [[selvedge-jeans]] with a deep turn-up that clears the buckle, or narrow [[army-khaki-chinos]] or [[m-65-field-trousers]] bloused into the top of the shaft. Wide trousers cropped to finish just above the boot work as a modern take, but the hem has to clear the buckle, not land on it. Skinny jeans pulled tight over the shaft look strained and wrong; a full-length wide leg buries the boot.\n\nOiled dark brown takes scuffs, darkens well, and sits right with indigo, olive and khaki. Black polished calf is the punk and biker version, and it wants black jeans and a [[double-rider-jacket]]. On top, keep the weight up: a [[tanker-jacket]], an [[m-65-field-jacket]], a [[flannel-shirt]] over a [[waffle-thermal]]. Light shirts and thin knits look underdressed above it. It is a cold-weather boot and looks wrong with shorts, in heat, and with any suit or sport coat.",
+    "keep": [
+      "No laces or eyelets: the shaft splits down the front, overlaps, and closes with one long strap that wraps around and buckles near the top. That strap is the boot.",
+      "A shaft around 10 inches that closes flat against the leg.",
+      "A plain toe with no cap or seams across it.",
+      "A welted sole with a low heel. Flat composition looks best; lugs are for real mud."
+    ],
+    "fine_to_change": [
+      "Roughout or suede: softer and more casual, best in brown.",
+      "A second ankle strap, or blackened buckles in place of brass. Blackened suits the black version.",
+      "A slimmer last, which sharpens it for dark denim; a chunkier work-boot last works only with heavier trousers.",
+      "Colors beyond black and brown, if the leather is oiled or waxed rather than painted. Bright smooth colors make it look like a fashion boot imitating a tanker."
+    ],
+    "no_longer": [
+      "Laces in place of the wrap strap make it a lace-up tank boot, and with a toe cap it is closer to a [[jump-boot]].",
+      "A closed pull-on shaft with short straps at the instep and top makes it an [[engineer-boot]].",
+      "Cut down to the ankle with a slim shape and leather sole, it becomes a [[jodhpur-boot]].",
+      "Fixed straps meeting at rings instead of a working buckle make it a [[harness-boot]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Tanker Boot",
+      "card_line": "A laceless ten-inch leather boot closed by one long wrapping strap.",
+      "hero_mode": "rings",
+      "origin_short": "The Dehner Company of Omaha says its H. E. Ketzler designed it with George S. Patton Jr. in 1937, for tank crews whose laces could catch in moving parts.",
+      "wear_short": "The wrapping strap has to show. Best in oiled dark brown on a flat sole, with straight jeans or bloused military trousers.",
+      "formality_note": "Jeans and military trousers, but not a suit or sport coat.",
+      "weather_note": "A cold-weather boot; thick wool socks below about 40°F. Hot above 75°F.",
+      "third_fact_note": "About 10 inches; taller made-to-order shafts suit only slim calves.",
+      "era_note": "Dehner of Omaha claims the 1937 design and still makes it.",
+      "fit_rule": "Strapped in the middle holes, the shaft closes flat against the leg; room for a thick wool sock.",
+      "wearing_rule": "Show the strap: a deep turn-up clearing the buckle, or trousers bloused into the shaft.",
+      "buying_rule": "One wrapping strap instead of laces, a shaft around 10 inches, a plain toe and a welted sole.",
+      "signature": "**One long wrapping strap** buckles the split shaft; no laces.",
+      "anatomy": [
+        {
+          "component_id": "wraparound-strap-closure",
+          "label": "Wrap-around strap",
+          "note": "Split shaft overlaps; one long strap wraps it and buckles near the top. That strap is the boot."
+        },
+        {
+          "component_id": "buckle-straps",
+          "label": "Buckles",
+          "note": "Brass, or blackened to suit the black version; a second ankle strap is fine."
+        },
+        {
+          "component_id": "plain-toe",
+          "label": "Plain rounded toe",
+          "note": "Rounded, with no cap or seams across it."
+        },
+        {
+          "component_id": "composition-sole",
+          "label": "Flat composition sole",
+          "note": "Keeps the clean cavalry-boot line; a chunky lug belongs on a hiking boot."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "goodyear-welt",
+          "label": "Welted sole",
+          "note": "A welted sole with a low heel; the welt makes it easy to resole."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Shaft closes flat all round",
+          "component_id": "wraparound-strap-closure"
+        },
+        {
+          "label": "Room for thick wool sock",
+          "at": {
+            "view": 0,
+            "point": [
+              200,
+              720
+            ]
+          }
+        },
+        {
+          "label": "Ten inches suits most legs",
+          "at": {
+            "view": 0,
+            "point": [
+              470,
+              175
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "Raw [[selvedge-jeans]] with a deep turn-up clearing the buckle, or narrow [[army-khaki-chinos]] or [[m-65-field-trousers]] bloused into the shaft.",
+          "avoid": "Skinny jeans pulled tight over the shaft; a full-length wide leg that buries the boot."
+        },
+        {
+          "slot": "Up top",
+          "works": "Keep the weight up: a [[tanker-jacket]], an [[m-65-field-jacket]], or a [[flannel-shirt]] over a [[waffle-thermal]].",
+          "avoid": "Light shirts and thin knits, and any suit or [[sport-coat]]."
+        },
+        {
+          "slot": "Socks",
+          "works": "Thick wool socks; size the boot for them."
+        },
+        {
+          "slot": "Colour",
+          "works": "Oiled dark brown first, with indigo, olive and khaki. Black polished calf wants black jeans and a [[double-rider-jacket]].",
+          "avoid": "Bright smooth colours, which look like a fashion boot imitating a tanker."
+        },
+        {
+          "slot": "Sole",
+          "works": "A flat composition sole keeps the cavalry-boot line.",
+          "avoid": "A chunky lug, which makes it a [[hiking-boot]] and the foot look heavy under jeans."
+        }
+      ],
+      "outfit": [
+        "tanker-jacket",
+        "selvedge-jeans"
+      ],
+      "variants_tell": "The standard boot has one long wrapping strap; cav boots buckle at the side, and Dehner also made a lace-up.",
+      "timeline_origin": {
+        "who": "Dehner Company, Omaha",
+        "short": "Ketzler and Patton design a laceless strap boot for tank crews, by Dehner's account."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Strapped up, the shaft must close flat all round."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

@@ -1,0 +1,501 @@
+{
+  "id": "navy-13-button-trousers",
+  "name": "US Navy 13-Button Trousers",
+  "aka": [
+    "13-button pants",
+    "thirteen-button sailor pants",
+    "broadfall trousers",
+    "crackerjack trousers",
+    "sailor pants",
+    "Navy bell-bottoms",
+    "jumper trousers"
+  ],
+  "category": "trousers",
+  "type": "military-trousers",
+  "lineage": [
+    "military",
+    "naval"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "heritage",
+    "hippie"
+  ],
+  "length": "full",
+  "formality": 2,
+  "summary": "High-waisted navy wool serge trousers from the US Navy enlisted jumper uniform. There is no fly: the whole front is a flap closed by 13 anchor buttons, the back laces up at the waist, and the legs fall wide to the floor. Buy them for the flap and the long, full leg; get those right and they are the most interesting pair of dark trousers you can own for winter.",
+  "era": {
+    "start_year": 1894,
+    "end_year": null,
+    "text": "The Navy's uniform FAQ says the trousers had 15 buttons in the early 1800s and seven before 1894, when the broadfall was made deeper and the count went to 13; the Navy Department Library's 1981 uniform history instead puts the enlargement in 1897, after the Spanish-American War. During the Civil War trousers had either a fly front or a seven-button broadfall, depending on the maker. Junior enlisted men were moved into a coat-and-tie uniform in 1973, but the Navy began reissuing the jumper uniform in 1980. The trousers are still issued, though the current regulation version has a hidden zip behind 13 buttons that no longer do anything; a 2016 Navy message put the zip-front version's introduction back to 1 October 2017.",
+    "sources": [
+      "navy-faq-history",
+      "nhhc-history-1776-1981",
+      "navy-reg-3501-92",
+      "navadmin-174-16"
+    ],
+    "confidence": "disputed",
+    "note": "The Navy uniform FAQ dates the 13-button flap to 1894; the 1981 NHHC uniform history says 1897, going from seven to eleven and then 13 buttons. NAVADMIN 174/16 gives the planned date for the zip-front trousers (1 October 2017), not confirmation of when they reached the fleet."
+  },
+  "origin": {
+    "text": "Issued by the US Navy to enlisted sailors (seamen through petty officers) as the lower half of the blue jumper uniform. Early sailors' trousers closed with a drawstring; buttons replaced it, and by the Civil War the front was either a fly or a seven-button broadfall flap. Navy sources disagree on how it reached 13: the uniform FAQ says the flap was lengthened in 1894 and six buttons added for symmetry, while the Navy Department Library's 1981 history says it was enlarged in 1897 for comfort in the tropics, first to eleven buttons and then to 13, simply the number that closed the deeper flap. All of them reject the story that the 13 buttons stand for the 13 original colonies. By 1990 the spec (MIL-T-87038D) set out the classic make: 15 oz wool serge, a 13-button broadfall, a laced opening at the centre back, two horizontal front pockets, one hip pocket, and bell-bottom legs cut without an outseam.",
+    "sources": [
+      "navy-faq-history",
+      "nhhc-history-1776-1981",
+      "mil-t-87038d"
+    ],
+    "confidence": "disputed",
+    "note": "The Navy FAQ says 1894, with buttons added 'only then to add symmetry of design'; the 1981 NHHC history says 1897, 7 to 11 to 13 'for adequate closure'. Both call the 13-colonies story a myth."
+  },
+  "spec_id": "MIL-T-87038D",
+  "designed_for": {
+    "text": "The blue dress uniform of enlisted male sailors, per the 1990 spec's intended-use clause. Sailors explain the cut by shipboard life: legs that roll above the knee to wash down decks, bells that pull off over shoes if a man goes overboard, and trousers that can be knotted at the ankles and filled with air as a float. The Navy's own historians treat these as lore. Its 1981 uniform history finds 'no substantive factual reason' for the bells and calls them a tailored version of the pantaloon that set the sailor apart from civilians, and notes that the 1894 regulation trousers widened only about an inch from knee to hem, 'not truly a bell bottom'. A 1955 All Hands article says 'the real reason for this cut of trousers is not known.' The back lacing took up the waist without a belt.",
+    "sources": [
+      "mil-t-87038d",
+      "nhhc-history-1776-1981",
+      "nhhc-all-hands-1955",
+      "navy-faq-history"
+    ],
+    "confidence": "disputed",
+    "note": "The Navy FAQ calls the deck-washing and abandon-ship reasons 'commonly believed'; the 1981 NHHC history finds no factual basis for them; the 1955 All Hands article repeats the practical story but says the real reason is unknown."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 25,
+    "max_f": 65,
+    "note": "Fifteen-ounce wool serge is heavy, dense and windproof, and it stays warm when damp. On its own it is comfortable from about 40 to 65 °F; above that it is hot and scratchy against bare legs. Down to the mid-20s °F wear long johns or thermal bottoms underneath. The wide bells let wind up the leg, so tall boots help in real cold."
+  },
+  "components": {
+    "closure": [
+      "broadfall-front"
+    ],
+    "pocket": [
+      "horizontal-front-welt-pocket",
+      "jetted-back-pocket"
+    ],
+    "fabric": [
+      "wool-serge"
+    ],
+    "waistband": [
+      "high-rise",
+      "laced-back-gusset"
+    ],
+    "leg": [
+      "wide-leg"
+    ],
+    "hem": [
+      "plain-hem"
+    ],
+    "detail": [
+      "anchor-buttons"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Issue trousers with working buttons",
+      "years": "1890s-2010s",
+      "differences": "The classic pair. The front flap opens: unbutton all 13 black plastic anchor buttons and the flap drops down. Black lacing through eyelets at the centre back, front pockets set horizontally either side of the flap, one back pocket, and an inside label with size and contract. Wartime pairs (Intrepid has a 1943-45 example) look much the same as 1980s ones.",
+      "sources": [
+        "mil-t-87038d",
+        "intrepid-broadfall"
+      ],
+      "confidence": "primary",
+      "short_name": "Working-button issue",
+      "swatch": []
+    },
+    {
+      "name": "Current zip version",
+      "years": "2017-present",
+      "differences": "Same look from the front, but the 13 buttons are sewn on for show and a hidden centre-front zip does the work. The Navy set its introduction for 1 October 2017. Also made as women's broadfall slacks. The Navy lets men wear out their older working-button pairs.",
+      "sources": [
+        "navy-reg-3501-92",
+        "navadmin-174-16"
+      ],
+      "confidence": "primary",
+      "swatch": []
+    },
+    {
+      "name": "Tailor-made and embroidered trousers",
+      "years": "1940s",
+      "differences": "Privately tailored pairs, and issue pairs personalised with embroidery inside the flap and pockets. Intrepid holds a wartime example of each.",
+      "sources": [
+        "intrepid-broadfall"
+      ],
+      "confidence": "primary",
+      "short_name": "Tailor-made, embroidered",
+      "swatch": []
+    },
+    {
+      "name": "Surplus pairs and civilian reproductions",
+      "years": "1960s-present",
+      "differences": "Real surplus pairs are the issue trousers, often short in the leg for a civilian; Cheap Chic warned in 1975 that they are 'often too short'. Militaria makers such as What Price Glory sell reproductions of the WWII pair with the 13-button front and laced back. Designer versions, such as Bode's, keep the button-front flap and wide leg in finer wool.",
+      "sources": [
+        "cheap-chic",
+        "wpg-navy-trousers",
+        "bode-sailor-trousers"
+      ],
+      "confidence": "secondary",
+      "short_name": "Surplus and reproductions",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s",
+      "scene": "Wartime sailors and the Hollywood sailor",
+      "text": "With millions of men in the Navy during the Second World War wearing the unchanged jumper and bell-bottoms, the uniform became the picture of the American sailor on liberty. Hollywood musicals such as Anchors Aweigh (1945) put dancers in it; Gene Kelly, himself a former Navyman, told All Hands in 1955 that 'for that, the Navy uniform can't be beat' as an eye-catching costume and that bell-bottoms gave a dancer the freedom of movement he needed.",
+      "sources": [
+        "nhhc-all-hands-1955",
+        "nhhc-history-1776-1981"
+      ],
+      "confidence": "secondary",
+      "who": "Wartime sailors, Hollywood",
+      "short": "The sailor on liberty; Anchors Aweigh (1945) put dancers in them; Gene Kelly praised them."
+    },
+    {
+      "decades": "1960s-1970s",
+      "scene": "Hippies, anti-war protesters and the Army-Navy store",
+      "text": "Young people rejecting store-bought fashion shopped at Army-Navy surplus stores, and Navy bell-bottoms were a favourite, worn with Army fatigue jackets or naval peacoats. Eve Babitz recalls her 'navy wide-leg sailor pants with the thirteen-button front' in late-1960s Hollywood, noting they 'were the original bell-bottoms and not the Cher cut that came later'.",
+      "sources": [
+        "hendricks-fads",
+        "babitz-charming"
+      ],
+      "confidence": "secondary",
+      "who": "Hippies and anti-war protesters",
+      "short": "Army-Navy store favourites with fatigue jackets or peacoats; to Eve Babitz, 'the original bell-bottoms'."
+    },
+    {
+      "decades": "1970s",
+      "scene": "Cheap Chic and the surplus look",
+      "text": "The 1975 style guide Cheap Chic told readers that 'the navy blue thirteen-button wool sailor pants with black lacings can take you through many winters', pitching surplus as a cheap, sturdy alternative to designer flares.",
+      "sources": [
+        "cheap-chic"
+      ],
+      "confidence": "secondary",
+      "who": "Cheap Chic",
+      "short": "The 1975 guide: surplus sailor pants 'can take you through many winters'."
+    },
+    {
+      "decades": "1990s",
+      "scene": "70s revival",
+      "text": "When flares came back in the mid-1990s, fashion magazines listed real 'thirteen-button fit-and-flare government-issue sailor pants' next to designer jeans. Surplus pairs were again the authentic bell-bottom.",
+      "sources": [
+        "interview-1995"
+      ],
+      "confidence": "secondary",
+      "who": "1970s revival",
+      "short": "When flares returned in the mid-1990s, magazines listed surplus sailor pants beside designer jeans."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage menswear and designer reworks",
+      "text": "Militaria makers such as What Price Glory sell reproductions of the WWII pair, largely to reenactors. Designers have reworked the cut: Bode's sailor trousers have 'a traditional button front modified from a pair of 1940s U.S. Navy pants', cut in heavyweight wool twill.",
+      "sources": [
+        "wpg-navy-trousers",
+        "bode-sailor-trousers"
+      ],
+      "confidence": "primary",
+      "who": "Heritage and designer reworks",
+      "short": "What Price Glory copies the WWII pair; Bode reworks the 1940s button front in wool twill."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "navy-dungarees",
+      "relation": "sibling",
+      "note": "The Navy's denim working trousers; regulations first authorised denim jumpers and trousers in 1901.",
+      "sources": [
+        "navy-faq-history"
+      ]
+    },
+    {
+      "garment_id": "flares",
+      "relation": "inspired",
+      "note": "Surplus Navy bell-bottoms were among the first wide-legged trousers worn by late-1960s youth; Eve Babitz called hers 'the original bell-bottoms'.",
+      "sources": [
+        "hendricks-fads",
+        "babitz-charming"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "navy-jumper",
+      "note": "The two halves of the enlisted blue uniform. Under the 1886 regulations sailors tucked the blue jumper into the trousers; from the First World War it was worn outside them.",
+      "sources": [
+        "nhhc-all-hands-1955"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "peacoat",
+      "note": "The enlisted sailor's overcoat, a regular part of the uniform worn with the jumper and these trousers from 1886. Late-1960s hippies paired surplus bell-bottoms with naval peacoats too.",
+      "sources": [
+        "nhhc-all-hands-1955",
+        "hendricks-fads"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "navy-issue-t-shirt",
+      "note": "Navy regulations require a white crew-neck undershirt with the jumper uniform, so it shows at the V of the jumper over these trousers.",
+      "sources": [
+        "navy-reg-3501-101"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "og-107-utility-shirt",
+      "note": "Late-1960s hippies and anti-war protesters wore surplus Navy bell-bottoms with Army fatigue jackets bought at the same Army-Navy stores.",
+      "sources": [
+        "hendricks-fads"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "flares",
+      "how_to_tell_apart": "Look at the front and back. Navy trousers have no fly: a full-width buttoned flap covers the front, and the back has a laced V at the waist and no belt loops. Fashion flares have a zip fly and belt loops, and are usually tight to the knee and flare from there. Navy legs are wide from the thigh down, cut without an outer side seam.",
+      "sources": [
+        "mil-t-87038d"
+      ],
+      "confidence": "primary",
+      "tell_short": "**A zip fly and belt loops**, tight to the knee, then flaring.",
+      "tell_component": "zip-fly"
+    },
+    {
+      "garment_id": "navy-dungarees",
+      "how_to_tell_apart": "Dungarees are blue denim working trousers. The 13-button trousers are dark navy wool serge with the button flap and laced back.",
+      "sources": [
+        "navy-faq-history",
+        "mil-t-87038d"
+      ],
+      "confidence": "primary",
+      "tell_short": "**Blue denim** with a fly front and patch pockets.",
+      "tell_component": "patch-pocket"
+    }
+  ],
+  "notable_makers": [
+    "What Price Glory",
+    "Bode"
+  ],
+  "sources": [
+    {
+      "key": "navy-faq-history",
+      "kind": "maker",
+      "title": "Uniform History FAQs (US Navy, MyNavy HR, 2020)",
+      "url": "https://www.mynavyhr.navy.mil/Portals/55/Navy%20Uniforms/Documents/FAQ%20Resources/FAQsUniformHistory.pdf"
+    },
+    {
+      "key": "nhhc-history-1776-1981",
+      "kind": "archive",
+      "title": "History of US Navy Uniforms 1776-1981 (Navy Department Library, NHHC)",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/h/history-of-us-navy-uniforms-1776-1981.html"
+    },
+    {
+      "key": "nhhc-all-hands-1955",
+      "kind": "archive",
+      "title": "Historical Surveys of the Evolution of US Navy Uniforms, incl. 'Have Bell Bottoms - Will Travel', All Hands no. 460 (June 1955) (Navy Department Library, NHHC)",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/uniforms-usnavy/historical-surveys-of-the-evolution-of-us-navy-uniforms.html"
+    },
+    {
+      "key": "navy-reg-3501-92",
+      "kind": "spec",
+      "title": "US Navy Uniform Regulations, Article 3501.92: Trousers/Slacks, Blue, Jumper (Broadfall) (E1-E6)",
+      "url": "https://www.mynavyhr.navy.mil/References/US-Navy-Uniforms/Uniform-Regulations/Uniform-Components/3501_92"
+    },
+    {
+      "key": "mil-t-87038d",
+      "kind": "spec",
+      "title": "MIL-T-87038D(NU), Military Specification: Trousers, Men's (Blue, Enlisted), 21 May 1990 (EverySpec)",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-T/MIL-T-87038D_15209/"
+    },
+    {
+      "key": "intrepid-broadfall",
+      "kind": "museum",
+      "title": "U.S. Navy Blue Broadfall Trousers, 1943-1945, object 2018.26.07 (Intrepid Museum)",
+      "url": "https://intrepid.emuseum.com/objects/17744/us-navy-blue-broadfall-trousers"
+    },
+    {
+      "key": "hendricks-fads",
+      "kind": "book",
+      "title": "Nancy Hendricks, Popular Fads and Crazes through American History (2018)",
+      "url": "https://books.google.com/books?id=QRnOEAAAQBAJ&pg=RA1-PT209"
+    },
+    {
+      "key": "babitz-charming",
+      "kind": "book",
+      "title": "Eve Babitz, I Used to Be Charming: The Rest of Eve Babitz (2019), p. 287",
+      "url": "https://books.google.com/books?id=P6WCDwAAQBAJ&pg=PA287"
+    },
+    {
+      "key": "cheap-chic",
+      "kind": "book",
+      "title": "Caterine Milinaire and Carol Troy, Cheap Chic (1975; 2015 reissue), p. 177",
+      "url": "https://books.google.com/books?id=yGE5BgAAQBAJ&pg=PA177"
+    },
+    {
+      "key": "interview-1995",
+      "kind": "book",
+      "title": "Interview, vol. 25 (1995), p. 101",
+      "url": "https://books.google.com/books?id=lwrTcsp6Nf8C&q=%22thirteen-button%22+sailor+pants+fashion"
+    },
+    {
+      "key": "bode-sailor-trousers",
+      "kind": "maker",
+      "title": "Riding Twill Sailor Trousers - Black (Bode)",
+      "url": "https://bode.com/products/riding-twill-sailor-trousers-black"
+    },
+    {
+      "key": "navy-reg-3501-101",
+      "kind": "spec",
+      "title": "US Navy Uniform Regulations, Article 3501.101: Undershirt, White (MyNavy HR)",
+      "url": "https://www.mynavyhr.navy.mil/References/US-Navy-Uniforms/Uniform-Regulations/Uniform-Components/3501_101/"
+    },
+    {
+      "key": "navadmin-174-16",
+      "kind": "archive",
+      "title": "NAVADMIN 174/16: Uniform Policy Update (4 Aug 2016), para. 6, Wayback Machine copy",
+      "url": "https://web.archive.org/web/20251113014620/https://www.mynavyhr.navy.mil/Portals/55/Messages/NAVADMIN/NAV2016/NAV16174.txt"
+    },
+    {
+      "key": "wpg-navy-trousers",
+      "kind": "maker",
+      "title": "The 13-Button Enigma: US Navy Blue Wool Winter Trousers (What Price Glory blog, 11 Dec 2025)",
+      "url": "https://whatpriceglory.com/blogs/us-navy-blue-wool-winter-trousers/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Early sailors held their trousers up with a drawstring. Buttons replaced it, and by the Civil War the front was either a fly or a seven-button flap[^navy-faq-history][^nhhc-history-1776-1981]. Then the flap was made deeper and the count rose to 13. Navy sources disagree on when and why: the uniform FAQ says 1894, with buttons added for symmetry, while the Navy Department Library's 1981 history says 1897, for comfort in the tropics[^navy-faq-history][^nhhc-history-1776-1981]. Both dismiss the story that the buttons stand for the 13 colonies[^navy-faq-history][^nhhc-history-1776-1981].\n\nThe wide legs gathered their own lore: rolled up to wash down decks, pulled off if a man went overboard, knotted and filled with air as a float. The Navy's historians found no factual basis for any of it[^nhhc-history-1776-1981], and a 1955 All Hands article admitted the real reason for the cut was not known[^nhhc-all-hands-1955].\n\nMillions of wartime sailors wore them, and Hollywood put dancers in them[^nhhc-all-hands-1955]. In the late 1960s surplus pairs from Army-Navy stores became the original bell-bottoms of hippies and anti-war protesters[^hendricks-fads][^babitz-charming]. The Navy still issues them, though today's 13 buttons sit over a hidden zip and do nothing[^navy-reg-3501-92].",
+    "fit": "Wear them high. They should sit at the natural waist or a little above, with the laced back taking up the last inch so they hold without a belt; leave a small V open at the lacing rather than cinching it shut. If the flap bows or the buttons pull when you sit, go up a size: a strained flap is the first thing anyone sees. The leg should drop wide and straight from the seat, and the hem should nearly touch the ground at the heel. Short bells look like a mistake, and surplus pairs usually are short, so check the inseam before you buy.\n\nSlimmer or cropped versions work if you commit. Narrow the bell but keep the high rise and the full thigh, or the shape collapses into ordinary trousers. If you crop them, take them to the ankle bone and wear a heavy shoe; a hem that just catches the top of the shoe looks like it shrank.",
+    "wearing": "Keep everything above them short and plain so the button flap shows. A navy or cream [[crewneck-sweater]] that stops at the waist, or a white [[navy-issue-t-shirt]] tucked in, is the best start. A long sweater or hoodie hides the flap and leaves ordinary wide trousers. The best coat is a [[peacoat]], but then skip the [[breton-shirt]]. Take one naval piece and pull the rest from elsewhere, like an [[m-65-field-jacket]] or a [[chore-coat]].\n\nShoes need weight to stand up to the wide hem, and black leather looks best against navy serge: [[service-shoe]]s, plain [[derby-shoe]]s or [[dr-martens-1460]] boots. Suede soaks up rain under a long hem, and a slim loafer disappears. [[canvas-high-top]]s dress them down well. They are wrong in summer, where the heavy wool looks as hot as it feels, and wrong anywhere that expects tailoring.",
+    "keep": [
+      "The broadfall flap with no visible fly. Without it these are just wide navy trousers.",
+      "A high rise at or above the natural waist.",
+      "A leg cut full from the thigh with no taper at the knee.",
+      "A beltless waist, ideally with the laced V at the back.",
+      "Dark, dense cloth with enough weight to hold the wide leg straight."
+    ],
+    "fine_to_change": [
+      "A hidden zip behind the buttons, as the Navy now does. Nobody can tell, and it is easier to live with.",
+      "Black instead of navy, the best alternative colour. Heavy wool twill works as well as serge.",
+      "Plain black buttons instead of anchors, which look less like uniform off a ship.",
+      "A narrower bell, as long as the thigh stays full.",
+      "A cropped hem at the ankle bone, worn with a heavy shoe."
+    ],
+    "no_longer": [
+      "A zip fly, belt loops and a leg that hugs the knee before flaring makes them [[flares]].",
+      "Blue denim with a fly front and patch pockets makes them closer to [[navy-dungarees]].",
+      "A leg tapered to the ankle loses the wide, full line under the flap front; that is just a button-front trouser."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "13-Button Trousers",
+      "card_line": "High-waisted navy wool sailor trousers with a 13-button flap front.",
+      "hero_mode": "rings",
+      "origin_short": "Half of the US Navy's enlisted jumper uniform. By the Civil War the front was a fly or a seven-button flap; the flap deepened to 13 buttons in 1894 or 1897, by differing Navy accounts.",
+      "wear_short": "Get the flap and the long, full leg right and they're the most interesting dark winter trousers you can own. Keep the top short so the flap shows.",
+      "formality_note": "Casual, for sweaters and peacoats rather than tailoring.",
+      "weather_note": "Alone from about 40 to 65°F; long johns down to the mid-20s.",
+      "third_fact_note": "Wide and straight from the thigh, the hem nearly touching the ground.",
+      "era_note": "US Navy sailors have been issued the 13-button pair since the 1890s.",
+      "fit_rule": "At the natural waist or above, held by the laced back; the hem nearly touching the ground.",
+      "wearing_rule": "Short, plain tops so the flap shows, one naval piece only, and heavy black leather shoes.",
+      "buying_rule": "Broadfall flap first, then a high rise, full leg, beltless waist and dense cloth; a hidden zip is fine.",
+      "signature": "**Thirteen-button flap front** and no fly, on wide navy serge legs.",
+      "anatomy": [
+        {
+          "component_id": "broadfall-front",
+          "label": "Broadfall flap front",
+          "note": "No fly: the whole front drops when all 13 buttons are undone."
+        },
+        {
+          "component_id": "anchor-buttons",
+          "label": "Anchor buttons",
+          "note": "The 13 don't stand for the colonies. Plain black buttons look less like uniform."
+        },
+        {
+          "component_id": "laced-back-gusset",
+          "label": "Laced back",
+          "note": "Takes up the waist without a belt. Leave a small V open rather than cinching it shut."
+        },
+        {
+          "component_id": "jetted-back-pocket",
+          "label": "Hip pocket",
+          "note": "One back pocket, cut into the seat."
+        },
+        {
+          "component_id": "plain-hem",
+          "label": "Long hem",
+          "note": "Should nearly touch the ground at the heel. Buy on inseam: surplus pairs run short."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Laced V left open",
+          "component_id": "laced-back-gusset"
+        },
+        {
+          "label": "Flap lies flat seated",
+          "component_id": "broadfall-front"
+        },
+        {
+          "label": "Hem nearly touches ground",
+          "component_id": "plain-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "Short and plain so the flap shows: a navy or cream [[crewneck-sweater]] that stops at the waist, or a white [[navy-issue-t-shirt]] tucked in.",
+          "avoid": "A long sweater or hoodie, which hides the flap and leaves plain wide trousers."
+        },
+        {
+          "slot": "Coat",
+          "works": "A [[peacoat]] is best; otherwise an [[m-65-field-jacket]] or [[chore-coat]]. One naval piece only.",
+          "avoid": "Peacoat, [[breton-shirt]] stripes and bell-bottoms all at once; pick one naval piece."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Black leather with weight: [[service-shoe]]s, plain [[derby-shoe]]s or [[dr-martens-1460]]. [[canvas-high-top]]s dress them down.",
+          "avoid": "Suede, which soaks up rain under a long hem, or a slim loafer that disappears."
+        },
+        {
+          "slot": "Length & break",
+          "works": "Nearly to the ground at the heel, or cropped to the ankle bone with a heavy shoe.",
+          "avoid": "A hem that just catches the top of the shoe. It looks like it shrank."
+        },
+        {
+          "slot": "Colour",
+          "works": "Navy serge first; black is the best alternative, in serge or heavy wool twill.",
+          "avoid": "Summer: the heavy wool looks as hot as it feels."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "No belt: the laced back holds them up."
+        }
+      ],
+      "outfit": [
+        "crewneck-sweater",
+        "peacoat",
+        "service-shoe"
+      ],
+      "variants_tell": "Since 2017 the 13 buttons are sewn on for show over a hidden zip; older issue pairs button open.",
+      "timeline_origin": {
+        "who": "US Navy",
+        "short": "The lower half of the enlisted jumper uniform, its front flap deepened to 13 buttons."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Let the hem nearly touch the ground at the heel."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

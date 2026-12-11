@@ -1,0 +1,574 @@
+{
+  "id": "m-65-field-trousers",
+  "name": "M-65 Field Trousers",
+  "aka": [
+    "M-1965 field trousers",
+    "M65 pants",
+    "M-65 cargo pants",
+    "field pants",
+    "Trousers, Cold Weather, Field",
+    "Trousers, Men's, Field, M-65"
+  ],
+  "category": "trousers",
+  "type": "military-trousers",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "streetwear",
+    "hip-hop",
+    "skate",
+    "heritage",
+    "workwear"
+  ],
+  "length": "full",
+  "formality": 1,
+  "summary": "The US Army's six-pocket cold-weather over-trouser from the mid-1960s, in olive (later woodland) sateen with snap-flap thigh cargos, waist adjusters and drawcord hems. Of the surplus cargos it is the easiest to find and the best to wear now, as long as you keep its volume: olive, sized down, hems cinched over a boot, and plain, non-military clothes on top.",
+  "era": {
+    "start_year": 1965,
+    "end_year": 2007,
+    "text": "Adopted with the M-65 field jacket and named for 1965, its year of adoption; Real McCoy's dates a surviving original contract to 1967. Issued in olive green through Vietnam and the Cold War and in woodland camouflage in the 1980s, then folded into the Extended Cold Weather Clothing System as an insulating layer until the Generation III ECWCS began fielding in August 2007. Still made by surplus and reproduction makers.",
+    "sources": [
+      "heddels-cargo",
+      "rmc-m65",
+      "ciehub-cw-trousers",
+      "wiki-ecwcs"
+    ],
+    "confidence": "secondary",
+    "note": "No primary document for the 1965 adoption date was opened; it rests on the M-1965 designation and secondary writeups. The earliest dated contract seen is 1967 (Real McCoy's). No source gives an end of issue for the trousers themselves; 2007 is the start of Gen III ECWCS fielding (Wikipedia), which replaced the system they served in, so it is an inference."
+  },
+  "origin": {
+    "text": "Issued by the US Army as the trouser half of the M-1965 cold-weather field uniform, replacing the M-1951 field trousers. The pattern barely changed from the M-1951: the six-pocket layout, knife-pleated cargo pockets and hidden leg tie-downs carried over, and the main visible difference is oval plastic buttons on the 65s against flat buttons and outside suspender buttons on the 51s. The cargo pocket itself goes back to the WWII M-1942 paratrooper trousers, and the M-1951 pocket was redesigned to expand only at the rear so it snagged less. The fly closes with a zip. Early trousers were labelled 'Trousers, Field' and made in cotton sateen; later ones were labelled 'Trousers, Cold Weather, Field' under MIL-T-43497, in wind-resistant nylon-cotton sateen.",
+    "sources": [
+      "baldwin-cargo",
+      "rmc-m65",
+      "ciehub-cw-trousers",
+      "pti-surplus-cargos"
+    ],
+    "confidence": "secondary"
+  },
+  "spec_id": "MIL-T-43497",
+  "designed_for": {
+    "text": "A wind-resistant, water-repellent outer trouser for cold weather, cut loose as an over-pant so a quilted liner or wool trousers could go underneath. In the 1968 cold-weather system it was the outer layer over wool serge trousers in cold-wet weather (above 14 °F), and the outer layer over the button-in liner in cold-dry weather. The thigh pockets with internal tie tapes carried rations, maps and gear; the hem drawcords sealed the trousers over boots.",
+    "sources": [
+      "ciehub-cw-trousers",
+      "ciehub-cwcd",
+      "rmc-m65",
+      "baldwin-cargo"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": {
+    "min_f": -60,
+    "max_f": 14,
+    "label": "M-65 cold-dry ensemble, field trousers worn over the button-in liner (FM 31-70, 1968)",
+    "sources": [
+      "ciehub-cwcd"
+    ],
+    "confidence": "secondary",
+    "note": "This is the rating of the whole layered ensemble, not the trousers alone. The same trousers were also the outer layer of the cold-wet ensemble 'above 14 °F' (over wool serge trousers), for which no upper limit is given. CIE Hub cites FM 31-70 (1968); the field manual itself was not opened."
+  },
+  "temp_practical": {
+    "min_f": 35,
+    "max_f": 68,
+    "note": "Nylon-cotton sateen blocks wind and sheds light rain but is warm and heavy for a trouser, so above about 70 °F lighter fatigue trousers or chinos are better. Below the mid-30s °F wear long johns underneath; the quilted liner (or fleece bottoms) takes them well below freezing, which is what the roomy cut is for."
+  },
+  "components": {
+    "closure": [
+      "zip-fly"
+    ],
+    "pocket": [
+      "cargo-pocket",
+      "side-front-pocket"
+    ],
+    "lining": [
+      "button-in-liner"
+    ],
+    "fabric": [
+      "cotton-sateen",
+      "nyco-sateen"
+    ],
+    "hem": [
+      "drawcord-hem"
+    ],
+    "waistband": [
+      "side-adjusters",
+      "suspender-loops",
+      "liner-button-tabs"
+    ],
+    "leg": [
+      "straight-leg"
+    ],
+    "detail": [
+      "cargo-tie-down-tapes",
+      "articulated-knee-pleats"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Olive green OG-107, cotton sateen vs nylon-cotton sateen",
+      "years": "1965-1980s",
+      "differences": "The original olive version. Early pairs are labelled 'Trousers, Field' (or 'Trousers, Men's, Field, M-65') and are all-cotton sateen; Real McCoy's notes that a 1967 contract used stronger lapped seams, later dropped for plain flat seams. Later pairs are labelled 'Trousers, Cold Weather, Field' and are nylon-cotton sateen, which is smoother, slightly shinier and more wind-resistant.",
+      "sources": [
+        "rmc-m65",
+        "baldwin-cargo",
+        "ciehub-cw-trousers"
+      ],
+      "confidence": "secondary",
+      "note": "No source gives the year the fabric changed from cotton to nylon-cotton. Heddels says the M-65 is 'full nylon' or nylon-cotton, which the spec description (nylon-cotton sateen, MIL-C-43191) does not support.",
+      "short_name": "Olive OG-107",
+      "swatch": [
+        {
+          "name": "olive green",
+          "hex": "#A0A383",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Woodland camouflage",
+      "years": "1980s-2000s",
+      "differences": "Same cut and fabric in the four-colour woodland pattern that came in with the BDU. Easy to mistake for BDU trousers at a glance; see below for how to tell them apart.",
+      "sources": [
+        "ciehub-cw-trousers",
+        "baldwin-cargo",
+        "wiki-bdu"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Quilted trouser liner (original and side-opening)",
+      "years": "1965-present",
+      "differences": "A separate quilted liner of polyester batting in ripstop nylon that buttons inside the waist. The original pulls on with a single waist button; a 1984 redesign added buttoned openings down the outseams so it could be put on or taken off over boots and worn on its own. Surplus pairs are usually sold without it.",
+      "sources": [
+        "ciehub-liner"
+      ],
+      "confidence": "secondary",
+      "short_name": "Quilted liner",
+      "swatch": []
+    },
+    {
+      "name": "Japanese reproductions",
+      "years": "2000s-present",
+      "differences": "Close copies of the 1960s cotton-sateen trousers, such as The Real McCoy's pair built to a 1967 contract example, with the original snap pockets, tie tapes, waist adjusters and knee pleats, at several times the price of a wearable vintage pair.",
+      "sources": [
+        "rmc-m65",
+        "heddels-cargo",
+        "pti-surplus-cargos"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Commercial 'M-65' cargo pants",
+      "years": "2010s-present",
+      "differences": "Rothco, Brandit, Alpha Industries and others sell cargo trousers under the M-65 name, usually in washed cotton rather than the issue nylon-cotton sateen. How close they stay varies: Rothco's keeps the snap pockets, waist adjuster tabs, suspender loops, liner buttons, zip fly and leg ties; Brandit's is a loose-fit cotton version; Alpha Industries' is a civilian cargo with a button-and-zip waistband and hidden-snap pocket flaps.",
+      "sources": [
+        "rothco-vintage-m65",
+        "brandit-m65",
+        "alpha-m65",
+        "pti-surplus-cargos"
+      ],
+      "confidence": "primary",
+      "note": "Each maker's own product page, read directly. Corrected from the first draft: these are cotton, not nylon-cotton, Brandit's is loose rather than slim, and Rothco's keeps liner buttons. Put This On mentions Rothco's version in 2017; no source dates when commercial M-65 trousers first appeared.",
+      "short_name": "Commercial M-65 cargos",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "2010s",
+      "scene": "Put This On and the return of baggy trousers",
+      "text": "Put This On wrote in 2017 that M-65 jackets and plain olive drab pants had looked ordinary on the street since the 1970s, but surplus M-51 and M-65 cargos were harder to wear: high in the rise and roomy enough for a cold-weather liner. With baggy trousers back in fashion, it suggested them with work shirts, flannels or vintage-style sweatshirts, or with a fitted T-shirt or leather jacket and sneakers in a 'slightly 90s, slightly-skate-influenced shape'. Vintage pairs were common in vintage shops and on eBay.",
+      "sources": [
+        "pti-surplus-cargos"
+      ],
+      "confidence": "secondary",
+      "who": "Put This On, baggy trousers",
+      "short": "2017: with work shirts, flannels or sweatshirts, or a fitted tee and sneakers."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Japanese reproductions and the cargo revival",
+      "text": "Heddels names the M-47, M-51 and M-65 as the three cargo designs people mean today, and places vintage cargos in the oversized 'City Boy' look promoted by Popeye magazine. Japanese makers reproduced the M-65 trouser closely: The Real McCoy's builds its pair to a 1967 contract example, lapped seams included.",
+      "sources": [
+        "heddels-cargo",
+        "rmc-m65"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels' City Boy passage is about vintage cargos in general, not M-65s alone.",
+      "who": "Japanese repro, cargo revival",
+      "short": "Heddels counts it among three cargo designs people mean; The Real McCoy's copies a 1967 pair."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "m-1951-field-trousers",
+      "relation": "predecessor",
+      "note": "Almost the same trouser. The M-1951 introduced the six-pocket cut and the knife-pleated cargo pocket; it used flat buttons and had suspender buttons outside the waist for the M-1945 suspenders.",
+      "sources": [
+        "baldwin-cargo",
+        "heddels-cargo"
+      ]
+    },
+    {
+      "garment_id": "m-1942-paratrooper-trousers",
+      "relation": "derived_from",
+      "note": "The WWII paratrooper trousers established the US thigh cargo pocket with leg ties; the M-1951 and M-65 pockets are a less snag-prone refinement of it.",
+      "sources": [
+        "baldwin-cargo"
+      ]
+    },
+    {
+      "garment_id": "british-battledress-trousers",
+      "relation": "predecessor",
+      "note": "Heddels dates the first cargo trousers to the British battledress of 1938, with a single thigh pocket on the left leg; US paratroopers took the idea up in the 1940s.",
+      "sources": [
+        "heddels-cargo"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "m-65-field-jacket",
+      "note": "US Army cold-weather uniform from the late 1960s: the M-65 field coat with its liner was the outer top over these field trousers in both the cold-wet and cold-dry ensembles.",
+      "sources": [
+        "ciehub-cwcd"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "m-65-fishtail-parka",
+      "note": "US Army cold-dry ensemble (below 14 °F): a parka with liner went over the field coat, with these trousers worn over their quilted liner.",
+      "sources": [
+        "ciehub-cwcd"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "mickey-mouse-boot",
+      "note": "US Army cold-wet ensemble (above 14 °F): the black insulated 'Mickey Mouse' boots were the issue footwear under the field trousers; the cold-dry ensemble used the white 'bunny boots'.",
+      "sources": [
+        "ciehub-cwcd"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "flannel-shirt",
+      "note": "Put This On (2017) advised wearing surplus field trousers with rugged tops that aren't military: work shirts, western shirts and flannels.",
+      "sources": [
+        "pti-surplus-cargos"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "russell-crewneck-sweatshirt",
+      "note": "Put This On (2017) named vintage-style sweatshirts among the non-military tops that suit surplus field trousers.",
+      "sources": [
+        "pti-surplus-cargos"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "skate-shoe",
+      "note": "Put This On (2017) described field cargos with a fitted T-shirt and sneakers as a 'slightly 90s, slightly-skate-influenced shape', and made a case for Vans slip-ons under the wide, drawcorded hem.",
+      "sources": [
+        "pti-surplus-cargos"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "bdu-trousers",
+      "how_to_tell_apart": "Both come in woodland and have six pockets. BDU cargo pockets close with a narrow two-button flap and the trousers have reinforced knees and seat; M-65 cargo pockets close with snaps, there are no reinforcement patches, the cut is roomier to go over a liner, and inside the waistband there are button tabs for that liner. Woodland M-65s are labelled 'Trousers, Cold Weather'.",
+      "sources": [
+        "baldwin-cargo",
+        "wiki-bdu",
+        "ciehub-cw-trousers",
+        "rmc-m65"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Reinforced knees and seat**, with narrow two-button cargo flaps.",
+      "tell_component": "double-knee"
+    },
+    {
+      "garment_id": "m-1951-field-trousers",
+      "how_to_tell_apart": "Very close in cut and pockets. The M-1951 has flat plastic buttons and extra suspender buttons on the outside of the waistband; the M-65 has oval plastic buttons. Read the label for the year.",
+      "sources": [
+        "baldwin-cargo"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Flat plastic buttons** and extra suspender buttons outside the waistband."
+    },
+    {
+      "garment_id": "jungle-fatigue-trousers",
+      "how_to_tell_apart": "Jungle fatigues are thin cotton poplin (later ripstop poplin), with big expandable cargo pockets closed by two-button flaps. M-65s are heavier nylon-cotton sateen with snap flaps on the cargo pockets and button tabs inside the waist for a liner.",
+      "sources": [
+        "iwm-tcu-trousers",
+        "ciehub-cw-trousers"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Thin poplin or ripstop**, with two-button flaps on big cargo pockets.",
+      "tell_component": "cargo-pocket"
+    },
+    {
+      "garment_id": "baker-pants",
+      "how_to_tell_apart": "OG-107 utility 'baker' trousers have no thigh pockets: just two big patch pockets on the front and two button-flap patch pockets on the back. M-65s have side front pockets and flapped cargo pockets on both thighs.",
+      "sources": [
+        "heddels-og107",
+        "ciehub-cw-trousers"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**No thigh pockets**: two big front patch pockets, button-flap pockets behind.",
+      "tell_component": "patch-pocket"
+    },
+    {
+      "garment_id": "french-m47-trousers",
+      "how_to_tell_apart": "The French M-47 is cotton herringbone twill with deep chino-like slash pockets, a cargo pocket on each leg and button tabs just above the leg opening, and it is cut slimmer than the M-51 and M-65. The M-65 is smooth sateen, very roomy, with snap flaps on the cargo pockets and drawcord hems.",
+      "sources": [
+        "heddels-cargo",
+        "ciehub-cw-trousers"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Buttoned ankle tabs** on a slimmer leg of herringbone twill.",
+      "tell_component": "ankle-button-tabs"
+    }
+  ],
+  "notable_makers": [
+    "The Real McCoy's",
+    "Rothco"
+  ],
+  "sources": [
+    {
+      "key": "ciehub-cw-trousers",
+      "kind": "writeup",
+      "title": "M-65 Cold Weather Field Trousers (MIL-T-43497) (CIE Hub)",
+      "url": "https://ciehub.info/clothing/CW/M65/TrousersCWField.html"
+    },
+    {
+      "key": "ciehub-liner",
+      "kind": "writeup",
+      "title": "M-65 Cold Weather Trouser Liner (MIL-L-43498) (CIE Hub)",
+      "url": "https://ciehub.info/clothing/CW/M65/LinerCWTrousers.html"
+    },
+    {
+      "key": "ciehub-cwcd",
+      "kind": "writeup",
+      "title": "M-65 Cold-Wet/Cold-Dry Clothing System, after FM 31-70 (1968) (CIE Hub)",
+      "url": "https://ciehub.info/clothing/CW/M65/ColdWetColdDry.html"
+    },
+    {
+      "key": "baldwin-cargo",
+      "kind": "writeup",
+      "title": "The Baldwin Articles: Cargo Pockets (Soldier Systems Daily, 2016)",
+      "url": "https://soldiersystems.net/2016/12/05/the-baldwin-articles-cargo-pockets/"
+    },
+    {
+      "key": "rmc-m65",
+      "kind": "maker",
+      "title": "Trousers, Men's, Field, M-65 reproduction (The Real McCoy's)",
+      "url": "https://therealmccoys.com/products/trousers-mens-field-m-65"
+    },
+    {
+      "key": "heddels-cargo",
+      "kind": "writeup",
+      "title": "A history of cargo pants (Heddels)",
+      "url": "https://www.heddels.com/?p=205907"
+    },
+    {
+      "key": "rothco-vintage-m65",
+      "kind": "maker",
+      "title": "Vintage M-65 Field Pants (Rothco)",
+      "url": "https://www.rothco.com/product/rothco-vintage-m-65-field-pant"
+    },
+    {
+      "key": "brandit-m65",
+      "kind": "maker",
+      "title": "M65 Vintage Pants (Brandit)",
+      "url": "https://brandit-wear.com/en/M65-Vintage-Pants/1001.1.S"
+    },
+    {
+      "key": "alpha-m65",
+      "kind": "maker",
+      "title": "M-65 Pant (Alpha Industries)",
+      "url": "https://www.alphaindustries.com/products/mbm52500c1-m-65-pant-black"
+    },
+    {
+      "key": "wiki-ecwcs",
+      "kind": "writeup",
+      "title": "Extended Cold Weather Clothing System (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Extended_Cold_Weather_Clothing_System"
+    },
+    {
+      "key": "pti-surplus-cargos",
+      "kind": "writeup",
+      "title": "Revisiting Military Surplus Cargo Pants, Jesse Thorn (Put This On, 2017)",
+      "url": "https://putthison.com/?p=2151"
+    },
+    {
+      "key": "wiki-bdu",
+      "kind": "writeup",
+      "title": "Battle Dress Uniform (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_Dress_Uniform"
+    },
+    {
+      "key": "iwm-tcu-trousers",
+      "kind": "museum",
+      "title": "Trousers, Combat, Tropical (Type III, Class 1): US Army, UNI 16091 (Imperial War Museum)",
+      "url": "https://www.iwm.org.uk/collections/item/object/30150059"
+    },
+    {
+      "key": "heddels-og107",
+      "kind": "writeup",
+      "title": "Fatigue Fashion: History of the OG-107 Trousers, Charles McFarlane (Heddels, 2019, updated)",
+      "url": "https://www.heddels.com/?p=133238"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "The US Army wanted a trouser to go over everything else in the cold: wind-resistant, water-repellent, and cut loose enough to take a quilted liner or wool trousers underneath[^ciehub-cw-trousers][^ciehub-cwcd]. It arrived with the M-65 field jacket and took its name from 1965, though the oldest dated original one reproduction maker has examined comes from a 1967 contract[^heddels-cargo][^rmc-m65]. Little about it was new. The six-pocket layout and knife-pleated cargo pockets came almost unchanged from the M-1951, and the thigh pocket itself went back to the paratroopers of the Second World War[^baldwin-cargo].\n\nOlive pairs went through Vietnam and the Cold War, and woodland ones followed in the 1980s[^ciehub-cw-trousers][^baldwin-cargo]. They served on as a layer in the Extended Cold Weather Clothing System, which began to be replaced in 2007[^wiki-ecwcs]. Surplus pairs stayed plentiful in vintage shops, but they were big, high in the rise and roomy enough for a liner, which made them harder to wear than the jacket[^pti-surplus-cargos].\n\nWhen baggy trousers came back in the 2010s, Put This On suggested them with a fitted T-shirt or leather jacket and sneakers[^pti-surplus-cargos]. Japanese makers copied the 1960s cotton-sateen trouser down to its seams, and Heddels now names the M-65 as one of the three cargo designs people mean[^rmc-m65][^heddels-cargo].",
+    "fit": "It was cut to go over a quilted liner, so on its own it is big; keep that volume. Buy a size down and finish the waist with the side tabs; if the tabs have to pull all the way in, the back gathers into a skirt and the pair is too large. Wear it at the natural waist where the rise was cut to sit. Dropped onto the hips, the crotch hangs and the cargo pockets slide forward and down toward the knee.\n\nDon't taper it. A tapered M-65 keeps the bulky thigh pockets and loses the straight column that balances them, and it ends up looking like any cargo pant. If you want it slimmer, take the whole leg in evenly. For length, pick one of two: long enough to gather with the drawcords into a soft blouse over the shoe, or cropped to the ankle with no break. Left long and open, the wide hem puddles on the shoe.",
+    "wearing": "Olive is the colour to buy. Woodland looks like army surplus, so wear it only with plain black, grey or navy and nothing else military. Above either, keep it plain and a little heavy so the top holds its own against all that cloth: a grey [[russell-crewneck-sweatshirt]], a [[hooded-sweatshirt]], a white [[navy-issue-t-shirt]], a [[flannel-shirt]] or a thick [[crewneck-sweater]]. Skip the matching [[m-65-field-jacket]] and the [[og-107-utility-shirt]]: olive over olive looks like a uniform, and two slightly different olives look like a uniform put together wrong. For a jacket, go non-military: a [[chore-coat]], a [[peacoat]] or a [[double-rider-jacket]].\n\nThe shoe has to hold up that much leg. A [[jungle-boot]] with the cords cinched over it is the best match, and a [[canvas-high-top]] or chunky [[skate-shoe]] works for the cropped length. Thin-soled leather shoes and slim sneakers look lost underneath. Keep the cargo pockets empty: loaded, they swing and bulge and the trouser looks like a tool bag. These are cool-weather trousers for weekends; the sateen is too warm for summer and there is no way to dress them up.",
+    "keep": [
+      "Snap-flap cargo pockets on the side of each thigh, not the front",
+      "The six-pocket layout: side front pockets, two hip pockets and two thigh cargos",
+      "A full, straight leg with pleats at the knee",
+      "Drawcords at the hem, which give the best way to wear the length",
+      "Adjuster tabs at the side of the waist"
+    ],
+    "fine_to_change": [
+      "Washed cotton instead of nylon-cotton sateen: it softens and fades better, though it blocks less wind",
+      "Black or navy instead of olive; both look good. Khaki is the weak choice, because it looks like an ordinary cargo pant",
+      "A slimmer leg, as long as it stays straight from hip to hem",
+      "Dropping the liner buttons and cargo tie-down tapes, which do nothing without the liner"
+    ],
+    "no_longer": [
+      "Button-under-flap cargo pockets with doubled knees and seat make it a [[bdu-trousers]]",
+      "Thin poplin or ripstop with big button-down cargo flaps makes it a [[jungle-fatigue-trousers]]",
+      "No thigh pockets, just big patch pockets on the front, makes it a pair of [[baker-pants]]",
+      "Herringbone twill with a slimmer leg and buttoned ankle tabs is closer to [[french-m47-trousers]]",
+      "A tapered leg with elastic cuffs is a generic cargo jogger"
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "M-65 Field Trousers",
+      "card_line": "The US Army's six-pocket cold-weather over-trouser with snap-flap thigh cargos.",
+      "hero_mode": "rings",
+      "origin_short": "The trouser half of the US Army's M-1965 cold-weather uniform: a loose, wind-resistant over-trouser for a quilted liner, its six-pocket layout carried over almost unchanged from the M-1951.",
+      "wear_short": "The easiest surplus cargo to find and the best to wear now, if you keep its volume: olive, sized down, hems cinched over a boot, plain non-military tops.",
+      "formality_note": "These stay weekend casual however you style them.",
+      "weather_note": "Too warm above about 70°F; long johns below the mid-30s.",
+      "third_fact_note": "A full, straight column with pleats at the knee. Never tapered.",
+      "era_note": "Adopted by the US Army in 1965; reproduction firms still make them.",
+      "fit_rule": "Buy a size down, finish the waist with the side tabs, wear it at the natural waist. Never taper.",
+      "wearing_rule": "Olive, one military piece per outfit, plain heavy tops, and a shoe that holds up the leg.",
+      "buying_rule": "Snap cargos sit on the side of the thigh among six pockets, and the full straight leg ends in drawcords.",
+      "signature": "**Snap-flap thigh cargos** on a roomy olive sateen over-trouser.",
+      "anatomy": [
+        {
+          "component_id": "cargo-pocket",
+          "label": "Snap-flap thigh cargos",
+          "note": "Knife-pleated, on the side of each thigh. Keep them empty, or they swing and bulge."
+        },
+        {
+          "component_id": "side-adjusters",
+          "label": "Waist adjuster tabs",
+          "note": "Size down and finish the waist with these. Pulled all the way in, the back gathers."
+        },
+        {
+          "component_id": "drawcord-hem",
+          "label": "Hem drawcords",
+          "note": "They sealed the trousers over boots. Use them to gather the hem into a soft blouse."
+        },
+        {
+          "component_id": "articulated-knee-pleats",
+          "label": "Knee pleats",
+          "note": "Part of the full, straight leg worth keeping."
+        },
+        {
+          "component_id": "suspender-loops",
+          "label": "Suspender loops",
+          "note": "For issue suspenders on the waistband; Rothco's copy keeps them."
+        },
+        {
+          "component_id": "cargo-tie-down-tapes",
+          "label": "Pocket tie-downs",
+          "note": "Hidden tapes that tie a loaded pocket to the leg. Fine to drop."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "liner-button-tabs",
+          "label": "Liner button tabs",
+          "note": "Inside the waistband, for the quilted liner. Fine to drop."
+        },
+        {
+          "component_id": "button-in-liner",
+          "label": "Quilted liner",
+          "note": "Polyester batting in ripstop nylon. Surplus pairs are usually sold without it."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Cinched with the side tabs",
+          "component_id": "side-adjusters"
+        },
+        {
+          "label": "Rise at the natural waist",
+          "component_id": "suspender-loops"
+        },
+        {
+          "label": "Hem bloused by the drawcords",
+          "component_id": "drawcord-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "Plain and a little heavy: a grey [[russell-crewneck-sweatshirt]], a [[hooded-sweatshirt]], a white [[navy-issue-t-shirt]], a [[flannel-shirt]] or a thick [[crewneck-sweater]].",
+          "avoid": "The matching [[m-65-field-jacket]] or an [[og-107-utility-shirt]]: olive over olive looks like a uniform."
+        },
+        {
+          "slot": "Jacket",
+          "works": "Go non-military: a [[chore-coat]], [[peacoat]] or [[double-rider-jacket]]. One military piece per outfit."
+        },
+        {
+          "slot": "Shoes",
+          "works": "A [[jungle-boot]] with the cords cinched over it; a [[canvas-high-top]] or chunky [[skate-shoe]] for the cropped length.",
+          "avoid": "Thin-soled leather shoes and slim sneakers, which look lost underneath."
+        },
+        {
+          "slot": "Length & break",
+          "works": "Gathered by the drawcords into a soft blouse over the shoe, or cropped to the ankle with no break.",
+          "avoid": "Left long and open, the wide hem puddling on the shoe."
+        },
+        {
+          "slot": "Colour",
+          "works": "Olive first; black or navy look good too. Woodland only with plain black, grey or navy.",
+          "avoid": "Khaki, which looks like an ordinary cargo pant."
+        }
+      ],
+      "outfit": [
+        "russell-crewneck-sweatshirt",
+        "chore-coat",
+        "jungle-boot"
+      ],
+      "variants_tell": "Early pairs are all-cotton sateen, while those labelled 'Cold Weather' use smoother nylon-cotton.",
+      "timeline_origin": {
+        "who": "US Army",
+        "short": "The trouser half of the M-1965 cold-weather uniform, replacing the M-1951 field trousers."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Don't taper it; it was cut to cover a liner."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

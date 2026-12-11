@@ -1,0 +1,521 @@
+{
+  "garment_id": "champion-reverse-weave",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: rib crew neck, pullover, rib cuffs, rib waistband, rib side panels armpit to hem front and back. Chest logo and sleeve logo deliberately omitted (trademark rule); cross-grain knit not visible at flat scale.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9973
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          28,
+          75,
+          491,
+          925
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          77,
+          972,
+          925
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "round ribbed neckline band with coverstitching visible on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              89,
+              333,
+              219
+            ],
+            "marker": [
+              260,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              189,
+              91,
+              330,
+              217
+            ],
+            "refined": true,
+            "crop": [
+              165,
+              19,
+              355,
+              289
+            ],
+            "crop_garment": 0.671
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              669,
+              89,
+              811,
+              148
+            ],
+            "marker": [
+              740,
+              123
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              670,
+              91,
+              810,
+              147
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              11,
+              820,
+              239
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "pullover",
+        "kind": "closure",
+        "label": "Pullover (no opening)",
+        "visible": true,
+        "status": "global",
+        "reason": "closed front chest with no placket or opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              240,
+              325,
+              455
+            ],
+            "marker": [
+              260,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              162,
+              208,
+              358,
+              487
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "loopback-fleece",
+        "kind": "fabric",
+        "label": "Loopback / fleece-back jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "heavy heather-grey sweatshirt fleece jersey across the body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              495,
+              325,
+              675
+            ],
+            "marker": [
+              260,
+              580
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              465,
+              344,
+              705
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "rib-knit wrist cuffs with topstitching on both sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              37,
+              808,
+              106,
+              909
+            ],
+            "marker": [
+              70,
+              858
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              11,
+              707,
+              171,
+              935
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              517,
+              808,
+              586,
+              909
+            ],
+            "marker": [
+              550,
+              858
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              498,
+              714,
+              658,
+              942
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "wide stretch rib-knit band along the bottom hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              217,
+              792,
+              303,
+              890
+            ],
+            "marker": [
+              260,
+              842
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              130,
+              792,
+              389,
+              887
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              725,
+              340,
+              953
+            ],
+            "crop_garment": 0.705
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              697,
+              792,
+              783,
+              890
+            ],
+            "marker": [
+              740,
+              842
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              610,
+              792,
+              869,
+              887
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              725,
+              820,
+              953
+            ],
+            "crop_garment": 0.706
+          }
+        ]
+      },
+      {
+        "id": "cross-grain-knit",
+        "kind": "detail",
+        "label": "Cross-grain knit body",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "knit grain direction on the body is too fine to be drawn",
+        "placements": []
+      },
+      {
+        "id": "expansion-gussets",
+        "kind": "detail",
+        "label": "Rib side panels",
+        "visible": true,
+        "status": "local",
+        "reason": "wide rib-knit side panels running from armpit to waistband on both sides",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              532,
+              156,
+              668
+            ],
+            "marker": [
+              139,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              126,
+              384,
+              155,
+              800
+            ],
+            "refined": true,
+            "crop": [
+              60,
+              486,
+              220,
+              714
+            ],
+            "crop_garment": 0.998
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              604,
+              532,
+              636,
+              668
+            ],
+            "marker": [
+              619,
+              600
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              606,
+              384,
+              636,
+              800
+            ],
+            "refined": true,
+            "crop": [
+              540,
+              486,
+              700,
+              714
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      },
+      {
+        "id": "embroidered-chest-logo",
+        "kind": "detail",
+        "label": "Embroidered chest logo",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no chest logo is drawn on the sweatshirt",
+        "placements": []
+      },
+      {
+        "id": "sleeve-c-logo",
+        "kind": "detail",
+        "label": "Sleeve logo",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no sleeve logo is drawn near the cuff",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "russell-crewneck-sweatshirt",
+        "tells": [
+          {
+            "feature": "wide rib-knit side panels running from armpit to hem instead of plain side seams",
+            "component_id": "expansion-gussets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              384,
+              155,
+              800
+            ],
+            "marker": [
+              139,
+              600
+            ],
+            "crop": [
+              60,
+              476,
+              220,
+              703
+            ],
+            "crop_garment": 0.997,
+            "crop_shared_with": [
+              "hooded-sweatshirt/rib-knit side panels running from armpit to hem, absent on ordinary sweatshirts and hoodies"
+            ]
+          },
+          {
+            "feature": "plain ribbed crew neck without a triangular V-notch insert below the collar",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              189,
+              91,
+              330,
+              217
+            ],
+            "marker": [
+              260,
+              195
+            ],
+            "crop": [
+              168,
+              26,
+              351,
+              287
+            ],
+            "crop_garment": 0.688
+          }
+        ]
+      },
+      {
+        "garment_id": "hooded-sweatshirt",
+        "tells": [
+          {
+            "feature": "rib-knit side panels running from armpit to hem, absent on ordinary sweatshirts and hoodies",
+            "component_id": "expansion-gussets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              384,
+              155,
+              800
+            ],
+            "marker": [
+              139,
+              600
+            ],
+            "crop": [
+              60,
+              476,
+              220,
+              703
+            ],
+            "crop_garment": 0.997,
+            "crop_shared_with": [
+              "russell-crewneck-sweatshirt/wide rib-knit side panels running from armpit to hem instead of plain side seams"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 36.6,
+      "usage": {
+        "prompt": 4324,
+        "output": 1002,
+        "thinking": 3802
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Heather grey (grey marl) heavy cotton fleece over the whole sweatshirt: body, sleeves, the rib crew neck, the wide rib side panels from armpit to hem, the rib cuffs and the rib waistband, all the same grey marl. Blank: no chest print and no sleeve logo. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with heather grey. It is the colour the cloth was made for"
+      },
+      {
+        "field": "summary",
+        "quote": "Buy it in grey marl, plain or with a small faded college print"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "A college print, a plain blank, or no logo at all"
+      }
+    ]
+  }
+}

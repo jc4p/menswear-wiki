@@ -1,0 +1,601 @@
+{
+  "garment_id": "khaki-drill-shorts",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the Second World War British Army 1941 pattern khaki drill shorts. These are SHORTS: each leg ends at the top of the knee (long shorts, about 22 inches from waist to hem, never short shorts), and the leg is wide, standing well away from the thigh and staying wide to the hem. High-rise waistband with six narrow belt loops. At the centre front, directly above the fly, the waistband closes with two small narrow straps stacked one above the other, each fastening through a small metal single-prong buckle (a double tongue-and-buckle closure). Button fly hidden under a fly placket, shown by its stitched J-shaped line. Two forward-facing pleats on each side of the front. Front hand pockets whose openings run straight down the side seams. One small pleated patch pocket with a buttoned flap, high on the wearer's right front hip (viewer's left in the front view): the field dressing pocket. Back view: waistband with belt loops, centre back seam, no back pockets, no back pleats. Plain hems with no turn-ups.",
+  "edits": [
+    "In both the front and back views, raise the crotch: the inside leg seams should meet much higher, about 40% of the way down from the waistband to the hem, so the two legs read as separate wide tubes, each with its own straight inside edge running down to the hem, rather than a skirt with a slit. Keep the outside silhouette, the waistband, the buckled straps, the pocket and everything else exactly as they are.",
+    "Marked-up edit (red inverted V and circles): raise the crotch to the apex and remove the curved fold marks at the crotch. The model kept the crotch where it was (right for a high-rise long short) but removed the fold marks; that version was kept."
+  ],
+  "status": "approved",
+  "notes": "checked: knee-length wide leg, high-rise waistband with belt loops, two small buckled straps closing the waistband at centre front above the fly, hidden button fly (J-stitch), double forward pleats each side, side-seam pockets, pleated field dressing pocket with button flap on the wearer's right front hip, plain hems, plain back with no pockets or pleats. 1941 pattern British-made version drawn (draw_as). Gemini 4 Neon (high) image check (_colour/gemini_check.json): flagged only 5 belt loops vs the 'six' in draw_as (the data gives no count; 4 front + 1 back drawn, accepted) and strap tips pointed at both ends (consistent with the data's 'two small straps and buckles', accepted). Graphite back-crotch shading softened by marked-up edit; colour regenerated from it. Graphite/colour silhouette IoU vs flat 0.999.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          63,
+          99,
+          467,
+          902
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          533,
+          98,
+          936,
+          902
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched J-shaped fly placket covering the button fly at centre front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              263,
+              210,
+              296,
+              492
+            ],
+            "marker": [
+              279,
+              350
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              200,
+              236,
+              360,
+              464
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical pocket openings running straight down both front side seams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              402,
+              224,
+              435,
+              435
+            ],
+            "marker": [
+              418,
+              328
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              331,
+              216,
+              491,
+              443
+            ],
+            "crop_garment": 0.615
+          }
+        ]
+      },
+      {
+        "id": "field-dressing-pocket",
+        "kind": "pocket",
+        "label": "Field dressing pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small pleated patch pocket with buttoned flap high on the wearer's right front hip.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              194,
+              189,
+              320
+            ],
+            "marker": [
+              158,
+              260
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              80,
+              143,
+              240,
+              371
+            ],
+            "crop_garment": 0.816
+          }
+        ]
+      },
+      {
+        "id": "cotton-drill",
+        "kind": "fabric",
+        "label": "Cotton drill/twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Mid-weight sand-coloured cotton twill cloth rendered across the entire garment.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              540,
+              425,
+              740
+            ],
+            "marker": [
+              370,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              279,
+              510,
+              461,
+              770
+            ],
+            "crop_garment": 0.962
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under hems with single-row topstitching and no turn-ups.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              63,
+              829,
+              251,
+              902
+            ],
+            "marker": [
+              156,
+              875
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              76,
+              752,
+              236,
+              980
+            ],
+            "crop_garment": 0.63
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              533,
+              829,
+              720,
+              902
+            ],
+            "marker": [
+              626,
+              875
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              546,
+              752,
+              706,
+              980
+            ],
+            "crop_garment": 0.63
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow belt loops spaced around the waistband in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              323,
+              121,
+              338,
+              222
+            ],
+            "marker": [
+              330,
+              171
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              250,
+              60,
+              410,
+              288
+            ],
+            "crop_garment": 0.813
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              728,
+              98,
+              740,
+              198
+            ],
+            "marker": [
+              734,
+              148
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              654,
+              35,
+              814,
+              263
+            ],
+            "crop_garment": 0.709
+          }
+        ]
+      },
+      {
+        "id": "extended-waistband",
+        "kind": "waistband",
+        "label": "Extended waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Two stacked narrow buckled straps fastening across the centre front of the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              137,
+              306,
+              205
+            ],
+            "marker": [
+              267,
+              170
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              185,
+              56,
+              345,
+              283
+            ],
+            "crop_garment": 0.804
+          }
+        ]
+      },
+      {
+        "id": "double-pleat",
+        "kind": "waistband",
+        "label": "Double pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "Two forward-facing pleats on each side of the front below the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              327,
+              202,
+              396,
+              536
+            ],
+            "marker": [
+              355,
+              315
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              264,
+              246,
+              443,
+              501
+            ],
+            "crop_garment": 0.947
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Long front rise extending from the high waistband down to the crotch apex.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              125,
+              325,
+              582
+            ],
+            "marker": [
+              238,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              109,
+              131,
+              421,
+              575
+            ],
+            "crop_garment": 0.987
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Full leg cut that stands away from the thigh and stays wide down to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              63,
+              520,
+              255,
+              901
+            ],
+            "marker": [
+              158,
+              705
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              9,
+              500,
+              305,
+              921
+            ],
+            "crop_garment": 0.694
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "bermuda-shorts",
+        "tells": [
+          {
+            "feature": "First field dressing pocket high on the right hip",
+            "component_id": "field-dressing-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              194,
+              189,
+              320
+            ],
+            "marker": [
+              158,
+              260
+            ],
+            "crop": [
+              80,
+              143,
+              240,
+              371
+            ],
+            "crop_garment": 0.816
+          },
+          {
+            "feature": "Double buckled straps at the front waist",
+            "component_id": "extended-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              137,
+              306,
+              205
+            ],
+            "marker": [
+              267,
+              170
+            ],
+            "crop": [
+              185,
+              56,
+              345,
+              283
+            ],
+            "crop_garment": 0.804,
+            "crop_shared_with": [
+              "gurkha-trousers/Two small straps and buckles centred above the fly"
+            ]
+          },
+          {
+            "feature": "Wide-cut leg extending down to the hem",
+            "component_id": "wide-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              63,
+              520,
+              255,
+              901
+            ],
+            "marker": [
+              158,
+              705
+            ],
+            "crop": [
+              9,
+              500,
+              305,
+              921
+            ],
+            "crop_garment": 0.694
+          }
+        ]
+      },
+      {
+        "garment_id": "gurkha-trousers",
+        "tells": [
+          {
+            "feature": "Belt loops around the waistband",
+            "component_id": "belt-loops",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              323,
+              121,
+              338,
+              222
+            ],
+            "marker": [
+              330,
+              171
+            ],
+            "crop": [
+              250,
+              60,
+              410,
+              288
+            ],
+            "crop_garment": 0.813
+          },
+          {
+            "feature": "Two small straps and buckles centred above the fly",
+            "component_id": "extended-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              137,
+              306,
+              205
+            ],
+            "marker": [
+              267,
+              170
+            ],
+            "crop": [
+              185,
+              56,
+              345,
+              283
+            ],
+            "crop_garment": 0.804,
+            "crop_shared_with": [
+              "bermuda-shorts/Double buckled straps at the front waist"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "extended-waistband: refined box rejected [215, 129, 315, 212] (kept first pass [224, 137, 306, 205])"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 51.3,
+      "usage": {
+        "prompt": 4636,
+        "output": 1220,
+        "thinking": 6315
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole shorts in pale sand khaki cotton drill: a light tan, matte, with a faint diagonal twill texture. Both legs, the waistband and its belt loops, the two small waist straps at the front, the pleats, the fly and the pleated field dressing pocket with its flap, all the same pale sand drill. The inside of the waistband visible at the top in the same sand. The two single-prong strap buckles are plain metal. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Wide-legged military shorts in sand-coloured cotton drill"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "The standard Second World War pair in light tan drill"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with sand or stone drill"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Sand or khaki cotton drill, or a cloth that looks like it"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "two small straps with metal single-prong buckles closing the waist at the front"
+      },
+      {
+        "field": "components.json:cotton-drill",
+        "quote": "Mid-weight cotton twill with a visible diagonal rib"
+      }
+    ]
+  }
+}

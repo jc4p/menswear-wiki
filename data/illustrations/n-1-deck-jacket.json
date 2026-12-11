@@ -1,0 +1,765 @@
+{
+  "garment_id": "n-1-deck-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the curved crease squiggle lines at the waist sides in both views (just above the hand pockets and on the back sides). Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: pile collar with throat tab, off-centre buttoned storm flap over zip, 2 slanted welt hand pockets, drawcord hem, inner knit cuffs, underarm vent eyelets; removed squiggles. No USN stencil (no-text rule)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9956
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          28,
+          157,
+          498,
+          850
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          502,
+          157,
+          972,
+          846
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "pile-collar",
+        "kind": "collar",
+        "label": "Pile collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-down collar faced in fuzzy brown pile visible at the neckline on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              170,
+              339,
+              313
+            ],
+            "marker": [
+              210,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              187,
+              169,
+              339,
+              314
+            ],
+            "refined": true,
+            "crop": [
+              164,
+              136,
+              362,
+              347
+            ],
+            "crop_garment": 0.716
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              659,
+              170,
+              814,
+              239
+            ],
+            "marker": [
+              736,
+              202
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              660,
+              170,
+              813,
+              239
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              115,
+              821,
+              294
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Zipper is concealed underneath the closed buttoned storm flap",
+        "placements": []
+      },
+      {
+        "id": "button-storm-flap",
+        "kind": "closure",
+        "label": "Buttoned storm flap",
+        "visible": true,
+        "status": "local",
+        "reason": "Off-center front placket fastened with five buttons running from collar to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              231,
+              281,
+              273,
+              805
+            ],
+            "marker": [
+              249,
+              415
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              172,
+              384,
+              332,
+              555
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "welt-slash-pocket",
+        "kind": "pocket",
+        "label": "Welt slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled plain welt hand pockets on the lower front body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              553,
+              186,
+              709
+            ],
+            "marker": [
+              161,
+              631
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              81,
+              546,
+              241,
+              716
+            ],
+            "crop_garment": 0.948
+          }
+        ]
+      },
+      {
+        "id": "pile-lining",
+        "kind": "lining",
+        "label": "Pile lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Brown interior lining visible inside the open neckline below the collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              229,
+              221,
+              296,
+              282
+            ],
+            "marker": [
+              263,
+              255
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              166,
+              342,
+              337
+            ],
+            "crop_garment": 0.886
+          }
+        ]
+      },
+      {
+        "id": "jungle-cloth",
+        "kind": "fabric",
+        "label": "Jungle cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "Heavy matte olive-tan cotton outer shell fabric throughout the jacket body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              292,
+              350,
+              382,
+              495
+            ],
+            "marker": [
+              337,
+              422
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              249,
+              328,
+              425,
+              517
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "inner-knit-storm-cuff",
+        "kind": "cuff",
+        "label": "Inner knit storm cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed knit cuffs recessed inside the plain sleeve ends, peeking out at the wrists",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              47,
+              814,
+              105,
+              833
+            ],
+            "marker": [
+              76,
+              823
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              30,
+              699,
+              190,
+              870
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              814,
+              579,
+              833
+            ],
+            "marker": [
+              550,
+              823
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              463,
+              691,
+              623,
+              862
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Bottom hem casing with internal drawcord exiting through front eyelets with knotted ends",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              760,
+              402,
+              837
+            ],
+            "marker": [
+              219,
+              795
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              706,
+              343,
+              877
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              598,
+              760,
+              876,
+              821
+            ],
+            "marker": [
+              737,
+              786
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              657,
+              697,
+              817,
+              868
+            ],
+            "crop_garment": 0.624
+          }
+        ]
+      },
+      {
+        "id": "stenciled-markings",
+        "kind": "detail",
+        "label": "Stenciled name and contract stamp",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No stenciled lettering or military markings are drawn on the chest or back",
+        "placements": []
+      },
+      {
+        "id": "underarm-eyelets",
+        "kind": "detail",
+        "label": "Underarm vent eyelets",
+        "visible": true,
+        "status": "local",
+        "reason": "Small round vent eyelets positioned on the inner upper sleeves below the armholes",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              116,
+              476,
+              128,
+              490
+            ],
+            "marker": [
+              122,
+              483
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              116,
+              476,
+              128,
+              491
+            ],
+            "refined": true,
+            "crop": [
+              40,
+              398,
+              200,
+              568
+            ],
+            "crop_garment": 0.887
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              590,
+              476,
+              602,
+              490
+            ],
+            "marker": [
+              596,
+              483
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              590,
+              476,
+              602,
+              491
+            ],
+            "refined": true,
+            "crop": [
+              516,
+              398,
+              676,
+              568
+            ],
+            "crop_garment": 0.9
+          }
+        ]
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Small pointed cloth throat tab with buttonhole hanging beneath the right side of the collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              284,
+              305,
+              342
+            ],
+            "marker": [
+              289,
+              314
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              275,
+              285,
+              304,
+              343
+            ],
+            "refined": true,
+            "crop": [
+              210,
+              228,
+              370,
+              398
+            ],
+            "crop_garment": 0.988
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "a-2-deck-jacket",
+        "tells": [
+          {
+            "feature": "plain chest with no chest pocket",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              288,
+              345,
+              385,
+              490
+            ],
+            "marker": [
+              336,
+              418
+            ],
+            "crop": [
+              248,
+              323,
+              425,
+              512
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "drawcord hem instead of side cinch straps",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              760,
+              402,
+              837
+            ],
+            "marker": [
+              219,
+              795
+            ],
+            "crop": [
+              183,
+              706,
+              343,
+              877
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "tanker-jacket/drawcord hem instead of a knit waistband"
+            ]
+          },
+          {
+            "feature": "pile-faced collar",
+            "component_id": "pile-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              169,
+              339,
+              314
+            ],
+            "marker": [
+              210,
+              240
+            ],
+            "crop": [
+              164,
+              136,
+              362,
+              347
+            ],
+            "crop_garment": 0.716,
+            "crop_shared_with": [
+              "tanker-jacket/pile collar instead of a knit collar",
+              "peacoat/compact pile collar instead of a large fold-down coat collar"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "tanker-jacket",
+        "tells": [
+          {
+            "feature": "pile collar instead of a knit collar",
+            "component_id": "pile-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              169,
+              339,
+              314
+            ],
+            "marker": [
+              210,
+              240
+            ],
+            "crop": [
+              164,
+              136,
+              362,
+              347
+            ],
+            "crop_garment": 0.716,
+            "crop_shared_with": [
+              "a-2-deck-jacket/pile-faced collar",
+              "peacoat/compact pile collar instead of a large fold-down coat collar"
+            ]
+          },
+          {
+            "feature": "knit cuffs recessed inside plain sleeve ends",
+            "component_id": "inner-knit-storm-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              47,
+              814,
+              105,
+              833
+            ],
+            "marker": [
+              76,
+              823
+            ],
+            "crop": [
+              30,
+              699,
+              190,
+              870
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "feature": "drawcord hem instead of a knit waistband",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              760,
+              402,
+              837
+            ],
+            "marker": [
+              219,
+              795
+            ],
+            "crop": [
+              183,
+              706,
+              343,
+              877
+            ],
+            "crop_garment": 0.582,
+            "crop_shared_with": [
+              "a-2-deck-jacket/drawcord hem instead of side cinch straps"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "peacoat",
+        "tells": [
+          {
+            "feature": "single row of buttons on a storm flap instead of double-breasted closure",
+            "component_id": "button-storm-flap",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              231,
+              281,
+              273,
+              805
+            ],
+            "marker": [
+              249,
+              415
+            ],
+            "crop": [
+              172,
+              384,
+              332,
+              555
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "compact pile collar instead of a large fold-down coat collar",
+            "component_id": "pile-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              169,
+              339,
+              314
+            ],
+            "marker": [
+              210,
+              240
+            ],
+            "crop": [
+              164,
+              136,
+              362,
+              347
+            ],
+            "crop_garment": 0.716,
+            "crop_shared_with": [
+              "a-2-deck-jacket/pile-faced collar",
+              "tanker-jacket/pile collar instead of a knit collar"
+            ]
+          },
+          {
+            "feature": "shorter hip-length jacket body",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              112,
+              169,
+              415,
+              808
+            ],
+            "marker": [
+              340,
+              780
+            ],
+            "crop": [
+              0,
+              135,
+              662,
+              842
+            ],
+            "crop_garment": 0.645
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 57.7,
+      "usage": {
+        "prompt": 4442,
+        "output": 1547,
+        "thinking": 7327
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Khaki (light olive-khaki) cotton jungle cloth over the whole outside: body, sleeves, the buttoned front flap, the throat tab and the slash pocket welts. The fold-down pile collar brown alpaca pile. The same brown pile lines the jacket, so it shows inside the neck opening as well; apart from the collar, never on the outside. Buttons and the hem drawcord with its ends as drawn, neutral. The knit cuffs showing at the sleeve ends are tonal with the shell: the same khaki, in a matte rib-knit texture with fine vertical ribs.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "a khaki shell with a brown pile collar is the best version of this jacket"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "light olive-khaki jungle cloth"
+      },
+      {
+        "field": "summary",
+        "quote": "thick alpaca-wool pile inside and on the collar"
+      },
+      {
+        "field": "components.json:pile-collar",
+        "quote": "faced with the same alpaca or wool pile as the lining"
+      }
+    ]
+  }
+}

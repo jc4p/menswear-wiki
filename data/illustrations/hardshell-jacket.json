@@ -1,0 +1,621 @@
+{
+  "garment_id": "hardshell-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the two small diagonal zippers on the front collar and the horizontal zipper across the back collar. Remove the stray curved lines crossing the sleeves near the underarm pit zips in both views; keep the pit zips themselves. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: adjustable storm hood with drawcords, CF zip under snap storm flap, vertical zip chest pocket, 2 zip slash pockets, pit zips, velcro cuff tabs, hem drawcords. Removed collar zips (stowed-hood compartment) since hood is attached. Entry lists conflicting versions: stowed hood vs storm hood, water-resistant zip vs storm flap.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          30,
+          496,
+          971
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          503,
+          30,
+          957,
+          970
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "adjustable-storm-hood",
+        "kind": "collar",
+        "label": "Adjustable storm hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Large attached hood with stiffened brim, front drawcords, and a rear cinch adjuster.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              44,
+              337,
+              385
+            ],
+            "marker": [
+              269,
+              118
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              201,
+              44,
+              337,
+              386
+            ],
+            "refined": true,
+            "crop": [
+              160,
+              58,
+              378,
+              368
+            ],
+            "crop_garment": 0.624
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              662,
+              44,
+              799,
+              317
+            ],
+            "marker": [
+              730,
+              195
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              44,
+              798,
+              316
+            ],
+            "refined": true,
+            "crop": [
+              643,
+              54,
+              818,
+              302
+            ],
+            "crop_garment": 0.672
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front zip closure concealed beneath a snapped storm flap.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              270,
+              284,
+              924
+            ],
+            "marker": [
+              269,
+              593
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              189,
+              479,
+              349,
+              707
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "water-resistant-zip",
+        "kind": "closure",
+        "label": "Water-resistant zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Exposed coated zips without storm flaps on the chest pocket, hand pockets, and underarm vents.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              342,
+              677,
+              375,
+              843
+            ],
+            "marker": [
+              358,
+              760
+            ],
+            "primary": true,
+            "count_in_view": 5,
+            "crop": [
+              278,
+              646,
+              438,
+              874
+            ],
+            "crop_garment": 0.897
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              843,
+              575,
+              865,
+              694
+            ],
+            "marker": [
+              855,
+              630
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              774,
+              521,
+              934,
+              748
+            ],
+            "crop_garment": 0.889
+          }
+        ]
+      },
+      {
+        "id": "zip-chest-pocket",
+        "kind": "pocket",
+        "label": "Zip chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single vertical zippered pocket with topstitched pocket bag on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              283,
+              428,
+              360,
+              609
+            ],
+            "marker": [
+              298,
+              515
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              239,
+              401,
+              404,
+              636
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-slash-pocket",
+        "kind": "pocket",
+        "label": "Zip slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled zippered hand pockets on the lower front body.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              164,
+              677,
+              197,
+              843
+            ],
+            "marker": [
+              180,
+              760
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              100,
+              646,
+              260,
+              874
+            ],
+            "crop_garment": 0.897
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining construction cannot be seen on the closed exterior views.",
+        "placements": []
+      },
+      {
+        "id": "waterproof-breathable-membrane",
+        "kind": "fabric",
+        "label": "Waterproof-breathable membrane",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Internal laminated membrane is hidden beneath the outer shell fabric.",
+        "placements": []
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, crisp synthetic outer shell fabric across the entire jacket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              390,
+              245,
+              540
+            ],
+            "marker": [
+              208,
+              465
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              128,
+              351,
+              288,
+              579
+            ],
+            "crop_garment": 0.991
+          }
+        ]
+      },
+      {
+        "id": "hook-and-loop-cuff-tab",
+        "kind": "cuff",
+        "label": "Hook-and-loop cuff tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Adjustable sleeve cuffs with hook-and-loop strap tabs wrapping to the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              51,
+              876,
+              116,
+              922
+            ],
+            "marker": [
+              83,
+              894
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              40,
+              751,
+              200,
+              979
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              512,
+              877,
+              539,
+              908
+            ],
+            "marker": [
+              525,
+              892
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              431,
+              739,
+              591,
+              967
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched bottom hem channel with elastic drawcord adjusters protruding at both sides.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              900,
+              393,
+              957
+            ],
+            "marker": [
+              165,
+              915
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              136,
+              772,
+              296,
+              1000
+            ],
+            "crop_garment": 0.713
+          }
+        ]
+      },
+      {
+        "id": "taped-seams",
+        "kind": "detail",
+        "label": "Taped seams",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Seam tape is bonded to the inside of the garment and not visible from the exterior.",
+        "placements": []
+      },
+      {
+        "id": "pit-zips",
+        "kind": "detail",
+        "label": "Pit zips",
+        "visible": true,
+        "status": "local",
+        "reason": "Long underarm ventilation zippers running along the inner sleeve seams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              575,
+              157,
+              694
+            ],
+            "marker": [
+              144,
+              630
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              66,
+              521,
+              226,
+              748
+            ],
+            "crop_garment": 0.887
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              595,
+              575,
+              617,
+              694
+            ],
+            "marker": [
+              605,
+              630
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              526,
+              521,
+              686,
+              748
+            ],
+            "crop_garment": 0.881
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "windbreaker",
+        "tells": [
+          {
+            "feature": "Stiffened storm hood with brim and drawcord adjusters",
+            "component_id": "adjustable-storm-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              44,
+              337,
+              386
+            ],
+            "marker": [
+              269,
+              118
+            ],
+            "crop": [
+              160,
+              58,
+              378,
+              369
+            ],
+            "crop_garment": 0.624
+          },
+          {
+            "feature": "Coated water-resistant zips",
+            "component_id": "water-resistant-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              342,
+              677,
+              375,
+              843
+            ],
+            "marker": [
+              358,
+              760
+            ],
+            "crop": [
+              278,
+              646,
+              438,
+              874
+            ],
+            "crop_garment": 0.897
+          },
+          {
+            "feature": "Snapped center-front storm flap",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              270,
+              284,
+              924
+            ],
+            "marker": [
+              269,
+              593
+            ],
+            "crop": [
+              189,
+              479,
+              349,
+              707
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "anorak/Full-length center-front opening"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "anorak",
+        "tells": [
+          {
+            "feature": "Full-length center-front opening",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              270,
+              284,
+              924
+            ],
+            "marker": [
+              269,
+              593
+            ],
+            "crop": [
+              189,
+              479,
+              349,
+              707
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "windbreaker/Snapped center-front storm flap"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "mountain-parka",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 124.7,
+      "usage": {
+        "prompt": 4442,
+        "output": 1308,
+        "thinking": 17541
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black nylon shell over the whole jacket: body, sleeves, hood (inside and out), storm flap, chest pocket and the cuff tabs, all one solid black, crisp and matte. Zips, zip pullers, snaps and drawcord toggles as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "start with black, navy or a dark olive"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "All black is the easiest in town"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "A 3-layer shell looks crisp and sits cleanly"
+      }
+    ]
+  }
+}

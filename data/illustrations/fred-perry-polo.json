@@ -1,0 +1,617 @@
+{
+  "garment_id": "fred-perry-polo",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Replace the laurel wreath emblem on the chest with a very small blank oval outline in fine dashed stitching (an unmarked embroidery placeholder, nothing inside it). Also remove the short side slits at the bottom of both side seams in both views, so the hem is a plain straight hem with no slits."
+  ],
+  "status": "approved",
+  "notes": "checked: knit polo collar and ribbed sleeve bands with twin tipping stripes, two-button half placket, chest emblem shown as a blank dashed oval (laurel wreath removed as a trademark), straight hem; removed side slits the entry doesn't list (real M12 has a tennis tail with vents; consider adding to entry)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9983
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          75,
+          499,
+          925
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          501,
+          77,
+          957,
+          925
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "knit-collar",
+        "kind": "collar",
+        "label": "Knit polo collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Soft fold-over ribbed knit collar drawn at the neckline in both front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              91,
+              338,
+              251
+            ],
+            "marker": [
+              236,
+              175
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              202,
+              91,
+              339,
+              252
+            ],
+            "refined": true,
+            "crop": [
+              183,
+              46,
+              358,
+              296
+            ],
+            "crop_garment": 0.73,
+            "crop_shared_with": [
+              "twin-tipping"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              660,
+              91,
+              797,
+              159
+            ],
+            "marker": [
+              729,
+              118
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              660,
+              92,
+              798,
+              159
+            ],
+            "refined": true,
+            "crop": [
+              648,
+              18,
+              808,
+              246
+            ],
+            "crop_garment": 0.597,
+            "primary_reason": "anatomy close-up distinct from half-placket, rib-knit-armband, twin-tipping, embroidered-chest-logo",
+            "crop_shared_with": [
+              "twin-tipping"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "half-placket",
+        "kind": "closure",
+        "label": "Half placket",
+        "visible": true,
+        "status": "local",
+        "reason": "Short two-button center-front neck placket ending at the mid-chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              214,
+              283,
+              387
+            ],
+            "marker": [
+              270,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              258,
+              214,
+              283,
+              388
+            ],
+            "refined": true,
+            "crop": [
+              190,
+              187,
+              350,
+              414
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-pique",
+        "kind": "fabric",
+        "label": "Cotton piqué",
+        "visible": true,
+        "status": "global",
+        "reason": "Textured knitted cotton pique body cloth throughout the garment",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              520,
+              340,
+              720
+            ],
+            "marker": [
+              270,
+              620
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              179,
+              490,
+              361,
+              750
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "rib-knit-armband",
+        "kind": "cuff",
+        "label": "Ribbed sleeve band",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow ribbed knit cuffs finishing both short sleeves in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              51,
+              389,
+              129,
+              506
+            ],
+            "marker": [
+              90,
+              446
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              51,
+              387,
+              131,
+              506
+            ],
+            "refined": true,
+            "crop": [
+              26,
+              334,
+              186,
+              561
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              510,
+              389,
+              588,
+              506
+            ],
+            "marker": [
+              549,
+              446
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              510,
+              387,
+              589,
+              506
+            ],
+            "refined": true,
+            "crop": [
+              481,
+              326,
+              641,
+              553
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "twin-tipping",
+        "kind": "detail",
+        "label": "Twin tipping",
+        "visible": true,
+        "status": "local",
+        "reason": "Two thin parallel stripes running along the outer edges of the collar and both sleeve bands",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              126,
+              338,
+              251
+            ],
+            "marker": [
+              320,
+              194
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              183,
+              64,
+              358,
+              313
+            ],
+            "crop_garment": 0.803,
+            "crop_shared_with": [
+              "knit-collar"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              660,
+              127,
+              798,
+              159
+            ],
+            "marker": [
+              729,
+              148
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              649,
+              29,
+              809,
+              257
+            ],
+            "crop_garment": 0.645,
+            "crop_shared_with": [
+              "knit-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "embroidered-chest-logo",
+        "kind": "detail",
+        "label": "Embroidered chest logo",
+        "visible": true,
+        "status": "local",
+        "reason": "Small dashed oval embroidery placeholder on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              344,
+              355,
+              376
+            ],
+            "marker": [
+              341,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              262,
+              246,
+              422,
+              474
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "lacoste-polo",
+        "tells": [
+          {
+            "feature": "Twin tipping (two thin stripes) on the collar and sleeve bands",
+            "component_id": "twin-tipping",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              126,
+              338,
+              251
+            ],
+            "marker": [
+              320,
+              194
+            ],
+            "crop": [
+              183,
+              64,
+              358,
+              313
+            ],
+            "crop_garment": 0.803,
+            "crop_shared_with": [
+              "ralph-lauren-polo/Twin tipping on the collar and sleeve bands",
+              "vintage-knit-polo/Twin tipping on the collar and sleeve bands"
+            ]
+          },
+          {
+            "feature": "Straight level back hem with no longer tennis tail",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              595,
+              868,
+              864,
+              908
+            ],
+            "marker": [
+              729,
+              890
+            ],
+            "crop": [
+              649,
+              772,
+              809,
+              1000
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "feature": "Embroidered chest emblem on the left chest",
+            "component_id": "embroidered-chest-logo",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              344,
+              355,
+              376
+            ],
+            "marker": [
+              341,
+              360
+            ],
+            "crop": [
+              262,
+              246,
+              422,
+              474
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "ralph-lauren-polo/Embroidered chest emblem on the left chest",
+              "vintage-knit-polo/Embroidered chest emblem on the left chest"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "ralph-lauren-polo",
+        "tells": [
+          {
+            "feature": "Twin tipping on the collar and sleeve bands",
+            "component_id": "twin-tipping",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              126,
+              338,
+              251
+            ],
+            "marker": [
+              320,
+              194
+            ],
+            "crop": [
+              183,
+              64,
+              358,
+              313
+            ],
+            "crop_garment": 0.803,
+            "crop_shared_with": [
+              "lacoste-polo/Twin tipping (two thin stripes) on the collar and sleeve bands",
+              "vintage-knit-polo/Twin tipping on the collar and sleeve bands"
+            ]
+          },
+          {
+            "feature": "Embroidered chest emblem on the left chest",
+            "component_id": "embroidered-chest-logo",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              344,
+              355,
+              376
+            ],
+            "marker": [
+              341,
+              360
+            ],
+            "crop": [
+              262,
+              246,
+              422,
+              474
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "lacoste-polo/Embroidered chest emblem on the left chest",
+              "vintage-knit-polo/Embroidered chest emblem on the left chest"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "vintage-knit-polo",
+        "tells": [
+          {
+            "feature": "Two-button half placket at the neck",
+            "component_id": "half-placket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              214,
+              283,
+              388
+            ],
+            "marker": [
+              270,
+              270
+            ],
+            "crop": [
+              190,
+              187,
+              350,
+              415
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Twin tipping on the collar and sleeve bands",
+            "component_id": "twin-tipping",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              126,
+              338,
+              251
+            ],
+            "marker": [
+              320,
+              194
+            ],
+            "crop": [
+              183,
+              64,
+              358,
+              313
+            ],
+            "crop_garment": 0.803,
+            "crop_shared_with": [
+              "lacoste-polo/Twin tipping (two thin stripes) on the collar and sleeve bands",
+              "ralph-lauren-polo/Twin tipping on the collar and sleeve bands"
+            ]
+          },
+          {
+            "feature": "Embroidered chest emblem on the left chest",
+            "component_id": "embroidered-chest-logo",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              344,
+              355,
+              376
+            ],
+            "marker": [
+              341,
+              360
+            ],
+            "crop": [
+              262,
+              246,
+              422,
+              474
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "lacoste-polo/Embroidered chest emblem on the left chest",
+              "ralph-lauren-polo/Embroidered chest emblem on the left chest"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 68.2,
+      "usage": {
+        "prompt": 4232,
+        "output": 1151,
+        "thinking": 9492
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy cotton piqué over the whole shirt: body front and back, sleeves, the knitted collar, the placket and the ribbed sleeve bands all navy, buttoned to the top. The two thin tipping stripes knitted into the collar edge and the sleeve bands, exactly where the drawing has its parallel stripe lines, stay clearly legible as stripes: a slightly lighter value of the same navy, thin, even and quiet, never a new hue. The small oval logo mark on the left chest is tonal: the same navy with a faint raised-embroidery texture, plain, no detail added, no letters, no brand logo. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy, black or white with tipping close in tone"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "tones that sit close together look better than loud contrasts"
+      },
+      {
+        "field": "summary",
+        "quote": "a dark body with quiet tipping"
+      }
+    ]
+  }
+}

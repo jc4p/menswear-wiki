@@ -1,0 +1,57 @@
+{
+  "garment_id": "ringer-tee",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:50:29+00:00",
+  "seconds": 65.3,
+  "usage": {
+    "prompt": 971,
+    "output": 1933,
+    "thinking": 3978
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "No patent or 1950s catalog was found, so the garment's exact origin remains soft: fashion historian Emma McClendon dates it to 1950s American school sportswear in The Guardian (a dating echoed by Heddels), while Wikipedia places its appearance in the 1960s. However, Merriam-Webster records 1965 as the first known use of the term 'ringer T-shirt,' pushing documented use of the name a decade earlier than the 1970s-80s stated in the claim.",
+      "suggested_text": "No maker or patent is credited with the first ringer, so the start date is soft. Fashion historian Emma McClendon dates it to the 1950s as American schoolchildren's sportswear, while Wikipedia's T-shirt article says it appeared in the 1960s. Merriam-Webster dates the first known use of the term 'ringer T-shirt' to 1965, and by the 1970s-80s it was widespread in team-uniform supply and casualwear. Still made by mass retailers and revived by fashion brands every few years.",
+      "evidence": [
+        {
+          "title": "Ringer T-shirt — Merriam-Webster Dictionary",
+          "url": "https://www.merriam-webster.com/dictionary/ringer%20T-shirt",
+          "kind": "book",
+          "says": "Lists 'First Known Use: 1965' for the term 'ringer T-shirt.'"
+        },
+        {
+          "title": "'They remind us of youth, summer and fun': the return of the ringer T-shirt — The Guardian",
+          "url": "https://www.theguardian.com/fashion/2026/jul/17/return-of-the-ringer-t-shirt",
+          "kind": "writeup",
+          "says": "Quotes fashion historian Emma McClendon dating the ringer T-shirt to the 1950s, when US schoolchildren wore it for sport in school colors to distinguish it from underwear T-shirts."
+        },
+        {
+          "title": "Stock Up On Made in USA Ringer Tees with GUSTIN — Heddels",
+          "url": "https://www.heddels.com/2026/08/stock-up-on-made-in-usa-ringer-tees-with-gustin/",
+          "kind": "writeup",
+          "says": "States that ringer tees were 'first designed in the 1950s as a piece of sportswear, with the extra material on the collar for reinforcement and shape retention.'"
+        }
+      ]
+    },
+    {
+      "field": "variants[4] Taped ringer (Fred Perry)",
+      "verdict": "no_better_source",
+      "finding": "No independent archival record, period catalog, museum entry, or published book was found documenting when Fred Perry introduced its taped ringer T-shirt. All online descriptions trace back to Fred Perry's own product copy for style M4620, which dates the design to '50 years ago' and ties the generic white Laurel Wreath track tape to cost-cutting in the 1970s.",
+      "suggested_text": "Fred Perry's version (style M4620) adds the brand's laurel-wreath track tape at the sleeve and a chest logo; in its own product copy, the company says the design has changed little since the 1970s, when generic white track tape was used across colorways as a cost-saving measure.",
+      "evidence": [
+        {
+          "title": "Taped Ringer T-Shirt (M4620) — Fred Perry",
+          "url": "https://www.fredperry.com/us/products/taped-ringer-t-shirt-m4620-102",
+          "kind": "maker",
+          "says": "States: 'We haven't changed much since our ringer t-shirt was originally designed 50 years ago. The white track tape references the cash-strapped time of the '70s when branding was generic to all colours.'"
+        }
+      ]
+    }
+  ]
+}

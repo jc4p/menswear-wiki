@@ -1,0 +1,69 @@
+{
+  "garment_id": "hardshell-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:28:56+00:00",
+  "seconds": 67.9,
+  "usage": {
+    "prompt": 1069,
+    "output": 2445,
+    "thinking": 4547
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "U.S. Patent 3,953,566 (granted April 27, 1976 to Robert W. Gore) documents the stretched-PTFE process behind Gore-Tex following his 1969 discovery. The Bill Edwards Papers at Archives West confirm Early Winters released the first commercial Gore-Tex product—the Light Dimension tent—in 1976 and the world's first Gore-Tex parka and anorak in 1977, while W. L. Gore's 50th-anniversary archive notes that Marmot began its Gore-Tex partnership in 1976 with insulated garments, explaining why some sources place the first Gore-Tex outerwear in 1976–1977.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "US3953566A - Process for producing porous products",
+          "url": "https://patents.google.com/patent/US3953566A/en",
+          "kind": "spec",
+          "says": "Patent granted to Robert W. Gore on April 27, 1976 for producing porous, stretched polytetrafluoroethylene (PTFE) with high porosity and strength."
+        },
+        {
+          "title": "Bill Edwards papers, 1975-1986 - Archives West",
+          "url": "https://archiveswest.orbiscascade.org/ark:80444/xv360719",
+          "kind": "archive",
+          "says": "Early Winters' Light Dimension tent (1976) was the first commercial product made with Gore-Tex membrane, and Bill Edwards then designed the world's first Gore-Tex parka and anorak, released by the company in 1977."
+        },
+        {
+          "title": "50 Years of GORE-TEX Brand Innovation",
+          "url": "https://www.gore-tex.com/about/50-years",
+          "kind": "maker",
+          "says": "Early Winters launched the first consumer Gore-Tex product (the Light Dimension tent) in 1976, followed closely by rain shells and anoraks; Marmot began its Gore-Tex partnership in 1976 as the first brand to offer insulated Gore-Tex garments."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1990s-2000s UK ravers, Britpop and football terraces",
+      "verdict": "supported",
+      "finding": "Berghaus's own archive narrative—reported by NME and The Guardian around its 2024–2025 heritage reissues—confirms that its colour-blocked Trango (1986), Mera Peak (1991), and Meru (1994) jackets were adopted by 1990s UK rave culture, football terrace Casuals, and Britpop, notably when Liam Gallagher wore a Berghaus Meru onstage in Oslo in 1997; W. L. Gore also documents the Mera Peak's cult status in Glasgow youth culture. However, the specific claim tying the Mera Peak to Liverpool's early-2000s 'Scouse house' clubs still rests only on UK retailer blog copy and should be dropped.",
+      "suggested_text": "In Britain, Berghaus's colour-blocked Gore-Tex shells—including the Trango (1986), Mera Peak (1991), and Meru (1994)—became cult jackets beyond mountaineering. Berghaus and British music and fashion press tie them to 1990s UK rave culture, football terrace Casuals, Glasgow youth culture, and Britpop, cemented when Oasis frontman Liam Gallagher wore a Berghaus Meru onstage in Oslo in 1997.",
+      "evidence": [
+        {
+          "title": "Liam Gallagher fronts Berghaus 'ICONS' jackets campaign, by Alasdair Mclellan - NME",
+          "url": "https://www.nme.com/news/music/liam-gallagher-fronts-berghaus-icons-jackets-campaign-by-alasdair-mclellan-3804725",
+          "kind": "writeup",
+          "says": "Reports Berghaus's statement that after Gallagher wore a Berghaus jacket onstage in Oslo in 1997 during Oasis's 'Be Here Now' tour, the brand became a 'badge of honour across subcultures' synonymous with 'rave culture, the Madchester scene, and even the football terrace Casuals.'"
+        },
+        {
+          "title": "We love: fashion fixes for the week ahead – in pictures - The Guardian",
+          "url": "https://www.theguardian.com/fashion/gallery/2024/oct/26/we-love-fashion-fixes-for-the-week-ahead-in-pictures",
+          "kind": "writeup",
+          "says": "Notes that the Berghaus Trango, engineered in Newcastle in 1986 for mountain expeditions and mountain rescue teams, was embraced by 1990s UK subcultures and Liam Gallagher both onstage and offstage."
+        },
+        {
+          "title": "The Evolution of Functional Fashion | GORE-TEX Brand",
+          "url": "https://www.gore-tex.com/en_uk/studio/roadshow/functional-fashion-evolution",
+          "kind": "maker",
+          "says": "Links UK functional outerwear to the illegal rave boom, football terrace culture, and Britpop, and specifically notes that Glasgow youth culture has long held the Gore-Tex Berghaus Mera Peak as a trophy garment."
+        }
+      ]
+    }
+  ]
+}

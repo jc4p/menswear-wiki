@@ -1,0 +1,711 @@
+{
+  "garment_id": "ulster-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the capeless double-breasted Ulster: no shoulder cape and no hood. 6 buttons (2x3) as plain circles with no marks inside; broad Ulster collar with a low notch and a small collar-closing tab; two patch hip pockets with flaps; one small horizontal welt ticket pocket on the wearer's left sleeve just above the cuff; turnback cuffs each with a short buttoned tab; half-belt across the back waist; centre back vent. The sleeve cuffs end only about 55% of the way down the coat, level with the pocket flaps, with a long skirt below them.",
+  "edits": [
+    "Make every button a plain circle with two small holes and nothing else inside (remove the letter- and number-like marks). In the front view, replace the lone buttonhole at the bottom left of the button stance with a plain button, so the buttons form two even rows. Change nothing else.",
+    "Replace every button in both views (the eight front buttons, the two half-belt buttons and the cuff-tab buttons) with a small solid black filled dot, with no marks of any kind. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "4:3 long-coat regen, below-knee. checked: capeless, no hood; DB 8 buttons (8x4 modern variant) drawn as solid dots after 2 edits failed to clear the glyphs otherwise; stray buttonhole replaced with a button; Ulster collar + collar-closing tab; flapped patch hip pockets; ticket pocket above the cuff on the wearer's L sleeve; turnback cuffs with buttoned tabs (visible in the back view); half-belt with 2 buttoned ends; centre vent (faint mark). Length unchanged by the edits.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9979
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          50,
+          45,
+          490,
+          956
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          45,
+          949,
+          955
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide overlapping front fastened with two parallel vertical rows of four buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              288,
+              342,
+              622
+            ],
+            "marker": [
+              270,
+              457
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              85,
+              255,
+              459,
+              655
+            ],
+            "crop_garment": 0.982
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Large sewn-on exterior hip patch pockets with top flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              108,
+              507,
+              202,
+              687
+            ],
+            "marker": [
+              156,
+              618
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              46,
+              480,
+              266,
+              714
+            ],
+            "crop_garment": 0.83
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows sewn-on patch pockets with flaps rather than jetted flap pockets",
+        "placements": []
+      },
+      {
+        "id": "sleeve-ticket-pocket",
+        "kind": "pocket",
+        "label": "Sleeve ticket pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small horizontal welt ticket pocket on the wearer's left sleeve just above the cuff",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              441,
+              519,
+              474,
+              544
+            ],
+            "marker": [
+              457,
+              532
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              378,
+              446,
+              538,
+              617
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": true,
+        "status": "global",
+        "reason": "Brown herringbone wool tweed weave rendered across the entire coat in the coloured drawing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              710,
+              390,
+              880
+            ],
+            "marker": [
+              315,
+              795
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              211,
+              684,
+              419,
+              906
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "irish-frieze",
+        "kind": "fabric",
+        "label": "Irish frieze",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Coloured drawing shows herringbone wool tweed rather than plain fulled Irish frieze",
+        "placements": []
+      },
+      {
+        "id": "turnback-cuffs",
+        "kind": "cuff",
+        "label": "Turnback cuffs",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide folded-back turnback cuffs visible at both sleeve ends",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              60,
+              555,
+              126,
+              621
+            ],
+            "marker": [
+              93,
+              590
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              13,
+              503,
+              173,
+              673
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              883,
+              555,
+              940,
+              621
+            ],
+            "marker": [
+              911,
+              590
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              827,
+              503,
+              987,
+              673
+            ],
+            "crop_garment": 0.59,
+            "primary_reason": "anatomy close-up distinct from double-breasted-front, patch-pocket, half-belt, ulster-collar, collar-closing-tab"
+          }
+        ]
+      },
+      {
+        "id": "button-sleeve-tab",
+        "kind": "cuff",
+        "label": "Buttoned sleeve tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Short pointed buttoned tabs above both cuffs visible on the back view",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              522,
+              513,
+              551,
+              554
+            ],
+            "marker": [
+              536,
+              534
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              456,
+              448,
+              616,
+              619
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "half-belt",
+        "kind": "hem",
+        "label": "Half belt",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned half belt sewn into the side seams across the back waist",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              434,
+              858,
+              488
+            ],
+            "marker": [
+              730,
+              461
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              650,
+              376,
+              810,
+              546
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ulster-collar",
+        "kind": "lapel",
+        "label": "Ulster collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Broad collar and wide lapels of matching width with a low notch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              176,
+              55,
+              375,
+              405
+            ],
+            "marker": [
+              228,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              178,
+              58,
+              362,
+              405
+            ],
+            "refined": true,
+            "crop": [
+              63,
+              4,
+              489,
+              459
+            ],
+            "crop_garment": 0.662
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              652,
+              56,
+              808,
+              116
+            ],
+            "marker": [
+              730,
+              86
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              653,
+              58,
+              807,
+              115
+            ],
+            "refined": true,
+            "crop": [
+              650,
+              4,
+              810,
+              175
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Single vertical centre vent running from the lower back tack to the hem",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              706,
+              625,
+              745,
+              943
+            ],
+            "marker": [
+              730,
+              790
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              646,
+              697,
+              806,
+              868
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "detachable-shoulder-cape",
+        "kind": "detail",
+        "label": "Detachable shoulder cape",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Capeless Ulster drawing with no shoulder cape",
+        "placements": []
+      },
+      {
+        "id": "button-on-hood",
+        "kind": "detail",
+        "label": "Button-on hood",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No hood is attached or shown on this drawing",
+        "placements": []
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Small pointed throat tab tucked beneath the right collar point",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              327,
+              165,
+              374,
+              218
+            ],
+            "marker": [
+              360,
+              198
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              323,
+              164,
+              374,
+              219
+            ],
+            "refined": true,
+            "crop": [
+              270,
+              106,
+              430,
+              277
+            ],
+            "crop_garment": 0.941
+          }
+        ]
+      },
+      {
+        "id": "inverted-back-pleat",
+        "kind": "detail",
+        "label": "Inverted back pleat",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Back shows a flat centre seam and centre vent with no inverted pleat",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "inverness-cape",
+        "tells": [
+          {
+            "feature": "full set-in sleeves with no cape",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              60,
+              132,
+              135,
+              621
+            ],
+            "marker": [
+              96,
+              360
+            ],
+            "crop": [
+              0,
+              275,
+              195,
+              483
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      },
+      {
+        "garment_id": "greatcoat",
+        "tells": [
+          {
+            "feature": "patch pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              108,
+              507,
+              202,
+              687
+            ],
+            "marker": [
+              156,
+              618
+            ],
+            "crop": [
+              46,
+              480,
+              266,
+              714
+            ],
+            "crop_garment": 0.83,
+            "crop_shared_with": [
+              "chesterfield-coat/patch pockets"
+            ]
+          },
+          {
+            "feature": "turnback cuffs",
+            "component_id": "turnback-cuffs",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              60,
+              555,
+              126,
+              621
+            ],
+            "marker": [
+              93,
+              590
+            ],
+            "crop": [
+              13,
+              503,
+              173,
+              673
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "feature": "half belt",
+            "component_id": "half-belt",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              434,
+              858,
+              488
+            ],
+            "marker": [
+              730,
+              461
+            ],
+            "crop": [
+              650,
+              376,
+              810,
+              546
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "chesterfield-coat/half belt"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "chesterfield-coat",
+        "tells": [
+          {
+            "feature": "patch pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              108,
+              507,
+              202,
+              687
+            ],
+            "marker": [
+              156,
+              618
+            ],
+            "crop": [
+              46,
+              480,
+              266,
+              714
+            ],
+            "crop_garment": 0.83,
+            "crop_shared_with": [
+              "greatcoat/patch pockets"
+            ]
+          },
+          {
+            "feature": "half belt",
+            "component_id": "half-belt",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              434,
+              858,
+              488
+            ],
+            "marker": [
+              730,
+              461
+            ],
+            "crop": [
+              650,
+              376,
+              810,
+              546
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "greatcoat/half belt"
+            ]
+          },
+          {
+            "feature": "broad Ulster collar",
+            "component_id": "ulster-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              56,
+              362,
+              405
+            ],
+            "marker": [
+              228,
+              215
+            ],
+            "crop": [
+              64,
+              4,
+              489,
+              458
+            ],
+            "crop_garment": 0.662
+          }
+        ]
+      },
+      {
+        "garment_id": "polo-coat",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 88.7,
+      "usage": {
+        "prompt": 4886,
+        "output": 1469,
+        "thinking": 11923
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-brown heavy wool tweed in a small herringbone over the whole coat: body, sleeves, the Ulster collar and its throat tab, flapped patch pockets, turnback cuffs, sleeve tabs and the half belt. Keep the herringbone even and tonal; no check lines. Buttons as drawn (dark). The inside of the coat showing at the neck opening: colour not named. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with mid-brown or grey-brown tweed, herringbone or a mottled Donegal-type weave"
+      },
+      {
+        "field": "variants[4].differences",
+        "quote": "a half belt and pleats in the back, and is made in heavy tweed"
+      }
+    ]
+  }
+}

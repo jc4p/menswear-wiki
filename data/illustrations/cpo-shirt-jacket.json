@@ -1,0 +1,706 @@
+{
+  "garment_id": "cpo-shirt-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: point collar, button front with anchor buttons, 2 button-flap chest pockets, button cuffs, straight hem",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9979
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          34,
+          93,
+          495,
+          907
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          93,
+          966,
+          906
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt collar with pointed tips visible at the neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              108,
+              328,
+              271
+            ],
+            "marker": [
+              223,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              201,
+              109,
+              328,
+              271
+            ],
+            "refined": true,
+            "crop": [
+              182,
+              72,
+              347,
+              307
+            ],
+            "crop_garment": 0.746
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              671,
+              108,
+              799,
+              175
+            ],
+            "marker": [
+              735,
+              142
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              672,
+              109,
+              799,
+              173
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              36,
+              815,
+              263
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front placket closed with six buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              219,
+              278,
+              891
+            ],
+            "marker": [
+              264,
+              510
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              438,
+              344,
+              665
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two square chest pockets with angled bottom corners and buttoned pointed flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              359,
+              238,
+              522
+            ],
+            "marker": [
+              198,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              118,
+              327,
+              278,
+              554
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Garment is buttoned shut so interior lining construction cannot be seen",
+        "placements": []
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / wool-melton apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              560,
+              240,
+              800
+            ],
+            "marker": [
+              194,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              524,
+              304,
+              836
+            ],
+            "crop_garment": 0.969,
+            "crop_shared_with": [
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / wool-melton apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              560,
+              240,
+              800
+            ],
+            "marker": [
+              194,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              524,
+              304,
+              836
+            ],
+            "crop_garment": 0.969,
+            "crop_shared_with": [
+              "wool-melton"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-melton"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style barrel cuffs with sleeve plackets and single button closures visible on the back view",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              792,
+              580,
+              881
+            ],
+            "marker": [
+              538,
+              835
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              501,
+              704,
+              661,
+              932
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              44,
+              792,
+              110,
+              881
+            ],
+            "marker": [
+              76,
+              836
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              19,
+              687,
+              179,
+              915
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, even bottom hem with single topstitching across front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              135,
+              850,
+              394,
+              891
+            ],
+            "marker": [
+              330,
+              874
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              199,
+              753,
+              359,
+              981
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              852,
+              865,
+              890
+            ],
+            "marker": [
+              795,
+              876
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              664,
+              754,
+              824,
+              981
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      },
+      {
+        "id": "anchor-buttons",
+        "kind": "detail",
+        "label": "Anchor buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Large buttons stamped with an anchor motif along the front placket and pocket flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              337,
+              272,
+              362
+            ],
+            "marker": [
+              264,
+              349
+            ],
+            "primary": true,
+            "count_in_view": 8,
+            "crop": [
+              184,
+              236,
+              344,
+              463
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "pendleton-board-shirt",
+        "tells": [
+          {
+            "feature": "flapped chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              359,
+              238,
+              522
+            ],
+            "marker": [
+              198,
+              450
+            ],
+            "crop": [
+              118,
+              327,
+              278,
+              554
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "overshirt/two buttoned chest-pocket flaps",
+              "chore-coat/flapped chest pockets",
+              "flannel-shirt/flapped chest pockets"
+            ]
+          },
+          {
+            "feature": "anchor buttons",
+            "component_id": "anchor-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              337,
+              272,
+              362
+            ],
+            "marker": [
+              264,
+              349
+            ],
+            "crop": [
+              184,
+              236,
+              344,
+              463
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "overshirt/anchor buttons",
+              "flannel-shirt/heavy buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "overshirt",
+        "tells": [
+          {
+            "feature": "two buttoned chest-pocket flaps",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              359,
+              238,
+              522
+            ],
+            "marker": [
+              198,
+              450
+            ],
+            "crop": [
+              118,
+              327,
+              278,
+              554
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "pendleton-board-shirt/flapped chest pockets",
+              "chore-coat/flapped chest pockets",
+              "flannel-shirt/flapped chest pockets"
+            ]
+          },
+          {
+            "feature": "no lower pockets",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              560,
+              248,
+              860
+            ],
+            "marker": [
+              193,
+              710
+            ],
+            "crop": [
+              59,
+              515,
+              333,
+              905
+            ],
+            "crop_garment": 0.905,
+            "crop_shared_with": [
+              "chore-coat/no lower pockets on the front"
+            ]
+          },
+          {
+            "feature": "anchor buttons",
+            "component_id": "anchor-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              337,
+              272,
+              362
+            ],
+            "marker": [
+              264,
+              349
+            ],
+            "crop": [
+              184,
+              236,
+              344,
+              463
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "pendleton-board-shirt/anchor buttons",
+              "flannel-shirt/heavy buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "chore-coat",
+        "tells": [
+          {
+            "feature": "flapped chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              359,
+              238,
+              522
+            ],
+            "marker": [
+              198,
+              450
+            ],
+            "crop": [
+              118,
+              327,
+              278,
+              554
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "pendleton-board-shirt/flapped chest pockets",
+              "overshirt/two buttoned chest-pocket flaps",
+              "flannel-shirt/flapped chest pockets"
+            ]
+          },
+          {
+            "feature": "no lower pockets on the front",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              560,
+              248,
+              860
+            ],
+            "marker": [
+              193,
+              710
+            ],
+            "crop": [
+              59,
+              515,
+              333,
+              905
+            ],
+            "crop_garment": 0.905,
+            "crop_shared_with": [
+              "overshirt/no lower pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "flannel-shirt",
+        "tells": [
+          {
+            "feature": "flapped chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              359,
+              238,
+              522
+            ],
+            "marker": [
+              198,
+              450
+            ],
+            "crop": [
+              118,
+              327,
+              278,
+              554
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "pendleton-board-shirt/flapped chest pockets",
+              "overshirt/two buttoned chest-pocket flaps",
+              "chore-coat/flapped chest pockets"
+            ]
+          },
+          {
+            "feature": "heavy buttons",
+            "component_id": "anchor-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              337,
+              272,
+              362
+            ],
+            "marker": [
+              264,
+              349
+            ],
+            "crop": [
+              184,
+              236,
+              344,
+              463
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "pendleton-board-shirt/anchor buttons",
+              "overshirt/anchor buttons"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 57.5,
+      "usage": {
+        "prompt": 4279,
+        "output": 1292,
+        "thinking": 6836
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole shirt jacket (body, sleeves, collar, placket, cuffs, pocket flaps, back yoke) in solid navy wool melton. The anchor buttons black.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "solid navy melton, flapped chest pockets"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Two chest pockets with buttoned flaps and black anchor buttons, in heavy navy wool."
+      }
+    ]
+  }
+}

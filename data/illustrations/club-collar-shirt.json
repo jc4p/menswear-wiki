@@ -1,0 +1,498 @@
+{
+  "garment_id": "club-collar-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: rounded club collar with collar pin bar, button front, button cuffs (one cuff version drawn), shirttail hem, back yoke.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9953
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          62,
+          73,
+          472,
+          927
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          528,
+          75,
+          938,
+          927
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "club-collar",
+        "kind": "collar",
+        "label": "Club collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Collar with rounded coin-like ends sewn to the neckband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              88,
+              324,
+              232
+            ],
+            "marker": [
+              237,
+              218
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              210,
+              88,
+              323,
+              233
+            ],
+            "refined": true,
+            "crop": [
+              187,
+              46,
+              347,
+              274
+            ],
+            "crop_garment": 0.699
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              676,
+              91,
+              790,
+              151
+            ],
+            "marker": [
+              733,
+              120
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              677,
+              91,
+              789,
+              151
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              23,
+              813,
+              250
+            ],
+            "crop_garment": 0.591,
+            "primary_reason": "anatomy close-up distinct from button-cuff, shirttail-hem, collar-pin"
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length topstitched center-front placket with buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              190,
+              279,
+              884
+            ],
+            "marker": [
+              267,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              187,
+              419,
+              347,
+              647
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, crisp plain-weave shirting fabric throughout the garment.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              280,
+              368,
+              420
+            ],
+            "marker": [
+              332,
+              350
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              252,
+              236,
+              412,
+              464
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-layer barrel cuffs fastened with a button visible on the back view.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              537,
+              795,
+              590,
+              876
+            ],
+            "marker": [
+              558,
+              835
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              520,
+              693,
+              680,
+              921
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              70,
+              795,
+              124,
+              878
+            ],
+            "marker": [
+              97,
+              835
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              49,
+              685,
+              209,
+              913
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "french-cuff",
+        "kind": "cuff",
+        "label": "French cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows single-layer button barrel cuffs rather than folded French cuffs.",
+        "placements": []
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved bottom hem scooping up at the side seams and longer at front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              149,
+              824,
+              385,
+              912
+            ],
+            "marker": [
+              215,
+              881
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              752,
+              347,
+              981
+            ],
+            "crop_garment": 0.667
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              614,
+              824,
+              851,
+              912
+            ],
+            "marker": [
+              733,
+              903
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              653,
+              752,
+              813,
+              981
+            ],
+            "crop_garment": 0.668
+          }
+        ]
+      },
+      {
+        "id": "collar-pin",
+        "kind": "detail",
+        "label": "Collar pin",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of small collar-pin eyelets on the collar leaves for a barbell pin.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              241,
+              192,
+              293,
+              206
+            ],
+            "marker": [
+              289,
+              199
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              239,
+              190,
+              295,
+              209
+            ],
+            "refined": true,
+            "crop": [
+              187,
+              85,
+              347,
+              313
+            ],
+            "crop_garment": 0.871
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "spread-collar-dress-shirt",
+        "tells": [
+          {
+            "feature": "Rounded collar ends",
+            "component_id": "club-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              214,
+              165,
+              320,
+              233
+            ],
+            "marker": [
+              238,
+              220
+            ],
+            "crop": [
+              187,
+              85,
+              347,
+              313
+            ],
+            "crop_garment": 0.871,
+            "crop_shared_with": [
+              "tab-collar-shirt/Two small collar-pin eyelets in the collar leaves",
+              "tab-collar-shirt/Rounded collar ends",
+              "detachable-collar-shirt/Attached club collar sewn to a buttoned neckband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "tab-collar-shirt",
+        "tells": [
+          {
+            "feature": "Two small collar-pin eyelets in the collar leaves",
+            "component_id": "collar-pin",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              239,
+              190,
+              295,
+              209
+            ],
+            "marker": [
+              289,
+              199
+            ],
+            "crop": [
+              187,
+              86,
+              347,
+              313
+            ],
+            "crop_garment": 0.876,
+            "crop_shared_with": [
+              "spread-collar-dress-shirt/Rounded collar ends",
+              "tab-collar-shirt/Rounded collar ends",
+              "detachable-collar-shirt/Attached club collar sewn to a buttoned neckband"
+            ]
+          },
+          {
+            "feature": "Rounded collar ends",
+            "component_id": "club-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              214,
+              165,
+              320,
+              233
+            ],
+            "marker": [
+              238,
+              220
+            ],
+            "crop": [
+              187,
+              85,
+              347,
+              313
+            ],
+            "crop_garment": 0.871,
+            "crop_shared_with": [
+              "spread-collar-dress-shirt/Rounded collar ends",
+              "tab-collar-shirt/Two small collar-pin eyelets in the collar leaves",
+              "detachable-collar-shirt/Attached club collar sewn to a buttoned neckband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "detachable-collar-shirt",
+        "tells": [
+          {
+            "feature": "Attached club collar sewn to a buttoned neckband",
+            "component_id": "club-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              247,
+              178,
+              287,
+              215
+            ],
+            "marker": [
+              267,
+              198
+            ],
+            "crop": [
+              187,
+              83,
+              347,
+              310
+            ],
+            "crop_garment": 0.86,
+            "crop_shared_with": [
+              "spread-collar-dress-shirt/Rounded collar ends",
+              "tab-collar-shirt/Two small collar-pin eyelets in the collar leaves",
+              "tab-collar-shirt/Rounded collar ends"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 48.0,
+      "usage": {
+        "prompt": 4204,
+        "output": 938,
+        "thinking": 6155
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White cotton oxford over the whole shirt: body, sleeves, rounded club collar, cuffs, placket and back yoke all the same plain white, no pattern. The inside of the collar band and the inside of the hem, where visible, also white. The collar pin bar under the collar as drawn, neutral. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with white or pale blue oxford"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "White, pale blue or a fine stripe."
+      }
+    ]
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "garment_id": "jnco-jeans",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "On both back pockets, replace the crown-and-flames embroidery with large graffiti-style flames only, with no crown. Make both legs wider toward the hem so the leg openings are very wide and tent-like, about twice the current hem width."
+  ],
+  "status": "approved",
+  "notes": "1 edit: swapped the crown-and-flames embroidery (too close to the JNCO crown logo) for generic flames and widened the hems. checked: 5-pocket layout, zip fly, belt loops, oversized back pockets with embroidered graphic, very wide leg, plain hem.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9967
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          151,
+          32,
+          496,
+          968
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          504,
+          30,
+          848,
+          968
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure below waistband button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              319,
+              120,
+              346,
+              293
+            ],
+            "marker": [
+              331,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              252,
+              93,
+              412,
+              320
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "two front scoop pockets, coin pocket, and two back patch pockets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              213,
+              104,
+              281,
+              202
+            ],
+            "marker": [
+              245,
+              158
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              167,
+              37,
+              327,
+              265
+            ],
+            "crop_garment": 0.674
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              565,
+              188,
+              660,
+              429
+            ],
+            "marker": [
+              615,
+              215
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              502,
+              152,
+              723,
+              465
+            ],
+            "crop_garment": 0.761
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "washed blue indigo denim with whiskering and fade shading",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              380,
+              306,
+              580
+            ],
+            "marker": [
+              248,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              158,
+              350,
+              340,
+              610
+            ],
+            "crop_garment": 0.786
+          }
+        ]
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "garment is drawn in smooth indigo denim without corduroy wales",
+        "placements": []
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "five belt loops spaced around the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              354,
+              73,
+              367,
+              140
+            ],
+            "marker": [
+              360,
+              107
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              280,
+              0,
+              440,
+              228
+            ],
+            "crop_garment": 0.748
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              48,
+              682,
+              114
+            ],
+            "marker": [
+              676,
+              81
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              596,
+              0,
+              756,
+              228
+            ],
+            "crop_garment": 0.787
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "long front rise extending from crotch up to high waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              265,
+              48,
+              380,
+              365
+            ],
+            "marker": [
+              292,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              178,
+              0,
+              467,
+              412
+            ],
+            "crop_garment": 0.715
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "very wide tent-like legs expanding straight from hip to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              410,
+              482,
+              900
+            ],
+            "marker": [
+              405,
+              655
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              205,
+              370,
+              605,
+              940
+            ],
+            "crop_garment": 0.806
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "simple turned-under stitched hems with no cuffs or ties",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              895,
+              309,
+              954
+            ],
+            "marker": [
+              234,
+              934
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              154,
+              772,
+              314,
+              1000
+            ],
+            "crop_garment": 0.695
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              512,
+              895,
+              662,
+              954
+            ],
+            "marker": [
+              587,
+              934
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              507,
+              772,
+              667,
+              1000
+            ],
+            "crop_garment": 0.699
+          }
+        ]
+      },
+      {
+        "id": "back-pocket-embroidery",
+        "kind": "detail",
+        "label": "Embroidered back-pocket graphic",
+        "visible": true,
+        "status": "local",
+        "reason": "large graffiti-style flame embroidery filling both back pockets",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              706,
+              236,
+              780,
+              419
+            ],
+            "marker": [
+              743,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              659,
+              209,
+              827,
+              446
+            ],
+            "crop_garment": 0.843
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "flares",
+        "tells": [
+          {
+            "feature": "leg stays wide through thigh and knee rather than narrowing",
+            "component_id": "wide-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              355,
+              486,
+              945
+            ],
+            "marker": [
+              395,
+              580
+            ],
+            "crop": [
+              196,
+              352,
+              615,
+              948
+            ],
+            "crop_garment": 0.811
+          }
+        ]
+      },
+      {
+        "garment_id": "dickies-874",
+        "tells": [
+          {
+            "feature": "large patch back pockets instead of welt pockets",
+            "component_id": "five-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              565,
+              188,
+              660,
+              429
+            ],
+            "marker": [
+              615,
+              215
+            ],
+            "crop": [
+              502,
+              152,
+              723,
+              465
+            ],
+            "crop_garment": 0.761
+          },
+          {
+            "feature": "large embroidered flame graphic on back pockets",
+            "component_id": "back-pocket-embroidery",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              706,
+              236,
+              780,
+              419
+            ],
+            "marker": [
+              743,
+              345
+            ],
+            "crop": [
+              659,
+              209,
+              827,
+              446
+            ],
+            "crop_garment": 0.843
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 52.4,
+      "usage": {
+        "prompt": 4249,
+        "output": 998,
+        "thinking": 6840
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Plain mid-to-dark indigo denim over the whole jean: legs, waistband, belt loops, front pockets, back yoke and back pockets. The flame embroidery on the back pockets follows the stitched outlines already in the drawing, tonal with the denim: the same indigo, read through a raised satin-stitch thread texture and slightly lighter and darker indigo, never a new hue. Fly button and pocket rivets as drawn, neutral metal.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a plain mid-to-dark indigo or black and no back-pocket art."
+      },
+      {
+        "field": "editorial.fine_to_change[2]",
+        "quote": "Black, rinse or mid indigo"
+      }
+    ]
+  }
+}

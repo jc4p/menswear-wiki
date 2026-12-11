@@ -1,0 +1,706 @@
+{
+  "garment_id": "g-1-flight-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the stray wrinkle lines at the elbows in both views and the wrinkle lines on the lower back just above the knit waistband. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: mouton collar, collar closing tab, CF zip, name tag on wearer's left chest, 2 button-flap patch pockets, knit cuffs and waistband, bi-swing back pleats. Removed wrinkle squiggles.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          45,
+          97,
+          487,
+          905
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          513,
+          97,
+          955,
+          905
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "mouton-fur-collar",
+        "kind": "collar",
+        "label": "Mouton fur collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Dense textured fold-down fur collar shown on both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              193,
+              111,
+              340,
+              294
+            ],
+            "marker": [
+              220,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              194,
+              112,
+              338,
+              295
+            ],
+            "refined": true,
+            "crop": [
+              171,
+              67,
+              362,
+              338
+            ],
+            "crop_garment": 0.714
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              661,
+              111,
+              806,
+              194
+            ],
+            "marker": [
+              734,
+              152
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              661,
+              112,
+              807,
+              194
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              40,
+              814,
+              267
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Single straight zipper running up the center front from hem to collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              253,
+              286,
+              848
+            ],
+            "marker": [
+              266,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              439,
+              346,
+              667
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "inner-wind-flap",
+        "kind": "closure",
+        "label": "Inner wind flap",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is zipped closed so the interior wind flap behind the zipper cannot be seen.",
+        "placements": []
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of lower front patch pockets with buttoned scalloped flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              553,
+              238,
+              745
+            ],
+            "marker": [
+              191,
+              650
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              103,
+              524,
+              279,
+              774
+            ],
+            "crop_garment": 0.973
+          }
+        ]
+      },
+      {
+        "id": "nylon-lining",
+        "kind": "lining",
+        "label": "Nylon lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is drawn zipped closed so the interior lining is not visible.",
+        "placements": []
+      },
+      {
+        "id": "goatskin-leather",
+        "kind": "fabric",
+        "label": "Goatskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell goatskin-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              315,
+              245,
+              500
+            ],
+            "marker": [
+              197,
+              405
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              113,
+              287,
+              282,
+              528
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "steerhide-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "steerhide-leather"
+        ]
+      },
+      {
+        "id": "steerhide-leather",
+        "kind": "fabric",
+        "label": "Steerhide/cowhide leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell goatskin-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              315,
+              245,
+              500
+            ],
+            "marker": [
+              197,
+              405
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              113,
+              287,
+              282,
+              528
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "goatskin-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "goatskin-leather"
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed stretch-knit cuffs at the ends of both sleeves in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              57,
+              807,
+              117,
+              888
+            ],
+            "marker": [
+              86,
+              848
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              33,
+              677,
+              193,
+              904
+            ],
+            "crop_garment": 0.59
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              525,
+              807,
+              585,
+              888
+            ],
+            "marker": [
+              554,
+              848
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              504,
+              677,
+              664,
+              904
+            ],
+            "crop_garment": 0.606
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed stretch-knit band along the bottom hem in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              766,
+              385,
+              847
+            ],
+            "marker": [
+              345,
+              807
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              147,
+              766,
+              385,
+              849
+            ],
+            "refined": true,
+            "crop": [
+              264,
+              693,
+              424,
+              920
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              694,
+              771,
+              774,
+              848
+            ],
+            "marker": [
+              734,
+              807
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              615,
+              766,
+              853,
+              849
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              696,
+              814,
+              923
+            ],
+            "crop_garment": 0.661
+          }
+        ]
+      },
+      {
+        "id": "bi-swing-back",
+        "kind": "detail",
+        "label": "Bi-swing back",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical action pleats behind each shoulder running beside the back armholes.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              596,
+              222,
+              646,
+              611
+            ],
+            "marker": [
+              626,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              541,
+              306,
+              701,
+              533
+            ],
+            "crop_garment": 0.911
+          }
+        ]
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Small stitched leather throat tab with buttonhole tucked under the wearer's left collar point.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              262,
+              315,
+              328
+            ],
+            "marker": [
+              302,
+              298
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              289,
+              262,
+              315,
+              329
+            ],
+            "refined": true,
+            "crop": [
+              222,
+              181,
+              382,
+              409
+            ],
+            "crop_garment": 0.975
+          }
+        ]
+      },
+      {
+        "id": "leather-name-tag",
+        "kind": "detail",
+        "label": "Leather name tag",
+        "visible": true,
+        "status": "local",
+        "reason": "Rectangular stitched leather patch sewn on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              299,
+              359,
+              359,
+              421
+            ],
+            "marker": [
+              329,
+              390
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              249,
+              276,
+              409,
+              504
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "a-2-flight-jacket",
+        "tells": [
+          {
+            "feature": "mouton fur collar",
+            "component_id": "mouton-fur-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              194,
+              112,
+              338,
+              295
+            ],
+            "marker": [
+              220,
+              215
+            ],
+            "crop": [
+              172,
+              70,
+              360,
+              337
+            ],
+            "crop_garment": 0.724,
+            "crop_shared_with": [
+              "b-3-shearling-jacket/fur collar without twin throat straps"
+            ]
+          },
+          {
+            "feature": "bi-swing back pleats behind the shoulders",
+            "component_id": "bi-swing-back",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              596,
+              222,
+              646,
+              611
+            ],
+            "marker": [
+              626,
+              430
+            ],
+            "crop": [
+              541,
+              306,
+              701,
+              533
+            ],
+            "crop_garment": 0.911
+          }
+        ]
+      },
+      {
+        "garment_id": "b-3-shearling-jacket",
+        "tells": [
+          {
+            "feature": "fur collar without twin throat straps",
+            "component_id": "mouton-fur-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              194,
+              112,
+              338,
+              295
+            ],
+            "marker": [
+              220,
+              215
+            ],
+            "crop": [
+              172,
+              70,
+              360,
+              337
+            ],
+            "crop_garment": 0.724,
+            "crop_shared_with": [
+              "a-2-flight-jacket/mouton fur collar"
+            ]
+          },
+          {
+            "feature": "knit rib waistband",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              766,
+              385,
+              849
+            ],
+            "marker": [
+              345,
+              807
+            ],
+            "crop": [
+              214,
+              694,
+              374,
+              921
+            ],
+            "crop_garment": 0.674
+          },
+          {
+            "feature": "knit rib cuffs",
+            "component_id": "knit-rib-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              57,
+              807,
+              117,
+              888
+            ],
+            "marker": [
+              86,
+              848
+            ],
+            "crop": [
+              33,
+              677,
+              193,
+              904
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "garment_id": "b-15-flight-jacket",
+        "tells": [
+          {
+            "feature": "plain upper left sleeve without a pen pocket",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              384,
+              248,
+              460,
+              520
+            ],
+            "marker": [
+              422,
+              390
+            ],
+            "crop": [
+              323,
+              245,
+              521,
+              526
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 74.2,
+      "usage": {
+        "prompt": 4501,
+        "output": 1363,
+        "thinking": 9608
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown pebble-grain goatskin leather over the body, sleeves, flap pockets, throat tab and the blank name tag on the left chest. The fold-down mouton fur collar dark brown. Knit rib cuffs and waistband dark brown to match. Nylon lining dyed to match the dark brown shell, visible only inside the neck opening; never on the outside. Zip and pocket buttons as drawn, neutral. No patches.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "dark brown pebbled leather, a dark brown collar, no patches"
+      },
+      {
+        "field": "summary",
+        "quote": "in brown goatskin with a fold-down mouton fur collar, knit cuffs and waistband"
+      },
+      {
+        "field": "components.json:nylon-lining",
+        "quote": "often dyed to match the shell, as on postwar Navy G-1s"
+      },
+      {
+        "field": "components.json:leather-name-tag",
+        "quote": "Leather strip sewn over the left chest"
+      }
+    ]
+  }
+}

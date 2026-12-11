@@ -1,0 +1,480 @@
+{
+  "garment_id": "crombie-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Classic single-breasted Crombie: fly front with hidden buttons, notch lapels, velvet upper collar shown as a light hatch in both views, a welt breast pocket on the wearer's left chest, two flap hip pockets, centre back vent, plain sleeve ends. The hem falls to the knee, well below the cuffs. No grey fills anywhere.",
+  "edits": [
+    "Remove all grey fills and grey tints: the grey sliver inside the back vent, the grey inside the front neckline and the grey along the lower front edge must be plain white with black lines only. Keep the hatched velvet collar. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "4:3 long-coat regen, knee. checked: SB fly front, notch lapels, velvet collar hatch in both views, welt breast pocket on wearer's L, 2 flap hip pockets, centre vent, plain sleeve ends. 1 edit removed the grey in the vent, neckline and front edge. Length unchanged.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9983
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          48,
+          44,
+          491,
+          956
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          44,
+          952,
+          956
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "velvet-collar",
+        "kind": "collar",
+        "label": "Velvet collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Hatched velvet upper collar shown at the neckline in both front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              57,
+              353,
+              163
+            ],
+            "marker": [
+              212,
+              118
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              187,
+              58,
+              353,
+              165
+            ],
+            "refined": true,
+            "crop": [
+              162,
+              0,
+              378,
+              230
+            ],
+            "crop_garment": 0.657
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              656,
+              57,
+              804,
+              109
+            ],
+            "marker": [
+              730,
+              83
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              656,
+              57,
+              804,
+              110
+            ],
+            "refined": true,
+            "crop": [
+              650,
+              0,
+              810,
+              171
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "fly-front",
+        "kind": "closure",
+        "label": "Fly front",
+        "visible": true,
+        "status": "local",
+        "reason": "Concealed button placket outlined by J-shaped vertical topstitching down the centre front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              340,
+              287,
+              667
+            ],
+            "marker": [
+              270,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              415,
+              350,
+              585
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal hip pockets covered by rectangular stitched flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              109,
+              525,
+              196,
+              582
+            ],
+            "marker": [
+              152,
+              553
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              72,
+              468,
+              232,
+              639
+            ],
+            "crop_garment": 0.948
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single angled stitched welt pocket on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              318,
+              263,
+              390,
+              303
+            ],
+            "marker": [
+              354,
+              283
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              274,
+              198,
+              434,
+              368
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "red-satin-lining",
+        "kind": "lining",
+        "label": "Red satin lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Bright red interior body lining visible inside the open V-shaped front neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              230,
+              104,
+              309,
+              313
+            ],
+            "marker": [
+              256,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              167,
+              99,
+              372,
+              318
+            ],
+            "crop_garment": 0.996
+          }
+        ]
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "Heavy matte dark navy fulled wool melton cloth across the entire coat body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              650,
+              415,
+              840
+            ],
+            "marker": [
+              360,
+              745
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              244,
+              622,
+              476,
+              868
+            ],
+            "crop_garment": 0.826
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of tailored lapels meeting the upper collar at V-shaped notches with a left lapel buttonhole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              134,
+              353,
+              389
+            ],
+            "marker": [
+              306,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              254,
+              136,
+              352,
+              388
+            ],
+            "refined": true,
+            "crop": [
+              173,
+              123,
+              433,
+              400
+            ],
+            "crop_garment": 0.996
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Single overlapped vertical vent slit running up the middle of the back hem",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              703,
+              690,
+              733,
+              941
+            ],
+            "marker": [
+              718,
+              815
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              638,
+              730,
+              798,
+              900
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "chesterfield-coat",
+        "tells": [
+          {
+            "feature": "single-breasted front",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              340,
+              287,
+              667
+            ],
+            "marker": [
+              270,
+              500
+            ],
+            "crop": [
+              190,
+              415,
+              350,
+              585
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "british-warm/single-breasted fly front hiding buttons"
+            ]
+          },
+          {
+            "feature": "velvet collar trim",
+            "component_id": "velvet-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              58,
+              353,
+              165
+            ],
+            "marker": [
+              212,
+              118
+            ],
+            "crop": [
+              162,
+              0,
+              378,
+              230
+            ],
+            "crop_garment": 0.657
+          }
+        ]
+      },
+      {
+        "garment_id": "covert-coat",
+        "tells": []
+      },
+      {
+        "garment_id": "british-warm",
+        "tells": [
+          {
+            "feature": "single-breasted fly front hiding buttons",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              340,
+              287,
+              667
+            ],
+            "marker": [
+              270,
+              500
+            ],
+            "crop": [
+              190,
+              415,
+              350,
+              585
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "chesterfield-coat/single-breasted front"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 66.0,
+      "usage": {
+        "prompt": 4293,
+        "output": 914,
+        "thinking": 8670
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole coat (body, sleeves, lapels, fly front, pocket flaps, breast welt) in navy wool melton. The velvet top collar (hatched collar area, front and back) navy, matching the coat. A red lining shows only inside the neck/front opening; never on the outside.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Navy melton is the one to own."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "On navy and black versions the velvet collar matches the coat."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "a velvet collar, and a red lining"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "Red looks good because it only shows when the coat opens."
+      }
+    ]
+  }
+}

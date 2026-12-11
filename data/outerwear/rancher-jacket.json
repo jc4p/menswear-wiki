@@ -1,0 +1,552 @@
+{
+  "id": "rancher-jacket",
+  "name": "Shearling Rancher Jacket",
+  "aka": [
+    "rancher coat",
+    "ranch coat",
+    "sheepskin rancher",
+    "suede rancher",
+    "sheep-lined coat",
+    "Marlboro Man sheepskin coat"
+  ],
+  "category": "jacket",
+  "type": "leather-jackets",
+  "lineage": [
+    "western",
+    "ranch"
+  ],
+  "style_tags": [
+    "western",
+    "americana",
+    "country",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "A hip-length Western winter coat of sheepskin, suede side out and wool side in, with a big shearling collar, a button or toggle front and deep hand pockets. The best version is dark brown rough-out with a cream collar, a little boxy, worn over plain jeans and a flannel shirt. Older and cheaper versions put a sheepskin lining inside a canvas or corduroy shell.",
+  "era": {
+    "start_year": 1900,
+    "end_year": null,
+    "text": "Sheepskin-lined work coats were being sold across the northern Plains and Midwest by the early 1900s: a St. Paul fur house's 1906-7 catalogue offered sheep-lined duck ulsters and jackets, and the Sears catalogue of 1911 had a page of sheepskin-lined duck and corduroy coats. By 1929 Western outfitters advertised 'Sheep Lined Coats' alongside Stetsons and saddles as cowboy gear. The all-sheepskin, suede-out ranch coat came after the Second World War; RRL dates the model it copies to the late 1940s. No single maker invented it, and many Western and outdoor makers still sell it.",
+    "sources": [
+      "lanpher-1906-catalog",
+      "sears-1911-catalog",
+      "western-cattle-markets-1929",
+      "rrl-ranchers-jacket"
+    ],
+    "confidence": "secondary",
+    "note": "The 1900 start is a round estimate; the earliest dated evidence seen is the Lanpher, Skinner & Co. (St. Paul) 1906-7 catalogue page, then Sears 1911. The late-1940s date for the suede-out version is RRL's own claim about the coat it reproduces; no independent period source for it was found, and none names a first maker or year."
+  },
+  "origin": {
+    "text": "A generic American work garment rather than one company's design. Mail-order houses like Sears and Western outfitters sold sheepskin-lined coats to working men from the early 1900s. They were warm for their weight and cheaper than fur or fur-lined coats. Out West the same idea became the rancher: suede-out sheepskin, wool inside, a deep shearling collar and large pockets.",
+    "sources": [
+      "sears-1911-catalog",
+      "western-cattle-markets-1929",
+      "fedora-lounge-sheeplined",
+      "buffalo-jackson-shearling"
+    ],
+    "confidence": "secondary",
+    "note": "The catalogue and 1929 trade-paper ad show who sold and bought them. The cost-and-warmth argument comes from Fedora Lounge; the description of the Western rancher comes from Buffalo Jackson, a retailer."
+  },
+  "designed_for": {
+    "text": "Outdoor winter work: logging, farming and ranching, including feeding cattle in blizzards on the high plains. Sheepskin was lighter than a wool coat of the same warmth and cheaper than fur, and early sheep-lined coats were also popular with motorists and motorcyclists.",
+    "sources": [
+      "fedora-lounge-sheeplined",
+      "sears-1911-catalog",
+      "western-cattle-markets-1929",
+      "buffalo-jackson-shearling"
+    ],
+    "confidence": "secondary",
+    "note": "The 1911 Sears catalogue and the 1929 Western Cattle Markets ad show who they were sold to. Fedora Lounge says the shawl-collar sheepskin coat was first popular in lumber camps and with automobilists and motorcyclists. Buffalo Jackson (a retailer) says ranchers wore the coats feeding cattle in blizzards on the high plains."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 5,
+    "max_f": 45,
+    "note": "Sheepskin is very warm and blocks wind, so a T-shirt is enough around 35-45 °F and anything above 50 °F is too warm. Down to about 5 °F, wear a flannel shirt and a sweater under it and turn the collar up. It stops at the hip, so your legs will feel the cold first. Suede-out versions don't like rain."
+  },
+  "components": {
+    "collar": [
+      "shearling-collar"
+    ],
+    "closure": [
+      "button-front",
+      "toggle-and-loop-closure"
+    ],
+    "pocket": [
+      "flap-patch-pocket",
+      "welt-slash-pocket"
+    ],
+    "lining": [
+      "shearling-lining",
+      "blanket-lining"
+    ],
+    "fabric": [
+      "sheepskin-shearling",
+      "cotton-duck-canvas",
+      "corduroy"
+    ],
+    "detail": [
+      "western-yoke",
+      "fur-out-edge-trim"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Sheep-lined canvas or corduroy coat",
+      "years": "1900s-1950s",
+      "differences": "The working ancestor. It has a cloth shell of brown duck canvas, moleskin or corduroy, a sheepskin-lined body, a mouton or shearling collar (often a shawl collar), and sleeves lined in wool blanket cloth. It fastened with buttons, loops or hooks and was often double-breasted and belted.",
+      "sources": [
+        "fedora-lounge-sheeplined",
+        "lanpher-1906-catalog",
+        "sears-1911-catalog",
+        "ualberta-canvas-sheepskin-jacket"
+      ],
+      "confidence": "secondary",
+      "note": "Fedora Lounge describes the cut. The University of Alberta holds a canvas example with a shawl collar, hook closures, leather-edged welt pockets, a sheepskin-lined body and corduroy-lined sleeves.",
+      "short_name": "Sheep-lined cloth coat",
+      "swatch": []
+    },
+    {
+      "name": "Suede-out sheepskin rancher",
+      "years": "1940s-present",
+      "differences": "The version most people mean today. The whole body is one sheepskin, with the suede side out and the wool side in. It has a wide shearling collar, buttons or leather toggles, and patch or slash pockets. Some add Western yokes, and some leave the wool showing along the seams, cuffs and edges.",
+      "sources": [
+        "rrl-ranchers-jacket",
+        "robb-overland",
+        "bamf-fargo-shearling"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Pile-lined ranch coat",
+      "years": "1970s",
+      "differences": "A cheaper version with a corduroy or canvas shell lined with acrylic pile instead of sheepskin, in the same cut as the sheep-lined coat.",
+      "sources": [
+        "fedora-lounge-sheeplined"
+      ],
+      "confidence": "anecdotal",
+      "note": "Fedora Lounge shows a 1970s corduroy 'ranch coat' that substitutes acrylic pile for sheepskin as a cost-saving measure.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1950s-1970s",
+      "scene": "The Marlboro Man",
+      "text": "Leo Burnett devised the Marlboro cowboy campaign in Chicago in 1955, and the sheepskin coat became part of the cowboy's look. In 1969 a Car and Driver writer could describe his own jacket simply as a 'Marlboro Man sheepskin coat'. By 1975 the company had received more than 100 letters asking where to get a coat like the Marlboro Man's, and it offered a sheepskin coat of its own. Its Marlboro Country Store sold sheepskin coats alongside hats, boots, leather vests and red flannel shirts.",
+      "sources": [
+        "broadbent-burnett-1984",
+        "car-and-driver-1969",
+        "incentive-marketing-1975",
+        "athearn-mythic-west"
+      ],
+      "confidence": "secondary",
+      "note": "All four are Google Books snippets. Broadbent (1984) gives Burnett and 1955. The Incentive Marketing (1975) snippet is garbled by OCR but gives the 100-plus letters and a sheepskin coat offer. Athearn (1986) describes the Country Store merchandise.",
+      "who": "The Marlboro Man",
+      "short": "Became part of Leo Burnett's 1955 cowboy campaign; by 1975 Marlboro offered its own coat."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "Mountain-West sheepskin makers and ski towns",
+      "text": "Jim Leahy started the Overland Sheepskin Company in Taos, New Mexico, in 1973. The company grew to 17 stores, largely across the American West and in mountain towns such as Santa Fe, Aspen, Park City and Telluride, which put its sheepskin coats on skiers and second-home owners as well as ranchers.",
+      "sources": [
+        "robb-overland"
+      ],
+      "confidence": "secondary",
+      "who": "Overland and ski towns",
+      "short": "Jim Leahy's Taos company, started in 1973, put it on skiers and second-home owners."
+    },
+    {
+      "decades": "2020s",
+      "scene": "RRL and the Western menswear revival",
+      "text": "Heritage menswear has remade the rancher as a premium piece. Ralph Lauren's RRL sold a 'Shearling Rancher's Jacket' based on a late-1940s ranch coat, with a waxy roughout suede face, a shearling point collar and rivet-reinforced snap pockets. In 2023, as Robb Report noted that Western-inspired clothing had 'seeped into seemingly every corner of menswear', Overland reissued its own Rancher from its 1970s and 1980s catalogues, with leather toggles and horn buttons.",
+      "sources": [
+        "rrl-ranchers-jacket",
+        "robb-overland"
+      ],
+      "confidence": "secondary",
+      "note": "The RRL product page is undated, and its late-1940s model is the maker's claim about its own reference, not an independent dating.",
+      "who": "RRL and Western revival",
+      "short": "RRL copied a late-1940s ranch coat; in 2023 Overland reissued its own Rancher."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Neo-Western TV",
+      "text": "TV Westerns brought the shearling coat back on screen. Robert Taylor's sheriff in Longmire wore Overland's McKinley, a three-quarter-length merino shearling coat. In Fargo season 5 (2023-24), Jon Hamm's rancher-sheriff Roy Tillman wore a custom thigh-length sheepskin coat with antler-tip toggles almost every time he went out; costume designer Carol Case said they started from the image of the Marlboro Man.",
+      "sources": [
+        "robb-overland",
+        "bamf-fargo-shearling"
+      ],
+      "confidence": "secondary",
+      "note": "Both TV coats are longer than the hip-length rancher: cousins rather than the same cut.",
+      "who": "Neo-Western TV",
+      "short": "Overland's McKinley in Longmire; Fargo's costumes for Roy Tillman started from the Marlboro Man."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "b-3-shearling-jacket",
+      "relation": "sibling",
+      "note": "The military counterpart, adopted by the Army Air Corps in 1934: also sheepskin with the wool turned in, but cut short at the waist for bomber crews, with a shearling collar that closes with leather straps.",
+      "sources": [
+        "buffalo-jackson-shearling"
+      ]
+    },
+    {
+      "garment_id": "mackinaw-jacket",
+      "relation": "sibling",
+      "note": "The wool work coat sold next to sheepskin-lined coats to the same loggers and farmers. After WWII the 'mackinaw' name was also used for sheepskin-lined coats.",
+      "sources": [
+        "fedora-lounge-sheeplined"
+      ]
+    },
+    {
+      "garment_id": "barn-jacket",
+      "relation": "sibling",
+      "note": "The canvas rural work coat with a corduroy collar, often flannel-lined. Buffalo Jackson, a retailer, calls the sheepskin rancher the ancestor of every shearling barn coat since.",
+      "sources": [
+        "rmrs-barn-coat",
+        "buffalo-jackson-shearling"
+      ]
+    },
+    {
+      "garment_id": "levis-type-iii-trucker",
+      "relation": "sibling",
+      "note": "Levi's has sold sherpa-lined truckers since the 1960s: a denim jacket with a fleecy pile lining and collar, originally sheep's wool. Buffalo Jackson, a retailer, calls the rancher the ancestor of shearling trucker jackets.",
+      "sources": [
+        "levi-sherpa",
+        "buffalo-jackson-shearling"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "b-3-shearling-jacket",
+      "how_to_tell_apart": "Look at the length and collar. The B-3 is cut short at the waist, and its shearling collar closes over the throat with leather straps. The rancher hangs to the hip, has a fold-down collar, and buttons or toggles shut.",
+      "sources": [
+        "buffalo-jackson-shearling",
+        "robb-overland"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Strapped shearling collar** over the throat, on a waist-length cut.",
+      "tell_component": "strapped-shearling-collar"
+    },
+    {
+      "garment_id": "barn-jacket",
+      "how_to_tell_apart": "Look at the collar and lining. A barn jacket is cotton canvas with a contrasting corduroy collar, and lined ones usually have flannel, often plaid. A rancher has a shearling collar and a sheepskin lining, and the shell is usually suede.",
+      "sources": [
+        "rmrs-barn-coat",
+        "buffalo-jackson-shearling"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Contrasting corduroy collar** on cotton canvas; lined ones usually use flannel.",
+      "tell_component": "corduroy-collar"
+    },
+    {
+      "garment_id": "levis-type-iii-trucker",
+      "how_to_tell_apart": "A sherpa trucker is a denim jacket with a pile lining and pile collar. The rancher is sheepskin, or a cloth shell fully lined with sheepskin, and hangs to the hip.",
+      "sources": [
+        "levi-sherpa",
+        "buffalo-jackson-shearling"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Denim jacket** with a pile lining and a pile collar."
+    },
+    {
+      "garment_id": "mackinaw-jacket",
+      "how_to_tell_apart": "A mackinaw is heavy wool cloth throughout, with no sheepskin. The rancher has sheepskin at the collar and inside. After WWII the name 'mackinaw' was also put on sheep-lined coats, so check the lining, not the label.",
+      "sources": [
+        "fedora-lounge-sheeplined"
+      ],
+      "confidence": "anecdotal",
+      "tell_short": "**Heavy wool cloth** throughout, with no sheepskin. Check the lining, not the label."
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "cowboy-boot",
+      "note": "Marlboro's Country Store sold boots alongside its sheepskin coats; in Fargo season 5 (2023-24) Roy Tillman wears his sheepskin coat with round-toed cowboy boots.",
+      "sources": [
+        "athearn-mythic-west",
+        "bamf-fargo-shearling"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "flannel-shirt",
+      "note": "The Marlboro Country Store sold red flannel shirts with its sheepskin coats; Roy Tillman wears plaid flannel shirts under his in Fargo season 5 (2023-24).",
+      "sources": [
+        "athearn-mythic-west",
+        "bamf-fargo-shearling"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "wrangler-13mwz",
+      "note": "Roy Tillman in Fargo season 5 (2023-24) wears only Wrangler jeans with his sheepskin coat.",
+      "sources": [
+        "bamf-fargo-shearling"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "rockmount-snap-shirt",
+      "note": "Roy Tillman's everyday outfit in Fargo season 5 (2023-24): a snap-front Western work shirt and jeans under the sheepskin coat.",
+      "sources": [
+        "bamf-fargo-shearling"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "notable_makers": [
+    "Sears, Roebuck and Co.",
+    "Overland Sheepskin Co.",
+    "Ralph Lauren RRL"
+  ],
+  "sources": [
+    {
+      "key": "lanpher-1906-catalog",
+      "kind": "archive",
+      "title": "Lanpher Furs, North Star Brand catalogue, season 1906-7, p. 55: 'Sheep Lined Ulsters and Jackets' (Lanpher, Skinner & Co., St. Paul; scan on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lanpher_Furs_Sheep_lined_ulsters_11_21.jpg"
+    },
+    {
+      "key": "sears-1911-catalog",
+      "kind": "book",
+      "title": "Sears, Roebuck and Co. Catalog (1911): 'Men's blanket and sheepskin lined duck and corduroy coats' (Google Books)",
+      "url": "https://books.google.com/books?id=rrIpAAAAYAAJ&pg=PP328"
+    },
+    {
+      "key": "western-cattle-markets-1929",
+      "kind": "book",
+      "title": "Western Cattle Markets and News, vol. 3 (1929), p. 22: outfitter ad for 'Sheep Lined Coats' and cowboy gear (Google Books)",
+      "url": "https://books.google.com/books?id=5do9AAAAYAAJ&q=sheep-lined+ranch+coat"
+    },
+    {
+      "key": "fedora-lounge-sheeplined",
+      "kind": "forum",
+      "title": "Sheeplined Coats: a Fedora Lounge guide (The Fedora Lounge)",
+      "url": "https://www.thefedoralounge.com/threads/sheeplined-coats-a-fedora-lounge-guide.73888/"
+    },
+    {
+      "key": "ualberta-canvas-sheepskin-jacket",
+      "kind": "museum",
+      "title": "Jacket by Arthur Percival, 1986.58.1: canvas jacket lined with sheepskin (University of Alberta, Anne Lambert Clothing and Textiles Collection)",
+      "url": "https://search.museums.ualberta.ca/13-3303"
+    },
+    {
+      "key": "buffalo-jackson-shearling",
+      "kind": "retailer",
+      "title": "The history of shearling jackets (Buffalo Jackson)",
+      "url": "https://buffalojackson.com/blogs/insight/the-history-of-shearling-jackets"
+    },
+    {
+      "key": "rrl-ranchers-jacket",
+      "kind": "maker",
+      "title": "RRL Shearling Rancher's Jacket, product 493758 (Ralph Lauren)",
+      "url": "https://www.ralphlauren.nl/nl/shearling-rancher39s-jacket-493758.html"
+    },
+    {
+      "key": "robb-overland",
+      "kind": "writeup",
+      "title": "Overland Dives Back Into Its Archives for a Lighter, Slimmer Line of Shearling Coats (Robb Report, Eric Twardzik, 2023, via Yahoo)",
+      "url": "https://www.yahoo.com/lifestyle/overland-dives-back-archives-lighter-150000693.html"
+    },
+    {
+      "key": "car-and-driver-1969",
+      "kind": "book",
+      "title": "Car and Driver, vol. 15 (1969), p. 95: 'Marlboro Man sheepskin coat' (Google Books snippet)",
+      "url": "https://books.google.com/books?id=eUtWAAAAMAAJ&q=%22sheepskin%22+coat+%22Marlboro+man%22"
+    },
+    {
+      "key": "incentive-marketing-1975",
+      "kind": "book",
+      "title": "Incentive Marketing, vol. 140 (1975), p. 35: Marlboro sheepskin coat offer (Google Books snippet)",
+      "url": "https://books.google.com/books?id=UUkcAQAAMAAJ&q=%22sheepskin%22+coat+%22Marlboro+man%22"
+    },
+    {
+      "key": "athearn-mythic-west",
+      "kind": "book",
+      "title": "Robert G. Athearn, The Mythic West in Twentieth-Century America (1986), p. 269 (Google Books)",
+      "url": "https://books.google.com/books?id=fOETAAAAYAAJ&pg=PA269"
+    },
+    {
+      "key": "bamf-fargo-shearling",
+      "kind": "writeup",
+      "title": "Fargo, Season 5: Jon Hamm's Shearling Coat and Ranchwear as Sheriff Roy Tillman (BAMF Style, 2024)",
+      "url": "https://bamfstyle.com/2024/03/10/fargo-s5-tillman/"
+    },
+    {
+      "key": "broadbent-burnett-1984",
+      "kind": "book",
+      "title": "Simon Broadbent, The Leo Burnett Book of Advertising (1984), p. 80: the Marlboro Cowboy campaign, devised by Leo Burnett in Chicago in 1955 (Google Books snippet)",
+      "url": "https://books.google.com/books?id=Wu0JAQAAMAAJ&q=%22Leo+Burnett%22+Marlboro+cowboy+1955"
+    },
+    {
+      "key": "rmrs-barn-coat",
+      "kind": "writeup",
+      "title": "Barn Coat guide (Real Men Real Style)",
+      "url": "https://www.realmenrealstyle.com/barn-coat/"
+    },
+    {
+      "key": "levi-sherpa",
+      "kind": "maker",
+      "title": "Sherpa Jackets Explained: History, Styles & More (Levi's)",
+      "url": "https://www.levi.com/US/en_US/blog/article/sherpa-jackets-explained"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Before anyone called it a rancher, it was a cheap way to stay warm outdoors. In 1906-7 a St. Paul fur house was selling sheep-lined duck ulsters and jackets[^lanpher-1906-catalog], and by 1911 Sears gave a whole catalogue page to sheepskin-lined duck and corduroy coats[^sears-1911-catalog]. Sheepskin was warm for its weight and cost less than fur[^fedora-lounge-sheeplined]. By one account the lumber camps took to it first[^fedora-lounge-sheeplined], and by 1929 Western outfitters listed sheep-lined coats beside Stetsons and saddles[^western-cattle-markets-1929].\n\nThe all-sheepskin, suede-out coat came after the Second World War. RRL dates the one it copies to the late 1940s, though that is the maker's own claim and no one names a first maker[^rrl-ranchers-jacket]. Marlboro's cowboy campaign, devised by Leo Burnett in 1955, then put it on the cattleman[^broadbent-burnett-1984]. By 1969 a Car and Driver writer could call his own jacket a 'Marlboro Man sheepskin coat'[^car-and-driver-1969], and by 1975 the company had more than 100 letters asking where to get one[^incentive-marketing-1975].\n\nOverland, started in Taos in 1973, carried it into ski towns[^robb-overland]. Neo-Western TV kept it on screen: a longer cousin in Longmire, a shearling coat on Fargo's rancher-sheriff[^robb-overland][^bamf-fargo-shearling].",
+    "fit": "Cut it with some room. A rancher should be slightly boxy, with space for a flannel shirt and a sweater underneath and still close without pulling at the buttons. Sheepskin doesn't stretch, so a fitted one looks strained the moment you layer, and a too-tight rancher looks like a fashion suede jacket rather than a winter coat. The hem belongs at the hip, covering the belt. Shorter and it turns into a bomber; longer and it becomes a car coat.\n\nThe trousers carry the coat's bulk. Straight or wider jeans and cords balance it; skinny jeans under all that sheepskin make you look top-heavy. If you want an oversized one, let the shoulders drop but keep the hem at the hip, and go wider in the leg to match.",
+    "wearing": "Dark brown suede with a cream collar goes over [[levis-501xx]] or [[wrangler-13mwz]], a [[flannel-shirt]] or [[crewneck-sweater]], and [[moc-toe-work-boot]]s or [[cowboy-boot]]s. The coat is the loud piece, so everything under it should be plain. One Western accent is enough: cowboy boots or a [[rockmount-snap-shirt]], never both plus a hat. In town it looks best over grey or navy knitwear and [[corduroy-trousers]].\n\nIt is wrong over tailoring: the hem won't cover a jacket and the collar swamps a tie. It is wrong in rain or wet snow, which ruins suede-out skins. And it is wrong for a mild day: above about 45 °F it is simply too much coat.",
+    "keep": [
+      "The big shearling collar. It is the face of the coat; a skimpy collar leaves you with a suede jacket that has trim.",
+      "Sheepskin with the wool turned in, as the whole body or as a full lining. Pile is not the same coat.",
+      "Hip length with no waistband, so it hangs straight.",
+      "A button or toggle front, not a zip.",
+      "Deep hand pockets at the hip."
+    ],
+    "fine_to_change": [
+      "Suede colour. Dark brown rough-out ages best; tan with a white collar looks new for longer than you'd like; black looks city, not ranch, and needs dark denim and black boots to hold together.",
+      "A canvas shell over a sheepskin lining instead of suede-out. It takes weather better, and brown duck is the better choice over corduroy.",
+      "Toggles or plain horn buttons. Toggles look more rugged; buttons are easier to wear in town.",
+      "The Western yoke and fur-out edge trim. Keep the trim narrow; fur bursting out of every seam looks theatrical.",
+      "A slimmer or oversized cut, as long as it still reaches the hip and closes over a sweater."
+    ],
+    "no_longer": [
+      "A heavy zip, a tall strapped collar and a waist-length cut make it a [[b-3-shearling-jacket]].",
+      "A corduroy collar and plaid flannel lining in a canvas shell make it a [[barn-jacket]].",
+      "A denim shell with chest-pocket flaps and a buttoned waistband makes it a sherpa-lined [[levis-type-iii-trucker]].",
+      "Cut to three-quarter length or longer, it becomes a sheepskin car coat."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Shearling Rancher Jacket",
+      "card_line": "Hip-length, suede-out sheepskin coat with a big shearling collar.",
+      "hero_mode": "rings",
+      "origin_short": "A generic American work coat. From the early 1900s Sears and Western outfitters sold sheepskin-lined coats to working men; the all-sheepskin, suede-out rancher came after the Second World War.",
+      "wear_short": "Dark brown rough-out with a cream collar, a little boxy, over plain jeans and a flannel shirt. The coat is the loud piece; one Western accent is enough.",
+      "formality_note": "Jeans, flannel and boots, and nothing tailored.",
+      "weather_note": "A T-shirt at 35-45°F; flannel and a sweater down to 5°F.",
+      "third_fact_note": "Hip length with no waistband, so it hangs straight and covers the belt.",
+      "era_note": "On the northern Plains by the early 1900s; Western makers sell it.",
+      "fit_rule": "Slightly boxy, with room for a flannel shirt and a sweater; the hem at the hip, covering the belt.",
+      "wearing_rule": "Keep everything under it plain, with one Western accent: cowboy boots or a snap shirt, not both.",
+      "buying_rule": "The suede colour is open; the big shearling collar, wool-in sheepskin, hip length and buttons or toggles are not.",
+      "signature": "**Big shearling collar** on a hip-length, suede-out sheepskin coat.",
+      "anatomy": [
+        {
+          "component_id": "shearling-collar",
+          "label": "Big shearling collar",
+          "note": "The face of the coat. A skimpy one leaves a suede jacket with trim."
+        },
+        {
+          "component_id": "button-front",
+          "label": "Button front",
+          "note": "Buttons or toggles, not a zip. Plain horn buttons are easier to wear in town."
+        },
+        {
+          "component_id": "welt-slash-pocket",
+          "label": "Deep hand pockets",
+          "note": "Set in at the hip with plain welt edges."
+        },
+        {
+          "component_id": "flap-patch-pocket",
+          "label": "Flap patch pockets",
+          "note": "Sewn on with a closing flap; patch or slash pockets both occur."
+        },
+        {
+          "component_id": "western-yoke",
+          "label": "Western yoke",
+          "note": "Some ranchers add one across the shoulders. Fine to leave off."
+        },
+        {
+          "component_id": "fur-out-edge-trim",
+          "label": "Fur-out edge trim",
+          "note": "Wool showing along the seams, cuffs and edges. Keep it narrow, or it looks theatrical."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "shearling-lining",
+          "label": "Wool-side lining",
+          "note": "The wool side of the sheepskin, turned in. Pile is not the same coat."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Slightly boxy body",
+          "at": {
+            "view": 0,
+            "point": [
+              175,
+              590
+            ]
+          }
+        },
+        {
+          "label": "Closes over a sweater",
+          "component_id": "button-front"
+        },
+        {
+          "label": "Hem at hip, covering belt",
+          "at": {
+            "view": 0,
+            "point": [
+              335,
+              885
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A [[flannel-shirt]] or [[crewneck-sweater]]; grey or navy knitwear in town. A [[rockmount-snap-shirt]] as the one Western accent.",
+          "avoid": "Tailoring: the hem won't cover a jacket and the collar swamps a tie."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Straight or wider [[levis-501xx]] or [[wrangler-13mwz]]; [[corduroy-trousers]] in town.",
+          "avoid": "Skinny jeans. Under all that sheepskin you look top-heavy."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[moc-toe-work-boot]]s or [[cowboy-boot]]s.",
+          "avoid": "Cowboy boots plus a snap shirt plus a hat. Pick one Western accent."
+        },
+        {
+          "slot": "Colour",
+          "works": "Dark brown suede with a cream collar first. Black looks city and needs dark denim and black boots.",
+          "avoid": "Tan with a white collar, which looks new for longer than you'd like."
+        },
+        {
+          "slot": "Weather",
+          "works": "Cold, dry days.",
+          "avoid": "Rain or wet snow, which ruins suede-out skins, and anything above about 45°F."
+        }
+      ],
+      "outfit": [
+        "flannel-shirt",
+        "levis-501xx",
+        "moc-toe-work-boot"
+      ],
+      "variants_tell": "It comes either as suede-out sheepskin or as canvas or corduroy over a sheepskin or pile lining.",
+      "timeline_origin": {
+        "years": "early 1900s",
+        "who": "Sears and Western outfitters",
+        "short": "Sheepskin-lined coats for working men, warm for their weight and cheaper than fur."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Slightly boxy, with room for flannel and a sweater."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

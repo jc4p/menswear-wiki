@@ -1,0 +1,128 @@
+{
+  "garment_id": "chelsea-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:10:51+00:00",
+  "seconds": 130.8,
+  "usage": {
+    "prompt": 1212,
+    "output": 3072,
+    "thinking": 7056
+  },
+  "search_queries": [
+    "site:vam.ac.uk \"Sparkes Hall\" OR \"elastic-sided\"",
+    "\"oed.com\" \"Words from the 1960s\" \"Chelsea boots\"",
+    "site:vam.ac.uk \"elastic\" \"perish\" OR \"gusset\" boot",
+    "\"J. Sparkes Hall\" \"1851\" \"Great Exhibition\" elastic",
+    "\"Sparkes Hall\" \"308 Regent Street\" \"Patent Elastic\"",
+    "site:gutenberg.org \"56978\" \"About ten years since\" OR \"elastic boot\"",
+    "\"Chelsea boot\" OR \"Chelsea boots\" \"oed.com\" OR \"Oxford English Dictionary\"",
+    "\"merriam-webster.com/dictionary/Chelsea\"",
+    "\"About ten years since I first thought of an elastic boot\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "scribd.com",
+      "url": "https://www.scribd.com/document/262567964/The-Book-of-the-Feet-A-History-of-Boots-and-Shoes-Joseph-Sparkes-Hall-1847"
+    },
+    {
+      "title": "exacteditions.com",
+      "url": "https://reader.exacteditions.com/issues/125223/page/16?term=Poetry"
+    },
+    {
+      "title": "gutenberg.org",
+      "url": "https://www.gutenberg.org/files/56978/56978-h/56978-h.htm"
+    },
+    {
+      "title": "vam.ac.uk",
+      "url": "https://www.vam.ac.uk/blog/museum-life/libraries-pleasure-pain"
+    },
+    {
+      "title": "vam.ac.uk",
+      "url": "https://www.vam.ac.uk/blog/museum-life/libraries-pleasure-pain"
+    },
+    {
+      "title": "oed.com",
+      "url": "https://www.oed.com/discover/words-from-the-1960s/"
+    },
+    {
+      "title": "merriam-webster.com",
+      "url": "https://www.merriam-webster.com/dictionary/Chelsea%20boot"
+    },
+    {
+      "title": "thehistorialist.com",
+      "url": "http://www.thehistorialist.com/2016/04/chelsea-bootbeatle-boot-origin-story.html"
+    },
+    {
+      "title": "thehistorialist.com",
+      "url": "http://www.thehistorialist.com/2016/04/chelsea-bootbeatle-boot-origin-story.html"
+    },
+    {
+      "title": "thehistorialist.com",
+      "url": "http://www.thehistorialist.com/2016/04/chelsea-bootbeatle-boot-origin-story.html"
+    },
+    {
+      "title": "vam.ac.uk",
+      "url": "https://www.vam.ac.uk/blog/museum-life/libraries-pleasure-pain"
+    },
+    {
+      "title": "oed.com",
+      "url": "https://www.oed.com/discover/words-from-the-1960s/"
+    }
+  ],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Primary sources resolve the 1837 vs. 1851 dispute in favor of the late 1830s and early 1840s: in The Book of the Feet (1846; 2nd ed. 1847), J. Sparkes Hall wrote 'About ten years since I first thought of an elastic boot' and styled himself 'Patent-Elastic-Boot Maker to her Majesty' at 308 Regent Street, while The Illustrated London News (May 20, 1843) already ran ads for 'Sparkes Hall's Patent Elastic Ankle Boots'. The V&A notes he presented an early prototype to Queen Victoria in 1837 and patented a rubber-elastic version around 1840; the 1851 date cited by blogs conflates a patent with his exhibit at the 1851 Great Exhibition. Both the Oxford English Dictionary and Merriam-Webster date the first documented use of 'Chelsea boot(s)' to 1962.",
+      "suggested_text": "The London bootmaker Joseph Sparkes Hall, of 308 Regent Street, developed the elastic-sided ankle boot in the late 1830s and early 1840s—presenting an early pair to Queen Victoria in 1837 and refining it with India-rubber elastic around 1840—and was advertising 'Sparkes Hall's Patent Elastic Ankle Boots' by 1843. The style stayed common until about the First World War, came back in the late 1950s and 1960s under the name 'Chelsea boot' (first recorded in 1962), and has been made by many firms ever since, so the type has never stopped.",
+      "evidence": [
+        {
+          "title": "The Book of the Feet: A History of Boots and Shoes (J. Sparkes Hall, 1847)",
+          "url": "https://www.gutenberg.org/ebooks/56978",
+          "kind": "book",
+          "says": "Sparkes Hall writes 'About ten years since I first thought of an elastic boot' and styles himself 'Patent-Elastic-Boot Maker to her Majesty the Queen' at 308 Regent Street."
+        },
+        {
+          "title": "The Illustrated London News, May 20, 1843",
+          "url": "https://reader.exacteditions.com/issues/125223/page/16?term=Poetry",
+          "kind": "archive",
+          "says": "Advertisement for 'SPARKES HALL'S PATENT ELASTIC ANKLE BOOTS' requiring neither lacing, buttoning, nor tying, published in May 1843."
+        },
+        {
+          "title": "Libraries: Pleasure & Pain — V&A Blog (Victoria and Albert Museum, 2016)",
+          "url": "https://www.vam.ac.uk/blog/museum-life/libraries-pleasure-pain",
+          "kind": "museum",
+          "says": "States Sparkes Hall patented an early wire-and-cotton gusset boot and gave a pair to Queen Victoria in 1837, created a rubber-elastic version three years later (1840), and later exhibited elastic-sided boots at the 1851 Great Exhibition."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "In The Book of the Feet (1846/1847), J. Sparkes Hall confirms his first elastic-boot experiments failed until he found an 'India Rubber Web' that held its shape, and promotes Queen Victoria's 'marked and continued patronage' and outdoor walking habits. The V&A corroborates that his 1837 design used cotton-covered coiled wire before switching to rubber elastic around 1840. Both the Oxford English Dictionary and Merriam-Webster record 1962 as the first known use of 'Chelsea boot(s)'—linking it to 1960s King's Road/Chelsea fashion—supporting a mid-20th-century origin for the name over retroactive 19th-century attributions, though the V&A notes the name's exact genesis is unclear.",
+      "suggested_text": "Joseph Sparkes Hall, bootmaker to Queen Victoria, designed an ankle boot with elastic side panels so it needed no laces, buttons or buckles, with fabric loops to help pull it on; after an 1837 prototype using cotton-covered wire, he switched to India-rubber elastic around 1840. He sold it as 'J. Sparkes Hall's Patent Elastic Ankle Boots' and promoted Queen Victoria's patronage, advertising that she 'walks in them daily'. The design only became durable once vulcanized rubber made elastic webbing that held its stretch; even so, the V&A notes early gussets tended to perish after a few years. The name 'Chelsea boot' appeared much later—first recorded in 1962 by the Oxford English Dictionary and Merriam-Webster—and is generally linked to the fashionable King's Road scene in Chelsea, London, in the late 1950s and 1960s, though the V&A notes its exact genesis is uncertain.",
+      "evidence": [
+        {
+          "title": "The Book of the Feet: A History of Boots and Shoes (J. Sparkes Hall, 1847)",
+          "url": "https://www.gutenberg.org/ebooks/56978",
+          "kind": "book",
+          "says": "Details his early failures to find a resilient 'India Rubber Web' and highlights Queen Victoria's patronage and 'habits of walking and exercise in the open air'."
+        },
+        {
+          "title": "Words from the 1960s — Oxford English Dictionary",
+          "url": "https://www.oed.com/discover/words-from-the-1960s/",
+          "kind": "archive",
+          "says": "Lists 'Chelsea boots' among 1960s youth-fashion coinages with an earliest OED citation of 1962."
+        },
+        {
+          "title": "Chelsea boot — Merriam-Webster Dictionary",
+          "url": "https://www.merriam-webster.com/dictionary/Chelsea%20boot",
+          "kind": "archive",
+          "says": "Records first known use as 1962, noting the boot was 'probably so called because the boots became popular in Britain in the 1960's, when King's Road, Chelsea, was considered a pop culture and fashion center'."
+        }
+      ]
+    }
+  ]
+}

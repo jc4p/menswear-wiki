@@ -1,0 +1,620 @@
+{
+  "garment_id": "greatcoat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove all grey fills and shading: the inside of the neckline, the inside of the back pleat, the strip along the front edge and the back vent must be plain white with black outlines only."
+  ],
+  "status": "approved",
+  "notes": "Drawn as a DB greatcoat buttoned to the neck (8 buttons + throat pair) with stand-and-fall collar, so notch-lapels and hook-and-eye-front (alternative versions) are not shown. checked: epaulets, back half-belt with 2 buttons, long buttoned back vent, centre back pleat above belt, plain metal-style buttons, below-knee length, no pockets (none listed; British 1914 variant mentions two front pockets, entry lacks a pocket component). Fixed: grey fills.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9963
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          145,
+          48,
+          447,
+          952
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          553,
+          48,
+          856,
+          951
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-and-fall-collar",
+        "kind": "collar",
+        "label": "Stand-and-fall collar",
+        "visible": true,
+        "status": "local",
+        "reason": "turned-down collar with high neck stand closed at the throat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              64,
+              343,
+              191
+            ],
+            "marker": [
+              320,
+              130
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              248,
+              64,
+              344,
+              192
+            ],
+            "refined": true,
+            "crop": [
+              216,
+              14,
+              376,
+              241
+            ],
+            "crop_garment": 0.642
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              655,
+              64,
+              752,
+              121
+            ],
+            "marker": [
+              703,
+              92
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              654,
+              64,
+              752,
+              121
+            ],
+            "refined": true,
+            "crop": [
+              624,
+              0,
+              784,
+              228
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "wide overlapping front closure with two vertical rows of five buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              244,
+              158,
+              346,
+              570
+            ],
+            "marker": [
+              295,
+              310
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              162,
+              173,
+              428,
+              550
+            ],
+            "crop_garment": 0.923
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "coat has a double-breasted front rather than a center-front placket",
+        "placements": []
+      },
+      {
+        "id": "hook-and-eye-front",
+        "kind": "closure",
+        "label": "Hook-and-eye front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front closure shows visible buttonholes rather than hidden hooks and eyes",
+        "placements": []
+      },
+      {
+        "id": "cotton-lining",
+        "kind": "lining",
+        "label": "Cotton lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "interior lining is hidden inside the closed coat",
+        "placements": []
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-melton / wool-serge apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              620,
+              375,
+              800
+            ],
+            "marker": [
+              325,
+              710
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              243,
+              593,
+              407,
+              827
+            ],
+            "crop_garment": 0.903,
+            "crop_shared_with": [
+              "wool-serge"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-serge"
+        ]
+      },
+      {
+        "id": "wool-serge",
+        "kind": "fabric",
+        "label": "Wool serge",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-melton / wool-serge apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              620,
+              375,
+              800
+            ],
+            "marker": [
+              325,
+              710
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              243,
+              593,
+              407,
+              827
+            ],
+            "crop_garment": 0.903,
+            "crop_shared_with": [
+              "wool-melton"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-melton"
+        ]
+      },
+      {
+        "id": "half-belt",
+        "kind": "hem",
+        "label": "Half belt",
+        "visible": true,
+        "status": "local",
+        "reason": "buttoned waist belt spanning the back panel only",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              635,
+              423,
+              773,
+              473
+            ],
+            "marker": [
+              704,
+              448
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              624,
+              334,
+              784,
+              562
+            ],
+            "crop_garment": 0.993
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "closed stand-and-fall collar without notched lapels",
+        "placements": []
+      },
+      {
+        "id": "buttoned-back-vent",
+        "kind": "vent",
+        "label": "Buttoned back vent",
+        "visible": true,
+        "status": "local",
+        "reason": "long center-back slit fastened with four buttons",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              681,
+              545,
+              706,
+              935
+            ],
+            "marker": [
+              694,
+              705
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              614,
+              622,
+              774,
+              850
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "back-box-pleat",
+        "kind": "detail",
+        "label": "Back box pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical pleat running down the center back above the half-belt",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              695,
+              120,
+              712,
+              426
+            ],
+            "marker": [
+              704,
+              280
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              624,
+              156,
+              784,
+              383
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "buttoned shoulder straps on both shoulders",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              197,
+              115,
+              247,
+              170
+            ],
+            "marker": [
+              222,
+              138
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              157,
+              36,
+              317,
+              264
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              604,
+              114,
+              655,
+              167
+            ],
+            "marker": [
+              629,
+              137
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              557,
+              50,
+              717,
+              277
+            ],
+            "crop_garment": 0.587,
+            "primary_reason": "anatomy close-up distinct from stand-and-fall-collar, double-breasted-front, half-belt, buttoned-back-vent, back-box-pleat"
+          }
+        ]
+      },
+      {
+        "id": "metal-blazer-buttons",
+        "kind": "detail",
+        "label": "Metal blazer buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "brass metal buttons on the front closure, epaulets, half-belt and back vent",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              260,
+              338,
+              282
+            ],
+            "marker": [
+              331,
+              271
+            ],
+            "primary": true,
+            "count_in_view": 12,
+            "crop": [
+              252,
+              157,
+              412,
+              385
+            ],
+            "crop_garment": 0.984
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              662,
+              438,
+              675,
+              459
+            ],
+            "marker": [
+              668,
+              448
+            ],
+            "primary": false,
+            "count_in_view": 8,
+            "crop": [
+              588,
+              335,
+              748,
+              562
+            ],
+            "crop_garment": 0.967
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "british-warm",
+        "tells": [
+          {
+            "feature": "below-the-knee coat length",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              650,
+              396,
+              936
+            ],
+            "marker": [
+              296,
+              890
+            ],
+            "crop": [
+              165,
+              605,
+              427,
+              977
+            ],
+            "crop_garment": 0.648
+          },
+          {
+            "feature": "half-belt at the back",
+            "component_id": "half-belt",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              635,
+              423,
+              773,
+              473
+            ],
+            "marker": [
+              704,
+              448
+            ],
+            "crop": [
+              624,
+              334,
+              784,
+              562
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "trench-coat/half-belt at the back"
+            ]
+          },
+          {
+            "feature": "long buttoned vent in the back",
+            "component_id": "buttoned-back-vent",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              681,
+              545,
+              706,
+              935
+            ],
+            "marker": [
+              694,
+              705
+            ],
+            "crop": [
+              614,
+              622,
+              774,
+              850
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "trench-coat",
+        "tells": [
+          {
+            "feature": "half-belt at the back",
+            "component_id": "half-belt",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              635,
+              423,
+              773,
+              473
+            ],
+            "marker": [
+              704,
+              448
+            ],
+            "crop": [
+              624,
+              334,
+              784,
+              562
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "british-warm/half-belt at the back"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 58.1,
+      "usage": {
+        "prompt": 4466,
+        "output": 1185,
+        "thinking": 7739
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Olive drab heavy wool melton over the whole coat: body, sleeves, collar, epaulets, back half-belt and the long buttoned back vent, all one flat olive drab. Buttons brass, kept dull rather than bright. The small glimpse of the inside at the back neck: as drawn, neutral (cotton lining colour not named).",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Olive drab or khaki is the best first one"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Olive drab 32-oz melton, double-breasted with eight buttons"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Brass buttons were swapped for plastic ones"
+      },
+      {
+        "field": "editorial.fine_to_change[2]",
+        "quote": "dulled metal buttons in place of bright brass"
+      }
+    ]
+  }
+}

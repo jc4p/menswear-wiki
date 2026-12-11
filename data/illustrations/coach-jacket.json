@@ -1,0 +1,645 @@
+{
+  "garment_id": "coach-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: point collar, snap front, 2 welt slash pockets, elastic cuffs, drawcord hem with cord ends",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          27,
+          156,
+          496,
+          844
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          503,
+          160,
+          973,
+          830
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style fold-over collar with pointed tips at the neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              168,
+              332,
+              306
+            ],
+            "marker": [
+              222,
+              248
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              193,
+              170,
+              330,
+              304
+            ],
+            "refined": true,
+            "crop": [
+              170,
+              139,
+              353,
+              335
+            ],
+            "crop_garment": 0.742,
+            "crop_shared_with": [
+              "chamois-lining"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              667,
+              171,
+              809,
+              228
+            ],
+            "marker": [
+              738,
+              200
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              669,
+              173,
+              807,
+              226
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              122,
+              818,
+              293
+            ],
+            "crop_garment": 0.619
+          }
+        ]
+      },
+      {
+        "id": "snap-front",
+        "kind": "closure",
+        "label": "Snap front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center front closure with a vertical row of six metal snaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              265,
+              270,
+              813
+            ],
+            "marker": [
+              262,
+              489
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              179,
+              450,
+              339,
+              621
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "welt-slash-pocket",
+        "kind": "pocket",
+        "label": "Welt slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled hand pockets with stitched plain welt openings",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              578,
+              186,
+              724
+            ],
+            "marker": [
+              163,
+              651
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              83,
+              566,
+              243,
+              736
+            ],
+            "crop_garment": 0.994
+          }
+        ]
+      },
+      {
+        "id": "chamois-lining",
+        "kind": "lining",
+        "label": "Chamois/flannel lining",
+        "visible": true,
+        "status": "global",
+        "reason": "Soft light-coloured brushed flannel lining visible inside the back neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              226,
+              213,
+              297,
+              266
+            ],
+            "marker": [
+              262,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              154,
+              342,
+              325
+            ],
+            "crop_garment": 0.822,
+            "crop_shared_with": [
+              "point-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth dark navy nylon outer fabric across the body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              330,
+              380,
+              510
+            ],
+            "marker": [
+              335,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              225,
+              303,
+              445,
+              537
+            ],
+            "crop_garment": 0.974
+          }
+        ]
+      },
+      {
+        "id": "elastic-cuff",
+        "kind": "cuff",
+        "label": "Elastic cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Gathered self-fabric elastic cuffs at the sleeve ends without knit ribbing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              38,
+              760,
+              104,
+              817
+            ],
+            "marker": [
+              69,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              14,
+              680,
+              174,
+              850
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              896,
+              760,
+              962,
+              817
+            ],
+            "marker": [
+              930,
+              798
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              826,
+              680,
+              986,
+              850
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched bottom hem casing with drawcord ends emerging at both lower sides",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              778,
+              396,
+              831
+            ],
+            "marker": [
+              388,
+              802
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              257,
+              704,
+              417,
+              874
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              778,
+              873,
+              813
+            ],
+            "marker": [
+              738,
+              796
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              658,
+              710,
+              818,
+              881
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "harrington-jacket",
+        "tells": [
+          {
+            "feature": "Snap front closure instead of a zip",
+            "component_id": "snap-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              265,
+              270,
+              813
+            ],
+            "marker": [
+              262,
+              489
+            ],
+            "crop": [
+              179,
+              450,
+              339,
+              621
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "windbreaker/Snap front closure instead of a zip"
+            ]
+          },
+          {
+            "feature": "Fold-over shirt collar instead of a short stand collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              193,
+              170,
+              330,
+              304
+            ],
+            "marker": [
+              222,
+              248
+            ],
+            "crop": [
+              172,
+              142,
+              351,
+              332
+            ],
+            "crop_garment": 0.752,
+            "crop_shared_with": [
+              "windbreaker/Pointed shirt collar",
+              "varsity-jacket/Fold-over shirt collar instead of knit rib collar"
+            ]
+          },
+          {
+            "feature": "Drawcord hem instead of an elasticated or knit waistband",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              778,
+              396,
+              831
+            ],
+            "marker": [
+              388,
+              802
+            ],
+            "crop": [
+              257,
+              704,
+              417,
+              874
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "windbreaker/Drawcord hem instead of an elastic waistband",
+              "varsity-jacket/Drawcord hem instead of a knit rib waistband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "windbreaker",
+        "tells": [
+          {
+            "feature": "Snap front closure instead of a zip",
+            "component_id": "snap-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              265,
+              270,
+              813
+            ],
+            "marker": [
+              262,
+              489
+            ],
+            "crop": [
+              179,
+              450,
+              339,
+              621
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "harrington-jacket/Snap front closure instead of a zip"
+            ]
+          },
+          {
+            "feature": "Pointed shirt collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              193,
+              170,
+              330,
+              304
+            ],
+            "marker": [
+              222,
+              248
+            ],
+            "crop": [
+              172,
+              142,
+              351,
+              332
+            ],
+            "crop_garment": 0.752,
+            "crop_shared_with": [
+              "harrington-jacket/Fold-over shirt collar instead of a short stand collar",
+              "varsity-jacket/Fold-over shirt collar instead of knit rib collar"
+            ]
+          },
+          {
+            "feature": "Drawcord hem instead of an elastic waistband",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              778,
+              396,
+              831
+            ],
+            "marker": [
+              388,
+              802
+            ],
+            "crop": [
+              257,
+              704,
+              417,
+              874
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "harrington-jacket/Drawcord hem instead of an elasticated or knit waistband",
+              "varsity-jacket/Drawcord hem instead of a knit rib waistband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "varsity-jacket",
+        "tells": [
+          {
+            "feature": "Fold-over shirt collar instead of knit rib collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              193,
+              170,
+              330,
+              304
+            ],
+            "marker": [
+              222,
+              248
+            ],
+            "crop": [
+              172,
+              142,
+              351,
+              332
+            ],
+            "crop_garment": 0.752,
+            "crop_shared_with": [
+              "harrington-jacket/Fold-over shirt collar instead of a short stand collar",
+              "windbreaker/Pointed shirt collar"
+            ]
+          },
+          {
+            "feature": "Drawcord hem instead of a knit rib waistband",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              778,
+              396,
+              831
+            ],
+            "marker": [
+              388,
+              802
+            ],
+            "crop": [
+              257,
+              704,
+              417,
+              874
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "harrington-jacket/Drawcord hem instead of an elasticated or knit waistband",
+              "windbreaker/Drawcord hem instead of an elastic waistband"
+            ]
+          },
+          {
+            "feature": "Elasticated cuffs instead of knit rib cuffs",
+            "component_id": "elastic-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              38,
+              760,
+              104,
+              817
+            ],
+            "marker": [
+              69,
+              798
+            ],
+            "crop": [
+              14,
+              680,
+              174,
+              850
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.4,
+      "usage": {
+        "prompt": 4116,
+        "output": 1255,
+        "thinking": 7227
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole shell (body, sleeves, collar, placket, back) in plain navy nylon with a slight sheen, no print. Snaps, drawcord ends and elastic cuffs as drawn, neutral. The brushed-cotton lining shows only inside the neck opening; its colour is not given, keep neutral there and never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy or black nylon, no print."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "the slight sheen of the nylon"
+      }
+    ]
+  }
+}

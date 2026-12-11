@@ -1,0 +1,551 @@
+{
+  "garment_id": "loden-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Classic Hubertus loden: single-breasted with five visible leather knot buttons, plain turn-down collar with no tab, roof yoke across front and back hanging over the sleeve tops, deep inverted back pleat from the yoke to the hem, two slanted pass-through side pockets, plain sleeve ends, no belt and no sleeve tabs. The hem falls below the knee, far below the cuffs. No grey fills anywhere.",
+  "edits": [],
+  "status": "approved",
+  "notes": "4:3 long-coat regen, below-knee. checked: SB 5 leather-knot-style buttons, plain turn-down collar with no tab, roof yoke front and back over the sleeve tops, deep inverted back pleat from the yoke to the hem, 2 slanted pass-through pockets, no belt or sleeve tabs, no grey fills. No edits needed.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9979
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          65,
+          45,
+          475,
+          955
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          525,
+          45,
+          935,
+          955
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "single-breasted center-front buttoned placket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              150,
+              285,
+              940
+            ],
+            "marker": [
+              260,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              189,
+              520,
+              349,
+              691
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "pass-through-pocket",
+        "kind": "pocket",
+        "label": "Pass-through pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of slanted welt pocket openings on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              451,
+              182,
+              590
+            ],
+            "marker": [
+              155,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              76,
+              435,
+              236,
+              606
+            ],
+            "crop_garment": 0.917
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "interior construction is not shown in exterior views",
+        "placements": []
+      },
+      {
+        "id": "loden-cloth",
+        "kind": "fabric",
+        "label": "Loden cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "brushed olive-green fulled wool cloth throughout the coat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              650,
+              410,
+              840
+            ],
+            "marker": [
+              350,
+              745
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              234,
+              622,
+              466,
+              868
+            ],
+            "crop_garment": 0.864
+          }
+        ]
+      },
+      {
+        "id": "roof-yoke",
+        "kind": "shoulder",
+        "label": "Roof yoke",
+        "visible": true,
+        "status": "local",
+        "reason": "separate shoulder yoke layer overhanging sleeve tops front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              120,
+              96,
+              420,
+              307
+            ],
+            "marker": [
+              350,
+              230
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              120,
+              96,
+              420,
+              307
+            ],
+            "refined": true,
+            "crop": [
+              75,
+              0,
+              465,
+              416
+            ],
+            "crop_garment": 0.65
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              580,
+              96,
+              880,
+              307
+            ],
+            "marker": [
+              730,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              579,
+              96,
+              881,
+              307
+            ],
+            "refined": true,
+            "crop": [
+              535,
+              0,
+              925,
+              416
+            ],
+            "crop_garment": 0.65
+          }
+        ]
+      },
+      {
+        "id": "inverted-back-pleat",
+        "kind": "detail",
+        "label": "Inverted back pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "deep center-back inverted pleat running from yoke to hem",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              720,
+              293,
+              740,
+              940
+            ],
+            "marker": [
+              730,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              650,
+              530,
+              810,
+              701
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "open-underarm-vents",
+        "kind": "detail",
+        "label": "Open underarm vents",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "underarm slits are hidden beneath the hanging sleeves and roof yoke",
+        "placements": []
+      },
+      {
+        "id": "leather-buttons",
+        "kind": "detail",
+        "label": "Plaited leather buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "five visible plaited leather knot buttons down the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              371,
+              280,
+              393
+            ],
+            "marker": [
+              270,
+              382
+            ],
+            "primary": true,
+            "count_in_view": 5,
+            "crop": [
+              190,
+              297,
+              350,
+              467
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "balmacaan",
+        "tells": [
+          {
+            "feature": "Roof yoke hanging over the shoulders rather than raglan sleeves",
+            "component_id": "roof-yoke",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              579,
+              96,
+              881,
+              307
+            ],
+            "marker": [
+              730,
+              215
+            ],
+            "crop": [
+              534,
+              0,
+              926,
+              419
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "chesterfield-coat/Loose-hanging shoulder roof yoke"
+            ]
+          },
+          {
+            "feature": "Deep inverted pleat running down the centre back to the hem",
+            "component_id": "inverted-back-pleat",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              720,
+              293,
+              740,
+              940
+            ],
+            "marker": [
+              730,
+              600
+            ],
+            "crop": [
+              650,
+              530,
+              810,
+              701
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "covert-coat/Deep inverted back pleat",
+              "chesterfield-coat/Deep inverted back pleat rather than a centre back vent"
+            ]
+          },
+          {
+            "feature": "Pointed turn-down collar rather than a short rounded bal collar",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              207,
+              59,
+              333,
+              188
+            ],
+            "marker": [
+              230,
+              135
+            ],
+            "crop": [
+              188,
+              36,
+              352,
+              211
+            ],
+            "crop_garment": 0.773
+          }
+        ]
+      },
+      {
+        "garment_id": "covert-coat",
+        "tells": [
+          {
+            "feature": "Deep inverted back pleat",
+            "component_id": "inverted-back-pleat",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              720,
+              293,
+              740,
+              940
+            ],
+            "marker": [
+              730,
+              600
+            ],
+            "crop": [
+              650,
+              530,
+              810,
+              701
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "balmacaan/Deep inverted pleat running down the centre back to the hem",
+              "chesterfield-coat/Deep inverted back pleat rather than a centre back vent"
+            ]
+          },
+          {
+            "feature": "Visible plaited leather buttons on an exposed front rather than a fly front",
+            "component_id": "leather-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              371,
+              280,
+              393
+            ],
+            "marker": [
+              270,
+              382
+            ],
+            "crop": [
+              190,
+              297,
+              350,
+              467
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Plain single-stitched cuffs rather than four rows of cuff stitching",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              75,
+              542,
+              117,
+              567
+            ],
+            "marker": [
+              96,
+              555
+            ],
+            "crop": [
+              29,
+              469,
+              189,
+              640
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "garment_id": "chesterfield-coat",
+        "tells": [
+          {
+            "feature": "Loose-hanging shoulder roof yoke",
+            "component_id": "roof-yoke",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              579,
+              96,
+              881,
+              307
+            ],
+            "marker": [
+              730,
+              215
+            ],
+            "crop": [
+              534,
+              0,
+              926,
+              419
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "balmacaan/Roof yoke hanging over the shoulders rather than raglan sleeves"
+            ]
+          },
+          {
+            "feature": "Deep inverted back pleat rather than a centre back vent",
+            "component_id": "inverted-back-pleat",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              720,
+              293,
+              740,
+              940
+            ],
+            "marker": [
+              730,
+              600
+            ],
+            "crop": [
+              650,
+              530,
+              810,
+              701
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "balmacaan/Deep inverted pleat running down the centre back to the hem",
+              "covert-coat/Deep inverted back pleat"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 87.5,
+      "usage": {
+        "prompt": 4420,
+        "output": 1094,
+        "thinking": 11608
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Green loden cloth over the whole coat: body, shoulder yoke, collar, sleeves, pocket welts and the deep back pleat, all one stone-green with a dense, brushed surface. Unlined, so the inside of the collar and neck is the same green loden. Buttons horn.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with green"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "offered in 'stone-green' by 1907. It is green loden"
+      },
+      {
+        "field": "editorial.keep[4]",
+        "quote": "Leather knot or horn buttons"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      }
+    ]
+  }
+}

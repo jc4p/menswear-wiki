@@ -1,0 +1,675 @@
+{
+  "garment_id": "baker-pants",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make the two back flap pockets square-bottomed rectangles (straight horizontal bottom edge, no pointed V bottom). Keep everything else exactly the same."
+  ],
+  "status": "approved",
+  "notes": "checked: button fly, front open patch pockets with angled entries, 2 rear button-flap patch pockets (now square-bottomed per early issue), belt loops + buttoned side adjusters, flat front, straight leg, plain hem.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          127,
+          36,
+          449,
+          965
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          550,
+          35,
+          872,
+          965
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Top waistband button and stitched J-fly closure drawn at front centre.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              80,
+              316,
+              280
+            ],
+            "marker": [
+              299,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              220,
+              80,
+              380,
+              272
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "flat-front"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two large open rectangular patch pockets with slanted openings sewn onto the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              104,
+              248,
+              361
+            ],
+            "marker": [
+              198,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              63,
+              76,
+              323,
+              388
+            ],
+            "crop_garment": 0.667
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two square-bottomed rectangular patch pockets with buttoned flaps on the back seat.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              588,
+              146,
+              688,
+              317
+            ],
+            "marker": [
+              636,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              545,
+              120,
+              731,
+              343
+            ],
+            "crop_garment": 0.857
+          }
+        ]
+      },
+      {
+        "id": "cotton-sateen",
+        "kind": "fabric",
+        "label": "Cotton sateen",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth matte olive woven cloth drawn throughout the trousers.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              420,
+              265,
+              600
+            ],
+            "marker": [
+              205,
+              510
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              108,
+              393,
+              302,
+              627
+            ],
+            "crop_garment": 0.71
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical belt loops stitched across the waistband on both front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              223,
+              70,
+              239,
+              131
+            ],
+            "marker": [
+              231,
+              100
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              151,
+              5,
+              311,
+              197
+            ],
+            "crop_garment": 0.726
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              705,
+              49,
+              718,
+              109
+            ],
+            "marker": [
+              711,
+              79
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              632,
+              0,
+              792,
+              192
+            ],
+            "crop_garment": 0.736
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth unpleated trouser front below the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              230,
+              110,
+              345,
+              220
+            ],
+            "marker": [
+              265,
+              155
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              208,
+              69,
+              368,
+              261
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Trouser legs run at a nearly uniform straight width from thigh to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              300,
+              420,
+              440,
+              940
+            ],
+            "marker": [
+              372,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              215,
+              494,
+              525,
+              866
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under single-stitched bottom hem with no cuffs or drawcords.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              915,
+              261,
+              953
+            ],
+            "marker": [
+              198,
+              935
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              118,
+              804,
+              278,
+              996
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              559,
+              915,
+              684,
+              953
+            ],
+            "marker": [
+              621,
+              935
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              542,
+              804,
+              702,
+              996
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "jungle-fatigue-trousers",
+        "tells": [
+          {
+            "feature": "Clean thighs with no cargo pockets",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              370,
+              434,
+              600
+            ],
+            "marker": [
+              370,
+              485
+            ],
+            "crop": [
+              245,
+              336,
+              494,
+              634
+            ],
+            "crop_garment": 0.683
+          },
+          {
+            "feature": "Open patch pockets sewn onto the front",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              104,
+              248,
+              361
+            ],
+            "marker": [
+              198,
+              235
+            ],
+            "crop": [
+              63,
+              76,
+              323,
+              388
+            ],
+            "crop_garment": 0.667,
+            "crop_shared_with": [
+              "m-65-field-trousers/Front patch pockets only, without thigh cargo pockets",
+              "army-khaki-chinos/Large patch pockets sewn onto the front"
+            ]
+          },
+          {
+            "feature": "Flapped patch pockets on the seat",
+            "component_id": "flap-patch-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              588,
+              146,
+              688,
+              317
+            ],
+            "marker": [
+              636,
+              240
+            ],
+            "crop": [
+              545,
+              120,
+              731,
+              343
+            ],
+            "crop_garment": 0.857,
+            "crop_shared_with": [
+              "army-khaki-chinos/Buttoned flaps over the seat patch pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-field-trousers",
+        "tells": [
+          {
+            "feature": "Front patch pockets only, without thigh cargo pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              104,
+              248,
+              361
+            ],
+            "marker": [
+              198,
+              235
+            ],
+            "crop": [
+              63,
+              76,
+              323,
+              388
+            ],
+            "crop_garment": 0.667,
+            "crop_shared_with": [
+              "jungle-fatigue-trousers/Open patch pockets sewn onto the front",
+              "army-khaki-chinos/Large patch pockets sewn onto the front"
+            ]
+          },
+          {
+            "feature": "Belt loops around the waistband",
+            "component_id": "belt-loops",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              223,
+              70,
+              239,
+              131
+            ],
+            "marker": [
+              231,
+              100
+            ],
+            "crop": [
+              151,
+              5,
+              311,
+              197
+            ],
+            "crop_garment": 0.726
+          },
+          {
+            "feature": "Plain hemmed bottom without drawcords",
+            "component_id": "plain-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              915,
+              261,
+              953
+            ],
+            "marker": [
+              198,
+              935
+            ],
+            "crop": [
+              118,
+              804,
+              278,
+              996
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "garment_id": "army-khaki-chinos",
+        "tells": [
+          {
+            "feature": "Large patch pockets sewn onto the front",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              104,
+              248,
+              361
+            ],
+            "marker": [
+              198,
+              235
+            ],
+            "crop": [
+              63,
+              76,
+              323,
+              388
+            ],
+            "crop_garment": 0.667,
+            "crop_shared_with": [
+              "jungle-fatigue-trousers/Open patch pockets sewn onto the front",
+              "m-65-field-trousers/Front patch pockets only, without thigh cargo pockets"
+            ]
+          },
+          {
+            "feature": "Buttoned flaps over the seat patch pockets",
+            "component_id": "flap-patch-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              588,
+              146,
+              688,
+              317
+            ],
+            "marker": [
+              638,
+              184
+            ],
+            "crop": [
+              545,
+              120,
+              731,
+              343
+            ],
+            "crop_garment": 0.857,
+            "crop_shared_with": [
+              "jungle-fatigue-trousers/Flapped patch pockets on the seat"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "painter-pants",
+        "tells": [
+          {
+            "feature": "Plain back leg with no hammer loop",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              562,
+              325,
+              698,
+              555
+            ],
+            "marker": [
+              628,
+              440
+            ],
+            "crop": [
+              505,
+              290,
+              755,
+              590
+            ],
+            "crop_garment": 0.697
+          },
+          {
+            "feature": "Plain back leg with no narrow rule pocket",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              722,
+              325,
+              860,
+              595
+            ],
+            "marker": [
+              792,
+              460
+            ],
+            "crop": [
+              648,
+              284,
+              940,
+              636
+            ],
+            "crop_garment": 0.659
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 60.0,
+      "usage": {
+        "prompt": 4296,
+        "output": 1342,
+        "thinking": 8032
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in Olive Green 107 cotton sateen: a mid olive green with a slight sheen, slightly faded. Front patch pockets, seat pockets and their buttoned flaps, waistband, side adjustment tabs and belt loops all the same olive sateen. Buttons (fly, waist tabs, seat-pocket flaps) are brown dished plastic. The inside of the waistband visible at the top in the same olive.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "US Army work trousers in olive cotton sateen"
+      },
+      {
+        "field": "summary",
+        "quote": "Buy them in olive sateen, cut roomy"
+      },
+      {
+        "field": "origin.text",
+        "quote": "The new shade, Olive Green 107, replaced WWII olive drab"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Dense cotton sateen with its slight sheen."
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "Faded olive looks better than fresh."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "with a buttoned adjustment tab at each side of the waist. Buttons are usually brown 'dished' plastic"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "garment_id": "tanker-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:56:39+00:00",
+  "seconds": 111.0,
+  "usage": {
+    "prompt": 1540,
+    "output": 4323,
+    "thinking": 8260
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 5,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The National WWII Museum holds a pair of WWII private-purchase tanker's boots (artifact 2000.091.001, worn by Major Carl Corbin of the 7th Armored Division at the Battle of the Bulge), confirming wartime private-purchase use, and US Army DA PAM 670-1 confirms the tanker boot's status as an optional specialty boot authorized only at the commander's discretion rather than standard issue. The 1937 Patton and Ketzler design story remains uncorroborated outside Dehner's own company pages, so attributing it explicitly to Dehner is appropriate.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "THE HÜRTGEN FOREST and THE BATTLE OF THE BULGE - The National WWII Museum",
+          "url": "https://www.nationalww2museum.org/sites/default/files/2026-06/2027-Alumni-Travel-Into-the-Bitter-Woods-Brochure-West-Point.pdf",
+          "kind": "museum",
+          "says": "Major Carl Corbin wore these tanker's boots during the Battle of the Bulge with the 7th Armored Division; 'The boots were a private purchase, rather than an issued item. Gift of Carl Corbin, 2000.091.001.'"
+        },
+        {
+          "title": "DA PAM 670-1: Guide to the Wear and Appearance of Army Uniforms and Insignia (26 January 2021)",
+          "url": "https://home.army.mil/jackson/application/files/6816/1186/3535/PAM_670-1.pdf",
+          "kind": "spec",
+          "says": "Personnel may wear specialty boots authorized for wear by specific groups of Soldiers, such as the tanker boot, only if the commander authorizes such wear, and not in formation when uniformity is required."
+        },
+        {
+          "title": "Dehner Tank Boot (Strap) - The Dehner Company",
+          "url": "https://dehner.com/product/dehner-tank-boot-strap/",
+          "kind": "maker",
+          "says": "Claims the strap tank boot was designed by Dehner's H. E. Ketzler and General George S. Patton Jr. in 1937."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Period military college ads (Norwich University's The War Whoop, 1918) and the 2013 Omaha World-Herald obituary of former Dehner president Donovan Ketzler corroborate the Kansas-to-Omaha lineage, but show the business operated in Wichita as Teitzel, Jones & Dehner (advertising 'Established 1884', whereas Dehner's site says 1875 in Junction City near Fort Riley) before Carlton Dehner split off and moved to Omaha with son-in-law Harold Ketzler in 1929. No military archive, patent, or period source corroborates the 1937 Patton and Ketzler design story.",
+      "suggested_text": "The Dehner Company grew out of a Kansas custom cavalry and polo bootmaker—originally Teitzel & Dehner in Junction City near Fort Riley, and later Teitzel, Jones & Dehner in Wichita—before Carlton Dehner split off and relocated to Omaha with his son-in-law Harold E. Ketzler in 1929. Dehner says Ketzler designed the strap tank boot with George S. Patton Jr. in 1937 for tank crews who needed a boot that was fast to put on while holding the ankle securely, though no independent Army record confirms the story. The design is close to a cavalryman's field boot: a plain, tall leather shaft secured by a wrap-around strap and buckle in place of laces.",
+      "evidence": [
+        {
+          "title": "The War Whoop (1918), Norwich University Yearbook - Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/The_War_Whoop%2C_1918.pdf",
+          "kind": "archive",
+          "says": "Period advertisement for 'Teitzel, Jones & Dehner, Established 1884, High Grade Custom Made Military and Polo Boots, Wichita, Kansas.'"
+        },
+        {
+          "title": "Donovan Ketzler Obituary (2013) - Omaha World-Herald",
+          "url": "https://www.legacy.com/us/obituaries/omaha/name/donovan-ketzler-obituary?id=5346477",
+          "kind": "archive",
+          "says": "Notes Donovan Ketzler was born in Wichita, KS in 1924 to Harold and Gladys Ketzler, and that his family relocated The Dehner Boot Company to Omaha in 1929."
+        },
+        {
+          "title": "Read About Our History | The Dehner Company, Inc.",
+          "url": "https://dehner.com/about/dehner-history/",
+          "kind": "maker",
+          "says": "Recounts Carlton C. Dehner partnering with cobbler John Teitzel in Junction City, KS in 1875 to supply Fort Riley cavalry officers, moving to Wichita in 1914, and leaving for Omaha with Harold Ketzler in 1929."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Lace-up tank boot",
+      "verdict": "no_better_source",
+      "finding": "Dehner's own product catalog confirms it sells a 10-inch lace-up tank boot alongside the strap version, but no museum record, reference book, or archival source was found to verify that WWII private-purchase tanker boots combined a strap with laces.",
+      "suggested_text": "A 10-inch laced boot with the same tall plain shaft, sold by Dehner alongside the strap version. Not the classic tanker look.",
+      "evidence": [
+        {
+          "title": "Dehner Tank Boot (Lace) - The Dehner Company",
+          "url": "https://dehner.com/product/dehner-tank-boot-lace/",
+          "kind": "maker",
+          "says": "Lists the 'Dehner Tank Boot (Lace)' at a 10-inch height alongside the strap tank boot in Dehner's military boot line."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Alden 'Tanker Boot' (name only)",
+      "verdict": "supported",
+      "finding": "Menswear publications Heddels and Stitchdown both describe Alden's Tanker Boot as a laced Norwegian Split Toe (NST) ankle boot with a hand-sewn split toe, entirely unrelated in construction and appearance to the strapped military tanker boot.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Norwegian Split Toe Boots - Five Plus One - Heddels",
+          "url": "https://www.heddels.com/2020/06/norwegian-split-toe-boots-five-plus-one/",
+          "kind": "writeup",
+          "says": "Profiles the Alden Norwegian Front Tanker Boot as a laced Norwegian split-toe boot with hand-sewn split-toe stitching, eyelets, and a commando half-sole."
+        },
+        {
+          "title": "Shoes 'n' Boots of the Week: Big Viberg Drop, Coupens Back at S&S, 1925 Last at Nicks - Stitchdown",
+          "url": "https://www.stitchdown.com/shoes-of-the-week/viberg-fw25-whites-desert-oasis/",
+          "kind": "writeup",
+          "says": "Describes Alden's Tanker Boot as a 'Norwegian Split Toe Tanker' on the Barrie last with a 360-degree split-reverse welt and commando half-soles."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[3] 2000s-2020s Motorcycle and heritage boots",
+      "verdict": "supported",
+      "finding": "Independent coverage in the Los Angeles Times, Omaha Magazine, and Stitchdown confirms that strap tanker boots crossed into civilian heritage, workwear, and motorcycle markets in the 2000s–2020s, with Dehner continuing to make custom boots in Omaha and heritage work-boot makers such as Nicks Handmade Boots producing their own tanker models.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Bench & Loom trades in classic masculinity - Los Angeles Times",
+          "url": "https://www.latimes.com/archives/blogs/all-the-rage/story/2011-11-04/bench-loom-trades-in-classic-masculinity",
+          "kind": "writeup",
+          "says": "Reports that San Francisco heritage menswear retailer Bench & Loom, founded by motorcycle-showcase organizers, stocked Dehner strap tank boots alongside classic leather jackets and motorcycle gear."
+        },
+        {
+          "title": "Shoes 'n' Boots of the Week: Division Road x Viberg, Carl Murawski's Tanker, Tech-Trad from Engineered Garments, and more - Stitchdown",
+          "url": "https://www.stitchdown.com/shoes-of-the-week/nicks-tanker-pro-carl-murawski/",
+          "kind": "writeup",
+          "says": "Covers Nicks Handmade Boots' TankerPro and TankerPro 2.0 collaborative work-boot releases for civilian wearers."
+        },
+        {
+          "title": "History Is Made in These Boots: The Dehner Boot Company - Omaha Magazine (March/April 2014)",
+          "url": "https://issuu.com/omahapublications/docs/om0414_125",
+          "kind": "writeup",
+          "says": "Profiles Dehner's Omaha factory making custom leather boots to order for both military tank commanders and civilian bikers."
+        }
+      ]
+    }
+  ]
+}

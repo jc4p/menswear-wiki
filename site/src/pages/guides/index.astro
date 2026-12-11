@@ -1,0 +1,113 @@
+---
+// Guides index: every component guide with its first drawing, opening sentence and the parts it covers.
+import Base from "../../layouts/Base.astro";
+import Drawing from "../../components/guide/Drawing.astro";
+import { components, guideUrl, guides } from "../../lib/data";
+import { guidePage } from "../../components/guide/guide-page";
+
+const items = guides.map((gd) => {
+  const p = guidePage(gd);
+  const figure = p.groups.flatMap((g) => g.blocks).flatMap((b) => (b.kind === "figures" ? b.figures : b.kind === "cards" ? b.cards.flatMap((c) => (c.figure ? [c.figure] : [])) : []))[0];
+  return { gd, href: guideUrl(gd.id), dek: p.dek, figure, parts: gd.components.map((c) => components.get(c)!.label) };
+});
+const description = `Guides to the parts of men’s clothes: ${items.map((i) => i.gd.title.split(":")[0].toLowerCase()).join(", ")}.`;
+---
+
+<Base title="Guides" description={description} index>
+  <div class="wrap top">
+    <p class="crumbs small"><a href="/">menswear.wiki</a><span class="sep" aria-hidden="true">›</span>Guides</p>
+    <h1 class="display title">Guides</h1>
+  </div>
+  <ul class="wrap list">
+    {
+      items.map((i) => (
+        <li class="item">
+          {i.figure && (
+            <a class="pic" href={i.href} tabindex="-1" aria-hidden="true">
+              <Drawing figure={{ ...i.figure, caption: "" }} display={416} sizes="(min-width: 960px) 30vw, 100vw" maxH={220} />
+            </a>
+          )}
+          <h2 class="h-side name">
+            <a href={i.href}>{i.gd.title}</a>
+          </h2>
+          <p class="pretty">{i.dek}</p>
+          <p class="small muted pretty">{i.parts.join(", ")}</p>
+        </li>
+      ))
+    }
+  </ul>
+</Base>
+
+<style>
+  .top {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 16px;
+    padding-bottom: 28px;
+  }
+  .sep {
+    color: var(--muted);
+    padding-inline: 0.45em;
+  }
+  .title {
+    font-size: 56px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+  }
+  .list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-bottom: 48px;
+  }
+  .item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 24px 0 28px;
+    border-top: var(--heavy);
+  }
+  .pic {
+    display: block;
+    padding-bottom: 6px;
+  }
+  .pic :global(figcaption) {
+    display: none;
+  }
+  .pic :global(.drawing-img) {
+    height: 160px;
+  }
+  .name a {
+    text-decoration: none;
+  }
+  .name a:hover,
+  .item:has(.pic:hover) .name a {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+
+  @media (min-width: 960px) {
+    .top {
+      gap: 20px;
+      padding-top: 32px;
+      padding-bottom: 48px;
+    }
+    .title {
+      font-size: 112px;
+      line-height: 100px;
+    }
+    .list {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 32px;
+      padding-bottom: 72px;
+    }
+    .item {
+      padding: 20px 0 48px;
+    }
+    .pic :global(.drawing-img) {
+      height: 200px;
+    }
+  }
+</style>

@@ -1,0 +1,43 @@
+{
+  "garment_id": "vintage-knit-polo",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:48:51+00:00",
+  "seconds": 29.6,
+  "usage": {
+    "prompt": 676,
+    "output": 1158,
+    "thinking": 1641
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[1] Fine-gauge cotton or merino (John Smedley type)",
+      "verdict": "supported",
+      "finding": "John Smedley's own specifications and heritage pages confirm that its classic knitted polos (such as the 1930s Isis and the Adrian) are still manufactured in England in 30-gauge Sea Island cotton or merino wool with fully fashioned construction, a fashioned collar, and a three-button placket, and were widely adopted by 1960s Mods for their clean, logo-free design. Permanent Style corroborates the 30-gauge merino and fully fashioned cotton construction and notes that this fine-gauge knitwear reads more like a dressy shirt suitable for wearing under tailoring.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Adrian - John Smedley's Sea Island Cotton Polo Shirt",
+          "url": "https://www.johnsmedley.com/en-us/adrian-navy",
+          "kind": "maker",
+          "says": "Lists specifications for the classic Sea Island cotton polo still made at Lea Mills: '30 Gauge Fine Knit', 'Fully Fashioned Construction', 'Standard Collar', and 'Three-Button Placket'."
+        },
+        {
+          "title": "Mod Style | Discover John Smedley",
+          "url": "https://www.johnsmedley.com/en-us/discover/mod-style",
+          "kind": "maker",
+          "says": "Notes that early Mods avoided visible logos on polo shirts and favored John Smedley for its classic design and attention to detail, a relationship continued by later Mod waves."
+        },
+        {
+          "title": "Why sartorialists should love John Smedley - Permanent Style",
+          "url": "https://www.permanentstyle.com/2013/03/why-sartorialists-should-love-john-smedley.html",
+          "kind": "writeup",
+          "says": "Documents that John Smedley's 'tailored' knitwear—including classic polos in 30-gauge merino wool and fully fashioned cotton—is fully fashioned rather than cut-and-sewn and fine enough to wear like a shirt under tailoring."
+        }
+      ]
+    }
+  ]
+}

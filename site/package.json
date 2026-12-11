@@ -1,0 +1,31 @@
+{
+  "name": "menswear-wiki",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "bun scripts/derive-images.ts && bun scripts/share-images.ts && astro build && pagefind --site dist",
+    "images": "bun scripts/derive-images.ts",
+    "preview": "astro preview",
+    "astro": "astro",
+    "share": "bun scripts/share-images.ts",
+    "check": "bun scripts/check-dist.ts",
+    "r2-sync": "bun scripts/r2-sync.ts",
+    "deploy": "R2_ASSETS=1 bun run build && bun scripts/check-dist.ts && bun scripts/r2-sync.ts && wrangler pages deploy dist --project-name menswear-wiki --branch main --commit-dirty=true"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource/schibsted-grotesk": "^5.3.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^7.5.0",
+    "opentype.js": "^2.0.1",
+    "satori": "^0.64.3",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
+  }
+}

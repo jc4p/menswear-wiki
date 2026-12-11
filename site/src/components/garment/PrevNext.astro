@@ -1,0 +1,111 @@
+---
+// Previous / next in the same type (oldest first).
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const type = p.g.typeLabel;
+const all = `All ${type[0].toLowerCase()}${type.slice(1)}`;
+---
+
+<nav class="pn" aria-label={`More ${type.toLowerCase()}`}>
+  <div class="wrap bar">
+    <div class="prev">
+      {
+        p.prev && (
+          <>
+            <span class="small muted">
+              Previous<span class="d"> in {type}</span>
+            </span>
+            <a class="display nm" href={p.prev.href} rel="prev">
+              <span aria-hidden="true">←</span> {p.prev.name}
+            </a>
+          </>
+        )
+      }
+    </div>
+    <a class="all more" href={p.crumbs.typeHref}>{all}</a>
+    <div class="next">
+      {
+        p.next && (
+          <>
+            <span class="small muted">
+              Next<span class="d"> in {type}</span>
+            </span>
+            <a class="display nm" href={p.next.href} rel="next">
+              {p.next.name} <span aria-hidden="true">→</span>
+            </a>
+          </>
+        )
+      }
+    </div>
+  </div>
+  <div class="wrap all-m"><a class="more" href={p.crumbs.typeHref}>{all}</a></div>
+</nav>
+
+<style>
+  .pn {
+    border-top: var(--heavy);
+  }
+  .bar {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  .prev,
+  .next {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1 1 0;
+  }
+  .next {
+    align-items: flex-end;
+    text-align: right;
+  }
+  .nm {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+  }
+  .d,
+  .all {
+    display: none;
+  }
+  .all-m {
+    padding-top: 14px;
+    padding-bottom: 14px;
+    border-top: var(--hair);
+  }
+
+  @media (min-width: 960px) {
+    .bar {
+      align-items: center;
+      padding-top: 28px;
+      padding-bottom: 28px;
+    }
+    .prev,
+    .next {
+      gap: 4px;
+    }
+    .nm {
+      font-size: 28px;
+      line-height: 32px;
+      letter-spacing: -0.02em;
+    }
+    .d,
+    .all {
+      display: inline;
+    }
+    .all {
+      flex: none;
+    }
+    .all-m {
+      display: none;
+    }
+  }
+</style>

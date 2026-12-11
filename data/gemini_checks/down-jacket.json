@@ -1,0 +1,80 @@
+{
+  "garment_id": "down-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:02:43+00:00",
+  "seconds": 62.0,
+  "usage": {
+    "prompt": 884,
+    "output": 1840,
+    "thinking": 4716
+  },
+  "search_queries": [
+    "\"George Finch\" 1922 Everest down coat tailor OR \"home-made\" OR \"S.W. Silver\"",
+    "site:digitalcollections.lib.washington.edu OR site:mohai.org \"Skyliner\" \"Eddie Bauer\"",
+    "\"USD119122\" OR \"119,122\" \"Eddie Bauer\" patent",
+    "\"First goose-down insulated jacket\" MOHAI OR \"Eddie Bauer\" \"1936\"",
+    "\"Pierre Allain\" down jacket 1933 OR 1934 OR 1935 OR 1936 sold OR commercial"
+  ],
+  "grounded_pages": [
+    {
+      "title": "googleapis.com",
+      "url": "https://patentimages.storage.googleapis.com/2a/a2/34/68cd71c8190aee/USD119122.pdf"
+    },
+    {
+      "title": "mohai.org",
+      "url": "https://mohai.org/collections-and-research/search/item/1967.4134/-%23.9.1/?searchQuery=Clothing%20and%20Dress&modules%5B0%5D=item&modules%5B1%5D=collections&modules%5B2%5D=library"
+    },
+    {
+      "title": "mohai.org",
+      "url": "https://mohai.org/collections-and-research/search/item/1983.10/-%23.3109.1/?searchQuery=Bauer%2C+Eddie&Merrihew&Hanford_Co_&modules%5B0%5D=allCollections&modules%5B1%5D=collections&modules%5B2%5D=item&modules%5B3%5D=library&pageNum=1"
+    },
+    {
+      "title": "manchesterhive.com",
+      "url": "https://www.manchesterhive.com/display/9781526179173/9781526179173.00010.xml"
+    },
+    {
+      "title": "alpinejournal.org.uk",
+      "url": "https://www.alpinejournal.org.uk/Contents/Contents_2017_files/AJ%202017%20155-166%20Parsons%20Rose%20Eiger%20Direct.pdf"
+    },
+    {
+      "title": "alpinejournal.org.uk",
+      "url": "https://www.alpinejournal.org.uk/Contents/Contents_2017_files/AJ%202017%20155-166%20Parsons%20Rose%20Eiger%20Direct.pdf"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "contradicted",
+      "finding": "USPTO Design Patent Des. 119,122 (filed Dec. 26, 1939; granted Feb. 20, 1940) and Seattle's Museum of History & Industry (MOHAI), which holds both the patent and a 1936 Eddie Bauer down jacket, support the 1936 Seattle production and 1940 patent dates. However, Other Everests (Manchester University Press, 2024) shows George Finch's 1922 Everest down coat was not home-made, but custom-commissioned from London outfitter S.W. Silver & Co.. Moreover, The Alpine Journal (2017) documents French alpinist Pierre Allain designing and producing down bivouac jackets by 1933–1935, making the Skyliner the first patented, commercially produced down jacket in the United States rather than the first ever sold.",
+      "suggested_text": "Eddie Bauer's quilted down Skyliner went into production in Seattle in 1936, and he patented its design in 1940 (filed December 1939). Earlier down outerwear existed—George Finch wore a balloon-silk eiderdown coat custom-made by London outfitter S.W. Silver & Co. on Everest in 1922, and French alpinist Pierre Allain produced down bivouac jackets in the mid-1930s—but the Skyliner was the first patented, commercially produced down jacket in the United States. Still made by many brands at every price.",
+      "evidence": [
+        {
+          "title": "US Design Patent Des. 119,122 (USD119122S): Design for a Jacket — Eddie Bauer",
+          "url": "https://patents.google.com/patent/USD119122S/en",
+          "kind": "archive",
+          "says": "Application filed Dec. 26, 1939; patented Feb. 20, 1940, to Eddie Bauer of Seattle, Wash., for an ornamental quilted jacket design (without specifying down fill)."
+        },
+        {
+          "title": "Eddie Bauer jacket patent, February 20, 1940 — Museum of History & Industry (MOHAI, ID 1967.4134.9.1)",
+          "url": "https://mohai.org/collections-and-research/search/item/1967.4134/-%23.9.1/?searchQuery=Clothing%20and%20Dress&modules%5B0%5D=item&modules%5B1%5D=collections&modules%5B2%5D=library",
+          "kind": "museum",
+          "says": "Holds the Feb. 20, 1940 Letters Patent for Bauer's Skyliner-style quilted jacket, alongside the 'First goose-down insulated jacket made by Eddie Bauer, 1936' in MOHAI's collection."
+        },
+        {
+          "title": "The benefit of chocolate and cold tea, in Other Everests (Manchester University Press, 2024)",
+          "url": "https://www.manchesterhive.com/display/9781526179173/9781526179173.00010.xml",
+          "kind": "book",
+          "says": "George Finch wore a quilted, down-filled balloon-silk coat on the 1922 Everest expedition 'that he specially commissioned from outfitter S.W. Silver & Co.'"
+        },
+        {
+          "title": "Eiger Direct: A Bareknuckle Fight — The Alpine Journal (2017)",
+          "url": "https://www.alpinejournal.org.uk/Contents/Contents_2017_files/AJ%202017%20155-166%20Parsons%20Rose%20Eiger%20Direct.pdf",
+          "kind": "book",
+          "says": "Documents that in 1933 French alpinist Pierre Allain designed and produced a combined down bivouac and clothing system (pied d'éléphant, down jacket, and cagoule)."
+        }
+      ]
+    }
+  ]
+}

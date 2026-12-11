@@ -1,0 +1,611 @@
+{
+  "garment_id": "big-yank-work-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the stray wrinkle marks: the curved crease lines at both elbows in the front and back views, and the faint vertical crease lines on the back panel and along the body sides. Keep all seams, stitching, pockets and cuffs unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, full button front, L-wearer flap chest pocket with button, R-wearer open patch pocket with pencil slot, button cuffs with plackets, shirttail hem, back yoke, multi-row stitched seams; removed elbow/back wrinkle marks. Triple stitching reads as double/triple at this scale.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          52,
+          91,
+          481,
+          909
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          518,
+          93,
+          948,
+          909
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt collar with pointed ends visible on front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              211,
+              107,
+              322,
+              262
+            ],
+            "marker": [
+              296,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              211,
+              107,
+              322,
+              262
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              71,
+              346,
+              298
+            ],
+            "crop_garment": 0.731
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              677,
+              107,
+              789,
+              166
+            ],
+            "marker": [
+              733,
+              136
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              676,
+              107,
+              790,
+              166
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              41,
+              813,
+              269
+            ],
+            "crop_garment": 0.602
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front buttoned placket running from collar stand to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              212,
+              278,
+              868
+            ],
+            "marker": [
+              267,
+              473
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              422,
+              346,
+              649
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned flap chest pocket on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              367,
+              363,
+              509
+            ],
+            "marker": [
+              328,
+              402
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              248,
+              324,
+              408,
+              552
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "chest-pencil-slot",
+        "kind": "pocket",
+        "label": "Chest pencil slot",
+        "visible": true,
+        "status": "local",
+        "reason": "Open patch chest pocket on the wearer's right stitched vertically into a main section and a narrow pencil slot.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              367,
+              240,
+              509
+            ],
+            "marker": [
+              228,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              125,
+              324,
+              285,
+              552
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "convenience-pocket",
+        "kind": "pocket",
+        "label": "Convenience pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Neither chest pocket is a smaller cigarette pocket cut for access beneath a buttoned flap.",
+        "placements": []
+      },
+      {
+        "id": "chambray",
+        "kind": "fabric",
+        "label": "Chambray",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell chambray / denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              560,
+              245,
+              730
+            ],
+            "marker": [
+              205,
+              645
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              125,
+              531,
+              285,
+              759
+            ],
+            "crop_garment": 0.956,
+            "crop_shared_with": [
+              "denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "denim"
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell chambray / denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              560,
+              245,
+              730
+            ],
+            "marker": [
+              205,
+              645
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              125,
+              531,
+              285,
+              759
+            ],
+            "crop_garment": 0.956,
+            "crop_shared_with": [
+              "chambray"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "chambray"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt cuffs closed with buttons clearly shown on the back view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              412,
+              766,
+              473,
+              850
+            ],
+            "marker": [
+              443,
+              808
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              334,
+              663,
+              494,
+              891
+            ],
+            "crop_garment": 0.6
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              879,
+              766,
+              939,
+              850
+            ],
+            "marker": [
+              916,
+              808
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              801,
+              663,
+              961,
+              891
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved shirttail hem with side gussets, longer at front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              805,
+              392,
+              895
+            ],
+            "marker": [
+              200,
+              864
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              170,
+              736,
+              335,
+              970
+            ],
+            "crop_garment": 0.644
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              808,
+              858,
+              895
+            ],
+            "marker": [
+              733,
+              884
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              653,
+              735,
+              813,
+              962
+            ],
+            "crop_garment": 0.674
+          }
+        ]
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": true,
+        "status": "global",
+        "reason": "Reinforced multi-row stitched main seams along shoulders, armholes, sides, yoke and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              370,
+              215,
+              399,
+              425
+            ],
+            "marker": [
+              379,
+              310
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              304,
+              206,
+              464,
+              434
+            ],
+            "crop_garment": 0.726
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "us-navy-chambray-shirt",
+        "tells": [
+          {
+            "feature": "Buttoned flap chest pocket instead of two matching button-through patch pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              367,
+              363,
+              509
+            ],
+            "marker": [
+              328,
+              402
+            ],
+            "crop": [
+              248,
+              324,
+              408,
+              552
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "rockmount-snap-shirt/Buttoned flap chest pocket instead of western snap-flap pockets"
+            ]
+          },
+          {
+            "feature": "Reinforced multi-row stitched work-shirt main seams",
+            "component_id": "triple-stitched-seams",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              370,
+              215,
+              399,
+              425
+            ],
+            "marker": [
+              379,
+              310
+            ],
+            "crop": [
+              304,
+              206,
+              464,
+              434
+            ],
+            "crop_garment": 0.726
+          }
+        ]
+      },
+      {
+        "garment_id": "rockmount-snap-shirt",
+        "tells": [
+          {
+            "feature": "Plain sew-through buttons down the front placket instead of pearl snaps",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              212,
+              278,
+              868
+            ],
+            "marker": [
+              267,
+              473
+            ],
+            "crop": [
+              186,
+              422,
+              346,
+              649
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Plain upper front chest with no shaped western front yoke",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              235,
+              378,
+              355
+            ],
+            "marker": [
+              205,
+              300
+            ],
+            "crop": [
+              155,
+              139,
+              375,
+              451
+            ],
+            "crop_garment": 0.939
+          },
+          {
+            "feature": "Buttoned flap chest pocket instead of western snap-flap pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              367,
+              363,
+              509
+            ],
+            "marker": [
+              328,
+              402
+            ],
+            "crop": [
+              248,
+              324,
+              408,
+              552
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "us-navy-chambray-shirt/Buttoned flap chest pocket instead of two matching button-through patch pockets"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 95.4,
+      "usage": {
+        "prompt": 4288,
+        "output": 1209,
+        "thinking": 12765
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-blue chambray, already faded a little, over the whole shirt: body, sleeves, collar, cuffs, both chest pockets and the flap, and the back yoke. Chambray is a blue warp with a white weft, so give it a soft, slightly heathered light-blue surface, even and uniform. Buttons as drawn, neutral. The multi-row stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Start with mid-blue chambray that has already faded a little"
+      },
+      {
+        "field": "summary",
+        "quote": "button-front work shirt in light blue chambray or denim"
+      },
+      {
+        "field": "variants[3].differences",
+        "quote": "Chambray is a plain weave (blue warp, white weft)"
+      }
+    ]
+  }
+}

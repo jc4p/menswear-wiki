@@ -1,0 +1,546 @@
+{
+  "id": "m-1942-paratrooper-trousers",
+  "name": "M-1942 Paratrooper Trousers",
+  "aka": [
+    "M42 jump trousers",
+    "M42 jump pants",
+    "Trousers, Parachute Jumper",
+    "jump pants",
+    "paratrooper pants",
+    "M-42 trousers"
+  ],
+  "category": "trousers",
+  "type": "military-trousers",
+  "lineage": [
+    "military",
+    "airborne"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "heritage"
+  ],
+  "length": "full",
+  "formality": 1,
+  "summary": "Olive drab cotton twill trousers made for US paratroopers in 1942: a big bellows pocket high on each thigh and a leg that narrows hard to the ankle. Usually named the first American cargo pant, and still the best-proportioned one, because the taper keeps the pockets from turning the leg into a sack.",
+  "era": {
+    "start_year": 1942,
+    "end_year": 1944,
+    "text": "Made standard in 1942 with the matching jump coat. Stanton notes that they stayed standard apart from steps taken in March 1943 to strengthen the leg pockets. Paratroopers wore them in North Africa, Sicily, Italy and Normandy. The 101st Airborne handed theirs in after Normandy and switched to the M-1943 uniform. The 504th PIR still wore them for the Holland jump in September 1944, probably their last wear by a whole unit in combat. Reproductions are still made for reenactors and collectors.",
+    "sources": [
+      "stanton-uniforms",
+      "bando-uniforms"
+    ],
+    "confidence": "secondary"
+  },
+  "origin": {
+    "text": "Designed for the US Army's new parachute troops by William P. Yarborough. As test officer for the Provisional Parachute Group in 1941 he also designed the jump boot and the parachutist badge. Stanton names Capt. Charles Billingslea and Capt. James Bassett alongside him. It replaced two earlier test designs that never saw combat: a one-piece coverall, and the M-1941 suit, whose single-snap pockets were too small. The new two-piece suit spread the load between a four-pocket coat and trousers with big thigh pockets.",
+    "sources": [
+      "wiki-yarborough",
+      "stanton-uniforms",
+      "baldwin-cargo",
+      "cabourn-military-trousers"
+    ],
+    "confidence": "secondary",
+    "note": "Sources give Yarborough's rank at the time as captain (Baldwin), major or lieutenant colonel (Bando, retailers). Wikipedia dates his design work to 1941, as test officer, and says he was a major by July 1942."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Jumping into combat with a full load and fighting for days with no resupply. Each thigh pocket was sized to the job: Baldwin says it would take three K-ration meal boxes. The 509th's packing lists put K-rations, washing kit and socks in the leg pockets. The leg tapered towards the ankle, and the trousers were worn with jump boots instead of the infantry's low shoes and canvas leggings.",
+    "sources": [
+      "baldwin-cargo",
+      "geronimo-509-m42",
+      "wpg-m42",
+      "wiki-us-army-ww2-uniforms"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 50,
+    "max_f": 85,
+    "note": "Mid-weight cotton twill with no lining. It's comfortable from about 60 to 85 °F and breathes well in summer. Below 60 °F wind cuts through it. Down to about 50 °F wear long johns underneath. Below that, change to wool or a lined trouser."
+  },
+  "components": {
+    "closure": [
+      "button-fly"
+    ],
+    "pocket": [
+      "cargo-pocket",
+      "bellows-flap-pocket",
+      "slant-pocket"
+    ],
+    "fabric": [
+      "cotton-twill"
+    ],
+    "hem": [],
+    "waistband": [
+      "belt-loops",
+      "suspender-buttons"
+    ],
+    "leg": [
+      "tapered-leg"
+    ],
+    "detail": [
+      "canvas-reinforcement-patches",
+      "cargo-tie-down-tapes"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Standard (unreinforced)",
+      "years": "1942-1944",
+      "differences": "As issued: plain cotton twill throughout. The thigh pockets are bellowed on three sides, with an inverted box pleat down the middle and a flap closed by two snaps. The cloth started out a brownish olive drab (OD No. 3) and faded to khaki with sun and washing. Below the waist it is an ordinary trouser: a button fly, side slash pockets, belt loops and buttons for suspenders.",
+      "sources": [
+        "baldwin-cargo",
+        "geronimo-509-m42",
+        "bando-uniforms",
+        "wwii-impressions-qm",
+        "toppots-m42-repro"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Field-modified (509th, 1942-43)",
+      "years": "1942-1943",
+      "differences": "The 509th Parachute Infantry Battalion, the first US paratroopers sent overseas, hand-stitched white parachute cord round the edges of the cargo pockets so they wouldn't blow out when the chute opened. They also added their own leg ties, and some painted camouflage onto the suit with olive drab vehicle paint. There was no standard, so every pair is different.",
+      "sources": [
+        "geronimo-509-m42"
+      ],
+      "confidence": "primary",
+      "swatch": []
+    },
+    {
+      "name": "Rigger-reinforced 'Normandy' version",
+      "years": "1944",
+      "differences": "Before D-Day, parachute riggers in England sewed treated canvas around the cargo pockets and over the knees, and added webbing tapes at the inseam that tie round each pocket. Many of these suits were also soaked in CC-2 anti-gas chemical. The canvas is darker green when new and fades to slate grey.",
+      "sources": [
+        "bando-uniforms",
+        "baldwin-cargo"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Reproductions",
+      "years": "1990s-present",
+      "differences": "Originals are rare. Reenactor suppliers make close copies in OD No. 3 cotton twill, in plain and canvas-reinforced versions: WWII Impressions makes both, and What Price Glory copies the original bar tacks and double-needle seams.",
+      "sources": [
+        "wwii-impressions-qm",
+        "wpg-m42"
+      ],
+      "confidence": "primary",
+      "note": "Corrected: Buzz Rickson's makes the M-42 jump coat (Lot BR14830) but its catalog shows no matching trousers, and At The Front could not be confirmed, so both were dropped.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1942-1944",
+      "scene": "Airborne elite dress",
+      "text": "With the jump boots, the M-42 suit set paratroopers apart from the rest of the infantry, who wore low shoes and canvas leggings. Troopers made it their own with stitched pockets, painted camouflage and rigger patches. Some men hid a set in their barracks bags rather than hand it in for the M-1943 uniform.",
+      "sources": [
+        "wiki-us-army-ww2-uniforms",
+        "bando-uniforms",
+        "geronimo-509-m42"
+      ],
+      "confidence": "secondary",
+      "who": "Airborne elite dress",
+      "short": "With jump boots, it set paratroopers apart; some hid a set rather than hand it in."
+    },
+    {
+      "decades": "1950s-1970s",
+      "scene": "Army surplus stores",
+      "text": "After the war, surplus shops in Britain and the US sold cheap olive drab cotton to climbers, hikers, campers, hunters and fishermen. Most surplus cargos were later patterns, though, because the M-42s were withdrawn in 1944.",
+      "sources": [
+        "cabourn-military-trousers",
+        "bando-uniforms"
+      ],
+      "confidence": "secondary",
+      "who": "Army surplus stores",
+      "short": "Cheap olive drab for hikers and campers, though most surplus cargos were later patterns."
+    },
+    {
+      "decades": "1980s-2000s",
+      "scene": "Cargo pants in hip-hop, skate, rave and the mall",
+      "text": "Skaters, hip-hop artists and ravers took up the cargo pant the M-42 started, usually in baggier cuts, not the jump trouser itself. Designers including Helmut Lang and Jun Takahashi took it to the runway. By the late 1990s and early 2000s cargos were cheap, ubiquitous mall wear.",
+      "sources": [
+        "analogshift-cargo"
+      ],
+      "confidence": "secondary",
+      "who": "Hip-hop, skate, rave, the mall",
+      "short": "Skaters, rappers and ravers took up baggier cargos; by the early 2000s they were mall wear."
+    },
+    {
+      "decades": "1990s-2000s",
+      "scene": "Saving Private Ryan, Band of Brothers and the collector boom",
+      "text": "Saving Private Ryan (1998) and Band of Brothers (2001) showed the rigger-reinforced suit to a mass audience. Collector Mark Bando writes that prices for original airborne items tripled and that fakes flooded the market.",
+      "sources": [
+        "bando-uniforms",
+        "baldwin-cargo"
+      ],
+      "confidence": "secondary",
+      "who": "War films and collectors",
+      "short": "Saving Private Ryan and Band of Brothers showed the rigger suit; Bando says prices tripled."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage menswear and the cargo revival",
+      "text": "Menswear writers pointed readers to reenactor copies of the jump suit as everyday clothes. When cargos came back in the 2020s, some designer versions used drawstring hems and button-flap cargo pockets on a cut Analog:Shift calls indebted to airborne and jungle fatigues.",
+      "sources": [
+        "pto-m42",
+        "analogshift-cargo"
+      ],
+      "confidence": "secondary",
+      "who": "Heritage menswear, cargo revival",
+      "short": "Writers suggested reenactor copies for every day; Analog:Shift tied some 2020s cargos to airborne cuts."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "british-battledress-trousers",
+      "relation": "sibling",
+      "note": "The 1938 British battledress trousers already had a roomy map pocket above the left knee. Analog:Shift credits them as one of the earliest recognisable cargo trousers, with the American paratrooper trousers following.",
+      "sources": [
+        "cabourn-military-trousers",
+        "analogshift-cargo"
+      ]
+    },
+    {
+      "garment_id": "m-1943-field-trousers",
+      "relation": "successor",
+      "note": "From mid-1944 the M-1943 cotton field uniform replaced the M-42 for paratroopers. Its trousers were issued without cargo pockets, so riggers sewed canvas ones on.",
+      "sources": [
+        "baldwin-cargo",
+        "bando-uniforms"
+      ]
+    },
+    {
+      "garment_id": "jungle-fatigue-trousers",
+      "relation": "inspired",
+      "note": "The Imperial War Museum says the 1963 Tropical Combat Uniform was 'based closely on the design of the M-1942 Parachutist Uniform': cotton poplin trousers with large bellows thigh pockets.",
+      "sources": [
+        "iwm-tcu"
+      ]
+    },
+    {
+      "garment_id": "m-65-field-trousers",
+      "relation": "inspired",
+      "note": "Later US field trousers kept the flapped thigh cargo pocket that started on the jump trousers.",
+      "sources": [
+        "baldwin-cargo"
+      ]
+    },
+    {
+      "garment_id": "bdu-trousers",
+      "relation": "inspired",
+      "note": "Baldwin traces the BDU's cargo pocket back through the M-1951 and M-1965 field trousers to the M-1942 pocket.",
+      "sources": [
+        "baldwin-cargo"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "m-1943-field-trousers",
+      "how_to_tell_apart": "The M-42 is khaki-olive cotton twill with built-in bellows thigh pockets closed by two snaps. Airborne M-1943 trousers are green cotton sateen, and their thigh pockets are treated canvas sewn on by riggers, which often faded to a different shade from the trousers.",
+      "sources": [
+        "bando-uniforms",
+        "baldwin-cargo"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Green cotton sateen**, with rigger-sewn canvas thigh pockets, often faded to another shade."
+    },
+    {
+      "garment_id": "bdu-trousers",
+      "how_to_tell_apart": "BDU trousers are usually woodland camouflage in NYCO twill or ripstop, with narrow two-button cargo flaps over a knife-pleated pocket. The M-42 is plain olive drab cotton twill with wide two-snap flaps over a pocket with an inverted box pleat.",
+      "sources": [
+        "baldwin-cargo",
+        "wiki-us-army-ww2-uniforms"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Woodland camouflage**, with narrow two-button flaps on knife-pleated pockets.",
+      "tell_component": "cargo-pocket"
+    },
+    {
+      "garment_id": "jungle-fatigue-trousers",
+      "how_to_tell_apart": "Jungle trousers are thin poplin in OG-107 green or ERDL camouflage, with a zip fly, waist adjuster straps and, on later types, concealed buttons on the cargo flaps. The M-42 is heavier khaki-olive twill with a button fly and exposed snaps.",
+      "sources": [
+        "iwm-tcu",
+        "wwii-impressions-qm"
+      ],
+      "confidence": "primary",
+      "tell_short": "**Thin poplin**, with waist adjuster straps and a zip fly.",
+      "tell_component": "side-adjusters"
+    },
+    {
+      "garment_id": "parachute-pants",
+      "how_to_tell_apart": "The names are close but the clothes aren't. The 'parachute' in 1980s parachute pants refers to their nylon cloth, not to airborne gear. Paratrooper pants are matte cotton twill cargo trousers like the M-42.",
+      "sources": [
+        "wiki-parachute-pants"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Shiny nylon**: the 'parachute' is the cloth, not airborne gear."
+    }
+  ],
+  "notable_makers": [
+    "WWII Impressions",
+    "What Price Glory"
+  ],
+  "sources": [
+    {
+      "key": "stanton-uniforms",
+      "kind": "book",
+      "title": "Shelby L. Stanton, U.S. Army Uniforms of World War II (Stackpole, 1994), p. 194",
+      "url": "https://books.google.com/books?id=nXva3Z9_9IQC&q=Stanton+Coat%2C+Parachute+Jumper+1942+standard"
+    },
+    {
+      "key": "wiki-yarborough",
+      "kind": "writeup",
+      "title": "William P. Yarborough (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/William_P._Yarborough"
+    },
+    {
+      "key": "baldwin-cargo",
+      "kind": "writeup",
+      "title": "The Baldwin Articles: Cargo Pockets (Soldier Systems Daily, 2016)",
+      "url": "https://soldiersystems.net/2016/12/05/the-baldwin-articles-cargo-pockets/"
+    },
+    {
+      "key": "geronimo-509-m42",
+      "kind": "archive",
+      "title": "M42 Coat and Trousers, Parachute Jumper, Modified for Operation TORCH (509th Parachute Infantry Battalion association, with 1942 period photos)",
+      "url": "https://www.509thgeronimo.org/uniforms/m42northafrica/m42northafrica.html"
+    },
+    {
+      "key": "bando-uniforms",
+      "kind": "writeup",
+      "title": "Mark Bando, 101st Airborne WW2 uniforms (collector and 101st historian)",
+      "url": "https://101airborneww2.com/uniforms.html"
+    },
+    {
+      "key": "iwm-tcu",
+      "kind": "museum",
+      "title": "Trousers, Combat, Tropical (Type III, Class 1): US Army (Imperial War Museums)",
+      "url": "https://www.iwm.org.uk/collections/item/object/30150059"
+    },
+    {
+      "key": "cabourn-military-trousers",
+      "kind": "writeup",
+      "title": "In Depth: A Potted History of Military Trousers and Cargo Pants (Nigel Cabourn journal, 2020)",
+      "url": "https://www.cabourn.com/blogs/journal/a-potted-history-of-military-trousers-and-cargo-pants"
+    },
+    {
+      "key": "analogshift-cargo",
+      "kind": "writeup",
+      "title": "A Brief History of Cargo Pants, Oren Hartov (Analog:Shift, 2026)",
+      "url": "https://www.analogshift.com/blogs/transmissions/cargo-pants-history"
+    },
+    {
+      "key": "pto-m42",
+      "kind": "writeup",
+      "title": "The M-42 'Jump Jacket', Jesse Thorn (Put This On, 2015)",
+      "url": "https://www.putthison.com/?p=7619"
+    },
+    {
+      "key": "wwii-impressions-qm",
+      "kind": "maker",
+      "title": "Trousers, Jumper, Parachute, QM (WWII Impressions reproduction)",
+      "url": "https://www.wwiiimpressions.com/products/756"
+    },
+    {
+      "key": "wpg-m42",
+      "kind": "maker",
+      "title": "US M42 Paratrooper Trousers (What Price Glory reproduction)",
+      "url": "https://onlinemilitaria.com/products/2308-us-m42-paratrooper-trousers/"
+    },
+    {
+      "key": "wiki-us-army-ww2-uniforms",
+      "kind": "writeup",
+      "title": "United States Army uniforms in World War II: paratrooper uniform (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_States_Army_uniforms_in_World_War_II"
+    },
+    {
+      "key": "wiki-parachute-pants",
+      "kind": "writeup",
+      "title": "Parachute pants (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Parachute_pants"
+    },
+    {
+      "key": "toppots-m42-repro",
+      "kind": "retailer",
+      "title": "WWII US Army reproduction M1942 paratrooper trousers, Trousers, Parachute Jumper (Toppots listing)",
+      "url": "https://toppots.net/products/wwii-us-army-reproduction-m1942-cotton-enlisted-paratrooper-combat-uniform-airborne-pants-trousers-parachute-jumper-m1942"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "The US Army's new parachute troops needed a uniform they could jump in and then fight in for days with no resupply[^baldwin-cargo][^stanton-uniforms]. Two test designs, a one-piece coverall and the M-1941 suit with its small single-snap pockets, never saw combat[^stanton-uniforms][^baldwin-cargo]. William P. Yarborough, test officer for the Provisional Parachute Group, led the fix, with Stanton naming Capt. Charles Billingslea and Capt. James Bassett alongside him; sources disagree on Yarborough's own rank[^wiki-yarborough][^stanton-uniforms]. Made standard in 1942, the trousers had a bellows pocket on each thigh big enough, Baldwin says, for three K-ration boxes, and a leg tapered to tuck into jump boots[^stanton-uniforms][^baldwin-cargo].\n\nParatroopers wore them in North Africa, Sicily, Italy and Normandy[^stanton-uniforms][^geronimo-509-m42]. The 509th stitched parachute cord round the pockets, and before D-Day riggers sewed canvas over pockets and knees[^geronimo-509-m42][^bando-uniforms]. With the boots, the suit set its wearers apart from the rest of the infantry[^wiki-us-army-ww2-uniforms]. It went after Normandy, though the 504th still wore it into Holland in September 1944[^bando-uniforms].\n\nThe thigh pocket outlived it. Later US field trousers kept it, and the 1963 tropical uniform was based closely on the design[^baldwin-cargo][^iwm-tcu]. Surplus olive drab then reached hikers and campers, and cargos later reached skaters and ravers[^cabourn-military-trousers][^analogshift-cargo].",
+    "fit": "Get the taper right: full through the seat and thigh, then narrowing hard to the ankle. That shape keeps the pockets looking purposeful instead of bulky. Lose it and you have an ordinary baggy cargo. Wear them at the natural waist so the pockets sit on the upper thigh; slung low, the pockets slide towards the knee and the trousers look slack.\n\nPick one length and commit. Long enough to blouse or stack over a boot, or cropped clean at the ankle with no break over a low shoe. A slimmer modern cut works well as long as the thigh keeps enough room for the pocket to hang flat. Keep the pockets near-empty in daily wear; a loaded pocket pulls the leg sideways and kills the line.",
+    "wearing": "Buy faded khaki-olive twill, not a fresh dark green: the washed-out colour makes them look like clothes rather than kit. Above them, go plain and close-fitting so the pockets are the only detail: a white [[navy-issue-t-shirt]] or [[pocket-tee]], a [[waffle-thermal]], a grey [[russell-crewneck-sweatshirt]], a [[us-navy-chambray-shirt]]. For a jacket, an [[m-43-field-jacket]] or [[ma-1]] is the best match, a [[chore-coat]] the best way to make them less military. Never the matching olive jump coat they were issued with. Anything with more pockets on top, or anything tailored, is wrong.\n\nThe boot is the right shoe: a [[jump-boot]] first, then a [[tanker-boot]] or [[moc-toe-work-boot]], with the hem bloused or stacked on top. For a cropped pair, a [[canvas-high-top]] or [[plimsoll]] is best. Chunky running shoes are too heavy at the exact point the leg narrows. Roughout and oiled leather suit the twill; polished dress leather does not.",
+    "keep": [
+      "The taper: full thigh, narrow ankle. Without it they're generic cargos.",
+      "A large bellows pocket with a snapped flap on each thigh, set high.",
+      "Mid-weight cotton twill in olive drab, best faded towards khaki.",
+      "A plain trouser front under the cargo pockets: slant hip pockets and belt loops, nothing extra."
+    ],
+    "fine_to_change": [
+      "A zip fly instead of buttons.",
+      "Canvas patches over the knees and pockets, or none: both appeared on issue suits.",
+      "A slimmer seat and thigh, as long as the pocket still hangs flat.",
+      "A cropped ankle length for wearing with low shoes.",
+      "Stone, black or navy instead of olive; garment-dyeing for an early faded look.",
+      "Modern snaps or hidden buttons on the pocket flaps."
+    ],
+    "no_longer": [
+      "A straight, roomy leg with six pockets and drawcord hems makes it [[bdu-trousers]] or [[m-65-field-trousers]].",
+      "Thin poplin or ripstop with side waist adjusters makes it closer to [[jungle-fatigue-trousers]].",
+      "A single flapped map pocket on the left thigh in wool makes it [[british-battledress-trousers]].",
+      "Shiny nylon and zips everywhere make it [[parachute-pants]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "M-1942 Paratrooper Trousers",
+      "card_line": "WWII paratrooper cargo trousers: high bellows pockets and a hard taper.",
+      "hero_mode": "rings",
+      "origin_short": "Designed by William P. Yarborough for the US Army's new parachute troops and made standard in 1942: a bellows pocket high on each thigh and a leg tapered to tuck into jump boots.",
+      "wear_short": "Usually named the first American cargo pant, and still the best-proportioned. Keep the taper, buy faded khaki-olive, go plain on top and wear boots.",
+      "formality_note": "Rugged casual with plain tees and field jackets, nothing tailored.",
+      "weather_note": "Comfortable from about 60 to 85°F; long johns down to 50°F.",
+      "third_fact_note": "Full through the seat and thigh, then narrowing hard to the ankle.",
+      "era_note": "US paratroopers got them in 1942, and makers still reproduce them.",
+      "fit_rule": "Full seat and thigh, narrowing hard to the ankle, worn at the natural waist so the pockets sit high.",
+      "wearing_rule": "Faded khaki-olive, plain close-fitting tops, and boots with the hem bloused or stacked.",
+      "buying_rule": "Without the taper, high snapped thigh pockets and olive twill they are generic cargos.",
+      "signature": "**A bellows pocket high on each thigh**, over a hard taper.",
+      "anatomy": [
+        {
+          "component_id": "bellows-flap-pocket",
+          "label": "Thigh bellows pockets",
+          "note": "Bellowed on three sides, with a box pleat and a two-snap flap. Baldwin says three K-ration boxes fit."
+        },
+        {
+          "component_id": "canvas-reinforcement-patches",
+          "label": "Rigger canvas patches",
+          "note": "Sewn over pockets and knees in England before D-Day. Patches or none: both appeared on issue suits."
+        },
+        {
+          "component_id": "cargo-tie-down-tapes",
+          "label": "Pocket tie-downs",
+          "note": "Webbing tapes at the inseam that tie round each pocket, added by the riggers."
+        },
+        {
+          "component_id": "slant-pocket",
+          "label": "Slant hip pockets",
+          "note": "Below the waist it's an ordinary trouser: slant pockets and belt loops, nothing extra."
+        },
+        {
+          "component_id": "suspender-buttons",
+          "label": "Suspender buttons",
+          "note": "On the waistband, as issued, alongside the belt loops."
+        },
+        {
+          "component_id": "button-fly",
+          "label": "Button fly",
+          "note": "As issued. A zip fly instead is fine."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Full thigh, narrow ankle",
+          "at": {
+            "view": 0,
+            "point": [
+              320,
+              470
+            ]
+          }
+        },
+        {
+          "label": "Pockets on the upper thigh",
+          "component_id": "bellows-flap-pocket"
+        },
+        {
+          "label": "Worn at the natural waist",
+          "component_id": "belt-loops"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "Plain and close-fitting: a white [[navy-issue-t-shirt]] or [[pocket-tee]], a [[waffle-thermal]], a grey [[russell-crewneck-sweatshirt]] or a [[us-navy-chambray-shirt]].",
+          "avoid": "Anything with more pockets on top, or anything tailored."
+        },
+        {
+          "slot": "Jacket",
+          "works": "An [[m-43-field-jacket]] or [[ma-1]] is the best match; a [[chore-coat]] makes them less military.",
+          "avoid": "The matching olive jump coat they were issued with."
+        },
+        {
+          "slot": "Shoes",
+          "works": "A [[jump-boot]] first, then a [[tanker-boot]] or [[moc-toe-work-boot]]; with a cropped pair, a [[canvas-high-top]] or [[plimsoll]].",
+          "avoid": "Chunky running shoes, too heavy where the leg narrows, or polished dress leather."
+        },
+        {
+          "slot": "Length & break",
+          "works": "Long enough to blouse or stack over a boot, or cropped clean at the ankle with no break over a low shoe.",
+          "avoid": "Somewhere in between. Pick one length and commit."
+        },
+        {
+          "slot": "Colour",
+          "works": "Faded khaki-olive first; stone, black or navy are fine too.",
+          "avoid": "A fresh dark green, which looks like kit rather than clothes."
+        }
+      ],
+      "outfit": [
+        "navy-issue-t-shirt",
+        "m-43-field-jacket",
+        "jump-boot"
+      ],
+      "variants_tell": "Canvas patches over knees and pockets appear on some issue suits, cord-edged pockets on the 509th's.",
+      "timeline_origin": {
+        "who": "William P. Yarborough, US Army",
+        "short": "Made standard in 1942 with the jump coat; handed in for the M-1943 uniform after Normandy."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "The hard taper stops pockets making the leg a sack."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "jump-boot",
+      "note": "US paratroopers, 1942-1944: the jump trousers were worn with jump boots instead of the infantry's low shoes and canvas leggings.",
+      "sources": [
+        "wiki-us-army-ww2-uniforms",
+        "bando-uniforms"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "m-1942-paratrooper-jacket",
+      "note": "US paratroopers, 1942-1944: issued as a suit with the four-pocket jump coat, and both were rigger-reinforced before Normandy. Reenactor makers still sell the coat and trousers as a pair.",
+      "sources": [
+        "wiki-us-army-ww2-uniforms",
+        "geronimo-509-m42",
+        "wwii-impressions-qm",
+        "pto-m42"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "double-buckle-boot",
+      "note": "US paratroopers, mid-1944 to 1945: when jump boots were recalled, some troopers wore their M-42s with the two-buckle combat boot, a mix Bando calls ugly.",
+      "sources": [
+        "bando-uniforms"
+      ],
+      "confidence": "secondary"
+    }
+  ]
+}

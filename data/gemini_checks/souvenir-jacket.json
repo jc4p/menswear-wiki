@@ -1,0 +1,69 @@
+{
+  "garment_id": "souvenir-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:21:44+00:00",
+  "seconds": 74.5,
+  "usage": {
+    "prompt": 1270,
+    "output": 2708,
+    "thinking": 6231
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Peer-reviewed scholarship (Elizabeth Kramer, 2020; Sarah Cheang & Elizabeth Kramer, 2021; Cambridge Global History of Fashion, 2023) confirms that sukajan originated in Occupied Japan (1945–52) for US servicemen, expanded to overseas bases for later conflicts, and entered Japanese youth fashion in the 1960s (bolstered by the 1961 film Pigs and Battleships). The 1946 'YOKOSUKA Dragon' (attributed to Toyo Enterprise's archive and exhibited at the Yokosuka Museum of Art in 2022) and Yokochi Hiromichi's 1949 jacket (Nippon.com) are accurately qualified as maker/collector datings rather than independent archival dates, and both Toyo Enterprise and Dobuita Street shops (such as Mikasa, opened 1950) remain active.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Rethinking Fashion Globalization (Sarah Cheang & Elizabeth Kramer, Bloomsbury, 2021 — RCA Research Repository)",
+          "url": "https://researchonline.rca.ac.uk/6082/1/03.chapter.Cheang%26Kramer%20%20.pdf",
+          "kind": "book",
+          "says": "Sukajan were originally created by the Japanese as souvenirs for American troops in Occupied Japan (1945–52), spread to military bases worldwide for later tours of duty, and gained lasting fashion popularity in Japanese and overseas subcultures from the 1960s onward."
+        },
+        {
+          "title": "Casualwear and Its Birth in Japan (Chapter 39) - The Cambridge Global History of Fashion (2023)",
+          "url": "https://www.cambridge.org/core/books/cambridge-global-history-of-fashion/casualwear-and-its-birth-in-japan/47168084F34A9EA8B2F14648BA6CD4D9",
+          "kind": "book",
+          "says": "Notes that in the mid-1960s the souvenir jacket (sukajan) became mainstream in Japan, especially after being worn by the main character in the 1961 film Buta to Gunkan (Pigs and Battleships)."
+        },
+        {
+          "title": "Exploring the History of Souvenir Jacket Sukajan in Yokosuka - Tokyo Art Beat",
+          "url": "https://www.tokyoartbeat.com/en/articles/-/exploring-the-history-of-souvenir-jacket-sukajan-in-yokosuka",
+          "kind": "writeup",
+          "says": "Reports on the Yokosuka Museum of Art's 2022 'Pride of Yokosuka' exhibition featuring about 140 vintage jackets from Tailor Toyo's collection, including the one-of-a-kind 'YOKOSUKA Dragon' dated to 1946."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Academic sources (Kramer, 2020; Cheang & Kramer, 2021) confirm that Kosho & Co. scaled up production using former kimono-industry craftspeople in Kiryu and Ashikaga, while treating the Ginza employee invention story and the 95% 1950s market-share figure as Toyo Enterprise's own company history; no independent source settles whether Yokosuka custom tailors or Kosho & Co. came first. Moreover, the claim that Kosho supplied them 'under the Tailor Toyo label' in the 1950s is anachronistic: Toyo Enterprise was only founded in 1965 as Kosho & Co.'s successor, and 1950s jackets were supplied under the Kosho & Co. name.",
+      "suggested_text": "Made by Japanese tailors, embroiderers and traders for American occupation troops, who wanted souvenirs with Japanese designs. Two stories compete, and no independent record settles who was first. In Yokosuka, servicemen from the US naval base had local tailors on Dobuita Street embroider their own jackets or make new ones to order. Toyo Enterprise's corporate history says an employee of its predecessor, the trading firm Kosho & Co., came up with the jacket after watching GIs buy kimonos at street stalls in Ginza. Kosho had the embroidery done by kimono craftsmen in Kiryu and Ashikaga, sold the jackets at stalls and then through base PXs across Japan and abroad, and by its own unverified account supplied 95% of them in the 1950s—under the Kosho & Co. name, before Toyo Enterprise succeeded the firm in 1965 and later launched the Tailor Toyo label.",
+      "evidence": [
+        {
+          "title": "New Vintage – New History? The Sukajan (Souvenir Jacket) and Its Fashionable Reproduction (Elizabeth Kramer, International Journal of Fashion Studies, 2020)",
+          "url": "https://researchportal.northumbria.ac.uk/files/23997035/Kramer_Sukajan_New_Vintage_New_History_Oct_19_revision.pdf",
+          "kind": "archive",
+          "says": "Attributes the story of a Kosho & Co. employee creating an embroidered baseball-style souvenir jacket for street stalls and military post exchanges explicitly to Kosho & Co. / Toyo Enterprise company history."
+        },
+        {
+          "title": "ABOUT US - TOYO ENTERPRISE",
+          "url": "https://www.toyo-enterprise.co.jp/aboutus/",
+          "kind": "maker",
+          "says": "States that Toyo Enterprise was established in 1965 as the successor to 1940s trading firm Kosho & Co., whose employee devised the embroidered souvenir jacket after seeing US officers at Ginza stalls and outsourced embroidery to artisans in Kiryu and Ashikaga."
+        },
+        {
+          "title": "About 'TAILOR TOYO' - TAILOR TOYO",
+          "url": "https://www.tailortoyo.jp/news/38/",
+          "kind": "maker",
+          "says": "Says souvenir jackets began when US servicemen had their own jackets embroidered at local merchants before commercialization at PXs, where predecessor Kosho & Co. increased its market share up to 95% by the 1950s."
+        }
+      ]
+    }
+  ]
+}

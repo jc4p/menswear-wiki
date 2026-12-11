@@ -1,0 +1,736 @@
+{
+  "garment_id": "track-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: stand collar, CF zip, 2 zip slash pockets, rib cuffs and waistband, unlined, contrast stripes/piping down sleeves, no chest logo. FLAG: entry's three-stripe side tape is an adidas trademark; stripes drawn as parallel tape lines down the sleeve - team lead to decide whether to reduce to generic piping",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          36,
+          157,
+          494,
+          843
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          160,
+          964,
+          843
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": true,
+        "status": "local",
+        "reason": "short upright collar around the neck opening in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              170,
+              330,
+              296
+            ],
+            "marker": [
+              298,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              201,
+              170,
+              329,
+              290
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              143,
+              350,
+              323
+            ],
+            "crop_garment": 0.727
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              172,
+              800,
+              244
+            ],
+            "marker": [
+              735,
+              206
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              671,
+              173,
+              799,
+              240
+            ],
+            "refined": true,
+            "crop": [
+              648,
+              118,
+              817,
+              298
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "full-length zipper running vertically down the center front from collar to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              236,
+              274,
+              799
+            ],
+            "marker": [
+              265,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              185,
+              434,
+              345,
+              604
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-slash-pocket",
+        "kind": "pocket",
+        "label": "Zip slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of angled hand pockets with zip closures on the lower front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              149,
+              555,
+              187,
+              696
+            ],
+            "marker": [
+              168,
+              625
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              88,
+              540,
+              248,
+              711
+            ],
+            "crop_garment": 0.993
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "closed zipper hides the interior construction",
+        "placements": []
+      },
+      {
+        "id": "tricot",
+        "kind": "fabric",
+        "label": "Tricot",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell nylon-shell / tricot / velour apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              340,
+              375,
+              480
+            ],
+            "marker": [
+              335,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              250,
+              319,
+              420,
+              501
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "nylon-shell",
+              "velour"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "nylon-shell",
+          "velour"
+        ]
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell nylon-shell / tricot / velour apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              340,
+              375,
+              480
+            ],
+            "marker": [
+              335,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              250,
+              319,
+              420,
+              501
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "tricot",
+              "velour"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "tricot",
+          "velour"
+        ]
+      },
+      {
+        "id": "velour",
+        "kind": "fabric",
+        "label": "Velour",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell nylon-shell / tricot / velour apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              340,
+              375,
+              480
+            ],
+            "marker": [
+              335,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              250,
+              319,
+              420,
+              501
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "tricot",
+              "nylon-shell"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "nylon-shell",
+          "tricot"
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical rib-knit cuffs at both wrists in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              47,
+              764,
+              109,
+              830
+            ],
+            "marker": [
+              77,
+              797
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              34,
+              682,
+              194,
+              852
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              517,
+              764,
+              579,
+              830
+            ],
+            "marker": [
+              547,
+              797
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              454,
+              667,
+              614,
+              837
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "elastic-cuff",
+        "kind": "cuff",
+        "label": "Elastic cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows knit rib cuffs rather than gathered elastic cuffs",
+        "placements": []
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical rib-knit waistband along the bottom hem in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              732,
+              227,
+              800
+            ],
+            "marker": [
+              182,
+              768
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              139,
+              734,
+              391,
+              799
+            ],
+            "refined": true,
+            "crop": [
+              103,
+              681,
+              263,
+              851
+            ],
+            "crop_garment": 0.606
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              692,
+              736,
+              778,
+              802
+            ],
+            "marker": [
+              735,
+              768
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              609,
+              734,
+              861,
+              799
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              684,
+              815,
+              854
+            ],
+            "crop_garment": 0.683,
+            "primary_reason": "anatomy close-up distinct from stand-collar, center-zip, zip-slash-pocket, knit-rib-cuff, three-stripe-side-tape"
+          }
+        ]
+      },
+      {
+        "id": "three-stripe-side-tape",
+        "kind": "detail",
+        "label": "Three-stripe side tape",
+        "visible": true,
+        "status": "local",
+        "reason": "contrasting striped side tape running from the collar down the outer sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              53,
+              220,
+              205,
+              767
+            ],
+            "marker": [
+              87,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              0,
+              352,
+              277,
+              648
+            ],
+            "crop_garment": 0.736
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              224,
+              682,
+              767
+            ],
+            "marker": [
+              557,
+              500
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              392,
+              277,
+              811,
+              723
+            ],
+            "crop_garment": 0.781
+          }
+        ]
+      },
+      {
+        "id": "embroidered-chest-logo",
+        "kind": "detail",
+        "label": "Embroidered chest logo",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no logo or emblem is drawn on the chest",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "windbreaker",
+        "tells": [
+          {
+            "feature": "stand collar (instead of a hood or windbreaker collar)",
+            "component_id": "stand-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              170,
+              329,
+              290
+            ],
+            "marker": [
+              298,
+              240
+            ],
+            "crop": [
+              182,
+              141,
+              348,
+              319
+            ],
+            "crop_garment": 0.716,
+            "crop_shared_with": [
+              "coach-jacket/upright stand collar (instead of a fold-down shirt collar)"
+            ]
+          },
+          {
+            "feature": "contrasting stripe tape running down the sleeves",
+            "component_id": "three-stripe-side-tape",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              53,
+              220,
+              205,
+              767
+            ],
+            "marker": [
+              87,
+              500
+            ],
+            "crop": [
+              0,
+              352,
+              277,
+              648
+            ],
+            "crop_garment": 0.736,
+            "crop_shared_with": [
+              "harrington-jacket/contrasting stripe tape running down the sleeves"
+            ]
+          },
+          {
+            "feature": "knit rib waistband (instead of an elastic waistband)",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              734,
+              391,
+              799
+            ],
+            "marker": [
+              182,
+              768
+            ],
+            "crop": [
+              153,
+              681,
+              313,
+              852
+            ],
+            "crop_garment": 0.686,
+            "crop_shared_with": [
+              "coach-jacket/rib-knit waistband hem (instead of a drawcord hem)"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "coach-jacket",
+        "tells": [
+          {
+            "feature": "center-front zipper (instead of snap closures)",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              236,
+              274,
+              799
+            ],
+            "marker": [
+              265,
+              480
+            ],
+            "crop": [
+              185,
+              434,
+              345,
+              604
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "upright stand collar (instead of a fold-down shirt collar)",
+            "component_id": "stand-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              201,
+              170,
+              329,
+              290
+            ],
+            "marker": [
+              298,
+              240
+            ],
+            "crop": [
+              182,
+              141,
+              348,
+              319
+            ],
+            "crop_garment": 0.716,
+            "crop_shared_with": [
+              "windbreaker/stand collar (instead of a hood or windbreaker collar)"
+            ]
+          },
+          {
+            "feature": "rib-knit waistband hem (instead of a drawcord hem)",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              734,
+              391,
+              799
+            ],
+            "marker": [
+              182,
+              768
+            ],
+            "crop": [
+              153,
+              681,
+              313,
+              852
+            ],
+            "crop_garment": 0.686,
+            "crop_shared_with": [
+              "windbreaker/knit rib waistband (instead of an elastic waistband)"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "harrington-jacket",
+        "tells": [
+          {
+            "feature": "contrasting stripe tape running down the sleeves",
+            "component_id": "three-stripe-side-tape",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              53,
+              220,
+              205,
+              767
+            ],
+            "marker": [
+              87,
+              500
+            ],
+            "crop": [
+              0,
+              352,
+              277,
+              648
+            ],
+            "crop_garment": 0.736,
+            "crop_shared_with": [
+              "windbreaker/contrasting stripe tape running down the sleeves"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 89.0,
+      "usage": {
+        "prompt": 4315,
+        "output": 1363,
+        "thinking": 11690
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy matte tricot over the whole jacket in one plain colour: body, sleeves, stand collar, and the ribbed cuffs and hem. White contrast stripes down each sleeve from collar to cuff, following the stripe lines already in the drawing, even and parallel. Zips as drawn, neutral. No logo.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy, black or bottle green in matte tricot, with white or cream stripes"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Dark and plain with contrast stripes is the safest"
+      }
+    ]
+  }
+}

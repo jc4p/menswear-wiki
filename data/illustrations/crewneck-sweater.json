@@ -1,0 +1,529 @@
+{
+  "garment_id": "crewneck-sweater",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: rib crew neck, saddle shoulders front and back, pullover, rib cuffs, rib waistband, no invented details.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          45,
+          110,
+          490,
+          892
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          509,
+          110,
+          955,
+          892
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "Round close-fitting neckline finished with a ribbed knit band",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              123,
+              335,
+              246
+            ],
+            "marker": [
+              268,
+              226
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              202,
+              125,
+              333,
+              245
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              62,
+              355,
+              311
+            ],
+            "crop_garment": 0.689
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              665,
+              123,
+              799,
+              177
+            ],
+            "marker": [
+              732,
+              156
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              667,
+              125,
+              797,
+              176
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              47,
+              812,
+              274
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "pullover",
+        "kind": "closure",
+        "label": "Pullover (no opening)",
+        "visible": true,
+        "status": "global",
+        "reason": "Unbroken front chest with no placket, buttons, or zipper opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              265,
+              325,
+              455
+            ],
+            "marker": [
+              268,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              181,
+              236,
+              354,
+              484
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "shetland-wool",
+        "kind": "fabric",
+        "label": "Shetland wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell fine-gauge-knit / shetland-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              500,
+              360,
+              710
+            ],
+            "marker": [
+              268,
+              605
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              147,
+              434,
+              388,
+              776
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "fine-gauge-knit"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "fine-gauge-knit"
+        ]
+      },
+      {
+        "id": "fine-gauge-knit",
+        "kind": "fabric",
+        "label": "Fine-gauge knit",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell fine-gauge-knit / shetland-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              500,
+              360,
+              710
+            ],
+            "marker": [
+              268,
+              605
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              147,
+              434,
+              388,
+              776
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "shetland-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "shetland-wool"
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed stretch-knit cuffs closing each sleeve wrist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              54,
+              785,
+              116,
+              875
+            ],
+            "marker": [
+              83,
+              832
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              31,
+              674,
+              191,
+              902
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              785,
+              580,
+              875
+            ],
+            "marker": [
+              548,
+              832
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              497,
+              674,
+              657,
+              902
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide rib-knit band finishing the bottom hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              228,
+              777,
+              308,
+              856
+            ],
+            "marker": [
+              268,
+              816
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              147,
+              772,
+              388,
+              853
+            ],
+            "refined": true,
+            "crop": [
+              188,
+              701,
+              348,
+              929
+            ],
+            "crop_garment": 0.666
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              692,
+              777,
+              772,
+              856
+            ],
+            "marker": [
+              732,
+              816
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              611,
+              772,
+              853,
+              853
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              701,
+              812,
+              929
+            ],
+            "crop_garment": 0.666
+          }
+        ]
+      },
+      {
+        "id": "saddle-shoulder",
+        "kind": "detail",
+        "label": "Saddle shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "Top of sleeve extends in a narrow stitched strip along the shoulder to the neck",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              131,
+              135,
+              212,
+              242
+            ],
+            "marker": [
+              172,
+              190
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              92,
+              92,
+              252,
+              320
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              595,
+              136,
+              678,
+              235
+            ],
+            "marker": [
+              636,
+              183
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              568,
+              81,
+              728,
+              308
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "russell-crewneck-sweatshirt",
+        "tells": []
+      },
+      {
+        "garment_id": "cricket-sweater",
+        "tells": [
+          {
+            "feature": "round ribbed crew neck instead of a V-neck",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              125,
+              333,
+              245
+            ],
+            "marker": [
+              268,
+              226
+            ],
+            "crop": [
+              182,
+              64,
+              353,
+              306
+            ],
+            "crop_garment": 0.692
+          },
+          {
+            "feature": "plain flat knit body without cable-knit pattern",
+            "component_id": "shetland-wool",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              500,
+              360,
+              710
+            ],
+            "marker": [
+              268,
+              605
+            ],
+            "crop": [
+              147,
+              434,
+              388,
+              776
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "aran-sweater/plain flat knit body without raised cable-knit columns"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "aran-sweater",
+        "tells": [
+          {
+            "feature": "plain flat knit body without raised cable-knit columns",
+            "component_id": "shetland-wool",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              500,
+              360,
+              710
+            ],
+            "marker": [
+              268,
+              605
+            ],
+            "crop": [
+              147,
+              434,
+              388,
+              776
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "cricket-sweater/plain flat knit body without cable-knit pattern"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 73.6,
+      "usage": {
+        "prompt": 4215,
+        "output": 937,
+        "thinking": 10225
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy Shetland wool over the whole sweater: body, sleeves, saddle shoulder strips, the rib crew neck, rib cuffs and rib hem all the same navy, with a slightly heathered, mixed-fibre depth rather than a flat solid. No pattern, no logo. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "a mid-weight crew in navy or heather grey"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a navy or heather-grey Shetland"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Heathered colours beat flat solids here"
+      }
+    ]
+  }
+}

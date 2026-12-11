@@ -1,0 +1,135 @@
+{
+  "garment_id": "henley",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:50:17+00:00",
+  "seconds": 115.4,
+  "usage": {
+    "prompt": 1561,
+    "output": 5138,
+    "thinking": 8111
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 5,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Merriam-Webster dates the first known use of 'Henley' to 1889 and applies it to the buttoned-placket pullover, while an 1891 American newspaper (Sumner Gazette) also mentions a 'Henley shirt' in a men's furnishing context without describing its construction. V&A collection records confirm machine-knitted silk men's vests were worn in the 1880s–1890s, but no canonical primary source was found resolving exactly when the name transferred from the 1889 woven boating shirt to the knit placket undershirt.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "HENLEY Definition & Meaning - Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/Henley",
+          "kind": "writeup",
+          "says": "Dates the first known use of 'Henley' (or 'Henley shirt') to 1889, defining it as a lightweight pullover shirt with a ribbed collar and buttoned vertical neck opening."
+        },
+        {
+          "title": "The bottom line: underwear revealed - Victoria and Albert Museum",
+          "url": "https://www.vam.ac.uk/articles/underwear-revealed",
+          "kind": "museum",
+          "says": "Documents late-19th-century machine-knitted silk men's vests in the V&A collection (such as an 1890s Doucet Jeune knitted silk vest)."
+        },
+        {
+          "title": "Sumner Gazette Newspaper Archives, Oct 15, 1891, p. 2",
+          "url": "https://newspaperarchive.com/sumner-gazette-oct-15-1891-p-2/",
+          "kind": "archive",
+          "says": "Period newspaper reference from October 1891 mentioning a 'Henley shirt' in a men's furnishing shop dialogue alongside neckties."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Secondary menswear accounts (such as Heddels and Ivy Style) state that the collarless Victorian undervest became the standard racing uniform of rowers at the Henley Royal Regatta (founded 1839), whereas Merriam-Webster notes more cautiously only that the shirt 'resembles shirts traditionally worn by rowers.' No canonical 19th-century rowing record or museum source was found proving that Henley crews raced in the knit placket undershirt or that the name came directly from racing kit.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "HENLEY Definition & Meaning - Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/Henley",
+          "kind": "writeup",
+          "says": "Derives the name from Henley-on-Thames, site of the Henley Regatta, noting only that 'the shirt resembles shirts traditionally worn by rowers.'"
+        },
+        {
+          "title": "The History of the Henley Shirt - Rowing's Menswear Staple - Heddels",
+          "url": "https://www.heddels.com/2016/01/the-history-of-the-henley-shirt-rowing-menswear-staple/",
+          "kind": "writeup",
+          "says": "Repeats the modern account that 19th-century English undervests became the standard rowing uniform at Henley-on-Thames, citing a V&A 1880s undervest."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Waffle-knit thermal henley",
+      "verdict": "supported",
+      "finding": "Court and patent records (Jones Knitting Corp. v. Morgan, citing U.S. Patent No. 2,839,909 issued in 1958 to John E. Morgan) and U.S. military cold-weather underwear specifications (MIL-U-17611G and A-A-50378A) confirm that waffle-knit thermal fabric originated for insulating underwear using recessed cells to trap dead air. Maker and menswear sources (The Real McCoy's and Heddels) confirm that heritage brands including The Real McCoy's and The Flat Head sell waffle-knit thermal henleys as shirts.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Jones Knitting Corp. v. Morgan, 244 F. Supp. 235 (E.D. Pa. 1965) - Justia Law",
+          "url": "https://law.justia.com/cases/federal/district-courts/FSupp/244/235/1975481/",
+          "kind": "archive",
+          "says": "Documents U.S. Patent No. 2,839,909 (June 24, 1958) to John E. Morgan of J.E. Morgan Knitting Mills for circular-knit thermal underwear fabric 'embodying heat entrapping cell pockets.'"
+        },
+        {
+          "title": "Commercial Item Description A-A-50378A (Drawers, Extreme Cold Weather) / MIL-U-17611G",
+          "url": "https://quicksearch.dla.mil/WMX/Default.aspx?token=99158",
+          "kind": "spec",
+          "says": "Specifies 'knitted waffle-type cloth... with a series of broken ridges in both the length and width direction and on both fabric sides thus producing a dead air pocket construction' for cold-weather underwear."
+        },
+        {
+          "title": "WAFFLE THERMAL HENLEY UNDERSHIRT L/S - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/waffle-thermal-henley-undershirt-l-s_black",
+          "kind": "maker",
+          "says": "Lists The Real McCoy's Waffle Thermal Henley Undershirt L/S (style MC24122), alongside Heddels' listing of The Flat Head FN-THLH-004 Thermal L/S Henley."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Rib-knit 'union' henley",
+      "verdict": "supported",
+      "finding": "Museum examples (such as pre-WWII cotton henley undershirts in the U.S. Holocaust Memorial Museum collection) document the reinforced button-placket undershirt form, and The Real McCoy's product specification for its Joe McCoy 'Union Henley Undershirt L/S' confirms the rib-knit cotton body, contrast white cotton placket, and urea cat's-eye buttons modeled on pre-war American workers' undershirts.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "UNION HENLEY UNDERSHIRT L/S - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/union-henley-undershirt-l-s_-gray",
+          "kind": "maker",
+          "says": "Inspired by vintage henley shirts worn by pre-war U.S. union workers; made in plain rib cotton with a two-tone white cotton button placket and three urea cat's-eye buttons."
+        },
+        {
+          "title": "Long sleeved Henley undershirt brought to the US by a German Jewish refugee - USHMM",
+          "url": "https://portal.ehri-project.eu/units/us-005578-irn509498-irn515670",
+          "kind": "museum",
+          "says": "Pre-war heavy cotton collarless undershirt with ribbed cuffs and a reinforced center placket with three mother-of-pearl buttons."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1900s-40s American workwear underlayer",
+      "verdict": "contradicted",
+      "finding": "While knitted placket undershirts were standard early-20th-century underwear (produced by firms such as P.H. Hanes Knitting Co. from 1901–02) and are reproduced by Japanese heritage makers, claiming they were 'often in thermal knits' in the 1900s–1940s is anachronistic. Federal court records (Jones Knitting Corp. v. Morgan) and histories of J.E. Morgan Knitting Mills show that circular-knitted waffle thermal underwear was not developed and patented until the 1950s (U.S. Patent No. 2,839,909, 1958), before which winter undershirts were heavy cotton or wool knits.",
+      "suggested_text": "The knit placket shirt was ordinary underwear, worn under work shirts and overalls by factory and railroad workers in ribbed or flat-knit cotton and wool (waffle-knit thermal underwear was not developed until the 1950s). This pre-war work undershirt is the version Japanese repro makers copy today.",
+      "evidence": [
+        {
+          "title": "Jones Knitting Corp. v. Morgan, 244 F. Supp. 235 (E.D. Pa. 1965) - Justia Law",
+          "url": "https://law.justia.com/cases/federal/district-courts/FSupp/244/235/1975481/",
+          "kind": "archive",
+          "says": "Establishes that John E. Morgan's patent (No. 2,839,909) for circular-knit thermal fabric with heat-entrapping cell pockets was filed in 1957 and issued June 24, 1958."
+        },
+        {
+          "title": "John E. Morgan—A man of humble but generous means - Penn State Health News",
+          "url": "https://pennstatehealthnews.org/topics/john-e-morgan-a-man-of-humble-but-generous-means/",
+          "kind": "archive",
+          "says": "Notes that in the mid-1940s 'layering in heavy, uncomfortable wool was the only clothing option for staying warm in colder temperatures' until Morgan developed and patented the waffle stitch for thermal underwear."
+        },
+        {
+          "title": "T-shirt | Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/sports-and-everyday-life/fashion-and-clothing/clothing-jewelry-and-personal-adornment/t-shirt",
+          "kind": "book",
+          "says": "Notes that the P. H. Hanes Knitting Company, founded in 1901, introduced men's two-piece knitted underwear alongside union suits."
+        }
+      ]
+    }
+  ]
+}

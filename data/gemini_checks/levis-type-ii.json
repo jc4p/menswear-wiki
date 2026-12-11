@@ -1,0 +1,69 @@
+{
+  "garment_id": "levis-type-ii",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:41:01+00:00",
+  "seconds": 62.3,
+  "usage": {
+    "prompt": 1095,
+    "output": 2488,
+    "thinking": 4671
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Levi Strauss & Co. Historian Tracey Panek dates the Lot 507 (Type II) to 1953–1961 and specifies that the Lot 557 (Type III) first appeared in Levi's October–December 1961 catalog, which explains why secondary references such as Heddels place the changeover in 1962. The Museum at FIT's Denim: Fashion's Frontier exhibition also confirms the 1953 introduction of the 507. Saying the Type II was replaced 'around 1961-62' accurately reflects the late-1961 catalog debut and transition.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Trucker, or Non-Trucker? - Levi Strauss & Co",
+          "url": "https://www.levistrauss.com/2023/10/17/trucker-or-non-trucker/",
+          "kind": "maker",
+          "says": "Lot 507, also known as the Type II, followed Type I and was available to consumers between 1953 and 1961."
+        },
+        {
+          "title": "A Roundup of Truckers in the Levi's® Archives - Levi Strauss & Co",
+          "url": "https://www.levistrauss.com/2024/03/03/a-roundup-of-truckers-in-the-levis-archives/",
+          "kind": "maker",
+          "says": "The Lot 557 jacket (Type III) first appeared in Levi Strauss & Co.'s October–December 1961 catalog."
+        },
+        {
+          "title": "Denim: Fashion's Frontier - Museum at FIT",
+          "url": "https://exhibitions.fitnyc.edu/denim-fashions-frontier/",
+          "kind": "museum",
+          "says": "Levi Strauss & Co. debuted its denim jacket in 1905 (lot 506) and introduced its second jacket model, the 507, in 1953."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Original 507XX",
+      "verdict": "contradicted",
+      "finding": "The claim misplaces the Two Horse patch 'on the back of the waistband' (its location on jeans); on the 507XX jacket, the patch is sewn inside the back neck below the collar, as documented by vintage-denim guides such as California Vintage Buyers and Long John. Levi Strauss & Co.'s official historical timelines confirm that the leather patch was replaced by a heavy-duty card-stock ('leather-like') patch in the 1950s (late 1950s in the 501 timeline; mid-1950s in collector guides like Heddels), and Heddels and California Vintage Buyers confirm the buttoned side waist adjusters and minimal design changes during the 507XX's run.",
+      "suggested_text": "Rigid denim, two flapped chest pockets with pleats running down from them, and a buttoned tab at each side of the waistband in place of the Type I's back cinch. The design barely changed during its run. The main dating clue is the patch inside the back neck: early jackets have a leather 'Two Horse' patch that darkens and cracks, later ones a heavy card-stock ('paper' or 'leather-like') patch that stays tan and creases.",
+      "evidence": [
+        {
+          "title": "History of the Levi's® 501® Jeans - Levi Strauss & Co.",
+          "url": "https://www.levistrauss.com/wp-content/uploads/2014/01/History-of-Levis-501-Jeans.pdf",
+          "kind": "maker",
+          "says": "Late 1950s: the leather patch is replaced by a Two Horse patch made of heavy-duty card stock, known as the 'leather like,' due to rising costs and automatic washing machines."
+        },
+        {
+          "title": "How to Date and Value Vintage Levi's Type I, II, and III Denim Jackets - Heddels",
+          "url": "https://www.heddels.com/2016/10/how-to-date-and-value-vintage-levis-type-i-ii-and-iii-denim-jackets/",
+          "kind": "writeup",
+          "says": "Lists two flapped chest pockets, knife pleats, back waist tabs (no cinch-back), and a leather label on early editions replaced by a press-card label in the 1950s, noting the design did not vary significantly."
+        },
+        {
+          "title": "How to Date a Levi's Jacket: Type 1, 2 and 3 Identified - California Vintage Buyers",
+          "url": "https://californiavintagebuyers.com/guides/levis-denim-jacket-types",
+          "kind": "writeup",
+          "says": "Notes the patch sits at the neck of the 507XX jacket ('pale rectangle at the neck: the patch is gone') and transitioned from leather on earliest examples to pressed paper by the mid-1950s."
+        }
+      ]
+    }
+  ]
+}

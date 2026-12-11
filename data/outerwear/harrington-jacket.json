@@ -1,0 +1,585 @@
+{
+  "id": "harrington-jacket",
+  "name": "Harrington Jacket",
+  "aka": [
+    "swing top",
+    "swing jacket",
+    "golf jacket",
+    "golfer",
+    "Rodney Harrington jacket"
+  ],
+  "category": "jacket",
+  "type": "casual-jackets",
+  "lineage": [
+    "sport",
+    "golf"
+  ],
+  "style_tags": [
+    "ivy",
+    "preppy",
+    "mod",
+    "skinhead",
+    "punk",
+    "britpop",
+    "heritage"
+  ],
+  "length": "waist",
+  "formality": 3,
+  "summary": "A short zip-front jacket in light, shower-resistant cotton poplin, with a two-button stand collar, slanted button-flap pockets, knit cuffs and waistband, a caped back yoke and a red Fraser tartan lining. It is the smartest of the short casual jackets: dry, matte and square, it sits as well over an oxford shirt and chinos as over a polo and jeans. Get the length right and the rest is easy. The original is Baracuta's G9 golf jacket from Manchester.",
+  "era": {
+    "start_year": 1937,
+    "end_year": null,
+    "text": "Baracuta dates the G9's design to 1937 and its first Fraser-tartan-lined production to 1938. Grenfell of Burnley claims a similar golf jacket from 1931. Still made by Baracuta in the UK, and copied by many other brands.",
+    "sources": [
+      "baracuta-about",
+      "sims-icons",
+      "grenfell-legacy"
+    ],
+    "confidence": "disputed",
+    "note": "Baracuta's own history page gives both years: the Millers 'came up with the iconic G9 Jacket' in 1937, then 'in 1938 ... finally produced' the first G9 after Lord Lovat granted the Fraser tartan (its 85th-anniversary campaign in 2023 counts from 1938). Josh Sims' Icons of Men's Style (2011) repeats 1937, but independent books trace back to Baracuta and no pre-war catalogue or museum record was found. Grenfell's own timeline says it made 'the first all-weather golf jacket in Grenfell Cloth' in 1931, 'later to become the Golfer and Harrington styles', so the 'first Harrington' is contested between the two Lancashire makers."
+  },
+  "origin": {
+    "text": "Made by Baracuta, the Manchester rainwear firm of brothers John and Isaac Miller, who had earlier made raincoats for Burberry and Aquascutum. The 'G' stands for golf. In 1938 the brothers got permission from Lord Lovat, chief of Clan Fraser, to line the jacket with the Fraser tartan.",
+    "sources": [
+      "baracuta-about",
+      "baracuta-g9-focus",
+      "heddels-harrington"
+    ],
+    "confidence": "primary",
+    "note": "Founding, dates and the tartan story come from Baracuta's own history pages, so the 1937 'first' is the maker's claim. Baracuta's G9 page calls Lord Lovat the 25th clan chief; Heddels says 24th. Baracuta was sold to the Italian company WP Lavori in Corso in 2012."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Golf. The Millers played at a Manchester golf club, where full-length raincoats got in the way of the swing, so they made a short, roomy, shower-resistant jacket. Baracuta says the vented 'umbrella' back yoke sheds rain and the slanted pockets were sized for golf balls.",
+    "sources": [
+      "baracuta-g9-focus",
+      "heddels-harrington"
+    ],
+    "confidence": "secondary",
+    "note": "The golf-club story is consistent across sources, but all trace back to Baracuta. The golf-ball pockets and rain-shedding yoke are the maker's own description."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 45,
+    "max_f": 70,
+    "note": "A wind and shower jacket, not a warm one: the tartan lining is thin cotton. Over a T-shirt or polo it suits about 60-70 °F. Down to the mid-40s °F you need a lambswool or Shetland sweater under it, which is how mods and Ivy dressers wore it anyway."
+  },
+  "components": {
+    "collar": [
+      "dog-ear-collar"
+    ],
+    "closure": [
+      "center-zip"
+    ],
+    "pocket": [
+      "button-flap-slash-pocket"
+    ],
+    "lining": [
+      "tartan-lining"
+    ],
+    "fabric": [
+      "cotton-poplin"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "knit-rib-waistband"
+    ],
+    "detail": [
+      "umbrella-yoke",
+      "raglan-sleeves"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Baracuta G9 (the original)",
+      "years": "1937-present",
+      "differences": "The reference version: Fraser tartan lining, umbrella back yoke, two-button dog-ear collar, slanted button-flap pockets, and ribbed cuffs and hem. Still made in the UK. The Fraser tartan is red with blue and green stripes and a thin white line.",
+      "sources": [
+        "baracuta-g9-focus",
+        "baracuta-g4-support",
+        "gbs-harper-fraser",
+        "tartandict-fraser-1745"
+      ],
+      "confidence": "primary",
+      "short_name": "Baracuta G9",
+      "swatch": []
+    },
+    {
+      "name": "Baracuta G4",
+      "years": "1960s-present",
+      "differences": "The G9's 'twin': same collar, tartan lining, slanted pockets and back yoke, but a roomier cut with button straps at the cuffs and hem sides instead of knit ribbing. Skinheads wore both.",
+      "sources": [
+        "baracuta-g4-support",
+        "baracuta-about"
+      ],
+      "confidence": "primary",
+      "note": "Baracuta calls the G4 the newer style but gives no launch date. Its history page says mods and skinheads wore both the G9 and the G4, which puts the G4 in the 1960s by the maker's account.",
+      "swatch": []
+    },
+    {
+      "name": "Japanese 'swing top'",
+      "years": "1960s-present",
+      "differences": "VAN Jacket's version and its Japanese descendants. Same dog-ear collar and raglan sleeves, but with vertical action pleats on the back instead of the umbrella yoke.",
+      "sources": [
+        "van-history"
+      ],
+      "confidence": "primary",
+      "note": "VAN says 'swing top' is a Japanese-made English word it coined and describes the raglan sleeves, back action pleats and dog-ear collar. Its history puts VAN's Ivy trends in the 1960s but doesn't date the swing top itself.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1950s-1960s",
+      "scene": "Hollywood: Elvis and McQueen",
+      "text": "Baracuta opened a US sales office in 1953, and golfing entertainers took the jacket up. Elvis Presley wore a G9 in King Creole (1958), and Steve McQueen on a 1963 cover of Life and again in The Thomas Crown Affair (1968).",
+      "sources": [
+        "baracuta-about",
+        "heddels-harrington"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels dates the McQueen Life cover 1962 in a caption and 1963 in its text; 1963 is more often given.",
+      "who": "Elvis and McQueen",
+      "short": "Elvis wore a G9 in King Creole; McQueen on a Life cover and in Thomas Crown."
+    },
+    {
+      "decades": "1964-1966",
+      "scene": "Peyton Place and John Simons: the name 'Harrington'",
+      "text": "Ryan O'Neal played Rodney Harrington in the US soap Peyton Place (from 1964) and often wore a G9. London Ivy retailer John Simons, who stocked Baracuta seconds at his Ivy Shop in Richmond (opened summer 1965), sold it as the 'Rodney Harrington' jacket. The name stuck in Britain and Baracuta later used it itself.",
+      "sources": [
+        "ivy-style-simons",
+        "heddels-harrington",
+        "wiki-harrington",
+        "baracuta-about"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels gives 1966 for Simons' naming and calls it a claim. Ivy Style quotes the 'named by Simons' story but gives no year.",
+      "who": "Peyton Place, John Simons",
+      "short": "Ryan O'Neal's Rodney Harrington wore a G9; Simons sold it as the 'Rodney Harrington' jacket."
+    },
+    {
+      "decades": "1960s",
+      "scene": "Mods",
+      "text": "Mods borrowed heavily from American Ivy clothing, and Baracuta names them as the first subculture to take up the G9 and G4. Heddels says its short, boxy fit suited scooter riding. Simons' Ivy Shop sold mods Bass Weejuns and button-down shirts alongside the G9, and became, in his words, a 'pivot point for the mods'.",
+      "sources": [
+        "ivy-style-simons",
+        "heddels-harrington",
+        "baracuta-about"
+      ],
+      "confidence": "secondary",
+      "who": "Mods",
+      "short": "Short and boxy for scooters; Simons' Ivy Shop sold it with Weejuns and button-downs."
+    },
+    {
+      "decades": "1960s-1980s",
+      "scene": "Skinheads, suedeheads, punks and revivalists",
+      "text": "First-wave skinheads of the late 1960s took the Harrington from the mods, wearing it with boots, braces and shirts, along with the G4. Punks, 2 Tone ska fans and the mod and skinhead revivals of the late 1970s and early 80s brought it back; The Clash customised theirs.",
+      "sources": [
+        "heddels-harrington",
+        "dazed-g9-85",
+        "baracuta-about",
+        "mulhall-rebel-sounds"
+      ],
+      "confidence": "secondary",
+      "who": "Skinheads, punks, revivalists",
+      "short": "Skinheads took it from the mods; punks, 2 Tone and the revivals brought it back."
+    },
+    {
+      "decades": "1960s-present",
+      "scene": "Japan: VAN Jacket and the 'swing top'",
+      "text": "In Japan the jacket is called a 'swing top', a name coined by VAN Jacket, the company that brought Ivy style to Japan in the 1950s-60s. Heddels says Japanese Ivy fans named it for its golfing roots.",
+      "sources": [
+        "van-history",
+        "heddels-harrington"
+      ],
+      "confidence": "secondary",
+      "note": "Retailer and editorial pages credit VAN founder Kensuke Ishizu with the name and say it refers to the golf swing; VAN's own history page credits VAN but doesn't name Ishizu or give a date.",
+      "who": "Japan: VAN Jacket",
+      "short": "Called the 'swing top' in Japan, a name coined by VAN Jacket."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Britpop",
+      "text": "Liam Gallagher, Damon Albarn and other Britpop musicians wore Harringtons. Wikipedia says the jacket's popularity rose with Britpop in the 1990s, and Baracuta names Noel and Liam Gallagher among its wearers.",
+      "sources": [
+        "wiki-harrington",
+        "dazed-g9-85",
+        "baracuta-about"
+      ],
+      "confidence": "secondary",
+      "who": "Britpop",
+      "short": "Liam Gallagher, Damon Albarn and other Britpop musicians wore Harringtons."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "mcgregor-drizzler",
+      "relation": "sibling",
+      "note": "McGregor's American golf jacket of 1947, with a point collar and no tartan lining. James Dean's red jacket in Rebel Without a Cause is often mistaken for one.",
+      "sources": [
+        "heddels-harrington"
+      ]
+    },
+    {
+      "garment_id": "windbreaker",
+      "relation": "sibling",
+      "note": "Americans often file this kind of jacket under windbreakers: VAN says swing tops are known in America as drizzler jackets or windbreakers, and BAMF Style calls the Harrington a 'Baracuta-style windbreaker'.",
+      "sources": [
+        "van-history",
+        "bamf-stranger-things"
+      ]
+    },
+    {
+      "garment_id": "racer-jacket",
+      "relation": "sibling",
+      "note": "Another short, light zip jacket with knit cuffs and hem, but with a snap-strap stand collar and epaulets.",
+      "sources": [
+        "bamf-stranger-things"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "ma-1",
+      "how_to_tell_apart": "Look at the collar and shell. The MA-1 has a knit standing collar, a sage-green or blue nylon shell and, on later ones, an orange lining. The Harrington has a two-button fabric collar, a flat cotton shell and a tartan lining.",
+      "sources": [
+        "london-museum-bombers",
+        "baracuta-g4-support",
+        "heddels-harrington"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Knit standing collar** on a sage-green or blue nylon shell.",
+      "tell_component": "knit-rib-collar"
+    },
+    {
+      "garment_id": "mcgregor-drizzler",
+      "how_to_tell_apart": "Look at the collar and lining. The Drizzler has a pointed fold-over shirt collar and no tartan; the Harrington has a short stand collar with two buttons and a tartan lining.",
+      "sources": [
+        "heddels-harrington"
+      ],
+      "tell_short": "**Pointed fold-over shirt collar**, and no tartan lining."
+    },
+    {
+      "garment_id": "coach-jacket",
+      "how_to_tell_apart": "Look at the front and hem. The coach jacket closes with snaps, has a turn-down collar and usually a drawstring hem. The Harrington has a zip, a two-button dog-ear collar and a ribbed waistband.",
+      "sources": [
+        "permanent-style-coach",
+        "baracuta-g4-support",
+        "heddels-harrington"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Snap front**, a turn-down collar and usually a drawstring hem.",
+      "tell_component": "snap-front"
+    },
+    {
+      "garment_id": "racer-jacket",
+      "how_to_tell_apart": "Look at the collar and shoulders. The Members Only-style racer has a short stand collar held by a narrow snap strap through loops, and narrow shoulder epaulets. The Harrington's dog-ear collar fastens with two buttons, and it has no epaulets but a caped umbrella yoke across the back and a tartan lining.",
+      "sources": [
+        "bamf-stranger-things",
+        "baracuta-g4-support"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Snap strap round a stand collar**, and narrow shoulder epaulets.",
+      "tell_component": "racer-collar-strap"
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "fred-perry-polo",
+      "note": "Revival skinheads around 1980 and 2 Tone fans wore a Fred Perry under the Harrington.",
+      "sources": [
+        "tribe-roach",
+        "mulhall-rebel-sounds"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "ben-sherman-shirt",
+      "note": "A revival skinhead recalls Ben Sherman shirts, braces and DMs under the Harrington around 1980.",
+      "sources": [
+        "tribe-roach"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "dr-martens-1460",
+      "note": "Skinheads wore boots with it from the late 1960s, by Baracuta's account; a revival skinhead around 1980 recalls Doc Martens, braces and the Harrington.",
+      "sources": [
+        "baracuta-about",
+        "tribe-roach"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "levis-sta-prest",
+      "note": "Part of the 2 Tone look around 1979-1981: Harrington, Fred Perry, Sta-Prest trousers and loafers.",
+      "sources": [
+        "mulhall-rebel-sounds"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "penny-loafer",
+      "note": "Mods bought Bass Weejuns and the G9 at John Simons' Ivy Shop from 1965; 2 Tone fans around 1980 wore loafers with the Harrington.",
+      "sources": [
+        "ivy-style-simons",
+        "mulhall-rebel-sounds"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "notable_makers": [
+    "Baracuta",
+    "Grenfell",
+    "VAN Jacket"
+  ],
+  "sources": [
+    {
+      "key": "wiki-harrington",
+      "kind": "writeup",
+      "title": "Harrington jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Harrington_jacket"
+    },
+    {
+      "key": "baracuta-about",
+      "kind": "maker",
+      "title": "Where it all began (Baracuta)",
+      "url": "https://apac.baracuta.com/pages/about"
+    },
+    {
+      "key": "baracuta-g9-focus",
+      "kind": "maker",
+      "title": "G9 Harrington: the original Harrington jacket made in the UK (Baracuta)",
+      "url": "https://au.baracuta.com/blogs/focus/g9-the-original-harrington-jacket-made-in-the-uk"
+    },
+    {
+      "key": "baracuta-g4-support",
+      "kind": "maker",
+      "title": "What's the difference between the G9 and G4? (Baracuta support)",
+      "url": "https://support.baracuta.com/en-US/whats-the-difference-between-the-g9-and-g4-327274"
+    },
+    {
+      "key": "heddels-harrington",
+      "kind": "writeup",
+      "title": "The Harrington Jacket: A Hit Across the Pond (Heddels, 2019)",
+      "url": "https://www.heddels.com/?p=132322"
+    },
+    {
+      "key": "ivy-style-simons",
+      "kind": "writeup",
+      "title": "The Gospel According To Saint John (Ivy Style)",
+      "url": "https://www.ivy-style.com/the-gospel-according-to-saint-john.html"
+    },
+    {
+      "key": "van-history",
+      "kind": "maker",
+      "title": "The History of VAN (VAN Jacket)",
+      "url": "https://www.van.co.jp/info/items/content/17114"
+    },
+    {
+      "key": "dazed-g9-85",
+      "kind": "maker",
+      "title": "Baracuta's 85th anniversary G9 Harrington book (Dazed, 2023) [sponsored: 'In Partnership with Baracuta']",
+      "url": "https://www.dazeddigital.com/fashion/article/61260/1/baracuta-85-anniversary-g9-harrington-jacket-book-manchester"
+    },
+    {
+      "key": "sims-icons",
+      "kind": "book",
+      "title": "Icons of Men's Style, Josh Sims (Laurence King, 2011), p. 13",
+      "url": "https://archive.org/details/iconsofmensstyle0000sims?q=Baracuta"
+    },
+    {
+      "key": "grenfell-legacy",
+      "kind": "maker",
+      "title": "Legacy (Grenfell)",
+      "url": "https://grenfell.com/pages/legacy"
+    },
+    {
+      "key": "tribe-roach",
+      "kind": "book",
+      "title": "Tribe: A Personal History of British Subculture, Martin Roach, Ian Snowball & Pete McKenna (2015), skinhead recollection",
+      "url": "https://books.google.com/books?id=LSa3DwAAQBAJ&pg=PT194"
+    },
+    {
+      "key": "mulhall-rebel-sounds",
+      "kind": "book",
+      "title": "Rebel Sounds: Music as Resistance, Joe Mulhall (2024), on 2 Tone dress",
+      "url": "https://books.google.com/books?id=7UkNEQAAQBAJ&pg=PT91"
+    },
+    {
+      "key": "bamf-stranger-things",
+      "kind": "writeup",
+      "title": "Stranger Things: Steve Harrington's Members Only Jacket (BAMF Style, 2022)",
+      "url": "https://bamfstyle.com/2022/05/25/stranger-things-steve-members-only/"
+    },
+    {
+      "key": "permanent-style-coach",
+      "kind": "writeup",
+      "title": "The coach jacket: A practical weekend layer (Permanent Style, 2025)",
+      "url": "https://www.permanentstyle.com/?p=106990"
+    },
+    {
+      "key": "london-museum-bombers",
+      "kind": "museum",
+      "title": "Bomber jackets: from military gear to fashion icon (London Museum blog, Beatrice Behlen, 2016)",
+      "url": "https://www.londonmuseum.org.uk/blog/bomber-jackets-from-military-gear-to-fashion-icon/"
+    },
+    {
+      "key": "gbs-harper-fraser",
+      "kind": "book",
+      "title": "Short History of the Old 78th Regiment (p. 33), J. Russell Harper, 1966",
+      "url": "https://books.google.com/books?id=ntsDAAAAMAAJ&q=%22Fraser+tartan+is+red+with+two+blue+and+two+green+stripes%22"
+    },
+    {
+      "key": "tartandict-fraser-1745",
+      "kind": "writeup",
+      "title": "Fraser (1745) — Tartan Dictionary record sourced from the Scottish Register of Tartans (ref 1247)",
+      "url": "https://tartandictionary.org/variants/s6/r2db12r2g12r24w1~x2/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Long raincoats got in the way of a golf swing. Brothers John and Isaac Miller, who ran Baracuta, a Manchester rainwear firm that had made raincoats for Burberry and Aquascutum, played at a local club and wanted something shorter.[^baracuta-about][^baracuta-g9-focus][^heddels-harrington] They made a short, roomy, shower-resistant jacket. By the maker's account its caped back yoke sheds rain and its slanted pockets were sized for golf balls.[^baracuta-g9-focus][^heddels-harrington] Baracuta dates the design to 1937 and the first run lined in Fraser tartan, granted by Lord Lovat, to 1938.[^baracuta-about] Grenfell of Burnley claims a similar golf jacket from 1931, so who came first is disputed.[^grenfell-legacy]\n\nIt crossed the Atlantic, where Elvis wore one in King Creole and Steve McQueen wore one on screen.[^baracuta-about][^heddels-harrington] Its name came from television. Ryan O'Neal's Rodney Harrington wore one in Peyton Place, and London Ivy retailer John Simons, the story goes, sold it as the 'Rodney Harrington' jacket.[^ivy-style-simons][^heddels-harrington][^wiki-harrington]\n\nMods liked it because it was short enough for a scooter and smart enough for button-downs.[^ivy-style-simons][^heddels-harrington] Skinheads, punks and the later revivals kept it going, and in Japan it became the 'swing top'.[^heddels-harrington][^dazed-g9-85][^van-history] Britpop brought it back again.[^wiki-harrington][^dazed-g9-85] Baracuta still makes it in the UK, and many others copy it.[^baracuta-about]",
+    "fit": "The waistband has to sit at the waist, on or just over your belt. It is a short, square shape, and once the rib drops to the hips it looks like a dowdy blouson. Leave enough room in the body for a lambswool crewneck and let it blouse a little over the rib, but no more than a fist's worth; a big billowing back is the old-man golf look. Sleeves stop at the wrist bone with a little stack above the cuff.\n\nSlim versions work if they keep the length and the room across the back, since the raglan sleeves pull the moment it is tight. Oversized versions work if they get wider, not longer: a boxy, dropped-shoulder Harrington that still stops at the waist works; one that hangs to mid-hip looks borrowed.",
+    "wearing": "Buy navy or stone poplin; navy goes with everything, and stone is the best summer colour. Black looks punk and skinhead and suits that look. Wear it over an [[brooks-brothers-ocbd]] or a [[fred-perry-polo]] with [[army-khaki-chinos]] or straight [[levis-501xx]], and [[penny-loafer]]s, [[desert-boot]]s or [[plimsoll]]s. Wear it zipped two-thirds up with the collar left open; done up to the throat with both buttons fastened, it looks like a uniform. Over a shirt, knit tie and [[grey-flannels]] it is as smart as a casual jacket gets, but it never goes over a [[sport-coat]] or with suit trousers.\n\nIt wants a slim, low shoe. Chunky running trainers and wide, puddling trousers swamp the short shape. For the skinhead look, [[levis-sta-prest]], a [[ben-sherman-shirt]] and [[dr-martens-1460]] boots work, but pick two of braces, turn-ups and boots, not all three.",
+    "keep": [
+      "Waist length, with a rib waistband that sits on the belt.",
+      "A short stand collar that fastens with two buttons.",
+      "A full centre-front zip.",
+      "Knit rib cuffs and waistband, or the G4's button-tab hem and cuffs.",
+      "Slanted hand pockets with button flaps.",
+      "Raglan sleeves and a flat, matte, unpadded shell."
+    ],
+    "fine_to_change": [
+      "Suede, cord or brushed wool for autumn; suede in tan or brown is the best of these.",
+      "Any colour. Bottle green and oxblood work well; pale pastels look like golf clothes.",
+      "A plain or check lining instead of Fraser tartan. The tartan is the nicest version, not a rule.",
+      "Back action pleats or a plain back instead of the caped yoke.",
+      "A slimmer or boxier body, as long as the length stays at the waist."
+    ],
+    "no_longer": [
+      "A shiny polyester or nylon shell. It loses the dry, matte look that makes it smarter than a windcheater.",
+      "Length past the hips. It becomes a blouson.",
+      "A knit rib collar and a padded nylon shell make it an [[ma-1]].",
+      "A plain stand collar with a snap throat strap and epaulets make it a [[racer-jacket]].",
+      "A pointed fold-over collar and no tartan make it a Drizzler-style golf jacket.",
+      "A snap front, fold-over collar and drawcord hem make it a [[coach-jacket]].",
+      "A thin nylon shell with a hood rolled into the collar makes it a [[windbreaker]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Harrington Jacket",
+      "card_line": "Short cotton golf jacket with a two-button collar and tartan lining.",
+      "hero_mode": "rings",
+      "origin_short": "Long raincoats got in the way of a golf swing, so Manchester's Baracuta made a short, shower-resistant jacket: the G9, which Baracuta dates to 1937, lined in Fraser tartan from 1938.",
+      "wear_short": "The smartest of the short casual jackets: navy or stone poplin over an oxford shirt or a polo, with chinos or straight jeans and loafers. Get the length right and the rest is easy.",
+      "formality_note": "As smart as a casual jacket gets.",
+      "weather_note": "Wind and showers, not warmth: a polo when mild, a lambswool sweater when cool.",
+      "third_fact_note": "Waist length. Once the rib drops to the hips, it is a dowdy blouson.",
+      "era_note": "Baracuta of Manchester dates it to 1937 and still makes it.",
+      "fit_rule": "The waistband sits on your belt; room for a lambswool crewneck, blousing no more than a fist's worth.",
+      "wearing_rule": "Zipped two-thirds up with the collar open, over a slim, low shoe; never over a sport coat.",
+      "buying_rule": "The shell stays matte and unpadded, cut to the waist, with a two-button collar, slanted flap pockets and raglan sleeves.",
+      "signature": "**Two-button dog-ear collar** over a tartan lining and caped back yoke.",
+      "anatomy": [
+        {
+          "component_id": "dog-ear-collar",
+          "label": "Two-button collar",
+          "note": "A short stand collar. Leave it open; buttoned to the throat, it looks like a uniform."
+        },
+        {
+          "component_id": "button-flap-slash-pocket",
+          "label": "Slanted flap pockets",
+          "note": "Button flaps; by Baracuta's account the pockets were sized for golf balls."
+        },
+        {
+          "component_id": "umbrella-yoke",
+          "label": "Umbrella back yoke",
+          "note": "Caped across the back to shed rain. Action pleats or a plain back are fine."
+        },
+        {
+          "component_id": "tartan-lining",
+          "label": "Fraser tartan lining",
+          "note": "Red Fraser tartan, granted by Lord Lovat. The nicest version, not a rule."
+        },
+        {
+          "component_id": "knit-rib-waistband",
+          "label": "Rib waistband",
+          "note": "Sits on or just over your belt. Lower, and it looks like a dowdy blouson."
+        },
+        {
+          "component_id": "raglan-sleeves",
+          "label": "Raglan sleeves",
+          "note": "They pull the moment it is tight, so keep room across the back."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Waistband on your belt",
+          "component_id": "knit-rib-waistband"
+        },
+        {
+          "label": "Blouses a fist, no more",
+          "at": {
+            "view": 0,
+            "point": [
+              140,
+              700
+            ]
+          }
+        },
+        {
+          "label": "Sleeves end at wrist bone",
+          "component_id": "knit-rib-cuff"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A [[brooks-brothers-ocbd]] or a [[fred-perry-polo]]; a shirt and knit tie for the smartest version.",
+          "avoid": "A [[sport-coat]], or suit trousers below."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[army-khaki-chinos]] or straight [[levis-501xx]]; [[grey-flannels]] with a shirt and knit tie.",
+          "avoid": "Wide, puddling trousers, which swamp the short shape."
+        },
+        {
+          "slot": "Shoes",
+          "works": "A slim, low shoe: [[penny-loafer]]s, [[desert-boot]]s or [[plimsoll]]s.",
+          "avoid": "Chunky running trainers."
+        },
+        {
+          "slot": "Colour",
+          "works": "Navy goes with everything; stone is the best summer colour. Black reads punk and skinhead.",
+          "avoid": "Pale pastels, which look like golf clothes."
+        },
+        {
+          "slot": "Zip & collar",
+          "works": "Zipped two-thirds up, with the collar left open.",
+          "avoid": "Done up to the throat with both buttons fastened. It looks like a uniform."
+        }
+      ],
+      "outfit": [
+        "brooks-brothers-ocbd",
+        "army-khaki-chinos",
+        "penny-loafer"
+      ],
+      "variants_tell": "The G9 has knit cuffs and hem, the G4 button straps, and the Japanese swing top back pleats.",
+      "timeline_origin": {
+        "who": "Baracuta, Manchester",
+        "short": "The Miller brothers make a short golf jacket; Grenfell of Burnley claims one from 1931."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Waistband on or just over your belt."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

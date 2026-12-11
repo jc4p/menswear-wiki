@@ -1,0 +1,714 @@
+{
+  "garment_id": "teddy-boy-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Layout: three items side by side: the jacket front view, the jacket back view, and the trousers front view (trousers drawn separately, not under the jacket; no trousers back view). Jacket: long loose drape jacket reaching mid-thigh, single-breasted, no front darts, notch lapels with a velvet upper collar, velvet turnback cuffs, velvet-covered front and sleeve buttons, welt breast pocket, flap hip pockets; back cut in one piece with no centre-back seam and no vent. Velvet shown as a light line hatch on the collar, cuffs and buttons only. Trousers: very narrow drainpipe legs cut close all the way to the ankle, plain hem.",
+  "edits": [
+    "Remove only the two thin vertical dart lines on the jacket front panels. Keep the hatched velvet upper collar and the hatched velvet turnback cuffs exactly as they are in both views."
+  ],
+  "status": "approved",
+  "notes": "redo as jacket front/jacket back/trousers front. checked: thigh-length SB 3-button drape jacket, notch lapels, velvet collar and turnback cuffs (hatched), welt breast, 2 flap pockets, no darts, seamless back with no vent; drainpipe trousers. Minor: light grey inside neckline; trousers show belt loops and slant pockets not in the entry; velvet buttons not hatched.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9893
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front (jacket)",
+        "box": [
+          31,
+          98,
+          338,
+          906
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back (jacket)",
+        "box": [
+          345,
+          98,
+          654,
+          903
+        ]
+      },
+      {
+        "index": 2,
+        "name": "front (trousers)",
+        "box": [
+          726,
+          98,
+          917,
+          910
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "velvet-collar",
+        "kind": "collar",
+        "label": "Velvet collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Hatched velvet upper collar visible on jacket front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              126,
+              113,
+              242,
+              213
+            ],
+            "marker": [
+              224,
+              175
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              126,
+              114,
+              242,
+              211
+            ],
+            "refined": true,
+            "crop": [
+              104,
+              48,
+              264,
+              276
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back (jacket)",
+            "box": [
+              450,
+              113,
+              550,
+              157
+            ],
+            "marker": [
+              499,
+              135
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              451,
+              114,
+              548,
+              157
+            ],
+            "refined": true,
+            "crop": [
+              420,
+              47,
+              580,
+              275
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal flap hip pockets on the jacket front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              224,
+              576,
+              273,
+              632
+            ],
+            "marker": [
+              248,
+              604
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              168,
+              490,
+              328,
+              718
+            ],
+            "crop_garment": 0.949
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single straight welt pocket on the left chest of the jacket front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              215,
+              318,
+              261,
+              351
+            ],
+            "marker": [
+              238,
+              334
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              158,
+              221,
+              318,
+              448
+            ],
+            "crop_garment": 0.934
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-gabardine / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              100,
+              660,
+              165,
+              820
+            ],
+            "marker": [
+              132,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              52,
+              626,
+              212,
+              854
+            ],
+            "crop_garment": 0.839,
+            "crop_shared_with": [
+              "wool-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-gabardine"
+        ]
+      },
+      {
+        "id": "wool-gabardine",
+        "kind": "fabric",
+        "label": "Wool gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-gabardine / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              100,
+              660,
+              165,
+              820
+            ],
+            "marker": [
+              132,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              52,
+              626,
+              212,
+              854
+            ],
+            "crop_garment": 0.839,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "velvet",
+        "kind": "fabric",
+        "label": "Velvet",
+        "visible": true,
+        "status": "global",
+        "reason": "Hatched dark velvet cloth used on the collar, cuffs, and buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              39,
+              653,
+              90,
+              724
+            ],
+            "marker": [
+              70,
+              686
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              0,
+              575,
+              160,
+              802
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "velvet-cuffs",
+        "kind": "cuff",
+        "label": "Velvet cuffs",
+        "visible": true,
+        "status": "local",
+        "reason": "Hatched velvet turnback cuffs at both sleeve ends in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              279,
+              653,
+              329,
+              724
+            ],
+            "marker": [
+              298,
+              688
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              224,
+              575,
+              384,
+              802
+            ],
+            "crop_garment": 0.62
+          },
+          {
+            "view": 1,
+            "view_name": "back (jacket)",
+            "box": [
+              595,
+              652,
+              646,
+              724
+            ],
+            "marker": [
+              611,
+              688
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              526,
+              574,
+              686,
+              802
+            ],
+            "crop_garment": 0.598
+          }
+        ]
+      },
+      {
+        "id": "skinny-leg",
+        "kind": "leg",
+        "label": "Skinny leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Trousers cut narrowly as drainpipes all the way to the ankle.",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "front (trousers)",
+            "box": [
+              826,
+              380,
+              908,
+              894
+            ],
+            "marker": [
+              870,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              747,
+              488,
+              961,
+              792
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "id": "velvet-covered-buttons",
+        "kind": "detail",
+        "label": "Velvet-covered buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Hatched velvet-covered buttons on the single-breasted front and turnback cuffs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              177,
+              428,
+              191,
+              450
+            ],
+            "marker": [
+              184,
+              439
+            ],
+            "primary": true,
+            "count_in_view": 7,
+            "crop": [
+              104,
+              325,
+              264,
+              553
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back (jacket)",
+            "box": [
+              628,
+              668,
+              639,
+              687
+            ],
+            "marker": [
+              633,
+              678
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "crop": [
+              532,
+              543,
+              692,
+              770
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "seamless-back",
+        "kind": "detail",
+        "label": "Seamless back",
+        "visible": true,
+        "status": "local",
+        "reason": "One-piece centre back panel with no centre-back seam or vent in the line drawing.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back (jacket)",
+            "box": [
+              404,
+              156,
+              596,
+              888
+            ],
+            "marker": [
+              500,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              422,
+              165,
+              578,
+              865
+            ],
+            "refined": true,
+            "crop": [
+              250,
+              166,
+              750,
+              876
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      },
+      {
+        "id": "fingertip-length-jacket",
+        "kind": "detail",
+        "label": "Fingertip-length jacket",
+        "visible": true,
+        "status": "global",
+        "reason": "Jacket hem falls well below the sleeve ends, past the seat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              40,
+              640,
+              330,
+              890
+            ],
+            "marker": [
+              225,
+              876
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              25,
+              521,
+              345,
+              976
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "zoot-suit",
+        "tells": [
+          {
+            "feature": "narrow drainpipe trousers",
+            "component_id": "skinny-leg",
+            "view": 2,
+            "view_name": "front (trousers)",
+            "box": [
+              735,
+              350,
+              908,
+              894
+            ],
+            "marker": [
+              870,
+              640
+            ],
+            "crop": [
+              498,
+              254,
+              947,
+              894
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "feature": "natural unpadded shoulders",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              228,
+              152,
+              290,
+              228
+            ],
+            "marker": [
+              260,
+              178
+            ],
+            "crop": [
+              165,
+              87,
+              325,
+              314
+            ],
+            "crop_garment": 0.601
+          },
+          {
+            "feature": "velvet upper collar",
+            "component_id": "velvet-collar",
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              126,
+              114,
+              242,
+              211
+            ],
+            "marker": [
+              224,
+              175
+            ],
+            "crop": [
+              104,
+              49,
+              264,
+              276
+            ],
+            "crop_garment": 0.595,
+            "crop_shared_with": [
+              "drape-suit/velvet upper collar"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "drape-suit",
+        "tells": [
+          {
+            "feature": "long mid-thigh jacket length",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              88,
+              645,
+              280,
+              892
+            ],
+            "marker": [
+              225,
+              825
+            ],
+            "crop": [
+              59,
+              591,
+              309,
+              946
+            ],
+            "crop_garment": 0.689
+          },
+          {
+            "feature": "velvet upper collar",
+            "component_id": "velvet-collar",
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              126,
+              114,
+              242,
+              211
+            ],
+            "marker": [
+              224,
+              175
+            ],
+            "crop": [
+              104,
+              49,
+              264,
+              276
+            ],
+            "crop_garment": 0.595,
+            "crop_shared_with": [
+              "zoot-suit/velvet upper collar"
+            ]
+          },
+          {
+            "feature": "velvet turnback cuffs",
+            "component_id": "velvet-cuffs",
+            "view": 0,
+            "view_name": "front (jacket)",
+            "box": [
+              279,
+              653,
+              329,
+              724
+            ],
+            "marker": [
+              298,
+              688
+            ],
+            "crop": [
+              224,
+              575,
+              384,
+              802
+            ],
+            "crop_garment": 0.62
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of velvet-cuffs and velvet-covered-buttons within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.7,
+      "usage": {
+        "prompt": 4486,
+        "output": 1263,
+        "thinking": 7954
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Charcoal worsted suit: long jacket body, lapels, flap pockets, sleeves and back, and matching charcoal trousers. The hatched collar and the hatched turnback cuffs in black velvet. The inside lining visible at the neck opening is not named; keep it neutral as drawn, never on the outside. Buttons as drawn, neutral. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with charcoal, black or dark grey worsted with black velvet on the collar and nowhere else."
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Matching trousers cut narrow and straight"
+      },
+      {
+        "field": "variants[2].note",
+        "quote": "has black velvet collar and half-cuffs"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "Velvet cuffs and velvet-covered buttons"
+      }
+    ]
+  }
+}

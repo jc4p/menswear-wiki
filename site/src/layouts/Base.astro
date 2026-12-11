@@ -1,0 +1,212 @@
+---
+import "../styles/global.css";
+import { SECTIONS, SECTION_TITLES, ogImagePath, sectionUrl, type Section } from "../lib/data";
+
+interface Props {
+  title: string;
+  description: string;
+  /** current section, bold in the nav */
+  section?: Section;
+  /** include this page in the search index */
+  index?: boolean;
+  /** share image alt text */
+  imageAlt?: string;
+  /** masthead search link; off on pages that carry the search field themselves */
+  search?: boolean;
+}
+const { title, description, section, index = false, imageAlt, search = true } = Astro.props;
+const path = Astro.url.pathname;
+const fullTitle = title === "menswear.wiki" ? title : `${title} · menswear.wiki`;
+const canonical = new URL(path, Astro.site);
+const ogImage = new URL(ogImagePath(path), Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#F5F4F0" />
+    <meta property="og:site_name" content="menswear.wiki" />
+    <meta property="og:type" content={path === "/" ? "website" : "article"} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    {imageAlt && <meta property="og:image:alt" content={imageAlt} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <slot name="head" />
+  </head>
+  <body>
+    <header class="masthead">
+      <a class="wordmark display" href="/">menswear.wiki</a>
+      <nav class="sections" aria-label="Sections">
+        {
+          SECTIONS.map((s) => (
+            <a href={sectionUrl(s)} aria-current={s === section ? "page" : undefined}>
+              {SECTION_TITLES[s]}
+            </a>
+          ))
+        }
+      </nav>
+      <div class="tools">
+        {
+          search && (
+            <a href="/search/" data-msearch>
+              <span class="wide-only">Search the guide</span>
+              <span class="narrow-only">Search</span>
+            </a>
+          )
+        }
+        <a class="narrow-only" href="#site-menu">Menu</a>
+      </div>
+    </header>
+    <main data-pagefind-body={index ? "" : undefined}>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <nav id="site-menu" class="menu" aria-label="Sections">
+        {SECTIONS.map((s) => <a href={sectionUrl(s)}>{SECTION_TITLES[s]}</a>)}
+        <a href="/search/">Search</a>
+      </nav>
+      <div class="foot">
+        <a class="display mark" href="/">menswear.wiki</a>
+        <p class="small muted">A field guide to men’s clothes</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<script>
+  // The masthead search field loads on first use: a click on the link, "/" or Cmd/Ctrl-K. Until then (and with
+  // no JS) the link just goes to /search/, so pages that never search load nothing for it.
+  // ?worker&url: the search is bundled into one standalone file, so this loader needs no import helper.
+  import msearch from "../components/masthead/msearch.ts?worker&url";
+
+  const link = document.querySelector<HTMLAnchorElement>("[data-msearch]");
+  if (link) {
+    let loaded = false;
+    const open = () => (loaded ? dispatchEvent(new Event("msearch:open")) : ((loaded = true), import(/* @vite-ignore */ msearch)));
+    link.addEventListener("click", (ev) => {
+      if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      ev.preventDefault();
+      open();
+    });
+    addEventListener("keydown", (ev) => {
+      const t = ev.target as HTMLElement;
+      const typing = t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
+      const k = ev.key.toLowerCase() === "k" && (ev.metaKey || ev.ctrlKey);
+      if (k || (ev.key === "/" && !typing && !ev.metaKey && !ev.ctrlKey && !ev.altKey)) {
+        ev.preventDefault();
+        open();
+      }
+    });
+  }
+</script>
+
+<style>
+  .masthead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 14px var(--pad) 12px;
+    border-bottom: var(--heavy);
+  }
+  .wordmark {
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: -0.04em;
+    text-decoration: none;
+  }
+  .sections {
+    display: none;
+  }
+  .tools {
+    display: flex;
+    gap: 20px;
+    font-weight: 500;
+  }
+  .wide-only {
+    display: none;
+  }
+  @media (min-width: 960px) {
+    .masthead {
+      padding: 22px var(--pad) 20px;
+    }
+    .wordmark {
+      font-size: 36px;
+      line-height: 40px;
+    }
+    .sections {
+      display: flex;
+      gap: 32px;
+      font-weight: 500;
+    }
+    .sections a {
+      text-decoration: none;
+    }
+    .sections a[aria-current="page"] {
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .wide-only {
+      display: inline;
+    }
+    .narrow-only {
+      display: none;
+    }
+  }
+
+  .site-footer {
+    border-top: var(--heavy);
+  }
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding: 16px var(--pad);
+    border-bottom: var(--hair);
+    font-weight: 500;
+  }
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 20px var(--pad) 32px;
+  }
+  .mark {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.03em;
+    text-decoration: none;
+  }
+  .foot p {
+    display: none;
+  }
+  @media (min-width: 960px) {
+    .menu {
+      display: none;
+    }
+    .foot {
+      padding: 24px var(--pad) 40px;
+    }
+    .mark {
+      font-size: 20px;
+    }
+    .foot p {
+      display: block;
+    }
+  }
+</style>

@@ -1,0 +1,763 @@
+{
+  "garment_id": "balmacaan",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Single-breasted fly front with no visible buttons except one small throat button on the bal collar; short bal collar with no lapels; raglan sleeves; two angled welt slash pockets; a buttoned tab at each cuff; centre back vent; no belt. The hem falls to the knee, well below the cuffs. No grey fills anywhere.",
+  "edits": [
+    "Make every button (the throat button on the collar and the sleeve-tab buttons) a plain circle with two small holes and no letter- or number-like marks inside. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "4:3 long-coat regen, knee. checked: bal collar with throat button, fly front, raglan sleeves both views, 2 angled welt slash pockets, cuff straps (buttoned tab visible in the back view), centre vent, no lapels, no grey fills. 1 edit cleared the glyphs in the buttons. Length unchanged.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9978
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          48,
+          45,
+          491,
+          955
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          45,
+          951,
+          955
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "bal-collar",
+        "kind": "collar",
+        "label": "Bal collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Short turn-down collar with no lapels and a single throat button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              57,
+              336,
+              193
+            ],
+            "marker": [
+              230,
+              135
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              205,
+              59,
+              334,
+              193
+            ],
+            "refined": true,
+            "crop": [
+              183,
+              33,
+              356,
+              217
+            ],
+            "crop_garment": 0.752
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              663,
+              57,
+              797,
+              112
+            ],
+            "marker": [
+              730,
+              86
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              59,
+              797,
+              112
+            ],
+            "refined": true,
+            "crop": [
+              650,
+              4,
+              810,
+              175
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "fly-front",
+        "kind": "closure",
+        "label": "Fly front",
+        "visible": true,
+        "status": "local",
+        "reason": "Concealed single-breasted front placket stitched down the centre front hiding the buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              158,
+              290,
+              680
+            ],
+            "marker": [
+              270,
+              400
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              330,
+              350,
+              501
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "welt-slash-pocket",
+        "kind": "pocket",
+        "label": "Welt slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled plain welt hand pockets set into the lower front body.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              129,
+              466,
+              184,
+              619
+            ],
+            "marker": [
+              156,
+              542
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              76,
+              457,
+              236,
+              628
+            ],
+            "crop_garment": 0.969
+          }
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing depicts smooth plain beige gabardine rather than rough wool tweed.",
+        "placements": []
+      },
+      {
+        "id": "wool-gabardine",
+        "kind": "fabric",
+        "label": "Wool gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-gabardine / wool-gabardine apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              645,
+              420,
+              865
+            ],
+            "marker": [
+              355,
+              755
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              221,
+              612,
+              489,
+              898
+            ],
+            "crop_garment": 0.804,
+            "crop_shared_with": [
+              "cotton-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-gabardine"
+        ]
+      },
+      {
+        "id": "cotton-gabardine",
+        "kind": "fabric",
+        "label": "Cotton gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-gabardine / wool-gabardine apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              645,
+              420,
+              865
+            ],
+            "marker": [
+              355,
+              755
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              221,
+              612,
+              489,
+              898
+            ],
+            "crop_garment": 0.804,
+            "crop_shared_with": [
+              "wool-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-gabardine"
+        ]
+      },
+      {
+        "id": "glen-check",
+        "kind": "pattern",
+        "label": "Glen check",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Garment is rendered in solid plain cloth with no check pattern.",
+        "placements": []
+      },
+      {
+        "id": "button-sleeve-tab",
+        "kind": "cuff",
+        "label": "Buttoned sleeve tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Short fabric tabs wrapping the sleeve cuffs with pointed buttoned ends visible at the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              58,
+              521,
+              114,
+              566
+            ],
+            "marker": [
+              86,
+              544
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              4,
+              458,
+              164,
+              629
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              521,
+              556,
+              564
+            ],
+            "marker": [
+              539,
+              543
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              457,
+              457,
+              617,
+              628
+            ],
+            "crop_garment": 0.648
+          }
+        ]
+      },
+      {
+        "id": "unstructured-construction",
+        "kind": "construction",
+        "label": "Unstructured construction",
+        "visible": true,
+        "status": "global",
+        "reason": "Softly sloping unpadded shoulders and a loose, unshaped drape throughout the coat.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              102,
+              448,
+              330
+            ],
+            "marker": [
+              398,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              248,
+              68,
+              525,
+              364
+            ],
+            "crop_garment": 0.618
+          }
+        ]
+      },
+      {
+        "id": "raglan-sleeves",
+        "kind": "detail",
+        "label": "Raglan sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "One-piece sleeves extending to the collar with curved diagonal seams from underarm to neck.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              58,
+              98,
+              212,
+              603
+            ],
+            "marker": [
+              165,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              0,
+              135,
+              340,
+              498
+            ],
+            "crop_garment": 0.738
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              100,
+              692,
+              603
+            ],
+            "marker": [
+              626,
+              205
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              379,
+              110,
+              831,
+              592
+            ],
+            "crop_garment": 0.79
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "trench-coat",
+        "tells": [
+          {
+            "feature": "Single-breasted fly front with hidden buttons",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              158,
+              290,
+              680
+            ],
+            "marker": [
+              270,
+              400
+            ],
+            "crop": [
+              190,
+              330,
+              350,
+              501
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "polo-coat/Single-breasted fly front",
+              "loden-coat/Fly front concealing the front buttons"
+            ]
+          },
+          {
+            "feature": "Short bal collar with no lapels",
+            "component_id": "bal-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              59,
+              334,
+              193
+            ],
+            "marker": [
+              230,
+              135
+            ],
+            "crop": [
+              186,
+              37,
+              353,
+              215
+            ],
+            "crop_garment": 0.771,
+            "crop_shared_with": [
+              "chesterfield-coat/Short bal collar that turns up instead of notched lapels",
+              "polo-coat/Short bal collar with no lapels",
+              "loden-coat/Short bal collar that buttons closed at the throat"
+            ]
+          },
+          {
+            "feature": "Plain shoulders with no epaulets or military flaps",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              98,
+              438,
+              215
+            ],
+            "marker": [
+              382,
+              148
+            ],
+            "crop": [
+              302,
+              71,
+              462,
+              242
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "garment_id": "chesterfield-coat",
+        "tells": [
+          {
+            "feature": "Raglan sleeves with diagonal seams to the neck",
+            "component_id": "raglan-sleeves",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              58,
+              98,
+              212,
+              603
+            ],
+            "marker": [
+              165,
+              200
+            ],
+            "crop": [
+              0,
+              135,
+              340,
+              498
+            ],
+            "crop_garment": 0.738,
+            "crop_shared_with": [
+              "polo-coat/Raglan sleeves rather than set-in sleeves"
+            ]
+          },
+          {
+            "feature": "Short bal collar that turns up instead of notched lapels",
+            "component_id": "bal-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              59,
+              334,
+              193
+            ],
+            "marker": [
+              230,
+              135
+            ],
+            "crop": [
+              186,
+              37,
+              353,
+              215
+            ],
+            "crop_garment": 0.771,
+            "crop_shared_with": [
+              "trench-coat/Short bal collar with no lapels",
+              "polo-coat/Short bal collar with no lapels",
+              "loden-coat/Short bal collar that buttons closed at the throat"
+            ]
+          },
+          {
+            "feature": "Loose unshaped body hanging straight from the shoulders",
+            "component_id": "unstructured-construction",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              395,
+              315,
+              442,
+              925
+            ],
+            "marker": [
+              425,
+              700
+            ],
+            "crop": [
+              338,
+              560,
+              498,
+              731
+            ],
+            "crop_garment": 0.668
+          }
+        ]
+      },
+      {
+        "garment_id": "polo-coat",
+        "tells": [
+          {
+            "feature": "Single-breasted fly front",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              158,
+              290,
+              680
+            ],
+            "marker": [
+              270,
+              400
+            ],
+            "crop": [
+              190,
+              330,
+              350,
+              501
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "trench-coat/Single-breasted fly front with hidden buttons",
+              "loden-coat/Fly front concealing the front buttons"
+            ]
+          },
+          {
+            "feature": "Raglan sleeves rather than set-in sleeves",
+            "component_id": "raglan-sleeves",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              58,
+              98,
+              212,
+              603
+            ],
+            "marker": [
+              165,
+              200
+            ],
+            "crop": [
+              0,
+              135,
+              340,
+              498
+            ],
+            "crop_garment": 0.738,
+            "crop_shared_with": [
+              "chesterfield-coat/Raglan sleeves with diagonal seams to the neck"
+            ]
+          },
+          {
+            "feature": "Short bal collar with no lapels",
+            "component_id": "bal-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              59,
+              334,
+              193
+            ],
+            "marker": [
+              230,
+              135
+            ],
+            "crop": [
+              186,
+              37,
+              353,
+              215
+            ],
+            "crop_garment": 0.771,
+            "crop_shared_with": [
+              "trench-coat/Short bal collar with no lapels",
+              "chesterfield-coat/Short bal collar that turns up instead of notched lapels",
+              "loden-coat/Short bal collar that buttons closed at the throat"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "loden-coat",
+        "tells": [
+          {
+            "feature": "Fly front concealing the front buttons",
+            "component_id": "fly-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              158,
+              290,
+              680
+            ],
+            "marker": [
+              270,
+              400
+            ],
+            "crop": [
+              190,
+              330,
+              350,
+              501
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "trench-coat/Single-breasted fly front with hidden buttons",
+              "polo-coat/Single-breasted fly front"
+            ]
+          },
+          {
+            "feature": "Short bal collar that buttons closed at the throat",
+            "component_id": "bal-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              59,
+              334,
+              193
+            ],
+            "marker": [
+              230,
+              135
+            ],
+            "crop": [
+              186,
+              37,
+              353,
+              215
+            ],
+            "crop_garment": 0.771,
+            "crop_shared_with": [
+              "trench-coat/Short bal collar with no lapels",
+              "chesterfield-coat/Short bal collar that turns up instead of notched lapels",
+              "polo-coat/Short bal collar with no lapels"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 78.3,
+      "usage": {
+        "prompt": 4553,
+        "output": 1476,
+        "thinking": 10761
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole coat (body, raglan sleeves, collar, fly front, pocket welts and sleeve straps) in tan cotton gabardine, one even colour. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "in tan cotton gabardine it is the plainest and most useful raincoat"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with tan or stone cotton gabardine."
+      }
+    ]
+  }
+}

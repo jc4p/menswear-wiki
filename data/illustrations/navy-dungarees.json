@@ -1,0 +1,667 @@
+{
+  "garment_id": "navy-dungarees",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Replace the zip fly with a button fly showing four buttons down the fly placket. Remove the curved strokes at the crotch in both views."
+  ],
+  "status": "approved",
+  "notes": "checked: high rise, 4-button fly (fixed from zip), belt loops + back cinch strap with buckle, front and back open patch pockets, no outseam, wide slightly flared leg, plain hem. Entry lists both belt loops and back cinch (different eras); both drawn.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9954
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          188,
+          54,
+          471,
+          946
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          528,
+          54,
+          812,
+          946
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Visible four-button fly closure down the center front placket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              96,
+              350,
+              297
+            ],
+            "marker": [
+              336,
+              198
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              258,
+              83,
+              418,
+              310
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two large open patch pockets on the front hips and two pentagonal patch pockets on the seat.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              167,
+              304,
+              326
+            ],
+            "marker": [
+              263,
+              246
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              184,
+              133,
+              344,
+              360
+            ],
+            "crop_garment": 0.729
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              578,
+              184,
+              652,
+              328
+            ],
+            "marker": [
+              614,
+              255
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              535,
+              142,
+              695,
+              370
+            ],
+            "crop_garment": 0.796
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Indigo-dyed blue denim fabric with characteristic fading shown throughout the coloured drawing.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              420,
+              306,
+              620
+            ],
+            "marker": [
+              264,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              173,
+              390,
+              355,
+              650
+            ],
+            "crop_garment": 0.65
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under single-stitched hem at the bottom of both trouser legs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              890,
+              310,
+              932
+            ],
+            "marker": [
+              253,
+              912
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              196,
+              745,
+              356,
+              973
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              537,
+              890,
+              651,
+              932
+            ],
+            "marker": [
+              594,
+              912
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              537,
+              745,
+              697,
+              973
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Long front rise extending well up to the natural waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              71,
+              420,
+              356
+            ],
+            "marker": [
+              308,
+              112
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              199,
+              30,
+              459,
+              401
+            ],
+            "crop_garment": 0.68
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Two belt loops sewn across the front waistband and five across the back waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              90,
+              297,
+              149
+            ],
+            "marker": [
+              290,
+              119
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              210,
+              6,
+              370,
+              233
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              621,
+              70,
+              631,
+              131
+            ],
+            "marker": [
+              626,
+              100
+            ],
+            "primary": false,
+            "count_in_view": 5,
+            "crop": [
+              553,
+              4,
+              713,
+              232
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "id": "back-cinch",
+        "kind": "waistband",
+        "label": "Back cinch",
+        "visible": true,
+        "status": "local",
+        "reason": "Buckled cinch strap sewn horizontally across the upper back below the waistband.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              615,
+              138,
+              726,
+              175
+            ],
+            "marker": [
+              670,
+              156
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              590,
+              41,
+              750,
+              269
+            ],
+            "crop_garment": 0.851
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Legs hang wide and loose from thigh all the way down to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              330,
+              350,
+              463,
+              926
+            ],
+            "marker": [
+              396,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              224,
+              392,
+              569,
+              884
+            ],
+            "crop_garment": 0.622
+          }
+        ]
+      },
+      {
+        "id": "flared-leg",
+        "kind": "leg",
+        "label": "Flared leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs are uniformly wide from hip to hem rather than narrowing at the knee and flaring markedly below.",
+        "placements": []
+      },
+      {
+        "id": "no-outseam",
+        "kind": "detail",
+        "label": "No outseam",
+        "visible": true,
+        "status": "global",
+        "reason": "Outer leg edges are smooth and continuous with no outside leg seam, only topstitched inseams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              340,
+              240,
+              750
+            ],
+            "marker": [
+              220,
+              545
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              155,
+              431,
+              315,
+              659
+            ],
+            "crop_garment": 0.625
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "flares",
+        "tells": [
+          {
+            "feature": "Open patch pockets sewn onto the front hips",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              167,
+              304,
+              326
+            ],
+            "marker": [
+              263,
+              246
+            ],
+            "crop": [
+              184,
+              133,
+              344,
+              360
+            ],
+            "crop_garment": 0.729,
+            "crop_shared_with": [
+              "navy-13-button-trousers/Large exterior front patch pockets"
+            ]
+          },
+          {
+            "feature": "Button fly closure",
+            "component_id": "button-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              96,
+              350,
+              297
+            ],
+            "marker": [
+              336,
+              198
+            ],
+            "crop": [
+              258,
+              83,
+              418,
+              310
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "navy-13-button-trousers/Ordinary center button fly instead of a 13-button broadfall flap"
+            ]
+          },
+          {
+            "feature": "Seamless outer leg edge with no outside leg seam",
+            "component_id": "no-outseam",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              340,
+              240,
+              750
+            ],
+            "marker": [
+              220,
+              545
+            ],
+            "crop": [
+              155,
+              431,
+              315,
+              659
+            ],
+            "crop_garment": 0.625
+          }
+        ]
+      },
+      {
+        "garment_id": "bib-overalls",
+        "tells": [
+          {
+            "feature": "Waist-high trouser waistband with no chest bib or shoulder straps",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              71,
+              420,
+              356
+            ],
+            "marker": [
+              308,
+              112
+            ],
+            "crop": [
+              199,
+              30,
+              459,
+              401
+            ],
+            "crop_garment": 0.68
+          },
+          {
+            "feature": "Buckled back cinch for tightening the waist",
+            "component_id": "back-cinch",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              615,
+              138,
+              726,
+              175
+            ],
+            "marker": [
+              670,
+              156
+            ],
+            "crop": [
+              590,
+              41,
+              750,
+              269
+            ],
+            "crop_garment": 0.851
+          },
+          {
+            "feature": "Belt loops around the waistband",
+            "component_id": "belt-loops",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              90,
+              297,
+              149
+            ],
+            "marker": [
+              290,
+              119
+            ],
+            "crop": [
+              210,
+              6,
+              370,
+              233
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "garment_id": "navy-13-button-trousers",
+        "tells": [
+          {
+            "feature": "Ordinary center button fly instead of a 13-button broadfall flap",
+            "component_id": "button-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              96,
+              350,
+              297
+            ],
+            "marker": [
+              336,
+              198
+            ],
+            "crop": [
+              258,
+              83,
+              418,
+              310
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "flares/Button fly closure"
+            ]
+          },
+          {
+            "feature": "Large exterior front patch pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              167,
+              304,
+              326
+            ],
+            "marker": [
+              263,
+              246
+            ],
+            "crop": [
+              184,
+              133,
+              344,
+              360
+            ],
+            "crop_garment": 0.729,
+            "crop_shared_with": [
+              "flares/Open patch pockets sewn onto the front hips"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of high-rise and belt-loops within 3% in view 0"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 51.7,
+      "usage": {
+        "prompt": 4296,
+        "output": 2302,
+        "thinking": 6362
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-to-dark indigo light blue denim over the whole trouser: waistband, belt loops, front patch pockets, back patch pockets, the back strap and legs. The four fly buttons black metal. The back strap buckle as drawn, neutral metal.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "The US Navy's blue denim working trousers"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Mid-to-dark indigo in a light cloth is the best starting point"
+      },
+      {
+        "field": "origin.text",
+        "quote": "a fly front closed with four black metal buttons"
+      }
+    ]
+  }
+}

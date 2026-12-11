@@ -1,0 +1,69 @@
+{
+  "garment_id": "boating-blazer",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:12:50+00:00",
+  "seconds": 74.6,
+  "usage": {
+    "prompt": 1375,
+    "output": 2900,
+    "thinking": 4892
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "contradicted",
+      "finding": "The claim that 'blazer' does not appear in print until about 1880 is contradicted by earlier Cambridge records: Hugh M. Stewart (in a 1995 letter to The Times) and Jack Carlson (in Rowing Blazers, 2014, verified firsthand at the Wren Library, Cambridge, and discussed on Ivy Style) cite the 1852/1853 Cambridge University Almanack and Register, which lists the Lady Margaret Boat Club uniform as 'a red guernsey or \"blazer\"'. While the Oxford English Dictionary's earliest citation in national print is 1880 (The Times, 19 June 1880), the term appeared in Cambridge print nearly three decades earlier before spreading to other clubs by the 1870s–1880s and generalizing to any coloured flannel jacket by 1889.",
+      "suggested_text": "Rowing clubs at Cambridge and Oxford wore jackets in club colours for most of the 19th century, and the word 'blazer' first appears in print in the 1852/1853 Cambridge University Almanack and Register as Cambridge slang for the Lady Margaret Boat Club's red rowing garment. It entered wider national print by 1880, and by 1882 a Cambridge rowing magazine was listing each college crew's 'blazer' by colour. By 1889 the word meant any coloured flannel jacket for boating, cricket, tennis or the seaside. Rowing, cricket and school clubs still have them made, so the type has no end date.",
+      "evidence": [
+        {
+          "title": "The Times (1995), letter from H. M. Stewart, 'What the blazers!' (Internet Archive)",
+          "url": "https://archive.org/stream/NewsUK1995UKEnglish/Mar%2015%201995%2C%20The%20Times%2C%20%2365215%2C%20UK%20%28en%29_djvu.txt",
+          "kind": "archive",
+          "says": "The first issue of The Cambridge University Almanack and Register gives, for the May Races of 1852, the uniform of Lady Margaret Boat Club alone as 'a red guernsey or \"blazer\"', with inverted commas showing it was still slang."
+        },
+        {
+          "title": "Immodesty Blaze: On Blazers, Rowing, And Well Adjusted Girls - Ivy Style",
+          "url": "https://www.ivy-style.com/immodesty-blaze-on-blazers-rowing-and-well-adjusted-girls.html",
+          "kind": "writeup",
+          "says": "Notes that while the OED's first citation is 1880, Rowing Blazers author Jack Carlson confirms seeing the first known written use in the 1852 Cambridge University Almanack & Register (in quotation marks) firsthand at the Wren Library in Cambridge."
+        },
+        {
+          "title": "The Defining Styles of English Sportswear - Turnbull & Asser",
+          "url": "https://turnbullandasser.com/blogs/off-the-cuff/the-defining-style-of-english-sportswear",
+          "kind": "maker",
+          "says": "Cites The Cambridge University Almanack and Register for 1853 listing the Lady Margaret Rowing Club uniform as including a 'red guernsey or \"blazer\"', used exclusively for Cambridge rowing clubs for nearly three decades before spreading to cricket by 1880."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "The Lady Margaret Boat Club origin is well supported by primary and scholarly sources, including the 1852/1853 Cambridge University Almanack and Register (which applies 'blazer' exclusively to Lady Margaret's red uniform), the OED's derivation from 'blaze' (referring to bright cloth), and the 22 August 1889 Daily News letter. By contrast, the rival HMS Blazer story traces back to a cautious remark in Henry Lawrence Swinburne's The Royal Navy (1907) about blue-and-white striped knitted guernseys worn in 1845—not a tailored jacket or an 1837 visit by Queen Victoria—and is rejected by both the OED and Jack Carlson's Rowing Blazers (2014).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Times (1995), letter from H. M. Stewart, 'What the blazers!' (Internet Archive)",
+          "url": "https://archive.org/stream/NewsUK1995UKEnglish/Mar%2015%201995%2C%20The%20Times%2C%20%2365215%2C%20UK%20%28en%29_djvu.txt",
+          "kind": "archive",
+          "says": "Records that the 1852 Cambridge University Almanack and Register gave 'a red guernsey or \"blazer\"' for Lady Margaret Boat Club alone, noting that the bright red colour gave the word its origin."
+        },
+        {
+          "title": "Henry Lawrence Swinburne, The Royal Navy (1907) — Wikimedia Commons digitized page",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Royal_Navy_(1907)_(14589648649).jpg",
+          "kind": "book",
+          "says": "States cautiously that 'In the Blazer, in 1845, the ship's company wore blue-and-white striped guernseys, the origin, it has been assumed, of the term blazers'—describing knitted guernseys in 1845 rather than tailored jackets for Queen Victoria in 1837."
+        },
+        {
+          "title": "Immodesty Blaze: On Blazers, Rowing, And Well Adjusted Girls - Ivy Style",
+          "url": "https://www.ivy-style.com/immodesty-blaze-on-blazers-rowing-and-well-adjusted-girls.html",
+          "kind": "writeup",
+          "says": "Reviews Jack Carlson's Rowing Blazers (2014), noting that Carlson debunks the HMS Blazer myth and traces both the word and garment to English university rowing and the scarlet coats of the Lady Margaret Boat Club."
+        }
+      ]
+    }
+  ]
+}

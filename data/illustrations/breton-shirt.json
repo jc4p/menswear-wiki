@@ -1,0 +1,509 @@
+{
+  "garment_id": "breton-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic navy-issue marinière with a wide, shallow boat neck: the neckline is a nearly straight horizontal opening running from close to one shoulder seam to the other, dipping only 2-3 cm at the front centre, with a plain turned edge, no rib band and no inside of the back neck visible. Long set-in sleeves. Narrow dark stripes on white, the white bands about twice the width of the dark ones, the dark stripes drawn as solid thin black bands.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: wide shallow boat neck with no rib band, pullover, long set-in sleeves, narrow solid dark stripes on white (white bands ~2x stripe width), straight hem, unlined. Redone after edit failed to change the round neck.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9947
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          34,
+          175,
+          498,
+          825
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          502,
+          175,
+          966,
+          825
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "boat-neck",
+        "kind": "collar",
+        "label": "Boat neck",
+        "visible": true,
+        "status": "local",
+        "reason": "wide shallow boat neckline with plain turned stitched edge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              188,
+              354,
+              240
+            ],
+            "marker": [
+              266,
+              230
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              178,
+              188,
+              354,
+              240
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              129,
+              346,
+              299
+            ],
+            "crop_garment": 0.598
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              646,
+              188,
+              822,
+              212
+            ],
+            "marker": [
+              734,
+              204
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              646,
+              188,
+              822,
+              215
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              130,
+              814,
+              301
+            ],
+            "crop_garment": 0.607
+          }
+        ]
+      },
+      {
+        "id": "pullover",
+        "kind": "closure",
+        "label": "Pullover (no opening)",
+        "visible": true,
+        "status": "global",
+        "reason": "continuous unbroken striped front with no placket or opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              242,
+              334,
+              415
+            ],
+            "marker": [
+              266,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              161,
+              216,
+              371,
+              441
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "interior of garment is not shown in exterior flat views",
+        "placements": []
+      },
+      {
+        "id": "cotton-jersey",
+        "kind": "fabric",
+        "label": "Cotton jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth knitted jersey body with horizontal stripes",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              450,
+              357,
+              650
+            ],
+            "marker": [
+              266,
+              550
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              144,
+              420,
+              388,
+              680
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "flat even twin-stitched hem along bottom edge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              776,
+              398,
+              808
+            ],
+            "marker": [
+              266,
+              794
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              707,
+              346,
+              877
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              776,
+              866,
+              808
+            ],
+            "marker": [
+              734,
+              794
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              654,
+              707,
+              814,
+              877
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "breton-stripes",
+        "kind": "pattern",
+        "label": "Breton stripes",
+        "visible": true,
+        "status": "global",
+        "reason": "Narrow horizontal stripes drawn round the body and sleeves in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              380,
+              370,
+              560
+            ],
+            "marker": [
+              270,
+              470
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              140,
+              331,
+              400,
+              609
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "rugby-shirt",
+        "tells": [
+          {
+            "feature": "wide collarless boat neckline",
+            "component_id": "boat-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              188,
+              354,
+              240
+            ],
+            "marker": [
+              266,
+              230
+            ],
+            "crop": [
+              186,
+              129,
+              346,
+              299
+            ],
+            "crop_garment": 0.598,
+            "crop_shared_with": [
+              "striped-tee/wide shallow boat neckline instead of round crew neck"
+            ]
+          },
+          {
+            "feature": "unbroken pullover front with no buttoned placket",
+            "component_id": "pullover",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              242,
+              334,
+              415
+            ],
+            "marker": [
+              266,
+              325
+            ],
+            "crop": [
+              161,
+              216,
+              371,
+              441
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "narrow dark stripes with white bands twice their width",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              450,
+              382,
+              620
+            ],
+            "marker": [
+              266,
+              535
+            ],
+            "crop": [
+              115,
+              374,
+              417,
+              696
+            ],
+            "crop_garment": 0.977,
+            "crop_shared_with": [
+              "striped-tee/narrow dark stripes on white bands twice their width",
+              "telnyashka/narrow dark stripes on a white ground with white bands twice as wide"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "striped-tee",
+        "tells": [
+          {
+            "feature": "wide shallow boat neckline instead of round crew neck",
+            "component_id": "boat-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              188,
+              354,
+              240
+            ],
+            "marker": [
+              266,
+              230
+            ],
+            "crop": [
+              186,
+              129,
+              346,
+              299
+            ],
+            "crop_garment": 0.598,
+            "crop_shared_with": [
+              "rugby-shirt/wide collarless boat neckline"
+            ]
+          },
+          {
+            "feature": "full-length long sleeves",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              43,
+              232,
+              144,
+              812
+            ],
+            "marker": [
+              100,
+              520
+            ],
+            "crop": [
+              3,
+              422,
+              187,
+              618
+            ],
+            "crop_garment": 0.652
+          },
+          {
+            "feature": "narrow dark stripes on white bands twice their width",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              450,
+              382,
+              620
+            ],
+            "marker": [
+              266,
+              535
+            ],
+            "crop": [
+              115,
+              374,
+              417,
+              696
+            ],
+            "crop_garment": 0.977,
+            "crop_shared_with": [
+              "rugby-shirt/narrow dark stripes with white bands twice their width",
+              "telnyashka/narrow dark stripes on a white ground with white bands twice as wide"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "telnyashka",
+        "tells": [
+          {
+            "feature": "narrow dark stripes on a white ground with white bands twice as wide",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              450,
+              382,
+              620
+            ],
+            "marker": [
+              266,
+              535
+            ],
+            "crop": [
+              115,
+              374,
+              417,
+              696
+            ],
+            "crop_garment": 0.977,
+            "crop_shared_with": [
+              "rugby-shirt/narrow dark stripes with white bands twice their width",
+              "striped-tee/narrow dark stripes on white bands twice their width"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 39.5,
+      "usage": {
+        "prompt": 4173,
+        "output": 859,
+        "thinking": 4856
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White heavy cotton jersey ground over the whole shirt, front, back and sleeves, with narrow navy stripes exactly where the drawing has its dark stripe bands; the white bands about twice the width of the navy, kept even and perfectly horizontal. The plain band across the shoulders and upper chest, the boat neck edge, the sleeve hems and the body hem stay white as drawn. The inside of the neck, where visible, white. No logo.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "A long-sleeved pullover knit with narrow navy stripes on white"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Narrow navy stripes on white, the white about twice the width of the navy."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy on white or navy on écru"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "Plain white shoulders and upper chest"
+      }
+    ]
+  }
+}

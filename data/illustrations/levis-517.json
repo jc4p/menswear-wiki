@@ -1,0 +1,468 @@
+{
+  "garment_id": "levis-517",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the small tab sticking out of the side of the right back pocket in the back view; leave the pocket plain."
+  ],
+  "status": "approved",
+  "notes": "checked: 5-pocket layout, watch pocket wearer's right, front rivets, back yoke, zip fly, belt loops, flat front, slight bootcut flare below knee; removed the back-pocket tab (trademark rule, Orange Tab omitted).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9967
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          188,
+          30,
+          462,
+          970
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          538,
+          30,
+          812,
+          970
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitch fly front below the waistband button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              319,
+              118,
+              346,
+              272
+            ],
+            "marker": [
+              332,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              252,
+              81,
+              412,
+              309
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "Two front scoop pockets with coin pocket and two back patch pockets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              220,
+              97,
+              286,
+              181
+            ],
+            "marker": [
+              250,
+              145
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              173,
+              28,
+              333,
+              255
+            ],
+            "crop_garment": 0.658
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              575,
+              164,
+              655,
+              314
+            ],
+            "marker": [
+              615,
+              238
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              535,
+              125,
+              695,
+              353
+            ],
+            "crop_garment": 0.83
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Indigo-washed blue denim with whiskering and thigh fading shown in coloured view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              215,
+              290,
+              305,
+              510
+            ],
+            "marker": [
+              260,
+              400
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              159,
+              257,
+              361,
+              543
+            ],
+            "crop_garment": 0.66
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Five stitched belt loops around the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              354,
+              75,
+              365,
+              143
+            ],
+            "marker": [
+              360,
+              108
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              280,
+              0,
+              440,
+              228
+            ],
+            "crop_garment": 0.748
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              47,
+              680,
+              115
+            ],
+            "marker": [
+              675,
+              81
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              595,
+              0,
+              755,
+              228
+            ],
+            "crop_garment": 0.788
+          }
+        ]
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Waistband sits at mid-rise height above the front crotch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              220,
+              48,
+              428,
+              325
+            ],
+            "marker": [
+              308,
+              90
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              189,
+              0,
+              459,
+              385
+            ],
+            "crop_garment": 0.716
+          }
+        ]
+      },
+      {
+        "id": "bootcut-leg",
+        "kind": "leg",
+        "label": "Bootcut",
+        "visible": true,
+        "status": "global",
+        "reason": "Leg narrows slightly at the knee then flares gently toward the hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              540,
+              455,
+              956
+            ],
+            "marker": [
+              400,
+              760
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              221,
+              549,
+              505,
+              952
+            ],
+            "crop_garment": 0.618
+          }
+        ]
+      },
+      {
+        "id": "orange-tab",
+        "kind": "detail",
+        "label": "Orange Tab",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Right back pocket is drawn plain with no fabric tab",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "flares",
+        "tells": [
+          {
+            "feature": "Knee width before slight flare",
+            "component_id": "bootcut-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              348,
+              530,
+              440,
+              610
+            ],
+            "marker": [
+              394,
+              570
+            ],
+            "crop": [
+              314,
+              456,
+              474,
+              684
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "feature": "Modest bootcut hem opening only slightly wider than knee",
+            "component_id": "bootcut-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              895,
+              455,
+              956
+            ],
+            "marker": [
+              400,
+              930
+            ],
+            "crop": [
+              295,
+              751,
+              455,
+              978
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "garment_id": "wrangler-13mwz",
+        "tells": [
+          {
+            "feature": "Plain back pockets without stitched W",
+            "component_id": "five-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              695,
+              164,
+              775,
+              314
+            ],
+            "marker": [
+              735,
+              238
+            ],
+            "crop": [
+              655,
+              125,
+              815,
+              353
+            ],
+            "crop_garment": 0.833
+          },
+          {
+            "feature": "Wider bootcut hem opening below a narrower knee",
+            "component_id": "bootcut-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              540,
+              455,
+              956
+            ],
+            "marker": [
+              400,
+              915
+            ],
+            "crop": [
+              209,
+              584,
+              492,
+              988
+            ],
+            "crop_garment": 0.605,
+            "crop_shared_with": [
+              "levis-505/Slight widening from below the knee to the hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-505",
+        "tells": [
+          {
+            "feature": "Slight widening from below the knee to the hem",
+            "component_id": "bootcut-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              540,
+              455,
+              956
+            ],
+            "marker": [
+              400,
+              760
+            ],
+            "crop": [
+              221,
+              549,
+              505,
+              952
+            ],
+            "crop_garment": 0.618,
+            "crop_shared_with": [
+              "wrangler-13mwz/Wider bootcut hem opening below a narrower knee"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 60.6,
+      "usage": {
+        "prompt": 4288,
+        "output": 933,
+        "thinking": 7897
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark, rigid indigo denim with no fading over the whole jean: legs, waistband, belt loops, front pockets, coin pocket, back yoke and back pockets. The waistband button and the small pocket rivets as drawn, neutral metal. No tab is drawn; add none.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark, rigid or near-rigid indigo."
+      },
+      {
+        "field": "summary",
+        "quote": "Worn over boots in dark, unfaded denim"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Wash: dark rigid indigo is the best start"
+      }
+    ]
+  }
+}

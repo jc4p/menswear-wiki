@@ -1,0 +1,191 @@
+---
+// The end of a guide: shop checks and wearing conventions that cover the whole guide, what a tailor or cobbler
+// can fix, and the other guides.
+import type { GuidePage } from "./guide-page";
+
+interface Props {
+  page: GuidePage;
+}
+const { page: p } = Astro.props;
+const notes = [
+  { title: "In the shop", items: p.shop.map((c) => ({ head: c.instruction, text: c.good })) },
+  { title: "Wearing them", items: p.wearing.map((w) => ({ head: w.rule, text: w.why })) },
+].filter((n) => n.items.length);
+---
+
+{
+  notes.length > 0 && (
+    <section class="notes" aria-label="In the shop and wearing them">
+      <div class="wrap cols">
+        {notes.map((n) => (
+          <div class="col">
+            <h2 class="h-sub col-head">{n.title}</h2>
+            <ul>
+              {n.items.map((i) => (
+                <li>
+                  <p class="pretty">
+                    <strong>{i.head}</strong>
+                  </p>
+                  {i.text && <p class="muted pretty">{i.text}</p>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+{
+  p.fix && (
+    <section id="repairs" class="fix" aria-labelledby="repairs-h">
+      <div class="wrap inner">
+        <h2 id="repairs-h" class="h-chapter">
+          {p.fix.title}
+        </h2>
+        <div class="levels">
+          {p.fix.levels.map((l) => (
+            <div class="level">
+              <h3 class="h-sub col-head">{l.level}</h3>
+              <ul>
+                {l.items.map((i) => (
+                  <li>
+                    <p class="pretty">
+                      <strong>{i.part}</strong>
+                    </p>
+                    <p class="muted pretty">{i.text}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+
+<nav class="others" aria-labelledby="others-h">
+  <div class="wrap bar">
+    <h2 id="others-h" class="label">Other guides</h2>
+    <ul>
+      {
+        p.others.map((o) => (
+          <li>
+            <a href={o.href}>{o.title}</a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</nav>
+
+<style>
+  .notes,
+  .fix {
+    border-top: var(--heavy);
+  }
+  .cols,
+  .inner {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 36px;
+    padding-bottom: 32px;
+  }
+  .col-head {
+    padding: 16px 0 8px;
+    border-bottom: var(--heavy);
+  }
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 12px 0;
+    border-bottom: var(--hair);
+  }
+  .level li .muted {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .levels {
+    display: flex;
+    flex-direction: column;
+  }
+  .others {
+    margin-top: 40px;
+    border-top: var(--heavy);
+  }
+  .bar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  .bar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-weight: 500;
+  }
+  .bar li {
+    padding: 0;
+    border: 0;
+  }
+
+  @media (min-width: 960px) {
+    .cols {
+      flex-direction: row;
+      gap: 48px;
+      padding-top: 64px;
+      padding-bottom: 72px;
+    }
+    .col {
+      flex: 1 1 0;
+    }
+    .inner {
+      gap: 32px;
+      padding-top: 64px;
+      padding-bottom: 40px;
+    }
+    .col-head {
+      padding: 0 0 10px;
+    }
+    li {
+      gap: 4px;
+      padding: 14px 0;
+    }
+    .level li .muted {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .levels {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 32px;
+    }
+    .level {
+      flex: 1 1 0;
+    }
+    .others {
+      margin-top: 88px;
+    }
+    .bar {
+      flex-direction: row;
+      gap: 64px;
+      padding-top: 28px;
+      padding-bottom: 28px;
+    }
+    .bar .label {
+      flex: 0 0 248px;
+    }
+    .bar ul {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 10px 32px;
+    }
+  }
+</style>

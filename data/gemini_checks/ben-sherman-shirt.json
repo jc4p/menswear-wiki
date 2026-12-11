@@ -1,0 +1,43 @@
+{
+  "garment_id": "ben-sherman-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:50:35+00:00",
+  "seconds": 61.2,
+  "usage": {
+    "prompt": 660,
+    "output": 1645,
+    "thinking": 4488
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "fashion_history[3] 1970s-80s Northern Soul and football casuals",
+      "verdict": "disputed",
+      "finding": "The cited 2021 SHOWstudio piece (written around Ben Sherman's 'It's A Ben Sherman' campaign) conflates two different histories. Academic and historical accounts (such as David Buckingham's essay on 1970s soul scenes and David Nowell's 'The Story of Northern Soul') confirm Ben Sherman shirts were worn on the early Northern Soul scene as a mod/skinhead carryover alongside wide Oxford bags, though looser vests and bowling shirts increasingly replaced them for dancing. By contrast, peer-reviewed history by Ben Jones in 'Contemporary British History' (2024) shows 1980s football casuals explicitly ditched Ben Sherman shirts—along with Doc Martens and Sta-Prest trousers—in favor of European sportswear, trainers, and knitwear.",
+      "suggested_text": "Early 1970s Northern Soul dancers carried the Ben Sherman button-down over from mod and skinhead style alongside wide-legged Oxford bags before looser athletic vests and bowling shirts took over on the dance floor; by the 1980s, however, football casuals largely abandoned Ben Sherman shirts in favor of European sportswear and knitwear.",
+      "evidence": [
+        {
+          "title": "Ben Jones, 'Casual culture and football hooligan autobiographies: popular memory, working-class men and racialised masculinities in deindustrialising Britain, 1970s–1990s', Contemporary British History 38(1), 2024",
+          "url": "https://doi.org/10.1080/13619462.2023.2278534",
+          "kind": "writeup",
+          "says": "Quotes casual memoirist Derek Blance ('Hibs Boy', p. 43) on the shift to 1980s terrace casual style: 'I ditched the Doc Martens, the Ben Sherman shirts and the sta-press trousers and replaced them with Trim Trab trainers, Pringle sweaters and bleached jeans.'"
+        },
+        {
+          "title": "David Buckingham, 'Northern soul: making a scene' (Young soul rebels? Soul scenes in seventies Britain, 2019)",
+          "url": "https://davidbuckingham.net/growing-up-modern/young-soul-rebels-soul-scenes-in-seventies-britain/northern-soul-making-a-scene/",
+          "kind": "writeup",
+          "says": "Notes that Northern Soul men's clothing featured high-waisted baggy trousers (Spencer or Oxford bags) paired with 'sleeveless vests, US-style bowling shirts or Ben Sherman shirts (as worn by both mods and skinheads).'"
+        },
+        {
+          "title": "British Culture Archive, 'Scouse Style, 1980s–1990s: Photographs by Rob Bremner' (quoting Dave Hewitson)",
+          "url": "https://britishculturearchive.co.uk/scouse-style-casual-terrace-fashions/",
+          "kind": "archive",
+          "says": "Recalls that in 1976, before the 1980s casual look fully formed, Liverpool teenagers wore 'narrow jeans, Fred Perry polos and maybe a Ben Sherman shirt,' before continental sportswear and European labels came to define terrace style."
+        }
+      ]
+    }
+  ]
+}

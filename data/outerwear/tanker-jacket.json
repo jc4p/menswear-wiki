@@ -1,0 +1,502 @@
+{
+  "id": "tanker-jacket",
+  "name": "Tanker Jacket",
+  "aka": [
+    "Jacket, Combat, Winter",
+    "Winter Combat Jacket",
+    "Tankers jacket",
+    "Tanker's jacket"
+  ],
+  "category": "jacket",
+  "type": "field-jackets",
+  "lineage": [
+    "military",
+    "armor"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "heritage"
+  ],
+  "length": "waist",
+  "formality": 2,
+  "summary": "A short, boxy US Army jacket from World War II, made for tank crews: olive drab cotton twill, a wool blanket lining, a zip front and knit rib at the collar, cuffs and waist. Buy it so the waistband grips at the belt and the body blouses just over it, and wear it with heavy jeans or fatigues and work boots.",
+  "era": {
+    "start_year": 1941,
+    "end_year": 1953,
+    "text": "Developed in 1941 by the Quartermaster Corps for the Armored Force as part of a three-piece winter combat uniform (jacket, bib trousers and a knit-and-cloth 'helmet'). A revised version with slash pockets followed in spring 1942 after field tests at Pine Camp. In mid-summer 1943, with the M-1943 field uniform coming in, the winter combat suit was made limited standard and production stopped, but existing stocks stayed in use through the war and into Korea. No source gives a last issue date; 1953, the end of the Korean War, is used here as the end of its service life. Surplus jackets, civilian copies and reproductions have been sold ever since.",
+    "sources": [
+      "pitkin-qmc-special-forces",
+      "ross-romanus-qmc-germany",
+      "lemons-ground-forces",
+      "stanton-army-uniforms"
+    ],
+    "confidence": "secondary",
+    "note": "Pitkin (1944) gives the 1941 development for the Armored Force and the spring 1942 revision after the Pine Camp tests; Stanton dates armored-crew clothing development to 1940. Ross & Romanus (p. 187) say the suit was made limited standard in mid-summer 1943 and was no longer being manufactured; Lemons says it remained in service into the 1950s. 1953 is an editorial end date."
+  },
+  "origin": {
+    "text": "Designed by the US Army Quartermaster Corps in 1941 for the newly formed Armored Force, under Quartermaster Corps tentative specifications from the Philadelphia Quartermaster Depot. The first model (spec P.Q.D. No. 26) had patch pockets; the second model (No. 26A, early 1942) moved them inside as vertical slash pockets. Many contractors made it, and most labels kept the old spec number even after the change.",
+    "sources": [
+      "pitkin-qmc-special-forces",
+      "stanton-army-uniforms",
+      "atthefront-tanker"
+    ],
+    "confidence": "secondary",
+    "note": "Pitkin records the 1941 design and spring 1942 revision. The spec numbers 26/26A and the unchanged contractor labels come from At The Front, a reproduction maker working from originals."
+  },
+  "spec_id": "P.Q.D. No. 26 / 26A",
+  "designed_for": {
+    "text": "Winter wear for crews of tanks, half-tracks and other armored vehicles, which had no useful heating. It was cut short and close-fitting so it wouldn't snag inside a cramped hull, with knit wool wristlets, collar and waistband to seal out drafts. Its pockets sat high so they cleared a pistol or cartridge belt. Pleats at the back, an 'action back', gave the arms room to move.",
+    "sources": [
+      "pitkin-qmc-special-forces",
+      "wwii-impressions-tanker",
+      "atthefront-tanker",
+      "realmccoys-combat-winter"
+    ],
+    "confidence": "secondary",
+    "note": "Pitkin: 'short and close fitting' with 'knitted wool wristlets, collar and waistband'. WWII Impressions notes the unheated vehicles; At The Front notes the high pockets clearing the belt. The Real McCoy's describes the 'action back, utilizing side pleats for exceptional moveability'."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 28,
+    "max_f": 52,
+    "note": "The thick wool lining makes it warmer than it looks. Over a T-shirt or flannel shirt it's comfortable from about 40 to 52 °F. Down to the high 20s °F, wear a wool sweater underneath. The cotton shell isn't waterproof, and the short cut leaves your hips exposed to the wind."
+  },
+  "components": {
+    "collar": [
+      "knit-rib-collar"
+    ],
+    "closure": [
+      "center-zip"
+    ],
+    "pocket": [
+      "vertical-handwarmer-pocket",
+      "patch-pocket"
+    ],
+    "lining": [
+      "blanket-lining"
+    ],
+    "fabric": [
+      "cotton-twill"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "knit-rib-waistband"
+    ],
+    "detail": [
+      "bi-swing-back"
+    ]
+  },
+  "variants": [
+    {
+      "name": "First model (patch pockets)",
+      "years": "1941-1942",
+      "differences": "Two patch pockets sewn on the front, the original 1941 pattern before the spring 1942 change to slash pockets. Reproductions of it are sold as 'patch pocket' tankers.",
+      "sources": [
+        "pitkin-qmc-special-forces",
+        "buzzricksons-tank-catalog"
+      ],
+      "confidence": "secondary",
+      "note": "Pitkin records the spring 1942 change from the first design; Buzz Rickson's sells copies as 'Type Tankers Patch Pocket'.",
+      "short_name": "First model",
+      "swatch": []
+    },
+    {
+      "name": "Second model (slash pockets)",
+      "years": "1942-1950s",
+      "differences": "The pockets are set inside the jacket, with near-vertical welted openings high on the front. This is the version most soldiers wore and the one most reproductions copy.",
+      "sources": [
+        "pitkin-qmc-special-forces",
+        "atthefront-tanker"
+      ],
+      "confidence": "secondary",
+      "short_name": "Second model",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s",
+      "scene": "Coveted inside the army",
+      "text": "Outside the armored units it was the jacket to have. Officers, other combat troops and even Marines got hold of tankers through unofficial channels because it was warmer and smarter than the M-1941 field jacket.",
+      "sources": [
+        "enjames-gi-collectors-guide",
+        "atthefront-tanker"
+      ],
+      "confidence": "secondary",
+      "note": "Enjames: the jacket was 'worn by other combat soldiers, and especially by officers.' At The Front says many found their way onto troops of every type, as well as Marines.",
+      "who": "Officers, Marines, other troops",
+      "short": "Got tankers through unofficial channels: warmer and smarter than the M-1941 field jacket."
+    },
+    {
+      "decades": "1940s-1960s",
+      "scene": "Army surplus and campus wear",
+      "text": "Surplus tankers were sold cheaply after the war, and according to Blechman's camouflage encyclopedia DPM the Winter Combat Jacket became a best-seller with college students.",
+      "sources": [
+        "blechman-dpm"
+      ],
+      "confidence": "secondary",
+      "note": "Blechman also says it 'evolved into the baseball jacket', a claim no other source here supports.",
+      "who": "Surplus buyers, college students",
+      "short": "Sold cheaply after the war; by one account a best-seller with college students."
+    },
+    {
+      "decades": "1960s-1970s",
+      "scene": "Department-store sportswear",
+      "text": "The name became a generic style. A 1969 New York Times Magazine ad sold a 'tanker jacket' in washable cotton poplin with a knit throat, cuffs and waist, and later civilian versions often dropped the wool lining.",
+      "sources": [
+        "nyt-magazine-1969"
+      ],
+      "confidence": "primary",
+      "who": "Department stores",
+      "short": "A generic style by 1969, in washable poplin; later versions often dropped the wool lining."
+    },
+    {
+      "decades": "1990s-2010s",
+      "scene": "Japanese reproductions and Fury",
+      "text": "Japanese makers such as Buzz Rickson's and The Real McCoy's added the tanker to their exact-copy military lines. The film Fury (2014) put Brad Pitt in a worn first-model tanker made by WWII Impressions.",
+      "sources": [
+        "buzzricksons-tank-catalog",
+        "realmccoys-combat-winter",
+        "wwii-impressions-tanker"
+      ],
+      "confidence": "secondary",
+      "who": "Japanese repro makers, Fury",
+      "short": "Buzz Rickson's and The Real McCoy's copied it; Brad Pitt wore a first-model tanker in Fury."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "m-41-field-jacket",
+      "relation": "sibling",
+      "note": "The standard Army field jacket of the same years. At The Front says the tanker was 'far warmer and more practical than the M41 Field Jacket', which is why troops of every type sought it out.",
+      "sources": [
+        "atthefront-tanker"
+      ]
+    },
+    {
+      "garment_id": "m-43-field-jacket",
+      "relation": "successor",
+      "note": "The layered M-1943 system took over the cold-weather role; the winter combat suit was made limited standard in mid-summer 1943 and production stopped.",
+      "sources": [
+        "ross-romanus-qmc-germany"
+      ]
+    },
+    {
+      "garment_id": "n-1-deck-jacket",
+      "relation": "inspired",
+      "note": "In 1942 the Navy made a navy-blue deck jacket similar to the Army's winter combat jacket, with a ribbed collar and cuffs and a zip. The N-1 of late 1943 replaced the knit waistband with a drawcord hem, hid the knit cuffs inside the sleeves and added an alpaca and wool pile lining.",
+      "sources": [
+        "heddels-n-1"
+      ]
+    },
+    {
+      "garment_id": "eisenhower-jacket",
+      "relation": "sibling",
+      "note": "Another short WWII Army jacket. The Twelfth Army Group's February 1945 winter-uniform test put the new wool field jacket in one combination and the winter combat jacket in another.",
+      "sources": [
+        "qm-outfitting-soldier"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "winter-combat-trousers",
+      "note": "The other half of the Army's winter combat suit: bib-front trousers in the same olive drab twill with a wool lining, issued with the jacket to armored crews from 1941 and named with it as a standard winter combination in a February 1945 Twelfth Army Group order.",
+      "sources": [
+        "pitkin-qmc-special-forces",
+        "qm-outfitting-soldier",
+        "realmccoys-combat-winter",
+        "wwii-impressions-tanker"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "double-buckle-boot",
+      "note": "US troops in Europe, winter 1944-45. The February 1945 Twelfth Army Group order had the winter combat jacket and trousers worn with combat boots, with shoepacs or overshoes when needed.",
+      "sources": [
+        "qm-outfitting-soldier"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "selvedge-jeans",
+      "note": "2010s menswear writing: in December 2014 Put This On paired a vintage tanker with selvedge jeans and black boots as a three-season outfit.",
+      "sources": [
+        "putthison-ebay-2014"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "navy-issue-t-shirt",
+      "note": "The same 2014 Put This On outfit: a plain white T-shirt under the tanker.",
+      "sources": [
+        "putthison-ebay-2014"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "russell-crewneck-sweatshirt",
+      "note": "The same 2014 Put This On outfit, which layers a grey sweatshirt under the tanker when it gets chilly.",
+      "sources": [
+        "putthison-ebay-2014"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "ma-1",
+      "how_to_tell_apart": "Look at the shell and lining. The MA-1 has a shiny nylon shell and, from the 1960s on, usually an orange lining. The tanker is matte cotton twill with a wool blanket lining.",
+      "sources": [
+        "creases-ma-1",
+        "atthefront-tanker"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Shiny nylon shell**, usually with an orange lining.",
+      "tell_component": "reversible-orange-lining"
+    }
+  ],
+  "notable_makers": [
+    "US Army Quartermaster Corps contractors",
+    "Buzz Rickson's",
+    "The Real McCoy's",
+    "WWII Impressions",
+    "At The Front"
+  ],
+  "sources": [
+    {
+      "key": "pitkin-qmc-special-forces",
+      "kind": "book",
+      "title": "Thomas M. Pitkin, Quartermaster Equipment for Special Forces, QMC Historical Studies (1944), p. 154",
+      "url": "https://books.google.com/books?id=WtnaWY8QcBAC&pg=PA154"
+    },
+    {
+      "key": "stanton-army-uniforms",
+      "kind": "book",
+      "title": "Shelby L. Stanton, U.S. Army Uniforms of World War II (1994), pp. 177, 193",
+      "url": "https://books.google.com/books?id=nXva3Z9_9IQC&q=%22winter+combat%22+jacket+%22Armored+Force%22+1941+knit"
+    },
+    {
+      "key": "ross-romanus-qmc-germany",
+      "kind": "book",
+      "title": "William F. Ross and Charles F. Romanus, The Quartermaster Corps: Operations in the War Against Germany, US Army in World War II (1965), p. 187",
+      "url": "https://books.google.com/books?id=WdZWAAAAYAAJ&pg=PA187"
+    },
+    {
+      "key": "lemons-ground-forces",
+      "kind": "book",
+      "title": "Charles Lemons, Uniforms of the US Army Ground Forces 1939-1945, Vol. 1 (2012), p. 190",
+      "url": "https://books.google.com/books?id=nhCVAwAAQBAJ&pg=PA190"
+    },
+    {
+      "key": "enjames-gi-collectors-guide",
+      "kind": "book",
+      "title": "Henri-Paul Enjames, The G.I. Collector's Guide: U.S. Army Service Forces (2022), p. 129",
+      "url": "https://books.google.com/books?id=y4NtEAAAQBAJ&pg=PA129"
+    },
+    {
+      "key": "blechman-dpm",
+      "kind": "book",
+      "title": "Hardy Blechman, Disruptive Pattern Material: An Encyclopedia of Camouflage (2004)",
+      "url": "https://books.google.com/books?id=VKvpAAAAMAAJ&q=%22winter+combat+jacket%22+1950s+replaced"
+    },
+    {
+      "key": "nyt-magazine-1969",
+      "kind": "book",
+      "title": "The New York Times Magazine (1969), p. 52, ad for a cotton poplin tanker jacket",
+      "url": "https://books.google.com/books?id=4ZxGMIbvsK0C&q=%22tanker+jacket%22+fashion"
+    },
+    {
+      "key": "atthefront-tanker",
+      "kind": "retailer",
+      "title": "Tanker Jacket (At The Front, reproduction)",
+      "url": "https://www.atthefront.com/product-p/usujtank.htm"
+    },
+    {
+      "key": "wwii-impressions-tanker",
+      "kind": "retailer",
+      "title": "Jacket, Combat, Winter (First model tanker, with patch pockets) (WWII Impressions)",
+      "url": "https://www.wwiiimpressions.com/products/443a"
+    },
+    {
+      "key": "realmccoys-combat-winter",
+      "kind": "maker",
+      "title": "Jacket, Combat, Winter, Real McCoy Mfg. Co. (The Real McCoy's)",
+      "url": "https://therealmccoys.com/products/jacket-combat-winter-real-mccoy-mfg-co-1"
+    },
+    {
+      "key": "buzzricksons-tank-catalog",
+      "kind": "maker",
+      "title": "TANK tag, Buzz Rickson's official catalog (Type Tankers patch pocket, slash pocket and William Gibson Collection black tankers)",
+      "url": "https://www.buzzricksons.jp/tag/tank/"
+    },
+    {
+      "key": "qm-outfitting-soldier",
+      "kind": "archive",
+      "title": "Quartermaster Supply in the European Theater of Operations in World War II, Vol. III: Outfitting the Soldier (Quartermaster School, Camp Lee, 1948), winter uniform combinations, PDF p. 175",
+      "url": "http://www.electricscotland.com/history/scotreg/quartermastersupplyiii.pdf"
+    },
+    {
+      "key": "putthison-ebay-2014",
+      "kind": "writeup",
+      "title": "Derek Guy, 'eBay Roundup', Put This On (26 December 2014)",
+      "url": "https://putthison.com/?p=8818"
+    },
+    {
+      "key": "heddels-n-1",
+      "kind": "writeup",
+      "title": "Behind the N-1 Deck Coat: The Peacoat's Rugged Successor (Heddels, 2017)",
+      "url": "https://www.heddels.com/?p=92412"
+    },
+    {
+      "key": "creases-ma-1",
+      "kind": "writeup",
+      "title": "Altitude and attitude: The story of the MA-1, part 1 (Creases Like Knives)",
+      "url": "https://creaseslikeknives.com/altitude-and-attitude-the-story-of-the-ma-1-from-cockpits-to-council-estates-part-1/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Tank and half-track crews went to war in vehicles with no useful heating[^wwii-impressions-tanker]. In 1941 the Quartermaster Corps gave the new Armored Force a three-piece winter combat suit[^pitkin-qmc-special-forces]. Its jacket was short and close-fitting so it wouldn't snag inside a cramped hull, with knit wool wristlets, collar and waistband against the drafts[^pitkin-qmc-special-forces][^atthefront-tanker]. After field tests at Pine Camp, a spring 1942 revision moved the patch pockets inside as slash pockets[^pitkin-qmc-special-forces].\n\nEveryone else wanted one. Officers, other combat troops and even Marines got hold of tankers through unofficial channels, because they were warmer and smarter than the standard field jacket[^enjames-gi-collectors-guide][^atthefront-tanker]. Production stopped in mid-summer 1943 as the M-1943 uniform came in[^ross-romanus-qmc-germany], but the jackets stayed in use into the 1950s[^lemons-ground-forces].\n\nSurplus tankers sold cheaply after the war and, by one account, became a best-seller with college students[^blechman-dpm]. By 1969 the name was a generic style, sold in washable cotton poplin[^nyt-magazine-1969]. Japanese makers later copied it stitch for stitch[^buzzricksons-tank-catalog][^realmccoys-combat-winter], and in Fury (2014) Brad Pitt wore a battered first-model tanker[^wwii-impressions-tanker].",
+    "fit": "Size it by the waistband. It should grip at the belt line, with the body bloused over it by an inch or two. The usual mistake is sizing up: the band drops to the hips, the body balloons like a shapeless bomber. Pick the size whose band sits at your belt with a sweater on, and let the shoulders fall where they fall. Sleeves should reach the wrist bone with a small stack above the knit cuff; a lot of stack looks borrowed.\n\nFor an oversized look, go wider in the body and shoulders, never longer. The hem stays at the belt and the band stays tight. A cropped version that stops above the belt only works over high-rise trousers. Unlined and poplin versions go limp without the blanket's bulk, so size them closer.",
+    "wearing": "Wear it with workwear and fatigues, not with anything pressed. Heavy straight [[selvedge-jeans]] or [[french-m47-trousers]], a [[flannel-shirt]] or [[russell-crewneck-sweatshirt]] underneath, and [[moc-toe-work-boot]]s or [[service-shoe]]s is the outfit, and it's hard to improve on. The trousers need some width: a short, bulky jacket over skinny legs makes you look top-heavy. Put a crewneck under it, not a [[hooded-sweatshirt]]; the hood bunches behind the knit collar and fights it. [[canvas-high-top]]s in white make it lighter for spring.\n\nLook for olive drab, faded if you can find it. Navy makes a good town version with grey trousers. Black is harder: it flattens the twill and the knit, and looks like any generic bomber unless the cloth is heavy. Over a [[brooks-brothers-ocbd]] and [[army-khaki-chinos]] is as smart as it should go. Never wear it over a tailored jacket, and don't count on it in rain.",
+    "keep": [
+      "Knit collar, cuffs and waistband, all three, in one colour close to the shell.",
+      "A tight waistband at the belt line. It gives the jacket its shape.",
+      "A plain, matte cotton twill shell with nothing on the sleeves.",
+      "A bare centre zip with no storm flap or snaps.",
+      "Front pockets set high."
+    ],
+    "fine_to_change": [
+      "Navy instead of olive. Black only in a heavy twill with knit that matches exactly.",
+      "Slash or patch pockets. Slash pockets look cleaner; patch pockets look more like workwear.",
+      "A wider, dropped-shoulder body, as long as the hem stays at the belt.",
+      "Flannel or quilted lining instead of wool blanket. Unlined is fine for spring in a closer cut.",
+      "A modern zip, inside pockets, or no bi-swing back."
+    ],
+    "no_longer": [
+      "A shiny nylon shell with a zip pocket on the sleeve makes it an [[ma-1]].",
+      "Striped or contrast-colour knit pushes it toward a [[souvenir-jacket]].",
+      "A fold-down collar with two buttons and a tartan lining makes it a [[harrington-jacket]].",
+      "A wool body with leather sleeves and a snap front makes it a [[varsity-jacket]].",
+      "A pile-lined collar and a drawcord hem move it to an [[n-1-deck-jacket]].",
+      "A shirt collar and button front over the zip make it an [[m-41-field-jacket]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Tanker Jacket",
+      "card_line": "Short, blanket-lined WWII tank crew jacket with knit rib trim.",
+      "hero_mode": "rings",
+      "origin_short": "Designed in 1941 by the US Army Quartermaster Corps for crews of unheated tanks: short and close so it wouldn't snag in a hull, with knit wool against the drafts.",
+      "wear_short": "Let the waistband grip at the belt with the body bloused just over it. Wear it with heavy straight jeans or fatigues, a flannel shirt or sweatshirt, and work boots.",
+      "formality_note": "An oxford shirt and chinos at most, and no tailoring underneath.",
+      "weather_note": "A flannel shirt at about 40-52°F; a wool sweater in the high 20s.",
+      "third_fact_note": "Waist length: the band grips at the belt line. Wider is fine, never longer.",
+      "era_note": "A 1941 US Army jacket, sold in surplus and copies ever since.",
+      "fit_rule": "The band sits at the belt line with a sweater on, the body bloused an inch or two over it.",
+      "wearing_rule": "Workwear and fatigues, nothing pressed. The trousers need some width, or you look top-heavy.",
+      "buying_rule": "Keep knit collar, cuffs and waistband, a matte twill shell, a bare zip and high pockets. Lining can change.",
+      "signature": "**Knit collar, cuffs and waist** on matte olive cotton twill.",
+      "anatomy": [
+        {
+          "component_id": "knit-rib-collar",
+          "label": "Knit collar",
+          "note": "Knit wool against the drafts, in one colour close to the shell."
+        },
+        {
+          "component_id": "center-zip",
+          "label": "Bare centre zip",
+          "note": "No storm flap or snaps. A modern zip is fine."
+        },
+        {
+          "component_id": "vertical-handwarmer-pocket",
+          "label": "High slash pockets",
+          "note": "Welted openings set high so they cleared a pistol or cartridge belt."
+        },
+        {
+          "component_id": "knit-rib-cuff",
+          "label": "Knit wristlets",
+          "note": "Sleeves reach the wrist bone with a small stack above the cuff."
+        },
+        {
+          "component_id": "knit-rib-waistband",
+          "label": "Tight waistband",
+          "note": "Grips at the belt line. It gives the jacket its shape."
+        },
+        {
+          "component_id": "bi-swing-back",
+          "label": "Action back pleats",
+          "note": "Pleats behind the shoulders give the arms room to move. Fine to leave off."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "blanket-lining",
+          "label": "Wool blanket lining",
+          "note": "Warmer than it looks. Flannel or quilted is fine; size unlined ones closer."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Band grips at belt line",
+          "component_id": "knit-rib-waistband"
+        },
+        {
+          "label": "Body blouses just over it",
+          "at": {
+            "view": 0,
+            "point": [
+              170,
+              730
+            ]
+          }
+        },
+        {
+          "label": "Small stack above cuff",
+          "component_id": "knit-rib-cuff"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A [[flannel-shirt]] or [[russell-crewneck-sweatshirt]]; a [[brooks-brothers-ocbd]] at the smartest.",
+          "avoid": "A [[hooded-sweatshirt]]: the hood bunches behind the knit collar. Never a tailored jacket."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Heavy straight [[selvedge-jeans]] or [[french-m47-trousers]]; [[army-khaki-chinos]] as smart as it should go.",
+          "avoid": "Skinny legs under a short, bulky jacket. You look top-heavy."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[moc-toe-work-boot]]s or [[service-shoe]]s; white [[canvas-high-top]]s make it lighter for spring."
+        },
+        {
+          "slot": "Colour",
+          "works": "Olive drab first, faded if you can find it. Navy makes a good town version with grey trousers.",
+          "avoid": "Black in a light twill: it flattens the knit and looks like a generic bomber."
+        }
+      ],
+      "outfit": [
+        "russell-crewneck-sweatshirt",
+        "selvedge-jeans",
+        "moc-toe-work-boot"
+      ],
+      "variants_tell": "The 1941 first model has patch pockets, and the second model from 1942 has slash pockets set inside.",
+      "timeline_origin": {
+        "who": "US Army Quartermaster Corps",
+        "short": "A winter combat jacket for the new Armored Force; in use into Korea."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Waistband gripping at the belt, body bloused an inch over."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

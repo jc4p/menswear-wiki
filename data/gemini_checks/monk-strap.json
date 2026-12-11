@@ -1,0 +1,69 @@
+{
+  "garment_id": "monk-strap",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:05:34+00:00",
+  "seconds": 92.6,
+  "usage": {
+    "prompt": 975,
+    "output": 2650,
+    "thinking": 6186
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Period archives and museum records corroborate the interwar emergence of the modern monk shoe: The Illustrated Sporting & Dramatic News advertised a patent-leather or brown-calf 'MONK SHOE' in October 1928, syndicated Esquire men's fashion copy in April 1937 noted the growing popularity of the 'Monk front shoe for general Utility Wear', and the Metropolitan Museum of Art holds a 1939 Paris monk-strap prototype by Steven Arpad. John Lobb's official archive dates its iconic William double monk to 1945 rather than 1920s Paris, while online claims of a 1901 registered design or medieval monastic lineage remain undocumented in primary sources.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Illustrated Sporting & Dramatic News (October 20, 1928)",
+          "url": "https://reader.exacteditions.com/issues/147438/spread/5",
+          "kind": "archive",
+          "says": "Advertises a 'MONK SHOE in patent leather or Brown Calf, medium leather heel, suitable for town or country. Price Calf 49/6. Patent 45/9.'"
+        },
+        {
+          "title": "Terre Haute Saturday Spectator (April 17, 1937, syndicated Esquire Inc. fashion column)",
+          "url": "https://newspaperarchive.com/terre-haute-saturday-spectator-apr-17-1937-p-7/",
+          "kind": "archive",
+          "says": "Notes that 'Now we see More of the Monk front shoe for general Utility Wear. Its Comfort is hard to equal.'"
+        },
+        {
+          "title": "Steven Arpad, Model No. 214 (1939) — The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/155809",
+          "kind": "museum",
+          "says": "Costume Institute record (2009.300.1128) for a 1939 Paris monk-strap shoe prototype in leather and wood designed by Steven Arpad."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[5] 2020s Designer revival",
+      "verdict": "supported",
+      "finding": "Independent fashion press and maker runway catalogs support a mid-2020s menswear revival after monk straps fell out of favour following the 2010s slim-tailoring era. Sharp Magazine and FashionUnited documented double-monk and brown monk shoes on Prada's Spring/Summer 2025 Milan runway, Dries Van Noten continues to show slim leather monk straps in its men's runway collections, and Esquire Australia (2025) tracked their return alongside fuller, draped trousers; however, the specific pairing of Toga Virilis, Stefan Cooke, and Dr. Martens comes solely from a 2024 SSENSE retailer roundup.",
+      "suggested_text": "After falling from favour as slim 2010s tailoring gave way to looser silhouettes and streetwear, monk straps reappeared on mid-2020s menswear runways from houses such as Prada (Spring/Summer 2025) and Dries Van Noten, often with slimmer soles and styled with fuller, draped trousers.",
+      "evidence": [
+        {
+          "title": "Inside Prada's SS25 Menswear Show — Sharp Magazine",
+          "url": "https://sharpmagazine.com/2024/06/17/prada-ss25-menswear-show-milan-fashion-week/",
+          "kind": "writeup",
+          "says": "Reports that Prada's SS25 Milan menswear show featured 'dress shoes with double-monk straps... reimagined with a thin sole befitting a slipper.'"
+        },
+        {
+          "title": "Stanley Tucci Revives Monk Strap Shoes In Devil Wears Prada — Esquire Australia",
+          "url": "https://esquire.com.au/stanley-tucci-devil-wears-prada-sequel-monk/",
+          "kind": "writeup",
+          "says": "Notes that double monks fell out of favour alongside slim trousers as streetwear went mainstream, and advises wearing them in 2025 with fuller, draped trousers."
+        },
+        {
+          "title": "Leather monk-strap shoes — Autumn-Winter Men | Dries Van Noten",
+          "url": "https://www.driesvannoten.com/en-us/products/262-021713-0109",
+          "kind": "maker",
+          "says": "Official maker listing for slim pointed-toe calf-leather monk-strap shoes from the Dries Van Noten men's runway collection."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "garment_id": "court-sneaker",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) In the top view, remove the small rectangular tag sitting on the laces; the laces should cross cleanly. 2) In the side view, remove the dashed stitching line running along the rubber cupsole sidewall; the sole is glued, so its sidewall is plain with no stitching."
+  ],
+  "status": "approved",
+  "notes": "checked: low cut, plain toe, eyelet lacing, 3 rows of side perforations, contrast heel tab, plain cemented cupsole; removed lace tag and sidewall stitching",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9915
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          121,
+          310,
+          609,
+          709
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          682,
+          58,
+          880,
+          943
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "full-grain-leather",
+        "kind": "fabric",
+        "label": "Full-grain leather",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth white leather surface across the upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              485,
+              495,
+              595,
+              593
+            ],
+            "marker": [
+              545,
+              548
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              460,
+              430,
+              620,
+              658
+            ],
+            "crop_garment": 0.842
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows smooth full-grain leather rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "cupsole",
+        "kind": "sole",
+        "label": "Cupsole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick flat rubber tray sole with plain glued sidewall",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              285,
+              596,
+              445,
+              693
+            ],
+            "marker": [
+              365,
+              648
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              129,
+              580,
+              600,
+              691
+            ],
+            "refined": true,
+            "crop": [
+              276,
+              518,
+              454,
+              771
+            ],
+            "crop_garment": 0.692
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              728,
+              71,
+              822,
+              118
+            ],
+            "marker": [
+              775,
+              82
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              691,
+              73,
+              871,
+              927
+            ],
+            "refined": true,
+            "crop": [
+              695,
+              23,
+              855,
+              251
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded toe with no cap or decorative seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              135,
+              504,
+              238,
+              616
+            ],
+            "marker": [
+              185,
+              560
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              111,
+              454,
+              271,
+              682
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              703,
+              95,
+              849,
+              290
+            ],
+            "marker": [
+              776,
+              192
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              681,
+              58,
+              871,
+              327
+            ],
+            "crop_garment": 0.68
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "seven plain punched eyelets per side with criss-cross laces",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              230,
+              367,
+              410,
+              538
+            ],
+            "marker": [
+              326,
+              445
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              226,
+              369,
+              412,
+              540
+            ],
+            "refined": true,
+            "crop": [
+              203,
+              286,
+              437,
+              619
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              282,
+              829,
+              590
+            ],
+            "marker": [
+              776,
+              432
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              725,
+              280,
+              828,
+              593
+            ],
+            "refined": true,
+            "crop": [
+              642,
+              244,
+              912,
+              628
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "id": "d-ring-lacing",
+        "kind": "lacing",
+        "label": "D-ring lacing",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "uses punched eyelets rather than D-ring hardware",
+        "placements": []
+      },
+      {
+        "id": "padded-collar",
+        "kind": "upper",
+        "label": "Padded collar",
+        "visible": true,
+        "status": "local",
+        "reason": "thick cushioned rim wrapping around the ankle opening and heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              444,
+              371,
+              582,
+              474
+            ],
+            "marker": [
+              505,
+              450
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              447,
+              372,
+              577,
+              470
+            ],
+            "refined": true,
+            "crop": [
+              423,
+              306,
+              603,
+              561
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              714,
+              602,
+              840,
+              891
+            ],
+            "marker": [
+              777,
+              871
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              714,
+              565,
+              839,
+              885
+            ],
+            "refined": true,
+            "crop": [
+              665,
+              587,
+              889,
+              906
+            ],
+            "crop_garment": 0.603,
+            "crop_shared_with": [
+              "textile-lining"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "textile-lining",
+        "kind": "lining",
+        "label": "Textile lining",
+        "visible": true,
+        "status": "local",
+        "reason": "matte lined interior visible inside the shoe opening in the top view",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              732,
+              644,
+              825,
+              864
+            ],
+            "marker": [
+              778,
+              752
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              678,
+              611,
+              879,
+              897
+            ],
+            "crop_garment": 0.674,
+            "crop_shared_with": [
+              "padded-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "perforated-side-stripes",
+        "kind": "detail",
+        "label": "Perforated side stripes",
+        "visible": true,
+        "status": "local",
+        "reason": "three diagonal rows of small punched holes along each side panel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              293,
+              470,
+              442,
+              609
+            ],
+            "marker": [
+              360,
+              548
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              271,
+              402,
+              464,
+              677
+            ],
+            "crop_garment": 0.945
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              831,
+              376,
+              860,
+              589
+            ],
+            "marker": [
+              845,
+              476
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              766,
+              369,
+              926,
+              596
+            ],
+            "crop_garment": 0.617,
+            "primary_reason": "anatomy close-up distinct from cupsole, plain-toe, eyelet-lacing, padded-collar, contrast-heel-tab"
+          }
+        ]
+      },
+      {
+        "id": "contrast-heel-tab",
+        "kind": "detail",
+        "label": "Contrast heel tab",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched panel across the upper back heel in a slightly warmer off-white tone",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              496,
+              376,
+              597,
+              511
+            ],
+            "marker": [
+              558,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              454,
+              343,
+              614,
+              570
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              709,
+              744,
+              845,
+              916
+            ],
+            "marker": [
+              777,
+              900
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              689,
+              704,
+              865,
+              956
+            ],
+            "crop_garment": 0.614
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "plimsoll",
+        "tells": [
+          {
+            "feature": "thicker rubber cupsole",
+            "component_id": "cupsole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              129,
+              580,
+              600,
+              691
+            ],
+            "marker": [
+              365,
+              648
+            ],
+            "crop": [
+              264,
+              491,
+              466,
+              780
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "running-sneaker/flat cupsole evenly thick from heel to toe"
+            ]
+          },
+          {
+            "feature": "padded heel collar",
+            "component_id": "padded-collar",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              714,
+              565,
+              839,
+              885
+            ],
+            "marker": [
+              777,
+              871
+            ],
+            "crop": [
+              674,
+              632,
+              879,
+              923
+            ],
+            "crop_garment": 0.627
+          },
+          {
+            "feature": "contrast heel tab",
+            "component_id": "contrast-heel-tab",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              496,
+              376,
+              597,
+              511
+            ],
+            "marker": [
+              558,
+              460
+            ],
+            "crop": [
+              454,
+              343,
+              614,
+              570
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "garment_id": "basketball-sneaker",
+        "tells": [
+          {
+            "feature": "plain toe without a rubber shell cap",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              703,
+              95,
+              849,
+              290
+            ],
+            "marker": [
+              776,
+              192
+            ],
+            "crop": [
+              681,
+              58,
+              871,
+              327
+            ],
+            "crop_garment": 0.68
+          }
+        ]
+      },
+      {
+        "garment_id": "running-sneaker",
+        "tells": [
+          {
+            "feature": "flat cupsole evenly thick from heel to toe",
+            "component_id": "cupsole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              129,
+              580,
+              600,
+              691
+            ],
+            "marker": [
+              365,
+              648
+            ],
+            "crop": [
+              264,
+              491,
+              466,
+              780
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "plimsoll/thicker rubber cupsole"
+            ]
+          },
+          {
+            "feature": "flat rounded plain toe rather than a pointed curved toe",
+            "component_id": "plain-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              135,
+              504,
+              238,
+              616
+            ],
+            "marker": [
+              185,
+              560
+            ],
+            "crop": [
+              111,
+              454,
+              271,
+              682
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of padded-collar and contrast-heel-tab within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 63.9,
+      "usage": {
+        "prompt": 4478,
+        "output": 1350,
+        "thinking": 7779
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Plain white smooth leather for the whole upper: toe, vamp, quarters, eyestays, the heel tab and the padded collar, all white with no contrast heel colour. The rows of perforations follow the dots already drawn, no colour added. The flat rubber cupsole in off-white cream, warmer than optical white. Laces and eyelets as drawn, neutral. The lining shows only inside the collar opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Plain white leather is the pair to own first, and an off-white or cream sole looks warmer and less stark than bright optical white."
+      },
+      {
+        "field": "summary",
+        "quote": "In plain white leather on a slim sole"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Colour: white first"
+      }
+    ]
+  }
+}

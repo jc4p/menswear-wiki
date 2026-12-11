@@ -1,0 +1,26 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+
+# old drawing versions kept by draw_flats.py for undo; local only
+data/illustrations/_history/
+
+# machine-specific tool config
+.mcp.json
+.pi/
+
+# site build output and caches (site/.gitignore covers the rest)
+site/.wrangler/
+
+# run outputs of the pipeline scripts
+pipeline/*/work/
+
+# saved copies of third-party source pages: used locally to check quotes, never published
+data/_pages/
+data/rules/_pages/
+
+# local Claude Code settings
+.claude/

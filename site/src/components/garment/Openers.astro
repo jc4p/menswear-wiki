@@ -1,0 +1,22 @@
+---
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  items: GarmentPage["openers"];
+}
+const { items } = Astro.props;
+---
+
+<div class="openers">
+  {
+    items.map((o) => (
+      <section class="opener">
+        <h2 class="h-sub">{o.title}</h2>
+        <p class="pretty" set:html={o.text} />
+        <a class="more" href={o.href}>
+          {o.more} <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+    ))
+  }
+</div>

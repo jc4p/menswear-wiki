@@ -1,0 +1,505 @@
+{
+  "garment_id": "spread-collar-dress-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Change the collar to a spread collar: the two collar points must angle outward toward the shoulders, set wide apart with a broad open gap between them at the neck (about the width of a large tie knot), instead of pointing down. Keep the collar band and top button.",
+    "Show the collar closed: fasten the top collar-band button so the neckband meets at centre front, with the two collar points still angled wide apart outward toward the shoulders, leaving a broad triangular gap of shirt front between them. Keep everything else."
+  ],
+  "status": "approved",
+  "notes": "checked: spread collar closed at band with wide gap between points, CF button placket, button cuffs with sleeve plackets, shirttail hem, back yoke; collar stays not visible by nature",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9962
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          54,
+          70,
+          481,
+          930
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          519,
+          71,
+          946,
+          930
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "spread-collar",
+        "kind": "collar",
+        "label": "Spread collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Spread collar with wide-set pointed tips angling outward at front and folded collar stand at back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              86,
+              326,
+              236
+            ],
+            "marker": [
+              232,
+              175
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              209,
+              86,
+              326,
+              237
+            ],
+            "refined": true,
+            "crop": [
+              187,
+              47,
+              347,
+              275
+            ],
+            "crop_garment": 0.723
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              672,
+              86,
+              794,
+              145
+            ],
+            "marker": [
+              733,
+              116
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              673,
+              86,
+              793,
+              146
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              16,
+              813,
+              244
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front stitched placket with seven vertical buttons from collar band to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              196,
+              279,
+              889
+            ],
+            "marker": [
+              267,
+              471
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              430,
+              348,
+              658
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / oxford-cloth apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              280,
+              245,
+              450
+            ],
+            "marker": [
+              205,
+              365
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              125,
+              251,
+              285,
+              479
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "oxford-cloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "oxford-cloth"
+        ]
+      },
+      {
+        "id": "oxford-cloth",
+        "kind": "fabric",
+        "label": "Oxford cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / oxford-cloth apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              280,
+              245,
+              450
+            ],
+            "marker": [
+              205,
+              365
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              125,
+              251,
+              285,
+              479
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "cotton-poplin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Single barrel cuffs with rounded corners and cuff button visible on the back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              62,
+              781,
+              120,
+              866
+            ],
+            "marker": [
+              91,
+              824
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              40,
+              677,
+              200,
+              904
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              527,
+              781,
+              586,
+              866
+            ],
+            "marker": [
+              553,
+              825
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              505,
+              677,
+              665,
+              904
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "french-cuff",
+        "kind": "cuff",
+        "label": "French cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows single button barrel cuffs rather than folded-back French cuffs",
+        "placements": []
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved shirttail hem dipping lower at center front and back with side-seam rises",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              825,
+              391,
+              915
+            ],
+            "marker": [
+              210,
+              882
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              754,
+              345,
+              988
+            ],
+            "crop_garment": 0.661
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              609,
+              825,
+              856,
+              915
+            ],
+            "marker": [
+              733,
+              906
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              651,
+              754,
+              815,
+              988
+            ],
+            "crop_garment": 0.662
+          }
+        ]
+      },
+      {
+        "id": "collar-stays",
+        "kind": "detail",
+        "label": "Collar stays",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Internal collar stays on the underside of the collar points are not visible in an exterior flat drawing",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "point-collar-dress-shirt",
+        "tells": [
+          {
+            "feature": "Wide outward-angled spread between the collar points leaving an open triangular gap of shirt front",
+            "component_id": "spread-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              216,
+              185,
+              319,
+              240
+            ],
+            "marker": [
+              240,
+              215
+            ],
+            "crop": [
+              188,
+              99,
+              348,
+              326
+            ],
+            "crop_garment": 0.926,
+            "crop_shared_with": [
+              "tab-collar-shirt/Open space between the wide-set collar points with no joining fabric tab beneath the collar band"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "brooks-brothers-ocbd",
+        "tells": [
+          {
+            "feature": "Unbuttoned, free-standing collar tip angling outward without a collar-point button",
+            "component_id": "spread-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              280,
+              190,
+              320,
+              240
+            ],
+            "marker": [
+              309,
+              225
+            ],
+            "crop": [
+              220,
+              101,
+              380,
+              329
+            ],
+            "crop_garment": 0.906
+          }
+        ]
+      },
+      {
+        "garment_id": "tab-collar-shirt",
+        "tells": [
+          {
+            "feature": "Open space between the wide-set collar points with no joining fabric tab beneath the collar band",
+            "component_id": "spread-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              232,
+              195,
+              303,
+              240
+            ],
+            "marker": [
+              267,
+              226
+            ],
+            "crop": [
+              188,
+              104,
+              348,
+              331
+            ],
+            "crop_garment": 0.937,
+            "crop_shared_with": [
+              "point-collar-dress-shirt/Wide outward-angled spread between the collar points leaving an open triangular gap of shirt front"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "club-collar-shirt",
+        "tells": [
+          {
+            "feature": "Sharp, pointed collar tip rather than a rounded club-collar edge",
+            "component_id": "spread-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              214,
+              195,
+              252,
+              241
+            ],
+            "marker": [
+              225,
+              225
+            ],
+            "crop": [
+              153,
+              104,
+              313,
+              332
+            ],
+            "crop_garment": 0.906
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 45.7,
+      "usage": {
+        "prompt": 4384,
+        "output": 993,
+        "thinking": 5816
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White cotton poplin over the whole shirt: body, sleeves, spread collar, placket, cuffs and back yoke. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with white or pale blue poplin or twill in a moderate spread."
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "White and pale blue first"
+      }
+    ]
+  }
+}

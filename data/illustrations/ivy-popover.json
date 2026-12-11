@@ -1,0 +1,541 @@
+{
+  "garment_id": "ivy-popover",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the small button at the centre back of the collar. Also remove the grey shading inside the collar and at the inside of the front hem."
+  ],
+  "status": "approved",
+  "notes": "checked: button-down collar, half placket, no chest pocket, back box pleat with locker loop, button cuffs, shirttail hem; removed an invented back-collar button",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9956
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          24,
+          102,
+          495,
+          898
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          104,
+          976,
+          898
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-down-collar",
+        "kind": "collar",
+        "label": "Button-down collar",
+        "visible": true,
+        "status": "local",
+        "reason": "point collar with small buttons fastening the tips to the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              115,
+              330,
+              252
+            ],
+            "marker": [
+              292,
+              208
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              190,
+              114,
+              329,
+              252
+            ],
+            "refined": true,
+            "crop": [
+              169,
+              86,
+              351,
+              281
+            ],
+            "crop_garment": 0.742
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              117,
+              810,
+              175
+            ],
+            "marker": [
+              740,
+              146
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              670,
+              115,
+              810,
+              176
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              61,
+              820,
+              231
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "half-placket",
+        "kind": "closure",
+        "label": "Half placket",
+        "visible": true,
+        "status": "local",
+        "reason": "four-button centre front placket stopping mid-chest with box-stitch end",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              223,
+              274,
+              551
+            ],
+            "marker": [
+              260,
+              380
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              245,
+              222,
+              274,
+              552
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              302,
+              340,
+              473
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "oxford-cloth",
+        "kind": "fabric",
+        "label": "Oxford cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell chambray / linen / oxford-cloth apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              300,
+              220,
+              440
+            ],
+            "marker": [
+              180,
+              370
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              95,
+              279,
+              265,
+              461
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "chambray",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "chambray",
+          "linen"
+        ]
+      },
+      {
+        "id": "madras",
+        "kind": "fabric",
+        "label": "Madras",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no multicoloured plaid pattern shown on this drawing",
+        "placements": []
+      },
+      {
+        "id": "chambray",
+        "kind": "fabric",
+        "label": "Chambray",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell chambray / linen / oxford-cloth apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              300,
+              220,
+              440
+            ],
+            "marker": [
+              180,
+              370
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              95,
+              279,
+              265,
+              461
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "oxford-cloth",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen",
+          "oxford-cloth"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell chambray / linen / oxford-cloth apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              300,
+              220,
+              440
+            ],
+            "marker": [
+              180,
+              370
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              95,
+              279,
+              265,
+              461
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "oxford-cloth",
+              "chambray"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "chambray",
+          "oxford-cloth"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "barrel shirt cuffs with single button closure visible from back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              38,
+              780,
+              102,
+              855
+            ],
+            "marker": [
+              70,
+              816
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              11,
+              712,
+              171,
+              882
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              785,
+              582,
+              855
+            ],
+            "marker": [
+              545,
+              819
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              470,
+              699,
+              630,
+              869
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "curved hem dipping lower at centre front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              114,
+              795,
+              406,
+              886
+            ],
+            "marker": [
+              260,
+              854
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              149,
+              723,
+              371,
+              959
+            ],
+            "crop_garment": 0.647
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              594,
+              798,
+              886,
+              885
+            ],
+            "marker": [
+              740,
+              875
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              634,
+              725,
+              846,
+              951
+            ],
+            "crop_garment": 0.672
+          }
+        ]
+      },
+      {
+        "id": "back-box-pleat",
+        "kind": "detail",
+        "label": "Back box pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "central vertical box pleat below the back yoke",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              715,
+              267,
+              765,
+              608
+            ],
+            "marker": [
+              740,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              660,
+              356,
+              820,
+              527
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "brooks-brothers-ocbd",
+        "tells": [
+          {
+            "feature": "short placket stopping mid-chest with solid cloth below",
+            "component_id": "half-placket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              222,
+              274,
+              552
+            ],
+            "marker": [
+              260,
+              520
+            ],
+            "crop": [
+              180,
+              380,
+              340,
+              551
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "lacoste-polo",
+        "tells": [
+          {
+            "feature": "structured buttoned-down shirt collar",
+            "component_id": "button-down-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              114,
+              329,
+              252
+            ],
+            "marker": [
+              292,
+              208
+            ],
+            "crop": [
+              169,
+              87,
+              350,
+              279
+            ],
+            "crop_garment": 0.746
+          },
+          {
+            "feature": "buttoned shirt cuffs",
+            "component_id": "button-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              785,
+              582,
+              855
+            ],
+            "marker": [
+              545,
+              819
+            ],
+            "crop": [
+              470,
+              699,
+              630,
+              869
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 34.4,
+      "usage": {
+        "prompt": 4158,
+        "output": 911,
+        "thinking": 5028
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Blue cotton oxford cloth over the whole shirt: body, sleeves, button-down collar, the short half placket, cuffs, back yoke, the centre-back box pleat and the small loop at its top, all the same solid blue. No pattern. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with blue oxford, long sleeves rolled to the forearm"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Cloth and colour: blue oxford first"
+      }
+    ]
+  }
+}

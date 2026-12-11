@@ -1,0 +1,551 @@
+{
+  "garment_id": "ralph-lauren-polo",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Replace the small emblem on the left chest with a tiny plain blank oval outline in the same position (no picture or design inside it). Add fine vertical rib lines to the short sleeve bands to show rib knit."
+  ],
+  "status": "approved",
+  "notes": "checked: knit polo collar, 2-button half placket, rib sleeve bands (edit added rib), tennis tail with side slits and longer back. Chest logo is a blank oval outline only, no trademark.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9982
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          54,
+          77,
+          495,
+          923
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          78,
+          946,
+          922
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "knit-collar",
+        "kind": "collar",
+        "label": "Knit polo collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Soft fold-over knit polo collar visible at the neckline in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              209,
+              92,
+              339,
+              241
+            ],
+            "marker": [
+              230,
+              180
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              209,
+              92,
+              340,
+              241
+            ],
+            "refined": true,
+            "crop": [
+              190,
+              46,
+              358,
+              287
+            ],
+            "crop_garment": 0.716
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              660,
+              93,
+              791,
+              160
+            ],
+            "marker": [
+              725,
+              125
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              660,
+              92,
+              791,
+              161
+            ],
+            "refined": true,
+            "crop": [
+              646,
+              18,
+              806,
+              246
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "half-placket",
+        "kind": "closure",
+        "label": "Half placket",
+        "visible": true,
+        "status": "local",
+        "reason": "Short two-button front placket opening at the neck visible on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              211,
+              298,
+              367
+            ],
+            "marker": [
+              274,
+              294
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              251,
+              208,
+              298,
+              369
+            ],
+            "refined": true,
+            "crop": [
+              194,
+              175,
+              354,
+              403
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-pique",
+        "kind": "fabric",
+        "label": "Cotton piqué",
+        "visible": true,
+        "status": "global",
+        "reason": "Knit cotton pique body cloth throughout the garment.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              470,
+              350,
+              650
+            ],
+            "marker": [
+              275,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              178,
+              421,
+              372,
+              699
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "rib-knit-armband",
+        "kind": "cuff",
+        "label": "Ribbed sleeve band",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow ribbed knit bands with vertical rib lines finishing both short sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              62,
+              397,
+              140,
+              502
+            ],
+            "marker": [
+              100,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              62,
+              397,
+              140,
+              502
+            ],
+            "refined": true,
+            "crop": [
+              35,
+              336,
+              195,
+              563
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              860,
+              397,
+              937,
+              502
+            ],
+            "marker": [
+              900,
+              450
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              860,
+              397,
+              937,
+              502
+            ],
+            "refined": true,
+            "crop": [
+              804,
+              336,
+              964,
+              563
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "tennis-tail-hem",
+        "kind": "hem",
+        "label": "Tennis tail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Side-slit hem with a longer back tail hanging visibly below the front hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              800,
+              409,
+              908
+            ],
+            "marker": [
+              274,
+              885
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              175,
+              713,
+              373,
+              993
+            ],
+            "crop_garment": 0.685
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              591,
+              800,
+              860,
+              908
+            ],
+            "marker": [
+              725,
+              885
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              626,
+              713,
+              824,
+              993
+            ],
+            "crop_garment": 0.69
+          }
+        ]
+      },
+      {
+        "id": "embroidered-chest-logo",
+        "kind": "detail",
+        "label": "Embroidered chest logo",
+        "visible": true,
+        "status": "local",
+        "reason": "Small oval chest emblem placement on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              321,
+              335,
+              355,
+              371
+            ],
+            "marker": [
+              338,
+              353
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              258,
+              239,
+              418,
+              467
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "lacoste-polo",
+        "tells": [
+          {
+            "feature": "chest logo",
+            "component_id": "embroidered-chest-logo",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              321,
+              335,
+              355,
+              371
+            ],
+            "marker": [
+              338,
+              353
+            ],
+            "crop": [
+              258,
+              239,
+              418,
+              467
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "fred-perry-polo/left chest logo",
+              "vintage-knit-polo/chest logo"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "fred-perry-polo",
+        "tells": [
+          {
+            "feature": "left chest logo",
+            "component_id": "embroidered-chest-logo",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              321,
+              335,
+              355,
+              371
+            ],
+            "marker": [
+              338,
+              353
+            ],
+            "crop": [
+              258,
+              239,
+              418,
+              467
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "lacoste-polo/chest logo",
+              "vintage-knit-polo/chest logo"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "vintage-knit-polo",
+        "tells": [
+          {
+            "feature": "chest logo",
+            "component_id": "embroidered-chest-logo",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              321,
+              335,
+              355,
+              371
+            ],
+            "marker": [
+              338,
+              353
+            ],
+            "crop": [
+              258,
+              239,
+              418,
+              467
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "lacoste-polo/chest logo",
+              "fred-perry-polo/left chest logo"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "brooks-brothers-ocbd",
+        "tells": [
+          {
+            "feature": "short sleeve",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              62,
+              204,
+              159,
+              502
+            ],
+            "marker": [
+              118,
+              350
+            ],
+            "crop": [
+              9,
+              201,
+              223,
+              505
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "feature": "pullover half placket",
+            "component_id": "half-placket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              208,
+              298,
+              369
+            ],
+            "marker": [
+              274,
+              294
+            ],
+            "crop": [
+              194,
+              175,
+              354,
+              402
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "unbuttoned knit polo collar",
+            "component_id": "knit-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              209,
+              92,
+              340,
+              241
+            ],
+            "marker": [
+              230,
+              180
+            ],
+            "crop": [
+              189,
+              46,
+              360,
+              288
+            ],
+            "crop_garment": 0.716
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 61.7,
+      "usage": {
+        "prompt": 4257,
+        "output": 1017,
+        "thinking": 8492
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy cotton piqué over the whole shirt; the knit collar and ribbed sleeve bands navy too, solid with no contrast. The oval logo on the left chest is tonal: the same navy with a faint raised-embroidery texture, plain, no detail added, no letters. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy, then white."
+      },
+      {
+        "field": "summary",
+        "quote": "comes in navy or white with the small pony"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "solids look better than stripes or colour-blocking"
+      }
+    ]
+  }
+}

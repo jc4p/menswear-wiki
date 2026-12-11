@@ -1,0 +1,645 @@
+{
+  "garment_id": "saddle-shoe",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: plain toe, saddle overlay across midfoot carrying the eyelets, closed lacing, flat rubber sole with low matching heel",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9964
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          101,
+          313,
+          581,
+          689
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          650,
+          65,
+          844,
+          937
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "full-grain-leather",
+        "kind": "fabric",
+        "label": "Full-grain leather",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth leather finish with subtle sheen across the vamp, quarters, and saddle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              412,
+              558,
+              575
+            ],
+            "marker": [
+              495,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              394,
+              361,
+              579,
+              626
+            ],
+            "crop_garment": 0.841
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper is depicted as smooth leather rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "tan leather interior lining visible inside the collar opening and footbed",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              404,
+              368,
+              546,
+              436
+            ],
+            "marker": [
+              462,
+              416
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              395,
+              299,
+              555,
+              526
+            ],
+            "crop_garment": 0.611
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              690,
+              595,
+              799,
+              888
+            ],
+            "marker": [
+              745,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              651,
+              607,
+              838,
+              873
+            ],
+            "crop_garment": 0.706
+          }
+        ]
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "protruding stitched leather welt running along the sole-to-upper junction",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              240,
+              610,
+              360,
+              645
+            ],
+            "marker": [
+              300,
+              633
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              111,
+              560,
+              571,
+              646
+            ],
+            "refined": true,
+            "crop": [
+              220,
+              514,
+              380,
+              741
+            ],
+            "crop_garment": 0.674
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              698,
+              77,
+              778,
+              112
+            ],
+            "marker": [
+              736,
+              87
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              660,
+              78,
+              834,
+              475
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              38,
+              818,
+              266
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "cemented-sole",
+        "kind": "construction",
+        "label": "Cemented sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "shoe shows a stitched welt rather than a glued cemented sole",
+        "placements": []
+      },
+      {
+        "id": "brick-rubber-sole",
+        "kind": "sole",
+        "label": "Brick-red rubber sole",
+        "visible": true,
+        "status": "local",
+        "reason": "reddish brick-coloured outsole with a matching low flat heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              108,
+              566,
+              573,
+              674
+            ],
+            "marker": [
+              505,
+              632
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              110,
+              570,
+              572,
+              674
+            ],
+            "refined": true,
+            "crop": [
+              343,
+              480,
+              541,
+              760
+            ],
+            "crop_garment": 0.641
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded toe with no toe cap, seam, or broguing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              118,
+              466,
+              366,
+              627
+            ],
+            "marker": [
+              195,
+              545
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              139,
+              400,
+              345,
+              693
+            ],
+            "crop_garment": 0.687
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              668,
+              95,
+              825,
+              455
+            ],
+            "marker": [
+              744,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              631,
+              115,
+              862,
+              443
+            ],
+            "crop_garment": 0.648
+          }
+        ]
+      },
+      {
+        "id": "closed-lacing",
+        "kind": "lacing",
+        "label": "Closed lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "eyelets sit on a closed throat that meets in a joined seam at the bottom of the lacing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              274,
+              332,
+              387,
+              468
+            ],
+            "marker": [
+              326,
+              392
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              272,
+              334,
+              392,
+              468
+            ],
+            "refined": true,
+            "crop": [
+              250,
+              293,
+              410,
+              520
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              684,
+              388,
+              806,
+              564
+            ],
+            "marker": [
+              743,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              686,
+              368,
+              804,
+              566
+            ],
+            "refined": true,
+            "crop": [
+              665,
+              362,
+              825,
+              590
+            ],
+            "crop_garment": 0.947
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "lacing throat is closed at the front rather than flapping open over the vamp",
+        "placements": []
+      },
+      {
+        "id": "saddle-overlay",
+        "kind": "upper",
+        "label": "Saddle overlay",
+        "visible": true,
+        "status": "local",
+        "reason": "contrasting brown leather band across the instep and waist extending down to the sole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              258,
+              344,
+              458,
+              612
+            ],
+            "marker": [
+              368,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              258,
+              338,
+              456,
+              610
+            ],
+            "refined": true,
+            "crop": [
+              228,
+              293,
+              488,
+              663
+            ],
+            "crop_garment": 0.705
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              674,
+              346,
+              824,
+              648
+            ],
+            "marker": [
+              796,
+              465
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              674,
+              348,
+              821,
+              646
+            ],
+            "refined": true,
+            "crop": [
+              632,
+              330,
+              866,
+              664
+            ],
+            "crop_garment": 0.661
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "spectator-shoe",
+        "tells": [
+          {
+            "feature": "plain unadorned toe without a brogued wingtip cap",
+            "component_id": "plain-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              118,
+              466,
+              366,
+              627
+            ],
+            "marker": [
+              195,
+              545
+            ],
+            "crop": [
+              139,
+              400,
+              345,
+              693
+            ],
+            "crop_garment": 0.687
+          },
+          {
+            "feature": "contrasting saddle band across the middle of the foot under the laces",
+            "component_id": "saddle-overlay",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              258,
+              338,
+              456,
+              610
+            ],
+            "marker": [
+              368,
+              495
+            ],
+            "crop": [
+              228,
+              291,
+              486,
+              657
+            ],
+            "crop_garment": 0.701,
+            "crop_shared_with": [
+              "white-bucks/contrasting saddle panel sewn across the instep under the laces",
+              "oxford-shoe/separate saddle band across the waist with seams running down from the lacing to the sole"
+            ]
+          },
+          {
+            "feature": "plain unbrogued heel quarter matching the toe",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              405,
+              375,
+              569,
+              586
+            ],
+            "marker": [
+              495,
+              495
+            ],
+            "crop": [
+              380,
+              329,
+              594,
+              632
+            ],
+            "crop_garment": 0.719
+          }
+        ]
+      },
+      {
+        "garment_id": "white-bucks",
+        "tells": [
+          {
+            "feature": "contrasting saddle panel sewn across the instep under the laces",
+            "component_id": "saddle-overlay",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              258,
+              338,
+              456,
+              610
+            ],
+            "marker": [
+              368,
+              495
+            ],
+            "crop": [
+              228,
+              291,
+              486,
+              657
+            ],
+            "crop_garment": 0.701,
+            "crop_shared_with": [
+              "spectator-shoe/contrasting saddle band across the middle of the foot under the laces",
+              "oxford-shoe/separate saddle band across the waist with seams running down from the lacing to the sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "oxford-shoe",
+        "tells": [
+          {
+            "feature": "separate saddle band across the waist with seams running down from the lacing to the sole",
+            "component_id": "saddle-overlay",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              258,
+              338,
+              456,
+              610
+            ],
+            "marker": [
+              368,
+              495
+            ],
+            "crop": [
+              228,
+              291,
+              486,
+              657
+            ],
+            "crop_garment": 0.701,
+            "crop_shared_with": [
+              "spectator-shoe/contrasting saddle band across the middle of the foot under the laces",
+              "white-bucks/contrasting saddle panel sewn across the instep under the laces"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 79.9,
+      "usage": {
+        "prompt": 4409,
+        "output": 1256,
+        "thinking": 10092
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Two-tone. The toe, vamp, quarters and heel in white (or off-white) buckskin suede. The saddle panel across the middle of the shoe, carrying the eyelets, in brown smooth leather. Sole and heel in brick-red rubber. Laces as drawn, neutral. The leather lining shows only inside the shoe opening in the top view, colour not named, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Start with brown-and-white on a red rubber sole"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Buy the brown-and-white saddle buck on a red brick sole first."
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "A white or off-white buckskin (suede) upper with a brown smooth-leather saddle, usually on a brick-red rubber sole."
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A plain toe and plain heel, with any contrast only on the saddle."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "garment_id": "fred-perry-polo",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:49:24+00:00",
+  "seconds": 62.1,
+  "usage": {
+    "prompt": 1086,
+    "output": 3081,
+    "thinking": 3636
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Fred Perry's own archive and product pages consistently place the plain all-white M3 tennis shirt at Wimbledon in 1952 and confirm the M12 is still knitted and made in Leicester (by UK Piqué and ESP), but they contradict one another on when twin tipping arrived—variously stating 1952 ('What Saturdays Are For'), 'the 1950s' (M12 product pages and 'The Brand'), and 'over a decade on' from 1952 ('Origin Stories'). No dated period catalogue, advertisement, or museum record was found to establish the exact introduction year of the twin-tipped M12 or the black colourway.",
+      "suggested_text": "The plain all-white Fred Perry shirt (M3) launched at Wimbledon in 1952. The twin-tipped M12 came later, though its exact date is unclear: Fred Perry's own pages variously place it in 1952, 'the 1950s', and 'over a decade on' from 1952, and no dated period catalogue has been verified. The M12 is still knitted and made in Leicester, England.",
+      "evidence": [
+        {
+          "title": "From the Archive: All Played Out | Fred Perry US",
+          "url": "https://www.fredperry.com/us/subculture/articles/all-played-out-reissues-ski",
+          "kind": "maker",
+          "says": "States that the simple all-white cotton piqué M3 tennis shirt launched during the 1952 Wimbledon championships."
+        },
+        {
+          "title": "From The Archive - What Saturdays Are For | Fred Perry US",
+          "url": "https://www.fredperry.com/us/subculture/articles/what-saturdays-for-reissues",
+          "kind": "maker",
+          "says": "Claims 'The original M12 Fred Perry shirt launched in 1952 and was the first sports shirt to carry coloured collar tipping' after West Ham fans approached Lillywhites."
+        },
+        {
+          "title": "Made in England – The Original Fred Perry Shirt | Fred Perry",
+          "url": "https://www.fredperry.com/us/subculture/articles/made-in-england-fred-perry-shirt",
+          "kind": "maker",
+          "says": "Documents that the M3, M12, G12, and M2 Made in England shirts are knitted by UK Piqué and manufactured by ESP in the centre of Leicester."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] M3600 (twin tipped, slimmer)",
+      "verdict": "supported",
+      "finding": "Fred Perry's official Help Center comparison and US storefront directly support the claim: the M3600 is based on the M12 with a slightly slimmer, straighter cut and a slightly finer cotton piqué (versus the M12's coarser, heavier-weight Leicester-knitted piqué), is not Made in England, releases in seasonal new colourways, and retails for less than the M12 ($110 vs. $140 US).",
+      "suggested_text": "The everyday twin-tipped shirt most shops stock: based on the M12 in a slightly slimmer cut and slightly finer piqué, without the Made in England label, with new colourways each season and at a lower price than the M12.",
+      "evidence": [
+        {
+          "title": "Which is your slim fit Fred Perry Shirt? | Fred Perry Help Center",
+          "url": "https://help.fredperry.com/hc/en-gb/articles/360000980337-Which-is-your-slim-fit-Fred-Perry-Shirt",
+          "kind": "maker",
+          "says": "Explains that the M12 is Made in England and slightly boxier, while the M3600 has 'a slightly finer pique, slightly slimmer proportions in collar shape and through the arms' and a straighter fit."
+        },
+        {
+          "title": "The Fred Perry Shirt | Men's Original M12 & M3600 | Fred Perry US",
+          "url": "https://www.fredperry.com/us/men/the-fred-perry-shirt",
+          "kind": "maker",
+          "says": "Describes the M3600 as 'Our twin tipped shirt reimagined in a slimmer fit', listed at $110 US with 'New Colorway' seasonal editions."
+        },
+        {
+          "title": "M12 - Black / Champagne / Champagne | Fred Perry US",
+          "url": "https://www.fredperry.com/us/men/the-fred-perry-shirt/m12-m12-157.html",
+          "kind": "maker",
+          "says": "Lists the Made in England M12 at $140 US."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Older three-button shirts",
+      "verdict": "supported",
+      "finding": "Beyond the wearer's 1980 recollection published in Fred Perry's 'Origin Stories', vintage three-button piqué Fred Perry shirts are corroborated by Fred Perry's own 2018 Made in England archival reissue of its 1979 shirt, which featured a three-button placket (reported by Modculture). No museum record or live Fred Perry archive page documenting the 1979 piqué specification was found.",
+      "suggested_text": "Vintage Fred Perry piqué shirts from the late 1970s and early 1980s could have three buttons on the placket rather than today's two—a detail Fred Perry reproduced in its 2018 Made in England archival reissue of the 1979 shirt, and recalled by wearers from 1980.",
+      "evidence": [
+        {
+          "title": "From the archives: 1979 Fred Perry Shirt - Modculture",
+          "url": "https://www.modculture.co.uk/archives-1979-fred-perry-shirt/",
+          "kind": "writeup",
+          "says": "Reports on Fred Perry's 2018 Made in England archival reissue of its 1979 polo shirt, noting its 'three button placket', neat collar, and slightly longer sleeve and body length."
+        },
+        {
+          "title": "Origin Stories | Fred Perry US",
+          "url": "https://www.fredperry.com/us/subculture/articles/origin-stories-polo-shirt",
+          "kind": "maker",
+          "says": "Quotes Barrymore George recalling two Fred Perry shirts bought in 1980: 'One shirt was black with a yellow trim and the other was burgundy with blue trim - both had three buttons.'"
+        }
+      ]
+    }
+  ]
+}

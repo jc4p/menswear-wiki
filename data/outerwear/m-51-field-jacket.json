@@ -1,0 +1,490 @@
+{
+  "id": "m-51-field-jacket",
+  "name": "M-1951 Field Jacket",
+  "aka": [
+    "M-51 field jacket",
+    "M-1951 field coat",
+    "Jacket, Shell, Field, M-1951",
+    "Coat, Man's, Field, M-1951"
+  ],
+  "category": "jacket",
+  "type": "field-jackets",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "heritage",
+    "americana"
+  ],
+  "length": "hip",
+  "formality": 2,
+  "summary": "The Korean War-era US Army field jacket: hip-length olive sateen, four snap-flap pockets, a zip under a snap flap and a flat, pointed shirt collar. Choose it over the M-65 for that collar. It lies down, sits neatly over a collared shirt and makes the jacket look tidier than any other field jacket.",
+  "era": {
+    "start_year": 1951,
+    "end_year": 1965,
+    "text": "Adopted in September 1951 under specification MIL-J-11448 as the Korean War update of the M-1943 jacket, after the short-lived M-1950, and already in use in Korea in the winter of 1951-52. The spec was renumbered MIL-C-11448 in March 1953, and by February 1954 the item was officially a 'coat' (Coat, Man's, Field, M-1951), with 'Olive Green 107' added to the title in May 1956. The M-1965 field coat replaced it from 1965, but M-1951 jackets with liners were still worn in Vietnam, for example on cold nights in the highlands. Reproductions are still made.",
+    "sources": [
+      "ciehub-mil-c-11448",
+      "dtic-cold-injury-korea",
+      "rottman-infantryman-vietnam"
+    ],
+    "confidence": "primary",
+    "note": "Dates come from the MIL-J/MIL-C-11448 revision history (CIE Hub, citing DLA and Quartermaster supply catalogs): first issued 13 Sept 1951, MIL-C-11448 Rev. A 27 Mar 1953, retitled 'Coat, Man's, Field, M-1951' in Rev. A Amdt. 1 (23 Feb 1954), Rev. B 'Olive Green 107' title 1 May 1956, last revision 1965, Notice 1 in 1968. Wikipedia's 'redesignated as the M-1951 field coat in November 1956' matches only Rev. B Amdt. 1 (16 Nov 1956) and is too late. The Army Medical Research Laboratory's Korea 1951-52 cold-injury report lists 'Jacket, shell, field, M-1951' and its liner among clothing worn by casualties, which contradicts Josh Sims's claim ('Icons of Men's Style', p. 54) that it 'did not actually come into service until late 1953'. Rottman describes M1951 OG-107 field jackets with liners worn by infantry in Vietnam 1965-73. No source gives a last issue date, so 1965 marks replacement."
+  },
+  "origin": {
+    "text": "Designed by the US Army Quartermaster Corps as part of the M-1951 cold-wet/cold-dry clothing system. The shell was made under specification MIL-J-11448, later MIL-C-11448 once the item became a 'coat', and the liner under MIL-L-11449. It kept the M-1943's loose, four-pocket layering cut but swapped the button front for an aluminium zip under a snap flap and put snaps on the pockets.",
+    "sources": [
+      "ciehub-m51-jacket",
+      "wikipedia-m51",
+      "buzz-ricksons-gibson-m51",
+      "sims-icons"
+    ],
+    "confidence": "secondary",
+    "note": "CIE Hub gives the spec numbers and nomenclature from Quartermaster supply catalogs. Sims says the zip and pocket snaps were added so soldiers could crawl on their fronts without snagging. Buzz Rickson's (a reproduction maker) describes the M-43 base and the zip-and-snap front."
+  },
+  "spec_id": "MIL-C-11448",
+  "designed_for": {
+    "text": "A wind-resistant, water-repellent outer layer for soldiers in cold, wet weather. With its liner it was the outer layer of the cold-wet uniform. In colder, dry weather it was worn as a middle layer under the M-1951 parka. A separate hood buttoned on for wind and snow.",
+    "sources": [
+      "ciehub-m51-jacket",
+      "ciehub-cold-wet",
+      "fm-31-70",
+      "wikipedia-m51"
+    ],
+    "confidence": "primary",
+    "note": "FM 31-70 lists the field coat with liner as the outer layer of the cold-wet uniform and allows it as an intermediate layer in cold-dry conditions. The 1968 reprint describes the M-65 coat that replaced the M-1951; CIE Hub gives the same layering for the 1959 edition, which covered the M-1951."
+  },
+  "temp_spec": {
+    "min_f": 14,
+    "max_f": null,
+    "label": "US Army cold-wet uniform (above 14 °F)",
+    "sources": [
+      "fm-31-70",
+      "ciehub-cold-wet"
+    ],
+    "confidence": "primary",
+    "note": "FM 31-70 says cold-wet clothing gives 'ample protection in moderately cold weather (above 14°F.)', and the field coat with liner is its outer layer. Below 14 °F (cold-dry) the coat goes under the parka. The rating covers the whole layered uniform (wool shirt, wool trousers, long underwear), not the jacket alone, and no upper bound is given."
+  },
+  "temp_practical": {
+    "min_f": 30,
+    "max_f": 65,
+    "note": "The shell alone is a windbreaker for 50-65 °F. With the button-in liner, or a heavy sweater underneath, it works down to about 30 °F. The cotton sheds light rain but soaks through in a downpour."
+  },
+  "components": {
+    "collar": [
+      "point-collar"
+    ],
+    "closure": [
+      "center-zip",
+      "snap-storm-flap"
+    ],
+    "pocket": [
+      "flap-chest-pocket",
+      "flap-patch-pocket"
+    ],
+    "lining": [
+      "button-in-liner"
+    ],
+    "fabric": [
+      "cotton-sateen"
+    ],
+    "cuff": [
+      "button-sleeve-tab"
+    ],
+    "hem": [
+      "drawcord-hem"
+    ],
+    "detail": [
+      "epaulets",
+      "button-on-hood"
+    ],
+    "waistband": [
+      "drawcord-waist"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Original issue (shell, liner and hood)",
+      "years": "1951-1965",
+      "differences": "Olive green OG-107 sateen shell with an aluminium zip. Early jackets have large brown buttons like the M-43; later ones have smaller brown, then green, buttons like the M-65. The separate liner was wool pile or mohair frieze, and the hood buttoned to the collar. Most surplus jackets turn up as the shell alone.",
+      "sources": [
+        "wikipedia-m51",
+        "ciehub-m51-jacket"
+      ],
+      "confidence": "secondary",
+      "short_name": "Original issue",
+      "swatch": []
+    },
+    {
+      "name": "Reproductions",
+      "years": "2000s-present",
+      "differences": "New-made copies, such as Buzz Rickson's (Japan) in heavy cotton sateen with an aluminium zip, Cockpit USA (USA) and Bronson MFG. They follow the original pattern but are often cut slimmer and sold without the liner and hood. Some come in black, which the Army never issued.",
+      "sources": [
+        "buzz-ricksons-gibson-m51",
+        "heddels-field-jackets",
+        "aom-field-jacket"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1960s-1970s",
+      "scene": "Anti-Vietnam War protesters and veterans",
+      "text": "Surplus army field jackets were worn by returning veterans and by protesters against the war, who often wrote slogans on them. Most famous photos and films of this era (Serpico, Taxi Driver) show the M-65, but M-51s were in the same surplus bins and appear alongside M-65s in Vietnam-era photos. You can spot them by the flat shirt collar.",
+      "sources": [
+        "sims-icons",
+        "heddels-field-jackets"
+      ],
+      "confidence": "secondary",
+      "note": "Sims describes surplus field jackets worn by protesters and covered in graffiti but doesn't separate the M-51 from the M-65. Heddels shows M-51s among Vietnam-era M-65s, and notes some soldiers preferred the M-51 because it looked smarter starched and pressed.",
+      "who": "Veterans and anti-war protesters",
+      "short": "In surplus bins beside the M-65, often written on; spot it by the flat collar."
+    },
+    {
+      "decades": "2000s-2020s",
+      "scene": "Japanese reproduction makers and heritage menswear",
+      "text": "Japanese reproduction houses like Buzz Rickson's copy the M-51 down to the sateen and the aluminium zip, and US makers like Cockpit USA sell their own.",
+      "sources": [
+        "buzz-ricksons-gibson-m51",
+        "heddels-field-jackets"
+      ],
+      "confidence": "secondary",
+      "who": "Repro makers, heritage menswear",
+      "short": "Buzz Rickson's copies it down to the sateen and aluminium zip; Cockpit USA sells its own."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "m-43-field-jacket",
+      "relation": "predecessor",
+      "note": "The M-51 kept the M-43's loose four-pocket cut but replaced the button front with a zip under a snap flap and added snaps to the pockets.",
+      "sources": [
+        "buzz-ricksons-gibson-m51",
+        "sims-icons"
+      ]
+    },
+    {
+      "garment_id": "m-65-field-jacket",
+      "relation": "successor",
+      "note": "Replaced the M-51 in 1965. It kept the four pockets and zip-and-snap front but added a stand collar with a stowed hood and Velcro cuff tabs.",
+      "sources": [
+        "heddels-field-jackets"
+      ]
+    },
+    {
+      "garment_id": "m-51-fishtail-parka",
+      "relation": "sibling",
+      "note": "The longer fishtail parka from the same M-1951 cold-weather system, worn over the field coat in dry cold. London mods later wore surplus ones over their suits on scooters.",
+      "sources": [
+        "ciehub-cold-wet",
+        "heddels-fishtail"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "m-65-field-jacket",
+      "how_to_tell_apart": "Look at the collar and cuffs. The M-51 has a flat, pointed shirt-style collar and buttoned cuff tabs. The M-65 has a thick stand collar with a zipped hood inside and Velcro cuff tabs.",
+      "sources": [
+        "heddels-field-jackets",
+        "wikipedia-m51"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Thick stand collar** hiding a zipped hood, and Velcro cuff tabs.",
+      "tell_component": "stowable-hood-collar"
+    },
+    {
+      "garment_id": "m-43-field-jacket",
+      "how_to_tell_apart": "Look at the front. The M-43 buttons all the way up with no zip and has buttoned pocket flaps. The M-51 has a zip under a snap flap and snaps on its pockets.",
+      "sources": [
+        "heddels-field-jackets",
+        "wikipedia-m51",
+        "buzz-ricksons-gibson-m51"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Buttons all the way up** with no zip, and buttoned pocket flaps.",
+      "tell_component": "fly-front"
+    },
+    {
+      "garment_id": "m-51-fishtail-parka",
+      "how_to_tell_apart": "Both are called 'M-51'. The parka is a long, three-quarter-length coat with a split 'fishtail' back flap and a detachable hood. The field jacket stops at the hip and has a shirt collar and four outside pockets.",
+      "sources": [
+        "heddels-fishtail",
+        "wikipedia-m51"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Long three-quarter coat** with a split fishtail back and a detachable hood."
+    }
+  ],
+  "notable_makers": [
+    "Buzz Rickson's",
+    "Cockpit USA",
+    "Bronson MFG"
+  ],
+  "sources": [
+    {
+      "key": "wikipedia-m51",
+      "kind": "writeup",
+      "title": "M-1951 field jacket (Wikipedia, citing Shelby Stanton, U.S. Army Uniforms of the Cold War 1948-1973)",
+      "url": "https://en.wikipedia.org/wiki/M-1951_field_jacket"
+    },
+    {
+      "key": "ciehub-m51-jacket",
+      "kind": "writeup",
+      "title": "M-1951 Field Jacket Shell and Liner (CIE Hub)",
+      "url": "https://ciehub.info/clothing/CW/M1951/JacketField.html"
+    },
+    {
+      "key": "ciehub-cold-wet",
+      "kind": "writeup",
+      "title": "M-1951 Cold-Wet/Cold-Dry Clothing System (CIE Hub, after FM 31-70, 1959)",
+      "url": "https://ciehub.info/clothing/CW/M1951/ColdWetColdDry.html"
+    },
+    {
+      "key": "fm-31-70",
+      "kind": "archive",
+      "title": "FM 31-70, Basic Cold Weather Manual (Department of the Army, April 1968 reprint), chapter 2",
+      "url": "https://archive.org/download/MManuals/Fm31-70BasicColdWeatherManual.pdf"
+    },
+    {
+      "key": "heddels-field-jackets",
+      "kind": "writeup",
+      "title": "A Guide to Key U.S. Army Field Jackets from M-41 to M-65 (Heddels)",
+      "url": "https://heddels-newsletter.beehiiv.com/p/a-guide-to-key-u-s-army-field-jackets-from-m-41-to-m-65-3"
+    },
+    {
+      "key": "sims-icons",
+      "kind": "book",
+      "title": "Josh Sims, Icons of Men's Style (2011), p. 54, 'The Field Jacket'",
+      "url": "https://books.google.com/books?id=XV4AtjmSp9sC&q=%22M-1951%2C+which+did+not+actually+come+into+service%22"
+    },
+    {
+      "key": "buzz-ricksons-gibson-m51",
+      "kind": "maker",
+      "title": "Lot No. BR14970 William Gibson Collection Type Black M-51 Field Jacket (Buzz Rickson's)",
+      "url": "https://www.buzzricksons.jp/news/3244/"
+    },
+    {
+      "key": "mrporter-field-jacket",
+      "kind": "writeup",
+      "title": "A Field Guide To The Field Jacket (Mr Porter, 2026)",
+      "url": "https://www.mrporter.com/en-gb/journal/fashion/field-jacket-guide-25743488"
+    },
+    {
+      "key": "ciehub-mil-c-11448",
+      "kind": "spec",
+      "title": "MIL-C-11448: Coat, Man's, Field, Olive Green 107, M-1951, specification revision history (CIE Hub, citing DLA ASSIST and QM supply catalogs)",
+      "url": "https://ciehub.info/spec/DTL/MIL-J-11448.html"
+    },
+    {
+      "key": "dtic-cold-injury-korea",
+      "kind": "archive",
+      "title": "Summary of Activities, Cold Injury Research Team, Army Medical Research Laboratory, Korea, 1951-52 (DTIC AD0022438), clothing list",
+      "url": "https://archive.org/stream/DTIC_AD0022438/DTIC_AD0022438_djvu.txt"
+    },
+    {
+      "key": "rottman-infantryman-vietnam",
+      "kind": "book",
+      "title": "Gordon L. Rottman, US Army Infantryman in Vietnam 1965-73 (Osprey, 2005), p. 60",
+      "url": "https://books.google.com/books?id=PZYeDAAAQBAJ&pg=PA60"
+    },
+    {
+      "key": "heddels-fishtail",
+      "kind": "writeup",
+      "title": "The History of the Fishtail Parka: M-51, M-65, Mods, and Buyer's Guide (Heddels)",
+      "url": "https://heddels-newsletter.beehiiv.com/p/the-history-of-the-fishtail-parka-m-51-m-65-mods-and-buyer-s-guide"
+    },
+    {
+      "key": "aom-field-jacket",
+      "kind": "writeup",
+      "title": "A Man's Guide to the Field Jacket (Art of Manliness, 9 March 2026)",
+      "url": "https://www.artofmanliness.com/style/clothing/a-man-s-guide-to-the-field-jacket/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "The Army's Quartermaster Corps wanted one jacket to do two jobs: keep out wind and wet as the outer layer of a cold-wet uniform, then slip under a parka when the cold turned dry.[^ciehub-m51-jacket][^fm-31-70][^ciehub-cold-wet] Its answer, adopted in September 1951 as the Korean War update of the M-1943, kept the old loose four-pocket cut but closed the front with an aluminium zip under a snap flap and put snaps on the pockets.[^ciehub-mil-c-11448][^ciehub-m51-jacket] Josh Sims says that was so men could crawl on their fronts without snagging.[^sims-icons] He also says it didn't reach service until late 1953, but an Army cold-injury report from Korea in 1951-52 already lists it.[^sims-icons][^dtic-cold-injury-korea]\n\nThe M-1965 took over from 1965, yet M-51s with liners still came out on cold nights in the Vietnam highlands.[^ciehub-mil-c-11448][^rottman-infantryman-vietnam] Back home they sat in the same surplus bins as the M-65, worn by veterans and by protesters who wrote slogans on them.[^sims-icons][^heddels-field-jackets] Some soldiers preferred the older jacket because it looked smarter starched and pressed.[^heddels-field-jackets]\n\nJapanese reproduction houses now copy it down to the sateen and the aluminium zip,[^buzz-ricksons-gibson-m51][^heddels-field-jackets] and Mr Porter's style director says a field jacket brings to mind 'the M-51 style jackets'.[^mrporter-field-jacket]",
+    "fit": "Buy it with room. It was cut to go over a wool shirt and a liner, and with that looseness the body falls straight from the shoulders and the chest pockets lie flat. Sized down until it hugs, the pockets pull open and it looks like a generic slim utility jacket. Check the length too. It should cover the seat; one that stops at the belt puts the hip pockets on the stomach and looks stubby.\n\nGoing big works if the length stays at the seat and the button tabs gather the extra sleeve at the wrist. Check the collar before anything else: it should lie flat on the shoulders. If it stands off the back of the neck, the jacket looks borrowed.",
+    "wearing": "Use the collar. Over a white or blue [[brooks-brothers-ocbd]] or an [[og-107-utility-shirt]], with the shirt collar laid flat inside the jacket's, it looks put together in a way the M-65 never quite does. The best outfit is a faded olive jacket, an oxford shirt, [[army-khaki-chinos]] or [[selvedge-jeans]], and [[desert-boot]]s. In cold weather swap the shirt for a [[crewneck-sweater]] or a [[flannel-shirt]]. Keep olive off your legs: matching trousers look like issue kit. It is wrong over a tailored jacket and wrong with dress shoes; four flap pockets and a drawcord fight a suit.\n\nOlive sateen is the colour the jacket was designed around, and it fades and softens into something better than new. Black is the one recolour worth having: it looks sharp and urban, so wear it plainly with dark jeans or charcoal trousers and simple shoes, not with military kit. For shoes, [[service-shoe]]s or [[moc-toe-work-boot]]s push it military, suede keeps it soft, and [[canvas-high-top]]s with rolled chinos suit warm days.",
+    "keep": [
+      "The flat, pointed shirt collar, with no stand and no hood stowed inside.",
+      "A front zip under a snap storm flap.",
+      "Four snap-flap pockets on the outside, two on the chest and two at the hip.",
+      "Buttoned tabs at the cuffs.",
+      "Length to the seat, with a drawcord at the waist."
+    ],
+    "fine_to_change": [
+      "Colour: faded olive is best, black is the strongest alternative, navy works.",
+      "Cotton twill or a cotton-nylon blend instead of sateen, as long as it is matte.",
+      "A slimmer or a bigger cut, if the length stays at the seat.",
+      "No liner. A heavy knit underneath does the same job and looks better.",
+      "Dropping the epaulets or the hood buttons."
+    ],
+    "no_longer": [
+      "A stand collar with a stowed hood and hook-and-loop cuff tabs makes it an [[m-65-field-jacket]].",
+      "A button front with no zip takes it back to the [[m-43-field-jacket]].",
+      "Lengthened to the knee with a split back and a big hood, it becomes an [[m-51-fishtail-parka]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "M-1951 Field Jacket",
+      "card_line": "Korean War-era Army field jacket with a flat, pointed shirt collar.",
+      "hero_mode": "rings",
+      "origin_short": "The US Army Quartermaster Corps adopted it in September 1951 as the Korean War update of the M-1943: the same loose four-pocket cut, now zipped under a snap flap.",
+      "wear_short": "Choose it for the flat, pointed shirt collar, which sits neatly over a collared shirt. Wear it in faded olive over an oxford shirt, with chinos or jeans and desert boots.",
+      "formality_note": "Over an oxford shirt and chinos, and never over a suit.",
+      "weather_note": "Shell alone at 50-65°F; liner or heavy sweater takes it to about 30°F.",
+      "third_fact_note": "Hip length; it should cover the seat, with a drawcord at the waist.",
+      "era_note": "Adopted by the US Army in September 1951; reproductions are still made.",
+      "fit_rule": "Buy it with room: the body falls straight from the shoulders and the hem covers the seat.",
+      "wearing_rule": "Lay a shirt collar flat inside its collar, and keep olive off your legs.",
+      "buying_rule": "Any colour, if it has a flat pointed collar, a zip under a snap flap and four snap pockets.",
+      "signature": "**Flat, pointed shirt collar** over a zip and four snap-flap pockets.",
+      "anatomy": [
+        {
+          "component_id": "point-collar",
+          "label": "Flat shirt collar",
+          "note": "Pointed, with no stand and no hood inside. It should lie flat on the shoulders."
+        },
+        {
+          "component_id": "snap-storm-flap",
+          "label": "Snap storm flap",
+          "note": "Covers the aluminium zip that replaced the M-1943's button front."
+        },
+        {
+          "component_id": "flap-chest-pocket",
+          "label": "Snap-flap chest pockets",
+          "note": "Two on the chest. With room in the body, they lie flat."
+        },
+        {
+          "component_id": "flap-patch-pocket",
+          "label": "Snap-flap hip pockets",
+          "note": "Two at the hip. On a jacket stopping at the belt they sit on the stomach."
+        },
+        {
+          "component_id": "button-sleeve-tab",
+          "label": "Buttoned cuff tabs",
+          "note": "Button across at the wrist and gather extra sleeve on a big cut."
+        },
+        {
+          "component_id": "drawcord-waist",
+          "label": "Waist drawcord",
+          "note": "Inside the waist of a body long enough to cover the seat."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "button-in-liner",
+          "label": "Button-in liner",
+          "note": "Wool pile or mohair frieze on issue jackets. A heavy knit does the same job."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Collar lies flat",
+          "component_id": "point-collar"
+        },
+        {
+          "label": "Chest pockets lie flat",
+          "component_id": "flap-chest-pocket"
+        },
+        {
+          "label": "Hem covers the seat",
+          "at": {
+            "view": 0,
+            "point": [
+              345,
+              845
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A white or blue [[brooks-brothers-ocbd]] or an [[og-107-utility-shirt]], collar laid flat inside the jacket's; a [[crewneck-sweater]] or [[flannel-shirt]] in cold weather.",
+          "avoid": "A tailored jacket. Four flap pockets and a drawcord fight a suit."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[army-khaki-chinos]] or [[selvedge-jeans]]; dark jeans or charcoal trousers with the black one.",
+          "avoid": "Matching olive trousers, which look like issue kit."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[desert-boot]]s first. [[service-shoe]]s or [[moc-toe-work-boot]]s push it military; [[canvas-high-top]]s with rolled chinos suit warm days.",
+          "avoid": "Dress shoes."
+        },
+        {
+          "slot": "Colour",
+          "works": "Faded olive sateen first; it softens with wear. Black is the one recolour worth having, worn plainly.",
+          "avoid": "Black with military kit."
+        }
+      ],
+      "outfit": [
+        "brooks-brothers-ocbd",
+        "army-khaki-chinos",
+        "desert-boot"
+      ],
+      "variants_tell": "Reproductions are often slimmer and come without the liner and hood.",
+      "timeline_origin": {
+        "who": "US Army Quartermaster Corps",
+        "short": "The Korean War update of the M-1943, part of the M-1951 cold-wet/cold-dry clothing system."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Lay a shirt collar flat inside its pointed collar."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "m-1951-field-trousers",
+      "note": "US Army cold-wet uniform, 1950s-1960s: the field coat was issued with matching M-1951 field trousers in the same OG-107 sateen, and FM 31-70 (1959) lists the two together as the outer layer.",
+      "sources": [
+        "wikipedia-m51",
+        "ciehub-cold-wet"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "mickey-mouse-boot",
+      "note": "US Army cold-wet uniform, 1950s-1960s: FM 31-70 (1959) pairs the field coat and liner with the insulated rubber 'Mickey Mouse' boots for wet cold above 14 °F.",
+      "sources": [
+        "ciehub-cold-wet"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "brooks-brothers-ocbd",
+      "note": "Menswear writers in the 2020s: Art of Manliness (2026) wears a field jacket over an oxford cloth button-down. The article covers field jackets generally, M-1951 included.",
+      "sources": [
+        "aom-field-jacket"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "note": "Menswear writers in the 2020s: Art of Manliness (2026) pairs a field jacket with chinos, and with jeans and a T-shirt for errands. The article covers field jackets generally, M-1951 included.",
+      "sources": [
+        "aom-field-jacket"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "crewneck-sweater",
+      "note": "Menswear retail in the 2020s: Mr Porter's personal shopper layers the field jacket over anything from a T-shirt to a chunky knit, and its style director frames the field jacket as the 'M-51 style'.",
+      "sources": [
+        "mrporter-field-jacket"
+      ],
+      "confidence": "anecdotal"
+    }
+  ]
+}

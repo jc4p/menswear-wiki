@@ -1,0 +1,471 @@
+{
+  "id": "waffle-thermal",
+  "name": "Waffle Thermal Shirt",
+  "aka": [
+    "thermal",
+    "waffle-knit shirt",
+    "waffle crew",
+    "thermal undershirt",
+    "long johns top",
+    "waffle-weave underwear"
+  ],
+  "category": "shirt",
+  "type": "tees",
+  "lineage": [
+    "military",
+    "base-layer"
+  ],
+  "style_tags": [
+    "workwear",
+    "americana",
+    "grunge",
+    "skate",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 1,
+  "summary": "A long-sleeved cotton undershirt knit in a grid of small square pockets that trap air. The US Navy introduced it in the early 1950s; it became the standard American long-johns top, and in a heavy weight it is now one of the best cold-weather casual shirts going: textured enough to wear alone, thin enough to layer under anything rough.",
+  "era": {
+    "start_year": 1951,
+    "end_year": null,
+    "text": "Introduced by the US Navy in the early 1950s, around the Korean War. By 1953 The Military Engineer lists 'waffle underwear' as the base of a cold-weather outfit, and by 1961 it was standard Navy cold-weather underwear and about 70 percent of US civilian cold-weather underwear production. The military purchase description is still current: CID A-A-50383B (1999), which replaced MIL-U-17611 in 1995, still calls for a cotton waffle-knit cold-weather undershirt and is listed as active. Heavyweight civilian versions are now knit by small makers in Japan and the US.",
+    "sources": [
+      "commerce-1961",
+      "nctrf-1980",
+      "military-engineer-1953",
+      "mil-u-17611g",
+      "a-a-50383b",
+      "heddels-thermals-2021"
+    ],
+    "confidence": "secondary",
+    "note": "The Commerce Department (1961) and NCTRF (1980) both place it in the early 1950s; the 1953 Military Engineer mention shows it existed by then. 1951 is an estimate. end_year is null because the successor purchase description, A-A-50383B, is listed as active on EverySpec; that shows the government still specifies it, not how widely it is issued today."
+  },
+  "origin": {
+    "text": "Developed by US Navy clothing researchers, the group later known as the Navy Clothing and Textile Research Facility (NCTRF). Long underwear itself was much older: the one-piece union suit appeared in Utica, New York, in 1868, and mills were making two-piece long johns by the 1890s, in cotton, linen or wool. The Navy's new idea was the knit structure. A 1964 frostbite symposium describes the fabric as having 'started out as fishnet, or raschel' knit, and NCTRF's own 1980 newsletter lists 'the thermal, waffle-knit, cold-weather underwear (now known as thermal underwear)' among the facility's early-1950s achievements, alongside the 'Mickey Mouse' vapor-barrier boot used in Korea.",
+    "sources": [
+      "nctrf-1980",
+      "frostbite-1964",
+      "commerce-1961",
+      "heddels-long-underwear"
+    ],
+    "confidence": "secondary",
+    "note": "The Navy credit comes from NCTRF's own newsletter and a 1961 Commerce Department report quoting a Navy officer. Heddels supplies the union-suit and long-johns background."
+  },
+  "spec_id": "MIL-U-17611",
+  "designed_for": {
+    "text": "Cold-weather underwear for sailors and other service members, worn next to the skin under wool and later nylon cold-weather layers. The pockets of the waffle hold still air for warmth while the open structure lets sweat move out, so it does the job of heavier wool underwear without the itch. The later spec, MIL-U-17611 ('Undershirt, Extreme Cold Weather'), describes a man's cotton waffle-knit undershirt for the cold-weather outfit.",
+    "sources": [
+      "commerce-1961",
+      "frostbite-1964",
+      "military-engineer-1953",
+      "mil-u-17611g"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 20,
+    "max_f": 70,
+    "note": "Worn alone as a shirt it suits about 50-70 °F; it breathes, so it doesn't get clammy like a sweatshirt. As a base layer under a flannel shirt and an insulated jacket or parka it works down to about 20 °F. Cotton waffle stays wet once soaked, so for hard exertion in real cold a wool or synthetic base layer is better."
+  },
+  "components": {
+    "collar": [
+      "crew-neck"
+    ],
+    "closure": [
+      "pullover"
+    ],
+    "fabric": [
+      "waffle-knit"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "straight-hem"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Navy / military issue extreme-cold-weather undershirt",
+      "years": "1950s-1995",
+      "differences": "All unbleached cotton, so it comes in a natural cream rather than white, with a 1x1 rib collarette at the neck and rib wristlets at the cuffs. Made to MIL-U-17611 until 1995, when the commercial item description A-A-50383B replaced that spec.",
+      "sources": [
+        "mil-u-17611g",
+        "a-a-50383b"
+      ],
+      "confidence": "primary",
+      "short_name": "Navy issue",
+      "swatch": []
+    },
+    {
+      "name": "Thermal henley",
+      "years": "2000s-present",
+      "differences": "The same waffle knit with a short buttoned placket at the neck instead of a plain crew. Heritage makers sell them to be worn on their own; Esquire calls the tight waffle henley reality television's de facto uniform before the 2020s turn back to the crew neck.",
+      "sources": [
+        "heddels-thermals-2021",
+        "esquire-waffle-thermals"
+      ],
+      "confidence": "secondary",
+      "note": "No start date found. Esquire places the henley's heyday after the grunge years; 2000s is an estimate.",
+      "swatch": []
+    },
+    {
+      "name": "Heavyweight fashion thermal",
+      "years": "2010s-present",
+      "differences": "Heavier cotton waffle (Heddels lists examples at 9 oz and 425 gsm) made to be worn on its own as a shirt as well as under layers; Esquire advises a cut with drape rather than a skintight base-layer fit. Some makers chase texture with slower machines: a 2025 Knickerbocker thermal copied the knit of a vintage 50/50 cotton-polyester Hanes thermal on a flatbed knitter in 100% cotton.",
+      "sources": [
+        "heddels-thermals-2021",
+        "midletter-thermal",
+        "esquire-waffle-thermals"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels gives the UES and 3sixteen weights; The Midletter covers the Knickerbocker flatbed reissue and the blend of the Hanes original.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1950s-1960s",
+      "scene": "From the Navy to civilian cold-weather wear",
+      "text": "Waffle underwear spread quickly from the Navy to civilians: by 1961 Raschel and circular-knit waffle types made up about 70 percent of US civilian cold-weather underwear.",
+      "sources": [
+        "commerce-1961"
+      ],
+      "confidence": "secondary",
+      "who": "Navy to civilians",
+      "short": "By 1961 waffle types made up about 70 percent of US civilian cold-weather underwear."
+    },
+    {
+      "decades": "1980s-1990s",
+      "scene": "Grunge in Seattle, then the runway",
+      "text": "Seattle bands and their fans wore thrift-store flannel shirts over thermal long-sleeved undershirts, often with a T-shirt over the thermal as well. When grunge went national, stores sold knockoffs of 'the flannel shirts, thermal underwear, combat boots, and stocking hats'. In 1992 Marc Jacobs sent flannel shirts layered over cashmere thermal tops, with Doc Martens, down the Perry Ellis runway; the collection ended his time at Perry Ellis.",
+      "sources": [
+        "britannica-grunge",
+        "moore-street-style",
+        "calderin-jacobs",
+        "esquire-waffle-thermals"
+      ],
+      "confidence": "secondary",
+      "who": "Grunge, then the runway",
+      "short": "Flannel over thermals in Seattle; Marc Jacobs's 1992 Perry Ellis runway used cashmere thermals."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage revival and vintage collecting",
+      "text": "With the heritage menswear revival, Japanese makers such as UES, Iron Heart and Stevenson Overall Co., and American ones such as 3sixteen, made heavyweight waffle thermals in cotton or merino built to be worn on their own as well as under layers. By the 2020s Esquire declared the waffle knit 'back in full force', advising a crewneck in natural fibres cut for drape rather than the tight base-layer fit.",
+      "sources": [
+        "heddels-thermals-2021",
+        "esquire-waffle-thermals"
+      ],
+      "confidence": "secondary",
+      "who": "Heritage revival",
+      "short": "Heavy thermals made to wear alone; Esquire called the waffle knit 'back in full force'."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "union-suit",
+      "relation": "predecessor",
+      "note": "The one-piece button-front long underwear, first made in 1868, that two-piece long johns gradually replaced.",
+      "sources": [
+        "heddels-long-underwear"
+      ]
+    },
+    {
+      "garment_id": "henley",
+      "relation": "sibling",
+      "note": "The buttoned-placket knit shirt; thermal henleys combine the two.",
+      "sources": [
+        "heddels-thermals-2021",
+        "esquire-waffle-thermals"
+      ]
+    },
+    {
+      "garment_id": "flannel-shirt",
+      "relation": "sibling",
+      "note": "The usual partner in grunge: a flannel shirt worn over the thermal.",
+      "sources": [
+        "moore-street-style",
+        "calderin-jacobs"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "henley",
+      "how_to_tell_apart": "Look at the neck and the fabric. A plain thermal is a crew neck with no buttons; a henley has a short buttoned placket. Many henleys are smooth jersey, while a thermal shows the raised waffle grid. A thermal henley is both.",
+      "sources": [
+        "heddels-thermals-2021",
+        "esquire-waffle-thermals"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A short buttoned placket**, often in smooth jersey.",
+      "tell_component": "henley-placket"
+    }
+  ],
+  "notable_makers": [
+    "Hanes",
+    "Knickerbocker",
+    "UES",
+    "Iron Heart",
+    "3sixteen",
+    "Stevenson Overall Co."
+  ],
+  "sources": [
+    {
+      "key": "commerce-1961",
+      "kind": "book",
+      "title": "Basic Research Related to New Uses for Textiles, US Business and Defense Services Administration (1961), p. 21",
+      "url": "https://books.google.com/books?id=2GPsxNq6mx8C&pg=PA21"
+    },
+    {
+      "key": "nctrf-1980",
+      "kind": "book",
+      "title": "Newsletter (Navy Clothing and Textile Research Facility, 1980), p. 21",
+      "url": "https://books.google.com/books?id=-io5JhEC3IsC&pg=RA1-PA21"
+    },
+    {
+      "key": "frostbite-1964",
+      "kind": "book",
+      "title": "Frostbite: Proceedings of a Symposium Held February 17-19, ed. Eleanor Grace Viereck (1964), p. 95",
+      "url": "https://books.google.com/books?id=W8RrAAAAMAAJ&q=%22Navy%22+%22waffle-weave+underwear%22"
+    },
+    {
+      "key": "military-engineer-1953",
+      "kind": "book",
+      "title": "The Military Engineer, vol. 45, no. 303 (1953), p. 5",
+      "url": "https://books.google.com/books?id=0NlQAAAAYAAJ&q=%22waffle+underwear%22+Navy"
+    },
+    {
+      "key": "mil-u-17611g",
+      "kind": "spec",
+      "title": "MIL-U-17611G, Undershirt, Extreme Cold Weather (1987, superseding MIL-U-17611F of 1979)",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-U/MIL-U-17611G_54142/"
+    },
+    {
+      "key": "heddels-long-underwear",
+      "kind": "writeup",
+      "title": "Winter Undie-land: A Brief History of Long Underwear (Heddels, 2019)",
+      "url": "https://www.heddels.com/2019/09/winter-undie-land-brief-history-long-underwear/"
+    },
+    {
+      "key": "britannica-grunge",
+      "kind": "book",
+      "title": "Alternative, Country, Hip-Hop, Rap, and More: Music from the 1980s to Today, ed. Michael Ray (Britannica Educational Publishing, 2012), p. 49",
+      "url": "https://books.google.com/books?id=WfGcAAAAQBAJ&pg=PA49"
+    },
+    {
+      "key": "moore-street-style",
+      "kind": "book",
+      "title": "Street Style in America: An Exploration, Jennifer Grayer Moore (2017)",
+      "url": "https://books.google.com/books?id=tQTHEAAAQBAJ&pg=PT143"
+    },
+    {
+      "key": "calderin-jacobs",
+      "kind": "book",
+      "title": "The Fashion Design Reference & Specification Book, Jay Calderin (2013), p. 51",
+      "url": "https://books.google.com/books?id=CTqaAAAAQBAJ&pg=PA51"
+    },
+    {
+      "key": "midletter-thermal",
+      "kind": "writeup",
+      "title": "Making a Thermal (The Midletter, 2025)",
+      "url": "https://themidletter.substack.com/p/making-a-thermal"
+    },
+    {
+      "key": "heddels-thermals-2021",
+      "kind": "writeup",
+      "title": "Long Sleeve Thermals - Five Plus One (Heddels, 2021)",
+      "url": "https://www.heddels.com/2021/01/long-sleeve-thermals-five-plus-one/"
+    },
+    {
+      "key": "esquire-waffle-thermals",
+      "kind": "writeup",
+      "title": "The 12 Best Waffle Thermals for Men (Esquire, reprinted on Merz b. Schwanen's press page)",
+      "url": "https://www.merzbschwanen.com/blogs/press/the-12-best-waffle-thermals-for-men-your-key-to-winter-layering"
+    },
+    {
+      "key": "a-a-50383b",
+      "kind": "spec",
+      "title": "A-A-50383B, Commercial Item Description: Undershirt, Extreme Cold Weather, Men's and Women's (10 November 1999), EverySpec",
+      "url": "https://everyspec.com/COMML_ITEM_DESC/A-A-50000_A-A-50999/A-A-50383B_49246/"
+    },
+    {
+      "key": "heddels-cpo",
+      "kind": "writeup",
+      "title": "Under the CPO: The Quintessential Shirt Jacket (Heddels, 2019)",
+      "url": "https://www.heddels.com/?p=145105"
+    },
+    {
+      "key": "levi-sherpa",
+      "kind": "maker",
+      "title": "Sherpa Jackets Explained: History, Styles & More (Levi's)",
+      "url": "https://www.levi.com/US/en_US/blog/article/sherpa-jackets-explained"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Sailors in cold weather needed underwear that kept them warm without the itch of wool. In the early 1950s, around the Korean War, Navy clothing researchers, the group later known as the Navy Clothing and Textile Research Facility, found an answer in the knit itself: a cotton grid of small pockets that held still air and let sweat move out.[^nctrf-1980][^commerce-1961][^frostbite-1964] By one account the fabric 'started out as fishnet, or raschel' knit.[^frostbite-1964] The exact year is an estimate, but by 1953 'waffle underwear' was already the base of a cold-weather outfit.[^military-engineer-1953]\n\nIt left the Navy fast. By 1961 it was standard Navy cold-weather underwear, and waffle knits made up about 70 percent of American civilian cold-weather underwear, worth over $15 million a year.[^commerce-1961] Decades later Seattle's grunge bands and fans put thrift-store flannel over it,[^britannica-grunge][^moore-street-style] and in 1992 Marc Jacobs sent flannel over cashmere thermals down the Perry Ellis runway, a show that ended his time there.[^calderin-jacobs]\n\nThe government still specifies a cotton waffle-knit cold-weather undershirt.[^a-a-50383b] Heritage makers now knit heavy ones to wear as shirts,[^heddels-thermals-2021] and one 2025 reissue went back to a slow flatbed machine to copy an old Hanes.[^midletter-thermal]",
+    "fit": "Pick the job before the size. A base layer should be close and smooth, with sleeves long enough to stay inside a shirt cuff when you reach. A thermal worn alone needs room: shoulder seam on the shoulder, an inch or two of ease through the chest and stomach, hem at mid-hip. The most common mistake is wearing a thin, skintight base layer as a shirt; it shows every contour and looks like you forgot to finish dressing.\n\nOversized works only if the knit is heavy enough to hold its shape; a boxy thin thermal looks like sleepwear. Let the rib cuffs bunch a little at the wrist or push them up the forearm, which is how a knit sleeve looks best. Buy it with shrinkage in mind, and retire it when the neck rib goes wavy.",
+    "wearing": "Buy a heavy one in ecru or oatmeal. Those shades look warm; bright white looks like long johns, and grey or navy work too. Pair the waffle with cloth that has as much texture: an open [[flannel-shirt]], a [[chore-coat]] or [[cpo-shirt-jacket]], a [[levis-type-iii-trucker]], rigid denim like [[levis-501xx]], duck like the [[carhartt-b01-double-knee]], or [[corduroy-trousers]]. Finish with [[moc-toe-work-boot]]s or [[logger-boot]]s. A [[pocket-tee]] pulled over the top is the grunge quote; do it with a boxy tee in a contrasting colour or not at all.\n\nIt belongs with work clothes, not tailoring. Under a sport coat or with pressed trousers it looks like underwear that escaped, and a smooth dress shirt over it wastes the texture. Under a [[crewneck-sweater]] it is fine, with the cuffs showing. For a long hike in real cold, wear wool instead: wet cotton stays wet.",
+    "keep": [
+      "A deep, visible waffle grid. A shallow, fine one looks like pyjamas.",
+      "Long sleeves with rib-knit cuffs that gather at the wrist.",
+      "A rib-finished crew neck that lies flat on a pullover body.",
+      "A plain straight hem with no waistband."
+    ],
+    "fine_to_change": [
+      "Merino or a cotton-polyester blend. Merino is the better base layer; cotton looks better worn alone.",
+      "A heavier weight and roomier cut for wearing as a shirt. This is the version to own.",
+      "Colour. Ecru, oatmeal, grey, navy and black all work; bright white is the weakest.",
+      "A buttoned placket, the thermal henley. It adds nothing, and worn tight it is the most dated version.",
+      "A slim or longer body, as long as it doesn't cling."
+    ],
+    "no_longer": [
+      "Smooth jersey in place of the waffle grid, with a buttoned placket, makes it a plain [[henley]].",
+      "A smooth face with a fleece back and a rib waistband makes it a sweatshirt, like the [[russell-crewneck-sweatshirt]].",
+      "Short sleeves make it a waffle T-shirt, closer to a [[pocket-tee]] than a cold-weather undershirt."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Waffle Thermal Shirt",
+      "card_line": "Long-sleeved cotton undershirt knit in a grid of air-trapping squares.",
+      "hero_mode": "signature",
+      "origin_short": "US Navy clothing researchers developed it in the early 1950s, around the Korean War: cotton knit in a grid of small pockets that hold still air and let sweat out.",
+      "wear_short": "A heavy one in ecru or oatmeal is textured enough to wear alone. Pair it with rough cloth: flannel, rigid denim, duck, cords and work boots.",
+      "formality_note": "Work clothes only, nothing tailored over it.",
+      "weather_note": "Alone at about 50-70°F; under flannel and a parka to about 20°F.",
+      "third_fact_note": "A rib-finished crew that lies flat. Retire it when the rib goes wavy.",
+      "era_note": "A US Navy design of the early 1950s, still specified and made.",
+      "fit_rule": "Worn alone, give it room: shoulder seam on the shoulder, some ease, hem at mid-hip.",
+      "wearing_rule": "Match its texture: an open flannel shirt, rigid denim or duck, and work boots.",
+      "buying_rule": "A deep waffle grid, rib cuffs and a flat rib crew, in any fibre, weight or colour.",
+      "signature": "**Grid of small raised squares** on a long-sleeved crew.",
+      "anatomy": [
+        {
+          "component_id": "crew-neck",
+          "label": "Rib crew neck",
+          "note": "Lies flat on a pullover body. Retire the shirt when it goes wavy."
+        },
+        {
+          "component_id": "knit-rib-cuff",
+          "label": "Rib cuffs",
+          "note": "Gather at the wrist; let them bunch a little or push them up the forearm."
+        },
+        {
+          "component_id": "straight-hem",
+          "label": "Plain straight hem",
+          "note": "No waistband. Worn alone, it should end at mid-hip."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Shoulder seam on the shoulder",
+          "at": {
+            "view": 0,
+            "point": [
+              138,
+              200
+            ]
+          }
+        },
+        {
+          "label": "Hem at mid-hip",
+          "component_id": "straight-hem"
+        },
+        {
+          "label": "Cuffs bunch at the wrist",
+          "component_id": "knit-rib-cuff"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Over it",
+          "works": "An open [[flannel-shirt]], a [[chore-coat]], [[cpo-shirt-jacket]] or [[levis-type-iii-trucker]]; a [[crewneck-sweater]] with the cuffs showing.",
+          "avoid": "A [[sport-coat]], or a smooth dress shirt that wastes the texture."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Rigid denim like [[levis-501xx]], duck like the [[carhartt-b01-double-knee]], or [[corduroy-trousers]].",
+          "avoid": "Pressed trousers; it looks like underwear that escaped."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[moc-toe-work-boot]]s or [[logger-boot]]s."
+        },
+        {
+          "slot": "Colour",
+          "works": "Ecru or oatmeal first; grey or navy next.",
+          "avoid": "Bright white, which looks like long johns."
+        },
+        {
+          "slot": "Tee over it",
+          "works": "A boxy [[pocket-tee]] in a contrasting colour: the grunge quote.",
+          "avoid": "Any other tee over it. Do it that way or not at all."
+        }
+      ],
+      "outfit": [
+        "flannel-shirt",
+        "levis-501xx",
+        "moc-toe-work-boot"
+      ],
+      "variants_tell": "Military issue is natural cream cotton, and the henley and heavier fashion thermals came later.",
+      "timeline_origin": {
+        "who": "US Navy clothing researchers",
+        "short": "Cold-weather underwear knit in a waffle grid, around the Korean War."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Look for a deep, visible grid in heavy cotton."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "dr-martens-1460",
+      "note": "Grunge, late 1980s-early 1990s: Moore lists Doc Marten combat-style boots and thermal undershirts among the look's basics, and Marc Jacobs paired cashmere thermals with Doc Martens on his 1992 Perry Ellis runway.",
+      "sources": [
+        "moore-street-style",
+        "calderin-jacobs"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "logger-boot",
+      "note": "Grunge again: Moore names logger boots by Georgia or Timberland alongside thermal long-sleeved undershirts.",
+      "sources": [
+        "moore-street-style"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "canvas-high-top",
+      "note": "Converse Chuck Taylor high or low tops are in the same list of grunge basics as the thermal undershirt.",
+      "sources": [
+        "moore-street-style"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "cpo-shirt-jacket",
+      "note": "Navy sailors in cold weather: Heddels says the CPO's roomy cut let them wear it over knits and thermals.",
+      "sources": [
+        "heddels-cpo"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "levis-type-iii-trucker",
+      "note": "Levi's own guide to its sherpa-lined truckers suggests sizing up to layer them over thermals and flannels.",
+      "sources": [
+        "levi-sherpa"
+      ],
+      "confidence": "anecdotal"
+    }
+  ]
+}

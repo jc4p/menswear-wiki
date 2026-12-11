@@ -1,0 +1,684 @@
+{
+  "garment_id": "chesterfield-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Classic single-breasted fly-front Chesterfield, knee length: the hem falls to the knee, well below the fingertips, so the body below the hip pockets is long (the coat from collar to hem is about 1.7 times the sleeve length). Fly front hiding the buttons, short notch lapels, velvet top collar shown as light hatch front and back, welt breast pocket, two flap hip pockets with a ticket pocket above the right one, no waist seam, short centre vent at the back, a small row of three buttons at each cuff.",
+  "edits": [],
+  "status": "approved",
+  "notes": "Version drawn: classic SB fly-front. checked: fly front, short notch lapels, velvet top collar hatched front and back, welt breast pocket, flap hip pockets + ticket pocket above wearer's right, no waist seam, centre vent, knee length, 3 sleeve buttons (visible on back view). Edits: sleeve buttons; redo to fix thigh length. Minor: faint grey sliver inside back vent.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9965
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          53,
+          484,
+          947
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          516,
+          53,
+          957,
+          946
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "velvet-collar",
+        "kind": "collar",
+        "label": "Velvet collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Upper collar rendered with fine hatching on both front and back to represent velvet.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              67,
+              340,
+              170
+            ],
+            "marker": [
+              315,
+              120
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              185,
+              67,
+              340,
+              170
+            ],
+            "refined": true,
+            "crop": [
+              162,
+              10,
+              363,
+              225
+            ],
+            "crop_garment": 0.616
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              667,
+              67,
+              807,
+              118
+            ],
+            "marker": [
+              736,
+              92
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              667,
+              67,
+              806,
+              118
+            ],
+            "refined": true,
+            "crop": [
+              657,
+              13,
+              817,
+              184
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Short tailored lapels meeting the upper collar at a V-shaped notch.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              142,
+              342,
+              386
+            ],
+            "marker": [
+              300,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              248,
+              144,
+              340,
+              384
+            ],
+            "refined": true,
+            "crop": [
+              169,
+              131,
+              419,
+              397
+            ],
+            "crop_garment": 0.983
+          }
+        ]
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The coat has notched lapels rather than peak lapels.",
+        "placements": []
+      },
+      {
+        "id": "fly-front",
+        "kind": "closure",
+        "label": "Fly front",
+        "visible": true,
+        "status": "local",
+        "reason": "Concealed placket along the center front hiding the buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              247,
+              329,
+              280,
+              676
+            ],
+            "marker": [
+              263,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              415,
+              344,
+              585
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Single-breasted fly-front closure is shown instead of a double-breasted front.",
+        "placements": []
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal set-in hip pockets with rectangular flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              319,
+              545,
+              391,
+              596
+            ],
+            "marker": [
+              355,
+              571
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              275,
+              485,
+              435,
+              656
+            ],
+            "crop_garment": 0.934
+          }
+        ]
+      },
+      {
+        "id": "ticket-pocket",
+        "kind": "pocket",
+        "label": "Ticket pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small flap pocket positioned directly above the wearer's right hip pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              489,
+              208,
+              530
+            ],
+            "marker": [
+              178,
+              510
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              98,
+              424,
+              258,
+              595
+            ],
+            "crop_garment": 0.945
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single stitched welt pocket on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              279,
+              370,
+              315
+            ],
+            "marker": [
+              337,
+              297
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              257,
+              212,
+              417,
+              382
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Single vertical slit at the centre back hem with a diagonal tack stitch at its top.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              713,
+              693,
+              747,
+              932
+            ],
+            "marker": [
+              736,
+              820
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              650,
+              727,
+              810,
+              898
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cashmere / wool-melton apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              660,
+              385,
+              820
+            ],
+            "marker": [
+              338,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              636,
+              435,
+              844
+            ],
+            "crop_garment": 0.854,
+            "crop_shared_with": [
+              "cashmere"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cashmere"
+        ]
+      },
+      {
+        "id": "cashmere",
+        "kind": "fabric",
+        "label": "Cashmere",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cashmere / wool-melton apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              660,
+              385,
+              820
+            ],
+            "marker": [
+              338,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              636,
+              435,
+              844
+            ],
+            "crop_garment": 0.854,
+            "crop_shared_with": [
+              "wool-melton"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-melton"
+        ]
+      },
+      {
+        "id": "covert-cloth",
+        "kind": "fabric",
+        "label": "Covert cloth",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No flecked twill texture is shown; plain dark wool is depicted.",
+        "placements": []
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No rough weave or tweed pattern is depicted.",
+        "placements": []
+      },
+      {
+        "id": "no-waist-seam",
+        "kind": "detail",
+        "label": "No waist seam",
+        "visible": true,
+        "status": "global",
+        "reason": "Front and back panels run continuously from shoulder to hem with vertical darts and no horizontal waist seam.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              365,
+              375,
+              530
+            ],
+            "marker": [
+              332,
+              448
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              234,
+              340,
+              436,
+              555
+            ],
+            "crop_garment": 0.973
+          }
+        ]
+      },
+      {
+        "id": "set-in-sleeves",
+        "kind": "detail",
+        "label": "Set-in sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "Sleeves joined into curved armhole seams over the shoulder points.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              118,
+              152,
+              148,
+              360
+            ],
+            "marker": [
+              138,
+              250
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              53,
+              172,
+              213,
+              343
+            ],
+            "crop_garment": 0.746
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              592,
+              152,
+              622,
+              340
+            ],
+            "marker": [
+              612,
+              245
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              527,
+              160,
+              687,
+              330
+            ],
+            "crop_garment": 0.728
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "covert-coat",
+        "tells": [
+          {
+            "feature": "Plain single-stitched cuff without four rows of topstitching",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              53,
+              677,
+              122,
+              717
+            ],
+            "marker": [
+              87,
+              696
+            ],
+            "crop": [
+              23,
+              604,
+              183,
+              775
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "feature": "Knee-length plain hem without four rows of topstitching",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              890,
+              400,
+              933
+            ],
+            "marker": [
+              315,
+              912
+            ],
+            "crop": [
+              184,
+              825,
+              344,
+              996
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      },
+      {
+        "garment_id": "polo-coat",
+        "tells": [
+          {
+            "feature": "Set-in flap hip pockets rather than patch pockets",
+            "component_id": "flap-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              319,
+              545,
+              391,
+              596
+            ],
+            "marker": [
+              355,
+              571
+            ],
+            "crop": [
+              275,
+              485,
+              435,
+              656
+            ],
+            "crop_garment": 0.934
+          },
+          {
+            "feature": "Plain back without a half-belt",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              616,
+              430,
+              856,
+              560
+            ],
+            "marker": [
+              736,
+              495
+            ],
+            "crop": [
+              580,
+              329,
+              892,
+              661
+            ],
+            "crop_garment": 0.955
+          },
+          {
+            "feature": "Velvet upper collar",
+            "component_id": "velvet-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              67,
+              340,
+              170
+            ],
+            "marker": [
+              315,
+              120
+            ],
+            "crop": [
+              162,
+              10,
+              363,
+              225
+            ],
+            "crop_garment": 0.616
+          }
+        ]
+      },
+      {
+        "garment_id": "crombie-coat",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 67.8,
+      "usage": {
+        "prompt": 4672,
+        "output": 1704,
+        "thinking": 8869
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole coat (body, sleeves, lapels, pocket flaps, breast welt) in navy plain wool melton, smooth and even. The velvet top collar (the hatched collar area, front and back) in navy velvet, the same colour as the cloth or a shade darker. Cuff buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy or charcoal, single-breasted with a fly front, in plain melton"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "On a dark coat keep the velvet collar the same colour as the cloth or a shade darker"
+      },
+      {
+        "field": "summary",
+        "quote": "in dark plain wool and often with a velvet top collar"
+      }
+    ]
+  }
+}

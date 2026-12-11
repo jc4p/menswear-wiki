@@ -1,0 +1,75 @@
+{
+  "garment_id": "levis-501xx",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:18:35+00:00",
+  "seconds": 72.5,
+  "usage": {
+    "prompt": 943,
+    "output": 2998,
+    "thinking": 5041
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "variants[4] 'Leather-like' patch and 501Z zip fly",
+      "verdict": "supported",
+      "finding": "Levi Strauss & Co.'s official 501 archival chronology and company historian Tracey Panek confirm both points: the zip-fly 501Z was introduced in 1954 for East Coast customers unfamiliar with the button fly, and the leather Two Horse patch was replaced by heavy-duty 'leather-like' card stock because national sales made real leather more expensive and automatic washing machines damaged it. While Levi's archival timeline dates the patch change broadly to the 'late 1950s,' Levi's Vintage Clothing reproductions and collector guides like Heddels place the transition around 1954–1955.",
+      "suggested_text": "In the mid-to-late 1950s, the leather Two Horse patch was replaced by one of heavy card stock ('leather-like'), because leather cost more at national scale and didn't hold up to automatic washing machines. In 1954 Levi's also introduced a zip-fly version, the 501Z, for East Coast buyers who weren't used to button flies.",
+      "evidence": [
+        {
+          "title": "HISTORY OF THE LEVI'S® 501® JEANS (Levi Strauss & Co. official chronology)",
+          "url": "https://www.levistrauss.com/wp-content/uploads/2014/01/History-of-Levis-501-Jeans.pdf",
+          "kind": "maker",
+          "says": "Dates the zip-fly 501Z to 1954 for East Coast buyers unfamiliar with the button fly, and dates the heavy-duty card stock 'leather like' patch to the 'Late 1950s' due to national-scale leather costs and automatic washing machines."
+        },
+        {
+          "title": "A look back at 'Button Your Fly' with Spike Lee — Tracey Panek, LS&Co. Historian",
+          "url": "https://www.levistrauss.com/2018/01/24/look-back-button-fly-spike-lee/",
+          "kind": "archive",
+          "says": "Confirms that after WWII, when East Coast customers saw the button fly as old-fashioned, LS&Co. introduced the zippered 501Z in 1954."
+        },
+        {
+          "title": "Vintage Levi's 501 Jeans - The Ultimate Collector's Guide - Heddels",
+          "url": "https://www.heddels.com/2016/11/vintage-levis-501-jeans-the-ultimate-collectors-guide/",
+          "kind": "writeup",
+          "says": "Notes that the leather patch was phased out around 1954–1955 for a thick Jacron (faux-leather) patch for economic reasons and because modern washing machines damaged leather."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[3] 1970s-80s Punk, New York downtown and early hip-hop",
+      "verdict": "contradicted",
+      "finding": "The specific attributions to Richard Hell, Afrika Bambaataa, the Rock Steady Crew, Run-DMC, and Jamaican reggae/dancehall trace only to Levi's own marketing blog and 2023 'Precious Cargo' ad campaign, and two key details are contradicted by stronger sources. While Patti Smith's 501s are documented in the Levi Strauss & Co. Archives and were exhibited at the Contemporary Jewish Museum (2020), the Ramones are documented wearing the slimmer zip-fly Levi's 505, and museum exhibitions at FIT ('Fresh, Fly, and Fabulous,' 2023) and MoPOP ('Contact High') document Run-DMC and early 1980s NYC hip-hop wearing creased Lee jeans and Lee denim suits with shell-toe Adidas rather than 501s.",
+      "suggested_text": "In the 1970s downtown New York scene, worn and torn Levi's became a punk staple—Patti Smith wore 501s (a pair is preserved in the Levi Strauss & Co. Archives), though the Ramones famously favored the slimmer, zip-fly 505. Early New York hip-hop in the late 1970s and early 1980s more commonly wore crisp, creased Lee jeans alongside Adidas shell-toes, with Levi's 501s gaining wider hip-hop prominence later.",
+      "evidence": [
+        {
+          "title": "'Levi Strauss: A History of American Style' Opens (Contemporary Jewish Museum, San Francisco)",
+          "url": "https://www.levistrauss.com/2020/02/11/levi-strauss-a-history-of-american-style-opens/",
+          "kind": "museum",
+          "says": "Lists Patti Smith's jeans from the Levi Strauss & Co. Archives among the pop-cultural 501 artifacts exhibited at the Contemporary Jewish Museum in 2020."
+        },
+        {
+          "title": "Levi's Reveals Perfectly Fit 505C Jean - Business Insider (quoting Levi's head of design Jonathan Cheung)",
+          "url": "https://www.businessinsider.com/levis-reveals-perfectly-fit-505c-jean-2016-7",
+          "kind": "writeup",
+          "says": "Notes that the slim-cut 505, introduced in 1967, was made famous by the Ramones (with Levi's naming 2016 505C colorways after the band members)."
+        },
+        {
+          "title": "Student Shows What's 'Fresh, Fly, and Fabulous' About Hip-Hop Style (Museum at FIT exhibition)",
+          "url": "https://www.gc.cuny.edu/news/student-shows-whats-fresh-fly-and-fabulous-about-hip-hop-style",
+          "kind": "museum",
+          "says": "Highlights pressed Lee jeans as a defining garment of early Bronx/NYC hip-hop in the Museum at FIT's 2023 exhibition curated by Elena Romero and Elizabeth Way."
+        },
+        {
+          "title": "The History of HipHop at the MoPop (Contact High exhibition) - The Spectator",
+          "url": "https://seattlespectator.com/2022/11/02/the-history-of-hiphop-at-the-mopop/",
+          "kind": "museum",
+          "says": "Documents original shell-toe Adidas and Lee denim suits worn by Run-DMC during their rise to fame."
+        }
+      ]
+    }
+  ]
+}

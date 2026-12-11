@@ -1,0 +1,577 @@
+{
+  "garment_id": "nehru-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Add a small vertical row of three small buttons near the hem of each sleeve on the outer side, in both the front and back views. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: mandarin collar meeting at throat, 5-button front to collar (button-front version, not fly), welt breast pocket, 2 flap hip pockets, ventless back with CB seam. Edit: added 3 sleeve buttons each cuff.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9966
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          54,
+          63,
+          478,
+          939
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          523,
+          63,
+          944,
+          937
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "mandarin-collar",
+        "kind": "collar",
+        "label": "Mandarin collar",
+        "visible": true,
+        "status": "local",
+        "reason": "short standing collar visible at neck in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              207,
+              79,
+              325,
+              207
+            ],
+            "marker": [
+              296,
+              166
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              206,
+              78,
+              325,
+              208
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              28,
+              346,
+              256
+            ],
+            "crop_garment": 0.67
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              675,
+              79,
+              793,
+              135
+            ],
+            "marker": [
+              734,
+              105
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              675,
+              78,
+              793,
+              134
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              9,
+              814,
+              237
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "five exposed buttons along center-front placket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              204,
+              284,
+              924
+            ],
+            "marker": [
+              266,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              419,
+              346,
+              647
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "fly-front",
+        "kind": "closure",
+        "label": "Fly front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "exposed button-front closure shown instead",
+        "placements": []
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched straight welt pocket on left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              302,
+              331,
+              369,
+              376
+            ],
+            "marker": [
+              335,
+              353
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              256,
+              240,
+              416,
+              467
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of tailored hip pockets with flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              319,
+              655,
+              388,
+              725
+            ],
+            "marker": [
+              353,
+              690
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              274,
+              576,
+              434,
+              804
+            ],
+            "crop_garment": 0.909
+          }
+        ]
+      },
+      {
+        "id": "jetted-pockets",
+        "kind": "pocket",
+        "label": "Jetted pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hip pockets have flaps rather than plain jetted slits",
+        "placements": []
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              245,
+              235,
+              405
+            ],
+            "marker": [
+              198,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              118,
+              211,
+              278,
+              439
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              245,
+              235,
+              405
+            ],
+            "marker": [
+              198,
+              325
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              118,
+              211,
+              278,
+              439
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "velvet",
+        "kind": "fabric",
+        "label": "Velvet",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "matte cloth shown with no velvet pile sheen",
+        "placements": []
+      },
+      {
+        "id": "brocade",
+        "kind": "fabric",
+        "label": "Brocade",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "plain solid cloth shown with no raised pattern",
+        "placements": []
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": true,
+        "status": "local",
+        "reason": "unbroken back hem with no center or side vents",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              605,
+              850,
+              863,
+              922
+            ],
+            "marker": [
+              734,
+              895
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              654,
+              772,
+              814,
+              1000
+            ],
+            "crop_garment": 0.645
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "mao-suit",
+        "tells": [
+          {
+            "feature": "short standing collar that does not fold down",
+            "component_id": "mandarin-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              78,
+              325,
+              208
+            ],
+            "marker": [
+              296,
+              166
+            ],
+            "crop": [
+              186,
+              28,
+              346,
+              255
+            ],
+            "crop_garment": 0.668
+          },
+          {
+            "feature": "single breast welt pocket rather than two flapped chest patch pockets",
+            "component_id": "welt-breast-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              302,
+              331,
+              369,
+              376
+            ],
+            "marker": [
+              335,
+              353
+            ],
+            "crop": [
+              256,
+              240,
+              416,
+              467
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "inset hip flap pockets rather than external patch pockets",
+            "component_id": "flap-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              319,
+              655,
+              388,
+              725
+            ],
+            "marker": [
+              353,
+              690
+            ],
+            "crop": [
+              274,
+              576,
+              434,
+              804
+            ],
+            "crop_garment": 0.909,
+            "crop_shared_with": [
+              "mandarin-collar-shirt/tailored hip flap pockets not found on a shirt"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "mandarin-collar-shirt",
+        "tells": [
+          {
+            "feature": "tailored jacket sleeve cuff with row of three small buttons instead of a buttoned shirt cuff",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              532,
+              760,
+              593,
+              875
+            ],
+            "marker": [
+              555,
+              804
+            ],
+            "crop": [
+              497,
+              688,
+              657,
+              915
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "feature": "larger suit-jacket front buttons along structured placket",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              204,
+              284,
+              924
+            ],
+            "marker": [
+              266,
+              460
+            ],
+            "crop": [
+              186,
+              419,
+              346,
+              647
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "tailored hip flap pockets not found on a shirt",
+            "component_id": "flap-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              319,
+              655,
+              388,
+              725
+            ],
+            "marker": [
+              353,
+              690
+            ],
+            "crop": [
+              274,
+              576,
+              434,
+              804
+            ],
+            "crop_garment": 0.909,
+            "crop_shared_with": [
+              "mao-suit/inset hip flap pockets rather than external patch pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "bandhgala",
+        "tells": [
+          {
+            "feature": "full-length tailored sleeves distinguishing this jacket from a sleeveless Indian Nehru vest",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              381,
+              193,
+              469,
+              876
+            ],
+            "marker": [
+              425,
+              530
+            ],
+            "crop": [
+              311,
+              367,
+              539,
+              693
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 58.4,
+      "usage": {
+        "prompt": 4428,
+        "output": 1108,
+        "thinking": 7623
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy worsted jacket throughout: body, standing collar, welt breast pocket, flap pockets, sleeves and back, plain. Front and cuff buttons dark horn.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "The best first one is navy or charcoal in plain worsted or flannel, with a fly front or dark buttons."
+      },
+      {
+        "field": "summary",
+        "quote": "Start with navy or charcoal wool"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "Dark horn or self-covered buttons look best"
+      }
+    ]
+  }
+}

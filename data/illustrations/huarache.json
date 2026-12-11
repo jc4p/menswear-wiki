@@ -1,0 +1,472 @@
+{
+  "garment_id": "huarache",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: woven leather-strip upper over forefoot, open toe, single heel strap, flat sole with shallow tire tread, no buckles or laces.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          98,
+          337,
+          617,
+          697
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          676,
+          52,
+          888,
+          948
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "vegetable-tanned-leather",
+        "kind": "fabric",
+        "label": "Vegetable-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Natural pale tan leather used throughout the woven straps, heel band, and footbed.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              195,
+              430,
+              335,
+              590
+            ],
+            "marker": [
+              255,
+              505
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              174,
+              381,
+              356,
+              639
+            ],
+            "crop_garment": 0.751
+          }
+        ]
+      },
+      {
+        "id": "threaded-sole-construction",
+        "kind": "construction",
+        "label": "Threaded-through sole",
+        "visible": true,
+        "status": "global",
+        "reason": "Ends of the leather strips tuck directly into the stitched perimeter of the sole.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              182,
+              590,
+              488,
+              644
+            ],
+            "marker": [
+              355,
+              622
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              253,
+              503,
+              413,
+              731
+            ],
+            "crop_garment": 0.761
+          }
+        ]
+      },
+      {
+        "id": "tire-tread-sole",
+        "kind": "sole",
+        "label": "Tire-tread sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Dark rubber outsole with notched tread teeth visible along the bottom profile.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              215,
+              640,
+              365,
+              685
+            ],
+            "marker": [
+              290,
+              667
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              108,
+              604,
+              607,
+              682
+            ],
+            "refined": true,
+            "crop": [
+              210,
+              538,
+              370,
+              766
+            ],
+            "crop_garment": 0.615
+          }
+        ]
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a dark rubber tire-tread outsole rather than a leather outsole.",
+        "placements": []
+      },
+      {
+        "id": "open-toe",
+        "kind": "toe",
+        "label": "Open toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Front of the footbed extends uncovered beyond the woven vamp.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              108,
+              560,
+              190,
+              624
+            ],
+            "marker": [
+              148,
+              584
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              102,
+              478,
+              262,
+              706
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              690,
+              68,
+              862,
+              240
+            ],
+            "marker": [
+              768,
+              142
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              681,
+              19,
+              871,
+              290
+            ],
+            "crop_garment": 0.618
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "Continuous slingback heel strap and woven instep with no laces, buckles, or fastenings.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              472,
+              391,
+              596,
+              545
+            ],
+            "marker": [
+              546,
+              468
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              448,
+              369,
+              609,
+              599
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "woven-leather-upper",
+        "kind": "upper",
+        "label": "Woven leather upper",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow leather strips plaited in a tight open lattice across the forefoot and sides.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              182,
+              353,
+              512,
+              634
+            ],
+            "marker": [
+              355,
+              480
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              219,
+              270,
+              519,
+              697
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              693,
+              202,
+              873,
+              712
+            ],
+            "marker": [
+              782,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              556,
+              224,
+              882,
+              688
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "espadrille",
+        "tells": [
+          {
+            "feature": "open woven leather upper instead of a closed canvas upper",
+            "component_id": "woven-leather-upper",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              693,
+              202,
+              873,
+              712
+            ],
+            "marker": [
+              782,
+              345
+            ],
+            "crop": [
+              556,
+              224,
+              882,
+              688
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "footbed-sandal/many narrow woven leather strips instead of two or three wide straps"
+            ]
+          },
+          {
+            "feature": "tire-rubber sole instead of braided jute rope",
+            "component_id": "tire-tread-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              108,
+              604,
+              607,
+              682
+            ],
+            "marker": [
+              305,
+              658
+            ],
+            "crop": [
+              276,
+              529,
+              436,
+              757
+            ],
+            "crop_garment": 0.638
+          }
+        ]
+      },
+      {
+        "garment_id": "footbed-sandal",
+        "tells": [
+          {
+            "feature": "many narrow woven leather strips instead of two or three wide straps",
+            "component_id": "woven-leather-upper",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              693,
+              202,
+              873,
+              712
+            ],
+            "marker": [
+              782,
+              345
+            ],
+            "crop": [
+              556,
+              224,
+              882,
+              688
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "espadrille/open woven leather upper instead of a closed canvas upper"
+            ]
+          },
+          {
+            "feature": "thin flat sole instead of a thick contoured cork footbed",
+            "component_id": "tire-tread-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              108,
+              565,
+              607,
+              682
+            ],
+            "marker": [
+              360,
+              648
+            ],
+            "crop": [
+              253,
+              471,
+              467,
+              776
+            ],
+            "crop_garment": 0.665
+          },
+          {
+            "feature": "strap around the heel",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              472,
+              391,
+              596,
+              545
+            ],
+            "marker": [
+              546,
+              468
+            ],
+            "crop": [
+              448,
+              369,
+              609,
+              599
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 92.4,
+      "usage": {
+        "prompt": 4191,
+        "output": 962,
+        "thinking": 11670
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "All the woven leather strips, the heel strap and the leather footbed in natural tan vegetable-tanned leather. The thin outsole is cut from a car tire: black tire rubber, visible only as the sole edge and tread. No hardware. The weave follows the strip lines already in the drawing, kept even and regular.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Get the tire-soled version in natural tan leather"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with natural tan"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "The sole is cut from an old car tire and held to the leather with nails."
+      },
+      {
+        "field": "components.json:tire-tread-sole",
+        "quote": "Flat outsole cut from a used car tire"
+      }
+    ]
+  }
+}

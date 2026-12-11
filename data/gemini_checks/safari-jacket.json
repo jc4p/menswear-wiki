@@ -1,0 +1,43 @@
+{
+  "garment_id": "safari-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:21:31+00:00",
+  "seconds": 63.5,
+  "usage": {
+    "prompt": 959,
+    "output": 1705,
+    "thinking": 4374
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "The Oxford English Dictionary confirms 'safari suit' is first recorded in 1935 (Lowell Sun) and 'safari jacket' in 1938, and Library of Congress letters (via the Theodore Roosevelt Center) confirm Abercrombie & Fitch supplied gear for Roosevelt's 1909 African expedition. However, no primary source corroborates the later Willis & Geiger brand claim that Ben Willis designed Roosevelt's 1909 safari clothing, and British Boer War (1899-1902) khaki drill tunics (e.g., Australian War Memorial REL28371.001) generally lacked integrated cloth belts and four pleated pockets, which crystallized in early 20th-century expedition and interwar tropical bush jackets.",
+      "suggested_text": "Light khaki drill tunics with shoulder straps and pleated chest pockets were British tropical uniform by the Boer War (1899-1902), while Anglo-Indian hunters wore multi-pocket cotton shooting jackets for 'shikar' by 1860. Civilian safari dress took shape as British and American outfitters equipped African hunting trips—Abercrombie & Fitch helped outfit Theodore Roosevelt's 1909-10 expedition (later Willis & Geiger brand lore also credits Ben Willis, though primary records do not confirm this). The OED first records 'safari suit' in 1935 and 'safari jacket' in 1938. There is no single originator, and outfitters still make safari jackets for field use, so the end year is left open.",
+      "evidence": [
+        {
+          "title": "Oxford English Dictionary — 'safari suit, n.'",
+          "url": "https://www.oed.com/dictionary/safari-suit_n",
+          "kind": "book",
+          "says": "Earliest recorded use of 'safari suit' is 1935 in the Lowell (Massachusetts) Sun; nearby entry lists 'safari jacket, n.' from 1938."
+        },
+        {
+          "title": "Theodore Roosevelt Center (Library of Congress Manuscript Division) — Abercrombie & Fitch correspondence",
+          "url": "https://www.theodorerooseveltcenter.org/subject/abercrombie-fitch/",
+          "kind": "archive",
+          "says": "January 1909 letters between Ezra H. Fitch and Theodore Roosevelt document Abercrombie & Fitch supplying expedition gear (such as hunting boots and a snake outfit) for his 1909 African safari, without mention of Ben Willis."
+        },
+        {
+          "title": "Australian War Memorial — Khaki drill service dress tunic: British Army (REL28371.001)",
+          "url": "https://collection.awm.gov.au/C397896",
+          "kind": "museum",
+          "says": "Catalogs a British Army khaki drill service dress tunic worn during the Second Boer War (1899-1902)."
+        }
+      ]
+    }
+  ]
+}

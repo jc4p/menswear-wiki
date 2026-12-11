@@ -1,0 +1,542 @@
+{
+  "garment_id": "wallabee",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: square moc toe with raised U seam, 2 eyelet pairs, wraparound suede upper, thick flat crepe wedge sole",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          124,
+          294,
+          599,
+          709
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          676,
+          69,
+          871,
+          933
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte, napped beige suede texture shown across the upper in the coloured drawing.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              365,
+              462,
+              472,
+              598
+            ],
+            "marker": [
+              420,
+              528
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              338,
+              416,
+              498,
+              644
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "moccasin-construction",
+        "kind": "construction",
+        "label": "Moccasin construction",
+        "visible": true,
+        "status": "global",
+        "reason": "Lower leather wraps up from the sole to meet a stitched top apron that continues into the tongue.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              195,
+              480,
+              352,
+              628
+            ],
+            "marker": [
+              290,
+              580
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              171,
+              409,
+              376,
+              699
+            ],
+            "crop_garment": 0.808
+          }
+        ]
+      },
+      {
+        "id": "crepe-sole",
+        "kind": "sole",
+        "label": "Crepe sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Crinkled, honey-beige natural crepe rubber sole texture with a rippled underside.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              255,
+              615,
+              395,
+              696
+            ],
+            "marker": [
+              330,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              132,
+              574,
+              587,
+              693
+            ],
+            "refined": true,
+            "crop": [
+              245,
+              542,
+              405,
+              769
+            ],
+            "crop_garment": 0.662
+          }
+        ]
+      },
+      {
+        "id": "wedge-sole",
+        "kind": "sole",
+        "label": "Wedge sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Continuous flat wedge sole running from toe to heel with no separate heel block.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              425,
+              572,
+              589,
+              689
+            ],
+            "marker": [
+              515,
+              635
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              132,
+              574,
+              587,
+              693
+            ],
+            "refined": true,
+            "crop": [
+              400,
+              479,
+              614,
+              782
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      },
+      {
+        "id": "moc-toe",
+        "kind": "toe",
+        "label": "Moc toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Raised U-shaped stitched seam framing a flat, squared toe apron.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              138,
+              435,
+              348,
+              569
+            ],
+            "marker": [
+              225,
+              548
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              121,
+              328,
+              365,
+              676
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              114,
+              842,
+              470
+            ],
+            "marker": [
+              760,
+              128
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              657,
+              70,
+              885,
+              394
+            ],
+            "crop_garment": 0.615
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Two pairs of plain eyelets with flat crossed laces and no speed hooks.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              318,
+              360,
+              386,
+              475
+            ],
+            "marker": [
+              376,
+              414
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              320,
+              340,
+              386,
+              473
+            ],
+            "refined": true,
+            "crop": [
+              272,
+              304,
+              432,
+              531
+            ],
+            "crop_garment": 0.686
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              705,
+              450,
+              834,
+              548
+            ],
+            "marker": [
+              768,
+              486
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              706,
+              452,
+              833,
+              550
+            ],
+            "refined": true,
+            "crop": [
+              686,
+              380,
+              853,
+              618
+            ],
+            "crop_garment": 0.914
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth tan leather lining visible along the inner collar and footbed.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              396,
+              340,
+              566,
+              422
+            ],
+            "marker": [
+              480,
+              398
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              400,
+              288,
+              560,
+              516
+            ],
+            "crop_garment": 0.614
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              716,
+              572,
+              822,
+              882
+            ],
+            "marker": [
+              772,
+              730
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              673,
+              593,
+              865,
+              867
+            ],
+            "crop_garment": 0.693
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "desert-boot",
+        "tells": [
+          {
+            "feature": "Raised U-shaped moccasin seam around a square, flat toe",
+            "component_id": "moc-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              114,
+              842,
+              470
+            ],
+            "marker": [
+              760,
+              128
+            ],
+            "crop": [
+              657,
+              70,
+              885,
+              394
+            ],
+            "crop_garment": 0.615,
+            "crop_shared_with": [
+              "chukka-boot/Raised U-shaped moc seam around a square toe"
+            ]
+          },
+          {
+            "feature": "Top apron piece continuing seamlessly up as the tongue",
+            "component_id": "moccasin-construction",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              435,
+              812,
+              598
+            ],
+            "marker": [
+              768,
+              545
+            ],
+            "crop": [
+              688,
+              403,
+              848,
+              630
+            ],
+            "crop_garment": 0.925,
+            "crop_shared_with": [
+              "chukka-boot/Top piece running up into the tongue"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "chukka-boot",
+        "tells": [
+          {
+            "feature": "Raised U-shaped moc seam around a square toe",
+            "component_id": "moc-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              114,
+              842,
+              470
+            ],
+            "marker": [
+              760,
+              128
+            ],
+            "crop": [
+              657,
+              70,
+              885,
+              394
+            ],
+            "crop_garment": 0.615,
+            "crop_shared_with": [
+              "desert-boot/Raised U-shaped moccasin seam around a square, flat toe"
+            ]
+          },
+          {
+            "feature": "Top piece running up into the tongue",
+            "component_id": "moccasin-construction",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              435,
+              812,
+              598
+            ],
+            "marker": [
+              768,
+              545
+            ],
+            "crop": [
+              688,
+              403,
+              848,
+              630
+            ],
+            "crop_garment": 0.925,
+            "crop_shared_with": [
+              "desert-boot/Top apron piece continuing seamlessly up as the tongue"
+            ]
+          },
+          {
+            "feature": "Flat crepe wedge sole with no separate heel",
+            "component_id": "wedge-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              132,
+              574,
+              587,
+              693
+            ],
+            "marker": [
+              515,
+              635
+            ],
+            "crop": [
+              337,
+              479,
+              554,
+              788
+            ],
+            "crop_garment": 0.68
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 83.6,
+      "usage": {
+        "prompt": 4305,
+        "output": 1050,
+        "thinking": 10532
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole suede upper (vamp, raised moc-toe apron and quarters) in sand suede, one even light colour. The thick flat crepe sole natural crepe, a pale honey/gum tone, reading as one piece with the sand upper. Laces as drawn, neutral. Leather lining visible only inside the shoe opening in the top view: neutral, as drawn.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with sand suede."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "sits with the natural crepe as one piece"
+      },
+      {
+        "field": "summary",
+        "quote": "a thick, flat crepe sole"
+      }
+    ]
+  }
+}

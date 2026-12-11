@@ -1,0 +1,69 @@
+{
+  "garment_id": "camp-collar-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:38:08+00:00",
+  "seconds": 76.3,
+  "usage": {
+    "prompt": 1240,
+    "output": 2877,
+    "thinking": 5013
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The National Park Service (Harry S Truman National Historic Site) confirms that short-sleeved sport shirts became popular in the US in the 1930s alongside knit polos and T-shirts, spread coast-to-coast after WWII by 1950 (citing a 1947 Aldens catalog and a February 1953 Good Housekeeping description of convertible-collar sport shirts), which refutes retailer claims of a post-1959 origin. Merriam-Webster dates the first known use of 'camp shirt' to 1977; while older editions defined it as a woman's shirt, the current dictionary defines it gender-neutrally as 'a usually short-sleeved shirt having a notched collar and often patch pockets.'",
+      "suggested_text": "The short-sleeved sport shirt with a soft, convertible collar that could be worn open became popular in America in the 1930s, alongside the knit polo and the T-shirt, and spread nationwide after the Second World War. It was a standard summer shirt from the 1950s into the 1980s, faded in the 1990s and 2000s, and came back strongly from about 2016. The name 'camp shirt' is later: Merriam-Webster dates its first known use to 1977, defining it as a usually short-sleeved shirt with a notched collar and often patch pockets (earlier editions specified a woman's shirt).",
+      "evidence": [
+        {
+          "title": "History of the Sport Shirt - Harry S Truman National Historic Site (U.S. National Park Service)",
+          "url": "https://www.nps.gov/hstr/learn/historyculture/the-casual-sport-shirt.htm",
+          "kind": "museum",
+          "says": "Dates the rise of the short-sleeved sport shirt to the 1930s alongside the knit polo and crew-neck T-shirt, notes coast-to-coast adoption by 1950 after WWII, cites a 1947 Aldens catalog ad, and quotes Feb. 1953 Good Housekeeping on loose, straight-cut sport shirts with unstiffened convertible collars."
+        },
+        {
+          "title": "CAMP SHIRT Definition & Meaning - Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/camp%20shirt",
+          "kind": "book",
+          "says": "Defines 'camp shirt' as 'a usually short-sleeved shirt having a notched collar and often patch pockets' and gives its First Known Use as 1977."
+        },
+        {
+          "title": "The Fairchild Books Dictionary of Fashion",
+          "url": "https://dokumen.pub/the-fairchild-books-dictionary-of-fashion-9781501365287-9781501366697.html",
+          "kind": "book",
+          "says": "Defines 'camp shirt' as a 'Conventional front-buttoned shirt with a convertible collar, usually made of woven cotton or cotton blends.'"
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "National Park Service records (citing Good Housekeeping, 1953, and cataloging President Truman's 1946–52 Key West sport shirts from numerous makers such as Manhattan Shirt Co., Royal Palm Sportswear, Mal Marshall, and Kamehameha) confirm the style emerged from 1930s–50s American ready-to-wear convertible-collar sport shirts with no single inventor. HistoryMiami Museum's exhibition 'The Guayabera: A Shirt's Story' defines the guayabera instead by its four front pockets and vertical pleats or embroidery, confirming that popular menswear writeups conflating the two and dating the camp shirt to late-1950s Cuban migration get the chronology wrong.",
+      "suggested_text": "No single maker. It grew out of American ready-to-wear sport shirts of the 1930s–50s: loose, straight-cut shirts with no stiffening in the collar, which could be worn spread open at the neck or buttoned up with a tie. Many fashion writeups instead trace it to the guayabera—the untucked, four-pocket, pleated shirt of Cuba, Mexico, and the Caribbean (with contested historical ties to the Philippines)—carried to Miami and New York by Cuban emigrants. That association helps explain the British name 'Cuban collar' but not the timing, since American convertible-collar sport shirts were already widespread by 1950.",
+      "evidence": [
+        {
+          "title": "History of the Sport Shirt - Harry S Truman National Historic Site (U.S. National Park Service)",
+          "url": "https://www.nps.gov/hstr/learn/historyculture/the-casual-sport-shirt.htm",
+          "kind": "museum",
+          "says": "Quotes February 1953 Good Housekeeping describing the man's sport shirt as 'any shirt that is loose cut and straight; in most instances it has no stiffening in the collar,' featuring 'a convertible collar that could be worn spread open at the neck or buttoned and worn with a tie.'"
+        },
+        {
+          "title": "Sport Shirt Gallery - Harry S Truman National Historic Site (U.S. National Park Service)",
+          "url": "https://home.nps.gov/hstr/learn/historyculture/sport-shirt-gallery.htm",
+          "kind": "museum",
+          "says": "Documents dozens of 1940s–early 1950s convertible-collar sport shirts worn by President Truman from varied American makers including Royal Palm Sportswear, Mal Marshall, Hylo Sportswear, Tulane Sportswear, Kamehameha, and Manhattan Shirt Co."
+        },
+        {
+          "title": "The Guayabera: A Shirt's Story - HistoryMiami Museum",
+          "url": "https://museumofmiami.org/exhibition/the-guayabera/",
+          "kind": "museum",
+          "says": "Defines the guayabera as a traditional Latin American and Caribbean men's shirt 'distinguished by its four front pockets and two vertical stripes of pleating and/or embroidery,' tracing its contested origins across Cuba, Mexico, and the United States."
+        }
+      ]
+    }
+  ]
+}

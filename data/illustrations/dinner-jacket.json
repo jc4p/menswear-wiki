@@ -1,0 +1,642 @@
+{
+  "garment_id": "dinner-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic single-breasted, one-button version with peak lapels faced in silk.",
+  "edits": [
+    "On the front view, the lapel on the viewer's LEFT side is plain white. Fill that left peak lapel with the same fine diagonal hatch lines already on the right peak lapel, so both lapels look like silk facings. Leave the collar, body and back view unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: SB 1-button; peak lapels with silk hatch on both facings (fixed: left was unhatched); jetted hip pockets; welt breast pocket; ventless back; 4 cuff buttons.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9963
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          33,
+          137,
+          484,
+          863
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          517,
+          137,
+          965,
+          863
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "one-button-front",
+        "kind": "closure",
+        "label": "One-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-breasted front fastened with one button and buttonhole at the waist.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              555,
+              280,
+              583
+            ],
+            "marker": [
+              261,
+              569
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              185,
+              484,
+              345,
+              654
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a single-breasted one-button front rather than a double-breasted overlap.",
+        "placements": []
+      },
+      {
+        "id": "link-button-front",
+        "kind": "closure",
+        "label": "Link-button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a standard sewn-on single button fastening rather than a link-button closure.",
+        "placements": []
+      },
+      {
+        "id": "jetted-pockets",
+        "kind": "pocket",
+        "label": "Jetted pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Two hip pockets finished as narrow piped slits with no flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              318,
+              624,
+              380,
+              647
+            ],
+            "marker": [
+              349,
+              635
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              269,
+              550,
+              429,
+              721
+            ],
+            "crop_garment": 0.902
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Straight stitched welt pocket on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              316,
+              354,
+              371,
+              391
+            ],
+            "marker": [
+              344,
+              372
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              264,
+              287,
+              424,
+              458
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "wool-barathea",
+        "kind": "fabric",
+        "label": "Wool barathea",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              675,
+              220,
+              785
+            ],
+            "marker": [
+              180,
+              730
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              100,
+              645,
+              260,
+              815
+            ],
+            "crop_garment": 0.909,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-barathea / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              675,
+              220,
+              785
+            ],
+            "marker": [
+              180,
+              730
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              100,
+              645,
+              260,
+              815
+            ],
+            "crop_garment": 0.909,
+            "crop_shared_with": [
+              "wool-barathea"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-barathea"
+        ]
+      },
+      {
+        "id": "shawl-lapels",
+        "kind": "lapel",
+        "label": "Shawl lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows pointed peak lapels rather than rounded shawl lapels.",
+        "placements": []
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide lapels sweeping upward and outward to sharp peaks toward the shoulders.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              223,
+              358,
+              555
+            ],
+            "marker": [
+              338,
+              256
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              250,
+              224,
+              357,
+              553
+            ],
+            "refined": true,
+            "crop": [
+              162,
+              202,
+              445,
+              504
+            ],
+            "crop_garment": 0.944
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows peak lapels rather than notched lapels.",
+        "placements": []
+      },
+      {
+        "id": "silk-faced-lapels",
+        "kind": "lapel",
+        "label": "Silk-faced lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Fine diagonal hatching and sheen indicating silk facings covering both lapels.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              223,
+              259,
+              532
+            ],
+            "marker": [
+              212,
+              350
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              160,
+              224,
+              258,
+              530
+            ],
+            "refined": true,
+            "crop": [
+              98,
+              254,
+              320,
+              489
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Back hem breaks into two stepped slits at the side-back seams rather than an unbroken hem.",
+        "placements": []
+      },
+      {
+        "id": "side-vents",
+        "kind": "vent",
+        "label": "Side vents",
+        "visible": true,
+        "status": "local",
+        "reason": "Two slits stepping the back hem at the side-back seams over each hip.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              842,
+              700,
+              866,
+              845
+            ],
+            "marker": [
+              853,
+              810
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              774,
+              687,
+              934,
+              858
+            ],
+            "crop_garment": 0.776
+          }
+        ]
+      },
+      {
+        "id": "silk-covered-buttons",
+        "kind": "detail",
+        "label": "Silk-covered buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Matching dark silk-covered buttons on the sleeve cuffs and front closure.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              458,
+              714,
+              475,
+              774
+            ],
+            "marker": [
+              469,
+              737
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              401,
+              643,
+              561,
+              814
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              536,
+              716,
+              558,
+              776
+            ],
+            "marker": [
+              550,
+              738
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              482,
+              645,
+              642,
+              816
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "tailcoat",
+        "tells": [
+          {
+            "feature": "Whole back ending at the hip rather than split into two long tails",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              604,
+              600,
+              879,
+              849
+            ],
+            "marker": [
+              700,
+              770
+            ],
+            "crop": [
+              563,
+              534,
+              920,
+              915
+            ],
+            "crop_garment": 0.731,
+            "crop_shared_with": [
+              "mess-jacket/Hip-length hem covering the seat rather than stopping at the waist"
+            ]
+          },
+          {
+            "feature": "Front cut to button closed at the waist rather than cut away and worn open",
+            "component_id": "one-button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              555,
+              280,
+              583
+            ],
+            "marker": [
+              261,
+              569
+            ],
+            "crop": [
+              185,
+              484,
+              345,
+              654
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "mess-jacket",
+        "tells": [
+          {
+            "feature": "Hip-length hem covering the seat rather than stopping at the waist",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              604,
+              700,
+              879,
+              849
+            ],
+            "marker": [
+              700,
+              810
+            ],
+            "crop": [
+              563,
+              586,
+              920,
+              968
+            ],
+            "crop_garment": 0.604,
+            "crop_shared_with": [
+              "tailcoat/Whole back ending at the hip rather than split into two long tails"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "smoking-jacket",
+        "tells": [
+          {
+            "feature": "Silk facing confined to the lapels rather than contrasting trim on the collar and cuffs",
+            "component_id": "silk-faced-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              224,
+              258,
+              530
+            ],
+            "marker": [
+              212,
+              350
+            ],
+            "crop": [
+              82,
+              239,
+              336,
+              511
+            ],
+            "crop_garment": 0.984,
+            "crop_shared_with": [
+              "white-dinner-jacket/Contrasting silk-faced lapels rather than self-faced lapels"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "white-dinner-jacket",
+        "tells": [
+          {
+            "feature": "Contrasting silk-faced lapels rather than self-faced lapels",
+            "component_id": "silk-faced-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              160,
+              224,
+              258,
+              530
+            ],
+            "marker": [
+              212,
+              350
+            ],
+            "crop": [
+              82,
+              239,
+              336,
+              511
+            ],
+            "crop_garment": 0.984,
+            "crop_shared_with": [
+              "smoking-jacket/Silk facing confined to the lapels rather than contrasting trim on the collar and cuffs"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 123.1,
+      "usage": {
+        "prompt": 4551,
+        "output": 1270,
+        "thinking": 17446
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Midnight blue wool barathea jacket body, sleeves, collar and back. The hatched lapel facings are black silk grosgrain or low-sheen satin, smooth with a slight sheen against the matte barathea. All the buttons (front and cuffs) are black, covered in the same black silk. The jetted pocket edges are self-fabric, the same midnight blue as the body.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "The one to own is single-breasted midnight blue barathea with a shawl collar or peak lapels in grosgrain or low-sheen satin"
+      },
+      {
+        "field": "summary",
+        "quote": "black or midnight blue wool with silk on the lapels and buttons"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Midnight blue instead of black. It is the better colour"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "Silk-faced lapels and silk-covered buttons"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[1] (midnight blue): facings",
+        "quote": "With a midnight-blue dinner suit, facings are typically black.",
+        "source": "dinner-jacket-btg-classic",
+        "title": "Classic Tuxedo – Dinner Suits (The Black Tie Guide)",
+        "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/classic/tuxedo-dinner-suit/"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[1] (midnight blue): buttons",
+        "quote": "All of the jacket’s buttons can be plain black or covered in the lapel’s facing.",
+        "source": "dinner-jacket-btg-classic",
+        "title": "Classic Tuxedo – Dinner Suits (The Black Tie Guide)",
+        "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/classic/tuxedo-dinner-suit/"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[1] (midnight blue): pocket jets",
+        "quote": "Besom welts can be of self-fabric or trimmed with the lapel’s silk facing",
+        "source": "dinner-jacket-btg-classic",
+        "title": "Classic Tuxedo – Dinner Suits (The Black Tie Guide)",
+        "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/classic/tuxedo-dinner-suit/"
+      }
+    ]
+  }
+}

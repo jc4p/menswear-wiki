@@ -1,0 +1,476 @@
+{
+  "id": "sport-sandal",
+  "name": "Sport Sandal",
+  "aka": [
+    "strap sandal",
+    "river sandal",
+    "hiking sandal",
+    "utility sandal"
+  ],
+  "category": "footwear",
+  "type": "sandals",
+  "lineage": [
+    "outdoor",
+    "sandal"
+  ],
+  "style_tags": [
+    "gorpcore",
+    "hippie",
+    "streetwear",
+    "sportswear"
+  ],
+  "length": "low",
+  "formality": 1,
+  "summary": "An open sandal held on by flat nylon straps over the toes, across the instep and around the heel, on a thick, treaded rubber sole. Built for river guides, it looks best when it is still plainly a piece of gear: dark webbing, a real heel strap, and worn with shorts or cropped, roomy trousers, never with anything tailored.",
+  "era": {
+    "start_year": 1984,
+    "end_year": null,
+    "text": "Mark Thatcher, a Grand Canyon river guide, filed a patent for his strapped sport sandal in December 1983 and began selling it as Teva in 1984. Deckers made and sold Teva under licence from 1985 and bought the Teva patents and trademarks outright in November 2002. Teva and many other makers still sell sport sandals, so the type has never stopped.",
+    "sources": [
+      "patent-us4584782",
+      "deckers-10k-2003",
+      "dkc-teva-tbt",
+      "crimson-1992",
+      "company-histories-deckers"
+    ],
+    "confidence": "primary",
+    "note": "The dates mark different steps rather than a real dispute. The Harvard Crimson (1992) says Tevas were 'invented in 1982', and the International Directory of Company Histories puts Thatcher's first idea in his 1982 guiding season. US patent 4,584,782 was filed on 12 December 1983 and granted in 1986. Deckers' news site dates the brand's start to 1984. The licence (1985) and the November 2002 purchase come from Deckers' 10-K for 2003."
+  },
+  "origin": {
+    "text": "Mark Thatcher, a geophysicist working as a rafting guide on the Colorado River through the Grand Canyon, saw that the guides' flip-flops slid off their feet in mud and water, while tennis shoes got waterlogged and heavy. He fitted a flip-flop with a Velcro wristwatch band and added a nylon strap around the back of the heel to hold it in place, then patented the design. He called it Teva, Hebrew for 'nature'. A shoe company, California Pacific, made the first pairs and then claimed the business as its own; Thatcher won the court case in 1985 and licensed the sandal to Deckers, a California sandal maker. In 1989 Mark Paigen, a river guide in Paonia, Colorado, began selling his own version, first called Gecko and then Chaco, which used a single strap that pulls through the sole in place of Velcro.",
+    "sources": [
+      "dkc-teva-tbt",
+      "company-histories-deckers",
+      "deckers-10k-2003",
+      "aspen-chaco"
+    ],
+    "confidence": "secondary",
+    "note": "DKC News is Deckers' corporate news site. The 1985 licence and Deckers' start as a Carpinteria, California sandal maker come from Deckers' 10-K for 2003."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Whitewater rafting and river guiding: a sandal that stays on the foot in mud and water, and stays light and quick-drying where tennis shoes got heavy when wet.",
+    "sources": [
+      "dkc-teva-tbt",
+      "company-histories-deckers",
+      "aspen-chaco"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 55,
+    "max_f": 100,
+    "note": "A hot-weather shoe, best from about 65 °F up. Down to about 55 °F, wear it with thick wool or hiking socks, which the heel strap and open toe allow. Rain and puddles don't hurt it, since the webbing and rubber drain and dry fast, but cold rain makes bare toes miserable. Not for snow."
+  },
+  "components": {
+    "fabric": [
+      "nylon-webbing"
+    ],
+    "construction": [
+      "cemented-sole"
+    ],
+    "sole": [
+      "sport-sandal-sole",
+      "contoured-footbed"
+    ],
+    "upper": [
+      "open-strap-upper"
+    ],
+    "lacing": [
+      "hook-and-loop-straps"
+    ],
+    "lining": []
+  },
+  "variants": [
+    {
+      "name": "Original Velcro strap sandal (Teva Original Universal)",
+      "years": "1984-present",
+      "differences": "A flat flip-flop-style sole held on by nylon straps closed with Velcro, including one around the heel. Deckers developed its Universal Strapping System in 1986, and by the early 1990s the soles had gained cushioned midsoles and grippier rubber.",
+      "sources": [
+        "dkc-teva-tbt",
+        "deckers-10k-2003",
+        "company-histories-deckers",
+        "glossy-2016"
+      ],
+      "confidence": "secondary",
+      "short_name": "Original Velcro strap",
+      "swatch": []
+    },
+    {
+      "name": "Pull-through strap sandal (Chaco Z/1, Z/2)",
+      "years": "1989-present",
+      "differences": "The webbing runs through the sole and tightens underfoot, so a single buckle adjusts the fit instead of Velcro. The contoured polyurethane footbed is glued to the sole, which lets Chacos be resoled.",
+      "sources": [
+        "aspen-chaco"
+      ],
+      "confidence": "secondary",
+      "short_name": "Pull-through strap",
+      "swatch": []
+    },
+    {
+      "name": "Fashion sport sandal (Suicoke and designer versions)",
+      "years": "2010s-present",
+      "differences": "Strappy sandals on a Vibram Morflex sole with a ridged EVA footbed, in neutral colours and streetwear collaborations. Sold as a fashion shoe rather than for the river.",
+      "sources": [
+        "hypebeast-suicoke"
+      ],
+      "confidence": "secondary",
+      "short_name": "Fashion sport sandal",
+      "swatch": []
+    },
+    {
+      "name": "Closed-toe hybrid (Keen Newport)",
+      "years": "2003-present",
+      "differences": "Covers the toes to protect them on boats and trails and closes with a bungee lace instead of Velcro or a buckle. Looks halfway to a shoe.",
+      "sources": [
+        "keen-newport-20"
+      ],
+      "confidence": "primary",
+      "note": "Keen's own account of the Newport's 2003 launch.",
+      "short_name": "Closed-toe hybrid",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1980s-1990s",
+      "scene": "US college campuses and the neo-hippie look",
+      "text": "By 1991 the sport sandal was the latest footwear craze in America, popular on college campuses, and people began wearing them with socks in cooler weather. Nike, Reebok, K-Swiss, Merrell and Timberland all brought out their own. In Harvard Square in 1992, the Crimson found Tevas on 'rich preppie kids' and on a neo-hippie crowd wearing them with cut-offs, flannels and beads; detractors called them 'Air Jesuses'.",
+      "sources": [
+        "company-histories-deckers",
+        "crimson-1992"
+      ],
+      "confidence": "secondary",
+      "who": "College campuses, neo-hippies",
+      "short": "A campus craze by 1991, worn with socks; Harvard Square's neo-hippies wore them with cut-offs."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Japan: sport sandals with socks",
+      "text": "In 1990s Japan, Teva and Chaco sandals were worn with marled socks. A GO OUT writer remembered this in 2017 as a 1990s trend that men of that age would recall. In 2019 Teva's general manager said that Japan's habit of wearing the sandals with socks had shaped how Teva's American headquarters promoted the shoe. The strapped design has no post between the toes, so socks work with it.",
+      "sources": [
+        "nikkan-spa-2017",
+        "wwdjapan-teva-2019"
+      ],
+      "confidence": "secondary",
+      "note": "A 2026 Teva-sponsored Hypebeast Japan interview with Masafumi Watanabe adds that the look went with JIMMY'Z surf shorts in Ura-Harajuku and guesses that Hiroshi Fujiwara started it. Nothing independent backs those details, so they are left out.",
+      "who": "Japan",
+      "short": "Teva and Chaco worn with marled socks, a habit that later shaped Teva's American marketing."
+    },
+    {
+      "decades": "2010s",
+      "scene": "Menswear blogs, normcore and the runway",
+      "text": "Around 2013 menswear writers noted Tevas being picked up first by Japanese outdoor-gear fans in Daikanyama and then by American menswear enthusiasts. In 2014 Marc Jacobs and Prada showed sport sandals on the runway, Teva launched a collaboration with Opening Ceremony, and the shoe became part of the 'normcore' and 'ugly-chic' wave along with Birkenstocks. By spring 2016 sport-inspired sandals were in shows from Chanel, Burberry and Kenzo, and Lou Dalton sent Tevas with socks down a London menswear runway for Spring/Summer 2017.",
+      "sources": [
+        "acl-teva-comeback",
+        "glossy-2016"
+      ],
+      "confidence": "secondary",
+      "who": "Menswear blogs and runways",
+      "short": "Marc Jacobs and Prada showed sport sandals in 2014; part of normcore and 'ugly-chic'."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Gorpcore and streetwear",
+      "text": "Japan's Suicoke (founded 2006) gave young men a strap sandal on a Vibram sole that read as streetwear rather than a barbecue sandal; in Japan, Merrell, Montbell and Chaco sandals had already been fashion for years. In the 2020s Teva leaned into gorpcore through streetwear collaborations, including a reworking of the Wraptor, an early-2000s model.",
+      "sources": [
+        "hypebeast-suicoke",
+        "glossy-2025"
+      ],
+      "confidence": "secondary",
+      "who": "Suicoke and gorpcore",
+      "short": "Suicoke's Vibram-soled strap sandal read as streetwear; Teva leaned into gorpcore collaborations."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "flip-flop",
+      "relation": "derived_from",
+      "note": "The first Teva was a flip-flop fitted with a Velcro watchband and a nylon strap around the heel to stop it coming off in the river.",
+      "sources": [
+        "dkc-teva-tbt",
+        "company-histories-deckers"
+      ]
+    },
+    {
+      "garment_id": "footbed-sandal",
+      "relation": "sibling",
+      "note": "The other chunky casual sandal of the early 1990s and of the 2010s 'ugly shoe' revival; the two rose in fashion together.",
+      "sources": [
+        "crimson-1992",
+        "glossy-2016"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "footbed-sandal",
+      "how_to_tell_apart": "A footbed sandal (the Birkenstock type) sits on a thick cork sole with fat leather straps. A sport sandal sits on a thick rubber sole and is held on by bright nylon straps, including one around the heel.",
+      "sources": [
+        "crimson-1992",
+        "company-histories-deckers"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Thick cork sole** with fat leather straps and no heel strap.",
+      "tell_component": "contoured-footbed"
+    }
+  ],
+  "notable_makers": [
+    "Teva",
+    "Deckers",
+    "Chaco",
+    "Keen",
+    "Suicoke",
+    "Nike",
+    "Merrell",
+    "Reebok",
+    "Timberland",
+    "K-Swiss",
+    "Montbell"
+  ],
+  "sources": [
+    {
+      "key": "dkc-teva-tbt",
+      "kind": "maker",
+      "title": "TBT: Teva and the Great Outdoors (DKC News, Deckers Brands, 2017)",
+      "url": "https://dkcnews.com/?p=1046"
+    },
+    {
+      "key": "company-histories-deckers",
+      "kind": "book",
+      "title": "Deckers Outdoor Corporation, International Directory of Company Histories vol. 22 (1998), via company-histories.com",
+      "url": "https://company-histories.com/Deckers-Outdoor-Corporation-Company-History.html"
+    },
+    {
+      "key": "crimson-1992",
+      "kind": "archive",
+      "title": "June Shih, 'The Right (Summer) Stuff', The Harvard Crimson, 27 June 1992",
+      "url": "https://www.thecrimson.com/article/1992/6/27/the-right-summer-stuff-pin-cambridge"
+    },
+    {
+      "key": "aspen-chaco",
+      "kind": "writeup",
+      "title": "Tim Mutrie, 'Different by design' (Aspen Times, 2003, interview with Chaco founder Mark Paigen)",
+      "url": "https://www.aspentimes.com/news/different-by-design/"
+    },
+    {
+      "key": "acl-teva-comeback",
+      "kind": "writeup",
+      "title": "Jake Gallagher, 'Open Toed and On The Rise: A Teva Comeback Tale' (A Continuous Lean, 2013)",
+      "url": "https://www.acontinuouslean.com/2013/11/01/open-toed-rise-teva-comeback-tale/"
+    },
+    {
+      "key": "glossy-2016",
+      "kind": "writeup",
+      "title": "Socks and sandals: Why the Teva and Birkenstock trends won't go away (Glossy, 2016)",
+      "url": "https://www.glossy.co/fashion/socks-and-sandals-why-the-teva-and-birkenstock-trends-wont-go-away"
+    },
+    {
+      "key": "glossy-2025",
+      "kind": "writeup",
+      "title": "Teva is banking on streetwear collabs to catch up with sister brands Ugg and Hoka (Glossy, 2025)",
+      "url": "https://www.glossy.co/fashion/teva-is-banking-on-streetwear-collabs-to-catch-up-with-its-sister-brands-ugg-and-hoka/"
+    },
+    {
+      "key": "hypebeast-suicoke",
+      "kind": "writeup",
+      "title": "Jake Silbert, 'Did Suicoke Make Men's Sandals Cool?' (Hypebeast, 2019)",
+      "url": "https://hypebeast.com/2019/8/suicoke-mens-sandals-summer-footwear-influence"
+    },
+    {
+      "key": "patent-us4584782",
+      "kind": "spec",
+      "title": "Mark Thatcher, 'Sport sandal construction', US patent 4,584,782 (filed 12 Dec 1983, granted 29 Apr 1986)",
+      "url": "https://patents.google.com/patent/US4584782A/en"
+    },
+    {
+      "key": "deckers-10k-2003",
+      "kind": "archive",
+      "title": "Deckers Outdoor Corporation, Form 10-K for fiscal 2003 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/910521/000095014804000712/v97221e10vk.htm"
+    },
+    {
+      "key": "nikkan-spa-2017",
+      "kind": "writeup",
+      "title": "'若者の間で“便所サンダル”が流行している理由' (Nikkan SPA!, 23 June 2017, quoting GO OUT writer Yukio Kanai)",
+      "url": "https://nikkan-spa.jp/1351163/2"
+    },
+    {
+      "key": "wwdjapan-teva-2019",
+      "kind": "writeup",
+      "title": "'「テバ」のGMに聞くグランドキャニオンとコラボした理由' (WWDJAPAN, 9 May 2019, interview with Teva GM Anders Bergstrom)",
+      "url": "https://www.wwdjapan.com/articles/855180"
+    },
+    {
+      "key": "keen-newport-20",
+      "kind": "maker",
+      "title": "KEEN Archives: 20 Wild Years of the Newport (KEEN blog)",
+      "url": "https://www.keenfootwear.ca/blogs/keen-blog/20-wild-years-of-the-newport-sandal"
+    },
+    {
+      "key": "middlebury-middkid",
+      "kind": "writeup",
+      "title": "Charlie Keohane, 'The conspicuous consumption behind the MiddKid image' (The Middlebury Campus, 13 May 2021)",
+      "url": "https://www.middleburycampus.com/article/2021/05/the-conspicuous-consumption-behind-the-middkid-image"
+    },
+    {
+      "key": "collegian-granola",
+      "kind": "writeup",
+      "title": "Christian Arndt, 'The ultimate guide to the Colorado granola look' (The Rocky Mountain Collegian, 26 April 2023)",
+      "url": "https://collegian.com/?p=292573"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "On rafting trips through the Grand Canyon, the guides' flip-flops kept sliding off, and tennis shoes got waterlogged and heavy.[^dkc-teva-tbt][^company-histories-deckers] Mark Thatcher, a geophysicist and river guide, took his cue from a Velcro wristwatch band: he fitted one to a flip-flop and added a nylon strap round the back of the heel.[^dkc-teva-tbt][^company-histories-deckers] He patented the design and named it Teva, Hebrew for 'nature'.[^patent-us4584782][^dkc-teva-tbt] The idea dates to 1982 by some accounts; the patent was filed in December 1983 and the brand began in 1984.[^crimson-1992][^company-histories-deckers][^patent-us4584782][^dkc-teva-tbt]\n\nDeckers took it on under licence from 1985.[^deckers-10k-2003][^company-histories-deckers] In 1989 another river guide, Mark Paigen, began selling a version that became Chaco, with one strap pulled through the sole.[^aspen-chaco] By 1991 the sport sandal was a campus craze, copied by the big athletic brands and worn with socks in cool weather.[^company-histories-deckers] In Harvard Square it turned up on preppies and neo-hippies alike.[^crimson-1992]\n\nJapan wore it with socks through the 1990s, a habit that later shaped Teva's own American marketing.[^nikkan-spa-2017][^wwdjapan-teva-2019] Around 2013 it came back through Japanese outdoor-gear fans and American menswear writers, and by 2014 it was on the Marc Jacobs and Prada runways.[^acl-teva-comeback][^glossy-2016] Streetwear and gorpcore have kept it there since.[^hypebeast-suicoke][^glossy-2025]",
+    "fit": "Size it so the whole foot sits on the sole with a thin margin of rubber showing all round. Toes over the front edge or a heel hanging off the back is the most common mistake and it looks cheap at once. Set the instep strap first, then the toe, then the heel, tight enough that the foot doesn't slide downhill or in water but with no webbing cutting into skin.\n\nThe heel strap makes it a sport sandal rather than a slide, so keep it done up, not loose or flipped forward. With socks, let every strap out a notch; a sock bulging between tight straps looks wrong.",
+    "wearing": "Black webbing on a black sole, or olive, brown or grey, goes with everything this shoe should be worn with and looks like equipment; save the bright patterned straps for when everything else is plain. Wear it with shorts that stop just above the knee and have some width, [[gramicci-pants]], [[baker-pants]] or [[army-khaki-chinos]] cut roomy and cropped or rolled above the ankle, and a [[pocket-tee]], [[camp-collar-shirt]] or [[flannel-shirt]]. Narrow trousers make the sole look like a raft, and a full-length hem piling onto the straps looks careless. It never belongs with tailoring or in an office.\n\nBare feet are the best way to wear it. If you add socks, commit: thick wool or ribbed hiking socks, plain or marled, worn up and in a colour close to the trousers. Thin dress socks or no-shows look like an accident. The chunky fashion versions work best all black or tonal under wide trousers. Leather straps throw away the reason the shoe exists; for a smarter summer sandal, wear a [[huarache]] or [[footbed-sandal]] instead.",
+    "keep": [
+      "Flat nylon webbing straps over the toes, across the instep and around the heel.",
+      "A heel strap, done up. Without it the shoe stops looking purposeful.",
+      "A thick, treaded rubber sole, sized so the foot sits fully on it.",
+      "Open sides, so water drains out and the shoe dries fast."
+    ],
+    "fine_to_change": [
+      "Velcro or a single pull-through strap and buckle; either is fine.",
+      "A contoured or padded footbed, or the chunky sole and ridged foam footbed of the fashion versions, best kept tonal.",
+      "Bright or printed webbing, as long as the rest of the outfit stays quiet.",
+      "A toe loop."
+    ],
+    "no_longer": [
+      "Dropping the heel strap for one wide band over the instep makes it a slide.",
+      "A cork footbed with wide leather straps, metal buckles and no heel strap makes it a [[footbed-sandal]].",
+      "A woven leather upper on a flat tyre-rubber or leather sole makes it a [[huarache]].",
+      "Closing in the toes and sides gives you a water shoe or trail sneaker, neither shoe nor sandal."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Sport Sandal",
+      "card_line": "An open nylon-strap sandal on a thick sole, built for river guides.",
+      "hero_mode": "rings",
+      "origin_short": "Grand Canyon river guide Mark Thatcher fitted a flip-flop with a Velcro watch-band strap and a heel strap, so it stayed on in mud and water. He sold it as Teva from 1984.",
+      "wear_short": "It looks best still plainly gear: dark webbing, the heel strap done up, worn with shorts or cropped, roomy trousers. Never with anything tailored.",
+      "formality_note": "Shorts and roomy casual trousers, away from tailoring and the office.",
+      "weather_note": "Best from about 65°F; to 55°F with thick wool socks. Not snow.",
+      "third_fact_note": "An open low sandal: straps over the toes, instep and heel.",
+      "era_note": "A Grand Canyon guide's 1984 Teva, widely copied and sold today.",
+      "fit_rule": "Whole foot on the sole, a thin rubber margin all round, and the heel strap done up.",
+      "wearing_rule": "Shorts or roomy, cropped trousers with a tee or casual shirt. Never with tailoring.",
+      "buying_rule": "Flat nylon webbing, a heel strap and a thick treaded sole; bright webbing needs quiet clothes around it.",
+      "signature": "**Nylon webbing straps**, one round the heel, on a thick treaded sole.",
+      "anatomy": [
+        {
+          "component_id": "hook-and-loop-straps",
+          "label": "Velcro straps",
+          "note": "Adjust with one pull; a single pull-through strap and buckle works too."
+        },
+        {
+          "component_id": "open-strap-upper",
+          "label": "Toe, instep, heel straps",
+          "note": "Separate straps leave the sides open so water drains. The heel strap makes it a sport sandal."
+        },
+        {
+          "component_id": "contoured-footbed",
+          "label": "Contoured footbed",
+          "note": "Polyurethane or EVA, with arch support and a heel cup."
+        },
+        {
+          "component_id": "sport-sandal-sole",
+          "label": "Thick treaded sole",
+          "note": "Rubber tread for grip on wet rock. The whole foot should sit on it."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Thin rubber margin all round",
+          "component_id": "sport-sandal-sole"
+        },
+        {
+          "label": "Heel strap done up",
+          "component_id": "open-strap-upper"
+        },
+        {
+          "label": "Straps firm, not cutting",
+          "component_id": "hook-and-loop-straps"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "Shorts just above the knee with some width; [[gramicci-pants]], [[baker-pants]] or [[army-khaki-chinos]] cut roomy, cropped or rolled above the ankle.",
+          "avoid": "Narrow trousers make the sole look like a raft; full-length hems piling on the straps look careless."
+        },
+        {
+          "slot": "Up top",
+          "works": "A [[pocket-tee]], [[camp-collar-shirt]] or [[flannel-shirt]].",
+          "avoid": "Tailoring, or anything for the office."
+        },
+        {
+          "slot": "Socks",
+          "works": "Bare feet are best. With socks, commit: thick wool or ribbed hiking socks, worn up, close to the trousers' colour.",
+          "avoid": "Thin dress socks or no-shows, which look like an accident."
+        },
+        {
+          "slot": "Colour",
+          "works": "Black webbing on a black sole first, or olive, brown or grey, so it looks like equipment.",
+          "avoid": "Bright patterned straps, unless everything else is plain."
+        },
+        {
+          "slot": "Sole",
+          "works": "The chunky fashion versions work best all black or tonal, under wide trousers."
+        },
+        {
+          "slot": "Dressier",
+          "works": "For a smarter summer sandal, wear a [[huarache]] or [[footbed-sandal]].",
+          "avoid": "Leather straps on a sport sandal, which throw away the reason it exists."
+        }
+      ],
+      "outfit": [
+        "flannel-shirt",
+        "gramicci-pants"
+      ],
+      "variants_tell": "Teva closes with Velcro, Chaco with a pull-through buckle and Keen's closed-toe Newport with a bungee lace.",
+      "timeline_origin": {
+        "who": "Mark Thatcher",
+        "short": "A Grand Canyon river guide straps a flip-flop with Velcro and adds a heel strap: Teva."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Keep the heel strap done up."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "flannel-shirt",
+      "note": "In 1992 the Harvard Crimson found Tevas on Harvard Square's neo-hippies, worn with cut-offs, flannels and beads. A 2023 Colorado State student guide to the 'granola' look still put flannels with Chaco and Teva sandals.",
+      "sources": [
+        "crimson-1992",
+        "collegian-granola"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "fleece-jacket",
+      "note": "Part of the 2020s 'crunchy' campus look: Middlebury's student paper in 2021 listed Tevas and Chacos alongside Patagonia fleeces, and a 2023 Colorado granola-style guide paired Patagonia with the same sandals.",
+      "sources": [
+        "middlebury-middkid",
+        "collegian-granola"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "hooded-sweatshirt",
+      "note": "The 2023 Colorado State guide to the granola look put REI hoodies and sweatpants with Chaco and Teva sandals.",
+      "sources": [
+        "collegian-granola"
+      ],
+      "confidence": "anecdotal"
+    }
+  ]
+}

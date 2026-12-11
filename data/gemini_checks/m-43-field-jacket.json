@@ -1,0 +1,43 @@
+{
+  "garment_id": "m-43-field-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:19:51+00:00",
+  "seconds": 56.9,
+  "usage": {
+    "prompt": 999,
+    "output": 2013,
+    "thinking": 3652
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Official U.S. Army Center of Military History records confirm the M-1943 field jacket was standardized on 12 August 1943 (Erna Risch, The Quartermaster Corps, Vol. I, p. 92) and reached wide European use in late 1944 after ETO command dropped its initial objections (Logistical Support of the Armies, Vol. II). The U.S. Government Publications Monthly Catalog (Dec. 1949) shows Army Spec 6-370 (3 Oct. 1947) was superseded on 29 July 1949 by MIL-J-843 ('Jackets, field, M-1943, MQ-1'), which added liner buttons and was adopted as the M-1950 before the zippered M-1951 (MIL-J-11448, Sept. 1951) replaced it; wartime M-1943 stocks remained in use during the Korean War, though no official final-issue date or canonical Quartermaster confirmation of the 17.5 million wartime production figure was found.",
+      "suggested_text": "Standardized on 12 August 1943 and in wide use in Europe from late 1944. Postwar, Army Spec 6-370 (1947) was superseded in July 1949 by the liner-buttoned M-1943 MQ-1 (MIL-J-843), which was adopted as the M-1950 before the zippered M-1951 (MIL-J-11448, Sept. 1951) replaced it. Wartime M-1943 stocks continued to be issued and worn through the Korean War, which is taken here as the approximate end of issue. Reproductions are still made.",
+      "evidence": [
+        {
+          "title": "Erna Risch, The Quartermaster Corps: Organization, Supply, and Services, Volume I (U.S. Army Center of Military History)",
+          "url": "https://history.army.mil/portals/143/Images/Publications/catalog/10-12.pdf",
+          "kind": "book",
+          "says": "Documents on p. 92 that the M-1943 field jacket replaced five earlier jacket types and was standardized on 12 August 1943."
+        },
+        {
+          "title": "United States Government Publications Monthly Catalog, December 1949 (GovInfo)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-d7b4fef548e9c79c6ab1897b02234c64/pdf/GOVPUB-GP3-d7b4fef548e9c79c6ab1897b02234c64.pdf",
+          "kind": "archive",
+          "says": "Lists MIL-J-843, 'Jackets, field, M-1943, MQ-1; July 29, 1949. Supersedes Army 6-370, Oct. 3, 1947.'"
+        },
+        {
+          "title": "Roland G. Ruppenthal, Logistical Support of the Armies, Vol. II (U.S. Army Center of Military History / HyperWar)",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Logistics2/USA-E-Logistics2-8.html",
+          "kind": "book",
+          "says": "Documents ETO's initial reluctance toward the M-1943 followed by emergency autumn 1944 winter-clothing requisitions and wide field use by winter 1944-45."
+        }
+      ]
+    }
+  ]
+}

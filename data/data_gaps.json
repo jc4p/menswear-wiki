@@ -1,0 +1,468 @@
+{
+  "aloha-shirt": [
+    {
+      "kind": "missing_component",
+      "what": "big all-over print",
+      "detail": "The print is the defining feature (editorial.keep), but no print component exists; rayon is the only cloth component, and it is global."
+    }
+  ],
+  "army-khaki-chinos": [
+    {
+      "kind": "undrawn_part",
+      "what": "high rise and straight leg",
+      "detail": "high-rise and straight-leg are whole-garment shapes, so the defining cut has no marker."
+    }
+  ],
+  "boating-blazer": [
+    {
+      "kind": "undrawn_part",
+      "what": "blazer stripe",
+      "detail": "The bold club stripes define it, but blazer-stripe is a global pattern with no marker."
+    }
+  ],
+  "breton-shirt": [
+    {
+      "kind": "missing_component",
+      "what": "navy-on-white stripes",
+      "detail": "Stripes are the defining feature; components.json has hooped-stripes, but it isn't in this garment's list."
+    }
+  ],
+  "cashmere-stripe-trousers": [
+    {
+      "kind": "undrawn_part",
+      "what": "cashmere stripe",
+      "detail": "cashmere-stripe is a whole-garment cloth pattern, so it has no marker."
+    }
+  ],
+  "chesterfield-coat": [
+    {
+      "kind": "undrawn_part",
+      "what": "no-waist-seam",
+      "detail": "The cut with no waist seam defines the coat but is a global part, so it gets no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "wool-melton",
+      "detail": "Plain, dark, smooth cloth defines it; the cloth is global on the drawing."
+    }
+  ],
+  "corduroy-trousers": [
+    {
+      "kind": "undrawn_part",
+      "what": "corduroy wales",
+      "detail": "corduroy is a whole-garment cloth, so the ribs have no marker; every marker is a generic pocket, loop, fly or hem."
+    }
+  ],
+  "court-sneaker": [
+    {
+      "kind": "undrawn_part",
+      "what": "full-grain-leather",
+      "detail": "The plain white leather upper leads the signature but is a global part with no marker; only the cupsole is marked."
+    }
+  ],
+  "dior-homme-skinny": [
+    {
+      "kind": "undrawn_part",
+      "what": "skinny leg",
+      "detail": "skinny-leg is a whole-garment leg shape, so it has no marker."
+    }
+  ],
+  "down-jacket": [
+    {
+      "kind": "undrawn_part",
+      "what": "sewn-through baffles",
+      "detail": "sewn-through-baffles is global on the drawing, so the puffed rolls that define it have no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "down fill",
+      "detail": "down-fill is global, so the loft has no marker."
+    }
+  ],
+  "drainpipe-trousers": [
+    {
+      "kind": "undrawn_part",
+      "what": "narrow straight leg",
+      "detail": "skinny-leg and straight-leg are whole-garment shapes, so they have no marker; every marker is a generic pocket, loop, fly or hem."
+    }
+  ],
+  "flannel-shirt": [
+    {
+      "kind": "undrawn_part",
+      "what": "brushed check or plaid cloth",
+      "detail": "cotton-flannel and buffalo-check are not_visible and wool-shirting is global, so the nap and plaid have no marker."
+    }
+  ],
+  "flares": [
+    {
+      "kind": "undrawn_part",
+      "what": "flared leg",
+      "detail": "flared-leg is a whole-garment leg shape, so it has no marker."
+    }
+  ],
+  "fleece-jacket": [
+    {
+      "kind": "undrawn_part",
+      "what": "double-faced brushed fleece",
+      "detail": "polyester-fleece is a whole-garment cloth (global), so the defining fabric has no marker."
+    }
+  ],
+  "french-moleskin-trousers": [
+    {
+      "kind": "undrawn_part",
+      "what": "smooth cotton moleskin",
+      "detail": "cotton-moleskin is the whole-garment cloth, so it has no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "high rise and full leg",
+      "detail": "high-rise and wide-leg are whole-garment shapes, so they have no marker."
+    }
+  ],
+  "gingham-shirt": [
+    {
+      "kind": "undrawn_part",
+      "what": "gingham check",
+      "detail": "gingham is a whole-garment pattern, so the defining check has no marker; every marker is a generic collar, pocket, cuff or hem."
+    }
+  ],
+  "grey-flannels": [
+    {
+      "kind": "undrawn_part",
+      "what": "napped grey wool flannel",
+      "detail": "wool-flannel is the whole-garment cloth, so it has no marker."
+    }
+  ],
+  "ivy-flat-front-trousers": [
+    {
+      "kind": "undrawn_part",
+      "what": "flat front",
+      "detail": "flat-front is drawn as a whole-garment waist feature, so it has no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "short, gently tapered leg",
+      "detail": "tapered-leg is a whole-garment leg shape, so it has no marker."
+    }
+  ],
+  "japanese-repro-jeans": [
+    {
+      "kind": "undrawn_part",
+      "what": "selvedge denim cloth",
+      "detail": "selvedge-denim is the whole-garment cloth, so it has no marker; the selvedge-outseam now shows on the turn-ups."
+    }
+  ],
+  "jnco-jeans": [
+    {
+      "kind": "undrawn_part",
+      "what": "wide leg",
+      "detail": "wide-leg is a whole-garment leg shape, so it has no marker."
+    }
+  ],
+  "jodhpurs": [
+    {
+      "kind": "undrawn_part",
+      "what": "flared hip and thigh",
+      "detail": "flared-hip-leg is a whole-garment leg shape, so it has no marker."
+    }
+  ],
+  "jungle-boot": [
+    {
+      "kind": "missing_component",
+      "what": "black leather foot",
+      "detail": "The contrasting black leather foot under the fabric shaft (editorial.keep) has no component."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "screened drain vents",
+      "detail": "screened-drain-vents, 'the mark of a jungle boot', is listed but not drawn."
+    }
+  ],
+  "lee-101-riders": [
+    {
+      "kind": "undrawn_part",
+      "what": "lazy S back-pocket stitch",
+      "detail": "back-pocket-stitching is listed but not drawn, so the defining lazy S has no marker."
+    }
+  ],
+  "leisure-suit": [
+    {
+      "kind": "missing_component",
+      "what": "broad shirt-style collar",
+      "detail": "Summary and keep name the broad collar; the components list only notch-lapels."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "flared leg",
+      "detail": "Matching flared trousers define the suit, but flared-leg is global with no marker."
+    }
+  ],
+  "levis-517": [
+    {
+      "kind": "undrawn_part",
+      "what": "bootcut leg",
+      "detail": "bootcut-leg is a whole-garment leg shape, so it has no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "Orange Tab",
+      "detail": "orange-tab is listed but not drawn."
+    }
+  ],
+  "mackinaw-jacket": [
+    {
+      "kind": "undrawn_part",
+      "what": "thick felted mackinaw cloth",
+      "detail": "mackinaw-cloth is the whole-garment fabric, so it has no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "bold plaid",
+      "detail": "buffalo-check is listed but not drawn; the drawing is a solid dark cloth."
+    }
+  ],
+  "madras-shirt": [
+    {
+      "kind": "undrawn_part",
+      "what": "madras plaid cloth",
+      "detail": "madras is a whole-garment cloth, so the woven plaid that defines the shirt has no marker."
+    }
+  ],
+  "mickey-mouse-boot": [
+    {
+      "kind": "undrawn_part",
+      "what": "all-rubber black upper",
+      "detail": "natural-rubber is whole-garment cloth, so the rubber-from-sole-to-collar upper has no marker."
+    },
+    {
+      "kind": "missing_component",
+      "what": "swollen, bulbous shape",
+      "detail": "The swollen shape is the whole point (summary, editorial.keep) but no component describes it."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "sealed vapor-barrier insulation",
+      "detail": "vapor-barrier-insulation is sealed inside the walls and not drawn."
+    }
+  ],
+  "navy-dungarees": [
+    {
+      "kind": "undrawn_part",
+      "what": "high rise",
+      "detail": "high-rise is a whole-garment component, so it has no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "wide leg",
+      "detail": "wide-leg is a whole-garment leg shape, and flared-leg is not drawn, so neither has a marker."
+    }
+  ],
+  "navy-issue-t-shirt": [
+    {
+      "kind": "undrawn_part",
+      "what": "plain white cotton jersey",
+      "detail": "Only the neck and sleeves are markable; plainness and the white jersey carry the garment."
+    }
+  ],
+  "overshirt": [
+    {
+      "kind": "missing_component",
+      "what": "jacket-weight cloth",
+      "detail": "The cloth's weight is the defining feature (summary, keep), but the listed fabrics are shirt or trouser cloths and none is drawn with a marker."
+    }
+  ],
+  "oxford-bags": [
+    {
+      "kind": "undrawn_part",
+      "what": "very wide straight leg",
+      "detail": "wide-leg is a whole-garment leg shape, so it has no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "high rise",
+      "detail": "high-rise is a whole-garment component, so it has no marker."
+    }
+  ],
+  "pendleton-board-shirt": [
+    {
+      "kind": "undrawn_part",
+      "what": "plaid wool shirting",
+      "detail": "wool-shirting is a whole-garment cloth, so it has no marker."
+    },
+    {
+      "kind": "missing_component",
+      "what": "boxy, jacket-like cut",
+      "detail": "The boxy body is a defining feature (editorial.keep), but no component covers it."
+    }
+  ],
+  "quilted-jacket": [
+    {
+      "kind": "undrawn_part",
+      "what": "diamond quilting",
+      "detail": "diamond-quilted-shell is the whole-garment fabric, so it has no marker; only the cord collar is markable."
+    }
+  ],
+  "sack-suit": [
+    {
+      "kind": "undrawn_part",
+      "what": "undarted front",
+      "detail": "undarted-front is a whole-garment cut, so it has no marker; editorial.keep calls it the feature that makes a sack."
+    }
+  ],
+  "seersucker-suit": [
+    {
+      "kind": "undrawn_part",
+      "what": "puckered stripe",
+      "detail": "seersucker is the whole-garment cloth, so the stripe has no marker."
+    }
+  ],
+  "service-shoe": [
+    {
+      "kind": "undrawn_part",
+      "what": "roughout leather",
+      "detail": "roughout-leather is a whole-garment material, so the defining flesh-out leather has no marker."
+    }
+  ],
+  "sport-coat": [
+    {
+      "kind": "undrawn_part",
+      "what": "rough, textured tweed",
+      "detail": "wool-tweed is the whole-garment cloth, so it has no marker."
+    }
+  ],
+  "stroller": [
+    {
+      "kind": "undrawn_part",
+      "what": "plain black cloth",
+      "detail": "worsted-wool is the whole-garment cloth, so the black has no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "grey striped trousers",
+      "detail": "cashmere-stripe is listed but not drawn."
+    }
+  ],
+  "tattersall-shirt": [
+    {
+      "kind": "undrawn_part",
+      "what": "tattersall-check",
+      "detail": "The check pattern that defines the shirt is global on the drawing, so it gets no marker; the hero leans on the signature line."
+    }
+  ],
+  "teddy-boy-suit": [
+    {
+      "kind": "missing_component",
+      "what": "fingertip-length jacket",
+      "detail": "Length makes this suit (editorial.fit, keep), but no jacket-length component exists."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "drainpipe trousers",
+      "detail": "skinny-leg is a whole-garment leg shape, so it has no marker."
+    }
+  ],
+  "varsity-jacket": [
+    {
+      "kind": "undrawn_part",
+      "what": "wool melton body",
+      "detail": "wool-melton is a whole-garment cloth, so it has no marker."
+    }
+  ],
+  "vintage-knit-polo": [
+    {
+      "kind": "undrawn_part",
+      "what": "fine-gauge-knit",
+      "detail": "The knitted body that sets it apart from a piqué polo is global on the drawing, so it gets no marker."
+    }
+  ],
+  "waffle-thermal": [
+    {
+      "kind": "undrawn_part",
+      "what": "waffle-knit",
+      "detail": "The waffle grid that defines the shirt is global on the drawing, so it gets no marker."
+    }
+  ],
+  "waistcoat": [
+    {
+      "kind": "missing_pairing",
+      "what": "a shoe",
+      "detail": "Neither worn_with nor the wearing links name a shoe, so the outfit is shirt and trousers only."
+    }
+  ],
+  "wellington-boot": [
+    {
+      "kind": "missing_component",
+      "what": "knee-high shaft",
+      "detail": "Height is the point (editorial.keep), but no shaft component exists; only the toe and sole get markers."
+    }
+  ],
+  "white-bucks": [
+    {
+      "kind": "undrawn_part",
+      "what": "napped white buckskin",
+      "detail": "suede-leather is a whole-garment material, so the defining white buckskin has no marker; only the toe, lacing and sole are marked."
+    }
+  ],
+  "windbreaker": [
+    {
+      "kind": "undrawn_part",
+      "what": "thin wind-stopping shell",
+      "detail": "nylon-shell is a whole-garment cloth, so it has no marker."
+    }
+  ],
+  "zoot-suit-trousers": [
+    {
+      "kind": "undrawn_part",
+      "what": "pegged-leg",
+      "detail": "The balloon knee pegged to a tight ankle defines the garment, but pegged-leg is global on the drawing, so it gets no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "high-rise",
+      "detail": "The very high waist is a defining feature, but high-rise is global on the drawing, so it gets no marker."
+    }
+  ],
+  "bermuda-shorts": [
+    {
+      "kind": "missing_component",
+      "what": "hem length above the knee",
+      "detail": "The defining length, just above the knee, is a whole-garment trait with no component to mark."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "straight leg",
+      "detail": "straight-leg is a whole-garment shape, so the trim straight leg has no marker."
+    }
+  ],
+  "board-shorts": [
+    {
+      "kind": "missing_pairing",
+      "what": "flip-flops",
+      "detail": "The wearing text and a cited source name flip-flops as the usual surf shoe, but the dataset has no flip-flop entry."
+    }
+  ],
+  "khaki-drill-shorts": [
+    {
+      "kind": "undrawn_part",
+      "what": "wide leg",
+      "detail": "The defining wide leg is a global cut on the drawing, so it gets no marker."
+    },
+    {
+      "kind": "undrawn_part",
+      "what": "sand cotton drill",
+      "detail": "The drill cloth is global on the drawing; it is listed, not ringed."
+    },
+    {
+      "kind": "missing_component",
+      "what": "knee-length hem position",
+      "detail": "Knee length defines the garment but lives in the length field; no component marks where the hem falls."
+    }
+  ],
+  "linen-trousers": [
+    {
+      "kind": "undrawn_part",
+      "what": "linen cloth and straight leg",
+      "detail": "linen and straight-leg are whole-garment traits, so the defining cloth and cut have no marker."
+    }
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "garment_id": "deck-shoe",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: moc toe U-seam, 2 eyelets per side with open lacing tied at front, rawhide lace running round the collar, flat rubber sole. Siping is on the sole bottom so not visible in these views.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9963
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          71,
+          345,
+          641,
+          661
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          681,
+          102,
+          918,
+          899
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth burnished brown leather upper shown throughout in the coloured view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              340,
+              510,
+              540,
+              595
+            ],
+            "marker": [
+              445,
+              550
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              336,
+              442,
+              544,
+              663
+            ],
+            "crop_garment": 0.889
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper is smooth oil-tanned leather rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper is leather rather than woven cotton canvas",
+        "placements": []
+      },
+      {
+        "id": "moccasin-construction",
+        "kind": "construction",
+        "label": "Moccasin construction",
+        "visible": true,
+        "status": "global",
+        "reason": "wrap-around leather vamp and hand-sewn plug seam typical of moccasin construction",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              90,
+              485,
+              295,
+              605
+            ],
+            "marker": [
+              215,
+              565
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              79,
+              424,
+              306,
+              666
+            ],
+            "crop_garment": 0.655
+          }
+        ]
+      },
+      {
+        "id": "cemented-sole",
+        "kind": "construction",
+        "label": "Cemented sole",
+        "visible": true,
+        "status": "global",
+        "reason": "flat rubber outsole attached cleanly beneath the upper edge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              240,
+              592,
+              465,
+              646
+            ],
+            "marker": [
+              355,
+              612
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              275,
+              534,
+              435,
+              704
+            ],
+            "crop_garment": 0.628
+          }
+        ]
+      },
+      {
+        "id": "siped-sole",
+        "kind": "sole",
+        "label": "Siped sole",
+        "visible": true,
+        "status": "local",
+        "reason": "flat white rubber boat-shoe outsole visible in profile and along the top rim, though underside siping slits are hidden",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              450,
+              562,
+              630,
+              645
+            ],
+            "marker": [
+              545,
+              614
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              81,
+              545,
+              629,
+              648
+            ],
+            "refined": true,
+            "crop": [
+              439,
+              496,
+              641,
+              711
+            ],
+            "crop_garment": 0.617
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              735,
+              112,
+              850,
+              158
+            ],
+            "marker": [
+              795,
+              122
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              691,
+              115,
+              908,
+              886
+            ],
+            "refined": true,
+            "crop": [
+              712,
+              74,
+              872,
+              245
+            ],
+            "crop_garment": 0.61
+          }
+        ]
+      },
+      {
+        "id": "moc-toe",
+        "kind": "toe",
+        "label": "Moc toe",
+        "visible": true,
+        "status": "local",
+        "reason": "raised U-shaped stitched apron seam around the top of the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              102,
+              475,
+              290,
+              539
+            ],
+            "marker": [
+              165,
+              525
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              114,
+              422,
+              274,
+              592
+            ],
+            "crop_garment": 0.713
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              712,
+              148,
+              880,
+              434
+            ],
+            "marker": [
+              726,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              644,
+              133,
+              940,
+              449
+            ],
+            "crop_garment": 0.624
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "two-eyelet leather facing flaps stitched on top of the vamp with an open throat over the tongue",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              362,
+              388,
+              493
+            ],
+            "marker": [
+              328,
+              392
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              274,
+              358,
+              405,
+              558
+            ],
+            "refined": true,
+            "crop": [
+              246,
+              342,
+              406,
+              513
+            ],
+            "crop_garment": 0.693,
+            "primary_reason": "anatomy close-up distinct from siped-sole, moc-toe, rawhide-laces, collar-lacing",
+            "crop_shared_with": [
+              "rawhide-laces"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              388,
+              878,
+              522
+            ],
+            "marker": [
+              796,
+              488
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              705,
+              388,
+              888,
+              572
+            ],
+            "refined": true,
+            "crop": [
+              694,
+              344,
+              902,
+              566
+            ],
+            "crop_garment": 0.949,
+            "crop_shared_with": [
+              "rawhide-laces"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rawhide-laces",
+        "kind": "lacing",
+        "label": "Rawhide laces",
+        "visible": true,
+        "status": "local",
+        "reason": "square-cut leather rawhide lace tied in a bow across the front eyelets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              266,
+              365,
+              370,
+              489
+            ],
+            "marker": [
+              326,
+              390
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              342,
+              398,
+              512
+            ],
+            "crop_garment": 0.679,
+            "crop_shared_with": [
+              "open-lacing"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              410,
+              868,
+              518
+            ],
+            "marker": [
+              796,
+              488
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              704,
+              365,
+              889,
+              563
+            ],
+            "crop_garment": 0.989,
+            "crop_shared_with": [
+              "open-lacing"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "collar-lacing",
+        "kind": "lacing",
+        "label": "Collar lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "leather lace threaded through metal eyelets all around the shoe collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              478,
+              426,
+              588,
+              488
+            ],
+            "marker": [
+              533,
+              458
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              331,
+              431,
+              585,
+              527
+            ],
+            "refined": true,
+            "crop": [
+              453,
+              372,
+              613,
+              542
+            ],
+            "crop_garment": 0.817
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              837,
+              668,
+              883,
+              822
+            ],
+            "marker": [
+              863,
+              745
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              709,
+              472,
+              886,
+              816
+            ],
+            "refined": true,
+            "crop": [
+              780,
+              660,
+              940,
+              830
+            ],
+            "crop_garment": 0.633
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "camp-moccasin",
+        "tells": [
+          {
+            "feature": "separate flat white rubber sole",
+            "component_id": "siped-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              81,
+              545,
+              629,
+              648
+            ],
+            "marker": [
+              545,
+              614
+            ],
+            "crop": [
+              339,
+              463,
+              590,
+              730
+            ],
+            "crop_garment": 0.657,
+            "crop_shared_with": [
+              "penny-loafer/flat rubber sole",
+              "driving-moccasin/continuous flat rubber sole"
+            ]
+          },
+          {
+            "feature": "open derby-style front lacing panels",
+            "component_id": "open-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              705,
+              388,
+              888,
+              572
+            ],
+            "marker": [
+              846,
+              404
+            ],
+            "crop": [
+              678,
+              353,
+              915,
+              607
+            ],
+            "crop_garment": 0.829,
+            "crop_shared_with": [
+              "penny-loafer/open lacing through eyelets across the instep"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "penny-loafer",
+        "tells": [
+          {
+            "feature": "open lacing through eyelets across the instep",
+            "component_id": "open-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              705,
+              388,
+              888,
+              572
+            ],
+            "marker": [
+              846,
+              404
+            ],
+            "crop": [
+              678,
+              353,
+              915,
+              607
+            ],
+            "crop_garment": 0.829,
+            "crop_shared_with": [
+              "camp-moccasin/open derby-style front lacing panels"
+            ]
+          },
+          {
+            "feature": "leather lace threaded around the collar",
+            "component_id": "collar-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              331,
+              431,
+              585,
+              527
+            ],
+            "marker": [
+              533,
+              458
+            ],
+            "crop": [
+              341,
+              354,
+              575,
+              604
+            ],
+            "crop_garment": 0.801
+          },
+          {
+            "feature": "flat rubber sole",
+            "component_id": "siped-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              81,
+              545,
+              629,
+              648
+            ],
+            "marker": [
+              545,
+              614
+            ],
+            "crop": [
+              339,
+              463,
+              590,
+              730
+            ],
+            "crop_garment": 0.657,
+            "crop_shared_with": [
+              "camp-moccasin/separate flat white rubber sole",
+              "driving-moccasin/continuous flat rubber sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "driving-moccasin",
+        "tells": [
+          {
+            "feature": "continuous flat rubber sole",
+            "component_id": "siped-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              81,
+              545,
+              629,
+              648
+            ],
+            "marker": [
+              545,
+              614
+            ],
+            "crop": [
+              339,
+              463,
+              590,
+              730
+            ],
+            "crop_garment": 0.657,
+            "crop_shared_with": [
+              "camp-moccasin/separate flat white rubber sole",
+              "penny-loafer/flat rubber sole"
+            ]
+          },
+          {
+            "feature": "rawhide laces tied at the front",
+            "component_id": "rawhide-laces",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              410,
+              868,
+              518
+            ],
+            "marker": [
+              796,
+              488
+            ],
+            "crop": [
+              704,
+              365,
+              889,
+              563
+            ],
+            "crop_garment": 0.989
+          }
+        ]
+      },
+      {
+        "garment_id": "plimsoll",
+        "tells": []
+      }
+    ],
+    "problems": [
+      "markers of open-lacing and rawhide-laces within 3% in view 0",
+      "markers of open-lacing and rawhide-laces within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 132.7,
+      "usage": {
+        "prompt": 4473,
+        "output": 1412,
+        "thinking": 17157
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Brown oiled leather for the whole upper: the moc-toe apron with its hand-sewn seam, the vamp, quarters and eyestays. The flat siped rubber sole in white. The leather lace through the eyelets and round the collar, tied at the front, in natural rawhide (pale tan). Eyelets in brass. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with brown oiled leather on a white sole"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "brown oiled leather, a moc toe, two eyelets each side, a rawhide lace run through the collar and tied at the front, and a white herringbone-siped sole"
+      },
+      {
+        "field": "editorial.fine_to_change[4]",
+        "quote": "plain eyelets instead of brass"
+      }
+    ]
+  }
+}

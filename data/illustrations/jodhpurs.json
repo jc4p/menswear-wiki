@@ -1,0 +1,714 @@
+{
+  "garment_id": "jodhpurs",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Replace the cup-shaped things under each hem (front and back views) with a single thin flat strap that runs under the foot from one side of the hem to the other, like a stirrup strap. Also remove the two short dart lines on the back waist below the waistband."
+  ],
+  "status": "approved",
+  "notes": "checked: flared riding hip tight from knee, ankle length, inner-knee grips, under-foot straps, belt loops, suspender buttons, slant front pockets, fly; removed invented back darts. Drawn as ankle-length Indian jodhpur; entry also lists side-seam pockets and button fly (alternatives).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9945
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          127,
+          49,
+          471,
+          953
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          529,
+          47,
+          872,
+          953
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              297,
+              98,
+              326,
+              288
+            ],
+            "marker": [
+              311,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              232,
+              104,
+              392,
+              275
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              297,
+              98,
+              326,
+              288
+            ],
+            "marker": [
+              311,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              232,
+              104,
+              392,
+              275
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "angled front side pocket openings running from waistband toward side seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              161,
+              118,
+              211,
+              260
+            ],
+            "marker": [
+              185,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              106,
+              104,
+              266,
+              274
+            ],
+            "crop_garment": 0.612
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front pockets are angled slant openings rather than straight side-seam openings",
+        "placements": []
+      },
+      {
+        "id": "cotton-drill",
+        "kind": "fabric",
+        "label": "Cotton drill/twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cavalry-twill / cotton-drill / cotton-twill apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              260,
+              285,
+              420
+            ],
+            "marker": [
+              230,
+              340
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              132,
+              236,
+              328,
+              444
+            ],
+            "crop_garment": 0.895,
+            "crop_shared_with": [
+              "cotton-twill",
+              "cavalry-twill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cavalry-twill",
+          "cotton-twill"
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cavalry-twill / cotton-drill / cotton-twill apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              260,
+              285,
+              420
+            ],
+            "marker": [
+              230,
+              340
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              132,
+              236,
+              328,
+              444
+            ],
+            "crop_garment": 0.895,
+            "crop_shared_with": [
+              "cotton-drill",
+              "cavalry-twill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cavalry-twill",
+          "cotton-drill"
+        ]
+      },
+      {
+        "id": "cavalry-twill",
+        "kind": "fabric",
+        "label": "Cavalry twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cavalry-twill / cotton-drill / cotton-twill apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              260,
+              285,
+              420
+            ],
+            "marker": [
+              230,
+              340
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              132,
+              236,
+              328,
+              444
+            ],
+            "crop_garment": 0.895,
+            "crop_shared_with": [
+              "cotton-drill",
+              "cotton-twill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-drill",
+          "cotton-twill"
+        ]
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no vertical corduroy ribs visible on the fabric",
+        "placements": []
+      },
+      {
+        "id": "instep-straps",
+        "kind": "hem",
+        "label": "Under-foot straps",
+        "visible": true,
+        "status": "local",
+        "reason": "stirrup-like under-foot straps looping beneath both ankle hems",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              885,
+              253,
+              939
+            ],
+            "marker": [
+              222,
+              933
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              192,
+              772,
+              352,
+              943
+            ],
+            "crop_garment": 0.414
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              593,
+              885,
+              654,
+              939
+            ],
+            "marker": [
+              623,
+              933
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              593,
+              772,
+              753,
+              943
+            ],
+            "crop_garment": 0.414
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "long rise from crotch up to a high-sitting waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              184,
+              64,
+              415,
+              335
+            ],
+            "marker": [
+              260,
+              170
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              134,
+              23,
+              465,
+              375
+            ],
+            "crop_garment": 0.72
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical stitched belt loops around the waistband on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              242,
+              83,
+              256,
+              142
+            ],
+            "marker": [
+              249,
+              112
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              169,
+              29,
+              329,
+              200
+            ],
+            "crop_garment": 0.746
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              668,
+              60,
+              681,
+              120
+            ],
+            "marker": [
+              674,
+              90
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "crop": [
+              594,
+              4,
+              754,
+              175
+            ],
+            "crop_garment": 0.649,
+            "crop_shared_with": [
+              "suspender-buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "four brace buttons on the outer front waistband and two on the back waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              93,
+              240,
+              115
+            ],
+            "marker": [
+              232,
+              104
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "crop": [
+              152,
+              21,
+              312,
+              192
+            ],
+            "crop_garment": 0.621
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              649,
+              75,
+              664,
+              95
+            ],
+            "marker": [
+              656,
+              85
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              576,
+              0,
+              736,
+              171
+            ],
+            "crop_garment": 0.598,
+            "primary_reason": "anatomy close-up distinct from button-fly, slant-pocket, instep-straps, belt-loops, knee-grip-patches",
+            "crop_shared_with": [
+              "belt-loops"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "flared-hip-leg",
+        "kind": "leg",
+        "label": "Flared hip (riding cut)",
+        "visible": true,
+        "status": "global",
+        "reason": "thighs balloon out wide at the hip and taper sharply to tight lower legs from the knee down",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              240,
+              290,
+              620
+            ],
+            "marker": [
+              175,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              19,
+              216,
+              420,
+              644
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "knee-grip-patches",
+        "kind": "detail",
+        "label": "Knee grips",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched reinforcement panels along the inner knee and upper calf of both legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              231,
+              457,
+              286,
+              710
+            ],
+            "marker": [
+              255,
+              585
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              178,
+              500,
+              338,
+              670
+            ],
+            "crop_garment": 0.633
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              633,
+              457,
+              687,
+              710
+            ],
+            "marker": [
+              657,
+              585
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              580,
+              500,
+              740,
+              670
+            ],
+            "crop_garment": 0.634
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "plus-fours",
+        "tells": [
+          {
+            "feature": "Upper thigh flares wide then narrows sharply into a skin-tight lower leg reaching all the way to the ankle",
+            "component_id": "flared-hip-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              245,
+              292,
+              895
+            ],
+            "marker": [
+              175,
+              435
+            ],
+            "crop": [
+              68,
+              369,
+              413,
+              737
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "feature": "Stitched grip patch reinforcing the inside of the knee and calf",
+            "component_id": "knee-grip-patches",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              231,
+              457,
+              286,
+              710
+            ],
+            "marker": [
+              255,
+              585
+            ],
+            "crop": [
+              178,
+              500,
+              338,
+              670
+            ],
+            "crop_garment": 0.633
+          }
+        ]
+      },
+      {
+        "garment_id": "riding-breeches",
+        "tells": [
+          {
+            "feature": "Full-length leg extends to the ankle with an under-foot instep strap rather than ending at mid-calf",
+            "component_id": "instep-straps",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              820,
+              258,
+              939
+            ],
+            "marker": [
+              222,
+              933
+            ],
+            "crop": [
+              185,
+              768,
+              345,
+              939
+            ],
+            "crop_garment": 0.41
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of belt-loops and suspender-buttons within 3% in view 0",
+      "markers of belt-loops and suspender-buttons within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 56.7,
+      "usage": {
+        "prompt": 4421,
+        "output": 2143,
+        "thinking": 6871
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Cream cotton throughout: waistband, belt loops, body, flared thighs and the close lower legs, including the inner-knee and calf panels, which are panels of the same light cotton cut into the leg along the lines already drawn. The waistband and fly buttons and the under-foot straps as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "cream or white cotton jodhpurs under a dark, long [[nehru-jacket]]"
+      },
+      {
+        "field": "editorial.fine_to_change[2]",
+        "quote": "Colour: start with cream or fawn"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "The cloth: cream cotton for formal wear and summer"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "with the knee made of several panels. Made in light cotton, often cream or white"
+      }
+    ]
+  }
+}

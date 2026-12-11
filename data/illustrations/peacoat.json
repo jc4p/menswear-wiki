@@ -1,0 +1,492 @@
+{
+  "garment_id": "peacoat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic US Navy peacoat: double-breasted, eight buttons, wide notch lapels, vertical hand-warmer pockets.",
+  "edits": [],
+  "status": "approved",
+  "notes": "Pilot set, reviewed by Claude and the user on 2026-12-10.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          43,
+          77,
+          479,
+          923
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          520,
+          77,
+          956,
+          923
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide overlapping front closure with two parallel vertical columns of four buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              355,
+              326,
+              906
+            ],
+            "marker": [
+              260,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              99,
+              385,
+              432,
+              858
+            ],
+            "crop_garment": 0.946
+          }
+        ]
+      },
+      {
+        "id": "vertical-handwarmer-pocket",
+        "kind": "pocket",
+        "label": "Vertical handwarmer pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of near-vertical welt-edged handwarmer pockets set at waist height",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              336,
+              528,
+              368,
+              729
+            ],
+            "marker": [
+              352,
+              628
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              272,
+              515,
+              432,
+              742
+            ],
+            "crop_garment": 0.937
+          }
+        ]
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining visible at the neckline is plain without any quilting",
+        "placements": []
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "Heavy matte fulled wool surface shown across the coat body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              405,
+              376,
+              512
+            ],
+            "marker": [
+              349,
+              458
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              269,
+              345,
+              429,
+              572
+            ],
+            "crop_garment": 0.994
+          }
+        ]
+      },
+      {
+        "id": "wide-notch-lapels",
+        "kind": "lapel",
+        "label": "Broad buttoning lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of broad notched lapels with throat-closing buttonholes on each lapel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              213,
+              211,
+              342,
+              485
+            ],
+            "marker": [
+              290,
+              305
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              215,
+              212,
+              342,
+              460
+            ],
+            "refined": true,
+            "crop": [
+              152,
+              170,
+              403,
+              526
+            ],
+            "crop_garment": 0.984
+          }
+        ]
+      },
+      {
+        "id": "anchor-buttons",
+        "kind": "detail",
+        "label": "Anchor buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Eight large round buttons stamped with fouled naval anchors",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              287,
+              580,
+              306,
+              612
+            ],
+            "marker": [
+              296,
+              596
+            ],
+            "primary": true,
+            "count_in_view": 8,
+            "crop": [
+              209,
+              482,
+              369,
+              710
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "reefer-jacket",
+        "tells": [
+          {
+            "feature": "Anchor buttons",
+            "component_id": "anchor-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              287,
+              580,
+              306,
+              612
+            ],
+            "marker": [
+              296,
+              596
+            ],
+            "crop": [
+              216,
+              482,
+              376,
+              710
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Hip-length hem",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              850,
+              390,
+              910
+            ],
+            "marker": [
+              260,
+              892
+            ],
+            "crop": [
+              180,
+              767,
+              340,
+              994
+            ],
+            "crop_garment": 0.611,
+            "crop_shared_with": [
+              "duffle-coat/Hip-length hem",
+              "double-breasted-overcoat/Hip-length hem"
+            ]
+          },
+          {
+            "feature": "Plain shoulders without epaulettes",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              160,
+              398,
+              232
+            ],
+            "marker": [
+              368,
+              192
+            ],
+            "crop": [
+              281,
+              93,
+              441,
+              320
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "garment_id": "duffle-coat",
+        "tells": [
+          {
+            "feature": "Two rows of buttons instead of toggles",
+            "component_id": "double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              362,
+              322,
+              732
+            ],
+            "marker": [
+              260,
+              535
+            ],
+            "crop": [
+              102,
+              321,
+              420,
+              773
+            ],
+            "crop_garment": 0.962
+          },
+          {
+            "feature": "Broad lapels and hoodless collar",
+            "component_id": "wide-notch-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              215,
+              212,
+              342,
+              460
+            ],
+            "marker": [
+              290,
+              305
+            ],
+            "crop": [
+              165,
+              175,
+              392,
+              497
+            ],
+            "crop_garment": 0.993
+          },
+          {
+            "feature": "Hip-length hem",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              850,
+              390,
+              910
+            ],
+            "marker": [
+              260,
+              892
+            ],
+            "crop": [
+              180,
+              767,
+              340,
+              994
+            ],
+            "crop_garment": 0.611,
+            "crop_shared_with": [
+              "reefer-jacket/Hip-length hem",
+              "double-breasted-overcoat/Hip-length hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "double-breasted-overcoat",
+        "tells": [
+          {
+            "feature": "Hip-length hem",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              850,
+              390,
+              910
+            ],
+            "marker": [
+              260,
+              892
+            ],
+            "crop": [
+              180,
+              767,
+              340,
+              994
+            ],
+            "crop_garment": 0.611,
+            "crop_shared_with": [
+              "reefer-jacket/Hip-length hem",
+              "duffle-coat/Hip-length hem"
+            ]
+          },
+          {
+            "feature": "Vertical handwarmer pockets",
+            "component_id": "vertical-handwarmer-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              336,
+              528,
+              368,
+              729
+            ],
+            "marker": [
+              352,
+              628
+            ],
+            "crop": [
+              272,
+              515,
+              432,
+              742
+            ],
+            "crop_garment": 0.937
+          },
+          {
+            "feature": "Broad collar and wide lapels",
+            "component_id": "wide-notch-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              92,
+              353,
+              460
+            ],
+            "marker": [
+              320,
+              205
+            ],
+            "crop": [
+              93,
+              39,
+              430,
+              518
+            ],
+            "crop_garment": 0.732
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 54.2,
+      "usage": {
+        "prompt": 4256,
+        "output": 964,
+        "thinking": 6931
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy heavy wool melton over the whole coat: body, sleeves, collar and lapels, and the vertical handwarmer pocket welts. Dark (black) buttons with the anchor motif as drawn. The lining showing inside the neck opening: colour not named; never on the outside. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy melton and dark buttons"
+      },
+      {
+        "field": "summary",
+        "quote": "heavy navy melton"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "fouled-anchor design (black plastic for enlisted)"
+      }
+    ]
+  }
+}

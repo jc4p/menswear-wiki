@@ -1,0 +1,846 @@
+{
+  "garment_id": "detachable-collar-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, draw the stiff standing wing collar continuing around the back of the neck, rising above the low neckband, so the collar is visible from behind as in the front view. Also remove the small centre-back pleat lines below the yoke. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: detachable starched wing collar on a low neckband with front stud visible, collar standing all round in back view, button front, French cuffs with links, shirttail hem, back yoke; removed invented centre-back pleat. One collar version (wing) drawn; club collar variant not shown.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9925
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          89,
+          487,
+          909
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          512,
+          91,
+          958,
+          909
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "detachable-collar",
+        "kind": "collar",
+        "label": "Detachable collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Separate stiff standing collar fitted over the low neckband in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              214,
+              107,
+              316,
+              209
+            ],
+            "marker": [
+              224,
+              155
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              215,
+              107,
+              315,
+              207
+            ],
+            "refined": true,
+            "crop": [
+              185,
+              46,
+              345,
+              273
+            ],
+            "crop_garment": 0.619,
+            "crop_shared_with": [
+              "wing-collar"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              685,
+              89,
+              785,
+              131
+            ],
+            "marker": [
+              735,
+              108
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              686,
+              91,
+              784,
+              134
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              39,
+              815,
+              267
+            ],
+            "crop_garment": 0.586,
+            "primary_reason": "anatomy close-up distinct from tunic-neckband, button-cuff, shirttail-hem",
+            "crop_shared_with": [
+              "tunic-neckband",
+              "wing-collar"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              685,
+              89,
+              785,
+              131
+            ],
+            "marker": [
+              735,
+              108
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              655,
+              39,
+              815,
+              267
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "tunic-neckband",
+              "wing-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tunic-neckband",
+        "kind": "collar",
+        "label": "Tunic neckband",
+        "visible": true,
+        "status": "local",
+        "reason": "Low curved neckband visible beneath the separate collar at the front and around the back of the neck.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              232,
+              186,
+              298,
+              221
+            ],
+            "marker": [
+              248,
+              206
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              235,
+              184,
+              294,
+              220
+            ],
+            "refined": true,
+            "crop": [
+              185,
+              90,
+              345,
+              317
+            ],
+            "crop_garment": 0.816,
+            "crop_shared_with": [
+              "collar-studs",
+              "collar-studs"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              684,
+              125,
+              786,
+              162
+            ],
+            "marker": [
+              735,
+              145
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              685,
+              126,
+              786,
+              162
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              44,
+              815,
+              272
+            ],
+            "crop_garment": 0.609,
+            "crop_shared_with": [
+              "detachable-collar",
+              "detachable-collar",
+              "wing-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wing-collar",
+        "kind": "collar",
+        "label": "Wing collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Short stiff standing collar with small pointed tips folded outward like wings at the center front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              214,
+              107,
+              316,
+              209
+            ],
+            "marker": [
+              286,
+              180
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              215,
+              107,
+              315,
+              207
+            ],
+            "refined": true,
+            "crop": [
+              185,
+              46,
+              345,
+              273
+            ],
+            "crop_garment": 0.619,
+            "crop_shared_with": [
+              "detachable-collar"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              685,
+              89,
+              785,
+              131
+            ],
+            "marker": [
+              705,
+              112
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              686,
+              91,
+              784,
+              134
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              39,
+              815,
+              267
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "detachable-collar",
+              "detachable-collar",
+              "tunic-neckband"
+            ]
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              266,
+              143,
+              299,
+              206
+            ],
+            "marker": [
+              286,
+              182
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              202,
+              57,
+              362,
+              285
+            ],
+            "crop_garment": 0.665
+          }
+        ]
+      },
+      {
+        "id": "club-collar",
+        "kind": "collar",
+        "label": "Club collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The drawing shows a pointed wing collar rather than a collar with rounded ends.",
+        "placements": []
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical center-front placket with six evenly spaced buttons running down to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              219,
+              275,
+              865
+            ],
+            "marker": [
+              265,
+              454
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              413,
+              344,
+              641
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, crisp plain-weave dress-shirt fabric rendered across the body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              290,
+              245,
+              470
+            ],
+            "marker": [
+              210,
+              380
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              128,
+              263,
+              292,
+              497
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-layer barrel cuffs with overlapping rounded corners and buttonhole closures shown at the sleeve ends.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              51,
+              748,
+              113,
+              842
+            ],
+            "marker": [
+              82,
+              795
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              40,
+              653,
+              200,
+              880
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              748,
+              583,
+              842
+            ],
+            "marker": [
+              545,
+              795
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              500,
+              634,
+              660,
+              861
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "french-cuff",
+        "kind": "cuff",
+        "label": "French cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The sleeves finish in single-layer button cuffs rather than folded-back French cuffs.",
+        "placements": []
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved shirttail hem with side gussets, dropping lower at the front and back for tucking in.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              766,
+              385,
+              893
+            ],
+            "marker": [
+              220,
+              862
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              146,
+              662,
+              379,
+              992
+            ],
+            "crop_garment": 0.641
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              615,
+              808,
+              855,
+              893
+            ],
+            "marker": [
+              735,
+              882
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              655,
+              734,
+              815,
+              962
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "collar-studs",
+        "kind": "detail",
+        "label": "Collar studs",
+        "visible": true,
+        "status": "local",
+        "reason": "Small round collar stud fastening the center front of the neckband beneath the wing collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              193,
+              273,
+              213
+            ],
+            "marker": [
+              265,
+              203
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              257,
+              193,
+              273,
+              213
+            ],
+            "refined": true,
+            "crop": [
+              185,
+              89,
+              345,
+              317
+            ],
+            "crop_garment": 0.811,
+            "crop_shared_with": [
+              "tunic-neckband"
+            ]
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              196,
+              270,
+              209
+            ],
+            "marker": [
+              265,
+              202
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              185,
+              89,
+              345,
+              316
+            ],
+            "crop_garment": 0.81,
+            "crop_shared_with": [
+              "tunic-neckband"
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "grandad-shirt",
+        "tells": [
+          {
+            "feature": "Plain, narrow tunic neckband shaped to take a separate collar",
+            "component_id": "tunic-neckband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              235,
+              184,
+              294,
+              220
+            ],
+            "marker": [
+              248,
+              206
+            ],
+            "crop": [
+              184,
+              88,
+              344,
+              316
+            ],
+            "crop_garment": 0.805,
+            "crop_shared_with": [
+              "grandad-shirt/Collar stud fastening at the center front instead of a normal shirt button",
+              "club-collar-shirt/Front collar stud holding the collar on instead of a normal top button",
+              "wing-collar-shirt/Separate low neckband underneath the wing collar rather than a stitched-on collar",
+              "wing-collar-shirt/Collar stud at the center front instead of a normal top button"
+            ]
+          },
+          {
+            "feature": "Collar stud fastening at the center front instead of a normal shirt button",
+            "component_id": "collar-studs",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              193,
+              273,
+              213
+            ],
+            "marker": [
+              265,
+              203
+            ],
+            "crop": [
+              185,
+              89,
+              345,
+              317
+            ],
+            "crop_garment": 0.811,
+            "crop_shared_with": [
+              "grandad-shirt/Plain, narrow tunic neckband shaped to take a separate collar",
+              "club-collar-shirt/Front collar stud holding the collar on instead of a normal top button",
+              "wing-collar-shirt/Separate low neckband underneath the wing collar rather than a stitched-on collar",
+              "wing-collar-shirt/Collar stud at the center front instead of a normal top button"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "club-collar-shirt",
+        "tells": [
+          {
+            "feature": "Separate detachable collar mounted over the neckband rather than sewn directly to the shirt",
+            "component_id": "detachable-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              215,
+              107,
+              315,
+              207
+            ],
+            "marker": [
+              224,
+              155
+            ],
+            "crop": [
+              185,
+              46,
+              345,
+              273
+            ],
+            "crop_garment": 0.619,
+            "crop_shared_with": [
+              "wing-collar-shirt/Tall, stiff standing detachable wing collar rising above the neckband"
+            ]
+          },
+          {
+            "feature": "Front collar stud holding the collar on instead of a normal top button",
+            "component_id": "collar-studs",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              193,
+              273,
+              213
+            ],
+            "marker": [
+              265,
+              203
+            ],
+            "crop": [
+              185,
+              89,
+              345,
+              317
+            ],
+            "crop_garment": 0.811,
+            "crop_shared_with": [
+              "grandad-shirt/Plain, narrow tunic neckband shaped to take a separate collar",
+              "grandad-shirt/Collar stud fastening at the center front instead of a normal shirt button",
+              "wing-collar-shirt/Separate low neckband underneath the wing collar rather than a stitched-on collar",
+              "wing-collar-shirt/Collar stud at the center front instead of a normal top button"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "wing-collar-shirt",
+        "tells": [
+          {
+            "feature": "Tall, stiff standing detachable wing collar rising above the neckband",
+            "component_id": "wing-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              215,
+              107,
+              315,
+              207
+            ],
+            "marker": [
+              286,
+              180
+            ],
+            "crop": [
+              185,
+              46,
+              345,
+              273
+            ],
+            "crop_garment": 0.619,
+            "crop_shared_with": [
+              "club-collar-shirt/Separate detachable collar mounted over the neckband rather than sewn directly to the shirt"
+            ]
+          },
+          {
+            "feature": "Separate low neckband underneath the wing collar rather than a stitched-on collar",
+            "component_id": "tunic-neckband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              235,
+              184,
+              294,
+              220
+            ],
+            "marker": [
+              248,
+              206
+            ],
+            "crop": [
+              184,
+              88,
+              344,
+              316
+            ],
+            "crop_garment": 0.805,
+            "crop_shared_with": [
+              "grandad-shirt/Plain, narrow tunic neckband shaped to take a separate collar",
+              "grandad-shirt/Collar stud fastening at the center front instead of a normal shirt button",
+              "club-collar-shirt/Front collar stud holding the collar on instead of a normal top button",
+              "wing-collar-shirt/Collar stud at the center front instead of a normal top button"
+            ]
+          },
+          {
+            "feature": "Collar stud at the center front instead of a normal top button",
+            "component_id": "collar-studs",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              257,
+              193,
+              273,
+              213
+            ],
+            "marker": [
+              265,
+              203
+            ],
+            "crop": [
+              185,
+              89,
+              345,
+              317
+            ],
+            "crop_garment": 0.811,
+            "crop_shared_with": [
+              "grandad-shirt/Plain, narrow tunic neckband shaped to take a separate collar",
+              "grandad-shirt/Collar stud fastening at the center front instead of a normal shirt button",
+              "club-collar-shirt/Front collar stud holding the collar on instead of a normal top button",
+              "wing-collar-shirt/Separate low neckband underneath the wing collar rather than a stitched-on collar"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of tunic-neckband and collar-studs within 3% in view 0"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 54.9,
+      "usage": {
+        "prompt": 4413,
+        "output": 1470,
+        "thinking": 6803
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White over the whole shirt: body, sleeves, placket, neckband, cuffs and back yoke in white cotton, and the starched detachable wing collar a crisp, slightly stiffer-looking white. No stripes or pattern, since the drawing shows none and the wing collar marks the white-tie version. The inside of the collar and the inside of the hem, where visible, white. Collar stud and buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "variants[4].differences",
+        "quote": "a white shirt with a stiff starched bib front and single cuffs, worn with a detachable starched wing collar and studs"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "white linen or cotton, starched to a card-like stiffness"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A white collar."
+      }
+    ]
+  }
+}

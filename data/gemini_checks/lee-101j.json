@@ -1,0 +1,95 @@
+{
+  "garment_id": "lee-101j",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:22:18+00:00",
+  "seconds": 104.8,
+  "usage": {
+    "prompt": 1507,
+    "output": 3403,
+    "thinking": 7887
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Even Lee's own official archives disagree on the debut year of the original one-pocket 101J Cowboy jacket: Lee's European history page and parent company Kontoor Brands give 1934, whereas Lee Japan's official The Archives catalog gives 1931. The postwar evolution and 1948 launch of the 'New Lee Rider Jacket' are well supported by Lee's archives, and US Design Patent D153,438 (inventor Oscar E. Kratz, assigned to The H. D. Lee Company, Inc.) confirms the April 1949 patent grant.",
+      "suggested_text": "Lee brought out a 101J 'Cowboy' jacket in the early-to-mid 1930s (dated to 1931 by Lee Japan and 1934 by Lee's US/European archives) as a companion to its 101 cowboy jeans. That first version had one chest pocket and a cinch strap on the back. After the war, Lee worked on a transitional pattern from about 1945 to 1947 and launched it in 1948 as the 'New Lee Rider Jacket', keeping the 101J lot number. Lee applied for a design patent in July 1948 and was granted US Design Patent D153,438 in April 1949. The two-pocket 1948 design is the one people mean by '101J' today, and Lee still makes it in both its regular range and archival reissues.",
+      "evidence": [
+        {
+          "title": "USD153438S - Design for a jacket - Google Patents",
+          "url": "https://patents.google.com/patent/USD153438S/",
+          "kind": "spec",
+          "says": "US Design Patent D153,438 S, inventor Oscar E. Kratz (assigned to The H. D. Lee Company, Inc.), granted April 1949 for the ornamental design of the Rider jacket."
+        },
+        {
+          "title": "Rider Jacket - History of an Icon - Lee SE",
+          "url": "https://eu.lee.com/se-en/rider-jacket-history.html",
+          "kind": "maker",
+          "says": "Dates the 101J Cowboy Jacket to 1934, the blanket-lined 101LJ to 1935, and the 'New Lee Rider Jacket' launch to 1948 (initially promoted to Rodeo Cowboy Association members)."
+        },
+        {
+          "title": "RIDERS 101-J 1948 model | Lee THE ARCHIVES",
+          "url": "https://lee-japan.jp/features/archives_lm6015.html",
+          "kind": "maker",
+          "says": "States that the 1948 Riders 101-J evolved from the original 'Cowboy Jacket' released in 1931, removing the front pleats and cinch back."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] 101LJ / Storm Rider (blanket-lined)",
+      "verdict": "no_better_source",
+      "finding": "Kontoor Brands and USPTO trademark records confirm the jacket's 'Alaskan blanket lining', corduroy collar, and the Storm Rider name's first use in November 1953 with official rebranding and trademark filing in 1954. However, no canonical maker archive, catalog, or museum record was found documenting the exact transition from wool to acrylic-blend linings or from embroidered to printed neck labels; those dating markers still rest on Heddels's vintage guide, which notes the lining change date is unclear (likely post-1975).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Ride On, Storm Rider - Kontoor Brands",
+          "url": "https://www.kontoorbrands.com/news-media/feature-story/16739/ride-on-storm-rider",
+          "kind": "maker",
+          "says": "Documents the addition of an 'Alaskan blanket lining' (101LJ) and corduroy collar to the Rider jacket, noting 'Storm Rider' first appeared in writing in 1953 and became the official name in 1954."
+        },
+        {
+          "title": "STORM RIDER Trademark of The H.D. Lee Company, Inc.",
+          "url": "https://trademarks.justia.com/716/64/storm-71664949.html",
+          "kind": "archive",
+          "says": "USPTO trademark record for STORM RIDER owned by The H.D. Lee Company, Inc., listing first use in November 1953 (1953-11-16) and filing in April 1954."
+        },
+        {
+          "title": "Lee Storm Rider Denim Jackets - The Complete Vintage Guide - Heddels",
+          "url": "https://www.heddels.com/2019/12/lee-storm-rider-denim-jackets-the-complete-vintage-guide/",
+          "kind": "writeup",
+          "says": "Notes that the wool blanket lining was replaced with an acrylic/polyester blend at an unclear date, likely after 1975, and that earlier labels were embroidered before switching to printed."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Reissues and Japanese reproductions",
+      "verdict": "supported",
+      "finding": "Lee Japan's official history confirms that EDWIN Co., Ltd. took over Japanese manufacturing and sales of Lee in 1987 and launched the vintage reproduction series now known as THE ARCHIVES (which reproduces 1945 and 1948 101-J jackets in 13.75 oz left-hand-twill denim). Lee's official Lee 101 line and Buck Mason's 2025 American Riders collaboration page likewise confirm Lee's Kaihara selvedge 101 Rider reissues and Buck Mason's made-in-USA 1940s-cut 101J in 12 oz Kaihara selvedge.",
+      "suggested_text": "Lee Japan, licensed to Edwin since 1987, has repeatedly reproduced 101Js on selvedge left-hand-twill denim through its vintage reissue line, THE ARCHIVES. Lee sells its own archival reissues as Lee 101 (using Japanese selvedge from mills such as Kaihara), alongside collaborations such as Buck Mason's 2025 made-in-USA version in 12 oz Kaihara selvedge. Lee's ordinary modern Rider jackets are longer and cut differently from the originals.",
+      "evidence": [
+        {
+          "title": "HISTORY Lee Through the Years | Lee Japan",
+          "url": "https://lee-japan.jp/about/history.html",
+          "kind": "maker",
+          "says": "Records that EDWIN Co., Ltd. began manufacturing and selling Lee in Japan in 1987 and launched the 'REAL VINTAGE' (now 'THE ARCHIVES') vintage reproduction line in the 1990s."
+        },
+        {
+          "title": "Lee 101 Collection - Lee",
+          "url": "https://www.lee.com/lee-101.html",
+          "kind": "maker",
+          "says": "Describes the Lee 101 Rider Jacket (101-J) as an archival recreation of the 1948 design in raw Japanese single-line blue selvedge denim sourced from Kaihara Mill."
+        },
+        {
+          "title": "American Riders - Buck Mason",
+          "url": "https://www.buckmason.com/blogs/journal/american-riders",
+          "kind": "maker",
+          "says": "States that the collaborative 101J Rider jacket is cut from 12 oz Japanese selvedge denim from Kaihara Mills in the original 1940s silhouette and made in the USA."
+        }
+      ]
+    }
+  ]
+}

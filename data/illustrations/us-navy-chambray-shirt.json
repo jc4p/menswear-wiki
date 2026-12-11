@@ -1,0 +1,466 @@
+{
+  "garment_id": "us-navy-chambray-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the vertical fold lines below the yoke at centre back and the wrinkle lines along the sides. In the front view, remove the small wrinkle lines at the sides and sleeves."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, CF placket, two open patch chest pockets (standard pattern, no flaps), button cuffs, shirttail hem, back yoke; wrinkle/pleat lines removed. Stenciled name markings omitted (would be text)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          34,
+          172,
+          490,
+          829
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          172,
+          965,
+          829
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt collar with pointed ends visible at the neckline in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              199,
+              171,
+              324,
+              296
+            ],
+            "marker": [
+              226,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              200,
+              172,
+              323,
+              294
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              147,
+              343,
+              320
+            ],
+            "crop_garment": 0.761
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              673,
+              171,
+              803,
+              221
+            ],
+            "marker": [
+              738,
+              195
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              675,
+              172,
+              800,
+              219
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              118,
+              818,
+              289
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length buttoned center-front placket with topstitched edges visible on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              254,
+              274,
+              808
+            ],
+            "marker": [
+              262,
+              548
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              447,
+              342,
+              618
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of open-top patch chest pockets with mitered bottom corners and no flaps on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              382,
+              231,
+              490
+            ],
+            "marker": [
+              194,
+              436
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              114,
+              351,
+              274,
+              521
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows open patch chest pockets without flaps.",
+        "placements": []
+      },
+      {
+        "id": "chambray",
+        "kind": "fabric",
+        "label": "Chambray",
+        "visible": true,
+        "status": "global",
+        "reason": "Light blue plain-weave chambray cotton fabric rendered across the entire garment in the coloured drawing.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              292,
+              530,
+              382,
+              710
+            ],
+            "marker": [
+              337,
+              620
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              227,
+              503,
+              447,
+              737
+            ],
+            "crop_garment": 0.98
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt cuffs at both wrists, with single-button closures and buttoned sleeve plackets clearly drawn on the back view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              34,
+              726,
+              102,
+              798
+            ],
+            "marker": [
+              68,
+              762
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              15,
+              656,
+              175,
+              826
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              897,
+              726,
+              965,
+              798
+            ],
+            "marker": [
+              935,
+              762
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              825,
+              656,
+              985,
+              826
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved shirttail hem dipping lower at center front and back in both views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              762,
+              400,
+              829
+            ],
+            "marker": [
+              195,
+              804
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              166,
+              708,
+              329,
+              883
+            ],
+            "crop_garment": 0.67
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              600,
+              762,
+              876,
+              829
+            ],
+            "marker": [
+              738,
+              820
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              656,
+              708,
+              820,
+              883
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a curved shirttail hem rather than a straight hem.",
+        "placements": []
+      },
+      {
+        "id": "stenciled-markings",
+        "kind": "detail",
+        "label": "Stenciled name and contract stamp",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No stenciled names, service marks, or contract stamps are drawn on the shirt.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "big-yank-work-shirt",
+        "tells": [
+          {
+            "feature": "Two matching open patch chest pockets without flaps or asymmetrical utility styling",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              382,
+              365,
+              490
+            ],
+            "marker": [
+              194,
+              436
+            ],
+            "crop": [
+              130,
+              296,
+              393,
+              576
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Plain buttoned center-front placket with small buttons",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              254,
+              274,
+              808
+            ],
+            "marker": [
+              262,
+              474
+            ],
+            "crop": [
+              182,
+              443,
+              342,
+              614
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "og-107-utility-shirt",
+        "tells": [
+          {
+            "feature": "Open patch chest pockets without buttoned flaps",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              158,
+              382,
+              231,
+              490
+            ],
+            "marker": [
+              194,
+              436
+            ],
+            "crop": [
+              114,
+              351,
+              274,
+              521
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 43.9,
+      "usage": {
+        "prompt": 4218,
+        "output": 980,
+        "thinking": 5201
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Light-blue cotton chambray over the whole shirt: body, sleeves, soft point collar, placket, both open chest pockets, cuffs and back yoke. Buttons blue.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "A plain light-blue cotton chambray shirt"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "All-cotton chambray in a light blue."
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "blue two-hole buttons"
+      }
+    ]
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "id": "basketball-sneaker",
+  "name": "Leather Basketball Sneaker",
+  "aka": [
+    "basketball shoe",
+    "leather high-top",
+    "hoops shoe"
+  ],
+  "category": "footwear",
+  "type": "sneakers",
+  "lineage": [
+    "sport",
+    "basketball"
+  ],
+  "style_tags": [
+    "hip-hop",
+    "streetwear",
+    "sportswear",
+    "skate"
+  ],
+  "length": "ankle",
+  "formality": 1,
+  "summary": "A lace-up sneaker with a leather or suede upper, a padded collar and a thick rubber sole, built for basketball and taken to the street by 1980s hip-hop. The low in white leather is quieter; the high-top is louder and wants trousers that show it off.",
+  "era": {
+    "start_year": 1965,
+    "end_year": null,
+    "text": "Basketball shoes were canvas until the mid-1960s, when Converse's canvas All Star dominated the American game. In 1965 adidas launched the leather Supergrip and its high-top twin, the Pro Model, and added the rubber shell toe to make the low-top Superstar, launched in 1969-70. Other makers followed with leather and suede: Puma's Clyde (1973), Nike's Blazer (December 1972), Converse's Pro Leather (1976), Nike's Air Force 1 (1982) and Air Jordan (1985). Reissues of these shoes are still made.",
+    "sources": [
+      "adidas-superstar-born",
+      "wiki-superstar",
+      "nike-blazer-history",
+      "wiki-puma-clyde",
+      "complex-pro-leather",
+      "nike-af1-history",
+      "nike-aj1-banned"
+    ],
+    "confidence": "secondary",
+    "note": "The adidas Archive says leather was 'very unique' for a basketball shoe in 1965 because 'they were all made from canvas'; this is the maker's own claim. Wikipedia calls the Superstar the first low-top basketball shoe with an all-leather upper. The Superstar's launch is given as 1969 (Wikipedia) or 1970 (the adidas Archive)."
+  },
+  "origin": {
+    "text": "adidas sold few shoes in America until the brothers Clifford and Chris Severn began distributing its track spikes there. Chris Severn had played high-school basketball in canvas Converse All Stars and got blisters when the canvas collapsed under fast stops and jumps. After the 1960 Rome Olympics, Horst Dassler, son of the adidas founder, agreed to build a basketball shoe at adidas's French factory, keeping it secret from his parents. They added a big heel counter, a padded tongue, a herringbone-pattern rubber sole for grip, and a leather upper for support. The Supergrip and the high-top Pro Model launched in 1965. Severn fitted NBA players by hand, starting with the San Diego Rockets, and then the Boston Celtics. The Superstar added the rubber shell toe.",
+    "sources": [
+      "adidas-superstar-born",
+      "wiki-superstar"
+    ],
+    "confidence": "secondary",
+    "note": "The story comes from interviews with Chris Severn and the adidas Archive, published by adidas. Severn's estimate that 75% of pro players wore adidas basketball shoes in the early 1970s is his own; Wikipedia repeats a 75% figure for 1973."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Indoor basketball: quick stops, cuts and jumps on a hardwood floor. The leather upper held the foot more firmly than canvas, the high collar and stiff heel counter steadied the ankle, the herringbone sole gripped the floor, and the shell toe on the Superstar protected the toe. Later shoes added cushioning: Nike's 1982 Air Force 1 put an air unit in the sole, because players had been wearing several pairs of socks to soften landings. Its designer, Bruce Kilgore, borrowed the lowered heel of Nike's Approach hiking boot to ease strain on the Achilles tendon.",
+    "sources": [
+      "adidas-superstar-born",
+      "wiki-superstar",
+      "nike-af1-history"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 30,
+    "max_f": 85,
+    "note": "Most comfortable from about 40 to 80 °F. The padded leather high-top is warm enough down to around freezing with thick socks, and it gets hot above 85 °F. Leather handles light rain, but water gets in through the tongue and stitching, and suede marks easily. The flat herringbone sole grips dry pavement well but slips on ice and packed snow."
+  },
+  "components": {
+    "fabric": [
+      "full-grain-leather",
+      "suede-leather"
+    ],
+    "lining": [
+      "textile-lining"
+    ],
+    "construction": [
+      "stitched-cupsole",
+      "cemented-sole",
+      "vulcanized-sole"
+    ],
+    "sole": [
+      "cupsole",
+      "herringbone-tread-sole"
+    ],
+    "toe": [
+      "plain-toe",
+      "rubber-toe-cap"
+    ],
+    "lacing": [
+      "eyelet-lacing"
+    ],
+    "upper": [
+      "padded-collar"
+    ],
+    "detail": []
+  },
+  "variants": [
+    {
+      "name": "High-top",
+      "years": "1965-present",
+      "differences": "The standard basketball shape, with a padded collar over the ankle bone: the adidas Pro Model, Nike Blazer, Converse Pro Leather high, Air Jordan 1 and Air Force 1 high. Some have an ankle strap with a hook-and-loop fastener, as on the original Air Force 1.",
+      "sources": [
+        "adidas-superstar-born",
+        "nike-blazer-history",
+        "sothebys-af1"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Low-top",
+      "years": "1965-present",
+      "differences": "Cut below the ankle, as on the adidas Supergrip and Superstar, the Puma Clyde and the Air Force 1 low. The low cut is the one most worn off the court. The Superstar is easy to spot by its ribbed rubber shell toe.",
+      "sources": [
+        "wiki-superstar",
+        "wiki-puma-clyde"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Suede",
+      "years": "1968-present",
+      "differences": "Napped suede upper instead of smooth leather, as on the Puma Suede and Clyde and the suede Nike Blazer and Bruin. Softer and more colorful, but it stains in rain. Frazier asked Puma for a suede shoe instead of leather.",
+      "sources": [
+        "wiki-puma-clyde",
+        "nike-blazer-history",
+        "complex-puma-suede"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Vulcanized sole",
+      "years": "1970s-present",
+      "differences": "A thin vulcanized sole baked onto the upper instead of a thick molded cupsole, as on the Nike Blazer. It looks slimmer and flexes more easily than the stitched or glued cupsole of the Superstar or Air Force 1.",
+      "sources": [
+        "nike-blazer-history",
+        "adidas-superstar-born"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Retro reissues and luxury versions",
+      "years": "1985-present",
+      "differences": "Reissues of the 1970s and 1980s shoes, some made true to the originals. Luxury versions use finer leathers, from Chromexcel Converse Pro Leathers (2011) to the Louis Vuitton x Nike Air Force 1 (2022).",
+      "sources": [
+        "sothebys-af1",
+        "complex-pro-leather"
+      ],
+      "confidence": "secondary",
+      "short_name": "Reissues and luxury",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1970s",
+      "scene": "NBA players off the court; Walt 'Clyde' Frazier",
+      "text": "The adidas Archive says the Superstar stood out because players could wear it home after a game and it still looked good. The New York Knicks guard Walt Frazier, famous for his flamboyant clothes, got his own Puma suede shoe, the Clyde, in 1973. He reportedly wore it in hundreds of colors. In the late 1970s Nike made the Blazer with 'ICEMAN' on the heel for George Gervin, Nike's first player-exclusive shoe.",
+      "sources": [
+        "adidas-superstar-born",
+        "wiki-puma-clyde",
+        "nike-blazer-history"
+      ],
+      "confidence": "secondary",
+      "who": "NBA players; Walt Frazier",
+      "short": "Superstars still looked good after a game; Frazier got his suede Puma Clyde in 1973."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "Bronx b-boys and early hip-hop",
+      "text": "Puma Suedes and Clydes were already popular on New York streets, and their thick rubber soles suited breakdancing. Crews like the Rock Steady Crew and the New York City Breakers wore them, and the 1984 film Beat Street took the look to Europe. Converse Pro Leather high-tops were the shoe of choice on New York City playgrounds around 1980-81.",
+      "sources": [
+        "complex-puma-suede",
+        "complex-pro-leather"
+      ],
+      "confidence": "secondary",
+      "note": "Complex cites Bobbito Garcia's book Where'd You Get Those? for the Pro Leather on NYC playgrounds.",
+      "who": "Bronx b-boys",
+      "short": "Puma Suedes and Clydes suited breakdancing; Beat Street took the look to Europe."
+    },
+    {
+      "decades": "1983-1986",
+      "scene": "Run-DMC and unlaced adidas Superstars",
+      "text": "Run-DMC dropped the glam stage costumes of earlier rappers for street clothes: Kangol hats, leather jackets and adidas Superstars worn without laces. Run said the unlaced look came from jail, where shoelaces were taken away. Their single 'My Adidas' (May 1986) answered an anti-sneaker song, 'Felon Sneakers'. Fans held up their adidas at the group's concerts, and adidas signed Run-DMC to a reported $1.6 million deal, the first endorsement deal between rappers and a sportswear brand.",
+      "sources": [
+        "osu-run-dmc",
+        "si-run-dmc",
+        "wiki-superstar",
+        "adidas-superstar-born"
+      ],
+      "confidence": "secondary",
+      "who": "Run-DMC",
+      "short": "Superstars without laces, 'My Adidas' in 1986, and a reported $1.6 million deal."
+    },
+    {
+      "decades": "1980s-2000s",
+      "scene": "Air Force 1 in Baltimore, Harlem and East Coast hip-hop",
+      "text": "Nike dropped the Air Force 1 in 1984. Three Baltimore shops persuaded Nike to bring it back in monthly colors, and collectors traveled to buy them. In 1988 DJ E-Z Rock appeared on the cover of It Takes Two in an Air Force 1 customized with Louis Vuitton logos by the Harlem designer Dapper Dan. The shoes were nicknamed 'Uptowns' because they were bought, sold and seen most in uptown Manhattan. Hip-hop took up the white-on-white low when it came out in the late 1990s.",
+      "sources": [
+        "sothebys-af1",
+        "nike-af1-history",
+        "engvall-small-luxuries"
+      ],
+      "confidence": "secondary",
+      "note": "Sotheby's dates the Baltimore deal to 1985; Nike says the 'Shoe of the Month' program began in late 1985. Engvall (p. 69) says the shoes were called 'Uptowns' because that's where they were bought, sold and seen most.",
+      "who": "Baltimore, Harlem, East Coast",
+      "short": "Baltimore shops brought back the Air Force 1; uptown Manhattan called them 'Uptowns'."
+    },
+    {
+      "decades": "1980s-1990s",
+      "scene": "Air Jordan and the start of sneaker collecting",
+      "text": "In the 1984 preseason Jordan wore a black-and-red Nike Air Ship, made for him while the Air Jordan 1 was still unfinished, and on February 25, 1985 the NBA wrote to Nike that his shoes broke its uniform rules (shoes had to be mostly white). He wore the black-and-red Air Jordan 1 at the February 1985 Slam Dunk Contest. When the Air Jordan 1 went on sale in April 1985, Nike's first Jordan ad said the league had thrown the shoes out of the game, so the Air Jordan 1 became known as the 'banned' shoe. Nike credits the Air Jordan 1 and the Air Force 1 with starting the collecting culture of 'sneakerheads'.",
+      "sources": [
+        "nike-aj1-banned",
+        "sothebys-air-ship",
+        "nike-af1-history"
+      ],
+      "confidence": "secondary",
+      "note": "The 'banned' Air Jordan 1 is partly a marketing story. Sotheby's Air Ship lot notes say the NBA's letter referred to the black-and-red Air Ships Jordan wore in an October 18, 1984 preseason game. Nike's 2014 archive report agrees the Air Ship was the shoe the league objected to and that the per-game fine was a threat, not a record of payments, though one passage on the same Nike page says black-and-red Air Jordan 1s were seen in two preseason games.",
+      "who": "Air Jordan, sneakerheads",
+      "short": "The NBA objected to Jordan's shoes; Nike sold the Air Jordan 1 as 'banned'."
+    },
+    {
+      "decades": "1980s-2000s",
+      "scene": "Skateboarders",
+      "text": "Once basketball moved on to newer technology, skaters bought older leather and suede high-tops like the Nike Blazer cheaply. Their flat soles gave good board feel, and the high collar protected the ankle. Nike made a skate-specific Blazer for its SB line in 2005.",
+      "sources": [
+        "nike-blazer-history"
+      ],
+      "confidence": "secondary",
+      "who": "Skateboarders",
+      "short": "Old high-tops like the Blazer, cheap, flat-soled and protective; Nike's SB Blazer in 2005."
+    },
+    {
+      "decades": "2000s-2020s",
+      "scene": "Rap label collaborations and luxury fashion",
+      "text": "Nike made Air Force 1s with the logos of Roc-A-Fella, Shady Records and Terror Squad on the heel. Fashion designers reworked the shoe for its 35th anniversary in 2017, including Virgil Abloh, whose Louis Vuitton x Nike Air Force 1 came out in 2022.",
+      "sources": [
+        "sothebys-af1"
+      ],
+      "confidence": "secondary",
+      "who": "Rap labels and luxury",
+      "short": "Label-logo Air Force 1s, then Virgil Abloh's Louis Vuitton version in 2022."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "canvas-high-top",
+      "relation": "predecessor",
+      "note": "The canvas, vulcanized basketball shoe (Converse All Star) that leather basketball shoes were built to replace. adidas's Chris Severn designed the Supergrip after the canvas of his All Stars collapsed under him.",
+      "sources": [
+        "adidas-superstar-born"
+      ]
+    },
+    {
+      "garment_id": "court-sneaker",
+      "relation": "sibling",
+      "note": "The leather low-top on a cupsole, made for tennis. Low basketball shoes like the Superstar share its leather upper on a thick rubber sole, and a rubber shell toe or herringbone tread usually tells them apart.",
+      "sources": [
+        "adidas-superstar-born",
+        "wiki-superstar"
+      ]
+    },
+    {
+      "garment_id": "skate-shoe",
+      "relation": "inspired",
+      "note": "Skaters adopted leather and suede basketball high-tops such as the Nike Blazer for off-the-court use, and Nike made a skate-specific Blazer for its SB line in 2005.",
+      "sources": [
+        "nike-blazer-history"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "track-jacket",
+      "note": "1970s-1980s New York b-boys made the adidas tracksuit part of their crew look, and Run-DMC wore three stripes with the shell-toe Superstars they rapped about in 'My Adidas' (1986).",
+      "sources": [
+        "hs-tracksuit-timeline"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "adidas-track-pants",
+      "note": "The bottom half of the same adidas tracksuit, worn by New York b-boys and Run-DMC with shell-toe Superstars in the 1980s; Highsnobiety ties adidas's slimmer SST ('Superstar') tracksuit to that era.",
+      "sources": [
+        "hs-tracksuit-timeline"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "lee-101-riders",
+      "note": "1980s hip-hop street style: Lee jeans with Kangol hats, gold chains, and Pumas or adidas without laces. Run-DMC took up the laceless adidas and recorded 'My Adidas' to defend the look.",
+      "sources": [
+        "fashion-killa"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "canvas-high-top",
+      "how_to_tell_apart": "Look at the upper and the sole. The canvas high-top has a cloth upper on a thin vulcanized sole. The leather basketball sneaker has a leather or suede upper, a padded tongue and collar, a big heel counter and usually a thicker cupsole.",
+      "sources": [
+        "adidas-superstar-born",
+        "nike-blazer-history"
+      ],
+      "tell_short": "**Cloth upper** on a thin vulcanized sole.",
+      "tell_component": "vulcanized-sole"
+    },
+    {
+      "garment_id": "court-sneaker",
+      "how_to_tell_apart": "A tennis sneaker is almost always low, with a thin, flat cupsole and little padding at the ankle. A low basketball shoe has a thicker sole with a herringbone tread, a fatter padded collar, and sometimes a rubber shell toe, as on the Superstar.",
+      "sources": [
+        "adidas-superstar-born",
+        "wiki-superstar"
+      ],
+      "tell_short": "**Almost always low**, on a thin, flat cupsole with little ankle padding.",
+      "tell_component": "cupsole"
+    },
+    {
+      "garment_id": "skate-shoe",
+      "how_to_tell_apart": "A skate shoe is built for board feel, usually on a flat sole. A leather basketball shoe has a herringbone tread for grip on a court and a big, stiff heel counter for support; skaters who wore basketball high-tops like the Blazer chose them for their flat soles.",
+      "sources": [
+        "nike-blazer-history",
+        "adidas-superstar-born"
+      ],
+      "tell_short": "**Built for board feel**, usually on a flat sole.",
+      "tell_component": "vulcanized-sole"
+    }
+  ],
+  "notable_makers": [
+    "adidas",
+    "Nike",
+    "Converse",
+    "Puma"
+  ],
+  "sources": [
+    {
+      "key": "adidas-superstar-born",
+      "kind": "maker",
+      "title": "adidas Superstar: How an Icon was Born (adidas Group magazine, interviews with Chris Severn and Sandra Trapp of the adidas Archive)",
+      "url": "https://www.adidas-group.com/en/magazine/innovation/adidas-superstar-how-an-icon-was-born"
+    },
+    {
+      "key": "wiki-superstar",
+      "kind": "writeup",
+      "title": "Adidas Superstar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Adidas_Superstar"
+    },
+    {
+      "key": "nike-blazer-history",
+      "kind": "maker",
+      "title": "The History of the Blazer (Nike, Department of Nike Archives)",
+      "url": "https://www.nike.com/a/blazer-history"
+    },
+    {
+      "key": "nike-af1-history",
+      "kind": "maker",
+      "title": "The History of the Air Force 1 (Nike, Department of Nike Archives)",
+      "url": "https://www.nike.com/a/air-force-1-history"
+    },
+    {
+      "key": "wiki-puma-clyde",
+      "kind": "writeup",
+      "title": "Puma Clyde (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Puma_Clyde"
+    },
+    {
+      "key": "complex-puma-suede",
+      "kind": "writeup",
+      "title": "The PUMA Suede and B-Boy Culture (Complex)",
+      "url": "https://www.complex.com/sneakers/a/corey-pellatt/puma-suede-bboy-culture"
+    },
+    {
+      "key": "complex-pro-leather",
+      "kind": "writeup",
+      "title": "10 Questions Answered About the Converse Dr. J Pro Leather Collection (Complex, 2011)",
+      "url": "https://www.complex.com/sneakers/2011/08/10-questions-answered-about-the-converse-dr-j-pro-leather-collection"
+    },
+    {
+      "key": "osu-run-dmc",
+      "kind": "museum",
+      "title": "Walk This Way: New School Rap, Run DMC and Adidas (Ohio State University Historic Costume & Textiles Collection, Fashion2Fiber exhibit)",
+      "url": "https://fashion2fiber.osu.edu/exhibits/show/fashion-and-music/1980s--the-mtv-era/rap-and-fashion/walk-this-way--new-school-rap-"
+    },
+    {
+      "key": "si-run-dmc",
+      "kind": "museum",
+      "title": "Run-DMC Superstar 80s Sneakers (Smithsonian National Museum of African American History and Culture)",
+      "url": "https://music.si.edu/node/1093"
+    },
+    {
+      "key": "sothebys-af1",
+      "kind": "writeup",
+      "title": "Hip Hop, Refashion and the Cultural Legacy of Nike's Air Force 1 (Sotheby's)",
+      "url": "https://www.sothebys.com/en/articles/hip-hop-refashion-and-the-cultural-legacy-of-nikes-air-force-1"
+    },
+    {
+      "key": "nike-aj1-banned",
+      "kind": "maker",
+      "title": "How the Air Jordan 1 Banned Colorway Sparked a Sneaker Revolution (Nike, quoting a 2014 Digital Nike Archives report)",
+      "url": "https://www.nike.com/a/air-jordan-banned-history"
+    },
+    {
+      "key": "sothebys-air-ship",
+      "kind": "writeup",
+      "title": "Michael Jordan Earliest Known Regular Season Nikes: Game Worn & Signed Air Ships (Sotheby's lot notes, 2021)",
+      "url": "https://www.sothebys.com/en/buy/auction/2021/mgm-resorts-x-sothebys-a-celebration-of-art-luxury-and-culture-luxury-live/michael-jordan-earliest-known-regular-season-nikes"
+    },
+    {
+      "key": "engvall-small-luxuries",
+      "kind": "book",
+      "title": "Nick Engvall, Small Luxuries: Sneakers (2026), p. 69",
+      "url": "https://books.google.com/books?id=hkjFEQAAQBAJ&pg=PA69"
+    },
+    {
+      "key": "hs-tracksuit-timeline",
+      "kind": "writeup",
+      "title": "The adidas tracksuit timeline (Highsnobiety)",
+      "url": "https://highsnobiety.com/p/adidas-tracksuit-timeline"
+    },
+    {
+      "key": "fashion-killa",
+      "kind": "book",
+      "title": "Sowmya Krishnamurthy, Fashion Killa: How Hip-Hop Revolutionized High Fashion (2024), p. 33",
+      "url": "https://books.google.com/books?id=4UcYEQAAQBAJ&pg=PA33"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Chris Severn had played high-school basketball in canvas All Stars, and the canvas collapsed under him on fast stops, leaving blisters.[^adidas-superstar-born] After the 1960 Rome Olympics, Horst Dassler agreed to build something better at adidas's French factory, keeping it secret from his parents.[^adidas-superstar-born][^wiki-superstar] It had a leather upper, a big heel counter and a herringbone rubber sole for grip, and in 1965 it launched as the Supergrip and the high-top Pro Model.[^adidas-superstar-born][^wiki-superstar] The shell-toe Superstar followed; sources disagree on whether that was 1969 or 1970.[^wiki-superstar][^adidas-superstar-born]\n\nPuma, Nike and Converse answered in leather and suede,[^wiki-puma-clyde][^nike-blazer-history][^complex-pro-leather] and the shoes soon left the court. Walt Frazier reportedly wore his suede Clydes in hundreds of colors.[^wiki-puma-clyde] Bronx b-boys took up Puma Suedes for their thick rubber soles.[^complex-puma-suede] Run-DMC wore Superstars without laces, rapped 'My Adidas', and signed a reported $1.6 million deal with adidas.[^osu-run-dmc][^si-run-dmc] Baltimore shops brought the Air Force 1 back into production, and uptown Manhattan gave it the nickname 'Uptowns'.[^sothebys-af1][^nike-af1-history][^engvall-small-luxuries]\n\nNike credits the Air Force 1 and Air Jordan 1 with starting sneaker collecting.[^nike-af1-history] Reissues and luxury versions keep the old shoes in production, from Chromexcel Pro Leathers to a Louis Vuitton Air Force 1.[^complex-pro-leather][^sothebys-af1]",
+    "fit": "The thick cupsole puts the weight at the bottom, so the trousers have to carry it. Straight or slightly wide legs, hemmed to just touch the top of the shoe with no break, work best. Skinny trousers make the shoe look like a clown's, and long, wide hems that pile on top of it make it look like a slipper. With high-tops, end the trouser above the collar, by cropping or a single cuff, or let a straight leg sit on the tongue; never bunch denim around the padding.\n\nLace high-tops most of the way up. A loose, flopping collar makes the shoe look bigger, not relaxed. Worn unlaced or with fat laces, it needs the rest of the outfit to match: roomy trousers, a heavy top. Crew socks with high-tops, white athletic socks with lows and shorts, hidden socks only with cropped trousers.",
+    "wearing": "The white leather low can be all white or carry one quiet contrast colour on the heel or side. Wear it with [[levis-501xx]] or [[selvedge-jeans]] in a straight cut, [[army-khaki-chinos]] or [[baker-pants]], and a [[pocket-tee]], [[rugby-shirt]] or grey [[crewneck-sweater]]. That outfit is hard to get wrong. Keep the leather clean but don't fuss over creases; a worn-in pair looks better than a box-fresh one. Wear a bright suede low in a single colour with otherwise plain navy, grey or olive, so the shoe is the only bright piece.\n\nHigh-tops want sport and street clothes around them: a [[hooded-sweatshirt]] or [[champion-reverse-weave]] sweatshirt, a [[varsity-jacket]], [[coach-jacket]] or [[ma-1]], with straight jeans or [[sweatpants]]. Don't wear a [[track-jacket]], [[adidas-track-pants]] and shell-toe lows together; take one piece, not all three. The white low can go under an unstructured [[sport-coat]] with chinos, but not under a suit: the chunky sole and padded collar look wrong beneath sharp tailoring. Keep both cuts out of the rain.",
+    "keep": [
+      "A leather or suede upper. In canvas or mesh it is a different shoe.",
+      "A thick rubber cupsole. The weight at the bottom marks it as a basketball shoe.",
+      "A padded collar and tongue. Without them it looks thin and generic.",
+      "A simple colour scheme: one or two colours. Busy colour-blocking ages faster than anything else about it."
+    ],
+    "fine_to_change": [
+      "Any single colour, in smooth leather or suede.",
+      "Low, mid or high cut; an ankle strap if you like the look, though most look cleaner without.",
+      "Plain toe, shell toe or perforated toe.",
+      "A slim vulcanized sole instead of a cupsole, for a lighter shoe that's easier with slimmer trousers.",
+      "An oversized or extra-chunky version, as long as the trousers are wide enough to balance it."
+    ],
+    "no_longer": [
+      "A canvas upper on a thin vulcanized sole with a foxing stripe makes it a [[canvas-high-top]].",
+      "A low, slim, flat cupsole with little ankle padding and no herringbone makes it a [[court-sneaker]].",
+      "A very puffy tongue on a flat waffle or vulcanized sole makes it a [[skate-shoe]].",
+      "A mesh upper on a foam running sole makes it closer to a [[running-sneaker]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Basketball Sneaker",
+      "card_line": "Leather or suede sneaker on a thick rubber sole, from basketball.",
+      "hero_mode": "rings",
+      "origin_short": "Chris Severn got blisters when canvas All Stars collapsed under him. Horst Dassler built a leather replacement at adidas's French factory, launched in 1965.",
+      "wear_short": "A leather or suede sneaker on a thick rubber sole, taken to the street by hip-hop. Wear the white leather low with straight jeans; the high-top is louder and needs trousers that show it.",
+      "formality_note": "Street and sport clothes, or an unstructured sport coat at a push.",
+      "weather_note": "Warm to around freezing with thick socks; keep it out of the rain.",
+      "third_fact_note": "Cut low below the ankle, or high with a padded collar over it.",
+      "era_note": "Built at Adidas's French factory, launched in 1965, and still reissued.",
+      "fit_rule": "Straight or slightly wide legs, hemmed to just touch the shoe with no break.",
+      "wearing_rule": "A white leather low with straight jeans and a plain tee is hard to get wrong.",
+      "buying_rule": "Leather or suede over a thick cupsole and padded collar, in any colour and at any height.",
+      "signature": "**Thick rubber cupsole** under a leather upper and a padded collar.",
+      "anatomy": [
+        {
+          "component_id": "padded-collar",
+          "label": "Padded collar",
+          "note": "Cushions the ankle and heel. Never bunch denim around the padding."
+        },
+        {
+          "component_id": "cupsole",
+          "label": "Thick cupsole",
+          "note": "The weight at the bottom marks it as a basketball shoe."
+        },
+        {
+          "component_id": "eyelet-lacing",
+          "label": "Eyelet lacing",
+          "note": "Lace high-tops most of the way up; a flopping collar looks bigger and sloppier."
+        },
+        {
+          "component_id": "plain-toe",
+          "label": "Plain toe",
+          "note": "No cap. Shell and perforated toes are fine too."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "textile-lining",
+          "label": "Textile lining",
+          "note": "Thin cotton jersey, polyester or mesh; cooler and cheaper than leather."
+        },
+        {
+          "component_id": "stitched-cupsole",
+          "label": "Stitched cupsole",
+          "note": "Sewn to the upper through the sidewall as well as glued; more durable than a cemented one."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Hem just touches the shoe",
+          "at": {
+            "view": 0,
+            "point": [
+              480,
+              290
+            ]
+          }
+        },
+        {
+          "label": "Laced most of the way",
+          "component_id": "eyelet-lacing"
+        },
+        {
+          "label": "No denim bunched at collar",
+          "component_id": "padded-collar"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "Straight [[levis-501xx]] or [[selvedge-jeans]], [[army-khaki-chinos]] or [[baker-pants]]; [[sweatpants]] with high-tops.",
+          "avoid": "Skinny trousers make it look like a clown's shoe; long, wide hems piled on top make it a slipper."
+        },
+        {
+          "slot": "Up top",
+          "works": "A [[pocket-tee]], [[rugby-shirt]] or grey [[crewneck-sweater]]; with high-tops a [[hooded-sweatshirt]], [[varsity-jacket]], [[coach-jacket]] or [[ma-1]].",
+          "avoid": "A suit: the chunky sole and padded collar look wrong beneath sharp tailoring."
+        },
+        {
+          "slot": "Socks",
+          "works": "Crew socks with high-tops, white athletic socks with lows and shorts.",
+          "avoid": "Hidden socks, except with cropped trousers."
+        },
+        {
+          "slot": "Colour",
+          "works": "White leather, all white or with one quiet contrast, or a bright suede low with plain navy, grey or olive.",
+          "avoid": "Busy colour-blocking, which ages faster than anything else about it."
+        },
+        {
+          "slot": "Tracksuit",
+          "works": "One piece of the look: the shell-toes, a [[track-jacket]] or [[adidas-track-pants]], not all three.",
+          "avoid": "Jacket, track pants and shell-toes all at once. Pick one."
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "levis-501xx"
+      ],
+      "variants_tell": "Most differ in cut, high or low, and a few in suede uppers or thin vulcanised soles.",
+      "timeline_origin": {
+        "who": "adidas, Chris Severn",
+        "short": "The leather Supergrip and its high-top twin, the Pro Model, replace collapsing canvas."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Its weight sits at the bottom, in the thick cupsole."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

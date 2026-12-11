@@ -1,0 +1,75 @@
+{
+  "garment_id": "stroller",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:12:59+00:00",
+  "seconds": 115.6,
+  "usage": {
+    "prompt": 945,
+    "output": 1842,
+    "thinking": 5756
+  },
+  "search_queries": [
+    "\"Also hören Sie mal zu\" \"Redlhammer\" \"Locarno\"",
+    "\"stroller\" \"striped trousers\" OR \"black sack coat\" etiquette OR \"Apparel Arts\" OR \"Esquire\" 1930s OR 1940s OR 1950s",
+    "\"Beerbohm\" \"lounge suit\" \"V&A\" OR \"Victoria and Albert\"",
+    "site:oed.com \"stroller\" \"1901\"",
+    "site:oed.com/dictionary/stroller_n OR site:oed.com \"stroller, n.\"",
+    "\"Stresemann\" \"Locarno\" jacket OR cutaway OR \"Kombination\" OR \"Stresemann-Anzug\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "historicalmenswear.com",
+      "url": "https://www.historicalmenswear.com/1800s/"
+    },
+    {
+      "title": "neh.gov",
+      "url": "https://www.neh.gov/humanities/2008/marchapril/feature/the-dandy"
+    },
+    {
+      "title": "oed.com",
+      "url": "https://www.oed.com/dictionary/zephyr_n"
+    },
+    {
+      "title": "gentlemansgazette.com",
+      "url": "https://www.gentlemansgazette.com/stresemann/"
+    },
+    {
+      "title": "ulis-buecherecke.ch",
+      "url": "https://ulis-buecherecke.ch/Neue%20Eintr%C3%A4ge%202020/also_h%C3%B6ren_sie_mal_zu.pdf"
+    },
+    {
+      "title": "oed.com",
+      "url": "https://www.oed.com/dictionary/stroller_n"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "The British evolution from the late-19th-century lounge suit replacing the frock and morning coat is supported by Victoria and Albert Museum records. However, the claim that the American name 'stroller' came later than the 1925 Stresemann episode is contradicted by the Oxford English Dictionary, which attests U.S. 'stroller' for a semi-formal daytime suit jacket from 1901, and 1930s trade press like Apparel Arts used it alongside etiquette books. Accounts of Stresemann's 1925 debut remain disputed: Theodor Eschenburg's 1995 memoir places it at Locarno because of the heat (after a Foreign Office colleague discovered the style in America), whereas secondary menswear writeups place it at the formal London signing on 1 December 1925.",
+      "suggested_text": "Nobody invented it. In Britain, the lounge suit spread from informal wear in the late 19th century and, in the early 20th, began to replace the frock coat and the morning coat. Men began wearing a black lounge jacket with the striped trousers and waistcoat they already wore with a morning coat. The American name 'stroller' is recorded from 1901 and appeared in both US menswear trade magazines and etiquette books. The German name honours Gustav Stresemann, the Weimar foreign minister: accounts differ on whether he first wore the combination during the October 1925 Locarno talks (as Theodor Eschenburg recalled, after a Foreign Office colleague brought the style back from America) or at the formal London signing on 1 December 1925, but his adoption of it popularized the outfit in Germany.",
+      "evidence": [
+        {
+          "title": "Oxford English Dictionary: 'stroller, n.'",
+          "url": "https://www.oed.com/dictionary/stroller_n",
+          "kind": "book",
+          "says": "Attests 'stroller' from 1901 as 'U.S. A man's suit jacket worn for semi-formal daytime events, typically resembling a tuxedo jacket but without satin or grosgrain on the lapels.'"
+        },
+        {
+          "title": "Theodor Eschenburg, Also hören Sie mal zu. Geschichte und Geschichten 1904 bis 1933 (Berlin: Siedler, 1995)",
+          "url": "https://ulis-buecherecke.ch/Neue%20Eintr%C3%A4ge%202020/also_h%C3%B6ren_sie_mal_zu.pdf",
+          "kind": "book",
+          "says": "Recalls that Foreign Office official Redlhammer had discovered the garment in America and showed it to Stresemann, and that Stresemann and Reichsminister Luther decided to wear the combination instead of the cutaway 'because of the heat in Locarno'."
+        },
+        {
+          "title": "National Endowment for the Humanities: 'The Dandy' (interview on 1930s Esquire and Apparel Arts)",
+          "url": "https://www.neh.gov/humanities/2008/marchapril/feature/the-dandy",
+          "kind": "writeup",
+          "says": "Notes that in 1930s Apparel Arts and Esquire usage, 'semi-formal' for daytime meant 'a stroller, which is a short black coat worn with odd striped trousers'."
+        }
+      ]
+    }
+  ]
+}

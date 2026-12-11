@@ -1,0 +1,43 @@
+{
+  "garment_id": "dr-martens-1460",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:57:43+00:00",
+  "seconds": 64.0,
+  "usage": {
+    "prompt": 969,
+    "output": 1640,
+    "thinking": 3704
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Dr. Martens plc's corporate heritage archive, the V&A, and Klaus Maertens and Herbert Funck's joint sole patent corroborate the core timeline and authorship: Maertens injured his foot in 1945, developed an air-cushioned sole, and began production with engineer Herbert Funck in 1947 (selling largely to older women in Germany) before R. Griggs Group (founded 1901 in Northamptonshire) licensed the sole in 1959. Both Dr. Martens plc and the V&A confirm that Bill Griggs and R. Griggs designed the eight-eyelet 1460 British work boot launched on 1 April 1960, adding the reshaped sole, yellow welt stitching, AirWair branding, and heel loop.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Our brand - Dr. Martens plc",
+          "url": "https://www.drmartensplc.com/about-us/our-brand/",
+          "kind": "maker",
+          "says": "Dates origins to 1945 when Dr. Klaus Maertens created an air-cushioned sole to aid recovery from a broken foot, partnered with engineer Dr. Herbert Funck to begin formal production in 1947, and states that in 1959 R. Griggs Group (owned by Bill Griggs) bought UK manufacturing rights and created the eight-hole 1460 boot (1 April 1960) with an altered sole shape, yellow welt stitch, Airwair branding, and heel loop."
+        },
+        {
+          "title": "Dr Martens dips toe into new market • V&A Blog",
+          "url": "https://www.vam.ac.uk/blog/museum-of-childhood/dr-martens-dips-toe-into-new-market",
+          "kind": "museum",
+          "says": "Confirms that Maertens and Funck developed air-cushioned soles after Maertens injured his foot in 1945, repurposed ex-military stock, marketed the boots to older women, and that Bill Griggs spotted an international advert, bought the license in 1959, and created the original eight-eyelet 1460 boot design with yellow stitching."
+        },
+        {
+          "title": "US3046679A - Footwear with bottom soles made of elastic material",
+          "url": "https://patents.google.com/patent/US3046679A/en",
+          "kind": "spec",
+          "says": "US patent (filed 1957, granted 1962) naming Klaus Maertens of Seeshaupt, Germany, and Herbert Funck as joint inventors of elastic-soled footwear construction."
+        }
+      ]
+    }
+  ]
+}

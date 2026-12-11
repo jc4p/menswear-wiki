@@ -1,0 +1,399 @@
+{
+  "garment_id": "waffle-thermal",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: rib crew neck, pullover, waffle grid texture overall, set-in long sleeves, rib cuffs, straight hem, no pockets",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9973
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          41,
+          90,
+          496,
+          910
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          504,
+          90,
+          959,
+          910
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "Close round neckline finished with a stitched ribbed band visible on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              104,
+              336,
+              226
+            ],
+            "marker": [
+              268,
+              208
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              200,
+              105,
+              336,
+              226
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              37,
+              356,
+              289
+            ],
+            "crop_garment": 0.669
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              663,
+              104,
+              799,
+              156
+            ],
+            "marker": [
+              731,
+              138
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              105,
+              798,
+              156
+            ],
+            "refined": true,
+            "crop": [
+              651,
+              25,
+              811,
+              253
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "pullover",
+        "kind": "closure",
+        "label": "Pullover (no opening)",
+        "visible": true,
+        "status": "global",
+        "reason": "Continuous unbroken front chest below the crew neck with no opening or placket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              226,
+              326,
+              395
+            ],
+            "marker": [
+              268,
+              310
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              197,
+              348,
+              424
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "waffle-knit",
+        "kind": "fabric",
+        "label": "Waffle knit",
+        "visible": true,
+        "status": "global",
+        "reason": "Fine grid texture of small raised waffle squares drawn across the entire body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              440,
+              341,
+              620
+            ],
+            "marker": [
+              268,
+              530
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              173,
+              395,
+              363,
+              665
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed stretch-knit cuffs finishing both long sleeves at the wrists",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              49,
+              804,
+              111,
+              895
+            ],
+            "marker": [
+              78,
+              852
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              32,
+              697,
+              192,
+              925
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              888,
+              804,
+              951,
+              895
+            ],
+            "marker": [
+              922,
+              852
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              805,
+              705,
+              965,
+              932
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat even bottom hem with double-needle topstitching on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              848,
+              395,
+              889
+            ],
+            "marker": [
+              268,
+              872
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              753,
+              348,
+              981
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              605,
+              848,
+              858,
+              889
+            ],
+            "marker": [
+              731,
+              872
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              651,
+              753,
+              811,
+              981
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "henley",
+        "tells": [
+          {
+            "feature": "Closed round ribbed crew neckline with no front notch",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              105,
+              336,
+              226
+            ],
+            "marker": [
+              268,
+              208
+            ],
+            "crop": [
+              180,
+              38,
+              356,
+              289
+            ],
+            "crop_garment": 0.672
+          },
+          {
+            "feature": "Unbroken pullover front chest with no buttoned placket",
+            "component_id": "pullover",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              226,
+              326,
+              395
+            ],
+            "marker": [
+              268,
+              310
+            ],
+            "crop": [
+              188,
+              197,
+              348,
+              424
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Raised waffle-knit grid texture across the fabric",
+            "component_id": "waffle-knit",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              440,
+              341,
+              620
+            ],
+            "marker": [
+              268,
+              530
+            ],
+            "crop": [
+              173,
+              395,
+              363,
+              665
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 51.1,
+      "usage": {
+        "prompt": 3992,
+        "output": 936,
+        "thinking": 5181
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Ecru (natural cream, not bright white) cotton waffle knit over the whole shirt: body, sleeves, ribbed crew neck and rib cuffs all the same ecru, the waffle grid as drawn.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a heavy one in ecru or oatmeal."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "it comes in a natural cream rather than white"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "bright white reads as long johns"
+      }
+    ]
+  }
+}

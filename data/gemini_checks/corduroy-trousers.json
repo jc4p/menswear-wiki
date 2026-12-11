@@ -1,0 +1,43 @@
+{
+  "garment_id": "corduroy-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:36:13+00:00",
+  "seconds": 51.9,
+  "usage": {
+    "prompt": 809,
+    "output": 1563,
+    "thinking": 3608
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Oxford English Dictionary confirms 1774 as its earliest attestation of 'corduroy' (Chadwick's British Patent No. 1093, spelling it 'corderoys') and cites Wolstenholme's 1776 fustian patent omitting it while noting the cloth was well known by 1790, aligning with the Philological Society's 1891–93 account. Primary court records in the Proceedings of the Old Bailey confirm 'corderoy breeches' were already worn in London by June 1775, while corduroy trousers appear in Old Bailey records by the 1820s as long trousers replaced knee breeches (and earlier 1772 newspaper advertisements in Manchester also mention 'corderoy').",
+      "suggested_text": "The cloth appears in English records in the early 1770s: the OED's earliest recorded use of 'corduroy' is Chadwick's 1774 patent (spelled 'corderoys', with a 1772 Manchester newspaper notice even earlier), and although a 1776 fustian patent omits it, the cloth was well established by 1790. Corduroy breeches appear immediately—recorded in a London Old Bailey theft trial by 1775—followed by full-length corduroy trousers in the early 1800s as trousers replaced breeches. No single maker began or ended them, and they are still made everywhere.",
+      "evidence": [
+        {
+          "title": "corduroy, n. & adj. | Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/corduroy_n",
+          "kind": "book",
+          "says": "OED's earliest evidence for 'corduroy' is from 1774, in the writing of Chadwick (British Patent No. 1093)."
+        },
+        {
+          "title": "Trial of Robert Walker, 12 July 1775 | The Proceedings of the Old Bailey",
+          "url": "https://www.oldbaileyonline.org/record/17750712",
+          "kind": "archive",
+          "says": "Indicts Robert Walker for stealing 'a pair of corderoy breeches, value two shillings' on 20 June 1775."
+        },
+        {
+          "title": "Transactions / Proceedings of the Philological Society (1891–93) | Internet Archive",
+          "url": "https://archive.org/stream/proceedingsphil04britgoog/proceedingsphil04britgoog_djvu.txt",
+          "kind": "book",
+          "says": "Describes corduroy as 'a trade word of English concoction, introduced between 1776 and 1787, as a name of corded fustian', noting 'corderoy' as the earliest spelling."
+        }
+      ]
+    }
+  ]
+}

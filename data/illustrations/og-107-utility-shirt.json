@@ -1,0 +1,549 @@
+{
+  "garment_id": "og-107-utility-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Type III (1964-c.1975): V-pointed buttoned flap chest pockets and buttoned cuffs.",
+  "edits": [
+    "Replace the plain banded sleeve ends on both views with buttoned shirt cuffs: each cuff closes with one button, and on the back view show a short sleeve placket above each cuff with a button."
+  ],
+  "status": "approved",
+  "notes": "drawn as Type III: convertible collar, CF buttons, 2 V-point buttoned flap chest pockets, blank name/service tapes above pockets, button cuffs with plackets (edit). Tube-sleeve Type I variant not drawn.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          45,
+          90,
+          493,
+          910
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          507,
+          90,
+          955,
+          910
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "convertible-collar",
+        "kind": "collar",
+        "label": "Convertible collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Open fold-over collar without a separate stand, with throat button and loop on the lapels.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              104,
+              342,
+              326
+            ],
+            "marker": [
+              217,
+              206
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              196,
+              106,
+              341,
+              306
+            ],
+            "refined": true,
+            "crop": [
+              167,
+              71,
+              370,
+              359
+            ],
+            "crop_garment": 0.769
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              666,
+              104,
+              796,
+              168
+            ],
+            "marker": [
+              731,
+              138
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              667,
+              106,
+              795,
+              167
+            ],
+            "refined": true,
+            "crop": [
+              651,
+              34,
+              811,
+              261
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front topstitched placket fastened with five visible buttons below the open collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              305,
+              282,
+              893
+            ],
+            "marker": [
+              268,
+              554
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              189,
+              482,
+              349,
+              709
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of straight-set chest patch pockets with V-pointed buttoned flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              162,
+              377,
+              243,
+              540
+            ],
+            "marker": [
+              202,
+              418
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              122,
+              345,
+              282,
+              572
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-sateen",
+        "kind": "fabric",
+        "label": "Cotton sateen",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth matte-sheen olive cotton sateen cloth depicted throughout the body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              580,
+              385,
+              780
+            ],
+            "marker": [
+              340,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              249,
+              550,
+              431,
+              810
+            ],
+            "crop_garment": 0.977
+          }
+        ]
+      },
+      {
+        "id": "tubular-sleeve",
+        "kind": "cuff",
+        "label": "Tube sleeve (no cuff)",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "This Type III drawing has buttoned shirt cuffs with sleeve plackets rather than plain tubular hems.",
+        "placements": []
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style banded cuffs closing with a single button and short buttoned sleeve placket on the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              54,
+              785,
+              121,
+              869
+            ],
+            "marker": [
+              87,
+              827
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              27,
+              688,
+              187,
+              916
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              516,
+              785,
+              583,
+              869
+            ],
+            "marker": [
+              543,
+              827
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              489,
+              688,
+              649,
+              916
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "sewn-insignia-tapes",
+        "kind": "detail",
+        "label": "Name and service tapes",
+        "visible": true,
+        "status": "local",
+        "reason": "Rectangular cloth name and service tapes sewn horizontally above both chest pockets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              296,
+              336,
+              374,
+              369
+            ],
+            "marker": [
+              335,
+              352
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              255,
+              239,
+              415,
+              466
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "jungle-fatigue-jacket",
+        "tells": [
+          {
+            "feature": "Two straight-set flapped chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              162,
+              377,
+              243,
+              540
+            ],
+            "marker": [
+              202,
+              418
+            ],
+            "crop": [
+              122,
+              345,
+              282,
+              572
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "overshirt/Two chest pockets with pointed buttoned flaps"
+            ]
+          },
+          {
+            "feature": "Plain lower front with no hip pockets",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              575,
+              248,
+              880
+            ],
+            "marker": [
+              195,
+              725
+            ],
+            "crop": [
+              50,
+              529,
+              329,
+              926
+            ],
+            "crop_garment": 0.82
+          }
+        ]
+      },
+      {
+        "garment_id": "og-108-wool-field-shirt",
+        "tells": [
+          {
+            "feature": "Set-in shoulder and armhole seams",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              334,
+              155,
+              408,
+              415
+            ],
+            "marker": [
+              393,
+              260
+            ],
+            "crop": [
+              275,
+              148,
+              467,
+              422
+            ],
+            "crop_garment": 0.712
+          }
+        ]
+      },
+      {
+        "garment_id": "cpo-shirt-jacket",
+        "tells": [
+          {
+            "feature": "Plain four-hole buttons without anchor embossing",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              542,
+              278,
+              566
+            ],
+            "marker": [
+              268,
+              554
+            ],
+            "crop": [
+              189,
+              440,
+              349,
+              668
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "overshirt",
+        "tells": [
+          {
+            "feature": "Two chest pockets with pointed buttoned flaps",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              162,
+              377,
+              243,
+              540
+            ],
+            "marker": [
+              202,
+              418
+            ],
+            "crop": [
+              122,
+              345,
+              282,
+              572
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "jungle-fatigue-jacket/Two straight-set flapped chest pockets"
+            ]
+          },
+          {
+            "feature": "Plain button-front placket",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              305,
+              282,
+              893
+            ],
+            "marker": [
+              268,
+              554
+            ],
+            "crop": [
+              189,
+              482,
+              349,
+              709
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Sewn-on name and service tapes above chest pockets",
+            "component_id": "sewn-insignia-tapes",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              296,
+              336,
+              374,
+              369
+            ],
+            "marker": [
+              335,
+              352
+            ],
+            "crop": [
+              255,
+              239,
+              415,
+              466
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 66.2,
+      "usage": {
+        "prompt": 4451,
+        "output": 1104,
+        "thinking": 8932
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Faded olive-green cotton sateen with a slight sheen over the whole shirt: body, sleeves, collar, placket, both flapped chest pockets, cuffs and back yoke. Washed-out grey-green rather than saturated new olive. The blank tape rectangles above the pockets are the ghost of removed tapes: same faded olive, no lettering. Buttons dull green.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "The plain olive-green work shirt"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with olive, and the more faded the better"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "washed-out grey-green looks lived in"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Cotton sateen with its slight sheen"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Plain flat buttons in a dull green or brown"
+      },
+      {
+        "field": "variants[2].differences",
+        "quote": "dull green plastic buttons"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "A clean shirt, or the ghost of removed tapes, reads as workwear"
+      }
+    ]
+  }
+}

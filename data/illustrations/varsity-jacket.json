@@ -1,0 +1,616 @@
+{
+  "garment_id": "varsity-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "No chenille letter or patch on the chest: a plain chest.",
+  "edits": [
+    "Remove the curved wrinkle squiggle lines on both sleeves near the elbows in the front and back views. Keep everything else, including the chest letter patch, unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: striped knit rib collar/cuffs/waistband, snap front, 2 leather-welt slash pockets, plain back; edit removed elbow wrinkles. leather sleeves not distinguished (no colour in flats). Redrawn plain-chested: chest patch removed by markup edit (old flat in _history/varsity-jacket--01.png).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9963
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          38,
+          171,
+          482,
+          830
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          517,
+          171,
+          962,
+          829
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "knit-rib-collar",
+        "kind": "collar",
+        "label": "Knit rib collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit band collar shown at the neckline in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              169,
+              327,
+              286
+            ],
+            "marker": [
+              258,
+              228
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              172,
+              134,
+              347,
+              321
+            ],
+            "primary_reason": "set by hand so the close-ups differ",
+            "crop_garment": 0.695
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              673,
+              169,
+              807,
+              232
+            ],
+            "marker": [
+              720,
+              200
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              675,
+              171,
+              804,
+              229
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              123,
+              820,
+              294
+            ],
+            "crop_garment": 0.623,
+            "primary_reason": "anatomy close-up distinct from snap-front, leather-welt-pocket, steerhide-leather, knit-rib-waistband, striped-rib-trim"
+          }
+        ]
+      },
+      {
+        "id": "snap-front",
+        "kind": "closure",
+        "label": "Snap front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front closure with a vertical row of seven round metal snaps down to the waistband tab",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              340,
+              280,
+              520
+            ],
+            "marker": [
+              258,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              179,
+              342,
+              339,
+              513
+            ],
+            "primary_reason": "set by hand so the close-ups differ",
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "leather-welt-pocket",
+        "kind": "pocket",
+        "label": "Leather-welt pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of slanted single-welt hand pockets edged in cream leather matching the sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              533,
+              188,
+              669
+            ],
+            "marker": [
+              165,
+              601
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              516,
+              244,
+              686
+            ],
+            "primary_reason": "set by hand so the close-ups differ",
+            "crop_garment": 0.966
+          }
+        ]
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining is not visible except a plain unquilted patch at the inner neck",
+        "placements": []
+      },
+      {
+        "id": "wool-melton",
+        "kind": "fabric",
+        "label": "Wool melton",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte navy woven wool melton body shown on the torso panels",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              320,
+              375,
+              490
+            ],
+            "marker": [
+              332,
+              405
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              229,
+              294,
+              436,
+              516
+            ],
+            "crop_garment": 0.991
+          }
+        ]
+      },
+      {
+        "id": "steerhide-leather",
+        "kind": "fabric",
+        "label": "Steerhide/cowhide leather",
+        "visible": true,
+        "status": "local",
+        "reason": "Contrasting cream leather set-in sleeve between shoulder seam and rib-knit cuff",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              70,
+              255,
+              170,
+              415
+            ],
+            "marker": [
+              110,
+              320
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              20,
+              231,
+              215,
+              439
+            ],
+            "primary_reason": "set by hand so the close-ups differ",
+            "crop_garment": 0.619
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              517,
+              268,
+              616,
+              772
+            ],
+            "marker": [
+              552,
+              520
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              438,
+              383,
+              695,
+              657
+            ],
+            "crop_garment": 0.727
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Rib-knit cuffs closing both sleeve ends in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              42,
+              756,
+              108,
+              830
+            ],
+            "marker": [
+              75,
+              794
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              18,
+              666,
+              178,
+              837
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              522,
+              764,
+              587,
+              829
+            ],
+            "marker": [
+              555,
+              796
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              441,
+              673,
+              601,
+              844
+            ],
+            "crop_garment": 0.599
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Rib-knit band along the bottom hem in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              711,
+              225,
+              785
+            ],
+            "marker": [
+              180,
+              750
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              135,
+              713,
+              385,
+              785
+            ],
+            "refined": true,
+            "crop": [
+              100,
+              663,
+              260,
+              833
+            ],
+            "crop_garment": 0.623
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              695,
+              716,
+              785,
+              786
+            ],
+            "marker": [
+              740,
+              750
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              660,
+              666,
+              820,
+              836
+            ],
+            "primary_reason": "set by hand so the close-ups differ",
+            "crop_garment": 0.694
+          }
+        ]
+      },
+      {
+        "id": "chenille-patch",
+        "kind": "detail",
+        "label": "Chenille patch",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No letter or chenille patch is drawn on the chest",
+        "placements": []
+      },
+      {
+        "id": "striped-rib-trim",
+        "kind": "detail",
+        "label": "Striped rib trim",
+        "visible": true,
+        "status": "local",
+        "reason": "Double cream stripes knitted into the rib collar, cuffs, and waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              310,
+              725,
+              470,
+              830
+            ],
+            "marker": [
+              440,
+              795
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              302,
+              671,
+              478,
+              860
+            ],
+            "primary_reason": "set by hand so the close-ups differ",
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              735,
+              171,
+              800,
+              227
+            ],
+            "marker": [
+              765,
+              198
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "box_first_pass": [
+              675,
+              171,
+              804,
+              229
+            ],
+            "refined": true,
+            "crop": [
+              688,
+              121,
+              848,
+              292
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "baseball-jacket",
+        "tells": []
+      },
+      {
+        "garment_id": "stadium-jacket",
+        "tells": []
+      },
+      {
+        "garment_id": "souvenir-jacket",
+        "tells": [
+          {
+            "feature": "snap-front closure",
+            "component_id": "snap-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              283,
+              296,
+              785
+            ],
+            "marker": [
+              260,
+              478
+            ],
+            "crop": [
+              166,
+              433,
+              354,
+              633
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "ma-1/snap-front closure"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "ma-1",
+        "tells": [
+          {
+            "feature": "snap-front closure",
+            "component_id": "snap-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              283,
+              296,
+              785
+            ],
+            "marker": [
+              260,
+              478
+            ],
+            "crop": [
+              166,
+              433,
+              354,
+              633
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "souvenir-jacket/snap-front closure"
+            ]
+          },
+          {
+            "feature": "striped rib trim",
+            "component_id": "striped-rib-trim",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              194,
+              171,
+              325,
+              283
+            ],
+            "marker": [
+              293,
+              235
+            ],
+            "crop": [
+              174,
+              136,
+              345,
+              318
+            ],
+            "crop_garment": 0.702
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 56.8,
+      "usage": {
+        "prompt": 4389,
+        "output": 1135,
+        "thinking": 7863
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy melton wool body (front, back and snap placket); cream leather sleeves. The knit rib collar, cuffs and waistband navy with cream stripes where the drawing has stripes, even and regular. Snaps as drawn, neutral. The left chest is plain navy melton body cloth, continuous with the rest of the chest: no letter, outline or patch. The leather pocket welts are the same cream leather as the sleeves, with the same soft sheen. The quilted lining showing inside the neck is navy satin, smooth with a faint sheen.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Navy, bottle green, burgundy or black wool with cream or ecru sleeves looks deliberate"
+      },
+      {
+        "field": "summary",
+        "quote": "a matte wool body in one colour, leather sleeves in another"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "A melton wool body in one school colour and leather sleeves in another"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "often striped in two colours"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): varsity-jacket: pocket welts",
+        "quote": "Dk Brown Naked Cowhide Leather Sleeves & Trims",
+        "source": "varsity-jacket-goldenbear-albany-navy-dkbrown",
+        "title": "THE ALBANY - Navy Melton Wool/Dark Brown NakedCowhide Leather Classic Fit",
+        "url": "https://www.goldenbearsportswear.com/products/the-albany-navy-melton-wool-dark-brown-nakedcowhide-leather-classic-fit"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): varsity-jacket: lining",
+        "quote": "Navy Quilted Satin acetate Body & Sleeve Lining",
+        "source": "varsity-jacket-goldenbear-albany-navy-dkbrown",
+        "title": "THE ALBANY - Navy Melton Wool/Dark Brown NakedCowhide Leather Classic Fit",
+        "url": "https://www.goldenbearsportswear.com/products/the-albany-navy-melton-wool-dark-brown-nakedcowhide-leather-classic-fit"
+      }
+    ]
+  }
+}

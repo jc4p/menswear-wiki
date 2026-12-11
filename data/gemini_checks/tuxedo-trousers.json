@@ -1,0 +1,43 @@
+{
+  "garment_id": "tuxedo-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:29:33+00:00",
+  "seconds": 70.6,
+  "usage": {
+    "prompt": 683,
+    "output": 1681,
+    "thinking": 2514
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "fashion_history[4] 2010s Casual 'tuxedo stripe' trousers",
+      "verdict": "supported",
+      "finding": "Period fashion journalism confirms that side-striped ('tuxedo stripe') trousers moved well beyond black tie into mainstream 2010s menswear and womenswear, fueled by the athleisure and 'sport-luxe' trend. Forbes (2013) tracked tuxedo-striped pants crossing into everyday and office wear, The Guardian (2016) documented Zara's £59.99 side-stripe trousers becoming a high-street cult hit bridging athleisure and tailoring, and MR PORTER's The Journal (2018) noted side-stripe trousers appearing across major AW18 menswear collections including Gucci, Calvin Klein 205W39NYC, and Fear of God.",
+      "suggested_text": "Driven by the 2010s athleisure and 'sport-luxe' trend, side-striped trousers moved well beyond black tie into everyday menswear and womenswear, appearing in wide-leg, tapered, and drawstring cuts styled casually with T-shirts and sneakers. From high-street chains like Zara to luxury labels such as Gucci, Burberry, and Calvin Klein, the side stripe functioned as a graphic or sporty style detail rather than a formal dress-code marker.",
+      "evidence": [
+        {
+          "title": "Zara has The Item everyone wants – and at £59.99, it's a steal | The Guardian",
+          "url": "https://www.theguardian.com/fashion/2016/oct/21/zara-has-the-item-everyone-wants",
+          "kind": "writeup",
+          "says": "Covers Zara's viral £59.99 side-stripe trousers (Oct 2016), noting they blurred high street and high fashion while tapping into athleisure."
+        },
+        {
+          "title": "Style Lessons From The Streets Of NYFW: Men's | The Journal - MR PORTER",
+          "url": "https://www.mrporter.com/en-us/journal/fashion/style-lessons-from-the-streets-of-nyfw-mens-512856",
+          "kind": "writeup",
+          "says": "Notes in Feb 2018 that Raf Simons (Calvin Klein 205W39NYC), Alessandro Michele (Gucci), and Jerry Lorenzo (Fear of God) all included side-stripe trousers in their AW18 menswear collections."
+        },
+        {
+          "title": "Can I Wear Tuxedo Striped Pants To Work? | Forbes",
+          "url": "https://www.forbes.com/sites/forbesstylefile/2013/06/03/can-i-wear-tuxedo-striped-pants-to-work/",
+          "kind": "writeup",
+          "says": "Observes in June 2013 that the menswear-inspired tuxedo-striped pant had become a multi-season trend worn across dressy, sporty, and office settings."
+        }
+      ]
+    }
+  ]
+}

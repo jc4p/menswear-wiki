@@ -1,0 +1,105 @@
+{
+  "garment_id": "sport-sandal",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:03:51+00:00",
+  "seconds": 72.5,
+  "usage": {
+    "prompt": 978,
+    "output": 2452,
+    "thinking": 5290
+  },
+  "search_queries": [
+    "\"Teva\" \"ソックス\" \"90年代\" 原宿 OR 渋谷 OR 裏原 OR 藤原ヒロシ",
+    "\"Deckers\" \"Teva\" 1985 2002 license acquired SEC OR \"10-K\"",
+    "\"Mark Thatcher\" Teva patent sandal",
+    "\"Mark Thatcher\" \"Sport sandal construction\" patent",
+    "\"スポーツサンダル\" \"ソックス\" \"90年代\" OR \"裏原\" -hypebeast",
+    "\"テバ\" \"ソックス\" \"90年代\" OR \"裏原\" OR \"藤原ヒロシ\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "mit.edu",
+      "url": "https://lemelson.mit.edu/resources/mark-thatcher"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/WO2011028815A1/en"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US4793075A/en"
+    },
+    {
+      "title": "sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/910521/000095014804000712/v97221e10vk.htm"
+    },
+    {
+      "title": "hypebeast.com",
+      "url": "https://hypebeast.com/jp/2026/3/teva-watanabe-masahumi-interviews"
+    },
+    {
+      "title": "wwdjapan.com",
+      "url": "https://www.wwdjapan.com/articles/855180"
+    },
+    {
+      "title": "nikkan-spa.jp",
+      "url": "https://nikkan-spa.jp/1351163/2"
+    }
+  ],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Primary patent and archival records show Mark Thatcher created the original sport sandal in 1982 and filed his first patent (US 4,584,782) on December 12, 1983, while Teva officially dates the brand's launch to 1984. Deckers Outdoor Corporation's SEC Form 10-K confirms that Deckers sold Teva footwear under license from Thatcher starting in 1985 and acquired all worldwide Teva patents, trademarks, and assets on November 25, 2002.",
+      "suggested_text": "Grand Canyon river guide Mark Thatcher devised the first Teva sport sandal in 1982 and filed his initial patent in December 1983; Teva dates the brand's commercial launch to 1984. Deckers Outdoor Corporation began manufacturing and distributing Teva under license in 1985 and acquired the brand's worldwide patents and trademarks outright in November 2002. Teva and many other makers still sell sport sandals, so the type has remained in continuous production.",
+      "evidence": [
+        {
+          "title": "US4793075A - Sport sandal for active wear (citing US4584782A)",
+          "url": "https://patents.google.com/patent/US4793075A/en",
+          "kind": "spec",
+          "says": "Mark Thatcher's earlier sport sandal patent US 4,584,782 (filed December 12, 1983; issued April 29, 1986) established the category, followed by US 4,793,075 (filed 1987; issued 1988) replacing the toe post with a transverse toe strap."
+        },
+        {
+          "title": "Mark Thatcher - Lemelson-MIT",
+          "url": "https://lemelson.mit.edu/resources/mark-thatcher",
+          "kind": "archive",
+          "says": "After being laid off from Citgo in 1982, Thatcher built a nylon ankle strap onto a thong sandal and created the first Teva sport sandal by the end of 1982."
+        },
+        {
+          "title": "Deckers Outdoor Corporation Form 10-K (SEC.gov)",
+          "url": "https://www.sec.gov/Archives/edgar/data/910521/000095014804000712/v97221e10vk.htm",
+          "kind": "archive",
+          "says": "Deckers sold the Teva line under license from Mark Thatcher since 1985 and acquired the worldwide Teva patents, trademarks, and other assets on November 25, 2002."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1990s Tokyo: Ura-Harajuku and socks with sandals",
+      "verdict": "no_better_source",
+      "finding": "No independent 1990s Japanese magazine archive, book, or museum record was found corroborating the specific pairing with JIMMY'Z surf shorts or attributing the socks-and-sandals habit to Hiroshi Fujiwara; those details appear only in the 2026 Teva-sponsored Hypebeast Japan interview with Masafumi Watanabe. Independent Japanese press (Nikkan SPA! quoting GO OUT writer Yukio Kanai, and WWD Japan interviewing Teva GM Anders Bergstrom) does corroborate that pairing sport sandals like Teva with socks became a popular 1990s Japanese style that later influenced Teva's U.S. headquarters, while US Patent 4,793,075 documents the toe-strap design that replaced the earlier toe post.",
+      "suggested_text": "In 1990s Japan, sport sandals such as Teva were adopted into urban casual wear and paired with socks—a styling made practical by the transverse toe-strap construction that replaced the original toe-post design. Japanese outdoor-fashion press recalls pairing Teva and Chaco sandals with marled socks as a 1990s trend, and Teva's management later noted that Japan's socks-with-sandals styling influenced the brand's U.S. headquarters.",
+      "evidence": [
+        {
+          "title": "「テバ」のGMに聞くグランドキャニオンとコラボした理由 - WWDJAPAN",
+          "url": "https://www.wwdjapan.com/articles/855180",
+          "kind": "writeup",
+          "says": "In a 2019 interview, Teva GM Anders Bergstrom stated that the uniquely Japanese style of wearing sandals with socks influenced Teva's U.S. headquarters to promote the look."
+        },
+        {
+          "title": "若者の間で“便所サンダル”が流行している理由 - 日刊SPA!",
+          "url": "https://nikkan-spa.jp/1351163/2",
+          "kind": "writeup",
+          "says": "GO OUT outdoor-fashion writer Yukio Kanai recalled that pairing sport sandals such as Teva and Chaco with marled ('mix') socks was a notable 1990s trend in Japan."
+        },
+        {
+          "title": "US4793075A - Sport sandal for active wear",
+          "url": "https://patents.google.com/patent/US4793075A/en",
+          "kind": "spec",
+          "says": "Documents replacing the between-the-toes post of US 4,584,782 with a transverse toe strap system across the forefoot."
+        }
+      ]
+    }
+  ]
+}

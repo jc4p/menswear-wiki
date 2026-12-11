@@ -1,0 +1,69 @@
+{
+  "garment_id": "rugby-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:50:08+00:00",
+  "seconds": 106.5,
+  "usage": {
+    "prompt": 1152,
+    "output": 3164,
+    "thinking": 5853
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The World Rugby Museum confirms that rugby kit evolved from mid-19th-century Rugby School sports dress, cites the 1846 match-dress resolution (one side white, the other stripes), links those school outfits to the 1871 England v Scotland international, and dates the shift to tight, collarless kits to Nike's 2003 Dri-FIT jersey (a 62% cotton, 34% polyester, 4% spandex blend). Two small nuances emerge: some late-19th- and early-20th-century teams wore roll-neck or lace-up collars rather than button-up collars, and dress historian G. Bruce Boyer notes that the standard shirt-and-shorts uniform did not fully settle until the 1880s.",
+      "suggested_text": "The kit grew out of what boys wore for games at Rugby School in the mid-1800s. A school rule of 1846 said one side should wear white and the other stripes. By the 1860s a knitted jersey was the accepted playing shirt, and the first international match, England v Scotland in 1871, was played in jerseys modeled on the school kit. While some early sides wore roll-neck or lace-up collars, England kept the collared cotton shirt until professional rugby shifted toward tight, collarless synthetic-blend jerseys around 2003. Fashion makers never stopped making the traditional heavy cotton version.",
+      "evidence": [
+        {
+          "title": "The Evolution of the Rugby Jersey — World Rugby Museum",
+          "url": "https://worldrugbymuseum.com/from-the-vaults/evolution-of-rugby/the-evolution-of-the-rugby-jersey",
+          "kind": "museum",
+          "says": "Dates Rugby School's first formal match-dress rule (one side white, the other stripes) to 1846, notes mid-19th-century school kit formed the basis of the 1871 international jerseys, states England wore button-up collars until 2003 (while some earlier teams wore roll necks and lace-up collars), and credits Nike's 2003 tight, collarless cotton-polyester-spandex Dri-FIT jersey with transforming pro kit."
+        },
+        {
+          "title": "The Man Who Wore the World's Oldest International Rugby Jersey — World Rugby Museum",
+          "url": "https://worldrugbymuseum.com/from-the-vaults/players/the-man-who-wore-the-worlds-oldest-international-rugby-jersey",
+          "kind": "museum",
+          "says": "Documents John Henry Clayton's surviving 1871 England jersey and quotes an archival RFU scrapbook describing him playing at Rugby School in 1861 in 'linen duck trousers and a thin cotton jersey.'"
+        },
+        {
+          "title": "G. Bruce Boyer On: The Rugby Shirt — Drake's",
+          "url": "https://us.drakes.com/blogs/news/rugby-shirt-history-essay-bruce-boyer",
+          "kind": "writeup",
+          "says": "Notes that while the heavy knitted cotton pullover dates from the second half of the 19th century, 'The standard shirt and shorts weren't introduced until the 1880s.'"
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "The World Rugby Museum confirms the non-commercial Rugby School origin, the pot-boil-washing reason for white kit, and the 1846 white-versus-stripes rule. However, canonical sources genuinely disagree on the early fabric: the World Rugby Museum's website states cotton was dominant through the 19th and 20th centuries (with wool only occasionally) and cites an 1861 account of a 'thin cotton jersey' at Rugby School, whereas costume historian Penelope Byrde (in Costume, citing the World Rugby Museum) states that early England jerseys were wool and were replaced by cotton by 1914 because cotton retained less water.",
+      "suggested_text": "No one company invented it. Boys at Rugby School in Warwickshire first played in basic school sports kit—white cotton or linen trousers and simple shirts or jerseys—before sturdier knitted jerseys in heavy cotton and wool took over; sources disagree on whether wool or cotton came first, though heavyweight cotton became the standard by the early 20th century. Schools and early rugby clubs dressed teams in their own colours, often stripes, and the first national sides copied the school kit. The World Rugby Museum says white was the default because it was readily available and easy to pot-boil wash, and the 1846 rule (one side white, the other striped) is the earliest formal root of the striped pattern.",
+      "evidence": [
+        {
+          "title": "The Evolution of the Rugby Jersey — World Rugby Museum",
+          "url": "https://worldrugbymuseum.com/from-the-vaults/evolution-of-rugby/the-evolution-of-the-rugby-jersey",
+          "kind": "museum",
+          "says": "States that white was chosen at Rugby School because it was 'most readily available and practical to clean by way of pot-boil washing,' cites the 1846 rule for white vs. stripes, and states that 'Throughout the nineteenth and twentieth centuries, the dominant jersey fabric was cotton and occasionally wool.'"
+        },
+        {
+          "title": "Dressed for Sport: A Photographic Miscellany — Penelope Byrde (Costume, Taylor & Francis)",
+          "url": "https://www.tandfonline.com/doi/full/10.1179/174963012X13319136517511",
+          "kind": "book",
+          "says": "Citing the World Rugby Museum, notes of an early England rugby schoolboy jersey that 'At this time England rugby jerseys were made from wool. By 1914 woollen jerseys had been replaced by cotton, the material having been found to retain less water on wet and muddy rugby pitches.'"
+        },
+        {
+          "title": "The Man Who Wore the World's Oldest International Rugby Jersey — World Rugby Museum",
+          "url": "https://worldrugbymuseum.com/from-the-vaults/players/the-man-who-wore-the-worlds-oldest-international-rugby-jersey",
+          "kind": "museum",
+          "says": "Quotes an archival scrapbook compiled by RFU Secretary C. J. B. Marriott describing Rugby School pupil John Henry Clayton in 1861 wearing 'as was the custom then, linen duck trousers and a thin cotton jersey.'"
+        }
+      ]
+    }
+  ]
+}

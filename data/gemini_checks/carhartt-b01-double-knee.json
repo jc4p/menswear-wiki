@@ -1,0 +1,69 @@
+{
+  "garment_id": "carhartt-b01-double-knee",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:27:47+00:00",
+  "seconds": 58.8,
+  "usage": {
+    "prompt": 1048,
+    "output": 2761,
+    "thinking": 4465
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Carhartt's own published histories disagree and no surviving 1930s catalog or patent was found online to settle the year. Carhartt's current Iconic B01 product page and its 2019 130th-anniversary materials (reported by Bassmaster and ClickOnDetroit) consistently date the dungaree's introduction to 1939—originally under style code 62W, with front patch pockets changed to inset pockets in 1983—whereas earlier Carhartt corporate-history copy reproduced by retailers (such as RSEA Safety in 2016) and echoed by Grailed dated it to 1932.",
+      "suggested_text": "Carhartt's current product page and 2019 130th-anniversary history date the double-front dungaree (originally style 62W) to 1939, noting it has changed very little since aside from a 1983 switch from front patch pockets to inset pockets. Earlier Carhartt company-history copy repeated by retailers and Grailed instead gave 1932, and a 2026 Carhartt press release says only that the design 'dates back to the 1930s'; no surviving catalog from either year is publicly available to settle the date. Still made, now sold as the 'Iconic B01' (style 106679, model B01-M).",
+      "evidence": [
+        {
+          "title": "Iconic B01 Firm Duck Double-Front Dungaree - Carhartt",
+          "url": "https://www.carhartt.com/product/106679/iconic-b01-firm-duck-double-front-dungaree",
+          "kind": "maker",
+          "says": "States the Iconic B01 (Model No. B01-M) was 'originally introduced in 1939' and that 'these men's dungarees have changed very little since they were introduced in 1939.'"
+        },
+        {
+          "title": "Carhartt celebrates 130 years of hard work, rugged gear, and innovation - Bassmaster",
+          "url": "https://www.bassmaster.com/news/carhartt-celebrates-130-years-of-hard-work-rugged-gear-and-innovation/",
+          "kind": "writeup",
+          "says": "Cites Carhartt's 2019 130th-anniversary materials dating the B01 Firm Duck Double Front Work Dungaree to 1939 and noting the 1983 update from front patch pockets to inset pockets."
+        },
+        {
+          "title": "History of Carhartt - RSEA Safety",
+          "url": "https://www.rsea.com.au/article/206/history-of-carhartt",
+          "kind": "retailer",
+          "says": "Reproduces earlier Carhartt corporate boilerplate stating that Hamilton Carhartt and his sons 'created the B01 Men's Firm Duck Double-Front Dungaree in 1932.'"
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1990s-present Carhartt WIP and European streetwear",
+      "verdict": "supported",
+      "finding": "Carhartt WIP's official chronology resolves the apparent 1989 vs. 1994 conflict: Edwin Faeh began importing Carhartt into Europe under 'All American Concept' in 1989 (which Carhartt's own US/international history pages compress as WIP's founding year), formally established Work in Progress (WIP) as Carhartt's exclusive European distributor in 1994, acquired a license to manufacture Carhartt outside the US in 1996, and launched its first reworked collection and London store in 1997. Carhartt WIP's official history also confirms its ties to skate communities from Paris to Seoul and collaborations with A.P.C. and Junya Watanabe.",
+      "suggested_text": "After importing Carhartt to Europe from 1989 under his All American Concept agency, Edwin Faeh established Carhartt Work In Progress (WIP) in 1994 as exclusive European distributor, acquired a license to manufacture outside the US in 1996, and launched reworked collections in 1997 for European and later Asian customers. Its slimmer double-knee and single-knee pants became skate and streetwear staples from Paris and Berlin to Seoul, and WIP's collaborations (including Junya Watanabe and A.P.C.) put the workwear shape into fashion shops.",
+      "evidence": [
+        {
+          "title": "Carhartt Work In Progress: 1994 - 2026",
+          "url": "https://www.carhartt-wip.com/en-gb/e/history",
+          "kind": "maker",
+          "says": "Timeline records Faeh introducing Carhartt to Europe via 'All American Concept' in 1989, establishing Work in Progress in 1994 as exclusive European distributor, acquiring the manufacturing license in 1996, releasing its first collection and opening its first London store in 1997, and collaborating with A.P.C. and Junya Watanabe since 2010."
+        },
+        {
+          "title": "About | Official Carhartt WIP Online Store",
+          "url": "https://us.carhartt-wip.com/en-us/history",
+          "kind": "maker",
+          "says": "States Carhartt WIP was established in 1994 by Edwin Faeh and engages with cultural spheres including Berlin's techno scene and skateboarding communities spanning Paris, New York, and Seoul."
+        },
+        {
+          "title": "Carhartt - History, Philosophy, and Iconic Products - Heddels",
+          "url": "https://www.heddels.com/2017/11/carhartt-history-philosophy-and-iconic-products/",
+          "kind": "writeup",
+          "says": "Notes both Carhartt's US history dating the WIP label to 1989 for European and Asian consumers and Edwin Faeh establishing 'Work in Progress' as European distributor in 1994."
+        }
+      ]
+    }
+  ]
+}

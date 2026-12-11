@@ -1,0 +1,627 @@
+{
+  "garment_id": "levis-type-i",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Add a small round rivet at each of the two top corners of the chest pocket. In the back view, remove the curved crease lines on the back panel above and below the cinch strap. Keep everything else unchanged.",
+    "On the front chest pocket, draw a small solid round copper rivet (a filled dot about the size of a buttonhole end) at the top-left and top-right corners of the pocket, just below the flap edge where the pocket's side seams meet its top. Keep everything else unchanged.",
+    "Make the two rivets at the chest pocket corners black line-art (small black circles), with no brown or copper colour. The whole image must be black lines on pure white only, with no faint grey marks in the background. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, front yoke, single flap chest pocket on wearer's left with corner rivets (added), pleats with bartacks beside placket, back cinch with buckle, button cuffs. No arcuate/tab. Removed back crease lines.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          34,
+          190,
+          491,
+          810
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          190,
+          965,
+          810
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt-style collar with pointed tips visible at the neckline.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              188,
+              330,
+              323
+            ],
+            "marker": [
+              222,
+              260
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              196,
+              190,
+              330,
+              323
+            ],
+            "refined": true,
+            "crop": [
+              175,
+              162,
+              350,
+              349
+            ],
+            "crop_garment": 0.758
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              668,
+              188,
+              806,
+              239
+            ],
+            "marker": [
+              737,
+              214
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              670,
+              190,
+              804,
+              238
+            ],
+            "refined": true,
+            "crop": [
+              657,
+              136,
+              817,
+              307
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front placket fastened with five metal shank buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              286,
+              276,
+              756
+            ],
+            "marker": [
+              262,
+              522
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              437,
+              342,
+              607
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              286,
+              276,
+              336
+            ],
+            "marker": [
+              262,
+              308
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              182,
+              226,
+              342,
+              396
+            ],
+            "crop_garment": 0.993
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single chest pocket on the left side with a buttoned flap.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              310,
+              457,
+              386,
+              581
+            ],
+            "marker": [
+              348,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              268,
+              434,
+              428,
+              604
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is drawn buttoned shut so the interior lining construction cannot be seen.",
+        "placements": []
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Indigo-dyed twill denim construction with topstitched seams across the jacket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              450,
+              210,
+              650
+            ],
+            "marker": [
+              175,
+              550
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              453,
+              266,
+              647
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style sleeve cuffs with placket openings and button closures visible on the back view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              34,
+              751,
+              105,
+              810
+            ],
+            "marker": [
+              69,
+              780
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              15,
+              656,
+              175,
+              827
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              508,
+              751,
+              580,
+              810
+            ],
+            "marker": [
+              531,
+              779
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              445,
+              672,
+              605,
+              842
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "cinch-back",
+        "kind": "hem",
+        "label": "Cinch back",
+        "visible": true,
+        "status": "local",
+        "reason": "Horizontal cinch strap with a center metal buckle across the lower back.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              647,
+              646,
+              826,
+              683
+            ],
+            "marker": [
+              736,
+              665
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              656,
+              579,
+              816,
+              750
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "front-pleats",
+        "kind": "detail",
+        "label": "Front pleats",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of vertical knife pleats with horizontal box-stitches flanking the center-front placket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              220,
+              379,
+              245,
+              712
+            ],
+            "marker": [
+              234,
+              446
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              152,
+              415,
+              312,
+              586
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              280,
+              622,
+              305,
+              668
+            ],
+            "marker": [
+              292,
+              644
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "alt": true,
+            "crop": [
+              212,
+              560,
+              372,
+              730
+            ],
+            "crop_garment": 1.0,
+            "primary_reason": "anatomy close-up distinct from button-front, flap-chest-pocket, button-cuff, cinch-back, rivets"
+          }
+        ]
+      },
+      {
+        "id": "rivets",
+        "kind": "detail",
+        "label": "Copper rivets",
+        "visible": true,
+        "status": "local",
+        "reason": "Small round rivets reinforcing the upper corners of the chest pocket and the ends of the cinch-back strap.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              375,
+              457,
+              387,
+              470
+            ],
+            "marker": [
+              381,
+              463
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              301,
+              378,
+              461,
+              549
+            ],
+            "crop_garment": 0.945
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              652,
+              657,
+              666,
+              671
+            ],
+            "marker": [
+              659,
+              664
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              579,
+              579,
+              739,
+              749
+            ],
+            "crop_garment": 0.98
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-type-ii",
+        "tells": [
+          {
+            "feature": "Single flapped chest pocket on the left side (versus two chest pockets on the Type II).",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              310,
+              457,
+              386,
+              581
+            ],
+            "marker": [
+              348,
+              525
+            ],
+            "crop": [
+              268,
+              434,
+              428,
+              604
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "levis-type-iii-trucker/Single chest pocket (versus two pointed-flap pockets with V-shaped seams on the Type III)."
+            ]
+          },
+          {
+            "feature": "Buckled cinch strap across the lower back (versus buttoned waistband side tabs on the Type II).",
+            "component_id": "cinch-back",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              647,
+              646,
+              826,
+              683
+            ],
+            "marker": [
+              736,
+              665
+            ],
+            "crop": [
+              656,
+              579,
+              816,
+              750
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "levis-type-iii-trucker/Buckled cinch strap across the lower back (absent on the Type III)."
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-type-iii-trucker",
+        "tells": [
+          {
+            "feature": "Vertical box-stitched front pleats beside the placket (absent on the Type III).",
+            "component_id": "front-pleats",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              220,
+              379,
+              245,
+              712
+            ],
+            "marker": [
+              234,
+              446
+            ],
+            "crop": [
+              152,
+              415,
+              312,
+              586
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Single chest pocket (versus two pointed-flap pockets with V-shaped seams on the Type III).",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              310,
+              457,
+              386,
+              581
+            ],
+            "marker": [
+              348,
+              525
+            ],
+            "crop": [
+              268,
+              434,
+              428,
+              604
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "levis-type-ii/Single flapped chest pocket on the left side (versus two chest pockets on the Type II)."
+            ]
+          },
+          {
+            "feature": "Buckled cinch strap across the lower back (absent on the Type III).",
+            "component_id": "cinch-back",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              647,
+              646,
+              826,
+              683
+            ],
+            "marker": [
+              736,
+              665
+            ],
+            "crop": [
+              656,
+              579,
+              816,
+              750
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "levis-type-ii/Buckled cinch strap across the lower back (versus buttoned waistband side tabs on the Type II)."
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 64.5,
+      "usage": {
+        "prompt": 4292,
+        "output": 1481,
+        "thinking": 8062
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Rigid dark indigo denim over the whole jacket: body, collar, yoke, pleats, single chest pocket and flap, waistband, cuffs and the back cinch strap. Unlined, so the inside of the neck is the same denim. Any rivets copper. Buttons and the cinch buckle as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a rigid or mid-blue indigo that will fade"
+      },
+      {
+        "field": "components.json:denim",
+        "quote": "Twill-woven cotton with indigo-dyed warp"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      },
+      {
+        "field": "components.json:rivets",
+        "quote": "Small copper rivets"
+      }
+    ]
+  }
+}

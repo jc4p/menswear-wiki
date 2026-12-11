@@ -1,0 +1,880 @@
+{
+  "garment_id": "skate-shoe",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "The top view on the right is upside down: rotate it 180 degrees so the toe points up and the heel collar opening is at the bottom. Keep the side profile exactly as it is."
+  ],
+  "status": "approved",
+  "notes": "checked: vulcanized low-top, 5 eyelets + top eyelet, padded collar, toe and heel overlay panels, foxing band with stippled rubber toe cap, no side stripe/logo; edit 1 rotated top view to toe-up",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9966
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          80,
+          331,
+          635,
+          679
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          675,
+          112,
+          902,
+          889
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-duck-canvas / suede-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              370,
+              468,
+              515,
+              583
+            ],
+            "marker": [
+              445,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              348,
+              425,
+              537,
+              626
+            ],
+            "crop_garment": 0.973,
+            "crop_shared_with": [
+              "cotton-duck-canvas"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-duck-canvas"
+        ]
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-duck-canvas / suede-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              370,
+              468,
+              515,
+              583
+            ],
+            "marker": [
+              445,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              348,
+              425,
+              537,
+              626
+            ],
+            "crop_garment": 0.973,
+            "crop_shared_with": [
+              "suede-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "suede-leather"
+        ]
+      },
+      {
+        "id": "full-grain-leather",
+        "kind": "fabric",
+        "label": "Full-grain leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "matte upper lacks smooth full-grain leather sheen",
+        "placements": []
+      },
+      {
+        "id": "vulcanized-sole",
+        "kind": "construction",
+        "label": "Vulcanized sole",
+        "visible": true,
+        "status": "local",
+        "reason": "wrapped rubber foxing sidewall with textured front toe bumper and heel badge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              240,
+              584,
+              480,
+              667
+            ],
+            "marker": [
+              360,
+              632
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              90,
+              528,
+              625,
+              666
+            ],
+            "refined": true,
+            "crop": [
+              259,
+              518,
+              461,
+              733
+            ],
+            "crop_garment": 0.676
+          }
+        ]
+      },
+      {
+        "id": "cemented-sole",
+        "kind": "construction",
+        "label": "Cemented sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "vulcanized foxing sole shown instead of cemented construction",
+        "placements": []
+      },
+      {
+        "id": "waffle-sole",
+        "kind": "sole",
+        "label": "Waffle sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "underside outsole tread is hidden in side and top views",
+        "placements": []
+      },
+      {
+        "id": "cupsole",
+        "kind": "sole",
+        "label": "Cupsole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "vulcanized foxing tape sole shown rather than molded cupsole",
+        "placements": []
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth uninterrupted toe vamp with no cap seam or decoration",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              106,
+              478,
+              256,
+              583
+            ],
+            "marker": [
+              185,
+              524
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              84,
+              426,
+              278,
+              634
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              697,
+              155,
+              868,
+              360
+            ],
+            "marker": [
+              775,
+              250
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              658,
+              124,
+              907,
+              391
+            ],
+            "crop_garment": 0.667
+          }
+        ]
+      },
+      {
+        "id": "rubber-toe-cap",
+        "kind": "toe",
+        "label": "Rubber toe cap",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "plain upper toe with no molded rubber cap over the vamp",
+        "placements": []
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "six pairs of metal eyelets with flat crisscrossed shoelaces",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              250,
+              390,
+              416,
+              510
+            ],
+            "marker": [
+              325,
+              450
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              245,
+              394,
+              442,
+              526
+            ],
+            "refined": true,
+            "crop": [
+              225,
+              335,
+              441,
+              565
+            ],
+            "crop_garment": 0.655
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              356,
+              846,
+              588
+            ],
+            "marker": [
+              780,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              709,
+              342,
+              853,
+              636
+            ],
+            "refined": true,
+            "crop": [
+              640,
+              321,
+              923,
+              623
+            ],
+            "crop_garment": 0.655
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "lace-up opening with eyelet lacing rather than pull-on",
+        "placements": []
+      },
+      {
+        "id": "padded-collar",
+        "kind": "upper",
+        "label": "Padded collar",
+        "visible": true,
+        "status": "local",
+        "reason": "thick foam-padded collar rim wrapping around the ankle opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              405,
+              408,
+              620,
+              520
+            ],
+            "marker": [
+              510,
+              488
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              406,
+              408,
+              618,
+              519
+            ],
+            "refined": true,
+            "crop": [
+              376,
+              318,
+              649,
+              610
+            ],
+            "crop_garment": 0.614
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              705,
+              775,
+              857,
+              876
+            ],
+            "marker": [
+              780,
+              848
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              696,
+              610,
+              867,
+              876
+            ],
+            "refined": true,
+            "crop": [
+              701,
+              740,
+              861,
+              911
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "foxing-stripe",
+        "kind": "detail",
+        "label": "Foxing stripe",
+        "visible": true,
+        "status": "local",
+        "reason": "dark contrasting stripe running along the upper edge of the white foxing tape",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              390,
+              584,
+              550,
+              612
+            ],
+            "marker": [
+              470,
+              598
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              97,
+              533,
+              623,
+              606
+            ],
+            "refined": true,
+            "crop": [
+              390,
+              513,
+              550,
+              683
+            ],
+            "crop_garment": 0.863
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              126,
+              825,
+              168
+            ],
+            "marker": [
+              775,
+              143
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              688,
+              137,
+              888,
+              450
+            ],
+            "refined": true,
+            "crop": [
+              695,
+              85,
+              855,
+              256
+            ],
+            "crop_garment": 0.616
+          }
+        ]
+      },
+      {
+        "id": "ollie-patch",
+        "kind": "detail",
+        "label": "Ollie patch",
+        "visible": true,
+        "status": "local",
+        "reason": "curved reinforcement overlay stitched onto the outer side of the forefoot",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              211,
+              543,
+              350,
+              589
+            ],
+            "marker": [
+              280,
+              566
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              200,
+              481,
+              360,
+              651
+            ],
+            "crop_garment": 0.981
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              849,
+              288,
+              882,
+              475
+            ],
+            "marker": [
+              864,
+              365
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              786,
+              295,
+              946,
+              466
+            ],
+            "crop_garment": 0.642
+          }
+        ]
+      },
+      {
+        "id": "textile-lining",
+        "kind": "lining",
+        "label": "Textile lining",
+        "visible": true,
+        "status": "local",
+        "reason": "off-white interior lining visible inside the collar and along the footbed",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              444,
+              411,
+              602,
+              468
+            ],
+            "marker": [
+              520,
+              452
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              443,
+              362,
+              603,
+              533
+            ],
+            "crop_garment": 0.607
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              712,
+              625,
+              850,
+              858
+            ],
+            "marker": [
+              780,
+              735
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              660,
+              613,
+              902,
+              870
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "deck-shoe",
+        "tells": [
+          {
+            "feature": "padded collar without a leather collar lace",
+            "component_id": "padded-collar",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              696,
+              610,
+              867,
+              876
+            ],
+            "marker": [
+              780,
+              848
+            ],
+            "crop": [
+              652,
+              650,
+              879,
+              892
+            ],
+            "crop_garment": 0.579,
+            "crop_shared_with": [
+              "plimsoll/thick padded collar",
+              "basketball-sneaker/extra padding around the collar"
+            ]
+          },
+          {
+            "feature": "thick vulcanized rubber sole",
+            "component_id": "vulcanized-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              90,
+              528,
+              625,
+              666
+            ],
+            "marker": [
+              360,
+              632
+            ],
+            "crop": [
+              192,
+              418,
+              528,
+              776
+            ],
+            "crop_garment": 0.616,
+            "crop_shared_with": [
+              "plimsoll/thick vulcanized foxing sidewall instead of a narrow rubber band"
+            ]
+          },
+          {
+            "feature": "plain toe without a moc-toe seam",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              697,
+              155,
+              868,
+              360
+            ],
+            "marker": [
+              775,
+              250
+            ],
+            "crop": [
+              658,
+              124,
+              907,
+              391
+            ],
+            "crop_garment": 0.667,
+            "crop_shared_with": [
+              "canvas-high-top/plain toe with no rubber toe cap"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "plimsoll",
+        "tells": [
+          {
+            "feature": "thick padded collar",
+            "component_id": "padded-collar",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              696,
+              610,
+              867,
+              876
+            ],
+            "marker": [
+              780,
+              848
+            ],
+            "crop": [
+              652,
+              650,
+              879,
+              892
+            ],
+            "crop_garment": 0.579,
+            "crop_shared_with": [
+              "deck-shoe/padded collar without a leather collar lace",
+              "basketball-sneaker/extra padding around the collar"
+            ]
+          },
+          {
+            "feature": "reinforced wear-point panel on the outer forefoot",
+            "component_id": "ollie-patch",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              211,
+              543,
+              350,
+              589
+            ],
+            "marker": [
+              280,
+              566
+            ],
+            "crop": [
+              200,
+              481,
+              360,
+              651
+            ],
+            "crop_garment": 0.981
+          },
+          {
+            "feature": "thick vulcanized foxing sidewall instead of a narrow rubber band",
+            "component_id": "vulcanized-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              90,
+              528,
+              625,
+              666
+            ],
+            "marker": [
+              360,
+              632
+            ],
+            "crop": [
+              192,
+              418,
+              528,
+              776
+            ],
+            "crop_garment": 0.616,
+            "crop_shared_with": [
+              "deck-shoe/thick vulcanized rubber sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "canvas-high-top",
+        "tells": [
+          {
+            "feature": "plain toe with no rubber toe cap",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              697,
+              155,
+              868,
+              360
+            ],
+            "marker": [
+              775,
+              250
+            ],
+            "crop": [
+              658,
+              124,
+              907,
+              391
+            ],
+            "crop_garment": 0.667,
+            "crop_shared_with": [
+              "deck-shoe/plain toe without a moc-toe seam"
+            ]
+          },
+          {
+            "feature": "low padded collar instead of a thin high-top collar",
+            "component_id": "padded-collar",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              406,
+              408,
+              618,
+              519
+            ],
+            "marker": [
+              510,
+              488
+            ],
+            "crop": [
+              377,
+              319,
+              647,
+              608
+            ],
+            "crop_garment": 0.617
+          }
+        ]
+      },
+      {
+        "garment_id": "basketball-sneaker",
+        "tells": [
+          {
+            "feature": "extra padding around the collar",
+            "component_id": "padded-collar",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              696,
+              610,
+              867,
+              876
+            ],
+            "marker": [
+              780,
+              848
+            ],
+            "crop": [
+              652,
+              650,
+              879,
+              892
+            ],
+            "crop_garment": 0.579,
+            "crop_shared_with": [
+              "deck-shoe/padded collar without a leather collar lace",
+              "plimsoll/thick padded collar"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 95.8,
+      "usage": {
+        "prompt": 4684,
+        "output": 1698,
+        "thinking": 11598
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper black: the toe and heel overlay panels in black suede, the rest of the upper and padded collar in black suede or black canvas. The rubber sidewall all round, including the textured rubber toe wrap and the foxing line, in white. Laces and eyelets as drawn, neutral. The textile lining shows only inside the shoe opening in the top view, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a low-top vulc in black suede or black canvas with a white sidewall."
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A rubber sidewall you can see, ideally in a contrasting colour"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "A plain toe, with suede panels or a rubber wrap where the board rubs"
+      }
+    ]
+  }
+}

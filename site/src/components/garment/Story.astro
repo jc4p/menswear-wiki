@@ -1,0 +1,269 @@
+---
+// "The story": the lede's opening line big, the rest of the lede as prose, and the timeline of who wore it.
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const s = p.story;
+const pos = (v: number) => (((v - s.axis.lo) / (s.axis.hi - s.axis.lo)) * 100).toFixed(2);
+---
+
+<section id="story" class="story wrap" aria-labelledby="story-h">
+  <h2 id="story-h" class="h-chapter">The story</h2>
+  <p class:list={["big display", s.bigSize]}><span set:html={s.bigLine} /></p>
+  <div class="prose">
+    {s.paras.map((t) => <p class="pretty" set:html={t} />)}
+  </div>
+
+  <div class="timeline" role="table" aria-label="Who wore it, and when">
+    <div class="tl-head" role="row">
+      <span class="label c-years" role="columnheader">Years</span>
+      <span class="axis" aria-hidden="true">
+        {
+          s.axis.ticks.map((t, i) => (
+            <span class:list={["tick d", { end: i === s.axis.ticks.length - 1 }]} style={i < s.axis.ticks.length - 1 ? `left: ${pos(t.v)}%` : undefined}>
+              {t.label}
+            </span>
+          ))
+        }
+        {
+          s.axis.ticksShort.map((t, i) => (
+            <span class:list={["tick m", { end: i === s.axis.ticksShort.length - 1 }]} style={i < s.axis.ticksShort.length - 1 ? `left: ${pos(t.v)}%` : undefined}>
+              {t.label}
+            </span>
+          ))
+        }
+      </span>
+      <span class="label c-who" role="columnheader">Who</span>
+      <span class="label c-what" role="columnheader">What happened</span>
+      <span class="label c-m" role="columnheader">Who wore it</span>
+    </div>
+    {
+      s.timeline.map((r) => (
+        <div class="tl-row" role="row">
+          <span class="years tnum" role="cell">
+            {r.years}
+          </span>
+          <span class="bar" aria-hidden="true">
+            <span class="fill" style={`left: ${pos(r.span[0])}%; width: max(4px, ${(Number(pos(r.span[1])) - Number(pos(r.span[0]))).toFixed(2)}%)`} />
+          </span>
+          <span class="txt" role="cell">
+            {r.who && <strong class="who">{r.who}</strong>}
+            <span class="what">{r.what}</span>
+          </span>
+        </div>
+      ))
+    }
+  </div>
+</section>
+
+<style>
+  .story {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 40px;
+    padding-bottom: 36px;
+    border-top: var(--heavy);
+  }
+  .big {
+    padding: 8px 0 20px;
+    border-bottom: var(--heavy);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  .big.xl {
+    font-size: 40px;
+    line-height: 40px;
+  }
+  .big.l {
+    font-size: 32px;
+    line-height: 34px;
+  }
+  .big.m {
+    font-size: 26px;
+    line-height: 30px;
+    letter-spacing: -0.025em;
+  }
+  .prose {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* timeline: phones put the years and the bar on one line, who and what under them */
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    padding-top: 8px;
+    --axis: 150px;
+  }
+  .tl-head,
+  .tl-row {
+    display: grid;
+    grid-template-columns: 1fr var(--axis);
+    align-items: center;
+    column-gap: 16px;
+  }
+  .tl-head {
+    padding-bottom: 8px;
+    border-bottom: var(--heavy);
+  }
+  .c-years,
+  .c-who,
+  .c-what {
+    display: none;
+  }
+  .c-m {
+    grid-row: 1;
+    grid-column: 1;
+  }
+  .axis {
+    position: relative;
+    grid-row: 1;
+    grid-column: 2;
+    height: 16px;
+    font-size: 12px;
+    line-height: 16px;
+    color: var(--muted);
+  }
+  .tick {
+    position: absolute;
+    top: 0;
+    white-space: nowrap;
+  }
+  .tick.end {
+    right: 0;
+  }
+  .tick.d {
+    display: none;
+  }
+  .tl-row {
+    row-gap: 6px;
+    padding: 12px 0;
+    border-bottom: var(--hair);
+  }
+  .years {
+    font-weight: 700;
+  }
+  .bar {
+    position: relative;
+    height: 6px;
+    background: var(--rule);
+  }
+  .fill {
+    position: absolute;
+    top: 0;
+    height: 6px;
+    background: var(--ink);
+  }
+  .txt {
+    grid-column: 1 / -1;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .who::after {
+    content: ". ";
+  }
+
+  @media (min-width: 960px) {
+    .story {
+      gap: 40px;
+      padding-top: 72px;
+      padding-bottom: 64px;
+    }
+    .big {
+      padding: 8px 0 40px;
+      letter-spacing: -0.04em;
+    }
+    .big.xl {
+      font-size: 88px;
+      line-height: 84px;
+    }
+    .big.l {
+      font-size: 56px;
+      line-height: 56px;
+    }
+    .big.m {
+      font-size: 40px;
+      line-height: 44px;
+    }
+    .big span {
+      display: block;
+      max-width: 1200px;
+    }
+    .prose {
+      display: block;
+      columns: 2;
+      column-gap: 48px;
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .prose p + p {
+      margin-top: 16px;
+    }
+    .timeline {
+      padding-top: 0;
+      --axis: 260px;
+    }
+    .tl-head,
+    .tl-row {
+      grid-template-columns: 150px var(--axis) 260px minmax(0, 1fr);
+      column-gap: 24px;
+      align-items: start;
+    }
+    .tl-head {
+      padding-bottom: 10px;
+    }
+    .c-years,
+    .c-who,
+    .c-what {
+      display: block;
+    }
+    .c-m {
+      display: none;
+    }
+    .axis {
+      grid-row: auto;
+      grid-column: auto;
+      height: 20px;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    .tick.d {
+      display: block;
+    }
+    .tick.m {
+      display: none;
+    }
+    .tl-row {
+      padding: 14px 0;
+    }
+    .years {
+      font-size: 18px;
+      line-height: 24px;
+    }
+    .bar {
+      margin-top: 9px;
+    }
+    .txt {
+      display: contents;
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .who {
+      grid-column: 3;
+    }
+    .what {
+      grid-column: 4;
+    }
+    .txt:not(:has(.who)) .what {
+      grid-column: 3 / 5;
+    }
+    .who::after {
+      content: none;
+    }
+  }
+</style>

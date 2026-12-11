@@ -1,0 +1,816 @@
+{
+  "garment_id": "ivy-flat-front-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: flat front, belt loops, slant pockets, zip fly, 2 jetted back pockets, pressed crease, slightly tapered leg, turn-ups. The back cinch listed in the components is the 1955-60 buckle-back variant and is left out of the classic version.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9957
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          173,
+          41,
+          407,
+          959
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          592,
+          40,
+          827,
+          960
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure visible at center front below the waistband button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              289,
+              118,
+              310,
+              272
+            ],
+            "marker": [
+              299,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              220,
+              81,
+              380,
+              309
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled front side pocket openings visible at both hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              183,
+              108,
+              213,
+              259
+            ],
+            "marker": [
+              197,
+              183
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              125,
+              70,
+              285,
+              297
+            ],
+            "crop_garment": 0.607
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front pockets have angled slant openings rather than vertical side-seam openings",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two horizontal double-welt jetted pockets cut into the back seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              621,
+              156,
+              686,
+              181
+            ],
+            "marker": [
+              653,
+              169
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              574,
+              55,
+              734,
+              282
+            ],
+            "crop_garment": 0.77
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth khaki chino cloth consistent with cotton twill",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              188,
+              320,
+              275,
+              470
+            ],
+            "marker": [
+              210,
+              395
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              152,
+              281,
+              312,
+              509
+            ],
+            "crop_garment": 0.73
+          }
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing depicts smooth khaki chino cloth rather than napped wool flannel",
+        "placements": []
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No vertical corduroy ribs or wales are drawn",
+        "placements": []
+      },
+      {
+        "id": "seersucker",
+        "kind": "fabric",
+        "label": "Seersucker",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No puckered seersucker stripes are drawn",
+        "placements": []
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": true,
+        "status": "local",
+        "reason": "External folded turn-up cuffs stitched at the bottom of both legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              893,
+              265,
+              944
+            ],
+            "marker": [
+              225,
+              920
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              186,
+              743,
+              346,
+              971
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              893,
+              685,
+              944
+            ],
+            "marker": [
+              645,
+              920
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              606,
+              743,
+              766,
+              971
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs end in folded turn-ups rather than plain hems",
+        "placements": []
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth unpleated upper front panels below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              120,
+              370,
+              275
+            ],
+            "marker": [
+              250,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              51,
+              394,
+              347
+            ],
+            "crop_garment": 0.946,
+            "crop_shared_with": [
+              "mid-rise"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Moderate waistband-to-crotch rise proportion",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              62,
+              335,
+              330
+            ],
+            "marker": [
+              290,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              191,
+              48,
+              399,
+              344
+            ],
+            "crop_garment": 0.931,
+            "crop_shared_with": [
+              "flat-front"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical belt loops stitched around the waistband, two in front and three in back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              74,
+              252,
+              134
+            ],
+            "marker": [
+              246,
+              104
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              166,
+              0,
+              326,
+              228
+            ],
+            "crop_garment": 0.63
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              705,
+              55,
+              715,
+              115
+            ],
+            "marker": [
+              710,
+              85
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              630,
+              0,
+              790,
+              228
+            ],
+            "crop_garment": 0.742
+          }
+        ]
+      },
+      {
+        "id": "back-cinch",
+        "kind": "waistband",
+        "label": "Back cinch",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Back waistband has belt loops only with no cinch strap or buckle",
+        "placements": []
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Legs narrow gradually from the thigh down to the cuffed hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              303,
+              480,
+              396,
+              895
+            ],
+            "marker": [
+              372,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              207,
+              508,
+              449,
+              852
+            ],
+            "crop_garment": 0.606
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs visibly taper toward the hem rather than running straight",
+        "placements": []
+      },
+      {
+        "id": "crease",
+        "kind": "detail",
+        "label": "Permanent crease",
+        "visible": true,
+        "status": "local",
+        "reason": "Pressed vertical center crease running down each leg front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              216,
+              475,
+              242,
+              645
+            ],
+            "marker": [
+              229,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              222,
+              288,
+              236,
+              906
+            ],
+            "refined": true,
+            "crop": [
+              149,
+              438,
+              309,
+              666
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              638,
+              495,
+              664,
+              665
+            ],
+            "marker": [
+              650,
+              580
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              642,
+              320,
+              661,
+              906
+            ],
+            "refined": true,
+            "crop": [
+              571,
+              458,
+              731,
+              686
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "army-khaki-chinos",
+        "tells": [
+          {
+            "feature": "Trimmer leg tapering to the hem instead of a full cut",
+            "component_id": "tapered-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              303,
+              480,
+              396,
+              895
+            ],
+            "marker": [
+              372,
+              680
+            ],
+            "crop": [
+              207,
+              508,
+              449,
+              852
+            ],
+            "crop_garment": 0.606,
+            "crop_shared_with": [
+              "dickies-874/Narrower tapered leg toward the hem rather than a relaxed straight leg"
+            ]
+          },
+          {
+            "feature": "Zip fly closure at center front",
+            "component_id": "zip-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              289,
+              118,
+              310,
+              272
+            ],
+            "marker": [
+              299,
+              195
+            ],
+            "crop": [
+              220,
+              81,
+              380,
+              309
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Turn-up cuffs at the hem",
+            "component_id": "turn-ups",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              893,
+              265,
+              944
+            ],
+            "marker": [
+              225,
+              920
+            ],
+            "crop": [
+              186,
+              743,
+              346,
+              971
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "dickies-874/Turn-up cuffs at the hem",
+              "drainpipe-trousers/Turn-up cuffs at the hem",
+              "levis-sta-prest/Turn-up cuffs at the hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "dickies-874",
+        "tells": [
+          {
+            "feature": "Lower mid-rise waist compared with a high rise",
+            "component_id": "mid-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              62,
+              335,
+              330
+            ],
+            "marker": [
+              290,
+              295
+            ],
+            "crop": [
+              191,
+              48,
+              399,
+              344
+            ],
+            "crop_garment": 0.931
+          },
+          {
+            "feature": "Narrower tapered leg toward the hem rather than a relaxed straight leg",
+            "component_id": "tapered-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              303,
+              480,
+              396,
+              895
+            ],
+            "marker": [
+              372,
+              680
+            ],
+            "crop": [
+              207,
+              508,
+              449,
+              852
+            ],
+            "crop_garment": 0.606,
+            "crop_shared_with": [
+              "army-khaki-chinos/Trimmer leg tapering to the hem instead of a full cut"
+            ]
+          },
+          {
+            "feature": "Turn-up cuffs at the hem",
+            "component_id": "turn-ups",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              893,
+              265,
+              944
+            ],
+            "marker": [
+              225,
+              920
+            ],
+            "crop": [
+              186,
+              743,
+              346,
+              971
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "army-khaki-chinos/Turn-up cuffs at the hem",
+              "drainpipe-trousers/Turn-up cuffs at the hem",
+              "levis-sta-prest/Turn-up cuffs at the hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "drainpipe-trousers",
+        "tells": [
+          {
+            "feature": "Easy thigh with a gentle taper rather than a snug narrow straight leg",
+            "component_id": "tapered-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              300,
+              320,
+              398,
+              895
+            ],
+            "marker": [
+              372,
+              680
+            ],
+            "crop": [
+              210,
+              433,
+              465,
+              795
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "feature": "Turn-up cuffs at the hem",
+            "component_id": "turn-ups",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              893,
+              265,
+              944
+            ],
+            "marker": [
+              225,
+              920
+            ],
+            "crop": [
+              186,
+              743,
+              346,
+              971
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "army-khaki-chinos/Turn-up cuffs at the hem",
+              "dickies-874/Turn-up cuffs at the hem",
+              "levis-sta-prest/Turn-up cuffs at the hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "levis-sta-prest",
+        "tells": [
+          {
+            "feature": "Turn-up cuffs at the hem",
+            "component_id": "turn-ups",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              893,
+              265,
+              944
+            ],
+            "marker": [
+              225,
+              920
+            ],
+            "crop": [
+              186,
+              743,
+              346,
+              971
+            ],
+            "crop_garment": 0.581,
+            "crop_shared_with": [
+              "army-khaki-chinos/Turn-up cuffs at the hem",
+              "dickies-874/Turn-up cuffs at the hem",
+              "drainpipe-trousers/Turn-up cuffs at the hem"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.4,
+      "usage": {
+        "prompt": 4573,
+        "output": 1719,
+        "thinking": 7410
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in khaki cotton chino twill, soft and unpressed-looking: both legs, waistband, belt loops, back-pocket welts and turn-ups all the same khaki. The inside of the waistband visible at the top in the same khaki. The fly button as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with khaki or stone cotton twill, then mid-grey flannel"
+      },
+      {
+        "field": "summary",
+        "quote": "khaki chino and grey flannel are the two to own"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Khaki twill first, grey flannel second"
+      },
+      {
+        "field": "editorial.fine_to_change[5]",
+        "quote": "leave khakis soft"
+      }
+    ]
+  }
+}

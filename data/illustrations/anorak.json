@@ -1,0 +1,686 @@
+{
+  "garment_id": "anorak",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: drawcord hood, half-zip, flapped pouch pocket with snaps, elastic cuffs with hook-and-loop tabs, drawcord hem, side zip at L side seam",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9976
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          29,
+          493,
+          971
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          29,
+          958,
+          971
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "drawcord-hood",
+        "kind": "collar",
+        "label": "Attached drawcord hood",
+        "visible": true,
+        "status": "local",
+        "reason": "attached paneled hood with front drawcord and knotted ends",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              43,
+              339,
+              455
+            ],
+            "marker": [
+              268,
+              105
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              198,
+              44,
+              336,
+              453
+            ],
+            "refined": true,
+            "crop": [
+              109,
+              38,
+              426,
+              487
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              661,
+              43,
+              803,
+              302
+            ],
+            "marker": [
+              732,
+              145
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              663,
+              44,
+              801,
+              298
+            ],
+            "refined": true,
+            "crop": [
+              631,
+              33,
+              833,
+              319
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "half-zip-front",
+        "kind": "closure",
+        "label": "Half-zip front",
+        "visible": true,
+        "status": "local",
+        "reason": "center front zipper running from neckline partway down to chest seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              259,
+              291,
+              276,
+              564
+            ],
+            "marker": [
+              268,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              311,
+              348,
+              539
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "front-pouch-pocket",
+        "kind": "pocket",
+        "label": "Front pouch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "large center belly pouch pocket with snap-closed flap and angled side entries",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              167,
+              562,
+              368,
+              827
+            ],
+            "marker": [
+              268,
+              695
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              137,
+              509,
+              398,
+              880
+            ],
+            "crop_garment": 0.995
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": true,
+        "status": "global",
+        "reason": "visible interior of hood shows single-layer shell fabric with exposed seam stitching and no separate lining",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              154,
+              330,
+              278
+            ],
+            "marker": [
+              268,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              185,
+              100,
+              349,
+              332
+            ],
+            "crop_garment": 0.81
+          }
+        ]
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / nylon-shell apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              350,
+              375,
+              535
+            ],
+            "marker": [
+              335,
+              442
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              250,
+              322,
+              420,
+              563
+            ],
+            "crop_garment": 0.974,
+            "crop_shared_with": [
+              "cotton-poplin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin"
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / nylon-shell apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              350,
+              375,
+              535
+            ],
+            "marker": [
+              335,
+              442
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              250,
+              322,
+              420,
+              563
+            ],
+            "crop_garment": 0.974,
+            "crop_shared_with": [
+              "nylon-shell"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "nylon-shell"
+        ]
+      },
+      {
+        "id": "elastic-cuff",
+        "kind": "cuff",
+        "label": "Elastic cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "elasticated gathering across the back half of each sleeve cuff band",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              872,
+              576,
+              930
+            ],
+            "marker": [
+              545,
+              901
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              493,
+              752,
+              653,
+              979
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "hook-and-loop-cuff-tab",
+        "kind": "cuff",
+        "label": "Hook-and-loop cuff tab",
+        "visible": true,
+        "status": "local",
+        "reason": "adjustable Velcro strap and pad across the front of each sleeve cuff",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              50,
+              872,
+              112,
+              930
+            ],
+            "marker": [
+              81,
+              901
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              25,
+              748,
+              185,
+              975
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched bottom hem channel with cinch drawcord toggle exiting at the wearer's right side",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              896,
+              396,
+              956
+            ],
+            "marker": [
+              268,
+              918
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              772,
+              348,
+              1000
+            ],
+            "crop_garment": 0.729
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              900,
+              864,
+              956
+            ],
+            "marker": [
+              732,
+              922
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              652,
+              772,
+              812,
+              1000
+            ],
+            "crop_garment": 0.729
+          }
+        ]
+      },
+      {
+        "id": "side-zip-opening",
+        "kind": "detail",
+        "label": "Side zip opening",
+        "visible": true,
+        "status": "local",
+        "reason": "short vertical zipper along lower left side seam from above hem to bottom edge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              381,
+              732,
+              400,
+              946
+            ],
+            "marker": [
+              390,
+              835
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              310,
+              725,
+              470,
+              953
+            ],
+            "crop_garment": 0.843
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              732,
+              613,
+              926
+            ],
+            "marker": [
+              607,
+              830
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              528,
+              715,
+              688,
+              943
+            ],
+            "crop_garment": 0.88
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "windbreaker",
+        "tells": [
+          {
+            "feature": "half-zip pullover front with no full-length front opening",
+            "component_id": "half-zip-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              259,
+              291,
+              276,
+              564
+            ],
+            "marker": [
+              268,
+              425
+            ],
+            "crop": [
+              188,
+              311,
+              348,
+              539
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "m-65-fishtail-parka/half-zip pullover front rather than full-zip coat front"
+            ]
+          },
+          {
+            "feature": "attached drawcord hood",
+            "component_id": "drawcord-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              44,
+              336,
+              453
+            ],
+            "marker": [
+              268,
+              105
+            ],
+            "crop": [
+              115,
+              35,
+              419,
+              469
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "feature": "drawcord hem at the waist/hem",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              896,
+              396,
+              956
+            ],
+            "marker": [
+              268,
+              918
+            ],
+            "crop": [
+              188,
+              772,
+              348,
+              1000
+            ],
+            "crop_garment": 0.729,
+            "crop_shared_with": [
+              "hooded-sweatshirt/drawcord hem instead of knit ribbed waistband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-fishtail-parka",
+        "tells": [
+          {
+            "feature": "half-zip pullover front rather than full-zip coat front",
+            "component_id": "half-zip-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              259,
+              291,
+              276,
+              564
+            ],
+            "marker": [
+              268,
+              425
+            ],
+            "crop": [
+              188,
+              311,
+              348,
+              539
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "windbreaker/half-zip pullover front with no full-length front opening"
+            ]
+          },
+          {
+            "feature": "straight hip-length back hem with no split fishtail",
+            "component_id": "drawcord-hem",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              900,
+              864,
+              956
+            ],
+            "marker": [
+              732,
+              922
+            ],
+            "crop": [
+              652,
+              772,
+              812,
+              1000
+            ],
+            "crop_garment": 0.729
+          }
+        ]
+      },
+      {
+        "garment_id": "hooded-sweatshirt",
+        "tells": [
+          {
+            "feature": "drawcord hem instead of knit ribbed waistband",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              896,
+              396,
+              956
+            ],
+            "marker": [
+              268,
+              918
+            ],
+            "crop": [
+              188,
+              772,
+              348,
+              1000
+            ],
+            "crop_garment": 0.729,
+            "crop_shared_with": [
+              "windbreaker/drawcord hem at the waist/hem"
+            ]
+          },
+          {
+            "feature": "adjustable shell cuffs instead of knit ribbed cuffs",
+            "component_id": "hook-and-loop-cuff-tab",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              50,
+              872,
+              112,
+              930
+            ],
+            "marker": [
+              81,
+              901
+            ],
+            "crop": [
+              25,
+              748,
+              185,
+              975
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 69.8,
+      "usage": {
+        "prompt": 4397,
+        "output": 1371,
+        "thinking": 9270
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole shell, hood, body, sleeves, chest pouch pocket and its flap, in olive cotton, one matte colour throughout. Zips, drawcords, cord stoppers, snaps and the cuff tabs as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with olive, navy or tan in cotton."
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "drab olive, navy and tan are the easy start"
+      }
+    ]
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "id": "jungle-fatigue-trousers",
+  "name": "Jungle Fatigue Trousers (TCU)",
+  "aka": [
+    "jungle fatigues",
+    "jungle pants",
+    "jungle fatigue pants",
+    "tropical combat trousers",
+    "Trousers, Men's, Combat, Tropical",
+    "ripstop jungle pants"
+  ],
+  "category": "trousers",
+  "type": "military-trousers",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "heritage",
+    "workwear"
+  ],
+  "length": "full",
+  "formality": 1,
+  "summary": "Lightweight cotton combat trousers the US Army introduced in 1963 for jungle fighting and wore throughout the Vietnam War: big bellows cargo pockets on the thighs, side waist adjusters and hem drawcords, first in plain cotton poplin and from about 1967-68 in ripstop. The lightest cargo trouser there is and the best one for real heat. Wear them roomy, in washed olive, with plain or loudly printed summer shirts.",
+  "era": {
+    "start_year": 1963,
+    "end_year": 1982,
+    "text": "Designed at the Army's Natick laboratories in 1962 and introduced in June 1963, first for Special Forces, pathfinders and scout-dog teams. Issue widened after US ground troops arrived in Vietnam in 1965, and by 1967 all Army personnel in Vietnam were authorized to wear them; they stayed the most common field uniform until the war ended in 1975. Production of the olive trousers ended in the early 1970s, but the camouflage ripstop version became recruit issue in 1978 and was replaced by the woodland BDU from 1982; surplus pairs and reproductions are sold today.",
+    "sources": [
+      "iwm-tcu-trousers",
+      "field-ranger",
+      "bamfstyle-kilgore",
+      "kommandopost-jungle",
+      "fas-dod101-bdu"
+    ],
+    "confidence": "secondary",
+    "note": "The IWM gives June 1963 for the introduction. Bamfstyle, quoting VietnamGear, says Natick designed the uniform in 1962. The early-1970s end of production comes from a collector blog (Kommandopost: 'end of production in 1970 or 1971') and is less certain. end_year is FAS's: the camouflage ripstop jungle utilities went to recruits in 1978 and 'were later replaced beginning in 1982' by the woodland BDU."
+  },
+  "origin": {
+    "text": "Developed by the US Army's Quartermaster Research and Engineering Command at Natick, Massachusetts, after a request for a specialized uniform for Special Forces in Southeast Asia. The design closely follows the Second World War M-1942 parachutist uniform, with its big thigh cargo pockets, but is cut from thin, quick-drying cotton poplin in Army Shade Olive Green 107. The trousers were made by many contract firms, such as M.L.W. Corporation, whose 1969 pair is in the Imperial War Museum.",
+    "sources": [
+      "iwm-tcu-trousers",
+      "field-ranger",
+      "bamfstyle-kilgore"
+    ],
+    "confidence": "primary"
+  },
+  "spec_id": "MIL-T-43217",
+  "designed_for": {
+    "text": "Combat in hot, wet jungle, above all in Vietnam. The thin poplin dries quickly and lets heat out; the label tells soldiers to 'wear as outer garment in tropical areas' and to blouse the trouser cuffs over the boots with the drawcord at each hem. The federal supply catalog files them as hot-weather trousers.",
+    "sources": [
+      "iwm-tcu-trousers",
+      "flis-hot-weather"
+    ],
+    "confidence": "primary"
+  },
+  "temp_spec": {
+    "min_f": 68,
+    "max_f": null,
+    "label": "Hot weather (federal supply catalog)",
+    "sources": [
+      "flis-hot-weather"
+    ],
+    "confidence": "primary",
+    "note": "Federal supply catalog data: Item Name Code 30542 'Trousers, hot weather', defined as trousers worn mainly at mean monthly temperatures above +68 °F (20 °C), listed against MIL-T-43217 stock numbers. This is the catalog's item definition, not text from the spec, which was not found online."
+  },
+  "temp_practical": {
+    "min_f": 55,
+    "max_f": 95,
+    "note": "Thin cotton poplin or ripstop of roughly 5-6 oz, among the lightest trousers you can buy. Best from about 65 °F up into real heat and humidity, where they breathe and dry fast. Wind cuts through them below the 60s; down to about 55 °F add long johns or a thin base layer. In cold weather a heavier pair such as M-65 field trousers is the better choice."
+  },
+  "components": {
+    "closure": [
+      "button-fly",
+      "zip-fly"
+    ],
+    "pocket": [
+      "cargo-pocket",
+      "side-seam-pocket",
+      "button-flap-back-pocket"
+    ],
+    "fabric": [
+      "cotton-poplin",
+      "cotton-ripstop"
+    ],
+    "pattern": [
+      "erdl-camouflage"
+    ],
+    "hem": [
+      "ankle-ties"
+    ],
+    "waistband": [
+      "side-adjusters",
+      "belt-loops",
+      "flat-front"
+    ],
+    "leg": [
+      "straight-leg"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Early poplin trousers, exposed then covered buttons",
+      "years": "1963-1967",
+      "differences": "Non-ripstop cotton poplin, 5.5 oz at first and 6 oz from the 1964 revision, with a button fly. The first pattern had shiny buttons showing on the pocket flaps, which snagged on brush; from about 1964-65 the buttons were hidden under the flaps. Early pairs also have tie tapes inside the cargo pockets to strap the load to the thigh, a feature taken from the M-1942 jump trousers and later dropped.",
+      "sources": [
+        "iwm-tcu-trousers",
+        "kommandopost-jungle",
+        "moore-militaria"
+      ],
+      "confidence": "secondary",
+      "short_name": "Early poplin",
+      "swatch": []
+    },
+    {
+      "name": "Ripstop trousers, button fly then zip fly",
+      "years": "1967-1970s",
+      "differences": "The most common pair. Cotton ripstop poplin with its small visible grid, and a zip fly with a button at the waist instead of a button fly; the Real McCoy's says the 1968 model also had a lower rise. Side waist adjusters and hem drawcords stay. Late pairs have small drain holes in the cargo pockets again.",
+      "sources": [
+        "iwm-tcu-trousers",
+        "vietnamgear-6th",
+        "kommandopost-jungle",
+        "moore-militaria",
+        "real-mccoys-ripstop"
+      ],
+      "confidence": "disputed",
+      "note": "Kommandopost says the button fly 'was replaced by a zipper starting in late 1967 or early 1968. This coincided with ripstop fabric replacing non-ripstop poplin', and Moore Militaria agrees. VietnamGear counts six trouser patterns: its 6th pattern 'featured a zip rather than the button fly that had been a feature of all prior models' and was made, 'like the 5th pattern trousers', from rip-stop cotton poplin, so by its count ripstop came before the zip; it also brought back the pocket drain holes. The IWM's 1969 contract pair is ripstop with a zip. The Vietnam-era revisions of MIL-T-43217 that would settle the order are not online.",
+      "short_name": "Ripstop",
+      "swatch": []
+    },
+    {
+      "name": "ERDL camouflage (Class 2)",
+      "years": "1967-1970s",
+      "differences": "Same cut printed in the four-colour ERDL leaf pattern, usually on ripstop; collectors split it into 'green-dominant' and 'brown-dominant', which were never official variants. At first issued only to reconnaissance, pathfinder and Special Forces units; Marine infantry wore it from 1969.",
+      "sources": [
+        "iwm-tcu-trousers",
+        "kommandopost-jungle"
+      ],
+      "confidence": "primary",
+      "short_name": "ERDL camouflage",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1980s",
+      "scene": "Returning soldiers and the veterans' movement",
+      "text": "Soldiers brought jungle fatigues home from Vietnam. In the 1980s veterans wore clothing from the war in Welcome Home marches, and a folklorist writing in 1989 noted that such clothing, 'such as jungle fatigues', worked as a symbol of veterans' solidarity.",
+      "sources": [
+        "ny-folklore-1989"
+      ],
+      "confidence": "secondary",
+      "note": "Seen as a Google Books snippet. An earlier claim that veterans wore them at early-1970s anti-war protests had no source for the trousers and was cut.",
+      "who": "Returning soldiers and veterans",
+      "short": "Brought home from Vietnam; in the 1980s a sign of solidarity at Welcome Home marches."
+    },
+    {
+      "decades": "1971",
+      "scene": "French Riviera surplus fad",
+      "text": "Newsweek reported in 1971 that US military surplus had become a fashion fad on the Riviera: with St. Tropez setting the pace for France, shiploads of surplus American military clothing arriving at Nice were sold off, jungle fatigues among them.",
+      "sources": [
+        "newsweek-1971"
+      ],
+      "confidence": "secondary",
+      "note": "Seen only as a Google Books snippet, so the full context is not checked.",
+      "who": "French Riviera surplus fad",
+      "short": "Newsweek, 1971: shiploads of US surplus arriving at Nice became a fad, jungle fatigues among them."
+    },
+    {
+      "decades": "1979",
+      "scene": "Vietnam war films",
+      "text": "Hollywood's Vietnam films made jungle fatigues the look of the war for audiences who had never served. Robert Duvall's Lieutenant Colonel Kilgore wears them with a cavalry Stetson in Apocalypse Now (1979).",
+      "sources": [
+        "bamfstyle-kilgore"
+      ],
+      "confidence": "secondary",
+      "who": "Vietnam war films",
+      "short": "Robert Duvall's Kilgore wears them with a cavalry Stetson in Apocalypse Now (1979)."
+    },
+    {
+      "decades": "2020s",
+      "scene": "Japanese reproductions",
+      "text": "The Real McCoy's reproduces the trousers pattern by pattern, from the first-pattern poplin trousers to the 1968 ripstop zip-fly model, cut like the originals with side cinches and drawcord hems.",
+      "sources": [
+        "real-mccoys-ripstop",
+        "kommandopost-jungle"
+      ],
+      "confidence": "secondary",
+      "note": "Both sources are current. When Japanese makers first copied these trousers was not checked.",
+      "who": "Japanese reproductions",
+      "short": "The Real McCoy's copies them pattern by pattern, from first-pattern poplin to the 1968 ripstop."
+    },
+    {
+      "decades": "2020s",
+      "scene": "Heritage menswear cargo pants",
+      "text": "As cargo trousers came back into menswear, heritage brands sold loose civilian takes on the jungle fatigue. Buck Mason's 'Jungle Cargo Pant', for example, is billed as 'Vietnam-era cargo pants reimagined in lightweight cotton poplin.'",
+      "sources": [
+        "buckmason-jungle-cargo"
+      ],
+      "confidence": "secondary",
+      "note": "The maker's own description of its product. No canonical source was found for a wider revival or for original pairs becoming sought-after vintage, so those claims were dropped.",
+      "who": "Heritage cargo pants",
+      "short": "Loose civilian takes, like Buck Mason's 'Jungle Cargo Pant' in lightweight cotton poplin."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "m-1942-paratrooper-trousers",
+      "relation": "derived_from",
+      "note": "The IWM says the Tropical Combat Uniform was 'based closely on' the M-1942 parachutist uniform: the big bellows thigh pockets and the tie tapes inside them come from the jump trousers.",
+      "sources": [
+        "iwm-tcu-trousers",
+        "kommandopost-jungle"
+      ]
+    },
+    {
+      "garment_id": "baker-pants",
+      "relation": "sibling",
+      "note": "The OG-107 sateen utility trousers were the Army's everyday fatigues at the same time. In Vietnam, line infantry swapped them for jungle fatigues from about 1966, while the sateen fatigues stayed standard everywhere else.",
+      "sources": [
+        "moore-militaria"
+      ]
+    },
+    {
+      "garment_id": "m-65-field-trousers",
+      "relation": "sibling",
+      "note": "The Army's cold-weather cargo trousers: wind-resistant nylon-cotton sateen, with snap-flap cargo pockets and button tabs inside for an insulating liner, worn as the outer layer in cold, wet weather rather than jungle heat.",
+      "sources": [
+        "ciehub-cw-trousers"
+      ]
+    },
+    {
+      "garment_id": "bdu-trousers",
+      "relation": "successor",
+      "note": "The woodland BDU trousers replaced the jungle utilities from 1982, and the OG-107 sateen fatigues with them. They kept the jungle fatigue layout of bellows thigh pockets with two-button flaps, adjustable waist straps and hem drawcords.",
+      "sources": [
+        "fas-dod101-bdu",
+        "moore-militaria",
+        "baldwin-cargo"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "jungle-fatigue-jacket",
+      "note": "US troops in Vietnam, 1963-1975: the trousers were issued as half of the Tropical Combat Uniform with the matching jungle jacket, the war's most common field uniform. Kilgore wears the pair in Apocalypse Now (1979).",
+      "sources": [
+        "iwm-tcu-trousers",
+        "moore-militaria",
+        "bamfstyle-kilgore"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "jungle-boot",
+      "note": "US troops in Vietnam from the mid-1960s: canvas-and-leather jungle boots were the boots authorized with tropical combat dress, and the label tells soldiers to blouse the trouser cuffs over the boots.",
+      "sources": [
+        "bamfstyle-kilgore",
+        "iwm-tcu-trousers"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "navy-issue-t-shirt",
+      "note": "Off-duty in the war films: Kilgore strips down to a khaki crew-neck surf-shop T-shirt over his jungle trousers in Apocalypse Now (1979), and BAMF Style's civilian take on the look is a surf T-shirt with green cargo pants.",
+      "sources": [
+        "bamfstyle-kilgore"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "baker-pants",
+      "how_to_tell_apart": "Look at the thighs. Baker pants (OG-107 utility trousers) have no thigh cargo pockets, just two patch pockets with slash openings on the front and two flapped patch pockets on the back, in smooth, heavier 8.5 oz cotton sateen. Jungle fatigues have big flapped cargo pockets on both thighs, drawcords at the hems and thin poplin or ripstop cloth.",
+      "sources": [
+        "moore-militaria",
+        "iwm-tcu-trousers"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**No thigh pockets**: front patch pockets with slash openings, in heavier sateen.",
+      "tell_component": "patch-pocket"
+    },
+    {
+      "garment_id": "bdu-trousers",
+      "how_to_tell_apart": "Check the seat and knees. The woodland BDU trousers that replaced them from 1982 have reinforcement patches over the seat and knees and are printed in four-colour woodland camo, the temperate pair in 50/50 nylon-cotton twill. Vietnam-era jungle fatigues have no reinforcements and come in plain olive green or ERDL camo.",
+      "sources": [
+        "fas-dod101-bdu",
+        "moore-militaria",
+        "iwm-tcu-trousers"
+      ],
+      "confidence": "secondary",
+      "note": "FAS describes the BDU trousers' knee and seat patches and cloth; Moore Militaria gives 'no seat or knee reinforcements' as a check for Vietnam-era pairs.",
+      "tell_short": "**Reinforced seat and knees**, printed in four-colour woodland camo.",
+      "tell_component": "reinforced-seat"
+    },
+    {
+      "garment_id": "m-65-field-trousers",
+      "how_to_tell_apart": "Feel the cloth. M-65 trousers are heavier nylon-cotton sateen with snap-flap cargo pockets, suspender loops and button tabs inside the waist for a liner; jungle fatigues are thin cotton poplin or ripstop, with two-button pocket flaps and no liner tabs.",
+      "sources": [
+        "ciehub-cw-trousers",
+        "moore-militaria"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Suspender loops** and snap-flap cargo pockets, in heavier nylon-cotton sateen.",
+      "tell_component": "suspender-loops"
+    },
+    {
+      "garment_id": "m-1942-paratrooper-trousers",
+      "how_to_tell_apart": "Look at the thigh pockets. The M-1942 jump trousers are cotton twill, and their thigh pockets bellow out on all three sides with an inverted box pleat down the middle. Jungle fatigues are thin OG-107 or ERDL poplin, with knife-pleated cargo pockets closed by two buttons and drawcords at the hems.",
+      "sources": [
+        "baldwin-cargo",
+        "moore-militaria",
+        "iwm-tcu-trousers"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Thigh pockets bellowed on three sides**, with a box pleat, in cotton twill.",
+      "tell_component": "bellows-flap-pocket"
+    }
+  ],
+  "notable_makers": [
+    "M.L.W. Corporation (contract maker)",
+    "The Real McCoy's"
+  ],
+  "sources": [
+    {
+      "key": "iwm-tcu-trousers",
+      "kind": "museum",
+      "title": "Trousers, Combat, Tropical (Type III, Class 1): US Army, UNI 16091 (Imperial War Museum)",
+      "url": "https://www.iwm.org.uk/collections/item/object/30150059"
+    },
+    {
+      "key": "field-ranger",
+      "kind": "book",
+      "title": "Ron Field, Ranger: Behind Enemy Lines in Vietnam (2000), p. 110",
+      "url": "https://books.google.com/books?id=kNo60y1YWC4C&q=%22tropical+combat+uniform%22+1963+Special+Forces+poplin"
+    },
+    {
+      "key": "bamfstyle-kilgore",
+      "kind": "writeup",
+      "title": "Apocalypse Now: Robert Duvall's Lt. Col. Kilgore (BAMF Style, 2021)",
+      "url": "https://bamfstyle.com/2021/01/05/apocalypse-now-duvall/"
+    },
+    {
+      "key": "kommandopost-jungle",
+      "kind": "writeup",
+      "title": "US Jungle Fatigues (1968, 1969) (Kommandopost, 2024)",
+      "url": "https://kommandopost.com/2024/07/02/us-jungle-fatigues-1968-1969/"
+    },
+    {
+      "key": "vietnamgear-6th",
+      "kind": "writeup",
+      "title": "Tropical Combat Trousers 6th Pattern (VietnamGear.com)",
+      "url": "https://www.vietnamgear.com/kit.aspx?kit=702"
+    },
+    {
+      "key": "moore-militaria",
+      "kind": "retailer",
+      "title": "Utilities and Fatigues (Moore Militaria)",
+      "url": "https://www.mooremilitaria.com/utilities-fatigues.html"
+    },
+    {
+      "key": "real-mccoys-ripstop",
+      "kind": "maker",
+      "title": "Trousers, Man's, Cotton Rip-Stop Poplin (The Real McCoy's)",
+      "url": "https://therealmccoys.com/products/trousers-man-s-cotton-rip-stop-poplin_150-olive"
+    },
+    {
+      "key": "flis-hot-weather",
+      "kind": "archive",
+      "title": "NSN 8415-00-935-3308, Trousers, Hot Weather, MIL-T-43217 (federal supply catalog data reproduced by WBParts)",
+      "url": "https://www.wbparts.com/rfq/8415-00-935-3308.html"
+    },
+    {
+      "key": "newsweek-1971",
+      "kind": "book",
+      "title": "Newsweek, vol. 78 (1971), p. 58",
+      "url": "https://books.google.com/books?id=9IoEeleiuIsC&q=%22jungle+fatigues%22+punk+OR+hippies+OR+surplus+store+fad"
+    },
+    {
+      "key": "ny-folklore-1989",
+      "kind": "book",
+      "title": "New York Folklore, vols. 15-17 (1989), p. 57",
+      "url": "https://books.google.com/books?id=PeGAAAAAMAAJ&q=%22jungle+fatigues%22+fashion"
+    },
+    {
+      "key": "buckmason-jungle-cargo",
+      "kind": "maker",
+      "title": "Summer Nights collection page, Jungle Cargo Pant (Buck Mason)",
+      "url": "https://www.buckmason.com/collections/summer-nights"
+    },
+    {
+      "key": "fas-dod101-bdu",
+      "kind": "writeup",
+      "title": "Battle Dress Uniform (BDU), DOD 101 (Federation of American Scientists)",
+      "url": "https://man.fas.org/dod-101/sys/land/bdu.htm"
+    },
+    {
+      "key": "baldwin-cargo",
+      "kind": "writeup",
+      "title": "The Baldwin Articles: Cargo Pockets (Soldier Systems Daily, 2016)",
+      "url": "https://soldiersystems.net/2016/12/05/the-baldwin-articles-cargo-pockets/"
+    },
+    {
+      "key": "ciehub-cw-trousers",
+      "kind": "archive",
+      "title": "Cold Weather Field Trousers, M-65 (CIE Hub)",
+      "url": "https://ciehub.info/clothing/CW/M65/TrousersCWField.html"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In 1962, after a request for a uniform Special Forces could fight in across Southeast Asia, the Army's laboratories at Natick drew one up[^field-ranger][^bamfstyle-kilgore]. Issued from June 1963, it borrowed the big thigh pockets of the wartime M-1942 jump trousers but swapped heavy twill for thin, quick-drying cotton poplin in olive green[^iwm-tcu-trousers]. The label told soldiers to blouse the cuffs over their boots with the drawcord at each hem[^iwm-tcu-trousers].\n\nIssue spread once ground troops reached Vietnam in 1965, and by 1967 every Army soldier there was allowed to wear them[^field-ranger]. Around then the cloth changed to ripstop and the button fly gave way to a zip, though sources disagree on which came first[^kommandopost-jungle][^vietnamgear-6th]. They stayed the war's most common field uniform until 1975[^field-ranger].\n\nSoldiers brought them home, and at veterans' gatherings they became a sign of solidarity[^ny-folklore-1989]. By 1971 Newsweek was reporting surplus fatigues as a fashion fad on the Riviera[^newsweek-1971], and in 1979 Robert Duvall wore them with a cavalry Stetson in Apocalypse Now[^bamfstyle-kilgore]. The woodland BDU replaced them from 1982[^fas-dod101-bdu], but a Japanese maker still copies them pattern by pattern[^real-mccoys-ripstop][^kommandopost-jungle].",
+    "fit": "Wear them roomy. The thin cloth needs air around the leg, and the thigh pockets only hang flat on the side of the leg when the thigh has room; cut slim, the pockets swing forward and bulge, and the trousers look like cheap cargo pants. Size for the waist and let the side adjusters do the cinching, not a belt pulled tight. Keep the leg straight all the way down.\n\nFor length, either leave them long and pull the hem drawcords so the cloth stacks softly over the ankle, or hem them to just touch the shoe with no break. In cloth this thin, skip a full break pooling over a sneaker. Cropped above the ankle works with sandals, as long as the leg stays wide.",
+    "wearing": "Plain olive, washed until it has gone a little grey, is the pair to own. Wear it with a white [[pocket-tee]] or [[navy-issue-t-shirt]], or with an [[aloha-shirt]] or [[camp-collar-shirt]]: a loud print against flat olive is the best thing these trousers do. On the feet, a [[canvas-high-top]], [[plimsoll]] or [[sport-sandal]]; leather shoes are too heavy for the cloth. Keep the top half civilian. An [[og-107-utility-shirt]] and [[jungle-boot]]s with them is a uniform, and on a civilian it looks like dressing up.\n\nERDL camo is good, but only as the one pattern in the outfit: white tee, plain shoes, nothing else printed. These are summer trousers. On a cool evening an [[m-65-field-jacket]] over the top is fine, but once it is properly cold, switch to a heavier pair like [[m-65-field-trousers]]. They are wrong for the office, and no shirt or jacket will fix that.",
+    "keep": [
+      "Thin poplin or ripstop. A heavy-cotton version loses the lightness that suits real heat.",
+      "Flapped bellows pockets sitting on the side of the thigh, not the front.",
+      "Side waist adjusters.",
+      "Hem drawcords, even if you never tie them.",
+      "A straight, roomy leg."
+    ],
+    "fine_to_change": [
+      "Colour: faded olive first, then khaki. Crisp new dark green looks like surplus-store stock.",
+      "ERDL or another camouflage, worn as the only pattern in the outfit.",
+      "A zip fly or a button fly; both are original.",
+      "A slightly slimmer straight leg, as long as the pockets still sit on the side of the thigh.",
+      "A cropped length, if the leg stays wide and the shoes are sandals or low canvas.",
+      "Dropping the drain holes and inner tie tapes.",
+      "Cotton-blend ripstop, though all-cotton feels better in heat."
+    ],
+    "no_longer": [
+      "Doubled seat and knees in heavier cotton-nylon make it closer to [[bdu-trousers]].",
+      "Heavy sateen with liner buttons inside the waist makes it [[m-65-field-trousers]].",
+      "Losing the thigh pockets for open front patch pockets makes it [[baker-pants]].",
+      "A tapered leg with elastic cuffs makes it a cargo jogger, and loses the loose drape that makes it look good."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Jungle Fatigue Trousers",
+      "card_line": "Lightweight US Army cargo trousers made for jungle fighting in Vietnam.",
+      "hero_mode": "rings",
+      "origin_short": "Drawn up at the Army's Natick laboratories in 1962 for Special Forces in Southeast Asia and issued from June 1963: the M-1942 jump trousers' thigh pockets, in thin, quick-drying olive poplin.",
+      "wear_short": "The lightest cargo trouser there is, and the best one for real heat. Wear them roomy, in washed olive, with plain or loudly printed summer shirts.",
+      "formality_note": "Summer casual only. No top makes them right for the office.",
+      "weather_note": "Best from about 65°F into real heat; long johns down to 55°F.",
+      "third_fact_note": "Straight and roomy all the way down, so the thigh pockets hang flat.",
+      "era_note": "US Army issue from June 1963, and surplus pairs sell today.",
+      "fit_rule": "Roomy, so the thigh pockets hang flat on the side. Size for the waist; let the adjusters cinch.",
+      "wearing_rule": "Washed olive with a white tee or a loud print, and canvas shoes or sandals. Keep the top civilian.",
+      "buying_rule": "Needs thin poplin or ripstop, side-thigh bellows pockets, waist adjusters and hem drawcords; any colour, either fly.",
+      "signature": "**Flapped thigh cargo pockets** on thin olive poplin, with drawcord hems.",
+      "anatomy": [
+        {
+          "component_id": "cargo-pocket",
+          "label": "Thigh cargo pockets",
+          "note": "Large flapped bellows pockets. They should sit on the side of the thigh, not the front."
+        },
+        {
+          "component_id": "side-adjusters",
+          "label": "Side waist adjusters",
+          "note": "Size for the waist and let these do the cinching, not a belt pulled tight."
+        },
+        {
+          "component_id": "ankle-ties",
+          "label": "Hem drawcords",
+          "note": "Soldiers bloused the cuffs over their boots with them. Keep them, even if never tied."
+        },
+        {
+          "component_id": "side-seam-pocket",
+          "label": "Side-seam hand pockets",
+          "note": "Front pockets opening straight down the side seam, common on military trousers."
+        },
+        {
+          "component_id": "button-flap-back-pocket",
+          "label": "Button-flap back pockets",
+          "note": "A buttoned flap keeps a wallet or field notebook from falling out."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "button-fly",
+          "label": "Button fly",
+          "note": "On the early poplin pairs; ripstop pairs went to a zip. Both are original."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Roomy through the thigh",
+          "at": {
+            "view": 0,
+            "point": [
+              265,
+              450
+            ]
+          }
+        },
+        {
+          "label": "Pockets hang on the side",
+          "component_id": "cargo-pocket"
+        },
+        {
+          "label": "Hem stacks over the ankle",
+          "component_id": "ankle-ties"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "A white [[pocket-tee]] or [[navy-issue-t-shirt]], or an [[aloha-shirt]] or [[camp-collar-shirt]]: a loud print against flat olive is their best trick.",
+          "avoid": "An [[og-107-utility-shirt]] and [[jungle-boot]]s. That's a uniform, and on a civilian it looks like dressing up."
+        },
+        {
+          "slot": "Shoes",
+          "works": "A [[canvas-high-top]], [[plimsoll]] or [[sport-sandal]].",
+          "avoid": "Leather shoes, which are too heavy for the cloth."
+        },
+        {
+          "slot": "Length & break",
+          "works": "Long, with the drawcords pulled so the cloth stacks over the ankle, or hemmed to just touch the shoe. Cropped works with sandals if the leg stays wide.",
+          "avoid": "A full break pooling over a sneaker, which this thin cloth can't carry."
+        },
+        {
+          "slot": "Colour",
+          "works": "Plain olive washed a little grey, then khaki. ERDL camo only as the one pattern in the outfit, with a white tee.",
+          "avoid": "Crisp new dark green, which looks like surplus-store stock."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "Let the side adjusters do the cinching.",
+          "avoid": "A belt pulled tight."
+        },
+        {
+          "slot": "Cool evenings",
+          "works": "An [[m-65-field-jacket]] over the top is fine. Once it's properly cold, switch to [[m-65-field-trousers]].",
+          "avoid": "The office. No shirt or jacket will fix that."
+        }
+      ],
+      "outfit": [
+        "aloha-shirt",
+        "canvas-high-top"
+      ],
+      "variants_tell": "Pre-1967 pairs are plain poplin with a button fly; later ones are ripstop, many with a zip.",
+      "timeline_origin": {
+        "who": "US Army, Natick",
+        "short": "Drawn up in 1962 for Special Forces, issued from June 1963, replaced from 1982."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Roomy, because the thin cloth needs air."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

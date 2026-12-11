@@ -1,0 +1,100 @@
+{
+  "garment_id": "levis-type-i",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:03:05+00:00",
+  "seconds": 84.5,
+  "usage": {
+    "prompt": 1303,
+    "output": 3067,
+    "thinking": 6491
+  },
+  "search_queries": [
+    "\"Overall jumpers or coats\" \"More than four buttons\" OR \"More than two patch pockets\" site:govinfo.gov OR site:loc.gov OR site:wikimedia.org",
+    "site:exhibitions.fitnyc.edu \"506\" \"1905\" OR \"1953\"",
+    "site:levistrauss.com \"506\" \"1905\" OR \"1936\" OR \"1952\" OR \"1953\"",
+    "\"L-181\" \"War Production Board\" \"work clothing\" \"1942\"",
+    "\"simplified model\" \"208\" \"work clothing\" site:govinfo.gov OR site:loc.gov OR site:wikimedia.org"
+  ],
+  "grounded_pages": [
+    {
+      "title": "fitnyc.edu",
+      "url": "https://exhibitions.fitnyc.edu/denim-fashions-frontier/"
+    },
+    {
+      "title": "levistrauss.com",
+      "url": "https://www.levistrauss.com/2023/10/17/trucker-or-non-trucker/"
+    },
+    {
+      "title": "levistrauss.com",
+      "url": "https://www.levistrauss.com/2026/03/24/levis-betty-jacket-mystery/"
+    },
+    {
+      "title": "wikimedia.org",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Federal_Register_1942-08-11-_Vol_7_Iss_157_%28IA_sim_federal-register-find_1942-08-11_7_157%29.pdf"
+    },
+    {
+      "title": "loc.gov",
+      "url": "https://tile.loc.gov/storage-services/service/ll/fedreg/fr010/fr010215/fr010215.pdf"
+    },
+    {
+      "title": "wikimedia.org",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Federal_Register_1942-08-11-_Vol_7_Iss_157_%28IA_sim_federal-register-find_1942-08-11_7_157%29.pdf"
+    }
+  ],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Museum at FIT's Denim: Fashion's Frontier exhibition corroborates the 1905–1953 span for Lot 506 (replaced by Lot 507 in 1953) and dates the Red Tab to 1936. Levi Strauss & Co.'s 2023 history agrees that the Type I was 'on the market from 1905 to 1953,' though it traces Lot 506's earliest origins to the 1890s, and a 2026 Levi's Archives post gives an end date of 1952.",
+      "suggested_text": "Usually dated 1905 to 1953, when the Type II (Lot 507) replaced it, though Levi Strauss & Co. archives trace Lot 506's earliest precursors to the 1890s and occasionally date production's end to 1952. The year 1936 is sometimes cited because Levi's added the Red Tab that year and Levi's Vintage Clothing sells its reissue as the '1936 Type I,' but the jacket itself debuted decades earlier. Levi's and other makers have produced reproductions since.",
+      "evidence": [
+        {
+          "title": "Denim: Fashion's Frontier — Levi Strauss & Co. '507' model jacket (The Museum at FIT)",
+          "url": "https://exhibitions.fitnyc.edu/denim-fashions-frontier/",
+          "kind": "museum",
+          "says": "Levi Strauss & Co. debuted its denim jacket in 1905, giving it lot number 506. In 1953, it introduced a second jacket model, known as the 507; the bright red 'LEVI'S' tab was present on both versions after 1936."
+        },
+        {
+          "title": "Trucker, or Non-Trucker? - Levi Strauss & Co",
+          "url": "https://www.levistrauss.com/2023/10/17/trucker-or-non-trucker/",
+          "kind": "maker",
+          "says": "The Triple Pleat gave way to the XX Blouse and Lot 506 in the 1890s; the Type I was 'on the market from 1905 to 1953,' followed by Lot 507 (Type II) from 1953 to 1961."
+        },
+        {
+          "title": "The Mystery Behind a Well-Worn WWII Levi's® Jacket - Levi Strauss & Co",
+          "url": "https://www.levistrauss.com/2026/03/24/levis-betty-jacket-mystery/",
+          "kind": "archive",
+          "says": "States that the brand's first Type 1 jackets 'date to the early 1900s and were produced until 1952'."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] WWII 'simplified' S506XX",
+      "verdict": "supported",
+      "finding": "Primary federal records confirm the wartime restrictions: War Production Board General Limitation Order L-181 (August 1942) capped 'overall jumpers or coats' at four front buttons (down from five) and two patch pockets, while Office of Price Administration Regulation No. 208 officially termed rationed workwear a 'simplified model'. The Levi Strauss & Co. Archives confirm that mid-1940s Lot 506 jackets dropped the pocket flap to save cloth and used generic laurel-leaf donut buttons under wartime metal rationing.",
+      "suggested_text": "A wartime version produced under U.S. War Production Board General Limitation Order L-181 (August 1942) to save cloth and metal. The front was cut from five buttons to four, the chest pocket lost its flap, and generic iron 'donut' buttons—often stamped with a laurel-leaf motif—replaced Levi's-branded hardware, while the back cinch remained. Marked with an 'S' prefix as the S506XX (commonly read as 'simplified,' matching the Office of Price Administration's wartime 'simplified model' category), originals are among the rarest and most sought-after Type Is.",
+      "evidence": [
+        {
+          "title": "War Production Board General Limitation Order L-181 (Men's Work Clothing), Federal Register, Vol. 7, No. 157 (August 11, 1942)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Federal_Register_1942-08-11-_Vol_7_Iss_157_%28IA_sim_federal-register-find_1942-08-11_7_157%29.pdf",
+          "kind": "spec",
+          "says": "Issued August 8, 1942; prohibited 'Overall jumpers or coats' with 'More than two patch pockets' or 'More than four buttons on front and one button on each cuff'."
+        },
+        {
+          "title": "Office of Price Administration Revised Maximum Price Regulation No. 208 (Staple Work Clothing), 10 Fed. Reg. 13487 (Nov. 1, 1945)",
+          "url": "https://tile.loc.gov/storage-services/service/ll/fedreg/fr010/fr010215/fr010215.pdf",
+          "kind": "spec",
+          "says": "Treats a 'simplified model' of a staple work garment as the 'same' as the garment before wartime simplification for price-ceiling purposes."
+        },
+        {
+          "title": "The Mystery Behind a Well-Worn WWII Levi's® Jacket - Levi Strauss & Co",
+          "url": "https://www.levistrauss.com/2026/03/24/levis-betty-jacket-mystery/",
+          "kind": "archive",
+          "says": "Describes an archival mid-1940s Lot 506 jacket with 'Laurel leaf donut buttons, a generic non-Levi's branded button used for metal rationing during World War II,' and 'a single front pocket without a flap, an accommodation required by the U.S. government to conserve material during the war'."
+        }
+      ]
+    }
+  ]
+}

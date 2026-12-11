@@ -1,0 +1,150 @@
+{
+  "garment_id": "pocket-tee",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:50:11+00:00",
+  "seconds": 79.3,
+  "usage": {
+    "prompt": 1487,
+    "output": 3315,
+    "thinking": 4466
+  },
+  "search_queries": [
+    "\"US1763688\" OR \"1,763,688\" \"Reliance Manufacturing\" \"Champion\" pocket",
+    "\"pocket tee\" OR \"pocket t-shirt\" \"Carhartt K87\" OR \"Lady White\" OR \"Buck Mason\" Heddels OR GQ OR Esquire OR \"Put This On\" OR \"Gear Patrol\"",
+    "\"Carhartt\" \"K87\" \"1992\" OR \"history\" OR \"heavyweight\" pocket tee",
+    "\"Sheboygan Press\" \"1953\" \"pocket T-shirt\" OR \"pocket tee\"",
+    "\"pocket tee\" OR \"pocket t-shirt\" \"origin\" OR \"history\" OR \"invented\" OR \"first\" \"1950s\" OR \"1940s\" OR \"1930s\"",
+    "site:dieworkwear.com \"Finding the Perfect Summer Tee\" \"Lady White\"",
+    "\"Lady White Co.\" \"2015\" \"pocket\" tee OR T-shirt",
+    "\"Buck Mason\" \"pocket\" tee OR T-shirt founded OR \"Los Angeles\" OR \"Venice\" OR \"Field-Spec\"",
+    "\"Carhartt\" \"K87\" \"pocket\" tee OR T-shirt heritage OR \"menswear\" OR \"bargain\" OR \"$20\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "oed.com",
+      "url": "https://www.oed.com/dictionary/pocket-t-shirt_n"
+    },
+    {
+      "title": "oed.com",
+      "url": "https://www.oed.com/dictionary/pocket-t-shirt_n"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US1763688A/en"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US1763688A/en"
+    },
+    {
+      "title": "google.com",
+      "url": "https://patents.google.com/patent/US1763688A/en"
+    },
+    {
+      "title": "carhartt.com",
+      "url": "https://www.carhartt.com/product/K87-BRNLREG"
+    },
+    {
+      "title": "carhartt.com",
+      "url": "https://companygear.carhartt.com/p/womens-iconic-k87-pocket-t-shirt/103067"
+    },
+    {
+      "title": "heddels.com",
+      "url": "https://www.heddels.com/2015/04/lady-white-co-las-tube-knit-t-shirt/"
+    },
+    {
+      "title": "heddels.com",
+      "url": "https://www.heddels.com/2017/08/pocket-tees-five-plus-one/"
+    },
+    {
+      "title": "dieworkwear.com",
+      "url": "https://dieworkwear.com/2018/06/28/finding-the-perfect-summer-tee/"
+    },
+    {
+      "title": "buckmason.com",
+      "url": "https://www.buckmason.com/products/coal-venice-wash-toughknit-shrunken-pocket-tee"
+    },
+    {
+      "title": "carhartt.com",
+      "url": "https://www.carhartt.com/c/t-shirts-at-a-price"
+    }
+  ],
+  "claims_checked": 4,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Oxford English Dictionary places the earliest recorded use of the noun 'pocket T-shirt' in the 1950s, specifically in a 1953 issue of the Sheboygan Press (Sheboygan, Wisconsin), corroborating the 1950s as the safest documented starting point. No earlier dated catalog entry, patent, or museum specimen of a knit pocket T-shirt was found in museum collections or period archives, so the exact date of the first pocket T-shirt remains unestablished.",
+      "suggested_text": "No one has pinned down when the first pocket was sewn on a T-shirt. The Oxford English Dictionary records the earliest known print use of 'pocket T-shirt' in 1953 (in Wisconsin's Sheboygan Press), making the early 1950s the safest documented starting point, though earlier undocumented examples may exist. Still made by nearly every basics maker.",
+      "evidence": [
+        {
+          "title": "pocket T-shirt, n. meanings, etymology and more | Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/pocket-t-shirt_n",
+          "kind": "archive",
+          "says": "The earliest known use of the noun pocket T-shirt is in the 1950s. OED's earliest evidence for pocket T-shirt is from 1953, in the Sheboygan Press (Sheboygan, Wisconsin)."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Google Patents confirms that U.S. Patent No. 1,763,688 (filed August 16, 1929; granted June 17, 1930) by John W. Champion for Reliance Manufacturing Co. covers a ventilated, flapped cigarette pocket specifically 'for work shirts and the like,' not knit T-shirts. No primary archive, museum record, or period catalog names a single inventor of the pocket T-shirt or resolves the competing origin stories (waistcoats versus woven work shirts and cigarette storage).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "US1763688A - Cigarette pocket for shirts - Google Patents",
+          "url": "https://patents.google.com/patent/US1763688A/en",
+          "kind": "archive",
+          "says": "Filed Aug. 16, 1929 and patented June 17, 1930 by John W. Champion (assigned to Reliance Manufacturing Co.): 'My invention relates to a pocket for work shirts and the like, which is peculiarly adapted for containing a standard package of cigarettes,' with a ventilated rear wall and buttoned flap."
+        }
+      ]
+    },
+    {
+      "field": "designed_for",
+      "verdict": "no_better_source",
+      "finding": "While U.S. Patent No. 1,763,688 documents the cigarette-carrying chest pocket for woven work shirts and modern workwear makers such as Carhartt (whose 6.75 oz. K87 pocket tee debuted in 1992) explicitly market heavyweight pocket tees for job-site use, no canonical mid-century catalog, spec, or museum record was found proving that early pocket T-shirts were designed primarily for work or systematically heavier than undershirts. That historical generalization remains anecdotal.",
+      "suggested_text": "Casual outerwear and work. Worn on its own rather than as an undershirt, the pocket T-shirt added a chest pocket for small everyday items—commonly assumed to be a pack of cigarettes, pencils, or pens by analogy with woven work shirts—and later became a staple of heavyweight job-site workwear.",
+      "evidence": [
+        {
+          "title": "US1763688A - Cigarette pocket for shirts - Google Patents",
+          "url": "https://patents.google.com/patent/US1763688A/en",
+          "kind": "archive",
+          "says": "Documents a specialized work-shirt chest pocket sized for a standard cigarette package, though for woven work shirts rather than knit T-shirts."
+        },
+        {
+          "title": "Men's Iconic K87 Loose Fit Heavyweight Pocket T-Shirt | Carhartt",
+          "url": "https://www.carhartt.com/product/K87-BRNLREG",
+          "kind": "maker",
+          "says": "Describes Carhartt's K87 pocket tee (introduced in 1992) as a durable heavyweight cotton workwear staple with a functional chest pocket designed for the job."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[4] 2010s-2020s Heritage menswear and minimalist basics",
+      "verdict": "supported",
+      "finding": "Menswear publications including Heddels and Die, Workwear! confirm that heavyweight and vintage-inspired pocket tees became standalone staples of 2010s–2020s heritage menswear alongside selvedge denim, highlighting Los Angeles label Lady White Co. (founded in 2015) for its domestic 6 oz. jersey pocket tees. Buck Mason's maker pages confirm its USA-knit pocket tees sold on fabric and cut, and Carhartt lists its 6.75 oz. K87 pocket tee at $19.99–$24.99.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Pocket Tees - Five Plus One - Heddels",
+          "url": "https://www.heddels.com/2017/08/pocket-tees-five-plus-one/",
+          "kind": "writeup",
+          "says": "Highlights heavyweight and vintage-cut pocket tees as elevated basics, featuring Lady White Co.'s Clark Pocket Tee alongside Freenote Cloth's Heavy Gauge Pocket Tee."
+        },
+        {
+          "title": "Finding the Perfect Summer Tee - Die, Workwear!",
+          "url": "https://dieworkwear.com/2018/06/28/finding-the-perfect-summer-tee/",
+          "kind": "writeup",
+          "says": "Recommends Lady White Co.'s 6 oz. Los Angeles-knit Clark pocket tee and 3sixteen's heavyweight pocket tee as go-to basics for heritage-inspired wardrobes."
+        },
+        {
+          "title": "T-Shirts Under $35 - Carhartt",
+          "url": "https://www.carhartt.com/c/t-shirts-at-a-price",
+          "kind": "maker",
+          "says": "Lists Carhartt's Iconic K87 Pocket T-Shirt at $19.99–$24.99 as the brand's most popular workwear tee."
+        }
+      ]
+    }
+  ]
+}

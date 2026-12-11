@@ -1,0 +1,573 @@
+{
+  "garment_id": "plimsoll",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the lace-up plimsoll: low canvas upper with a short row of five pairs of eyelets threaded with laces, no elastic panel, no rubber toe cap. Thin flat rubber sole with a plain rubber foxing band wrapped around the join between upper and sole.",
+  "edits": [
+    "Remove the separate rubber toe cap/bumper at the front of the side view and the top view; the thin rubber foxing band runs evenly around the whole shoe. Turn the top view so the toe points up toward the top of the image and the heel opening is at the bottom."
+  ],
+  "status": "approved",
+  "notes": "checked: lace-up plimsoll (standard variant), low canvas upper, 5 eyelet pairs with laces, no elastic panel, plain toe, thin flat vulcanized sole with foxing band; diamond tread not visible at this angle",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9962
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          138,
+          319,
+          612,
+          680
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          656,
+          62,
+          847,
+          938
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth woven canvas upper visible across the vamp and side quarters",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              425,
+              455,
+              520,
+              568
+            ],
+            "marker": [
+              472,
+              512
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              392,
+              398,
+              552,
+              625
+            ],
+            "crop_garment": 0.952
+          }
+        ]
+      },
+      {
+        "id": "vulcanized-sole",
+        "kind": "construction",
+        "label": "Vulcanized sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thin flat rubber sole bonded to the upper with a wrapped rubber sidewall",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              147,
+              528,
+              603,
+              666
+            ],
+            "marker": [
+              360,
+              628
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              147,
+              525,
+              603,
+              665
+            ],
+            "refined": true,
+            "crop": [
+              245,
+              418,
+              498,
+              776
+            ],
+            "crop_garment": 0.648
+          }
+        ]
+      },
+      {
+        "id": "diamond-tread-sole",
+        "kind": "sole",
+        "label": "Diamond-tread rubber sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Underside of the outsole and tread pattern are not shown in side or top views",
+        "placements": []
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth undecorated canvas toe with no rubber toe cap or cross seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              158,
+              458,
+              428,
+              586
+            ],
+            "marker": [
+              245,
+              530
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              171,
+              356,
+              405,
+              688
+            ],
+            "crop_garment": 0.643
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              676,
+              111,
+              827,
+              350
+            ],
+            "marker": [
+              751,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              642,
+              75,
+              861,
+              386
+            ],
+            "crop_garment": 0.633
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Five pairs of plain metal eyelets threaded with flat laces",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              293,
+              362,
+              403,
+              484
+            ],
+            "marker": [
+              348,
+              438
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              292,
+              364,
+              404,
+              483
+            ],
+            "refined": true,
+            "crop": [
+              268,
+              309,
+              428,
+              537
+            ],
+            "crop_garment": 0.609
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              372,
+              797,
+              574
+            ],
+            "marker": [
+              750,
+              472
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              702,
+              354,
+              798,
+              574
+            ],
+            "refined": true,
+            "crop": [
+              657,
+              342,
+              842,
+              604
+            ],
+            "crop_garment": 0.853
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shoe fastens with lace-up eyelets rather than a pull-on opening",
+        "placements": []
+      },
+      {
+        "id": "elastic-instep-panel",
+        "kind": "upper",
+        "label": "Elastic instep panel",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No elastic instep panel; this version uses eyelet lacing",
+        "placements": []
+      },
+      {
+        "id": "foxing-stripe",
+        "kind": "detail",
+        "label": "Foxing stripe",
+        "visible": true,
+        "status": "local",
+        "reason": "Rubber foxing band with thin horizontal stripe line wrapping around the base",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              568,
+              545,
+              602
+            ],
+            "marker": [
+              480,
+              584
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              148,
+              526,
+              602,
+              602
+            ],
+            "refined": true,
+            "crop": [
+              400,
+              471,
+              560,
+              699
+            ],
+            "crop_garment": 0.822
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              710,
+              75,
+              792,
+              122
+            ],
+            "marker": [
+              751,
+              95
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              78,
+              838,
+              922
+            ],
+            "refined": true,
+            "crop": [
+              671,
+              29,
+              831,
+              256
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "canvas-high-top",
+        "tells": [
+          {
+            "feature": "Low-cut ankle collar sitting below the ankle bone",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              370,
+              592,
+              468
+            ],
+            "marker": [
+              498,
+              435
+            ],
+            "crop": [
+              414,
+              303,
+              593,
+              558
+            ],
+            "crop_garment": 0.611,
+            "crop_shared_with": [
+              "court-sneaker/Thin unpadded collar opening"
+            ]
+          },
+          {
+            "feature": "Smooth plain canvas toe with no prominent rubber toe cap",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              676,
+              111,
+              827,
+              350
+            ],
+            "marker": [
+              751,
+              220
+            ],
+            "crop": [
+              642,
+              75,
+              861,
+              386
+            ],
+            "crop_garment": 0.633
+          }
+        ]
+      },
+      {
+        "garment_id": "deck-shoe",
+        "tells": []
+      },
+      {
+        "garment_id": "espadrille",
+        "tells": [
+          {
+            "feature": "Flat rubber sole visible from the side instead of braided rope",
+            "component_id": "vulcanized-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              147,
+              525,
+              603,
+              665
+            ],
+            "marker": [
+              360,
+              628
+            ],
+            "crop": [
+              244,
+              413,
+              500,
+              777
+            ],
+            "crop_garment": 0.643,
+            "crop_shared_with": [
+              "court-sneaker/Thin flat rubber sole rather than a thicker sneaker sole"
+            ]
+          },
+          {
+            "feature": "Rubber foxing strip wrapped around the base of the canvas upper",
+            "component_id": "foxing-stripe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              148,
+              526,
+              602,
+              602
+            ],
+            "marker": [
+              480,
+              584
+            ],
+            "crop": [
+              349,
+              450,
+              509,
+              678
+            ],
+            "crop_garment": 0.923,
+            "crop_shared_with": [
+              "court-sneaker/Rubber foxing strip wrapped around the join between upper and sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "court-sneaker",
+        "tells": [
+          {
+            "feature": "Thin flat rubber sole rather than a thicker sneaker sole",
+            "component_id": "vulcanized-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              147,
+              525,
+              603,
+              665
+            ],
+            "marker": [
+              360,
+              628
+            ],
+            "crop": [
+              244,
+              413,
+              500,
+              777
+            ],
+            "crop_garment": 0.643,
+            "crop_shared_with": [
+              "espadrille/Flat rubber sole visible from the side instead of braided rope"
+            ]
+          },
+          {
+            "feature": "Rubber foxing strip wrapped around the join between upper and sole",
+            "component_id": "foxing-stripe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              148,
+              526,
+              602,
+              602
+            ],
+            "marker": [
+              480,
+              584
+            ],
+            "crop": [
+              349,
+              450,
+              509,
+              678
+            ],
+            "crop_garment": 0.923,
+            "crop_shared_with": [
+              "espadrille/Rubber foxing strip wrapped around the base of the canvas upper"
+            ]
+          },
+          {
+            "feature": "Thin unpadded collar opening",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              370,
+              592,
+              468
+            ],
+            "marker": [
+              498,
+              435
+            ],
+            "crop": [
+              414,
+              303,
+              593,
+              558
+            ],
+            "crop_garment": 0.611,
+            "crop_shared_with": [
+              "canvas-high-top/Low-cut ankle collar sitting below the ankle bone"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 86.5,
+      "usage": {
+        "prompt": 4460,
+        "output": 1123,
+        "thinking": 11525
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole canvas upper in white (or off-white) canvas. Laces matching the canvas, white. The thin rubber sole and the rubber band wrapped around the join of canvas and sole in white. Eyelets as drawn, neutral. Inside of the shoe opening as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with white or off-white canvas on a white sole, laced."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "laces matching the canvas"
+      },
+      {
+        "field": "summary",
+        "quote": "white canvas, laced"
+      }
+    ]
+  }
+}

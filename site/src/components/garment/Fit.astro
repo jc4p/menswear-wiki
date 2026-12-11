@@ -1,0 +1,239 @@
+---
+// "How to wear it" opens with Fit: the rule, the editorial fit text, a line drawing with the fit points,
+// and the shop checks. Fit points anchored to a part get a dot and a leader; free ones sit in the label row.
+import Art from "../Art.astro";
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const f = p.fit;
+const img = f.image;
+const aspect = img.width / img.height;
+const wD = Math.round(Math.min(380, 440 * aspect));
+const wM = Math.round(Math.min(300, 380 * aspect));
+const labels = [...f.callouts.map((c) => ({ ...c, free: false })), ...f.freePoints.map((label) => ({ label, x: 0, y: 0, free: true }))];
+const cols = labels.length;
+---
+
+<section id="wear" class="wear-head" aria-labelledby="wear-h">
+  <div class="wrap head">
+    <h2 id="wear-h" class="h-chapter">How to wear it</h2>
+  </div>
+</section>
+
+<section class="fit wrap" aria-labelledby="fit-h">
+  <div class="row">
+    <div class="side">
+      <h3 id="fit-h" class="h-side">Fit</h3>
+      <p class="rule-line" set:html={f.rule} />
+    </div>
+    <div class="paras">
+      {f.paras.map((t) => <p class="pretty" set:html={t} />)}
+    </div>
+    <figure class="diagram" style={`--w-d: ${wD}px; --w-m: ${wM}px; --aspect: ${aspect.toFixed(4)}; --cols: ${cols};`}>
+      <div class="pic">
+        <Art image={img} alt={`Line drawing of the ${p.g.name} with its fit points`} display={wD} sizes={`(min-width: 960px) ${wD}px, ${wM}px`} />
+        {
+          labels.map(
+            (c, i) =>
+              !c.free && (
+                <>
+                  <span class="dot" style={`--x: ${c.x.toFixed(4)}; --y: ${c.y.toFixed(4)}`} aria-hidden="true" />
+                  <span class="lead-v" style={`--x: ${c.x.toFixed(4)}; --y: ${c.y.toFixed(4)}`} aria-hidden="true" />
+                  <span class="lead-h" style={`--x: ${c.x.toFixed(4)}; --col: ${((i + 0.5) / cols).toFixed(4)}`} aria-hidden="true" />
+                  <span class="lead-c" style={`--col: ${((i + 0.5) / cols).toFixed(4)}`} aria-hidden="true" />
+                </>
+              ),
+          )
+        }
+      </div>
+      <figcaption class="labels">
+        {labels.map((c) => <span class:list={{ free: c.free }}>{c.label}</span>)}
+      </figcaption>
+    </figure>
+  </div>
+  {
+    f.checks.length > 0 && (
+      <div class="shop">
+        <h3 class="h-sub">In the shop</h3>
+        <ul class="checks">
+          {f.checks.map((c) => (
+            <li class="pretty">{c}</li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+</section>
+
+<style>
+  .wear-head {
+    border-top: var(--heavy);
+  }
+  .head {
+    padding-top: 40px;
+  }
+  .fit {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 28px;
+    padding-bottom: 32px;
+  }
+  .row {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .paras {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* diagram: drawing centred in the figure; leaders run from the dot down to its label column */
+  .diagram {
+    --w: var(--w-m);
+    --gap: 12px;
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+    padding-top: 8px;
+  }
+  .pic {
+    position: relative;
+    width: 100%;
+    height: calc(var(--w) / var(--aspect));
+  }
+  .pic :global(img) {
+    position: absolute;
+    left: calc(50% - var(--w) / 2);
+    top: 0;
+    width: var(--w);
+    height: calc(var(--w) / var(--aspect));
+    mix-blend-mode: multiply;
+  }
+  .dot,
+  .lead-v,
+  .lead-h,
+  .lead-c {
+    position: absolute;
+    background: var(--verm);
+  }
+  .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    left: calc(50% + (var(--x) - 0.5) * var(--w) - 3px);
+    top: calc(var(--y) * 100% - 3px);
+  }
+  .lead-v {
+    width: 1px;
+    left: calc(50% + (var(--x) - 0.5) * var(--w));
+    top: calc(var(--y) * 100%);
+    height: calc((1 - var(--y)) * 100% + var(--gap));
+  }
+  .lead-h {
+    height: 1px;
+    top: calc(100% + var(--gap));
+    left: min(calc(50% + (var(--x) - 0.5) * var(--w)), calc(var(--col) * 100%));
+    width: calc(max(calc(50% + (var(--x) - 0.5) * var(--w)), calc(var(--col) * 100%)) - min(calc(50% + (var(--x) - 0.5) * var(--w)), calc(var(--col) * 100%)) + 1px);
+  }
+  .lead-c {
+    width: 1px;
+    top: calc(100% + var(--gap));
+    height: var(--gap);
+    left: calc(var(--col) * 100%);
+  }
+  .labels {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    gap: 8px;
+    padding-top: calc(var(--gap) * 2 + 4px);
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 700;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .shop {
+    display: flex;
+    flex-direction: column;
+    padding-top: 8px;
+  }
+  .shop h3 {
+    padding-bottom: 8px;
+  }
+  .checks li {
+    padding: 12px 0;
+    border-top: var(--hair);
+  }
+
+  @media (min-width: 960px) {
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-top: 72px;
+      padding-bottom: 8px;
+    }
+    .fit {
+      gap: 40px;
+      padding-top: 48px;
+      padding-bottom: 56px;
+      border-bottom: var(--hair);
+    }
+    .row {
+      flex-direction: row;
+      gap: 48px;
+    }
+    .side {
+      flex: 0 0 248px;
+    }
+    .paras {
+      flex: 0 1 460px;
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .diagram {
+      --w: var(--w-d);
+      flex: 0 0 auto;
+      width: max(var(--w), 380px);
+      max-width: none;
+      margin: 0 0 0 auto;
+      padding-top: 0;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      left: calc(50% + (var(--x) - 0.5) * var(--w) - 4px);
+      top: calc(var(--y) * 100% - 4px);
+    }
+    .shop {
+      flex-direction: row;
+      gap: 48px;
+      align-items: flex-start;
+    }
+    .shop h3 {
+      flex: 0 0 248px;
+      padding: 14px 0 0;
+    }
+    .checks {
+      flex: 1 1 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0 28px;
+    }
+    .checks li {
+      padding: 14px 0 20px;
+    }
+  }
+</style>

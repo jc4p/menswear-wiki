@@ -1,0 +1,206 @@
+{
+  "garment_id": "hooded-sweatshirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:49:52+00:00",
+  "seconds": 87.0,
+  "usage": {
+    "prompt": 1413,
+    "output": 4134,
+    "thinking": 5537
+  },
+  "search_queries": [
+    "\"Shark Hoodie\" \"BAPE\" \"2004\" \"zip\" \"face\" OR \"hood\"",
+    "\"Het Nieuwe Instituut\" \"The Hoodie\" Champion 1930s",
+    "site:smithsonianmag.com hoodie Champion 1930s",
+    "\"hooded sweat shirt\" OR \"hooded sweatshirt\" \"1934\" OR \"1935\" OR \"1936\" OR \"1937\" OR \"1938\" OR \"1939\"",
+    "site:moma.org \"Champion\" hoodie OR sweatshirt",
+    "\"Champion\" \"Knickerbocker Knitting\" \"Champion Knitting Mills\" year",
+    "site:heddels.com \"Moments In Time\" \"After Hood\" Champion OR Spalding OR Russell",
+    "site:archive.org \"hooded sweat shirt\" OR \"hooded sweatshirt\"",
+    "site:heddels.com \"after hood\" OR \"afterhood\" OR \"loopwheel\" hoodie OR sweatshirt",
+    "site:heddels.com \"Loopwheel\" \"Selvedge of Knitwear\"",
+    "\"cotton-polyester\" \"pilling\" site:edu OR site:gov OR site:sciencedirect.com"
+  ],
+  "grounded_pages": [
+    {
+      "title": "champion.com",
+      "url": "https://www.champion.com/pages/about-champion"
+    },
+    {
+      "title": "moma.org",
+      "url": "https://www.moma.org/collection/works/274908"
+    },
+    {
+      "title": "smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/exhibition-spotlights-tangled-history-hoodie-180973689/"
+    },
+    {
+      "title": "arts.ac.uk",
+      "url": "https://fashionexhibitionmaking.arts.ac.uk/the-hoodie/"
+    },
+    {
+      "title": "textileworld.com",
+      "url": "https://www.textileworld.com/textile-world/features/2019/09/champion-athleticwear-celebrates-100-years/"
+    },
+    {
+      "title": "heddels.com",
+      "url": "https://www.heddels.com/2022/06/moments-time-afterhood-sweatshirts/"
+    },
+    {
+      "title": "heddels.com",
+      "url": "https://www.heddels.com/2022/06/moments-time-afterhood-sweatshirts/"
+    },
+    {
+      "title": "heddels.com",
+      "url": "https://www.heddels.com/2022/06/moments-time-afterhood-sweatshirts/"
+    },
+    {
+      "title": "smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/smart-news/exhibition-spotlights-tangled-history-hoodie-180973689/"
+    },
+    {
+      "title": "archive.org",
+      "url": "https://archive.org/stream/infantry7619fort/infantry7619fort_djvu.txt"
+    },
+    {
+      "title": "bape.com",
+      "url": "https://us.bape.com/blogs/news/bape-shark-collection"
+    },
+    {
+      "title": "hypebeast.com",
+      "url": "https://hypebeast.com/2023/11/behind-the-hype-bape-camo-pattern-nigo-video"
+    },
+    {
+      "title": "heddels.com",
+      "url": "https://www.heddels.com/2018/03/how-to-recognize-loopwheeled-products/"
+    },
+    {
+      "title": "heddels.com",
+      "url": "https://www.heddels.com/2026/03/allevol-enters-the-after-hood-game/"
+    },
+    {
+      "title": "nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10421144/"
+    },
+    {
+      "title": "ktu.edu",
+      "url": "https://epubl.ktu.edu/object/elaba:199910046/index.html"
+    },
+    {
+      "title": "archive.org",
+      "url": "https://archive.org/stream/1976-eatons-spring-summer-catalogue/1976%20Eaton%27s%20Spring%20%26%20Summer%20Catalogue_djvu.txt"
+    },
+    {
+      "title": "moma.org",
+      "url": "https://www.moma.org/collection/works/274908"
+    }
+  ],
+  "claims_checked": 4,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Canonical sources agree hooded sweatshirts existed by the 1930s, but none pinpoint an exact year or settle who made the first one: Champion's heritage timeline dates its first hoodie only to 'the 1930's', MoMA's permanent collection repeats the 1930s attribution to Champion, while Smithsonian Magazine hedges that the first hoodies were 'likely' Champion's and Het Nieuwe Instituut's 2019–2020 exhibition states only that they were 'popularised by Champion in the 1930s'.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Champion. Hooded Sweatshirt (model #VC178012). 1980s | MoMA",
+          "url": "https://www.moma.org/collection/works/274908",
+          "kind": "museum",
+          "says": "Sportswear manufacturer Champion invented the modern hoodie in the 1930s to keep athletes warm before and after training."
+        },
+        {
+          "title": "Unraveling the Tangled History of the Hoodie | Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/exhibition-spotlights-tangled-history-hoodie-180973689/",
+          "kind": "writeup",
+          "says": "The first hoodies were likely made by Champion Products in the 1930s."
+        },
+        {
+          "title": "The Hoodie (Het Nieuwe Instituut, 2019–2020) - Exhibiting Fashion",
+          "url": "https://fashionexhibitionmaking.arts.ac.uk/the-hoodie/",
+          "kind": "museum",
+          "says": "Popularised by Champion in the 1930s, the hoodie was a practical solution for workmen."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Trade and reference sources confirm the Feinbloom brothers founded Knickerbocker Knitting Mills in Rochester, NY in 1919 and renamed it Champion Knitting Mills Inc. in the 1930s, while Heddels documents that Champion and other makers produced 'after-hood' sweatshirts by sewing hoods onto finished crewnecks from the 1930s through the 1950s. However, the invention claim and original customer base remain unsettled: Champion and MoMA frame it solely as an athletic sideline garment, whereas Smithsonian Magazine (quoting Rolling Stone) adds cold-storage warehouse workers and tree surgeons.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Champion Athleticwear Celebrates 100 Years | Textile World",
+          "url": "https://www.textileworld.com/textile-world/features/2019/09/champion-athleticwear-celebrates-100-years/",
+          "kind": "writeup",
+          "says": "In 1919, the Feinbloom brothers founded Knickerbocker Knitting Mills in Rochester, N.Y., and in the 1930s it became Champion Knitting Mills Inc."
+        },
+        {
+          "title": "Inventor of the Hoodie | Champion Heritage",
+          "url": "https://www.champion.com/pages/about-champion",
+          "kind": "maker",
+          "says": "Champion designed and developed the hooded sweatshirt in the 1930s as a warm-up or 'sideline' garment for athletes."
+        },
+        {
+          "title": "Moments In Time - After Hood Sweatshirts | Heddels",
+          "url": "https://www.heddels.com/2022/06/moments-time-afterhood-sweatshirts/",
+          "kind": "writeup",
+          "says": "Champion claims to have made the first commercially manufactured hooded sweatshirt in the 1930s, and Champion and other makers produced after-hoods by sewing hoods onto finished crewnecks from the 1930s to the 1950s."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Zip hoodie",
+      "verdict": "supported",
+      "finding": "MoMA's collection record notes that hoodies are designed 'with or without a central zipper', and a 1986 issue of the U.S. Army's Infantry magazine documents a standard physical fitness uniform 'hooded sweat shirt with pockets and full-length zipper'. BAPE's official archive and Hypebeast confirm the 2004 Shark Full Zip Hoodie features a zipper extending up over the hood to close across the face.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Champion. Hooded Sweatshirt (model #VC178012). 1980s | MoMA",
+          "url": "https://www.moma.org/collection/works/274908",
+          "kind": "museum",
+          "says": "The hoodie is a hooded sweatshirt designed with or without a central zipper."
+        },
+        {
+          "title": "Infantry (July–August 1986) | Internet Archive",
+          "url": "https://archive.org/stream/infantry7619fort/infantry7619fort_djvu.txt",
+          "kind": "archive",
+          "says": "Describes the U.S. Army's newly approved gray physical fitness uniform as including 'a hooded sweat shirt with pockets and full-length zipper.'"
+        },
+        {
+          "title": "BAPE SHARK COLLECTION | BAPE Official",
+          "url": "https://us.bape.com/blogs/news/bape-shark-collection",
+          "kind": "maker",
+          "says": "Confirms the 2004 launch of BAPE's iconic Shark Full Zip Hoodie."
+        }
+      ]
+    },
+    {
+      "field": "variants[4] Cotton vs. poly-cotton fleece",
+      "verdict": "supported",
+      "finding": "Heddels documents that vintage 1920s–1960s American sweatshirts were knit from cotton on slow circular loopwheel machines still used by premium heritage makers today, while peer-reviewed textile research confirms that cotton-polyester blends shrink less and offer greater strength than 100% cotton but are more prone to pilling. Period records also corroborate the late-20th-century blend landscape: the 1976 Eaton's catalog sold cotton-and-acrylic hoodies and MoMA's 1980s Champion Reverse Weave hoodie is catalogued as a cotton, acrylic, and viscose rayon blend.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "How To Recognize Loopwheeled Products - The 'Selvedge' of Knitwear | Heddels",
+          "url": "https://www.heddels.com/2018/03/how-to-recognize-loopwheeled-products/",
+          "kind": "writeup",
+          "says": "From the mid-1920s, sweatshirt fabric was knit on low-tension circular loopwheel machines; today only a few remain in Japan, Canada, and Germany for heritage cotton sweats."
+        },
+        {
+          "title": "Effect of cotton-polyester composite yarn on the physico-mechanical and comfort properties of woven fabric | KTU ePubl",
+          "url": "https://epubl.ktu.edu/object/elaba:199910046/index.html",
+          "kind": "book",
+          "says": "Higher cotton proportions improve breathability and pilling resistance, while polyester increases fabric strength and durability."
+        },
+        {
+          "title": "1976 Eaton's Spring & Summer Catalogue | Internet Archive",
+          "url": "https://archive.org/stream/1976-eatons-spring-summer-catalogue/1976%20Eaton%27s%20Spring%20%26%20Summer%20Catalogue_djvu.txt",
+          "kind": "archive",
+          "says": "Lists a 'Long-sleeved, hooded sweatshirt with ribbed cuffs. Cotton and acrylic.'"
+        }
+      ]
+    }
+  ]
+}

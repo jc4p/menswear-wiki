@@ -1,0 +1,685 @@
+{
+  "garment_id": "adidas-track-pants",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic 1967 Beckenbauer-style track pant only: elastic waistband with a drawcord, side-seam hand pockets, three parallel stripes down the outside of each leg, straight leg, plain hem with a short zip at the outside of each ankle. Do NOT draw snaps along the leg and do NOT draw heel stirrups (those belong to other versions).",
+  "edits": [],
+  "status": "approved",
+  "notes": "redo as classic 1967 Beckenbauer: elastic waist + drawcord, side-seam pockets, 3 side stripes, straight leg, ankle zips, plain hem. Snap-side legs and heel stirrups omitted (other versions).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9965
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          124,
+          44,
+          459,
+          966
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          541,
+          44,
+          876,
+          966
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "drawstring-waist",
+        "kind": "closure",
+        "label": "Drawstring waist",
+        "visible": true,
+        "status": "local",
+        "reason": "External tie cord exits the center front waistband above a mock fly.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              267,
+              96,
+              315,
+              236
+            ],
+            "marker": [
+              291,
+              106
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              211,
+              81,
+              371,
+              251
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical slit hand pockets sit along each upper outer seam beside the stripes.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              136,
+              183,
+              278
+            ],
+            "marker": [
+              170,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              91,
+              122,
+              251,
+              292
+            ],
+            "crop_garment": 0.657
+          }
+        ]
+      },
+      {
+        "id": "tricot",
+        "kind": "fabric",
+        "label": "Tricot",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth lightly sheened navy knit cloth rendered across the entire trouser.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              350,
+              265,
+              520
+            ],
+            "marker": [
+              220,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              116,
+              324,
+              324,
+              546
+            ],
+            "crop_garment": 0.81
+          }
+        ]
+      },
+      {
+        "id": "ankle-zips",
+        "kind": "hem",
+        "label": "Ankle zips",
+        "visible": true,
+        "status": "local",
+        "reason": "Short vertical zip with hanging pull tab sits at the outer seam of each ankle.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              414,
+              768,
+              433,
+              955
+            ],
+            "marker": [
+              424,
+              895
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              344,
+              776,
+              504,
+              947
+            ],
+            "crop_garment": 0.616
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              830,
+              768,
+              848,
+              955
+            ],
+            "marker": [
+              840,
+              895
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              759,
+              776,
+              919,
+              947
+            ],
+            "crop_garment": 0.625
+          }
+        ]
+      },
+      {
+        "id": "heel-stirrups",
+        "kind": "hem",
+        "label": "Heel stirrups",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No underfoot straps are drawn; hems remain open with ankle zips.",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under hem with twin-needle topstitching and no cuff or rib.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              911,
+              258,
+              943
+            ],
+            "marker": [
+              205,
+              927
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              117,
+              808,
+              277,
+              979
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              553,
+              911,
+              675,
+              943
+            ],
+            "marker": [
+              622,
+              927
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              534,
+              808,
+              694,
+              979
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "elastic-waist",
+        "kind": "waistband",
+        "label": "Elastic waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Gathered elastic casing runs all around the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              58,
+              426,
+              128
+            ],
+            "marker": [
+              365,
+              98
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              225,
+              0,
+              396,
+              182
+            ],
+            "crop_garment": 0.676
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              574,
+              58,
+              842,
+              110
+            ],
+            "marker": [
+              708,
+              85
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              628,
+              0,
+              788,
+              171
+            ],
+            "crop_garment": 0.654
+          }
+        ]
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Standard mid-rise front crotch depth from elastic waistband to inseam.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              125,
+              335,
+              345
+            ],
+            "marker": [
+              291,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              117,
+              403,
+              353
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs maintain a consistent straight width from knee to hem rather than tapering.",
+        "placements": []
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Legs fall straight from knee to ankle with an open plain hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              520,
+              446,
+              935
+            ],
+            "marker": [
+              378,
+              680
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              195,
+              548,
+              536,
+              911
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "three-stripe-side-tape",
+        "kind": "detail",
+        "label": "Three-stripe side tape",
+        "visible": true,
+        "status": "local",
+        "reason": "Three parallel white contrasting stripes run from waistband to hem down each outer leg.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              107,
+              178,
+              938
+            ],
+            "marker": [
+              146,
+              550
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              76,
+              433,
+              236,
+              604
+            ],
+            "crop_garment": 0.629
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              551,
+              107,
+              596,
+              938
+            ],
+            "marker": [
+              563,
+              550
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              494,
+              433,
+              654,
+              604
+            ],
+            "crop_garment": 0.64
+          }
+        ]
+      },
+      {
+        "id": "snap-side-legs",
+        "kind": "detail",
+        "label": "Snap-side legs",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No tear-away snaps along the outer leg seams; only continuous side tape and short ankle zips.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "sweatpants",
+        "tells": [
+          {
+            "feature": "Three parallel contrasting stripes down the outside of each leg",
+            "component_id": "three-stripe-side-tape",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              107,
+              178,
+              938
+            ],
+            "marker": [
+              146,
+              550
+            ],
+            "crop": [
+              76,
+              433,
+              236,
+              604
+            ],
+            "crop_garment": 0.629,
+            "crop_shared_with": [
+              "parachute-pants/Three-stripe tape running down the outer leg",
+              "tuxedo-trousers/Three parallel side stripes instead of a single tuxedo stripe"
+            ]
+          },
+          {
+            "feature": "Plain turned-under hem instead of ribbed ankle cuffs",
+            "component_id": "plain-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              911,
+              258,
+              943
+            ],
+            "marker": [
+              205,
+              927
+            ],
+            "crop": [
+              117,
+              808,
+              277,
+              979
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "garment_id": "parachute-pants",
+        "tells": [
+          {
+            "feature": "Three-stripe tape running down the outer leg",
+            "component_id": "three-stripe-side-tape",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              107,
+              178,
+              938
+            ],
+            "marker": [
+              146,
+              550
+            ],
+            "crop": [
+              76,
+              433,
+              236,
+              604
+            ],
+            "crop_garment": 0.629,
+            "crop_shared_with": [
+              "sweatpants/Three parallel contrasting stripes down the outside of each leg",
+              "tuxedo-trousers/Three parallel side stripes instead of a single tuxedo stripe"
+            ]
+          },
+          {
+            "feature": "Minimal side-seam hand pockets instead of multiple cargo pockets and zips",
+            "component_id": "side-seam-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              136,
+              183,
+              278
+            ],
+            "marker": [
+              170,
+              205
+            ],
+            "crop": [
+              91,
+              122,
+              251,
+              292
+            ],
+            "crop_garment": 0.657
+          }
+        ]
+      },
+      {
+        "garment_id": "tuxedo-trousers",
+        "tells": [
+          {
+            "feature": "Three parallel side stripes instead of a single tuxedo stripe",
+            "component_id": "three-stripe-side-tape",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              107,
+              178,
+              938
+            ],
+            "marker": [
+              146,
+              550
+            ],
+            "crop": [
+              76,
+              433,
+              236,
+              604
+            ],
+            "crop_garment": 0.629,
+            "crop_shared_with": [
+              "sweatpants/Three parallel contrasting stripes down the outside of each leg",
+              "parachute-pants/Three-stripe tape running down the outer leg"
+            ]
+          },
+          {
+            "feature": "Gathered elastic waistband instead of a tailored high waistband",
+            "component_id": "elastic-waist",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              58,
+              426,
+              128
+            ],
+            "marker": [
+              365,
+              98
+            ],
+            "crop": [
+              225,
+              0,
+              396,
+              182
+            ],
+            "crop_garment": 0.676
+          },
+          {
+            "feature": "Drawstring closure with mock fly instead of a working fly",
+            "component_id": "drawstring-waist",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              267,
+              96,
+              315,
+              236
+            ],
+            "marker": [
+              291,
+              106
+            ],
+            "crop": [
+              211,
+              81,
+              371,
+              251
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.0,
+      "usage": {
+        "prompt": 4361,
+        "output": 1481,
+        "thinking": 7302
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy polyester tricot with a slight sheen for the whole trouser: both legs front and back and the elastic waistband. The three stripes down the outside of each leg are white, clearly contrasting with the navy, following the stripe lines already in the drawing, kept even and parallel. Drawcord, ankle zips and zip pulls as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "They look best in navy or black with white stripes"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy or black and white stripes."
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Three stripes in a colour that clearly contrasts with the leg"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A thin, smooth tricot knit with a slight sheen"
+      }
+    ]
+  }
+}

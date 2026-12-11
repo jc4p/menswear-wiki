@@ -1,0 +1,600 @@
+{
+  "garment_id": "hacking-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make the three front pocket flaps (both hip pocket flaps and the small ticket pocket flap) slant more steeply, about 20 degrees, higher at the end nearer the centre front and lower toward the side seam. In the back view, remove the two small vertical tab shapes at the sides at hip level."
+  ],
+  "status": "approved",
+  "notes": "checked: 3-button SB, notch lapels, throat tab folded on lapel, welt breast pocket, slanted flap hip pockets (front end high) with ticket pocket above wearer's right, darted front, flared skirt, long centre vent, 4 sleeve buttons. Edit: steeper pocket slant, removed stray side tabs on back view.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          59,
+          58,
+          478,
+          943
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          521,
+          58,
+          942,
+          942
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "three-button-front",
+        "kind": "closure",
+        "label": "Three-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-breasted front closure with three buttons visible down the centre front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              422,
+              286,
+              682
+            ],
+            "marker": [
+              269,
+              552
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              192,
+              438,
+              352,
+              666
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "hacking-pockets",
+        "kind": "pocket",
+        "label": "Hacking pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of steeply slanted flap hip pockets visible on the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              317,
+              631,
+              391,
+              729
+            ],
+            "marker": [
+              353,
+              678
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              274,
+              566,
+              434,
+              794
+            ],
+            "crop_garment": 0.918
+          }
+        ]
+      },
+      {
+        "id": "ticket-pocket",
+        "kind": "pocket",
+        "label": "Ticket pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small slanted flap pocket positioned above the wearer's right hip pocket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              163,
+              559,
+              219,
+              634
+            ],
+            "marker": [
+              191,
+              596
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              111,
+              483,
+              271,
+              710
+            ],
+            "crop_garment": 0.925
+          }
+        ]
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched welt chest pocket on the wearer's left breast.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              321,
+              366,
+              367
+            ],
+            "marker": [
+              335,
+              344
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              255,
+              230,
+              415,
+              458
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": true,
+        "status": "global",
+        "reason": "Heavy textured brown woollen cloth rendered across the entire jacket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              210,
+              208,
+              355
+            ],
+            "marker": [
+              180,
+              282
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              100,
+              169,
+              260,
+              396
+            ],
+            "crop_garment": 0.907
+          }
+        ]
+      },
+      {
+        "id": "flared-skirt",
+        "kind": "hem",
+        "label": "Flared skirt",
+        "visible": true,
+        "status": "local",
+        "reason": "Lower body below the nipped waist flares outward over the hips in both views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              560,
+              401,
+              928
+            ],
+            "marker": [
+              330,
+              825
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              96,
+              500,
+              441,
+              990
+            ],
+            "crop_garment": 0.769
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              599,
+              560,
+              864,
+              927
+            ],
+            "marker": [
+              800,
+              810
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              559,
+              500,
+              904,
+              990
+            ],
+            "crop_garment": 0.771
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Collar and lapels meet at a distinct V-shaped notch on each side of the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              193,
+              156,
+              271,
+              402
+            ],
+            "marker": [
+              224,
+              230
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              194,
+              74,
+              268,
+              397
+            ],
+            "refined": true,
+            "crop": [
+              131,
+              135,
+              333,
+              423
+            ],
+            "crop_garment": 0.975
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Long single centre slit extending up from the back hem along the centre seam.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              703,
+              678,
+              734,
+              927
+            ],
+            "marker": [
+              728,
+              800
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              638,
+              686,
+              798,
+              914
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "darted-front",
+        "kind": "detail",
+        "label": "Darted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of vertical waist-shaping darts running down the front to the hip pockets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              418,
+              339,
+              646
+            ],
+            "marker": [
+              331,
+              530
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              252,
+              416,
+              412,
+              644
+            ],
+            "crop_garment": 0.948
+          }
+        ]
+      },
+      {
+        "id": "collar-closing-tab",
+        "kind": "detail",
+        "label": "Collar closing tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Small pointed throat tab folded back beneath the wearer's left lapel.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              326,
+              219,
+              356,
+              272
+            ],
+            "marker": [
+              341,
+              246
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              326,
+              218,
+              355,
+              270
+            ],
+            "refined": true,
+            "crop": [
+              261,
+              132,
+              421,
+              359
+            ],
+            "crop_garment": 0.917
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "sport-coat",
+        "tells": [
+          {
+            "feature": "steeply slanted hacking hip pockets",
+            "component_id": "hacking-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              317,
+              631,
+              391,
+              729
+            ],
+            "marker": [
+              353,
+              678
+            ],
+            "crop": [
+              274,
+              566,
+              434,
+              794
+            ],
+            "crop_garment": 0.918,
+            "crop_shared_with": [
+              "norfolk-jacket/slanted flap hip pockets"
+            ]
+          },
+          {
+            "feature": "ticket pocket above the right hip pocket",
+            "component_id": "ticket-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              163,
+              559,
+              219,
+              634
+            ],
+            "marker": [
+              191,
+              596
+            ],
+            "crop": [
+              111,
+              483,
+              271,
+              710
+            ],
+            "crop_garment": 0.925
+          },
+          {
+            "feature": "long single centre back vent",
+            "component_id": "centre-vent",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              703,
+              678,
+              734,
+              927
+            ],
+            "marker": [
+              728,
+              800
+            ],
+            "crop": [
+              638,
+              686,
+              798,
+              914
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "norfolk-jacket",
+        "tells": [
+          {
+            "feature": "slanted flap hip pockets",
+            "component_id": "hacking-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              317,
+              631,
+              391,
+              729
+            ],
+            "marker": [
+              353,
+              678
+            ],
+            "crop": [
+              274,
+              566,
+              434,
+              794
+            ],
+            "crop_garment": 0.918,
+            "crop_shared_with": [
+              "sport-coat/steeply slanted hacking hip pockets"
+            ]
+          },
+          {
+            "feature": "plain darted front waist with no belt or box pleats",
+            "component_id": "darted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              418,
+              339,
+              646
+            ],
+            "marker": [
+              331,
+              530
+            ],
+            "crop": [
+              252,
+              416,
+              412,
+              644
+            ],
+            "crop_garment": 0.948
+          },
+          {
+            "feature": "plain centre-seamed back with no belt or box pleat",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              635,
+              320,
+              825,
+              620
+            ],
+            "marker": [
+              730,
+              470
+            ],
+            "crop": [
+              593,
+              275,
+              867,
+              665
+            ],
+            "crop_garment": 0.96
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 53.2,
+      "usage": {
+        "prompt": 4339,
+        "output": 2025,
+        "thinking": 5877
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-brown wool tweed jacket throughout: body, sleeves, lapels, collar, throat tab, slanted flap pockets, ticket pocket and back, read as a solid mid-brown since the drawing shows no pattern. Front and cuff buttons horn.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a mid-brown or green-brown tweed in herringbone, barleycorn or a quiet check."
+      },
+      {
+        "field": "summary",
+        "quote": "A single-breasted tweed jacket cut for riding"
+      },
+      {
+        "field": "editorial.fine_to_change[5]",
+        "quote": "Horn or leather buttons."
+      }
+    ]
+  }
+}

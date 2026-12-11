@@ -1,0 +1,750 @@
+{
+  "garment_id": "penny-loafer",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic American penny loafer with a moc toe, a saddle strap with a slot, and a leather sole with a low stacked heel.",
+  "edits": [],
+  "status": "approved",
+  "notes": "Pilot set, reviewed by Claude and the user on 2026-12-10.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9964
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          62,
+          363,
+          632,
+          678
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          681,
+          94,
+          921,
+          910
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / shell-cordovan apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              468,
+              565,
+              588
+            ],
+            "marker": [
+              490,
+              528
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              392,
+              424,
+              588,
+              632
+            ],
+            "crop_garment": 0.972,
+            "crop_shared_with": [
+              "shell-cordovan"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "shell-cordovan"
+        ]
+      },
+      {
+        "id": "shell-cordovan",
+        "kind": "fabric",
+        "label": "Shell cordovan",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / shell-cordovan apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              468,
+              565,
+              588
+            ],
+            "marker": [
+              490,
+              528
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              392,
+              424,
+              588,
+              632
+            ],
+            "crop_garment": 0.972,
+            "crop_shared_with": [
+              "calfskin-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "calfskin-leather"
+        ]
+      },
+      {
+        "id": "moccasin-construction",
+        "kind": "construction",
+        "label": "Moccasin construction",
+        "visible": true,
+        "status": "global",
+        "reason": "vamp sides wrap smoothly up from the sole to meet the stitched apron plug",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              105,
+              495,
+              305,
+              615
+            ],
+            "marker": [
+              255,
+              578
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              75,
+              416,
+              335,
+              694
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "blake-stitch",
+        "kind": "construction",
+        "label": "Blake stitch",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal outsole-to-insole stitching cannot be seen from side or top views",
+        "placements": []
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "tanned leather outsole and stitched welt visible along the base and perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              72,
+              566,
+              621,
+              663
+            ],
+            "marker": [
+              250,
+              645
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              207,
+              488,
+              444,
+              741
+            ],
+            "crop_garment": 0.65
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              691,
+              107,
+              910,
+              550
+            ],
+            "marker": [
+              790,
+              114
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              451,
+              107,
+              910,
+              597
+            ],
+            "crop_garment": 0.528
+          }
+        ]
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "low layered leather heel block with top lift visible in side profile",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              450,
+              580,
+              621,
+              663
+            ],
+            "marker": [
+              545,
+              630
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              434,
+              514,
+              637,
+              729
+            ],
+            "crop_garment": 0.606
+          }
+        ]
+      },
+      {
+        "id": "moc-toe",
+        "kind": "toe",
+        "label": "Moc toe",
+        "visible": true,
+        "status": "local",
+        "reason": "raised U-shaped stitched apron seam around the top of the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              111,
+              465,
+              298,
+              555
+            ],
+            "marker": [
+              140,
+              533
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              95,
+              393,
+              314,
+              627
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              717,
+              158,
+              874,
+              415
+            ],
+            "marker": [
+              790,
+              166
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              642,
+              125,
+              955,
+              459
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "laceless slip-on entry with an open collar and plain tongue",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              323,
+              376,
+              605,
+              494
+            ],
+            "marker": [
+              365,
+              428
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              320,
+              295,
+              608,
+              602
+            ],
+            "crop_garment": 0.612
+          }
+        ]
+      },
+      {
+        "id": "penny-strap",
+        "kind": "upper",
+        "label": "Penny strap",
+        "visible": true,
+        "status": "local",
+        "reason": "leather saddle strap with a cutout slot sewn across the instep",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              267,
+              413,
+              384,
+              557
+            ],
+            "marker": [
+              325,
+              488
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              391,
+              413,
+              579
+            ],
+            "crop_garment": 0.788
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              706,
+              393,
+              888,
+              534
+            ],
+            "marker": [
+              795,
+              462
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              679,
+              337,
+              915,
+              590
+            ],
+            "crop_garment": 0.846
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth pale leather interior lining visible inside the collar opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              365,
+              398,
+              594,
+              488
+            ],
+            "marker": [
+              465,
+              438
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              365,
+              326,
+              585,
+              560
+            ],
+            "crop_garment": 0.607
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              512,
+              867,
+              860
+            ],
+            "marker": [
+              796,
+              685
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              667,
+              547,
+              925,
+              823
+            ],
+            "crop_garment": 0.647
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "tassel-loafer",
+        "tells": [
+          {
+            "feature": "slotted leather strap across the instep instead of tassels",
+            "component_id": "penny-strap",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              706,
+              393,
+              888,
+              534
+            ],
+            "marker": [
+              795,
+              462
+            ],
+            "crop": [
+              679,
+              337,
+              915,
+              590
+            ],
+            "crop_garment": 0.846,
+            "crop_shared_with": [
+              "horsebit-loafer/slotted leather strap across the instep instead of a metal snaffle bit",
+              "camp-moccasin/slotted leather strap across the instep",
+              "deck-shoe/slotted leather strap across the instep"
+            ]
+          },
+          {
+            "feature": "plain stitched collar with no leather lace running around it",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              365,
+              396,
+              608,
+              518
+            ],
+            "marker": [
+              485,
+              460
+            ],
+            "crop": [
+              338,
+              298,
+              635,
+              616
+            ],
+            "crop_garment": 0.599,
+            "crop_shared_with": [
+              "camp-moccasin/laceless quarters and collar with no lace running around",
+              "deck-shoe/no eyelets or laces across the instep or around the sides"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "horsebit-loafer",
+        "tells": [
+          {
+            "feature": "slotted leather strap across the instep instead of a metal snaffle bit",
+            "component_id": "penny-strap",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              706,
+              393,
+              888,
+              534
+            ],
+            "marker": [
+              795,
+              462
+            ],
+            "crop": [
+              679,
+              337,
+              915,
+              590
+            ],
+            "crop_garment": 0.846,
+            "crop_shared_with": [
+              "tassel-loafer/slotted leather strap across the instep instead of tassels",
+              "camp-moccasin/slotted leather strap across the instep",
+              "deck-shoe/slotted leather strap across the instep"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "camp-moccasin",
+        "tells": [
+          {
+            "feature": "laceless quarters and collar with no lace running around",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              323,
+              376,
+              608,
+              518
+            ],
+            "marker": [
+              485,
+              460
+            ],
+            "crop": [
+              318,
+              290,
+              613,
+              604
+            ],
+            "crop_garment": 0.603,
+            "crop_shared_with": [
+              "tassel-loafer/plain stitched collar with no leather lace running around it",
+              "deck-shoe/no eyelets or laces across the instep or around the sides"
+            ]
+          },
+          {
+            "feature": "slotted leather strap across the instep",
+            "component_id": "penny-strap",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              706,
+              393,
+              888,
+              534
+            ],
+            "marker": [
+              795,
+              462
+            ],
+            "crop": [
+              679,
+              337,
+              915,
+              590
+            ],
+            "crop_garment": 0.846,
+            "crop_shared_with": [
+              "tassel-loafer/slotted leather strap across the instep instead of tassels",
+              "horsebit-loafer/slotted leather strap across the instep instead of a metal snaffle bit",
+              "deck-shoe/slotted leather strap across the instep"
+            ]
+          },
+          {
+            "feature": "separate stacked leather heel on a hard outsole",
+            "component_id": "stacked-leather-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              450,
+              580,
+              621,
+              663
+            ],
+            "marker": [
+              545,
+              630
+            ],
+            "crop": [
+              434,
+              514,
+              637,
+              729
+            ],
+            "crop_garment": 0.606
+          }
+        ]
+      },
+      {
+        "garment_id": "deck-shoe",
+        "tells": [
+          {
+            "feature": "no eyelets or laces across the instep or around the sides",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              323,
+              376,
+              608,
+              518
+            ],
+            "marker": [
+              365,
+              428
+            ],
+            "crop": [
+              318,
+              290,
+              613,
+              604
+            ],
+            "crop_garment": 0.603,
+            "crop_shared_with": [
+              "tassel-loafer/plain stitched collar with no leather lace running around it",
+              "camp-moccasin/laceless quarters and collar with no lace running around"
+            ]
+          },
+          {
+            "feature": "slotted leather strap across the instep",
+            "component_id": "penny-strap",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              706,
+              393,
+              888,
+              534
+            ],
+            "marker": [
+              795,
+              462
+            ],
+            "crop": [
+              679,
+              337,
+              915,
+              590
+            ],
+            "crop_garment": 0.846,
+            "crop_shared_with": [
+              "tassel-loafer/slotted leather strap across the instep instead of tassels",
+              "horsebit-loafer/slotted leather strap across the instep instead of a metal snaffle bit",
+              "camp-moccasin/slotted leather strap across the instep"
+            ]
+          },
+          {
+            "feature": "hard leather outsole rather than a siped rubber boat sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              72,
+              566,
+              621,
+              663
+            ],
+            "marker": [
+              250,
+              645
+            ],
+            "crop": [
+              207,
+              488,
+              444,
+              741
+            ],
+            "crop_garment": 0.65
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 104.4,
+      "usage": {
+        "prompt": 4420,
+        "output": 1479,
+        "thinking": 14092
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (moccasin apron, vamp, quarters) and the slotted penny strap in dark brown calf. Leather sole and stacked leather heel in natural leather tones. The leather lining shows only inside the shoe opening in the top view, colour not named, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Buy it in dark brown calf"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark brown or burgundy smooth calf"
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      },
+      {
+        "field": "components.heel[0]",
+        "quote": "stacked-leather-heel"
+      }
+    ]
+  }
+}

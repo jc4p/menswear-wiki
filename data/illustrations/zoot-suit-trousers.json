@@ -1,0 +1,552 @@
+{
+  "garment_id": "zoot-suit-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "On the back view, make the top of the waistband a straight horizontal line: remove the V-shaped notch at the centre back. Remove the curved squiggle stroke at the crotch in both views. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: high rise, double pleats, belt loops, 4 suspender buttons, slant pockets, 2 jetted back pockets, pinstripe, very full leg pegged to turn-ups. Removed invented fishtail V notch on back waistband and crotch squiggles.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          161,
+          50,
+          435,
+          951
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          564,
+          49,
+          838,
+          951
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "angled side pocket openings visible on both front hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              181,
+              124,
+              220,
+              289
+            ],
+            "marker": [
+              199,
+              202
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              128,
+              93,
+              288,
+              320
+            ],
+            "crop_garment": 0.604
+          }
+        ]
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "two horizontal double-jetted slit pockets on the seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              188,
+              676,
+              213
+            ],
+            "marker": [
+              641,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              561,
+              87,
+              721,
+              314
+            ],
+            "crop_garment": 0.784
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth tailored suiting cloth draped cleanly through the leg",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              415,
+              272,
+              545
+            ],
+            "marker": [
+              232,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              152,
+              366,
+              312,
+              594
+            ],
+            "crop_garment": 0.817
+          }
+        ]
+      },
+      {
+        "id": "pinstripe",
+        "kind": "pattern",
+        "label": "Pinstripe",
+        "visible": true,
+        "status": "global",
+        "reason": "fine sharp evenly spaced vertical dotted pinstripes throughout",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              405,
+              405,
+              555
+            ],
+            "marker": [
+              365,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              285,
+              366,
+              445,
+              594
+            ],
+            "crop_garment": 0.817
+          }
+        ]
+      },
+      {
+        "id": "chalk-stripe",
+        "kind": "pattern",
+        "label": "Chalk stripe / pinstripe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "fine sharp dotted pinstripes are drawn rather than broader soft chalk stripes",
+        "placements": []
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": true,
+        "status": "local",
+        "reason": "folded outer cuffs sewn at the bottom of both trouser legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              183,
+              881,
+              269,
+              936
+            ],
+            "marker": [
+              226,
+              912
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              178,
+              726,
+              338,
+              953
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              586,
+              881,
+              672,
+              936
+            ],
+            "marker": [
+              629,
+              912
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              581,
+              726,
+              741,
+              953
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "long front rise from the high waistband down to the crotch fork",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              266,
+              68,
+              332,
+              398
+            ],
+            "marker": [
+              308,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              213,
+              113,
+              385,
+              357
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "double-pleat",
+        "kind": "waistband",
+        "label": "Double pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "two deep vertical pleats on each side of the front below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              342,
+              128,
+              384,
+              328
+            ],
+            "marker": [
+              363,
+              218
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              283,
+              114,
+              443,
+              342
+            ],
+            "crop_garment": 0.78
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical belt loops sewn across the waistband on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              84,
+              261,
+              149
+            ],
+            "marker": [
+              255,
+              116
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              175,
+              5,
+              335,
+              233
+            ],
+            "crop_garment": 0.617,
+            "crop_shared_with": [
+              "suspender-buttons"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              696,
+              65,
+              706,
+              133
+            ],
+            "marker": [
+              701,
+              99
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              621,
+              0,
+              781,
+              228
+            ],
+            "crop_garment": 0.7,
+            "primary_reason": "anatomy close-up distinct from jetted-back-pocket, turn-ups, double-pleat, suspender-buttons"
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "pairs of external brace buttons on the left and right front waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              90,
+              248,
+              121
+            ],
+            "marker": [
+              215,
+              102
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              163,
+              14,
+              323,
+              241
+            ],
+            "crop_garment": 0.596,
+            "crop_shared_with": [
+              "belt-loops"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pegged-leg",
+        "kind": "leg",
+        "label": "Pegged leg",
+        "visible": true,
+        "status": "global",
+        "reason": "wide ballooning thigh and knee tapering sharply to a narrow ankle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              530,
+              295,
+              935
+            ],
+            "marker": [
+              232,
+              720
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              85,
+              489,
+              410,
+              951
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "hollywood-waist-trousers",
+        "tells": [
+          {
+            "feature": "extreme ballooning thigh and knee narrowing sharply to the ankle",
+            "component_id": "pegged-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              530,
+              295,
+              935
+            ],
+            "marker": [
+              232,
+              720
+            ],
+            "crop": [
+              85,
+              489,
+              410,
+              951
+            ],
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "oxford-bags/leg balloons at the knee then tapers sharply to a narrow pegged ankle"
+            ]
+          },
+          {
+            "feature": "small narrow turn-up cuff gripping the ankle",
+            "component_id": "turn-ups",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              327,
+              881,
+              413,
+              936
+            ],
+            "marker": [
+              370,
+              912
+            ],
+            "crop": [
+              253,
+              733,
+              413,
+              960
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "garment_id": "oxford-bags",
+        "tells": [
+          {
+            "feature": "leg balloons at the knee then tapers sharply to a narrow pegged ankle",
+            "component_id": "pegged-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              530,
+              295,
+              935
+            ],
+            "marker": [
+              232,
+              720
+            ],
+            "crop": [
+              85,
+              489,
+              410,
+              951
+            ],
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "hollywood-waist-trousers/extreme ballooning thigh and knee narrowing sharply to the ankle"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.0,
+      "usage": {
+        "prompt": 4315,
+        "output": 1122,
+        "thinking": 6822
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark charcoal worsted wool over the whole trouser: waistband, belt loops, pleats, legs, back pockets and turn-ups. A soft, pale chalk stripe (chalk-white, like tailor's chalk) follows the vertical stripe lines already in the drawing, evenly spaced and regular. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark worsted: charcoal, navy or black, ideally with a chalk stripe"
+      },
+      {
+        "field": "components.json:chalk-stripe",
+        "quote": "chalk stripes broader and softer, like tailor's chalk"
+      }
+    ]
+  }
+}

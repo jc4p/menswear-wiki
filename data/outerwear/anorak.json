@@ -1,0 +1,574 @@
+{
+  "id": "anorak",
+  "name": "Anorak",
+  "aka": [
+    "smock",
+    "pullover parka",
+    "cagoule",
+    "kagool"
+  ],
+  "category": "jacket",
+  "type": "parkas-shells",
+  "lineage": [
+    "outdoor",
+    "pullover"
+  ],
+  "style_tags": [
+    "gorpcore",
+    "preppy",
+    "casuals",
+    "indie",
+    "britpop",
+    "streetwear"
+  ],
+  "length": "hip",
+  "formality": 1,
+  "summary": "A hooded pullover shell with a short zip at the neck, one big pouch on the chest and drawcords at the hem. It is the plainest useful jacket there is: one layer, few gaps, made for wind. Wear it loose over knitwear with jeans or chinos, in olive, navy or one strong colour, and keep it away from anything tailored.",
+  "era": {
+    "start_year": 1903,
+    "end_year": null,
+    "text": "The Inuit hooded pullover is centuries older than any European copy. The word 'anorak' entered English in an 1874 translation of a German Arctic expedition report, and Nansen's Greenland books spread it in the 1890s: the 1893 English edition of Eskimo Life describes the Greenlander's anorak as 'now for the most part made of cotton'. Europeans began wearing it in earnest around the turn of the century, when Amundsen adopted Inuit dress on his 1903-06 Northwest Passage voyage. Explorers' cloth anoraks became military smocks in the Second World War, then nylon leisure jackets from the early 1950s. Countless makers still produce it.",
+    "sources": [
+      "oed-anorak",
+      "nansen-eskimo-life",
+      "heddels-smocks",
+      "nunatsiaq-harper-2007"
+    ],
+    "confidence": "secondary",
+    "note": "There is no single start date. 1903 marks European explorers adopting the garment (Heddels, Amundsen). The OED's earliest English use is 1874, which replaces the older claim, still on Wikipedia, that the word first appears in English in 1924. Harper says whalers on the Greenland coast borrowed the word earlier still."
+  },
+  "origin": {
+    "text": "The Inuit of Greenland and the Canadian Arctic made the original from caribou or seal skin, with a hood and no front opening. Some summer versions were made of sewn seal intestine and waterproofed with oil. 'Annoraaq' is the Greenlandic word for a garment or an upper garment, and in Greenland it also means the tight-hooded, short pullover jacket. Whalers and polar explorers took both the word and the cut back to Europe, where the jacket was remade in woven cloth such as Burberry gabardine.",
+    "sources": [
+      "fit-anorak",
+      "nunatsiaq-harper-2007",
+      "heddels-smocks",
+      "wikipedia-parka"
+    ],
+    "confidence": "secondary",
+    "note": "FIT's Fashion History Timeline cites museum examples, including a West Greenland seal-intestine anorak (1900-1910) at the Peabody Museum. Harper gives the meaning of the word. Heddels says Amundsen's 1911 South Pole party wore Inuit-style furs with Burberry gabardine. Wikipedia notes that some Inuit anoraks needed regular coats of fish oil to stay water-resistant."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Keeping out wind, cold and wet in the Arctic, especially while hunting and kayaking. Having no front opening and a hood that closes around the face means fewer gaps for wind to get in. European explorers, mountaineers and later soldiers adopted it for the same reason, and the big front pocket and loose cut let it go over other layers.",
+    "sources": [
+      "fit-anorak",
+      "wikipedia-parka",
+      "heddels-smocks"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 35,
+    "max_f": 65,
+    "note": "A modern anorak is usually an unlined wind and rain shell. On its own over a T-shirt it suits about 50-65 °F in wind or drizzle. Down to the mid-30s °F you need a fleece or heavy sweater under it, which the loose cut leaves room for. Insulated and Ventile expedition versions go colder."
+  },
+  "components": {
+    "collar": [
+      "drawcord-hood"
+    ],
+    "closure": [
+      "half-zip-front"
+    ],
+    "pocket": [
+      "front-pouch-pocket"
+    ],
+    "lining": [
+      "unlined"
+    ],
+    "fabric": [
+      "nylon-shell",
+      "cotton-poplin"
+    ],
+    "cuff": [
+      "elastic-cuff",
+      "hook-and-loop-cuff-tab"
+    ],
+    "hem": [
+      "drawcord-hem"
+    ],
+    "detail": [
+      "side-zip-opening"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Inuit skin anorak",
+      "years": "1800s-present",
+      "differences": "The original. It is made of caribou hide or sealskin, or of seal intestine for a waterproof summer version, often with a fur ruff around the hood and longer tails at the back. In Greenland, a white anorak is part of the men's national costume.",
+      "sources": [
+        "fit-anorak",
+        "nunatsiaq-harper-2007",
+        "nansen-eskimo-life"
+      ],
+      "confidence": "secondary",
+      "note": "The garment is far older; the start date is the earliest European description cited here (whalers on the Greenland coast in the 1800s per Harper; Nansen's 1893 Eskimo Life).",
+      "swatch": []
+    },
+    {
+      "name": "Military smock",
+      "years": "1940s-1970s",
+      "differences": "A wartime cotton descendant: a long, baggy pullover worn over battle dress, with a part-zip front, several flapped pockets and often a hood. Examples include the British Denison smock, US Navy deck smocks and Royal Navy Ventile smocks made by Belstaff.",
+      "sources": [
+        "heddels-smocks"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Nylon cagoule",
+      "years": "1960s-present",
+      "differences": "A thin, unlined waterproof nylon anorak, sometimes knee-length, that rolls up small enough to carry in a bag or pocket; in some the hood doubles as the bag. Some are pullovers and some zip all the way down. Wikipedia credits its invention to Noel Bibby of Peter Storm in the early 1960s and says it became very popular in Britain in the 1970s.",
+      "sources": [
+        "wikipedia-parka"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Cotton (Ventile or poplin) anorak",
+      "years": "1950s-present",
+      "differences": "Woven cotton instead of nylon. Ventile, a very tightly woven cotton made in Britain from the early 1940s for RAF flight suits, is still used for hikers' and climbers' clothing, and Belstaff made Royal Navy smocks in Ventile from the 1950s to the 1970s.",
+      "sources": [
+        "drakes-ventile",
+        "heddels-smocks",
+        "wikipedia-parka"
+      ],
+      "confidence": "secondary",
+      "note": "Drake's (Tony Sylvester) describes Ventile's wartime origin and its later use by hikers and climbers. Heddels names Belstaff as maker of the Royal Navy Ventile smocks. Wikipedia says anoraks changed from nylon to poplin by 1959.",
+      "short_name": "Cotton anorak",
+      "swatch": []
+    },
+    {
+      "name": "Synthetic outdoor-brand anorak",
+      "years": "undated-present",
+      "differences": "A modern outdoor-brand pullover in synthetic fabric, ranging from insulated, parka-like versions to light windbreakers for hiking and light rain. Anoraks of this kind from Patagonia and The North Face are the ones gorpcore turned into streetwear.",
+      "sources": [
+        "heddels-smocks",
+        "fit-anorak"
+      ],
+      "confidence": "secondary",
+      "note": "The 2010s date is when Heddels places these in gorpcore streetwear, not when outdoor brands first made them. FIT notes modern anoraks are often made of synthetic materials.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1950s-1960s",
+      "scene": "Postwar leisure: boating, fishing, hiking",
+      "text": "Surplus military smocks and new nylon anoraks moved into boating, fishing, hiking and camping. Vogue ran the anorak, by then in poplin, as a fashion item in 1959. In Britain, Noel Bibby of Peter Storm invented the packable nylon cagoule in the early 1960s.",
+      "sources": [
+        "heddels-smocks",
+        "wikipedia-parka"
+      ],
+      "confidence": "secondary",
+      "who": "Postwar boaters and hikers",
+      "short": "Surplus smocks and nylon anoraks went boating and hiking; Vogue ran a poplin one in 1959."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "American preppy and outdoor catalogues",
+      "text": "Anoraks became part of the preppy look alongside polos and rugby shirts, in bright nautical colours or drab military shades. L.L.Bean, Eddie Bauer, Ralph Lauren and J.Crew sold them to be worn with chinos and boat shoes as a spring and autumn jacket.",
+      "sources": [
+        "heddels-smocks"
+      ],
+      "confidence": "secondary",
+      "who": "Preppy catalogues",
+      "short": "L.L.Bean, Eddie Bauer, Ralph Lauren and J.Crew sold them for chinos and boat shoes."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "Football casuals",
+      "text": "On British terraces, the earliest Liverpool casuals of the late 1970s paired a lightweight Peter Storm cagoule with adidas Samba trainers. Early-1980s Scottish casuals wore cagoules too, over Benetton rugby shirts and bleached jeans. By the late 1980s terrace outerwear had moved on to pricier Gore-Tex mountaineering jackets.",
+      "sources": [
+        "herald-thornton-casuals",
+        "bca-scouse-style",
+        "scotsman-dressers"
+      ],
+      "confidence": "secondary",
+      "note": "Phil Thornton, author of Casuals (2003), quoted in The Herald, names a Peter Storm cagoule as the late-1970s Liverpool look. British Culture Archive's Scouse Style piece likewise describes outerwear evolving 'from the humble Peter Storm cagoule' to Gore-Tex parkas. The Scotsman's piece on Motherwell 'dressers' in 1984 recalls a boy in 'a Benetton rugby shirt, pulling on a Patrick cagoule, bleached jeans'.",
+      "who": "Football casuals",
+      "short": "Liverpool casuals wore Peter Storm cagoules with adidas Samba trainers in the late 1970s."
+    },
+    {
+      "decades": "1980s",
+      "scene": "C86 indie pop and the 'anorak' label",
+      "text": "In Britain the jacket became shorthand for earnest hobbyists, such as trainspotters standing on platforms in all weathers, and by 1984 'anorak' was slang for an obsessive. Mid-1980s indie-pop fans and bands around C86 and Sarah Records took up the jacket and the name together: the anorak, with a bowl haircut, became the scene's unofficial uniform, and a 1990 indie-pop fanzine's list of 'commandments' included 'own an anorak'.",
+      "sources": [
+        "sartorial-fandom-2023",
+        "popkiss-2015",
+        "nunatsiaq-harper-2007",
+        "wikipedia-parka"
+      ],
+      "confidence": "secondary",
+      "note": "The academic collection Sartorial Fandom (2023, p. 36) quotes the fanzine commandment and ties the anorak to indie-pop's everyday style. Michael White's Popkiss (2015, p. 59), a history of Sarah Records, calls the anorak, bowl haircut and Chelsea boots the genre's 'unofficial uniform'.",
+      "who": "C86 indie pop",
+      "short": "'Anorak' meant an obsessive by 1984; indie-pop fans took up jacket and name together."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Britpop and Oasis",
+      "text": "Liam Gallagher made the anorak and smock his stage uniform. The Britpop rivalry set the 'adidas-and-anorak' northern Gallaghers against the tracksuit-top mod revival of Blur. Neo-mods of the decade also wore surplus anoraks with fishtail parkas.",
+      "sources": [
+        "mrporter-casuals",
+        "heddels-smocks",
+        "nss-anorak"
+      ],
+      "confidence": "secondary",
+      "who": "Liam Gallagher and Britpop",
+      "short": "Gallagher made the anorak and smock his stage uniform."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Gorpcore and the runway",
+      "text": "Outdoor-brand anoraks from Patagonia and The North Face turned into streetwear, and designers including A-Cold-Wall, White Mountaineering, Lemaire, Craig Green and Prada reworked the pullover.",
+      "sources": [
+        "heddels-smocks",
+        "nss-anorak"
+      ],
+      "confidence": "secondary",
+      "who": "Gorpcore and the runway",
+      "short": "Patagonia and The North Face anoraks became streetwear; Prada and Craig Green reworked it."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "denison-smock",
+      "relation": "inspired",
+      "note": "The British airborne smock of 1941 drew on explorers' anoraks and fishermen's smocks.",
+      "sources": [
+        "heddels-smocks"
+      ]
+    },
+    {
+      "garment_id": "windbreaker",
+      "relation": "sibling",
+      "note": "Heddels counts light windbreakers for hiking and light rain within the anorak's range, and Wikipedia notes that British cagoules come both as pullovers and with full front zips.",
+      "sources": [
+        "heddels-smocks",
+        "wikipedia-parka"
+      ]
+    },
+    {
+      "garment_id": "mountain-parka",
+      "relation": "sibling",
+      "note": "Heddels says modern parkas grew from the same Inuit-inspired expedition clothing and differ from the anorak mainly in having a front zip.",
+      "sources": [
+        "heddels-smocks"
+      ]
+    },
+    {
+      "garment_id": "hardshell-jacket",
+      "relation": "successor",
+      "note": "On British terraces, Gore-Tex mountaineering jackets replaced the humble Peter Storm cagoule by the late 1980s.",
+      "sources": [
+        "bca-scouse-style"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "army-khaki-chinos",
+      "note": "American preppies in the 1970s-1980s wore L.L.Bean and J.Crew anoraks with chinos and boat shoes as a spring and autumn jacket.",
+      "sources": [
+        "heddels-smocks"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "deck-shoe",
+      "note": "The same 1970s-1980s preppy look: anorak, chinos and boat shoes.",
+      "sources": [
+        "heddels-smocks"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "rugby-shirt",
+      "note": "Early-1980s Scottish football casuals ('dressers') pulled a cagoule over a Benetton rugby shirt with bleached jeans.",
+      "sources": [
+        "scotsman-dressers"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "chelsea-boot",
+      "note": "Mid-1980s indie-pop fans around C86 and Sarah Records: anorak, bowl haircut and Chelsea boots were the scene's 'unofficial uniform'.",
+      "sources": [
+        "popkiss-2015"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "windbreaker",
+      "how_to_tell_apart": "Look at the front. Strictly, an anorak is a hooded pullover with no full front opening and drawstrings at the waist and cuffs. A light shell that zips all the way down is a windbreaker, or in Britain a full-zip cagoule.",
+      "sources": [
+        "wikipedia-parka"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Zips all the way down** the front, with no pullover opening.",
+      "tell_component": "center-zip"
+    },
+    {
+      "garment_id": "m-65-fishtail-parka",
+      "how_to_tell_apart": "The fishtail parka is a long, front-zipping US Army coat with a split tail at the back and a button-in liner (wool pile or frieze on the M-51, quilted nylon and polyester on the M-65). The anorak is a hip-length pullover with no tail. Both were worn by mods and Britpop fans, which is why they get mixed up.",
+      "sources": [
+        "nss-anorak",
+        "wikipedia-parka",
+        "heddels-smocks"
+      ],
+      "confidence": "disputed",
+      "note": "Wikipedia gives the M-51 a wool pile, later frieze, liner and the M-65 a quilted nylon and polyester liner. On the mods: NSS Magazine says the anorak became 'the uniform of the Mods' in the early 1960s, but Wikipedia and most mod histories give that role to the M-51 fishtail parka. Heddels places anoraks with the 1990s neo-mods instead.",
+      "tell_short": "**Split fishtail at the back** of a long, front-zipping coat.",
+      "tell_component": "fishtail-hem"
+    },
+    {
+      "garment_id": "hooded-sweatshirt",
+      "how_to_tell_apart": "Check the fabric. An anorak is a woven, wind- and water-resistant shell of nylon or cotton poplin, with drawstrings at the waist and cuffs. A hoodie is soft knit jersey.",
+      "sources": [
+        "wikipedia-parka"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Soft knit jersey**, not a woven shell."
+    }
+  ],
+  "notable_makers": [
+    "Burberry",
+    "Belstaff",
+    "Peter Storm",
+    "L.L.Bean",
+    "Eddie Bauer",
+    "J.Crew",
+    "Ralph Lauren",
+    "Patagonia",
+    "The North Face"
+  ],
+  "sources": [
+    {
+      "key": "fit-anorak",
+      "kind": "writeup",
+      "title": "anorak (Fashion History Timeline, Fashion Institute of Technology, 2021)",
+      "url": "https://fashionhistory.fitnyc.edu/?p=66260"
+    },
+    {
+      "key": "nunatsiaq-harper-2007",
+      "kind": "writeup",
+      "title": "Kenn Harper, 'Anorak: The Hijacking of an Inuit Word' (Taissumani, Nunatsiaq News, 2007)",
+      "url": "https://nunatsiaq.com/stories/article/Anorak_The_Hijacking_of_an_Inuit_Word/"
+    },
+    {
+      "key": "wikipedia-parka",
+      "kind": "writeup",
+      "title": "Parka, including Anorak and Cagoule sections (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anorak"
+    },
+    {
+      "key": "heddels-smocks",
+      "kind": "writeup",
+      "title": "All About Smocks: From Painters to Paratroopers (Heddels, 2023)",
+      "url": "https://www.heddels.com/?p=201722"
+    },
+    {
+      "key": "drakes-ventile",
+      "kind": "writeup",
+      "title": "Tony Sylvester, On Ventile and Survival (Drake's, 2020)",
+      "url": "https://www.drakes.com/editorial/on-ventile-and-survival/"
+    },
+    {
+      "key": "mrporter-casuals",
+      "kind": "writeup",
+      "title": "You'll Never Walk Alone (Mr Porter Journal)",
+      "url": "https://www.mrporter.com/en-ae/journal/lifestyle/youll-never-walk-alone-799280"
+    },
+    {
+      "key": "nss-anorak",
+      "kind": "writeup",
+      "title": "The anorak is making a comeback thanks to Oasis and the gorp aesthetic (NSS Magazine)",
+      "url": "https://www.nssmag.com/en/fashion/42558/anorak-history-evolution-fashion"
+    },
+    {
+      "key": "oed-anorak",
+      "kind": "book",
+      "title": "anorak, n. (Oxford English Dictionary)",
+      "url": "https://www.oed.com/dictionary/anorak_n"
+    },
+    {
+      "key": "nansen-eskimo-life",
+      "kind": "book",
+      "title": "Fridtjof Nansen, Eskimo Life (English translation, 1893; Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/46972/46972-h/46972-h.htm"
+    },
+    {
+      "key": "herald-thornton-casuals",
+      "kind": "writeup",
+      "title": "Casuals: the lost tribe of Britain (The Herald, with Phil Thornton)",
+      "url": "https://www.heraldscotland.com/news/12493851.casuals-the-lost-tribe-of-britain-they-dressed-cool-and-fought-dirty-but-their-impact-on-fashion-has-been-largely-ignored-now-they-are-making-a-comeback-in-bookshops/"
+    },
+    {
+      "key": "sartorial-fandom-2023",
+      "kind": "book",
+      "title": "Elizabeth Affuso and Suzanne Scott (eds), Sartorial Fandom: Fashion, Beauty Culture, and Identity (2023), p. 36",
+      "url": "https://books.google.com/books?id=_y-zEAAAQBAJ&pg=PA36"
+    },
+    {
+      "key": "bca-scouse-style",
+      "kind": "writeup",
+      "title": "Scouse Style, 1980s-1990s: Photographs by Rob Bremner (British Culture Archive)",
+      "url": "https://britishculturearchive.co.uk/scouse-style-casual-terrace-fashions/"
+    },
+    {
+      "key": "popkiss-2015",
+      "kind": "book",
+      "title": "Michael White, Popkiss: The Life and Afterlife of Sarah Records (2015), p. 59",
+      "url": "https://books.google.com/books?id=8rXkCgAAQBAJ&pg=PA59"
+    },
+    {
+      "key": "scotsman-dressers",
+      "kind": "writeup",
+      "title": "Football casuals: the eighties study of 'dressers' (The Scotsman)",
+      "url": "https://www.scotsman.com/sport/football/football-casuals-eighties-study-dressers-1620208"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Long before any explorer wore one, the Inuit of Greenland and the Canadian Arctic made a hooded pullover of caribou or seal skin with no opening down the front, so the wind had nowhere to get in while they hunted or kayaked.[^fit-anorak][^wikipedia-parka] Their word for it, annoraaq, meant a garment.[^nunatsiaq-harper-2007] Whalers and polar explorers carried the word and the cut back to Europe, where it was remade in woven cloth such as Burberry gabardine.[^nunatsiaq-harper-2007][^heddels-smocks]\n\nThen it kept changing jobs. Explorers' anoraks became wartime military smocks, then nylon leisure jackets.[^heddels-smocks][^wikipedia-parka] In Britain the packable nylon cagoule, invented in the early 1960s, took off in the 1970s,[^wikipedia-parka] and the first Liverpool casuals wore one to the football.[^herald-thornton-casuals] The name got pinned on trainspotters and obsessives, and indie-pop fans took up the jacket and the label together as an unofficial uniform.[^nunatsiaq-harper-2007][^popkiss-2015]\n\nIt has never gone away. Liam Gallagher made it his stage uniform in the Britpop years,[^mrporter-casuals][^nss-anorak] and gorpcore and the runway have since picked up the outdoor-brand pullover again.[^heddels-smocks][^nss-anorak] Underneath the fashion it is still a simple idea: one layer with as few gaps as possible.[^fit-anorak]",
+    "fit": "Size it for a sweater underneath, not a T-shirt. An anorak that fits like a softshell looks wrong: the pouch pocket bulges, the body clings, and you lose the easy drape that makes it look relaxed rather than technical. It should hang straight from the shoulder and end at the hip, covering the belt. Leave the hem drawcord loose; cinched, it puffs the body into a balloon above the waist.\n\nGoing big is fine if you mean it: drop the shoulder, let the sleeves stack at the cuffs, and wear wider trousers so the proportions match. Cropped and boxy works too, but only with a higher-rise trouser, so no shirt shows between hem and waistband.",
+    "wearing": "Olive, navy or tan in cotton is the easiest way in. It looks like clothing rather than kit, and it goes with everything you already own. Wear it over a [[crewneck-sweater]] or [[rugby-shirt]], with [[levis-501xx]] or [[army-khaki-chinos]], and [[desert-boot]]s, [[court-sneaker]]s or [[deck-shoe]]s. Bright nylon works too, as long as it is the only loud piece and everything else is plain and dark.\n\nTwo ways to get it wrong. Over a blazer or suit it looks like you got caught in the rain; wear a [[trench-coat]] instead. And don't add hiking trousers, trail shoes and a technical cap all at once. Pick one outdoor piece and let the rest be ordinary.",
+    "keep": [
+      "It goes on over the head through a short front opening; without that, this is just another zip jacket.",
+      "An attached hood that cinches around the face.",
+      "One big pouch pocket on the chest. Lots of small flapped pockets push it towards a military smock.",
+      "A woven shell in nylon or tight cotton, never a knit.",
+      "Drawcord or elastic at the hem and gathered cuffs."
+    ],
+    "fine_to_change": [
+      "Cloth: cotton poplin and Ventile look best in town; nylon is lighter and packs smaller; a taped membrane is for real rain, not for looks.",
+      "Colour: drab olive, navy and tan are the easy start; one bright nylon colour works if nothing else in the outfit competes.",
+      "A side zip, which makes it far easier to get on and off.",
+      "Oversized or cropped, as long as the trousers are chosen to match.",
+      "Elastic cuffs or hook-and-loop tabs; a zipped or snap-flap pouch."
+    ],
+    "no_longer": [
+      "A full-length front zip makes it a [[windbreaker]], or a [[hardshell-jacket]] if it is a membrane shell.",
+      "A full zip under a snap flap with four flapped pockets is a [[mountain-parka]].",
+      "Soft knit jersey with ribbed cuffs and hem makes it a [[hooded-sweatshirt]].",
+      "A long front-zip coat with a split tail and button-in liner is an [[m-65-fishtail-parka]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Anorak",
+      "card_line": "A hooded pullover shell with one big chest pouch, made for wind.",
+      "hero_mode": "rings",
+      "origin_short": "The Inuit of Greenland and the Canadian Arctic made a hooded skin pullover with no front opening. Whalers and polar explorers took it to Europe, where it was remade in woven cloth.",
+      "wear_short": "Wear it loose over knitwear with jeans or chinos, in olive, navy or one strong colour, and keep it away from anything tailored.",
+      "formality_note": "Strictly for jeans and chinos.",
+      "weather_note": "Over a tee in wind or drizzle; a fleece underneath to the mid-30s.",
+      "third_fact_note": "Ends at the hip, covering the belt, hanging straight from the shoulder.",
+      "era_note": "Europeans adopted the Inuit pullover around 1903, and many makers produce it.",
+      "fit_rule": "Size it for a sweater underneath; it hangs straight from the shoulder and ends at the hip.",
+      "wearing_rule": "Pick one outdoor piece and let the rest be ordinary: knitwear, jeans or chinos.",
+      "buying_rule": "Any cloth or colour, but it must pull over the head, with an attached hood, chest pouch and woven shell.",
+      "signature": "**Goes on over the head**; hood, one big chest pouch.",
+      "anatomy": [
+        {
+          "component_id": "half-zip-front",
+          "label": "Short neck zip",
+          "note": "Runs partway down the chest; it goes on over the head. Without it, just another zip jacket."
+        },
+        {
+          "component_id": "drawcord-hood",
+          "label": "Attached drawcord hood",
+          "note": "Sewn on and cinched around the face, so fewer gaps let wind in."
+        },
+        {
+          "component_id": "front-pouch-pocket",
+          "label": "Big chest pouch",
+          "note": "One pocket across the chest. Many small flapped pockets push it towards a military smock."
+        },
+        {
+          "component_id": "drawcord-hem",
+          "label": "Drawcord hem",
+          "note": "Leave it loose; cinched, it puffs the body into a balloon above the waist."
+        },
+        {
+          "component_id": "side-zip-opening",
+          "label": "Side zip",
+          "note": "Short zip at one side seam that makes it far easier to get on and off."
+        },
+        {
+          "component_id": "elastic-cuff",
+          "label": "Gathered cuffs",
+          "note": "Elastic at the wrist; hook-and-loop tabs are fine too."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "unlined",
+          "label": "Unlined shell",
+          "note": "A modern anorak is usually a single-layer wind and rain shell."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Room for a sweater",
+          "at": {
+            "view": 0,
+            "point": [
+              340,
+              410
+            ]
+          }
+        },
+        {
+          "label": "Ends at the hip",
+          "component_id": "drawcord-hem"
+        },
+        {
+          "label": "Hem drawcord left loose",
+          "component_id": "drawcord-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A [[crewneck-sweater]] or [[rugby-shirt]]; it is sized for knitwear, not a T-shirt.",
+          "avoid": "A blazer or suit. You look caught in the rain; wear a [[trench-coat]] instead."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[levis-501xx]] or [[army-khaki-chinos]]; wider trousers if you go big, a higher rise if cropped.",
+          "avoid": "Hiking trousers, trail shoes and a technical cap all at once."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[desert-boot]]s, [[court-sneaker]]s or [[deck-shoe]]s."
+        },
+        {
+          "slot": "Colour",
+          "works": "Olive, navy or tan in cotton first. One bright nylon anorak works with everything else plain and dark.",
+          "avoid": "A loud anorak competing with other loud pieces."
+        }
+      ],
+      "outfit": [
+        "crewneck-sweater",
+        "levis-501xx",
+        "desert-boot"
+      ],
+      "variants_tell": "The versions split by cloth, from Inuit skin to cotton smocks and packable nylon.",
+      "timeline_origin": {
+        "who": "Amundsen and the explorers",
+        "short": "Amundsen adopts Inuit dress on his 1903-06 voyage; the Inuit pullover is centuries older."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Over the head, through a short zip at the neck."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

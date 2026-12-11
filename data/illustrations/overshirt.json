@@ -1,0 +1,721 @@
+{
+  "garment_id": "overshirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: point collar, button front placket, 2 flap chest patch pockets, button cuffs with sleeve plackets, back yoke, straight untucked hem, unlined; no lower pockets (entry's flap patch pocket covered by the chest pockets)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          53,
+          86,
+          478,
+          914
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          522,
+          86,
+          947,
+          914
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "shirt-style fold-over collar with pointed ends visible on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              101,
+              325,
+              258
+            ],
+            "marker": [
+              228,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              206,
+              102,
+              325,
+              257
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              66,
+              346,
+              293
+            ],
+            "crop_garment": 0.737
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              674,
+              101,
+              795,
+              164
+            ],
+            "marker": [
+              735,
+              133
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              675,
+              102,
+              794,
+              164
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              33,
+              814,
+              260
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "full-length buttoned center-front placket with seven visible buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              204,
+              278,
+              894
+            ],
+            "marker": [
+              265,
+              481
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              440,
+              346,
+              668
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of patch chest pockets with pointed buttoned flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              164,
+              358,
+              239,
+              512
+            ],
+            "marker": [
+              201,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              122,
+              321,
+              282,
+              549
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no separate lower flap patch pockets; chest pockets are annotated as flap-chest-pocket",
+        "placements": []
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "garment is buttoned closed so interior lining cannot be seen",
+        "placements": []
+      },
+      {
+        "id": "wool-shirting",
+        "kind": "fabric",
+        "label": "Wool shirting",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-duck-canvas / cotton-moleskin / cotton-twill / wool-shirting apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              555,
+              372,
+              755
+            ],
+            "marker": [
+              331,
+              655
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              525,
+              422,
+              785
+            ],
+            "crop_garment": 0.985,
+            "crop_shared_with": [
+              "cotton-twill",
+              "cotton-moleskin",
+              "cotton-duck-canvas"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-duck-canvas",
+          "cotton-moleskin",
+          "cotton-twill"
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-duck-canvas / cotton-moleskin / cotton-twill / wool-shirting apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              555,
+              372,
+              755
+            ],
+            "marker": [
+              331,
+              655
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              525,
+              422,
+              785
+            ],
+            "crop_garment": 0.985,
+            "crop_shared_with": [
+              "wool-shirting",
+              "cotton-moleskin",
+              "cotton-duck-canvas"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-duck-canvas",
+          "cotton-moleskin",
+          "wool-shirting"
+        ]
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth fabric with no corduroy wales or ribs visible",
+        "placements": []
+      },
+      {
+        "id": "cotton-moleskin",
+        "kind": "fabric",
+        "label": "Cotton moleskin",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-duck-canvas / cotton-moleskin / cotton-twill / wool-shirting apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              555,
+              372,
+              755
+            ],
+            "marker": [
+              331,
+              655
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              525,
+              422,
+              785
+            ],
+            "crop_garment": 0.985,
+            "crop_shared_with": [
+              "wool-shirting",
+              "cotton-twill",
+              "cotton-duck-canvas"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-duck-canvas",
+          "cotton-twill",
+          "wool-shirting"
+        ]
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-duck-canvas / cotton-moleskin / cotton-twill / wool-shirting apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              555,
+              372,
+              755
+            ],
+            "marker": [
+              331,
+              655
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              240,
+              525,
+              422,
+              785
+            ],
+            "crop_garment": 0.985,
+            "crop_shared_with": [
+              "wool-shirting",
+              "cotton-twill",
+              "cotton-moleskin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-moleskin",
+          "cotton-twill",
+          "wool-shirting"
+        ]
+      },
+      {
+        "id": "buffalo-check",
+        "kind": "pattern",
+        "label": "Buffalo check",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "solid olive fabric with no check pattern",
+        "placements": []
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "shirt-style barrel cuffs with single button closure and sleeve plackets visible on back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              61,
+              814,
+              123,
+              898
+            ],
+            "marker": [
+              92,
+              857
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              39,
+              707,
+              199,
+              934
+            ],
+            "crop_garment": 0.598
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              530,
+              814,
+              592,
+              898
+            ],
+            "marker": [
+              555,
+              858
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              502,
+              700,
+              662,
+              927
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "even bottom hem without deep shirt-tail curves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              854,
+              389,
+              894
+            ],
+            "marker": [
+              200,
+              878
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              171,
+              754,
+              331,
+              982
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              611,
+              854,
+              858,
+              892
+            ],
+            "marker": [
+              735,
+              876
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              655,
+              754,
+              815,
+              982
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "flannel-shirt",
+        "tells": [
+          {
+            "feature": "straight hem",
+            "component_id": "straight-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              854,
+              389,
+              894
+            ],
+            "marker": [
+              200,
+              878
+            ],
+            "crop": [
+              171,
+              754,
+              331,
+              982
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "garment_id": "chore-coat",
+        "tells": [
+          {
+            "feature": "chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              164,
+              358,
+              239,
+              512
+            ],
+            "marker": [
+              201,
+              435
+            ],
+            "crop": [
+              122,
+              321,
+              282,
+              549
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "french-work-jacket/chest pockets"
+            ]
+          },
+          {
+            "feature": "shirt cuffs",
+            "component_id": "button-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              530,
+              814,
+              592,
+              898
+            ],
+            "marker": [
+              555,
+              858
+            ],
+            "crop": [
+              502,
+              700,
+              662,
+              927
+            ],
+            "crop_garment": 0.594,
+            "crop_shared_with": [
+              "french-work-jacket/button cuffs"
+            ]
+          },
+          {
+            "feature": "shirt placket",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              204,
+              278,
+              894
+            ],
+            "marker": [
+              265,
+              481
+            ],
+            "crop": [
+              186,
+              440,
+              346,
+              668
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "cpo-shirt-jacket",
+        "tells": []
+      },
+      {
+        "garment_id": "french-work-jacket",
+        "tells": [
+          {
+            "feature": "chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              164,
+              358,
+              239,
+              512
+            ],
+            "marker": [
+              201,
+              435
+            ],
+            "crop": [
+              122,
+              321,
+              282,
+              549
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "chore-coat/chest pockets"
+            ]
+          },
+          {
+            "feature": "button cuffs",
+            "component_id": "button-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              530,
+              814,
+              592,
+              898
+            ],
+            "marker": [
+              555,
+              858
+            ],
+            "crop": [
+              502,
+              700,
+              662,
+              927
+            ],
+            "crop_garment": 0.594,
+            "crop_shared_with": [
+              "chore-coat/shirt cuffs"
+            ]
+          },
+          {
+            "feature": "shirt collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              102,
+              325,
+              257
+            ],
+            "marker": [
+              228,
+              185
+            ],
+            "crop": [
+              186,
+              66,
+              346,
+              293
+            ],
+            "crop_garment": 0.737
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 76.6,
+      "usage": {
+        "prompt": 4433,
+        "output": 1266,
+        "thinking": 9939
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Solid olive cotton twill over the whole shirt: body, back yoke, collar, front placket, the two flap chest pockets, sleeves and button cuffs. No pattern. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a solid: olive or khaki twill"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "solids first, with olive, navy, brown and ecru the most useful"
+      }
+    ]
+  }
+}

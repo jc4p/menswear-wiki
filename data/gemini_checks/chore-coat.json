@@ -1,0 +1,75 @@
+{
+  "garment_id": "chore-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:02:55+00:00",
+  "seconds": 74.0,
+  "usage": {
+    "prompt": 1051,
+    "output": 2738,
+    "thinking": 6226
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Maker archives confirm Levi Strauss & Co. holds a c. 1910 men's sack coat and Lee introduced its 91-J 'Loco' railroad jacket in 1925, but Carhartt's own archive dates its 'Engineer Sack Coat' (simply called 'The Coat' until renamed the Chore Coat in 1994) to 1917 rather than the 1920s, with brown duck arriving in 1928. Period print also shows the term 'chore coat' in use earlier than the 1940s, including a 1936 Sears catalog ad for a blanket-lined blue denim 'Chore Coat' and a 1942 Salt Lake Tribune ad for corduroy-collared denim chore coats.",
+      "suggested_text": "Loose work coats of this cut were sold in the US from the late 19th century: Levi Strauss & Co. reportedly catalogued a 'Sack Coat' around 1880 and its archive holds a c. 1910 example. Branded workwear icons followed in the 1910s and 1920s, led by Carhartt's 'Engineer Sack Coat' (first advertised in 1917, with brown duck introduced in 1928 and the official 'Chore Coat' name adopted in 1994) and Lee's 91-J 'Loco' jacket (1925). Sears was advertising blanket-lined denim coats under the name 'chore coat' by at least 1936, and the style remains widely made.",
+      "evidence": [
+        {
+          "title": "From the Archives - Holiday 2018 - Levi Strauss & Co",
+          "url": "https://www.levistrauss.com/2018/11/28/archives-holiday-2018/",
+          "kind": "maker",
+          "says": "Levi Strauss & Co. archivists identified a vintage mine-found button as matching a men's sack coat from around 1910 in the company's archive."
+        },
+        {
+          "title": "Carhartt celebrates 130 years of hard work and innovation | AGDAILY",
+          "url": "https://www.agdaily.com/lifestyle/carhartt-130-years-hard-work-innovation/",
+          "kind": "maker",
+          "says": "Carhartt's 130th-anniversary history states the Chore Coat was introduced in 1917 as the Engineer Sack Coat, debuted in brown duck in 1928, and was officially renamed the Chore Coat in 1994."
+        },
+        {
+          "title": "Rider Jacket - History of an Icon - Lee IE",
+          "url": "https://eu.lee.com/ie-en/rider-jacket-history.html",
+          "kind": "maker",
+          "says": "Lee's archive history states its first denim jacket, the full-cut 91-J ('Loco' jacket) favored by railroad workers, was introduced in 1925."
+        },
+        {
+          "title": "Sears Mens Work Clothes 1936 Ad - GoAntiques",
+          "url": "https://www.goantiques.com/sears-mens-work-1461961",
+          "kind": "archive",
+          "says": "An original 1936 Sears catalog tear sheet advertises a 'Warm Chore Coat for Cold Weather' in 2.20-weight blue denim with wool blanket lining."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1960s-1990s Film: chain gangs and prisons",
+      "verdict": "supported",
+      "finding": "Film-costume writeup BAMF Style documents Paul Newman's five-button denim chore coat in Cool Hand Luke (1967) and notes the style's association with 20th-century workers and prisoners, while Heddels covers the prison-issue denim workwear aesthetic of The Shawshank Redemption (1994). Menswear archive The Vintage Showroom and other style writeups likewise cite Newman in Cool Hand Luke and Tim Robbins in The Shawshank Redemption as the chore coat's best-known screen appearances.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Cool Hand Luke - BAMF Style",
+          "url": "https://bamfstyle.com/2018/06/30/cool-hand-luke/",
+          "kind": "writeup",
+          "says": "Details Paul Newman's five-button denim chore coat in Cool Hand Luke (1967), noting that such unstructured coats were commonly worn by workers and prisoners through the 20th century."
+        },
+        {
+          "title": "Working Titles - The Shawshank Redemption - Heddels",
+          "url": "https://www.heddels.com/2022/07/working-titles-shawshank-redemption/",
+          "kind": "writeup",
+          "says": "Examines the prison-issue workwear wardrobe of The Shawshank Redemption (1994), including faded denim coveralls, dungarees, and work shirts worn by inmates."
+        },
+        {
+          "title": "ITEM OF THE MONTH – LEE DENIM JACKET - The Vintage Showroom",
+          "url": "https://thevintageshowroom.com/stories/item-of-the-month-1960s-lee-jelt-denim-jacket/",
+          "kind": "archive",
+          "says": "Cites Paul Newman in Cool Hand Luke (1967) and Tim Robbins in The Shawshank Redemption (1994) alongside Bill Cunningham as the most recognizable cultural appearances of the denim chore jacket."
+        }
+      ]
+    }
+  ]
+}

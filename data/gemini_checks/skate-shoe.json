@@ -1,0 +1,83 @@
+{
+  "garment_id": "skate-shoe",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:11:13+00:00",
+  "seconds": 68.8,
+  "usage": {
+    "prompt": 750,
+    "output": 1733,
+    "thinking": 4911
+  },
+  "search_queries": [
+    "\"Made for Skate\" \"Natas\" \"Caballero\"",
+    "site:vans.com \"Steve Caballero\" \"first signature skate shoe\"",
+    "site:etnies.com \"Natas\" 1987 OR 1988",
+    "\"Vans\" \"Caballero\" 1989 \"Thrasher\" OR \"TransWorld\"",
+    "\"Sal Barbier pro model Etnie skate shoes\" \"n2t.net\" OR \"nmah_\" OR \"2022.0066\"",
+    "\"Etnies Natas\" 1987 OR 1988 \"Thrasher\" OR \"TransWorld\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "etnies.com",
+      "url": "https://etnies.com/blogs/news/35-years-of-etnies"
+    },
+    {
+      "title": "etnies.com",
+      "url": "https://etnies.com/blogs/stories/etnies-history-40-years-of-skate-shoes"
+    },
+    {
+      "title": "vans.com",
+      "url": "https://www.vans.com/en-us/about"
+    },
+    {
+      "title": "kingskateboard.com",
+      "url": "https://kingskateboard.com/blogs/features/steve-caballero-interview"
+    },
+    {
+      "title": "ebay.com",
+      "url": "https://www.ebay.com/p/13038688145"
+    },
+    {
+      "title": "skateboarding.com",
+      "url": "https://www.skateboarding.com/blogs/news/the-sole-of-a-frenchman"
+    },
+    {
+      "title": "vans.com",
+      "url": "https://www.vans.com/en-us/about"
+    },
+    {
+      "title": "si.edu",
+      "url": "https://www.si.edu/object/sal-barbier-pro-model-etnie-skate-shoes%3Anmah_2015293"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[3] Pro-model (signature) shoe",
+      "verdict": "disputed",
+      "finding": "Priority and exact release years between the Etnies Natas and Vans Caballero remain genuinely disputed: Etnies dates the Natas to 1987 as the first pro-model skate shoe, Vans' timeline dates the Steve Caballero to 1988 (while Caballero and later Vans releases cite 1989) as 'the first signature skate shoe', and Made for Skate (10th Anniversary Edition, Gingko Press, 2019) explicitly treats which signature skate shoe came first as controversial. TransWorld SKATEboarding (2000) confirms the Natas was a leather high-top resembling the Air Jordan with a gum-rubber cupsole that was initially scarce in the U.S., while Vans' archive and Caballero confirm street skaters cut down the Caballero high-top into the Half Cab (1992). The Smithsonian's National Museum of American History holds the first pre-production sample of Sal Barbier's 1994 Etnies low-top (Sal 23), noting that it revolutionized the industry by shifting skate shoes from chunky to sleek, streamlined profiles.",
+      "suggested_text": "A shoe named after and partly designed by a pro skater. Priority between the first two—both late-1980s high-tops—is disputed: Etnies released the Natas (Natas Kaupas) in Europe first (dated 1987–1989), a leather high-top modeled on basketball sneakers, while Vans launched the Steve Caballero in the U.S. (1988–1989), whose collar street skaters cut down into the Half Cab (1992). Pro models boomed after Sal Barbier's streamlined 1994 Etnies low-top (Sal 23).",
+      "evidence": [
+        {
+          "title": "Sal Barbier pro model Etnie skate shoes (National Museum of American History, cat. 2022.0066.01)",
+          "url": "https://n2t.net/ark:/65665/ng4c21e5c32-a1ba-491a-8ae3-704d2bd884f7",
+          "kind": "museum",
+          "says": "Catalogs the first sample of Barbier's 1994 Etnies signature shoe, stating it 'became one of the most influential skate shoes, changing the profile from big and chunky to sleek and streamlined, revolutionizing the industry.'"
+        },
+        {
+          "title": "The Sole Of A Frenchman — TransWorld SKATEboarding (February 24, 2000)",
+          "url": "https://www.skateboarding.com/blogs/news/the-sole-of-a-frenchman",
+          "kind": "archive",
+          "says": "Describes the Etnies Natas Kaupas as a flexible-leather high-top resembling the Nike Air Jordan with a Goodyear gum-rubber cupsole that was rare in the U.S. due to limited distribution, and notes Sal Barbier began designing his popular Etnies/éS series in 1994."
+        },
+        {
+          "title": "Made for Skate: 10th Anniversary Edition: The Illustrated History of Skateboard Footwear (Jürgen Blümlein & Dirk Vogel, Gingko Press, 2019)",
+          "url": "https://manic.com.au/products/9783943330496",
+          "kind": "book",
+          "says": "Chronicles the history of signature pro-model skate shoes starting 30 years earlier and explicitly frames 'Which signature skate shoe was first?' as a controversial question."
+        }
+      ]
+    }
+  ]
+}

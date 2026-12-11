@@ -1,0 +1,505 @@
+{
+  "id": "duffle-coat",
+  "name": "Duffle Coat",
+  "aka": [
+    "Duffel coat",
+    "Monty coat",
+    "Montgomery",
+    "Convoy coat",
+    "Toggle coat"
+  ],
+  "category": "coat",
+  "type": "coats",
+  "lineage": [
+    "military",
+    "naval"
+  ],
+  "style_tags": [
+    "military",
+    "heritage",
+    "ivy",
+    "preppy",
+    "casuals",
+    "britpop"
+  ],
+  "length": "knee",
+  "formality": 3,
+  "summary": "A big hooded coat of thick wool that closes with toggles through rope or leather loops. Royal Navy foul-weather gear turned civilian winter coat, it is at its best in navy or camel, cut roomy and long enough to cover a jacket, worn with knitwear and corduroy rather than tailoring.",
+  "era": {
+    "start_year": 1890,
+    "end_year": 1980,
+    "text": "The Royal Navy brought duffel coats into official uniform in the late 19th century, reportedly buying them from several makers by the 1890s. A three-toggle pattern with a press-stud hood was in use at the start of the Second World War. Later in the war it gave way to a simpler four-toggle coat, and the British Army adopted the coat as well, issuing a 'universal pattern' duffle by 1944. The four-toggle pattern stayed in production for decades after. The latest dated issue coat found is from a 1979-80 contract. No source gives a date when issue stopped, so the end year marks the last documented contract, not a known withdrawal. Gloverall and others still make civilian duffle coats, and Gloverall's Original Monty keeps the military shape.",
+    "sources": [
+      "rmg-duffel-1939",
+      "nam-duffle-1944",
+      "wikipedia-duffel-coat",
+      "heddels-duffle",
+      "blighty-1979-duffel"
+    ],
+    "confidence": "disputed",
+    "note": "Start: Royal Museums Greenwich says only 'the late 19th century' and the National Army Museum only 'before World War Two'. Wikipedia alone says the Admiralty was buying it from several makers by 1890, and Heddels and Cabourn credit an earlier civilian design (1850s or late 19th century) to the outfitter John Partridge; no museum record or primary source confirms either. Army use: the NAM holds a 1944 'universal pattern' coat by John Hammond & Co. and says the Army adopted the navy coat. End: Blighty Militaria (a dealer) dates a Remploy-made 'Coats, Duffel, Drab with hood attached', contract CT3B/739, to 1979-80 and says the wartime four-toggle pattern 'stayed in production for many years'. No museum or official source found says when issue ended, so 1980 is a floor, not a known end."
+  },
+  "origin": {
+    "text": "A British Royal Navy issue coat, bought by the Admiralty from several contractors (Redman Bros. made the 1939-40 coat at Greenwich; Remploy made a 1979-80 one). It was named for duffel, a thick, coarse woollen cloth first woven in the town of Duffel near Antwerp. Its hood and toggle fastening may come from a hooded Polish military frock coat of the 1820s, which had spread across Europe by 1850.",
+    "sources": [
+      "rmg-duffel-1939",
+      "wikipedia-duffel-coat",
+      "blighty-1979-duffel"
+    ],
+    "confidence": "primary",
+    "note": "Contractors and the cloth's name come from the RMG record and the dealer's label transcription. The Polish frock coat as an ancestor is Wikipedia's 'might have been', repeated by Heddels and Cabourn as a theory."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Foul-weather gear on open decks, for officers and sailors alike, which made it one of the few uniform items that cut across naval rank. It is cut roomy to go over a uniform jacket, and the oversized hood fits over a naval cap. The big toggles and long loops can be done up with gloved hands. In the Second World War it was worn on the Arctic convoys to Murmansk, often over a greatcoat.",
+    "sources": [
+      "rmg-duffel-1939",
+      "rmg-duffle-brownbill",
+      "wikipedia-duffel-coat",
+      "cabourn-duffle"
+    ],
+    "confidence": "primary",
+    "note": "RMG gives the over-the-uniform cut, the cross-rank issue and the Murmansk convoy use. The gloved-hand toggles and cap-sized hood come from Wikipedia and Cabourn's journal."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 20,
+    "max_f": 45,
+    "note": "Heavy wool and knee length keep the legs and hips warm, so with a shirt and light sweater it is comfortable around 35-45 °F. Down to about 20 °F you need a thick sweater underneath and a scarf, because the toggle front leaves gaps that let wind in. The wool sheds light rain and snow but soaks through in a long downpour, and it is too hot above about 50 °F."
+  },
+  "components": {
+    "collar": [
+      "bucket-hood"
+    ],
+    "closure": [
+      "toggle-and-loop-closure"
+    ],
+    "pocket": [
+      "patch-pocket"
+    ],
+    "lining": [
+      "unlined"
+    ],
+    "fabric": [
+      "duffel-cloth",
+      "wool-melton",
+      "double-face-check-back"
+    ],
+    "cuff": [
+      "button-sleeve-tab"
+    ],
+    "detail": [
+      "collar-closing-tab"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Early wartime three-toggle coat",
+      "years": "1930s-1940s",
+      "differences": "Three wooden toggles, brass press studs around the edge of the hood for adjusting it, a two-button throat latch and buttoned cuffs. Rare and mainly a museum or collector piece.",
+      "sources": [
+        "rmg-duffel-1939",
+        "blighty-1979-duffel"
+      ],
+      "confidence": "primary",
+      "note": "RMG describes a Redman Bros. coat labelled 1939-40. The dealer says the press studs were dropped as an economy measure.",
+      "short_name": "Three-toggle wartime",
+      "swatch": []
+    },
+    {
+      "name": "Four-toggle Royal Navy issue coat",
+      "years": "1940s-1980s",
+      "differences": "Camel or drab ('beige') wool, unlined, four wooden toggles on rope loops, two open patch pockets, a button tab at each cuff, reinforcement patches on the shoulders, and a hood tightened by a tape and buttons instead of press studs. This is what turns up as genuine surplus, and its plain camel colour is what most 'Monty' reproductions copy.",
+      "sources": [
+        "rmg-duffle-brownbill",
+        "blighty-1979-duffel"
+      ],
+      "confidence": "primary",
+      "short_name": "Four-toggle issue",
+      "swatch": [
+        {
+          "name": "camel",
+          "hex": "#C19A6B",
+          "from_drawing": false
+        },
+        {
+          "name": "beige",
+          "hex": "#CDBF9E",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Civilian Gloverall-style duffle",
+      "years": "1950s-present",
+      "differences": "Lighter wool, often in navy, camel, bottle green or charcoal, with buffalo-horn (now often plastic) toggles on leather straps, flapped patch pockets, a neater hood and, on many, a check pattern woven into the inside face of the cloth instead of a separate lining. Usually shorter than the knee-length navy coat.",
+      "sources": [
+        "wikipedia-duffel-coat",
+        "heddels-duffle",
+        "cabourn-duffle"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s-1960s",
+      "scene": "Surplus coats, students, beatniks and the Aldermaston marches",
+      "text": "After the war, Harold and Freda Morris of the London wholesaler Gloverall sold off Royal Navy surplus, then had new coats made to the same pattern when it ran out. Cheap and warm, the duffle became the coat of British students, trad-jazz fans and beatniks. From 1958 it was so common on the CND 'Ban the Bomb' marches from Aldermaston that the 'duffle-coat wearing beatnik' became shorthand for an anti-nuclear protester.",
+      "sources": [
+        "rmg-duffel-1939",
+        "gloverall-heritage",
+        "priestley-history-1714-2010",
+        "wikipedia-duffel-coat",
+        "nam-duffle-1944"
+      ],
+      "confidence": "secondary",
+      "note": "Gloverall dates its start to 1951. The National Army Museum and Heddels say Gloverall began making its own coats in 1953; Wikipedia says 1954.",
+      "who": "Students, beatniks, Aldermaston marchers",
+      "short": "Gloverall sold the navy's surplus; from 1958 it marked the anti-nuclear marcher."
+    },
+    {
+      "decades": "1950s",
+      "scene": "The Cruel Sea and Paddington Bear",
+      "text": "War films kept the coat in view. The Cruel Sea (1953) put convoy officers in duffles, and Field Marshal Montgomery's wartime habit of wearing one gave it the nickname 'Monty' (in Italy, Greece and the Netherlands it is still simply called a 'Montgomery'). In 1958 Michael Bond's first book put Paddington Bear in a duffle coat, and that made it a children's coat as well.",
+      "sources": [
+        "cabourn-duffle",
+        "rmg-duffel-1939",
+        "wikipedia-duffel-coat"
+      ],
+      "confidence": "secondary",
+      "who": "The Cruel Sea, Paddington",
+      "short": "The Cruel Sea (1953) put convoy officers in duffles; Paddington Bear wore one from 1958."
+    },
+    {
+      "decades": "1950s-1980s",
+      "scene": "Ivy League look",
+      "text": "In the US the duffle coat became part of the Ivy League wardrobe, alongside khakis, deck shoes, penny loafers and the oxford button-down. Ralph Lauren later folded it into the preppy look he built from those pieces.",
+      "sources": [
+        "ford-dress-codes"
+      ],
+      "confidence": "secondary",
+      "note": "Ford lists the duffle coat among the 'preppy staples' Lauren distilled from the Ivy League look; he gives no start date for its campus use.",
+      "who": "Ivy League look",
+      "short": "Part of the US Ivy wardrobe with khakis and oxfords; later folded into Ralph Lauren's preppy."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "David Bowie and the Liverpool casuals",
+      "text": "David Bowie wore a duffle coat in The Man Who Fell to Earth (1976), and a still from the film became the cover of his 1977 album Low. Historians of football fashion say that coat fed into the early 'Bowie boy' look of Liverpool football fans, one of the starting points of the casuals.",
+      "sources": [
+        "andersson-dandy",
+        "williams-wagg-football",
+        "heddels-duffle"
+      ],
+      "confidence": "secondary",
+      "who": "Bowie, Liverpool casuals",
+      "short": "Bowie wore one on Low's cover (1977); historians say it fed Liverpool's early 'Bowie boy' look."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Britpop",
+      "text": "Oasis wore duffle coats on the sleeve of their 1995 single 'Roll With It'.",
+      "sources": [
+        "nme-oasis-sleeves"
+      ],
+      "confidence": "secondary",
+      "note": "Sleeve designer Brian Cannon, quoted by NME, confirms the band wore duffle coats for the shoot.",
+      "who": "Britpop",
+      "short": "Oasis wore duffle coats on the sleeve of their 1995 single 'Roll With It'."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "peacoat",
+      "relation": "sibling",
+      "note": "The other heavy wool sailors' coat. The peacoat is short, double-breasted and lapelled; the duffle is long, hooded and closed with toggles, cut to go over the uniform in foul weather.",
+      "sources": [
+        "wikipedia-pea-coat",
+        "wikipedia-duffel-coat",
+        "rmg-duffel-1939"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "peacoat",
+      "how_to_tell_apart": "Look at the front and the head. The peacoat is double-breasted with large buttons and broad lapels, is cut short, and has no hood. The duffle is single-breasted, closes with toggles through loops, and has a large hood.",
+      "sources": [
+        "wikipedia-pea-coat",
+        "wikipedia-duffel-coat"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Double-breasted** with large buttons and broad lapels; short, with no hood.",
+      "tell_component": "double-breasted-front"
+    }
+  ],
+  "notable_makers": [
+    "Gloverall",
+    "Redman Bros.",
+    "John Hammond & Co.",
+    "Remploy"
+  ],
+  "sources": [
+    {
+      "key": "rmg-duffel-1939",
+      "kind": "museum",
+      "title": "Duffel coat, Redman Bros., 1939-40, worn by Edward Ronald Knapp (Royal Museums Greenwich)",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-1204402"
+    },
+    {
+      "key": "rmg-duffle-brownbill",
+      "kind": "museum",
+      "title": "Royal Navy duffle coat, 1944, belonging to Captain H.G.S. Brownbill (Royal Museums Greenwich)",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-250048"
+    },
+    {
+      "key": "nam-duffle-1944",
+      "kind": "museum",
+      "title": "Duffle coat, universal pattern, dated 1944, John Hammond & Co. (National Army Museum, NAM 1992-02-287-1)",
+      "url": "https://collection.nam.ac.uk/detail.php?acc=1992-02-287-1"
+    },
+    {
+      "key": "wikipedia-duffel-coat",
+      "kind": "writeup",
+      "title": "Duffel coat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duffel_coat"
+    },
+    {
+      "key": "gloverall-heritage",
+      "kind": "maker",
+      "title": "Our Heritage: Gloverall Since 1951 (Gloverall)",
+      "url": "https://www.gloverall.com/pages/our-heritage"
+    },
+    {
+      "key": "heddels-duffle",
+      "kind": "writeup",
+      "title": "The history of the duffle coat (Heddels, 2019)",
+      "url": "https://www.heddels.com/?p=128172"
+    },
+    {
+      "key": "cabourn-duffle",
+      "kind": "writeup",
+      "title": "In Depth: Duffle Coats (Nigel Cabourn journal, 2020)",
+      "url": "https://www.cabourn.com/blogs/journal/in-depth-duffle-coats"
+    },
+    {
+      "key": "blighty-1979-duffel",
+      "kind": "retailer",
+      "title": "Original 1970s Royal Navy Duffel Coat, Remploy, contract CT3B/739 (Blighty Militaria)",
+      "url": "https://www.blightymilitaria.com/en-GB/royal-navy-fleet-air-arm/original-1970s-royal-navy-duffel-coat---size-1/prod_52971"
+    },
+    {
+      "key": "priestley-history-1714-2010",
+      "kind": "book",
+      "title": "John Priestley, History of the British Isles 1714-2010 (2011), p. 145",
+      "url": "https://books.google.com/books?id=NNl9AwAAQBAJ&pg=PA145"
+    },
+    {
+      "key": "ford-dress-codes",
+      "kind": "book",
+      "title": "Richard Thompson Ford, Dress Codes: How the Laws of Fashion Made History (2021), p. 342",
+      "url": "https://books.google.com/books?id=Yo0TEAAAQBAJ&pg=PA342"
+    },
+    {
+      "key": "andersson-dandy",
+      "kind": "book",
+      "title": "Peter K. Andersson, The Dandy: A People's History of Sartorial Splendour (2025), p. 267",
+      "url": "https://books.google.com/books?id=nNlZEQAAQBAJ&pg=PA267"
+    },
+    {
+      "key": "williams-wagg-football",
+      "kind": "book",
+      "title": "John Williams and Stephen Wagg (eds.), British Football and Social Change: Getting Into Europe (1991), p. 148",
+      "url": "https://books.google.com/books?id=nIhLAAAAYAAJ&q=%22duffle+coat%22+casuals+Bowie+Low"
+    },
+    {
+      "key": "nme-oasis-sleeves",
+      "kind": "writeup",
+      "title": "Oasis: the stories behind their album and single sleeve art (NME)",
+      "url": "https://www.nme.com/photos/oasis-the-stories-behind-their-cryptic-album-and-single-sleeve-art-1424210"
+    },
+    {
+      "key": "wikipedia-pea-coat",
+      "kind": "writeup",
+      "title": "Pea coat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pea_coat"
+    },
+    {
+      "key": "nunn-fashion-in-costume",
+      "kind": "book",
+      "title": "Joan Nunn, Fashion in Costume 1200-2000, revised edition (2000), p. 212",
+      "url": "https://books.google.com/books?id=IeV3EQAAQBAJ&pg=PA212"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "On the open decks of Royal Navy ships, officers and sailors alike needed something to pull over the uniform when the weather turned foul.[^rmg-duffel-1939] The answer was a roomy hooded coat of duffel, a thick, coarse wool named after the town of Duffel near Antwerp.[^rmg-duffel-1939][^wikipedia-duffel-coat] The hood went over a cap, and the big toggles could be worked in gloves.[^wikipedia-duffel-coat][^cabourn-duffle] Sources disagree on when the navy first issued it, but it was there on the Arctic convoys to Murmansk.[^rmg-duffel-1939][^wikipedia-duffel-coat] Field Marshal Montgomery wore one through the war, and the nickname 'Monty' stuck.[^wikipedia-duffel-coat][^cabourn-duffle]\n\nAfter the war, Harold and Freda Morris of Gloverall sold off the navy's surplus, then had new coats made to the same pattern when it ran out.[^gloverall-heritage][^nam-duffle-1944] Cheap and warm, it became the coat of students and beatniks, and so common on the Aldermaston marches that it came to stand for the anti-nuclear protester.[^priestley-history-1714-2010][^wikipedia-duffel-coat]\n\nThen it kept finding new crowds. Paddington Bear wore one in 1958.[^wikipedia-duffel-coat] In America it joined the Ivy League wardrobe.[^ford-dress-codes] Bowie wore one on the cover of Low, and historians of football fashion trace the early Liverpool casuals partly to that coat.[^andersson-dandy][^williams-wagg-football] Oasis wore them on a hot beach for a 1995 single sleeve.[^nme-oasis-sleeves]",
+    "fit": "Buy it big. The duffle was cut to go over a uniform, and it needs room: the shoulder at or past your own, a straight body that falls from the chest without touching the hips, and enough width to fasten every toggle over a heavy knit without the loops pulling. A slim duffle is the most common mistake. The toggles gape, the hood drags the back of the collar down, and it looks like a school coat that's been outgrown. An oversized one with dropped shoulders works better than a fitted one, as long as the sleeves are shortened to the base of the thumb.\n\nLength matters more than on most coats. Mid-thigh to just above the knee is right: long enough to cover a sport coat and let the big pockets sit where your hands fall. Cut to the hip it turns into a toggle jacket and loses its weight; if you want it cropped, keep it boxy and wide, and wear it with full trousers so the hood doesn't swamp a short body. The hood should be large and lie flat across the shoulders when down. A small, neat hood is the surest sign of a cheap one.",
+    "wearing": "This is a casual coat, and it looks best with soft, heavy clothes under it: a chunky [[crewneck-sweater]] or a [[rugby-shirt]], a [[brooks-brothers-ocbd]], and [[corduroy-trousers]] or [[grey-flannels]]. Jeans and a thick knit work as well. Navy goes with everything; camel has the most character and suits grey and brown; bottle green works too. Black flattens the toggles and pockets into a dark blob, so skip it. Over a [[sport-coat]] or [[navy-blazer]] it works if the coat covers the jacket hem. Over a suit the hood bunches behind a tie and the toggles fight the lapels. Use a [[crombie-coat]] or [[chesterfield-coat]] there.\n\nFootwear wants some weight. Suede [[desert-boot]]s or [[chukka-boot]]s are the best match for napped wool, and [[duck-boot]]s or a chunky-soled boot suit the rougher version. [[penny-loafer]]s with wool socks give the Ivy look but need a trouser with some width. Narrow, cropped trousers and bare ankles make the coat look top-heavy. Wear a scarf: the toggle front leaves gaps, and a scarf tucked under the hood fills them and looks better than a bare neck. On a wet day take a [[trench-coat]] instead; a soaked duffle is heavy for hours.",
+    "keep": [
+      "A big hood in place of a collar, large enough to lie flat when down.",
+      "Toggles through rope or leather loops. Buttons or a zip make it a different coat.",
+      "Thick, stiff wool that holds its shape; thin cloth makes the hood and pockets sag.",
+      "Big patch pockets low on the front.",
+      "A straight, roomy, single-breasted body with no lapels."
+    ],
+    "fine_to_change": [
+      "Colour: navy, camel or bottle green. Black loses the details.",
+      "Horn or wood toggles on leather or rope. Plastic toggles look cheap up close.",
+      "A check-back double-face cloth, which is worth having: warmer, and the hood lining shows.",
+      "Flapped pockets instead of open ones.",
+      "An oversized or cropped cut, if it stays wide and boxy."
+    ],
+    "no_longer": [
+      "Losing the hood for a double-breasted front, lapels and buttons makes it a [[peacoat]].",
+      "A cotton or nylon shell with a zip and padded lining is a parka, closer to an [[n-3b-parka]].",
+      "Keeping the toggles but swapping the hood for a collar and lapels makes it a toggle-front overcoat, not a duffle.",
+      "A slim, fitted body with small toggles is a duffle in name only."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Duffle Coat",
+      "card_line": "A big hooded wool coat that closes with toggles through loops.",
+      "hero_mode": "rings",
+      "origin_short": "Royal Navy foul-weather gear, cut roomy to go over a uniform, with a hood big enough for a cap. It is named for duffel, a coarse wool first woven in Duffel near Antwerp.",
+      "wear_short": "A casual coat. Buy it big, in navy or camel, long enough to cover a jacket, and wear it with chunky knits and corduroy rather than tailoring.",
+      "formality_note": "Fine over a sport coat, but a suit asks for something smarter.",
+      "weather_note": "With a light sweater around 35-45°F; a thick one and scarf to 20°F.",
+      "third_fact_note": "Mid-thigh to just above the knee, long enough to cover a sport coat.",
+      "era_note": "A late 19th-century Royal Navy coat that Gloverall and others make today.",
+      "fit_rule": "Buy it big: every toggle should fasten over a heavy knit without the loops pulling.",
+      "wearing_rule": "Soft, heavy clothes under it, like a chunky sweater and cords, and suede boots below.",
+      "buying_rule": "Navy, camel or bottle green, it wants a big hood, toggles through loops, thick wool and big low patch pockets.",
+      "signature": "**Toggles through loops** and a big hood in place of a collar.",
+      "anatomy": [
+        {
+          "component_id": "bucket-hood",
+          "label": "Big hood",
+          "note": "Goes over a naval cap and lies flat when down. A small, neat hood marks a cheap coat."
+        },
+        {
+          "component_id": "toggle-and-loop-closure",
+          "label": "Toggles on loops",
+          "note": "Big enough to work in gloves. Horn or wood; plastic looks cheap up close."
+        },
+        {
+          "component_id": "collar-closing-tab",
+          "label": "Throat tab",
+          "note": "Buttons across the throat; folds back out of the way when not in use."
+        },
+        {
+          "component_id": "button-sleeve-tab",
+          "label": "Cuff tabs",
+          "note": "A button tab at each cuff tightens the sleeve around a glove or wrist."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "double-face-check-back",
+          "label": "Check-back wool",
+          "note": "A check woven into the inside face. Worth having: warmer, and the hood lining shows."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Toggles close over a knit",
+          "component_id": "toggle-and-loop-closure"
+        },
+        {
+          "label": "Shoulder at or past yours",
+          "at": {
+            "view": 0,
+            "point": [
+              185,
+              215
+            ]
+          }
+        },
+        {
+          "label": "Hood lies flat when down",
+          "component_id": "bucket-hood"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A chunky [[crewneck-sweater]] or [[rugby-shirt]], or a [[brooks-brothers-ocbd]]; a [[sport-coat]] or [[navy-blazer]] if the coat covers its hem.",
+          "avoid": "A suit: the hood bunches behind a tie. Wear a [[crombie-coat]] or [[chesterfield-coat]] there."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[corduroy-trousers]] or [[grey-flannels]]; jeans with a thick knit.",
+          "avoid": "Narrow, cropped trousers and bare ankles, which make the coat top-heavy."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Suede [[desert-boot]]s or [[chukka-boot]]s; [[duck-boot]]s for the rougher version; [[penny-loafer]]s and wool socks for the Ivy look.",
+          "avoid": "Loafers under a narrow trouser."
+        },
+        {
+          "slot": "Colour",
+          "works": "Navy; camel with grey and brown; bottle green.",
+          "avoid": "Black, which flattens the toggles and pockets into a dark blob."
+        },
+        {
+          "slot": "Scarf",
+          "works": "Tucked under the hood, it fills the gaps in the toggle front.",
+          "avoid": "A bare neck."
+        }
+      ],
+      "outfit": [
+        "crewneck-sweater",
+        "corduroy-trousers",
+        "desert-boot"
+      ],
+      "variants_tell": "Wartime coats went from three toggles to four, and civilian ones have flapped pockets.",
+      "timeline_origin": {
+        "who": "Royal Navy",
+        "short": "Issues hooded duffel coats as foul-weather gear, for officers and sailors alike."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Buy it big; a slim one looks outgrown."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "army-khaki-chinos",
+      "note": "Ivy League dressers in the US from the 1950s, and the preppy look Ralph Lauren built from them: Ford lists the duffle coat with the khaki trouser among the Ivy pieces Lauren distilled.",
+      "sources": [
+        "ford-dress-codes"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "brooks-brothers-ocbd",
+      "note": "Ivy League dressers in the US from the 1950s, and the preppy look Ralph Lauren built from them: Ford lists the duffle coat with the oxford cloth button-down shirt among the Ivy pieces Lauren distilled.",
+      "sources": [
+        "ford-dress-codes"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "penny-loafer",
+      "note": "Ivy League dressers in the US from the 1950s, and the preppy look Ralph Lauren built from them: Ford lists the duffle coat with the penny loafer among the Ivy pieces Lauren distilled.",
+      "sources": [
+        "ford-dress-codes"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "corduroy-trousers",
+      "note": "British beatniks of the late 1950s: Joan Nunn describes the 'beatnik' style as corduroy trousers, sandals and beards for the boys and duffle coats and untidy hair for both.",
+      "sources": [
+        "nunn-fashion-in-costume"
+      ],
+      "confidence": "secondary"
+    }
+  ]
+}

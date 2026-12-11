@@ -1,0 +1,43 @@
+{
+  "garment_id": "navy-issue-t-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:37:37+00:00",
+  "seconds": 45.1,
+  "usage": {
+    "prompt": 682,
+    "output": 1363,
+    "thinking": 3556
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[2] Japanese heavyweight reproductions",
+      "verdict": "contradicted",
+      "finding": "Maker pages confirm these brands reproduce seamless tubular WWII military undershirts, but contradict the blanket 'Japanese heavyweight and boxy' characterization. Buzz Rickson's BR78960 (Toyo Enterprise) does come in a sturdier, ~7 oz tubular knit sold in a facsimile government-issue packet, whereas Mister Freedom's Skivvy is made in California in a mid-weight, trim athletic fit, The Real McCoy's Summer Cotton Undershirt is one of its lightest-weight tees, and Warehouse's Lot 4091 uses a lighter 16-count yarn than its standard tee.",
+      "suggested_text": "Japanese repro makers such as Buzz Rickson's, The Real McCoy's and Warehouse (alongside US-made Mister Freedom) reproduce WWII issue undershirts in seamless tubular cotton. Weight and cut vary by maker: Buzz Rickson's BR78960 is a sturdier, boxier ~7 oz loopwheel tee sold in a facsimile government-issue paper packet, whereas The Real McCoy's Summer Cotton Undershirt, Warehouse's 16-count Lot 4091 Skivvy and Mister Freedom's California-made Skivvy stay closer to the lighter or mid-weight, trimmer originals.",
+      "evidence": [
+        {
+          "title": "Lot No. BR78960 / BUZZ RICKSON'S PACKAGE T-SHIRT GOVERNMENT ISSUE",
+          "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000974/",
+          "kind": "maker",
+          "says": "Official Toyo Enterprise listing describing BR78960 as a WWII US military cotton undershirt reproduction knitted from 20-count combed yarn with two-needle stitching and nostalgic packaging reminiscent of period government-issue packets."
+        },
+        {
+          "title": "Skivvy T-Shirt - White – Mister Freedom®",
+          "url": "https://misterfreedom.com/products/skivvy-t-shirt-white",
+          "kind": "maker",
+          "says": "States the Skivvy T-Shirt is produced in California, USA from domestically milled mid-weight tubular cotton jersey (no side seams), drafted from a 1940s US military G.I. undershirt in a fitted, trim athletic cut."
+        },
+        {
+          "title": "UNDERSHIRTS, COTTON, SUMMER - The Real McCoy's",
+          "url": "https://therealmccoys.com/products/undershirts-cotton-summer-1",
+          "kind": "maker",
+          "says": "Describes The Real McCoy's WWII Pacific-inspired Summer Cotton Undershirt as 'One of the lightest weight tees The Real McCoy's produce.'"
+        }
+      ]
+    }
+  ]
+}

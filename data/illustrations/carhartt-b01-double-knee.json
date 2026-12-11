@@ -1,0 +1,739 @@
+{
+  "garment_id": "carhartt-b01-double-knee",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "On each front double-knee panel, show the bottom edge as an open edge (a knee-pad slot): draw the lower edge of the panel as a slightly separated hem line not stitched down, so the opening between the two layers is visible. Keep everything else exactly the same."
+  ],
+  "status": "approved",
+  "notes": "checked: zip fly, slant pockets, rivets, back patch pockets, rule pocket wearer's right, hammer loop wearer's left, double knee with open bottom edge for knee pads, belt loops, triple stitching, straight leg.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9976
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          125,
+          69,
+          439,
+          931
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          561,
+          69,
+          875,
+          931
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Top-stitched J-seam fly closure at centre front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              279,
+              143,
+              310,
+              290
+            ],
+            "marker": [
+              294,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              214,
+              131,
+              374,
+              302
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled front hip pocket openings on both sides.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              355,
+              135,
+              414,
+              265
+            ],
+            "marker": [
+              385,
+              198
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              304,
+              115,
+              464,
+              285
+            ],
+            "crop_garment": 0.684
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of open-top pentagonal patch pockets on the back seat.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              599,
+              187,
+              694,
+              329
+            ],
+            "marker": [
+              646,
+              256
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              560,
+              166,
+              733,
+              350
+            ],
+            "crop_garment": 0.877
+          }
+        ]
+      },
+      {
+        "id": "rule-pocket",
+        "kind": "pocket",
+        "label": "Rule pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow side utility pocket sewn onto the outer right back leg.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              804,
+              304,
+              862,
+              480
+            ],
+            "marker": [
+              834,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              753,
+              308,
+              913,
+              479
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "Stiff, heavy tan cotton duck fabric texture and creasing throughout.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              735,
+              248,
+              875
+            ],
+            "marker": [
+              200,
+              805
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              115,
+              714,
+              285,
+              896
+            ],
+            "crop_garment": 0.743
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Five stitched belt loops spaced around the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              227,
+              105,
+              240,
+              156
+            ],
+            "marker": [
+              233,
+              130
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              154,
+              43,
+              314,
+              213
+            ],
+            "crop_garment": 0.736
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              711,
+              84,
+              725,
+              139
+            ],
+            "marker": [
+              718,
+              112
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              638,
+              29,
+              798,
+              200
+            ],
+            "crop_garment": 0.677
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Long vertical rise from crotch seam up to waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              225,
+              82,
+              340,
+              358
+            ],
+            "marker": [
+              281,
+              320
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              133,
+              61,
+              432,
+              379
+            ],
+            "crop_garment": 0.82,
+            "crop_shared_with": [
+              "flat-front"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth upper front panels below the waistband with no pleats.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              140,
+              385,
+              290
+            ],
+            "marker": [
+              225,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              144,
+              70,
+              416,
+              361
+            ],
+            "crop_garment": 0.909,
+            "crop_shared_with": [
+              "high-rise"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Consistent leg width running straight from knee to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              300,
+              480,
+              429,
+              916
+            ],
+            "marker": [
+              365,
+              810
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              197,
+              517,
+              532,
+              874
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under trouser hems finished with a single stitch line.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              135,
+              892,
+              259,
+              917
+            ],
+            "marker": [
+              197,
+              905
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              117,
+              788,
+              277,
+              958
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              571,
+              892,
+              695,
+              917
+            ],
+            "marker": [
+              633,
+              905
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              553,
+              788,
+              713,
+              958
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "double-knee",
+        "kind": "detail",
+        "label": "Double knee",
+        "visible": true,
+        "status": "local",
+        "reason": "Large second-layer reinforcement panels sewn across both front knees.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              326,
+              259,
+              725
+            ],
+            "marker": [
+              195,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              50,
+              356,
+              357,
+              684
+            ],
+            "crop_garment": 0.642
+          }
+        ]
+      },
+      {
+        "id": "knee-pad-openings",
+        "kind": "detail",
+        "label": "Knee-pad openings",
+        "visible": true,
+        "status": "local",
+        "reason": "Open, separated bottom edge on each double-knee panel forming a knee-pad slot.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              324,
+              695,
+              422,
+              725
+            ],
+            "marker": [
+              373,
+              713
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              293,
+              625,
+              453,
+              795
+            ],
+            "crop_garment": 0.804
+          }
+        ]
+      },
+      {
+        "id": "hammer-loop",
+        "kind": "detail",
+        "label": "Hammer loop",
+        "visible": true,
+        "status": "local",
+        "reason": "Horizontal fabric loop sewn onto the outer left back leg.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              571,
+              303,
+              624,
+              362
+            ],
+            "marker": [
+              592,
+              346
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              518,
+              247,
+              678,
+              418
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": true,
+        "status": "global",
+        "reason": "Parallel multi-row stitching reinforcing the main leg and seat seams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              300,
+              730,
+              317,
+              885
+            ],
+            "marker": [
+              309,
+              808
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              228,
+              722,
+              388,
+              893
+            ],
+            "crop_garment": 0.745
+          }
+        ]
+      },
+      {
+        "id": "rivets",
+        "kind": "detail",
+        "label": "Copper rivets",
+        "visible": true,
+        "status": "local",
+        "reason": "Small round metal rivets reinforcing pocket and double-knee corners.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              423,
+              319,
+              437
+            ],
+            "marker": [
+              312,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 12,
+            "crop": [
+              232,
+              345,
+              392,
+              515
+            ],
+            "crop_garment": 0.918
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              741,
+              196,
+              754,
+              210
+            ],
+            "marker": [
+              747,
+              203
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "crop": [
+              668,
+              118,
+              828,
+              288
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "painter-pants",
+        "tells": []
+      },
+      {
+        "garment_id": "dickies-874",
+        "tells": [
+          {
+            "feature": "second panel over each knee",
+            "component_id": "double-knee",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              326,
+              259,
+              725
+            ],
+            "marker": [
+              195,
+              520
+            ],
+            "crop": [
+              50,
+              356,
+              357,
+              684
+            ],
+            "crop_garment": 0.642
+          },
+          {
+            "feature": "tool pocket on the leg",
+            "component_id": "rule-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              804,
+              304,
+              862,
+              480
+            ],
+            "marker": [
+              834,
+              425
+            ],
+            "crop": [
+              753,
+              308,
+              913,
+              479
+            ],
+            "crop_garment": 0.673
+          },
+          {
+            "feature": "hammer loop on the leg",
+            "component_id": "hammer-loop",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              571,
+              303,
+              624,
+              362
+            ],
+            "marker": [
+              592,
+              346
+            ],
+            "crop": [
+              518,
+              247,
+              678,
+              418
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 84.3,
+      "usage": {
+        "prompt": 4381,
+        "output": 1497,
+        "thinking": 11786
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in stiff cotton duck in Carhartt Brown, worn and faded: a washed-out, softened mid brown rather than new orange-bright brown. Both legs, waistband, belt loops, the second-layer knee panels, back pockets, tool and rule pockets and the hammer loop all the same faded brown duck. The inside of the knee-pad openings and of the waistband in the same brown, slightly darker in shadow. Rivets and the fly button as drawn, neutral metal.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black, or brown that has faded."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "New brown duck is orange-bright and board-stiff and looks borrowed from a building site"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Main colours Carhartt Brown and Black."
+      },
+      {
+        "field": "summary",
+        "quote": "Loose, straight-legged work trousers in stiff 12 oz cotton duck"
+      },
+      {
+        "field": "designed_for.text",
+        "quote": "sold the Carhartt brown duck dungaree"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Faded, washed or garment-dyed finishes; they usually look better than new duck"
+      }
+    ]
+  }
+}

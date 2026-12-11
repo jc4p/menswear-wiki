@@ -1,0 +1,69 @@
+{
+  "garment_id": "chesterfield-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:13:51+00:00",
+  "seconds": 82.5,
+  "usage": {
+    "prompt": 1099,
+    "output": 2913,
+    "thinking": 4806
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Standard dress-history references—including Cumming, Cunnington & Cunnington's The Dictionary of Fashion History and Lydia Edwards' How to Read a Suit—credit the 1840s Chesterfield overcoat to George Stanhope, 6th Earl of Chesterfield (1805–1866), a fashion leader of the 1830s and 1840s. Academic dress history (Taylor & Francis, 2022, citing 1900 tailoring manuals) likewise confirms that from the 1840s the Chesterfield was cut without a horizontal waist seam specifically to be worn over an undercoat, distinguishing it from earlier waist-seamed frock overcoats.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Dictionary of Fashion History (Second Edition) — Valerie Cumming, C. W. Cunnington & P. E. Cunnington",
+          "url": "https://dokumen.pub/the-dictionary-of-fashion-history-second-edition-9781474269728-9781472577696-9781472577702.html",
+          "kind": "book",
+          "says": "Defines the Chesterfield (1840 onwards) as an overcoat named after the 6th Earl of Chesterfield (1805–1866), a leader of fashion in the 1830s and 1840s, single- or double-breasted, with a short back vent and centre back seam but no seam at the waist."
+        },
+        {
+          "title": "How to Read a Suit: A Guide to Changing Men's Fashion from the 17th to the 20th Century — Lydia Edwards",
+          "url": "https://dokumen.pub/how-to-read-a-suit-a-guide-to-changing-mens-fashion-from-the-17th-to-the-20th-century-9781350071162-9781350071209-9781350071193-9781350071179.html",
+          "kind": "book",
+          "says": "Glossary entry identifies the Chesterfield as a full-length, tailored overcoat named after George Stanhope, 6th Earl of Chesterfield."
+        },
+        {
+          "title": "The Ladies Ulster in the 1870s and 1880s: From 'Eccentric-Looking' to 'Beau Ideal' — Taylor & Francis",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14759756.2022.2084317",
+          "kind": "writeup",
+          "says": "Notes that the Chesterfield was a popular overcoat from the 1840s, single- or double-breasted, worn 'over the undercoat' and cut without a waist seam."
+        }
+      ]
+    },
+    {
+      "field": "often_confused_with[2] crombie-coat",
+      "verdict": "supported",
+      "finding": "Reference dictionaries and British press confirm that 'Crombie' is originally the trademark of Scottish woollen mill J. & J. Crombie Ltd. (est. 1805), whose name became a generic British term for a single-breasted, fly-front Chesterfield-cut wool overcoat—with or without a velvet collar. British journalism (The Guardian, The Independent) and subcultural histories (George Marshall's Spirit of '69) document its iconic adoption by late-1960s skinheads and early-1970s suedeheads (as well as mods), typically in dark navy, black, or charcoal and often accessorised with a coloured silk handkerchief in the breast pocket.",
+      "suggested_text": "Often you can't tell: 'Crombie' is originally the trademark of Scottish woollen mill J. & J. Crombie Ltd., whose name became a generic British term for a single-breasted, fly-front Chesterfield-cut overcoat (with or without a velvet collar). In British street style—especially the late-1960s skinhead, early-1970s suedehead, and mod traditions—'Crombie' usually means a slim black, navy, or charcoal fly-front coat, often worn with a coloured silk handkerchief in the breast pocket; 'Chesterfield' is the general tailoring name for the style, including double-breasted versions.",
+      "evidence": [
+        {
+          "title": "Word List: Coats and cloaks — Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/us/word-lists/coat-coats-and-cloaks",
+          "kind": "book",
+          "says": "Lists 'Crombie' as a trademark alongside 'chesterfield', defined as a man's knee-length overcoat usually with a fly front and velvet collar."
+        },
+        {
+          "title": "Skinheads: a photogenic, extremist corner of British youth culture — The Guardian",
+          "url": "https://www.theguardian.com/artanddesign/2014/aug/19/skinheads-derek-ridgers-portraits-street-photography-70s-80s-youth-culture",
+          "kind": "writeup",
+          "says": "Describes the late-1960s post-Mod skinhead look as defined by sartorial details including 'Crombie, Ben Sherman, cropped jeans, brogues, red socks and matching handkerchief'."
+        },
+        {
+          "title": "Scene it all before: Why high fashion still can't resist the indie music look — The Independent",
+          "url": "https://www.independent.co.uk/life-style/fashion/features/scene-it-all-before-why-high-fashion-still-can-t-resist-the-indie-music-look-8884215.html",
+          "kind": "writeup",
+          "says": "Refers to 'the classic velvet-collared Crombie, a skinhead and suedehead stalwart'."
+        }
+      ]
+    }
+  ]
+}

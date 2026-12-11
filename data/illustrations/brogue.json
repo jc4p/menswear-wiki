@@ -1,0 +1,883 @@
+{
+  "garment_id": "brogue",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: full brogue W wingtip with wings running back, toe medallion, pinked and perforated edges, closed (oxford) lacing, leather sole with stacked heel",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9976
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side",
+        "box": [
+          85,
+          302,
+          587,
+          701
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          646,
+          50,
+          842,
+          951
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / shell-cordovan apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              345,
+              415,
+              460,
+              495
+            ],
+            "marker": [
+              405,
+              455
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              322,
+              341,
+              482,
+              569
+            ],
+            "crop_garment": 0.893,
+            "crop_shared_with": [
+              "shell-cordovan"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "shell-cordovan"
+        ]
+      },
+      {
+        "id": "pebble-grain-leather",
+        "kind": "fabric",
+        "label": "Pebble-grain leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth leather drawn without embossed pebble-grain texture",
+        "placements": []
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth leather drawn rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "shell-cordovan",
+        "kind": "fabric",
+        "label": "Shell cordovan",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / shell-cordovan apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              345,
+              415,
+              460,
+              495
+            ],
+            "marker": [
+              405,
+              455
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              322,
+              341,
+              482,
+              569
+            ],
+            "crop_garment": 0.893,
+            "crop_shared_with": [
+              "calfskin-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "calfskin-leather"
+        ]
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched leather welt strip visible along the sole perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              175,
+              626,
+              305,
+              665
+            ],
+            "marker": [
+              225,
+              648
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              94,
+              567,
+              578,
+              663
+            ],
+            "refined": true,
+            "crop": [
+              160,
+              532,
+              320,
+              759
+            ],
+            "crop_garment": 0.642
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              695,
+              892,
+              780,
+              936
+            ],
+            "marker": [
+              737,
+              919
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              654,
+              545,
+              833,
+              935
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              753,
+              818,
+              981
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick leather outsole edge visible along the bottom in side view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              255,
+              636,
+              375,
+              686
+            ],
+            "marker": [
+              320,
+              670
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              93,
+              585,
+              449,
+              686
+            ],
+            "refined": true,
+            "crop": [
+              235,
+              537,
+              395,
+              764
+            ],
+            "crop_garment": 0.615
+          }
+        ]
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "horizontally layered leather heel stack with dark rubber top lift",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              425,
+              586,
+              579,
+              685
+            ],
+            "marker": [
+              515,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              412,
+              507,
+              592,
+              764
+            ],
+            "crop_garment": 0.599
+          }
+        ]
+      },
+      {
+        "id": "wingtip-toe",
+        "kind": "toe",
+        "label": "Wingtip toe",
+        "visible": true,
+        "status": "local",
+        "reason": "W-shaped wingtip toe cap extending back along both sides",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              103,
+              484,
+              380,
+              646
+            ],
+            "marker": [
+              210,
+              590
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              119,
+              386,
+              370,
+              744
+            ],
+            "crop_garment": 0.605
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              662,
+              545,
+              824,
+              912
+            ],
+            "marker": [
+              737,
+              710
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              626,
+              558,
+              860,
+              892
+            ],
+            "crop_garment": 0.659
+          }
+        ]
+      },
+      {
+        "id": "cap-toe",
+        "kind": "toe",
+        "label": "Cap toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "shoe has a W-shaped wingtip toe cap rather than a straight cap toe",
+        "placements": []
+      },
+      {
+        "id": "closed-lacing",
+        "kind": "lacing",
+        "label": "Closed lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "eyelet facings sewn under the vamp meeting in a closed V at the bottom",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              278,
+              328,
+              369,
+              464
+            ],
+            "marker": [
+              318,
+              395
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              265,
+              325,
+              385,
+              470
+            ],
+            "refined": true,
+            "crop": [
+              244,
+              289,
+              404,
+              516
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              709,
+              395,
+              766,
+              578
+            ],
+            "marker": [
+              737,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              695,
+              375,
+              780,
+              586
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              373,
+              818,
+              600
+            ],
+            "crop_garment": 0.922
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "shoe has closed oxford lacing rather than open derby lacing",
+        "placements": []
+      },
+      {
+        "id": "broguing",
+        "kind": "detail",
+        "label": "Broguing",
+        "visible": true,
+        "status": "local",
+        "reason": "decorative punched hole patterns along seams and medallion rosette on toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              256,
+              448,
+              440,
+              602
+            ],
+            "marker": [
+              330,
+              516
+            ],
+            "primary": false,
+            "count_in_view": 5,
+            "crop": [
+              228,
+              355,
+              468,
+              695
+            ],
+            "crop_garment": 0.814
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              684,
+              768,
+              794,
+              894
+            ],
+            "marker": [
+              737,
+              828
+            ],
+            "primary": true,
+            "count_in_view": 5,
+            "crop": [
+              659,
+              717,
+              819,
+              945
+            ],
+            "crop_garment": 0.738
+          }
+        ]
+      },
+      {
+        "id": "pinked-edges",
+        "kind": "detail",
+        "label": "Pinked edges",
+        "visible": true,
+        "status": "local",
+        "reason": "small zigzag pinked edges cut along the upper leather panels",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              466,
+              450,
+              548,
+              502
+            ],
+            "marker": [
+              500,
+              474
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "box_first_pass": [
+              445,
+              425,
+              560,
+              595
+            ],
+            "refined": true,
+            "crop": [
+              427,
+              362,
+              587,
+              590
+            ],
+            "crop_garment": 0.833
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              682,
+              554,
+              745,
+              595
+            ],
+            "marker": [
+              700,
+              578
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "box_first_pass": [
+              670,
+              520,
+              806,
+              594
+            ],
+            "refined": true,
+            "crop": [
+              634,
+              461,
+              794,
+              688
+            ],
+            "crop_garment": 0.82
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "tan leather interior lining and insole visible inside the opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              395,
+              345,
+              556,
+              424
+            ],
+            "marker": [
+              470,
+              405
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              397,
+              292,
+              557,
+              519
+            ],
+            "crop_garment": 0.608
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              690,
+              76,
+              788,
+              355
+            ],
+            "marker": [
+              738,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              650,
+              93,
+              828,
+              347
+            ],
+            "crop_garment": 0.685
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "oxford-shoe",
+        "tells": [
+          {
+            "feature": "rows of punched brogue holes along the seams",
+            "component_id": "broguing",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              256,
+              448,
+              440,
+              602
+            ],
+            "marker": [
+              330,
+              516
+            ],
+            "crop": [
+              228,
+              355,
+              468,
+              695
+            ],
+            "crop_garment": 0.814,
+            "crop_shared_with": [
+              "saddle-shoe/punched broguing along the side seam panels",
+              "derby-shoe/punched brogue holes along the leather edges"
+            ]
+          },
+          {
+            "feature": "zigzag pinked leather edges",
+            "component_id": "pinked-edges",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              445,
+              425,
+              560,
+              595
+            ],
+            "marker": [
+              500,
+              474
+            ],
+            "crop": [
+              422,
+              396,
+              582,
+              624
+            ],
+            "crop_garment": 0.959,
+            "crop_shared_with": [
+              "derby-shoe/zigzag pinked leather edges"
+            ]
+          },
+          {
+            "feature": "W-shaped wingtip toe cap with punched medallion",
+            "component_id": "wingtip-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              662,
+              545,
+              824,
+              912
+            ],
+            "marker": [
+              737,
+              710
+            ],
+            "crop": [
+              626,
+              558,
+              860,
+              892
+            ],
+            "crop_garment": 0.659,
+            "crop_shared_with": [
+              "saddle-shoe/punched wingtip toe cap extending back along the sides",
+              "derby-shoe/W-shaped wingtip toe cap"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "spectator-shoe",
+        "tells": []
+      },
+      {
+        "garment_id": "saddle-shoe",
+        "tells": [
+          {
+            "feature": "punched wingtip toe cap extending back along the sides",
+            "component_id": "wingtip-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              662,
+              545,
+              824,
+              912
+            ],
+            "marker": [
+              737,
+              710
+            ],
+            "crop": [
+              626,
+              558,
+              860,
+              892
+            ],
+            "crop_garment": 0.659,
+            "crop_shared_with": [
+              "oxford-shoe/W-shaped wingtip toe cap with punched medallion",
+              "derby-shoe/W-shaped wingtip toe cap"
+            ]
+          },
+          {
+            "feature": "punched broguing along the side seam panels",
+            "component_id": "broguing",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              256,
+              448,
+              440,
+              602
+            ],
+            "marker": [
+              330,
+              516
+            ],
+            "crop": [
+              228,
+              355,
+              468,
+              695
+            ],
+            "crop_garment": 0.814,
+            "crop_shared_with": [
+              "oxford-shoe/rows of punched brogue holes along the seams",
+              "derby-shoe/punched brogue holes along the leather edges"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "derby-shoe",
+        "tells": [
+          {
+            "feature": "punched brogue holes along the leather edges",
+            "component_id": "broguing",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              256,
+              448,
+              440,
+              602
+            ],
+            "marker": [
+              330,
+              516
+            ],
+            "crop": [
+              228,
+              355,
+              468,
+              695
+            ],
+            "crop_garment": 0.814,
+            "crop_shared_with": [
+              "oxford-shoe/rows of punched brogue holes along the seams",
+              "saddle-shoe/punched broguing along the side seam panels"
+            ]
+          },
+          {
+            "feature": "zigzag pinked leather edges",
+            "component_id": "pinked-edges",
+            "view": 0,
+            "view_name": "side",
+            "box": [
+              445,
+              425,
+              560,
+              595
+            ],
+            "marker": [
+              500,
+              474
+            ],
+            "crop": [
+              422,
+              396,
+              582,
+              624
+            ],
+            "crop_garment": 0.959,
+            "crop_shared_with": [
+              "oxford-shoe/zigzag pinked leather edges"
+            ]
+          },
+          {
+            "feature": "W-shaped wingtip toe cap",
+            "component_id": "wingtip-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              662,
+              545,
+              824,
+              912
+            ],
+            "marker": [
+              737,
+              710
+            ],
+            "crop": [
+              626,
+              558,
+              860,
+              892
+            ],
+            "crop_garment": 0.659,
+            "crop_shared_with": [
+              "oxford-shoe/W-shaped wingtip toe cap with punched medallion",
+              "saddle-shoe/punched wingtip toe cap extending back along the sides"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 125.9,
+      "usage": {
+        "prompt": 4609,
+        "output": 1657,
+        "thinking": 15857
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown calf leather over the whole upper: the winged toe cap, vamp, quarters, heel counter and eyestays all the same dark brown. The punched holes, toe medallion and pinked edges follow the lines already in the drawing, in the same dark brown with no contrast colour; keep them even and regular. Leather sole edge and stacked leather heel in natural leather tone. The leather lining shows only inside the opening, natural leather, never on the outside. Laces and eyelets as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "The best first pair is a dark brown full brogue"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "The best first pair is a dark brown full brogue in calf or suede"
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      },
+      {
+        "field": "components.heel[0]",
+        "quote": "stacked-leather-heel"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "leather-lining"
+      }
+    ]
+  }
+}

@@ -1,0 +1,645 @@
+{
+  "garment_id": "sport-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the two small narrow rectangles on the side seams at hip level (one on each side, just above the sleeve cuffs); leave everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "1 edit: removed stray side-seam rectangles on back. checked: SB 2-button, notch lapels, flap hip pockets, welt breast pocket, centre vent, leather elbow patches (hatched) on back view, working sleeve buttons",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          52,
+          61,
+          482,
+          940
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          519,
+          61,
+          946,
+          940
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "standard collar and lapels meeting at a V-shaped notch on front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              160,
+              349,
+              560
+            ],
+            "marker": [
+              316,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              258,
+              112,
+              350,
+              530
+            ],
+            "refined": true,
+            "crop": [
+              182,
+              173,
+              423,
+              517
+            ],
+            "crop_garment": 0.991
+          }
+        ]
+      },
+      {
+        "id": "two-button-front",
+        "kind": "closure",
+        "label": "Two-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "single-breasted front closure with two buttons, top one fastened",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              544,
+              289,
+              698
+            ],
+            "marker": [
+              269,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              507,
+              348,
+              735
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "three-roll-two",
+        "kind": "closure",
+        "label": "3-roll-2 front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front closure has two buttons rather than three",
+        "placements": []
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "single vertical slit up the middle of the back hem",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              708,
+              708,
+              742,
+              926
+            ],
+            "marker": [
+              731,
+              820
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              645,
+              703,
+              805,
+              931
+            ],
+            "crop_garment": 0.955
+          }
+        ]
+      },
+      {
+        "id": "side-vents",
+        "kind": "vent",
+        "label": "Side vents",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "back hem has a single centre vent instead of side vents",
+        "placements": []
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "softly sloping unpadded shoulder line visible in front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              114,
+              118,
+              206,
+              225
+            ],
+            "marker": [
+              162,
+              158
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              90,
+              67,
+              250,
+              295
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              580,
+              118,
+              672,
+              225
+            ],
+            "marker": [
+              630,
+              158
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              556,
+              67,
+              716,
+              295
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of horizontal hip pockets with stitched flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              323,
+              650,
+              393,
+              723
+            ],
+            "marker": [
+              358,
+              687
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              278,
+              573,
+              438,
+              800
+            ],
+            "crop_garment": 0.923
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hip pockets have flaps rather than open patch construction",
+        "placements": []
+      },
+      {
+        "id": "hacking-pockets",
+        "kind": "pocket",
+        "label": "Hacking pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hip pockets are level rather than steeply slanted",
+        "placements": []
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "straight stitched welt pocket on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              331,
+              373,
+              380
+            ],
+            "marker": [
+              342,
+              355
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              260,
+              242,
+              420,
+              469
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "full-canvas",
+        "kind": "construction",
+        "label": "Full canvas",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal canvas construction is not visible from exterior views",
+        "placements": []
+      },
+      {
+        "id": "half-canvas",
+        "kind": "construction",
+        "label": "Half canvas",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal canvas construction is not visible from exterior views",
+        "placements": []
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": true,
+        "status": "global",
+        "reason": "textured brown woollen cloth shown across the coloured drawing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              290,
+              226,
+              460
+            ],
+            "marker": [
+              189,
+              375
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              109,
+              261,
+              269,
+              489
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "herringbone",
+        "kind": "pattern",
+        "label": "Herringbone",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "fabric is plain textured cloth with no herringbone pattern",
+        "placements": []
+      },
+      {
+        "id": "houndstooth",
+        "kind": "pattern",
+        "label": "Houndstooth",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "fabric is plain textured cloth with no houndstooth check",
+        "placements": []
+      },
+      {
+        "id": "glen-check",
+        "kind": "pattern",
+        "label": "Glen check",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "fabric is plain textured cloth with no glen check pattern",
+        "placements": []
+      },
+      {
+        "id": "windowpane-check",
+        "kind": "pattern",
+        "label": "Windowpane check",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "fabric is plain textured cloth with no windowpane check",
+        "placements": []
+      },
+      {
+        "id": "working-sleeve-buttons",
+        "kind": "cuff",
+        "label": "Working sleeve buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "four cuff buttons with stitched buttonholes shown at the sleeve vents",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              534,
+              759,
+              557,
+              837
+            ],
+            "marker": [
+              546,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              487,
+              674,
+              647,
+              901
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              58,
+              757,
+              69,
+              837
+            ],
+            "marker": [
+              63,
+              797
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              17,
+              662,
+              177,
+              890
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "leather-elbow-patches",
+        "kind": "detail",
+        "label": "Leather elbow patches",
+        "visible": true,
+        "status": "local",
+        "reason": "oval textured patches sewn onto the elbows in the back view",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              543,
+              488,
+              599,
+              646
+            ],
+            "marker": [
+              571,
+              567
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              491,
+              453,
+              651,
+              681
+            ],
+            "crop_garment": 0.644
+          }
+        ]
+      },
+      {
+        "id": "leather-buttons",
+        "kind": "detail",
+        "label": "Plaited leather buttons",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "buttons are plain rimmed buttons without plaited leather weave",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "navy-blazer",
+        "tells": []
+      },
+      {
+        "garment_id": "hacking-jacket",
+        "tells": [
+          {
+            "feature": "level flap pockets instead of steeply slanted riding pockets",
+            "component_id": "flap-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              323,
+              650,
+              393,
+              723
+            ],
+            "marker": [
+              358,
+              687
+            ],
+            "crop": [
+              278,
+              573,
+              438,
+              800
+            ],
+            "crop_garment": 0.923
+          },
+          {
+            "feature": "standard-length centre vent rather than a long riding vent",
+            "component_id": "centre-vent",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              708,
+              708,
+              742,
+              926
+            ],
+            "marker": [
+              731,
+              820
+            ],
+            "crop": [
+              645,
+              703,
+              805,
+              931
+            ],
+            "crop_garment": 0.955
+          }
+        ]
+      },
+      {
+        "garment_id": "norfolk-jacket",
+        "tells": [
+          {
+            "feature": "plain front waist without a belt or vertical box pleats",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              450,
+              382,
+              640
+            ],
+            "marker": [
+              196,
+              535
+            ],
+            "crop": [
+              115,
+              331,
+              417,
+              759
+            ],
+            "crop_garment": 0.955
+          },
+          {
+            "feature": "plain back panel without a half-belt or box pleats",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              618,
+              240,
+              848,
+              670
+            ],
+            "marker": [
+              731,
+              460
+            ],
+            "crop": [
+              542,
+              176,
+              935,
+              734
+            ],
+            "crop_garment": 0.888
+          }
+        ]
+      },
+      {
+        "garment_id": "sack-suit",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 64.2,
+      "usage": {
+        "prompt": 4741,
+        "output": 1412,
+        "thinking": 8431
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Brown wool herringbone tweed jacket throughout: body, lapels, collar, flap pockets, sleeves and back, read as a solid brown since the drawing shows no pattern lines. Front and cuff buttons horn. The oval elbow patches on the back of the sleeves are deep chocolate brown suede with a soft nap, clearly darker than the tweed.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a mid-grey or brown herringbone"
+      },
+      {
+        "field": "editorial.keep[4]",
+        "quote": "Horn or leather buttons."
+      },
+      {
+        "field": "variants[3].differences",
+        "quote": "Oval patches of leather or suede on the elbows"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[3]: elbow patches",
+        "quote": "complemented by chocolate elbow patches",
+        "source": "sport-coat-bensilver-sepia",
+        "title": "Harris Tweed Sport Coat in Sepia and Cream Herringbone",
+        "url": "https://www.bensilver.com/Harris-Tweed-Sport-Coat-in-Sepia-and-Cream-Herringbone,54801.html?l=us"
+      }
+    ]
+  }
+}

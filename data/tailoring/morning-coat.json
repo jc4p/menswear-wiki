@@ -1,0 +1,575 @@
+{
+  "id": "morning-coat",
+  "name": "Morning Coat",
+  "aka": [
+    "cutaway",
+    "cutaway coat",
+    "morning tailcoat"
+  ],
+  "category": "tailoring",
+  "type": "formal-day",
+  "lineage": [
+    "tailoring",
+    "formal-day"
+  ],
+  "style_tags": [
+    "tailored"
+  ],
+  "length": "knee",
+  "formality": 5,
+  "summary": "A single-breasted daytime tailcoat that fastens with one button at the waist, its fronts curving back into knee-length tails. It is the most formal thing a man wears before evening. Wear it high and close, with the full set: waistcoat, striped trousers on braces, long tie, black oxfords. Wear it to weddings, race days and state occasions, and own or alter one rather than hire if you can.",
+  "era": {
+    "start_year": 1850,
+    "end_year": null,
+    "text": "Its ancestor is the single-breasted riding tailcoat of the early 19th century, also called the 'Newmarket'. By the 1850s the coat had its own shape, halfway between a riding coat and a frock coat, and was called the 'cutaway'. By the early 1870s tailoring journals were publishing patterns for a 'Morning Coat' alongside a separate 'Newmarket Coat'. No single tailor invented it, and it is still made, so it has no end year.",
+    "sources": [
+      "vam-morning-suit-1910",
+      "vam-university-coat",
+      "met-johnstone-1894",
+      "cunnington-dictionary",
+      "gmf-1871"
+    ],
+    "confidence": "primary",
+    "note": "The V&A (two records) and the Met put the origin in the early 19th century, and the V&A dates the cutaway shape to 'by the 1850s'. Cumming and the Cunningtons' Dictionary of Fashion History agrees: 'originally a riding coat or Newmarket coat'. The 1871 Gentleman's Magazine of Fashion already prints morning-coat patterns. A 2018 Rake article's 'late 19th century' start is contradicted by all of these and is no longer cited. 1850 is a round year for the V&A's 'by the 1850s', not a known first instance."
+  },
+  "origin": {
+    "text": "An English riding coat that became formal day dress. Men wore a single-breasted tailcoat, the 'Newmarket', for riding in the morning. Its fronts sloped away from a button near the waist, a cut that kept the skirts out of the way on horseback. Through the second half of the 19th century it became a town coat, shaped halfway between a riding coat and a frock coat. By the Edwardian years it was accepted for formal daytime occasions, and it took over the role of the older frock coat.",
+    "sources": [
+      "vam-morning-suit-1910",
+      "met-johnstone-1894",
+      "cunnington-dictionary",
+      "wiki-morning-dress"
+    ],
+    "confidence": "primary",
+    "note": "The V&A, the Met and the Dictionary of Fashion History all derive it from the early-19th-century single-breasted riding tailcoat (the 'Newmarket'); the Dictionary says its fronts 'sloped off from the bottom button near the waist' and that it 'tended to replace its rival, the frock coat, for formal wear'. Wikipedia notes the cutaway skirt is 'equestrian in origin, to ease the wearer's riding'. A 2018 Rake article instead calls it a frock coat modified for riding; no museum or reference source supports that parentage, so it was dropped."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "First, morning riding and informal daytime wear for gentlemen ('half dress'). Later, business and formal day dress. Today it is worn only for formal daytime events: weddings, race meetings, royal and state occasions, and memorial services. Etiquette guides say it should not be worn to events that start after 6 pm, when white tie takes over.",
+    "sources": [
+      "met-johnstone-1894",
+      "vam-morning-suit-1910",
+      "wiki-morning-dress"
+    ],
+    "confidence": "primary",
+    "note": "The Met says morning suits were 'originally adopted by men in the early-19th century for wear during the morning hours when they would go riding'. The V&A says that around 1910 it was both everyday dress for professional men and formal-occasion dress. The 6 pm rule is Debrett's, as cited by Wikipedia."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 45,
+    "max_f": 75,
+    "note": "It is worn as a three-piece, wool coat plus waistcoat, so you are double-layered over the torso and the open front lets out little heat. A modern lightweight worsted is fine up to the mid-70s °F in shade, though a June race day in the sun gets hot. Heavier black barathea suits cooler weather. Below the mid-40s °F you need a formal overcoat such as a Chesterfield over it. The tails don't fit under a short coat."
+  },
+  "components": {
+    "lapel": [
+      "peak-lapels",
+      "notch-lapels"
+    ],
+    "closure": [
+      "one-button-front",
+      "link-button-front"
+    ],
+    "pocket": [
+      "welt-breast-pocket"
+    ],
+    "fabric": [
+      "worsted-wool",
+      "wool-barathea"
+    ],
+    "vent": [
+      "centre-vent",
+      "hook-vent"
+    ],
+    "detail": [
+      "cutaway-front",
+      "back-waist-buttons",
+      "braided-edges"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Black morning coat (full morning dress)",
+      "years": "1900s-present",
+      "differences": "Black, or Oxford grey herringbone, coat worn with odd striped or checked trousers. This is the most formal version. With a matching black waistcoat it is for funerals, memorial services, court and official dress. For weddings and race days you wear it with a lighter waistcoat: dove grey, buff or pale blue.",
+      "sources": [
+        "wiki-morning-dress",
+        "vam-morning-suit-1910"
+      ],
+      "confidence": "secondary",
+      "short_name": "Black morning coat",
+      "swatch": [
+        {
+          "name": "black",
+          "hex": "#252523",
+          "from_drawing": true
+        },
+        {
+          "name": "Oxford grey",
+          "hex": "#55575A",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Grey morning suit ('morning grey')",
+      "years": "1900s-present",
+      "differences": "Coat, trousers and often the waistcoat are all in the same mid-grey cloth. It counts as slightly less formal than a black coat with odd trousers, and it is the usual choice for Royal Ascot and summer weddings.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary",
+      "short_name": "Grey morning suit",
+      "swatch": [
+        {
+          "name": "mid-grey",
+          "hex": "#8A8B8C",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "University or angle-fronted coat",
+      "years": "1870s-1880s",
+      "differences": "A Victorian fashion. The fronts are cut away at a sharp angle from the second button, which shows much more of the waistcoat than the gentle curve of a standard morning coat. These coats often have three buttons, a velvet collar and braid-bound edges.",
+      "sources": [
+        "vam-university-coat"
+      ],
+      "confidence": "primary",
+      "note": "The V&A says this variation was introduced in 1870 and was known as the 'University' or 'Angle-fronted' coat. Its own example has three buttons, a velvet collar and wool-braid-bound edges.",
+      "short_name": "Angle-fronted coat",
+      "swatch": []
+    },
+    {
+      "name": "Victorian notch-lapel morning coat",
+      "years": "1850s-1900s",
+      "differences": "While it was still an informal coat, it usually had notched ('step') lapels and two or three buttons. Pointed peak lapels and a single button arrived as it replaced the frock coat for formal dress.",
+      "sources": [
+        "wiki-morning-dress",
+        "vam-university-coat",
+        "vam-morning-suit-1910"
+      ],
+      "confidence": "secondary",
+      "note": "Wikipedia gives the change from step collars to peaked lapels. The V&A's 1870s coat has three buttons and its 1910 morning coat two.",
+      "short_name": "Victorian notch-lapel",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1800s-1850s",
+      "scene": "Regency and early Victorian riding dress",
+      "text": "Gentlemen wore a single-breasted riding tailcoat, the 'Newmarket', when they rode out in the morning. By the 1850s it had become a separate town coat, cut halfway between a riding coat and the knee-length frock coat. People called it the 'cutaway' because its fronts sloped back to broad skirts.",
+      "sources": [
+        "vam-morning-suit-1910",
+        "met-johnstone-1894"
+      ],
+      "confidence": "primary",
+      "who": "Regency and early Victorian riders",
+      "short": "Gentlemen rode out in the single-breasted 'Newmarket'; by the 1850s it was the town 'cutaway'."
+    },
+    {
+      "decades": "1870s-1890s",
+      "scene": "Victorian City and business dress",
+      "text": "The morning coat became popular enough to rival the frock coat for daytime and business wear. Mrs Humphry's 'Manners for Men' (1897) allowed the well-dressed man in town to keep his morning coat on after lunch or change into 'the regulation frock-coat'. Tailoring journals printed patterns for it from at least 1871, and in 1870 the short-lived 'University' coat appeared.",
+      "sources": [
+        "vam-university-coat",
+        "gmf-1871",
+        "met-johnstone-1894"
+      ],
+      "confidence": "primary",
+      "note": "The Humphry quote and the 1870 date for the 'University' coat are from the V&A record.",
+      "who": "Victorian City and business",
+      "short": "Rivalled the frock coat for daytime and business; tailoring journals printed patterns from at least 1871."
+    },
+    {
+      "decades": "1900s-1930s",
+      "scene": "Edwardian formal day dress and the royal court",
+      "text": "The Met credits Edward VII with making the morning suit acceptable for formal daytime occasions. Around 1910, professional and business men wore it every day and also at their weddings. After the First World War the lounge suit gradually replaced it for everyday wear. Palace rule had required gentlemen-in-waiting to wear a frock coat in the Sovereign's presence; in early 1936 Edward VIII decreed that the morning coat should take its place, and the press reported the frock coat 'as dead as the proverbial Dodo'. The Met holds his 1936 morning suit, cut by Frederick Scholte, with trousers by Forster & Son.",
+      "sources": [
+        "met-johnstone-1894",
+        "vam-morning-suit-1910",
+        "manawatu-1936",
+        "met-windsor-1936"
+      ],
+      "confidence": "primary",
+      "note": "The 1936 change comes from a London correspondent's report reprinted in the Manawatu Standard (7 April 1936): the King banished the frock coat 'from the backs of household officials' and decreed it 'shall give place to the smart and elegant morning coat, or cutaway'. It covered the royal household, not a formal abolition of court dress. The Met's 1936 suit is labelled 'H.M. The King, 22.6.36'. An earlier draft quoted the Tailor & Cutter calling the coat an 'elegant mean'; that quote is only in The Rake and could not be found in print, so it was cut.",
+      "who": "Edwardians and the royal court",
+      "short": "Worn daily by professional men around 1910; replaced the frock coat at court in 1936."
+    },
+    {
+      "decades": "1920s-1960s",
+      "scene": "Hire shops, coronations and inaugurations",
+      "text": "Once fewer men owned a morning coat, hiring one became normal. Moss Bros of Covent Garden grew its formal-wear hire after the First World War and dressed customers for Ascot and the 1953 coronation. In the US, Kennedy's 1961 inauguration is often called the last presidential inauguration in morning dress, but the Senate's official inaugural record gives Nixon's 1969 attire as a morning coat and striped trousers, without a top hat.",
+      "sources": [
+        "london-museum-moss-bros",
+        "wiki-morning-dress",
+        "senate-nixon-1969"
+      ],
+      "confidence": "disputed",
+      "note": "Wikipedia says 1961 was the last morning-dress inauguration. The Joint Congressional Committee on Inaugural Ceremonies chronology (archived Senate pages, checked 2026-12-10) lists Nixon 1969 as 'Morning coat and striped trousers'. The same chronology gives Truman 1949 and Kennedy 1961 as 'Morning coat, striped trousers, top hat', Johnson 1965 as 'Morning coat, striped trousers', Nixon 1973 as 'Club jacket, striped trousers' and Carter 1977 as 'Business suit'; only the 1969 page is cited here. Whether the 1960s coats were cutaways or lounge-length strollers is not settled by that record.",
+      "who": "Hire shops and inaugurations",
+      "short": "Hiring became normal; Moss Bros dressed men for Ascot and the 1953 coronation."
+    },
+    {
+      "decades": "2000s-2020s",
+      "scene": "Weddings, Royal Ascot and state occasions",
+      "text": "Today it is mostly a wedding coat in Britain and the Commonwealth. Upper-class guests tend to own theirs, while many wedding parties hire matching sets. Royal Ascot's Royal Enclosure still requires morning dress in black, grey or navy, with a waistcoat, a tie and a top hat; bow ties and cravats are banned. In the US, the Solicitor General still argues before the Supreme Court in morning coat and striped trousers. In Japan, new cabinets pose for their official photo in morning suits.",
+      "sources": [
+        "wiki-morning-dress",
+        "hh-ascot-2026",
+        "inquirer-japan-cabinet"
+      ],
+      "confidence": "secondary",
+      "who": "Weddings and Royal Ascot",
+      "short": "Mostly a wedding coat now; Royal Ascot's Royal Enclosure still requires morning dress."
+    },
+    {
+      "decades": "2020s",
+      "scene": "Dior Men under Jonathan Anderson",
+      "text": "Dior Men under Jonathan Anderson sells a 'modernized morning coat' in navy cotton velvet. It has peak lapels and a single button. Dior suggests wearing it with jeans as well as with formal clothes, which takes the coat out of morning dress altogether.",
+      "sources": [
+        "dior-morning-coat"
+      ],
+      "confidence": "primary",
+      "who": "Dior Men",
+      "short": "Jonathan Anderson's 'modernized morning coat' in navy cotton velvet, suggested with jeans."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "frock-coat",
+      "relation": "predecessor",
+      "note": "The knee-length frock coat was the standard formal day coat before the morning coat. The morning coat began as its less formal alternative, overtook it around 1900, and in 1936 replaced it for the royal household.",
+      "sources": [
+        "met-johnstone-1894",
+        "cunnington-dictionary",
+        "manawatu-1936"
+      ]
+    },
+    {
+      "garment_id": "tailcoat",
+      "relation": "sibling",
+      "note": "The evening tailcoat of white tie. Both come from the early-19th-century tailcoat, and the morning coat is the daytime equivalent.",
+      "sources": [
+        "wiki-morning-dress"
+      ]
+    },
+    {
+      "garment_id": "stroller",
+      "relation": "sibling",
+      "note": "A less formal daytime jacket: a black or grey lounge-length jacket worn with the same striped trousers. It is the daytime counterpart of black tie, where the morning coat is the daytime counterpart of white tie.",
+      "sources": [
+        "wiki-morning-dress"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "waistcoat",
+      "note": "A waistcoat is always part of morning dress: black for funerals and court, lighter colours (dove grey, buff, pale blue) for weddings and races.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "cashmere-stripe-trousers",
+      "note": "The grey-and-black striped ('spongebag') trousers worn with a black morning coat. They have no turn-ups and are held up by braces, not a belt.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "oxford-shoe",
+      "note": "Highly polished black plain cap-toe oxfords without broguing are the standard shoe of morning dress; patent leather is kept for evening.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "spread-collar-dress-shirt",
+      "note": "Since the Second World War, the usual morning-dress shirt in Britain and the Commonwealth: white or light-coloured, double cuffs, and a stiff turn-down collar, often a cutaway (spread) collar, worn with a long tie.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "wing-collar-shirt",
+      "note": "The older alternative: a starched wing collar worn with an ascot or cravat rather than a long tie, still seen at weddings. Because hire firms used pre-tied cravats for years, Debrett's and Hardy Amies thought it wrong for morning dress and kept the wing collar for white tie.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "tailcoat",
+      "how_to_tell_apart": "Look at the front at the waist. The evening tailcoat is cut straight across at the waist, so from the front it looks like a short jacket with tails behind, and it is worn open. The morning coat fastens with one button at the waist, and its fronts curve gradually down and back into the tails. Time of day helps too: the tailcoat is evening white tie and the morning coat is daytime only.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Cut straight across at the waist** and worn open, for evening.",
+      "tell_component": "evening-tails"
+    },
+    {
+      "garment_id": "frock-coat",
+      "how_to_tell_apart": "Look at the skirt. A frock coat's skirt is cut level all round just above the knee, so it covers the front of the thighs. A morning coat is cut away in front: its fronts curve back from the waist button into tails, so it is open over the thighs and long only at the back.",
+      "sources": [
+        "wikipedia-frock-coat",
+        "wiki-morning-dress",
+        "vam-morning-suit-1910"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Skirt level all round**, covering the front of the thighs.",
+      "tell_component": "full-skirt"
+    },
+    {
+      "garment_id": "stroller",
+      "how_to_tell_apart": "Look for tails. The stroller is a lounge-length jacket with no tails, essentially a more formal lounge suit jacket, though it is worn with the same striped trousers and waistcoat.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**No tails**: a lounge-length jacket worn with the same trousers."
+    }
+  ],
+  "notable_makers": [
+    "F. Scholte",
+    "Moss Bros (hire)",
+    "Dior"
+  ],
+  "sources": [
+    {
+      "key": "vam-morning-suit-1910",
+      "kind": "museum",
+      "title": "Morning suit, Brass and Pike, London, 1910 (V&A, Not on display)",
+      "url": "https://collections.vam.ac.uk/item/O17493/coat-brass-and-pike"
+    },
+    {
+      "key": "vam-university-coat",
+      "kind": "museum",
+      "title": "Morning coat ('University' coat), Great Britain, 1870-1875 (V&A, T.5-1982)",
+      "url": "https://collections.vam.ac.uk/item/O78877/morning-coat-unknown"
+    },
+    {
+      "key": "met-johnstone-1894",
+      "kind": "museum",
+      "title": "Suit (morning suit), J.B. Johnstone, British, 1894 (The Met, 2009.300.548a-c)",
+      "url": "https://www.metmuseum.org/art/collection/search/159090"
+    },
+    {
+      "key": "met-windsor-1936",
+      "kind": "museum",
+      "title": "Morning suit, F. Scholte and Forster & Son, 1936, made for Edward VIII (The Met, gift of the Duchess of Windsor)",
+      "url": "https://www.metmuseum.org/art/collection/search/82171"
+    },
+    {
+      "key": "wiki-morning-dress",
+      "kind": "writeup",
+      "title": "Morning dress (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Morning_dress"
+    },
+    {
+      "key": "gmf-1871",
+      "kind": "book",
+      "title": "The Gentleman's Magazine of Fashion and Costumes de Paris (Louis Devere, 1871), p. 7: Newmarket Coat and Morning Coat patterns",
+      "url": "https://books.google.com/books?id=4BcGAAAAQAAJ&pg=RA15-PA7"
+    },
+    {
+      "key": "london-museum-moss-bros",
+      "kind": "museum",
+      "title": "How Moss Bros transformed with London's fashion industry (Lucie Whitmore and Bethan Bide, London Museum blog, 2023)",
+      "url": "https://www.londonmuseum.org.uk/blog/how-moss-bros-transformed-with-londons-fashion-industry/"
+    },
+    {
+      "key": "hh-ascot-2026",
+      "kind": "writeup",
+      "title": "Royal Ascot dress code for every enclosure, 2026 (Horse & Hound)",
+      "url": "https://www.horseandhound.co.uk/features/royal-ascot-dress-code-395059"
+    },
+    {
+      "key": "inquirer-japan-cabinet",
+      "kind": "writeup",
+      "title": "Japan government admits doctoring 'untidy' cabinet photo (AFP via Inquirer, October 2024)",
+      "url": "https://globalnation.inquirer.net/?p=251567"
+    },
+    {
+      "key": "dior-morning-coat",
+      "kind": "maker",
+      "title": "Morning Coat, navy blue cotton velvet (Dior Men product page)",
+      "url": "https://www.dior.com/en_id/fashion/products/683C363A3143_C540"
+    },
+    {
+      "key": "cunnington-dictionary",
+      "kind": "book",
+      "title": "The Dictionary of Fashion History (Valerie Cumming, C. W. and P. E. Cunnington, 2010), p. 135: 'Morning coat'",
+      "url": "https://books.google.com/books?id=glBf_El4Qd4C&pg=PA135"
+    },
+    {
+      "key": "manawatu-1936",
+      "kind": "archive",
+      "title": "'The Frock Coat: Dead as the Dodo', Manawatu Standard, 7 April 1936, p. 12 (Papers Past)",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/MS19360407.2.155"
+    },
+    {
+      "key": "senate-nixon-1969",
+      "kind": "archive",
+      "title": "President Richard Milhous Nixon, 1969: inaugural chronology (Joint Congressional Committee on Inaugural Ceremonies, inaugural.senate.gov, archived 2009)",
+      "url": "https://webarchive.library.unt.edu/eot2008/20090101092307/http://inaugural.senate.gov/history/chronology/rmnixon1969.cfm"
+    },
+    {
+      "key": "wikipedia-frock-coat",
+      "kind": "writeup",
+      "title": "Frock coat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Frock_coat"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Early in the 19th century, English gentlemen rode out in the morning in a single-breasted tailcoat called the 'Newmarket'[^met-johnstone-1894][^cunnington-dictionary]. Its fronts sloped away from a button near the waist, which kept the skirts out of the way on horseback[^cunnington-dictionary][^wiki-morning-dress]. By the 1850s it had become a town coat, cut halfway between a riding coat and a frock coat, and people called it the cutaway[^vam-morning-suit-1910]. By 1871 a tailoring journal was printing patterns for a 'Morning Coat'[^gmf-1871].\n\nThen it moved up. The Met credits Edward VII with making it acceptable for formal daytime occasions[^met-johnstone-1894], and around 1910 professional men wore it to work and to their own weddings[^vam-morning-suit-1910]. In 1936 Edward VIII had it replace the frock coat in the royal household, and one report called the frock coat 'as dead as the proverbial Dodo'[^manawatu-1936]. As fewer men owned one, hiring became normal[^london-museum-moss-bros].\n\nIt survives where ceremony does. Royal Ascot's Royal Enclosure still requires morning dress[^hh-ascot-2026]. The US Solicitor General still argues before the Supreme Court in a morning coat[^wiki-morning-dress], and new Japanese cabinets pose in morning suits for their official photo[^inquirer-japan-cabinet][^wiki-morning-dress]. Mostly, though, it is a wedding coat[^wiki-morning-dress].",
+    "fit": "The button belongs at your natural waist, well above where a suit jacket fastens, and the trousers have to rise to meet it on braces so the waistcoat covers the join. Get that right and the coat makes you look tall; put the button low or the trousers on the hips and you get a wedge of shirt and a coat that looks borrowed.\n\nCut it close: a clean chest, your own shoulder, sleeves short enough to show half an inch of cuff. The fronts should sweep back in one smooth curve, and the tails should stop at the back of the knee. The most common mistake is the hire-shop fit, a coat a size too big with tails slapping the calf. A slimmer, more darted modern cut looks better than an Edwardian one on most men, as long as the curve and the tail length survive.",
+    "wearing": "The outfit to own is a black or Oxford grey herringbone coat, [[cashmere-stripe-trousers]] and a dove-grey [[waistcoat]]. It covers weddings, races and, with a black waistcoat, funerals. The all-grey morning suit is right for Ascot and summer weddings but looks more like a uniform, and navy is a fine choice for a groom who wants to stand apart. Wear a white or pale blue [[spread-collar-dress-shirt]] or [[point-collar-dress-shirt]] with a long silk tie in a muted colour. Skip the [[wing-collar-shirt]] and cravat: it looks like a hire package and belongs with white tie anyway. Shoes are plain black calf [[oxford-shoe]]s, polished hard; brogues look too country and patent too evening. Avoid shiny polyester waistcoats and matching satin ties across a whole wedding party; a little variation between men looks far better than a uniform.\n\nIt is wrong after dark, where the [[tailcoat]] takes over, and wrong anywhere that only calls for a suit. If an event wants formality without tails, wear the [[stroller]]. Worn as a fashion piece with jeans or a roll-neck, it works only in a soft cloth like velvet or flannel with everything else plain; a black barathea coat with denim just looks like you lost the trousers. In the cold, a [[chesterfield-coat]] long enough to cover the tails.",
+    "keep": [
+      "One button at the natural waist, with trousers high enough to meet it.",
+      "Fronts that curve back from the button in one smooth line into the tails.",
+      "Tails to the back of the knee, no shorter and no longer.",
+      "Dark or grey plain wool, matte rather than shiny."
+    ],
+    "fine_to_change": [
+      "Peak lapels look sharper and more formal; notch lapels are softer and fine for a wedding guest.",
+      "Navy instead of black or grey, especially for a groom.",
+      "A slimmer, more darted cut than the Edwardian one, which suits most men better.",
+      "Plain edges instead of braid, which now looks fussy outside court dress.",
+      "A soft cloth like velvet, worn as a statement jacket rather than as morning dress."
+    ],
+    "no_longer": [
+      "Fronts cut straight across at the waist and worn open make it an evening [[tailcoat]].",
+      "Fronts that hang straight to the knee all the way round make it a [[frock-coat]].",
+      "Cutting off the tails to a hip-length jacket makes it a [[stroller]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Morning Coat",
+      "card_line": "Single-breasted daytime tailcoat, one waist button, fronts curving back into tails.",
+      "hero_mode": "rings",
+      "origin_short": "English gentlemen rode out in the morning in a single-breasted tailcoat, the 'Newmarket'. By the 1850s it was a town coat called the cutaway, and later formal day dress.",
+      "wear_short": "Wear it high, close and complete: a dove-grey waistcoat, striped trousers on braces, a long tie and black oxfords. For weddings, race days and state occasions.",
+      "formality_note": "The most formal thing a man wears before evening.",
+      "weather_note": "Lightweight worsted to the mid-70s°F in shade; a Chesterfield below the mid-40s.",
+      "third_fact_value": "Peak or notch lapels",
+      "third_fact_note": "One button at the natural waist; the fronts curve back into tails.",
+      "era_note": "An English town coat by the 1850s, now mostly a wedding coat.",
+      "fit_rule": "The button at your natural waist, trousers rising to meet it; tails stopping at the back of the knee.",
+      "wearing_rule": "Complete and plain: a long silk tie, not a cravat, and plain black calf oxfords polished hard.",
+      "buying_rule": "One button at the natural waist, with fronts curving smoothly into tails that reach the back of the knee.",
+      "signature": "**Fronts curve back from one waist button** into knee-length tails.",
+      "anatomy": [
+        {
+          "component_id": "cutaway-front",
+          "label": "Cutaway front",
+          "note": "Sweeps back from the button in one smooth curve into the tails."
+        },
+        {
+          "component_id": "one-button-front",
+          "label": "One waist button",
+          "note": "At your natural waist, well above where a suit jacket fastens."
+        },
+        {
+          "component_id": "peak-lapels",
+          "label": "Peak lapels",
+          "note": "Sharper and more formal; notch lapels are softer and fine for a wedding guest."
+        },
+        {
+          "component_id": "back-waist-buttons",
+          "label": "Back waist buttons",
+          "note": "A pair at the top of the pleats where the tails begin; purely decorative today."
+        },
+        {
+          "component_id": "hook-vent",
+          "label": "Hook vent",
+          "note": "On some morning coats the vent between the tails steps over in a small hook."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Button at natural waist",
+          "component_id": "one-button-front"
+        },
+        {
+          "label": "Tails to back of knee",
+          "at": {
+            "view": 0,
+            "point": [
+              380,
+              905
+            ]
+          }
+        },
+        {
+          "label": "Half an inch of cuff",
+          "at": {
+            "view": 0,
+            "point": [
+              110,
+              682
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Shirt & tie",
+          "works": "A white or pale blue [[spread-collar-dress-shirt]] or [[point-collar-dress-shirt]], with a long silk tie in a muted colour.",
+          "avoid": "A [[wing-collar-shirt]] and cravat: it looks like a hire package."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[cashmere-stripe-trousers]], high on braces so the [[waistcoat]] covers the join.",
+          "avoid": "Trousers on the hips, which leave a wedge of shirt."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Plain black calf [[oxford-shoe]]s, polished hard.",
+          "avoid": "Brogues, too country, and patent, too evening."
+        },
+        {
+          "slot": "Colour",
+          "works": "Black or Oxford grey herringbone with a dove-grey [[waistcoat]]; a black one for funerals. Navy for a groom.",
+          "avoid": "Shiny polyester waistcoats and matching satin ties across a whole wedding party."
+        },
+        {
+          "slot": "Occasion",
+          "works": "Weddings, races and state occasions; all-grey for Ascot and summer weddings.",
+          "avoid": "After dark, where the [[tailcoat]] takes over, or where a suit will do. For formality without tails, the [[stroller]]."
+        },
+        {
+          "slot": "Over it",
+          "works": "A [[chesterfield-coat]] long enough to cover the tails."
+        }
+      ],
+      "outfit": [
+        "cashmere-stripe-trousers",
+        "waistcoat",
+        "oxford-shoe"
+      ],
+      "variants_tell": "Black coats with odd trousers are the most formal; an all-grey suit is a step down.",
+      "timeline_origin": {
+        "who": "English riding gentlemen",
+        "short": "The single-breasted 'Newmarket' riding tailcoat becomes a town coat, the 'cutaway'."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "A high button and high trousers make you look tall."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

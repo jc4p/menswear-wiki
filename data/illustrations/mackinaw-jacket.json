@@ -1,0 +1,648 @@
+{
+  "garment_id": "mackinaw-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the buffalo check as a large, even check grid of lines over every panel: body, sleeves, collar and lapels, pockets and flaps, and the belt and its loops (the belt is cut from the coat's own cloth). Coloured: red-and-black buffalo check in thick, matte, felted wool.",
+  "edits": [
+    "1) In the back view, replace the two separate small side pockets with one game pocket: a single large flat pocket panel spanning the full width of the lower back below the belt, open at its two vertical side edges. 2) Remove the curved crease squiggles at the waist sides in both views, and remove the buttoned tabs on the sleeve cuffs so the cuffs are plain hems."
+  ],
+  "status": "approved",
+  "notes": "checked: double-breasted 6-button front, broad notched lapels with throat buttonhole, double shoulders front and back, 4 flap patch pockets, self-fabric belt with buckle, back game pocket across lower back open at sides, straight hem; replaced 2 side pockets with game pocket, removed invented cuff tabs and squiggles. Redrawn with the buffalo check drawn in (owner-approved 2026-12-10; old flat in _history/mackinaw-jacket--01.png). Colour: red-and-black buffalo check, matte felted wool.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          47,
+          118,
+          479,
+          882
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          521,
+          118,
+          953,
+          881
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "convertible-collar",
+        "kind": "collar",
+        "label": "Convertible collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket has a tailored coat collar with stand and wide notched lapels rather than a standless shirt-style convertible collar.",
+        "placements": []
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide overlapping front closure with two parallel vertical rows of three buttons.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              450,
+              305,
+              881
+            ],
+            "marker": [
+              265,
+              518
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              156,
+              471,
+              371,
+              730
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket has a double-breasted front rather than a single center-front button placket.",
+        "placements": []
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Four external patch pockets with buttoned closing flaps, two at the chest and two larger ones at the hips.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              311,
+              646,
+              401,
+              836
+            ],
+            "marker": [
+              358,
+              745
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              253,
+              618,
+              459,
+              864
+            ],
+            "crop_garment": 0.905
+          }
+        ]
+      },
+      {
+        "id": "game-pocket",
+        "kind": "pocket",
+        "label": "Game pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Large full-width pocket stitched across the lower back with vertical side entry openings.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              617,
+              655,
+              855,
+              833
+            ],
+            "marker": [
+              736,
+              745
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              581,
+              557,
+              891,
+              928
+            ],
+            "crop_garment": 0.789
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": true,
+        "status": "global",
+        "reason": "Exposed interior at the neck opening shows the same buffalo-check wool shell fabric with no separate lining.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              225,
+              168,
+              301,
+              326
+            ],
+            "marker": [
+              263,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              177,
+              144,
+              349,
+              350
+            ],
+            "crop_garment": 0.965
+          }
+        ]
+      },
+      {
+        "id": "mackinaw-cloth",
+        "kind": "fabric",
+        "label": "Mackinaw cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "Heavy, dense, napped plaid wool cloth structured throughout the coat.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              60,
+              440,
+              125,
+              630
+            ],
+            "marker": [
+              92,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              9,
+              434,
+              178,
+              636
+            ],
+            "crop_garment": 0.667
+          }
+        ]
+      },
+      {
+        "id": "buffalo-check",
+        "kind": "pattern",
+        "label": "Buffalo check",
+        "visible": true,
+        "status": "global",
+        "reason": "Large even blocks of red and black check woven across every panel of the jacket.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              398,
+              420,
+              466,
+              620
+            ],
+            "marker": [
+              432,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              344,
+              414,
+              520,
+              626
+            ],
+            "crop_garment": 0.665
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, even hip-length bottom hem finished with topstitching across front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              846,
+              402,
+              882
+            ],
+            "marker": [
+              175,
+              866
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              146,
+              765,
+              306,
+              957
+            ],
+            "crop_garment": 0.599
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              598,
+              846,
+              875,
+              881
+            ],
+            "marker": [
+              736,
+              868
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              656,
+              764,
+              816,
+              956
+            ],
+            "crop_garment": 0.608
+          }
+        ]
+      },
+      {
+        "id": "self-belt",
+        "kind": "hem",
+        "label": "Self-fabric belt",
+        "visible": true,
+        "status": "local",
+        "reason": "Matching cloth belt running through waist loops and fastened with a rectangular center buckle.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              583,
+              390,
+              644
+            ],
+            "marker": [
+              195,
+              612
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              166,
+              518,
+              326,
+              710
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              610,
+              580,
+              863,
+              640
+            ],
+            "marker": [
+              736,
+              610
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              656,
+              514,
+              816,
+              706
+            ],
+            "crop_garment": 1.0,
+            "primary_reason": "anatomy close-up distinct from double-breasted-front, flap-patch-pocket, game-pocket, wide-notch-lapels, double-shoulder"
+          }
+        ]
+      },
+      {
+        "id": "wide-notch-lapels",
+        "kind": "lapel",
+        "label": "Broad buttoning lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Broad notched lapels with a buttonhole on the left lapel to close across the throat.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              223,
+              218,
+              347,
+              470
+            ],
+            "marker": [
+              295,
+              300
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              224,
+              218,
+              346,
+              459
+            ],
+            "refined": true,
+            "crop": [
+              148,
+              180,
+              422,
+              508
+            ],
+            "crop_garment": 0.973
+          }
+        ]
+      },
+      {
+        "id": "double-shoulder",
+        "kind": "detail",
+        "label": "Double shoulders",
+        "visible": true,
+        "status": "local",
+        "reason": "Second cape-like layer of cloth stitched across the shoulders, upper chest, and upper back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              114,
+              166,
+              412,
+              384
+            ],
+            "marker": [
+              165,
+              320
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              69,
+              47,
+              457,
+              512
+            ],
+            "crop_garment": 0.668
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              587,
+              168,
+              886,
+              384
+            ],
+            "marker": [
+              736,
+              285
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              542,
+              48,
+              931,
+              514
+            ],
+            "crop_garment": 0.669
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "peacoat",
+        "tells": [
+          {
+            "feature": "all-over plaid check pattern",
+            "component_id": "buffalo-check",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              398,
+              420,
+              466,
+              620
+            ],
+            "marker": [
+              432,
+              520
+            ],
+            "crop": [
+              344,
+              414,
+              520,
+              626
+            ],
+            "crop_garment": 0.665
+          },
+          {
+            "feature": "flapped patch pockets sewn on the outside",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              311,
+              646,
+              401,
+              836
+            ],
+            "marker": [
+              358,
+              745
+            ],
+            "crop": [
+              253,
+              618,
+              459,
+              864
+            ],
+            "crop_garment": 0.905,
+            "crop_shared_with": [
+              "overshirt/pockets at the hips"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "pendleton-board-shirt",
+        "tells": []
+      },
+      {
+        "garment_id": "overshirt",
+        "tells": [
+          {
+            "feature": "pockets at the hips",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              311,
+              646,
+              401,
+              836
+            ],
+            "marker": [
+              358,
+              745
+            ],
+            "crop": [
+              253,
+              618,
+              459,
+              864
+            ],
+            "crop_garment": 0.905,
+            "crop_shared_with": [
+              "peacoat/flapped patch pockets sewn on the outside"
+            ]
+          },
+          {
+            "feature": "double-breasted front",
+            "component_id": "double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              450,
+              305,
+              881
+            ],
+            "marker": [
+              265,
+              518
+            ],
+            "crop": [
+              156,
+              471,
+              371,
+              730
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 93.8,
+      "usage": {
+        "prompt": 4403,
+        "output": 1320,
+        "thinking": 12942
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Red-and-black buffalo check over the whole coat: large, even blocks of two colours, a bright scarlet red and a near-black, crossing to give red squares, black squares and darker red-black squares where they overlap, following the check lines already in the drawing. Every panel in the same check: body, sleeves, collar and lapels, the flapped patch pockets and their flaps, and the cloth belt and its loops (the belt cut from the coat's own cloth). Thick felted, napped wool: completely matte and soft, never glossy or leathery. Unlined, so the inside of the collar and neck opening shows the same check. Buttons and belt buckle as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "usually in bold plaid"
+      },
+      {
+        "field": "summary",
+        "quote": "red-and-black buffalo check is the loudest"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Most often in red-and-black or other bold plaid"
+      },
+      {
+        "field": "origin.text",
+        "quote": "red and black-on-red plaid blankets were used too"
+      },
+      {
+        "field": "fashion_history[2].text",
+        "quote": "red-and-black buffalo-check jacket"
+      },
+      {
+        "field": "components.json:buffalo-check",
+        "quote": "Large even blocks of two colours, usually red and black"
+      },
+      {
+        "field": "summary",
+        "quote": "thick felted wool"
+      },
+      {
+        "field": "components.json:mackinaw-cloth",
+        "quote": "fulled and napped like melton"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "often a full or half cloth belt"
+      },
+      {
+        "field": "components.json:self-belt",
+        "quote": "Belt cut from the jacket's own cloth"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Often unlined, since the cloth is thick enough on its own"
+      }
+    ]
+  }
+}

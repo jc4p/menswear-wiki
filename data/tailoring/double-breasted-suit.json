@@ -1,0 +1,566 @@
+{
+  "id": "double-breasted-suit",
+  "name": "Double-Breasted Suit",
+  "aka": [
+    "DB suit",
+    "double-breasted lounge suit",
+    "doppiopetto"
+  ],
+  "category": "tailoring",
+  "type": "suits",
+  "lineage": [
+    "tailoring",
+    "suit"
+  ],
+  "style_tags": [
+    "tailored"
+  ],
+  "length": "hip",
+  "formality": 4,
+  "summary": "A suit whose jacket has wide overlapping fronts and two columns of buttons, and the most authoritative suit you can wear short of evening dress. It looks best as a 6x2 with peak lapels in navy or grey worsted, kept buttoned, and it only works if it fits buttoned.",
+  "era": {
+    "start_year": 1873,
+    "end_year": null,
+    "text": "The double-breasted lounge jacket grew out of the reefer, a short naval jacket worn for sailing and the seaside, in the second half of the 19th century. An 1873 tailoring journal already treats the 'double-breasted lounge-jacket, reefer, or Tweedside' as a known style. As a town suit it was most popular from the mid-1930s to the late 1950s and again from the mid-1980s to the early 2000s. It is still made by tailors and ready-to-wear brands.",
+    "sources": [
+      "gazette-of-fashion-1873",
+      "vam-db-suit-1904",
+      "windsor-revisited-1960",
+      "wikipedia-double-breasted"
+    ],
+    "confidence": "secondary",
+    "note": "Not a real dispute, just no invention date. The Gazette of Fashion (1873) treats the double-breasted lounge-jacket or reefer as an established style, so 1873 is the earliest documented date. The Duke of Windsor (1960) credits his grandfather Edward VII with being one of the first to popularise the naval 'reefer', which he calls the ancestor of the double-breasted lounge jacket. The popularity peaks (mid-1930s to late 1950s, mid-1980s to early 2000s) come from Wikipedia."
+  },
+  "origin": {
+    "text": "A generic type with no single inventor. Victorian tailors cut a double-breasted version of the lounge jacket from the reefer, a short double-breasted naval jacket also worn for yachting. The V&A says the cut of its c.1904 double-breasted flannel suit 'is derived from the earlier \"reefer\" coat, usually worn for sailing'. Between the wars, Savile Row's Frederick Scholte and Rome's Domenico Caraceni made it a fashionable town suit.",
+    "sources": [
+      "vam-db-suit-1904",
+      "gazette-of-fashion-1873",
+      "windsor-revisited-1960",
+      "rake-6x1"
+    ],
+    "confidence": "primary",
+    "note": "The V&A record and the 1873 trade journal establish the reefer link. The Rake (2020) names Scholte and Caraceni as the leading inter-war champions of the double-breasted jacket; that is a modern writeup."
+  },
+  "designed_for": {
+    "text": "At first it was casual wear: sailing, seaside holidays and summer sports, often in light striped flannel. In the early 20th century men began wearing it for business and even evening as a more relaxed alternative to the three-piece suit, since the overlapping front made a waistcoat unnecessary.",
+    "sources": [
+      "vam-db-suit-1904",
+      "rake-6x1"
+    ],
+    "confidence": "secondary",
+    "note": "The V&A describes the c.1904 suit as summer sports and holiday wear. The Rake says the double-breasted jacket let men drop the waistcoat, especially in evening wear."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 40,
+    "max_f": 75,
+    "note": "The overlapping fronts put two layers of cloth over the chest and stomach, so it is a little warmer than a single-breasted suit, and it is meant to stay buttoned. In a tropical worsted it is fine into the mid-70s °F; a heavy flannel version with an overcoat works around freezing. Below about 40 °F add a coat."
+  },
+  "components": {
+    "closure": [
+      "double-breasted-front",
+      "jigger-button"
+    ],
+    "lapel": [
+      "peak-lapels",
+      "notch-lapels"
+    ],
+    "pocket": [
+      "flap-pockets",
+      "jetted-pockets",
+      "welt-breast-pocket"
+    ],
+    "vent": [
+      "side-vents",
+      "ventless-back",
+      "centre-vent"
+    ],
+    "shoulder": [
+      "padded-shoulder",
+      "roped-shoulder",
+      "natural-shoulder"
+    ],
+    "construction": [
+      "full-canvas",
+      "half-canvas",
+      "fused-construction"
+    ],
+    "fabric": [
+      "worsted-wool",
+      "wool-flannel"
+    ],
+    "pattern": [
+      "pinstripe",
+      "chalk-stripe"
+    ],
+    "detail": [
+      "darted-front"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Early reefer-cut lounge suit",
+      "years": "1870s-1910s",
+      "differences": "Short, easy-fitting jacket that buttons high, often three buttons a side with high wide lapels, no shoulder padding and often unlined. Usually in flannel or serge for the seaside, yachting and summer sports, sometimes cream with a pinstripe.",
+      "sources": [
+        "vam-db-suit-1904",
+        "gazette-of-fashion-1873"
+      ],
+      "confidence": "primary",
+      "short_name": "Early reefer cut",
+      "swatch": []
+    },
+    {
+      "name": "Six-on-two (6x2)",
+      "years": "1900s-present",
+      "differences": "Six buttons in two columns; you fasten the middle one (and the lower one is buttoned or left open). The lapels end at the middle button. This is the standard and most formal arrangement.",
+      "sources": [
+        "rake-6x1",
+        "wikipedia-double-breasted"
+      ],
+      "confidence": "secondary",
+      "note": "The Rake says all early double-breasted jackets were 6x2 and that it is still the vast majority.",
+      "swatch": []
+    },
+    {
+      "name": "Six-on-one (6x1, 'button one, show three')",
+      "years": "1930s-present",
+      "differences": "Six buttons, but the lapel rolls down to the bottom button, the only one that fastens. The lapel line is longer and the front more open. Scholte and Caraceni moved the buttons up so the bottom one lines up with the hip pockets. Caraceni's 'transformable' version can be buttoned on either the middle or the bottom button.",
+      "sources": [
+        "rake-6x1"
+      ],
+      "confidence": "secondary",
+      "note": "The Rake credits the Prince of Wales (later Edward VIII) and Scholte, and Caraceni via Douglas Fairbanks Jr.",
+      "short_name": "Six-on-one (6x1)",
+      "swatch": []
+    },
+    {
+      "name": "Four-on-one (4x1)",
+      "years": "1930s-present",
+      "differences": "Only four buttons, fastening on the lower one, so the jacket buttons low with a deep V of shirt and tie showing. Common in the 1980s power suit, often with wide padded shoulders and a shorter jacket. It is often called the 'Kent', but in 1930s American trade press the 'Kent model' meant a long-roll double-breasted fastened on its last button, and The Rake says the Duke of Kent himself wore six-button jackets fastened that way.",
+      "sources": [
+        "boys-outfitter-1935",
+        "rake-6x1",
+        "wikipedia-double-breasted",
+        "bamf-gekko-db"
+      ],
+      "confidence": "secondary",
+      "note": "Period trade press defines the 'Kent model' by the lapel and fastening: The Boys' Outfitter (1935) describes the 'double-breasted Kent model with the long roll lapel and the last button to button'. Modern writers narrow the name differently: Wikipedia (citing Bloomberg) gives it to the 4x1, while The Rake says the Duke of Kent wore 6x2 jackets fastened on the bottom button and that the Prince of Wales then wore both 6x1 and 4x1 jackets fastened only on the bottom button. BAMF Style describes Gordon Gekko's 1980s 4x1.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1870s-1910s",
+      "scene": "Yachting, the seaside and Edward VII",
+      "text": "The reefer and double-breasted lounge jacket began as casual clothes for sailing, the seaside and sports. The Duke of Windsor wrote that his grandfather Edward VII was one of the first to make the naval reefer popular. A V&A suit of about 1904 in cream pinstriped flannel shows the type: summer 'dittos' for holidays, worn with a straw boater.",
+      "sources": [
+        "windsor-revisited-1960",
+        "vam-db-suit-1904"
+      ],
+      "confidence": "secondary",
+      "note": "The Edward VII claim is his grandson's memory, not a dated record.",
+      "who": "Yachting and Edward VII",
+      "short": "Casual sailing and seaside wear; the Duke of Windsor credited Edward VII with popularising the reefer."
+    },
+    {
+      "decades": "1920s-1930s",
+      "scene": "Prince of Wales, Duke of Kent, Savile Row and Hollywood",
+      "text": "Between the wars the double-breasted suit became a fashionable town and business suit. The Prince of Wales and his brother the Duke of Kent wore theirs fastened on the bottom button, and Savile Row's Frederick Scholte (also the father of the drape cut) and Rome's Domenico Caraceni built their styles on it. Douglas Fairbanks Jr, Fred Astaire and later Gianni Agnelli made the 6x1 famous. In the US the look reached ordinary shops as the 'Kent model', a long-roll double-breasted that buttoned on the last button.",
+      "sources": [
+        "rake-6x1",
+        "boys-outfitter-1935"
+      ],
+      "confidence": "secondary",
+      "note": "The Rake (2020) covers the royals, Scholte, Caraceni and the film stars. The Kent model is documented in the trade journal The Boys' Outfitter (1935).",
+      "who": "Princes, Savile Row, Hollywood",
+      "short": "A town suit between the wars; Scholte and Caraceni built their styles on it."
+    },
+    {
+      "decades": "1940s",
+      "scene": "Wartime cloth rationing",
+      "text": "Because the overlap uses more cloth, the double-breasted jacket was a wartime target. In Britain, the Board of Trade's Making of Civilian Clothing (Restrictions) Order 1942 ruled from 1 May 1942 that men's jackets made for sale must not be double-breasted, nor have more than three pockets or three buttons. It covered every maker of civilian clothing, not just Utility cloth. These style rules for men's suits were dropped from 1 February 1944. The US never banned the double-breasted suit. The War Production Board's wool order M-73-a, issued on 2 March 1942 and in force from 30 March, banned cutting wool cloth for a matching waistcoat to go with one, and for double-breasted dinner jackets. Order L-224 replaced it on 26 October 1942 and kept both bans, extending the waistcoat rule from wool to all cloth.",
+      "sources": [
+        "sro-1942-541",
+        "hansard-austerity-1944",
+        "vam-utility-db-1940s",
+        "fr-m73a-1942",
+        "fr-l224-1942"
+      ],
+      "confidence": "primary",
+      "note": "The British rule is in the order itself (S.R. & O. 1942 No. 541, schedule: jackets 'not to be double-breasted'). In the Commons in April 1944 an MP described the rules and said 1 February 1944 was the first day that 'free-style' suits could be sold again. He also confirmed that the 'austerity style' applied to suits in both utility and non-utility cloth. The V&A's CC41 double-breasted Utility suit is dated only '1940s'; the record doesn't say when it was made, but a date after February 1944 would fit the orders. US texts: M-73-a as issued 2 March 1942, Federal Register 4 March 1942, pp. 1670-71, §1055.2(c)(1)(ii) and (c)(5). It took effect 30 March 1942, and 30 May 1942 for tailors-to-the-trade and merchant tailors. Its jacket-length cap (§1055.2(c)(1)(iii)) was there from the start, so L-224 did not add one. L-224: Federal Register 27 October 1942, pp. 8648-49, §3126.1(c)(1)(ii) (any cloth) and (c)(5) (wool cloth only); the same issue revokes M-73-a (p. 8647). Neither order banned double-breasted suit jackets. Britain's rules are a separate system.",
+      "who": "Wartime cloth rationing",
+      "short": "Britain banned double-breasted jackets for sale from 1942 until early 1944; the US never did."
+    },
+    {
+      "decades": "1980s",
+      "scene": "The power suit: Wall Street and dress-for-success",
+      "text": "After decades out of fashion, the double-breasted suit came back in the mid-1980s with broad padded shoulders and a low 4x1 or 6x1 button stance. The V&A calls Paul Smith's 1988 navy pinstripe its 'version of the 1980s iconic wide-shouldered double-breasted suit', worn by men who aspired to 'dress for success'; Smith sold it with canvas plimsolls, a jeans-style belt and a shirt meant to be worn without a tie. Gordon Gekko's ventless 4x1 in Wall Street (1987) became the film image of the look.",
+      "sources": [
+        "vam-paul-smith-1988",
+        "bamf-gekko-db",
+        "rake-6x1"
+      ],
+      "confidence": "secondary",
+      "note": "The Rake says Giorgio Armani and others briefly revived the 6x1 in the 1980s.",
+      "who": "The power suit",
+      "short": "Back in the mid-1980s with broad padded shoulders; Gordon Gekko's 4x1 in Wall Street (1987)."
+    },
+    {
+      "decades": "2000s-2020s",
+      "scene": "Decline in the US, survival in Britain and classic-menswear revival",
+      "text": "By the mid-2000s double-breasted suits were hard to find in American shops but stayed popular in Britain. Ralph Lauren made the bottom-button 6x1 his signature after seeing Douglas Fairbanks Jr in one. Classic-menswear titles like The Rake champion the 6x1 from tailors such as Cifonelli in Paris, Rubinacci in Naples and Terry Haste in London.",
+      "sources": [
+        "wikipedia-double-breasted",
+        "rake-6x1"
+      ],
+      "confidence": "secondary",
+      "who": "Britain and the classic revival",
+      "short": "Scarce in US shops by the mid-2000s, popular in Britain; The Rake champions the 6x1."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "peacoat",
+      "relation": "derived_from",
+      "note": "The double-breasted lounge jacket was cut from the reefer, a short double-breasted naval jacket. This project has no separate reefer entry, so the peacoat stands in for it as the closest naval double-breasted jacket.",
+      "sources": [
+        "vam-db-suit-1904",
+        "windsor-revisited-1960"
+      ]
+    },
+    {
+      "garment_id": "navy-blazer",
+      "relation": "sibling",
+      "note": "Both can have the same double-breasted front and button stances, such as 6x2. The blazer is not part of a suit: it is worn with odd trousers and usually has contrasting buttons of brass, gilt, pewter or mother of pearl.",
+      "sources": [
+        "gg-blazer-guide"
+      ]
+    },
+    {
+      "garment_id": "drape-suit",
+      "relation": "sibling",
+      "note": "Scholte's drape cut was often made double-breasted in the 1930s-40s; the drape is about the cut, the double-breasted suit about the front.",
+      "sources": [
+        "rake-6x1"
+      ]
+    },
+    {
+      "garment_id": "dinner-jacket",
+      "relation": "sibling",
+      "note": "The double-breasted dinner jacket was its evening counterpart. Once thought too informal for evening because it was worn without a waistcoat, it became popular in the early 1930s.",
+      "sources": [
+        "btg-1930s",
+        "rake-6x1"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "spread-collar-dress-shirt",
+      "note": "Gordon Gekko in Wall Street (1987) wore his 4x1 double-breasted suits with spread-collar shirts with double cuffs.",
+      "sources": [
+        "bamf-gekko-db"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "oxford-shoe",
+      "note": "Gekko wore black leather oxfords with his double-breasted suits in Wall Street (1987).",
+      "sources": [
+        "bamf-gekko-db"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "plimsoll",
+      "note": "A deliberately contrary pairing: Paul Smith's spring/summer 1988 double-breasted pinstripe suit, now in the V&A, was sold as an outfit with white canvas plimsolls and a shirt meant to be worn without a tie.",
+      "sources": [
+        "vam-paul-smith-1988"
+      ],
+      "confidence": "primary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "drape-suit",
+      "how_to_tell_apart": "Look at the cut, not the buttons. A drape cut has broad shoulders and extra fullness over the chest and shoulder blades, and it was cut single- and double-breasted alike; Scholte favoured the double-breasted front because it gave the drape more room. A double-breasted suit without that fullness lies flatter across the chest.",
+      "sources": [
+        "btg-1930s",
+        "rake-6x1"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Extra fullness over chest and shoulder blades**, single- or double-breasted.",
+      "tell_component": "draped-chest"
+    },
+    {
+      "garment_id": "navy-blazer",
+      "how_to_tell_apart": "A double-breasted blazer is not part of a suit: it is worn with trousers that don't match and usually has contrasting buttons of brass, gilt, pewter or mother of pearl. A double-breasted suit jacket comes with trousers in the same cloth.",
+      "sources": [
+        "gg-blazer-guide"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Contrasting brass, gilt or pearl buttons**, with trousers that don't match.",
+      "tell_component": "metal-blazer-buttons"
+    },
+    {
+      "garment_id": "dinner-jacket",
+      "how_to_tell_apart": "A double-breasted dinner jacket is evening wear in black or midnight blue, with silk-faced lapels (grosgrain was usual in the 1930s), often silk-covered buttons, and a bow tie. A double-breasted suit has plain cloth lapels and ordinary buttons.",
+      "sources": [
+        "btg-1930s"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Silk-faced lapels** in black or midnight blue, worn with a bow tie.",
+      "tell_component": "silk-faced-lapels"
+    }
+  ],
+  "notable_makers": [
+    "Frederick Scholte",
+    "Caraceni",
+    "Cifonelli",
+    "Rubinacci",
+    "Terry Haste",
+    "Paul Smith",
+    "Ralph Lauren"
+  ],
+  "sources": [
+    {
+      "key": "vam-db-suit-1904",
+      "kind": "museum",
+      "title": "Double-breasted suit, ca. 1904, cream pinstriped flannel (V&A, O13954)",
+      "url": "https://collections.vam.ac.uk/item/O13954/"
+    },
+    {
+      "key": "gazette-of-fashion-1873",
+      "kind": "book",
+      "title": "Gazette of Fashion, and Cutting-Room Companion (1873): 'The double-breasted lounge-jacket, reefer, or Tweedside...'",
+      "url": "https://books.google.com/books?id=7SIGAAAAQAAJ&pg=PT320"
+    },
+    {
+      "key": "windsor-revisited-1960",
+      "kind": "book",
+      "title": "Edward, Duke of Windsor, Windsor Revisited (1960), p. 60",
+      "url": "https://books.google.com/books?id=ypcDAAAAMAAJ&q=%22double-breasted+lounge%22+reefer"
+    },
+    {
+      "key": "rake-6x1",
+      "kind": "writeup",
+      "title": "Hallmark of the Sartorial Rebel: The 6x1 Double-Breasted Jacket (Wei Koh, The Rake, September 2020)",
+      "url": "https://therake.com/stories/style/hallmark-sartorial-rebel-6x1-double-breasted-jacket/"
+    },
+    {
+      "key": "wikipedia-double-breasted",
+      "kind": "writeup",
+      "title": "Double-breasted (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Double-breasted"
+    },
+    {
+      "key": "vam-utility-db-1940s",
+      "kind": "museum",
+      "title": "Utility suit with double-breasted jacket, CC41 label, 1940s (V&A, O84102)",
+      "url": "https://collections.vam.ac.uk/item/O84102/"
+    },
+    {
+      "key": "vam-paul-smith-1988",
+      "kind": "museum",
+      "title": "Suit, Paul Smith, 1988, navy wool pinstripe (V&A, O84293)",
+      "url": "https://collections.vam.ac.uk/item/O84293/"
+    },
+    {
+      "key": "bamf-gekko-db",
+      "kind": "writeup",
+      "title": "Gordon Gekko's Charcoal Double-Breasted Suit (BAMF Style)",
+      "url": "https://bamfstyle.com/2016/04/11/wallst-gekko-charcoaldb/"
+    },
+    {
+      "key": "sro-1942-541",
+      "kind": "spec",
+      "title": "Making of Civilian Clothing (Restrictions) Order, 1942 (S.R. & O. 1942 No. 541, Board of Trade, 21 March 1942), in Statutory Rules and Orders 1942, vol. 2, p. 503",
+      "url": "https://books.google.com/books?id=TmZLAQAAIAAJ&pg=PA503"
+    },
+    {
+      "key": "hansard-austerity-1944",
+      "kind": "archive",
+      "title": "Austerity Suits, HC Deb 6 April 1944 vol 398 cc2210-49 (Hansard)",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1944/apr/06/austerity-suits"
+    },
+    {
+      "key": "fr-m73a-1942",
+      "kind": "spec",
+      "title": "War Production Board, General Conservation Order M-73-a, to Conserve the Supply of Wool Cloth Entering into the Production of Men's and Boys' Clothing (issued 2 March 1942), Federal Register 7 FR 1670-71 (4 March 1942)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1942-03-04/pdf/FR-1942-03-04.pdf"
+    },
+    {
+      "key": "fr-l224-1942",
+      "kind": "spec",
+      "title": "War Production Board, General Limitation Order L-224, Clothing for Men and Boys, Federal Register 7 FR 8648-49 (27 October 1942)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1942-10-27/pdf/FR-1942-10-27.pdf"
+    },
+    {
+      "key": "boys-outfitter-1935",
+      "kind": "book",
+      "title": "The Boys' Outfitter, vol. 31 (1935), p. 106: 'double-breasted Kent model with the long roll lapel'",
+      "url": "https://books.google.com/books?id=3y6XV-hQBDUC&q=%22Kent+model%22+%22double-breasted%22"
+    },
+    {
+      "key": "btg-1930s",
+      "kind": "writeup",
+      "title": "Depression Era Black Tie, 1930s Golden Age of Tuxedos (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/black-tie-tuxedo-history/depression-1930s-black-tie/"
+    },
+    {
+      "key": "gg-blazer-guide",
+      "kind": "writeup",
+      "title": "The Blazer Guide (Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/navy-blazer-striped-club-guide/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Victorian navy men and yachtsmen wore the reefer, a short jacket with two rows of buttons[^vam-db-suit-1904]. Tailors cut a lounge jacket from it, and by 1873 a trade journal treated the 'double-breasted lounge-jacket, reefer, or Tweedside' as a known style[^gazette-of-fashion-1873]. It was holiday clothing, often striped flannel for the seaside and summer sports[^vam-db-suit-1904]. His grandson, the Duke of Windsor, remembered Edward VII as one of the first to make the reefer popular[^windsor-revisited-1960].\n\nThen it came to town. The overlapping front made a waistcoat unnecessary, so men wore it for business and even evening[^rake-6x1]. Between the wars the Prince of Wales and the Duke of Kent fastened theirs on the bottom button, and Frederick Scholte in London and Domenico Caraceni in Rome built their styles on it[^rake-6x1]. American shops sold the look as the 'Kent model'[^boys-outfitter-1935]. Its extra cloth made it a wartime casualty: Britain banned double-breasted jackets for sale from 1942[^sro-1942-541] until early 1944[^hansard-austerity-1944].\n\nIt came back in the mid-1980s with broad padded shoulders and a low button stance, the power suit of men dressing for success[^vam-paul-smith-1988][^bamf-gekko-db]. By the mid-2000s it was scarce in American shops but held on in Britain[^wikipedia-double-breasted], and tailors in Paris, Naples and London keep the 6x1 alive[^rake-6x1].",
+    "fit": "Fit it buttoned, because that is how it is worn. The overlap should close flat with no pull into an X across the stomach, and the fastening button should sit at your natural waist; set it lower and the jacket goes boxy and the legs look short, which is the most common way this suit goes wrong. Keep the two button columns fairly close together; spaced wide, they make the wearer look wide. The jacket must cover the seat, since the long front line needs length behind it to balance.\n\nGive it some shoulder. A clean, lightly padded or roped shoulder carries the broad front; a collapsed shirt shoulder only works on a soft flannel cut. Peaks should be generous and point up toward the shoulder. The trousers want a high rise so nothing shows below the buttoned front, a pleat or two for ease, and little or no break. A slim, short, low-rise trouser under a DB jacket looks like half of two different suits.",
+    "wearing": "A navy or mid-grey worsted 6x2, plain or with a chalk stripe, goes with a white or pale blue [[spread-collar-dress-shirt]] and a tie. The spread collar matches the width of the peaks; a narrow [[point-collar-dress-shirt]] looks pinched under them. Charcoal flannel is the best winter version, and it is the one that dresses down well: a fine [[crewneck-sweater]], a roll-neck or a [[vintage-knit-polo]] under it works, because the closed front frames the neck the way a tie would. An open-collared dress shirt does not; it leaves a gap the jacket is built to fill.\n\nShoes should have weight. Black [[oxford-shoe]]s for business, brown [[brogue]]s or a [[monk-strap]] with flannel. A [[penny-loafer]] works only if the trousers are cut narrow and short enough not to swamp it. Sneakers with a DB suit are a statement, and they only land with a soft, unpadded cut and a knit instead of a tie. Over it, a [[chesterfield-coat]] or [[polo-coat]] long enough to cover the jacket. It is the wrong choice for a long, hot day, or anywhere you will want to take the jacket off: worn open, the loose fronts flap.",
+    "keep": [
+      "A double-breasted front with a real overlap and two columns of buttons, worn fastened.",
+      "Peak lapels. Notches on a double-breasted front look like a single-breasted lapel on the wrong jacket.",
+      "Matching trousers cut from the same cloth, with enough rise to meet the jacket.",
+      "Buttons in horn or a dark tone that sinks into the cloth.",
+      "A jacket long enough to cover the seat."
+    ],
+    "fine_to_change": [
+      "Button stance: 6x2 is the best start; a 6x1 gives a longer, more relaxed lapel line; a 4x1 reads 1980s unless the shoulders are kept modest.",
+      "A soft natural shoulder instead of a padded or roped one, in flannel or a looser cut.",
+      "Cloth and colour: worsted or flannel, solid or stripe; brown, olive or cream instead of navy and grey, for day and summer.",
+      "A knit or roll-neck in place of shirt and tie.",
+      "Side vents, a centre vent or no vent. Side vents hang best on the long front."
+    ],
+    "no_longer": [
+      "Gilt or brass buttons and odd trousers make it a double-breasted [[navy-blazer]].",
+      "Silk-faced lapels and covered buttons in black or midnight blue make it a [[dinner-jacket]].",
+      "Heavy melton, thigh length and a collar that turns up against the wind make it a [[peacoat]].",
+      "A single-breasted front makes it an ordinary lounge suit."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Double-Breasted Suit",
+      "card_line": "Suit with wide overlapping fronts and two columns of buttons.",
+      "hero_mode": "rings",
+      "origin_short": "It grew from the reefer, the short double-breasted jacket of Victorian navy men and yachtsmen; a trade journal knew it by 1873. Between the wars Scholte and Caraceni made it a town suit.",
+      "wear_short": "A navy or mid-grey worsted 6x2 with peak lapels goes over a spread-collar shirt and tie. It has to fit buttoned, and stay buttoned.",
+      "formality_note": "The most authoritative suit short of evening dress.",
+      "weather_note": "Tropical worsted into the mid-70s°F; heavy flannel with an overcoat near freezing.",
+      "third_fact_note": "Double-breasted with peak lapels; 6x2 is the best start, 6x1 or 4x1 also.",
+      "era_note": "From the Victorian reefer by 1873, current with tailors and brands.",
+      "fit_rule": "Fit it buttoned: the overlap closes flat, the button sits at your natural waist, the jacket covers the seat.",
+      "wearing_rule": "Shoes with weight, a spread collar to match the peaks, and keep it buttoned.",
+      "buying_rule": "Whatever the stance or cloth, it needs a real overlap worn buttoned, peak lapels, matching trousers and dark buttons.",
+      "signature": "**Two columns of buttons** on a wide overlap, with peak lapels.",
+      "anatomy": [
+        {
+          "component_id": "double-breasted-front",
+          "label": "Double-breasted front",
+          "note": "A real overlap, worn fastened. Keep the button columns close; spaced wide, they make you look wide."
+        },
+        {
+          "component_id": "peak-lapels",
+          "label": "Peak lapels",
+          "note": "Generous, pointing up toward the shoulder. Notches look like a lapel from the wrong jacket."
+        },
+        {
+          "component_id": "padded-shoulder",
+          "label": "Lightly padded shoulder",
+          "note": "Carries the broad front. A soft natural shoulder is fine in flannel or a looser cut."
+        },
+        {
+          "component_id": "flap-pockets",
+          "label": "Flap pockets",
+          "note": "The standard suit-jacket hip pocket, with a flap over the opening."
+        },
+        {
+          "component_id": "side-vents",
+          "label": "Side vents",
+          "note": "Hang best on the long front. A centre vent or none is fine."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "jigger-button",
+          "label": "Jigger button",
+          "note": "Hidden inside; it fastens the underlapping front so the overlap lies flat."
+        },
+        {
+          "component_id": "full-canvas",
+          "label": "Full canvas",
+          "note": "A floating wool or horsehair canvas down the whole front, moulding to the wearer."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Overlap closes flat, no X",
+          "component_id": "double-breasted-front"
+        },
+        {
+          "label": "Button at your natural waist",
+          "component_id": "double-breasted-front"
+        },
+        {
+          "label": "Covers the seat",
+          "at": {
+            "view": 0,
+            "point": [
+              350,
+              914
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Shirt & tie",
+          "works": "A white or pale blue [[spread-collar-dress-shirt]] and tie; with flannel, a [[crewneck-sweater]], roll-neck or [[vintage-knit-polo]].",
+          "avoid": "A narrow [[point-collar-dress-shirt]], which looks pinched, or an open-collared dress shirt."
+        },
+        {
+          "slot": "Trousers",
+          "works": "The matching trousers, high in the rise, with a pleat or two and little or no break.",
+          "avoid": "A slim, short, low-rise trouser: half of two different suits."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Black [[oxford-shoe]]s for business; brown [[brogue]]s or a [[monk-strap]] with flannel.",
+          "avoid": "A [[penny-loafer]] under trousers wide enough to swamp it."
+        },
+        {
+          "slot": "Colour",
+          "works": "Navy or mid-grey worsted, plain or chalk stripe; charcoal flannel in winter. Brown, olive or cream for day and summer."
+        },
+        {
+          "slot": "Occasion",
+          "works": "Business, in navy or grey with a tie.",
+          "avoid": "A long, hot day, or anywhere you'll want the jacket off: worn open, the fronts flap."
+        },
+        {
+          "slot": "Over it",
+          "works": "A [[chesterfield-coat]] or [[polo-coat]] long enough to cover the jacket."
+        }
+      ],
+      "outfit": [
+        "spread-collar-dress-shirt",
+        "oxford-shoe"
+      ],
+      "variants_tell": "Six-on-two is standard, while six-on-one and four-on-one fasten lower.",
+      "timeline_origin": {
+        "who": "Victorian tailors",
+        "short": "Cut a lounge jacket from the reefer, the double-breasted jacket of sailors and yachtsmen."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Fit it buttoned, and keep it buttoned."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "deepened": true,
+  "verified": false
+}

@@ -1,0 +1,717 @@
+{
+  "garment_id": "tassel-loafer",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "The top view on the right is upside down: rotate it 180 degrees so the toe points up and the heel opening is at the bottom, with the tassels near the top of the vamp. Keep the side profile exactly as it is."
+  ],
+  "status": "approved",
+  "notes": "checked: moc-toe seam, collar cord with two tassels on vamp, plain heel, leather sole and stacked heel, no kiltie; edit 1 rotated top view to toe-up",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9972
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          69,
+          361,
+          651,
+          670
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          693,
+          105,
+          931,
+          896
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / shell-cordovan apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              450,
+              485,
+              615,
+              575
+            ],
+            "marker": [
+              535,
+              530
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              425,
+              416,
+              640,
+              644
+            ],
+            "crop_garment": 0.95,
+            "crop_shared_with": [
+              "shell-cordovan"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "shell-cordovan"
+        ]
+      },
+      {
+        "id": "shell-cordovan",
+        "kind": "fabric",
+        "label": "Shell cordovan",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell calfskin-leather / shell-cordovan apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              450,
+              485,
+              615,
+              575
+            ],
+            "marker": [
+              535,
+              530
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              425,
+              416,
+              640,
+              644
+            ],
+            "crop_garment": 0.95,
+            "crop_shared_with": [
+              "calfskin-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "calfskin-leather"
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth leather surface drawn rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "moccasin-construction",
+        "kind": "construction",
+        "label": "Moccasin construction",
+        "visible": true,
+        "status": "global",
+        "reason": "continuous wraparound side leather joined to a stitched top apron plug",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              110,
+              495,
+              320,
+              595
+            ],
+            "marker": [
+              165,
+              565
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              93,
+              415,
+              337,
+              675
+            ],
+            "crop_garment": 0.641
+          }
+        ]
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched leather welt strip running along the sole perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              165,
+              600,
+              295,
+              634
+            ],
+            "marker": [
+              210,
+              618
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              81,
+              553,
+              638,
+              636
+            ],
+            "refined": true,
+            "crop": [
+              150,
+              532,
+              310,
+              702
+            ],
+            "crop_garment": 0.689
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              745,
+              117,
+              855,
+              170
+            ],
+            "marker": [
+              801,
+              131
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              703,
+              118,
+              920,
+              525
+            ],
+            "refined": true,
+            "crop": [
+              720,
+              82,
+              880,
+              252
+            ],
+            "crop_garment": 0.619
+          }
+        ]
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "tanned leather outsole and stacked leather heel in side profile",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              260,
+              616,
+              390,
+              657
+            ],
+            "marker": [
+              330,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              80,
+              556,
+              639,
+              656
+            ],
+            "refined": true,
+            "crop": [
+              245,
+              551,
+              405,
+              722
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "moc-toe",
+        "kind": "toe",
+        "label": "Moc toe",
+        "visible": true,
+        "status": "local",
+        "reason": "U-shaped stitched apron seam around the top of the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              125,
+              504,
+              313,
+              546
+            ],
+            "marker": [
+              215,
+              534
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              142,
+              440,
+              302,
+              610
+            ],
+            "crop_garment": 0.793
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              186,
+              882,
+              445
+            ],
+            "marker": [
+              801,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              642,
+              147,
+              958,
+              484
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "global",
+        "reason": "slip-on loafer tongue and collar opening with no working laces or fastenings",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              290,
+              374,
+              465,
+              502
+            ],
+            "marker": [
+              352,
+              426
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              281,
+              335,
+              474,
+              541
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "tassels",
+        "kind": "upper",
+        "label": "Tassels",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of small leather tassels tied on a decorative cord over the vamp",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              219,
+              433,
+              324,
+              520
+            ],
+            "marker": [
+              256,
+              476
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              192,
+              391,
+              352,
+              562
+            ],
+            "crop_garment": 0.666
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              744,
+              333,
+              865,
+              468
+            ],
+            "marker": [
+              788,
+              380
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              722,
+              313,
+              887,
+              488
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "penny-loafer",
+        "tells": [
+          {
+            "feature": "two small leather tassels on top of the instep with no strap",
+            "component_id": "tassels",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              744,
+              333,
+              865,
+              468
+            ],
+            "marker": [
+              788,
+              380
+            ],
+            "crop": [
+              722,
+              313,
+              887,
+              488
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "horsebit-loafer/two leather tassels hanging from a cord across the instep with no metal bar",
+              "deck-shoe/decorative lace ending in leather tassels on the vamp",
+              "camp-moccasin/decorative vamp cord ending in leather tassels"
+            ]
+          },
+          {
+            "feature": "thin decorative cord running around the collar",
+            "component_id": "tassels",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              342,
+              416,
+              608,
+              528
+            ],
+            "marker": [
+              476,
+              475
+            ],
+            "crop": [
+              338,
+              326,
+              612,
+              618
+            ],
+            "crop_garment": 0.719,
+            "crop_shared_with": [
+              "camp-moccasin/decorative collar cord threaded through slots without side eyelets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "horsebit-loafer",
+        "tells": [
+          {
+            "feature": "two leather tassels hanging from a cord across the instep with no metal bar",
+            "component_id": "tassels",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              744,
+              333,
+              865,
+              468
+            ],
+            "marker": [
+              788,
+              380
+            ],
+            "crop": [
+              722,
+              313,
+              887,
+              488
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "penny-loafer/two small leather tassels on top of the instep with no strap",
+              "deck-shoe/decorative lace ending in leather tassels on the vamp",
+              "camp-moccasin/decorative vamp cord ending in leather tassels"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "deck-shoe",
+        "tells": [
+          {
+            "feature": "decorative lace ending in leather tassels on the vamp",
+            "component_id": "tassels",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              744,
+              333,
+              865,
+              468
+            ],
+            "marker": [
+              788,
+              380
+            ],
+            "crop": [
+              722,
+              313,
+              887,
+              488
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "penny-loafer/two small leather tassels on top of the instep with no strap",
+              "horsebit-loafer/two leather tassels hanging from a cord across the instep with no metal bar",
+              "camp-moccasin/decorative vamp cord ending in leather tassels"
+            ]
+          },
+          {
+            "feature": "unlaced vamp and instep with no eyelets",
+            "component_id": "pull-on",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              290,
+              374,
+              386,
+              495
+            ],
+            "marker": [
+              352,
+              426
+            ],
+            "crop": [
+              258,
+              353,
+              418,
+              523
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "feature": "leather sole with stacked heel instead of a flat slit rubber sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              80,
+              556,
+              639,
+              656
+            ],
+            "marker": [
+              330,
+              640
+            ],
+            "crop": [
+              242,
+              476,
+              485,
+              736
+            ],
+            "crop_garment": 0.638,
+            "crop_shared_with": [
+              "camp-moccasin/leather sole with stacked heel instead of a flat grooved rubber sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "camp-moccasin",
+        "tells": [
+          {
+            "feature": "decorative vamp cord ending in leather tassels",
+            "component_id": "tassels",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              744,
+              333,
+              865,
+              468
+            ],
+            "marker": [
+              788,
+              380
+            ],
+            "crop": [
+              722,
+              313,
+              887,
+              488
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "penny-loafer/two small leather tassels on top of the instep with no strap",
+              "horsebit-loafer/two leather tassels hanging from a cord across the instep with no metal bar",
+              "deck-shoe/decorative lace ending in leather tassels on the vamp"
+            ]
+          },
+          {
+            "feature": "decorative collar cord threaded through slots without side eyelets",
+            "component_id": "tassels",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              342,
+              416,
+              608,
+              528
+            ],
+            "marker": [
+              476,
+              475
+            ],
+            "crop": [
+              338,
+              326,
+              612,
+              618
+            ],
+            "crop_garment": 0.719,
+            "crop_shared_with": [
+              "penny-loafer/thin decorative cord running around the collar"
+            ]
+          },
+          {
+            "feature": "leather sole with stacked heel instead of a flat grooved rubber sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              80,
+              556,
+              639,
+              656
+            ],
+            "marker": [
+              330,
+              640
+            ],
+            "crop": [
+              242,
+              476,
+              485,
+              736
+            ],
+            "crop_garment": 0.638,
+            "crop_shared_with": [
+              "deck-shoe/leather sole with stacked heel instead of a flat slit rubber sole"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 97.5,
+      "usage": {
+        "prompt": 4426,
+        "output": 1341,
+        "thinking": 13114
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (moccasin apron, vamp, quarters) in black calf, with the thin cord around the collar and the two small leather tassels in the same black leather. Leather sole and heel in natural oak-leather tones. Inside of the shoe opening as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Get black calf first."
+      },
+      {
+        "field": "summary",
+        "quote": "Black calf is the pair to own"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "Two small leather tassels on a thin cord around the collar."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "a single oak-leather sole on a Goodyear welt"
+      }
+    ]
+  }
+}

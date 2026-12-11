@@ -1,0 +1,109 @@
+{
+  "garment_id": "ma-1",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:43:04+00:00",
+  "seconds": 95.5,
+  "usage": {
+    "prompt": 1649,
+    "output": 4289,
+    "thinking": 5569
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 4,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Official U.S. defense specification records in DLA ASSIST and EverySpec confirm MIL-J-8279G (18 March 1988) and Amendment 1 (31 October 1990) as the final military revisions before the specification was formally canceled in March 2023. While some secondary writeups (such as Heddels' 2017 flight jacket guide) repeat a 1949–50 origin, no primary spec supports that date; specialist maker Buzz Rickson's and archival research citing Kesaharu Imai's Suit Up! (1993) place the MA-1's introduction in the mid-1950s following the B-15D.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "ASSIST-QuickSearch Document Details: MIL-J-8279",
+          "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=6903",
+          "kind": "spec",
+          "says": "Lists MIL-J-8279 Revision G (18 March 1988), Revision G Amendment 1 (31 October 1990), and Revision G Notice 1 – Cancellation (20 March 2023)."
+        },
+        {
+          "title": "MIL-J-8279G, Military Specification: Jacket, Cold Weather (18 Mar 1988) - EverySpec",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-8279G_9439/",
+          "kind": "spec",
+          "says": "Specifies one type of intermediate cold-weather jacket designated type MA-1 under MIL-J-8279G (18 March 1988)."
+        },
+        {
+          "title": "No. BR14700 / Toyo Enterprise 55th Anniversary Model \"Type MA-1 & Type B-15C (Mod.) Reversible\" - Buzz Rickson's",
+          "url": "https://www.buzzricksons.jp/news/337/",
+          "kind": "maker",
+          "says": "Traces the intermediate-zone lineage through the nylon B-15B, B-15C, and B-15D to the MA-1's appearance in the 1950s under MIL-J-8279."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Orange-lined reversible MA-1",
+      "verdict": "supported",
+      "finding": "Maker archive notes from Buzz Rickson's and writeups in Heddels confirm the core claim: the classic MA-1 pairs a sage-green nylon shell with a bright orange reversible lining designed so downed aircrew could turn the jacket inside out for rescue visibility. Buzz Rickson's and surviving contract archives date this reversible orange-lined variant to the 1961 MIL-J-8279C specification (though a few secondary accounts cite 1963 / rev D), and the final ground-crew revision (rev G, 1988) reverted to a green lining.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "No. BR14700 / Toyo Enterprise 55th Anniversary Model \"Type MA-1 & Type B-15C (Mod.) Reversible\" - Buzz Rickson's",
+          "url": "https://www.buzzricksons.jp/news/337/",
+          "kind": "maker",
+          "says": "States that from the 1961 MIL-J-8279 (Type C) spec, the MA-1 was redesigned as a reversible jacket with an orange lining for emergency visibility, becoming the classic version most people picture."
+        },
+        {
+          "title": "MA-1 Style Bomber Jackets - Five Plus One - Heddels",
+          "url": "https://www.heddels.com/2017/03/ma-1-style-bomber-jackets-five-plus-one/",
+          "kind": "writeup",
+          "says": "Notes that classic MA-1s have a nylon outer shell and a bright orange lining so a pilot who bailed out could reverse the jacket to be easier to locate."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[0] 1969-1990s UK skinheads, soulboys and football lads",
+      "verdict": "disputed",
+      "finding": "The timing and subcultural sequence remain disputed and lack strong archival corroboration for the earliest dates. Secondary citations of Museum of London senior curator Beatrice Behlen place skinhead adoption of the MA-1 in the late 1970s rather than 1969–70, and academic work on late-1970s UK punk/skinhead dress (Weiner 2018) emphasizes Harringtons and Crombies as the period's staples, while the specific 1969–70 skinhead, mid-1970s soulboy, football terrace, and 1984–85 Redskins details rest primarily on a single blog series (Creases Like Knives) rather than museum or book sources.",
+      "suggested_text": "US military surplus MA-1s entered British youth culture in the 1970s, though accounts disagree on whether they were worn briefly by first-wave skinheads around 1969–70 or only caught on in the late 1970s. By the early 1980s skinhead revival, the MA-1—in sage green, black, and burgundy—had become a defining subcultural jacket alongside the Harrington and Crombie, worn across Oi!, football terrace, and punk scenes. During the 1980s, black MA-1s became associated with far-right 'boneheads', though they were also worn by anti-fascist skinheads and bands such as the Redskins.",
+      "evidence": [
+        {
+          "title": "Weiner, N. (2018), \"'Put on your boots and Harrington!': The ordinariness of 1970s UK punk\"",
+          "url": "https://uhra.herts.ac.uk/id/eprint/7366/1/PUNK_7.2_2_art_Weiner_FINAL_aam.pdf",
+          "kind": "book",
+          "says": "Documents that Harrington jackets, boots, and Crombies were the core late-1970s punk/bootboy/skinhead garments, with MA-1s appearing alongside them around 1980."
+        },
+        {
+          "title": "Altitude and attitude: The story of the MA-1 from cockpits to council estates – Part 2",
+          "url": "https://creaseslikeknives.com/altitude-and-attitude-the-story-of-the-ma-1-from-cockpits-to-council-estates-part-2/",
+          "kind": "writeup",
+          "says": "Quotes Redskins bassist Martin Hewes on adopting black MA-1s in 1984–85 to stand out from the sage-green ones worn by other skinheads."
+        }
+      ]
+    },
+    {
+      "field": "often_confused_with[2] harrington-jacket",
+      "verdict": "supported",
+      "finding": "Maker specifications from Baracuta (originator of the G9 Harrington) and menswear guides from Heddels confirm the distinguishing details: both jackets have ribbed cuffs and waistbands, but the Harrington is defined by its cotton or cotton-blend shell, two-button 'dog ear' stand collar, and tartan lining, whereas the MA-1 features a nylon shell, rib-knit collar, and zippered utility pocket on the left sleeve.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "What is the G9? - Baracuta Support Center",
+          "url": "https://support.baracuta.com/en-US/what-is-the-g9-327300",
+          "kind": "maker",
+          "says": "Lists the Baracuta G9 Harrington's signature details: ribbed hem and cuffs, two-button dog ear collar, slanted single-button pockets, umbrella back yoke, and Fraser Tartan lining."
+        },
+        {
+          "title": "Harrington Style Jackets - Five Plus One - Heddels",
+          "url": "https://www.heddels.com/2022/07/harrington-style-jackets-five-plus-one-2/",
+          "kind": "writeup",
+          "says": "Identifies the classic Harrington pattern as having a double-button collar, elasticated/ribbed cuffs and hem, flapped buttoned hand pockets, and a check/tartan lining."
+        },
+        {
+          "title": "American Flight Jackets From 1947 to Present – The Complete Guide - Heddels",
+          "url": "https://www.heddels.com/2017/12/american-flight-jackets-from-1947-to-present-the-complete-guide-2/",
+          "kind": "writeup",
+          "says": "Describes the MA-1 as made from nylon with a wool knit collar, cuffs, and waistband, and a zippered left-sleeve pocket with pen-holders."
+        }
+      ]
+    }
+  ]
+}

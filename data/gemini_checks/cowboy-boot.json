@@ -1,0 +1,69 @@
+{
+  "garment_id": "cowboy-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:03:57+00:00",
+  "seconds": 79.4,
+  "usage": {
+    "prompt": 1335,
+    "output": 2806,
+    "thinking": 5601
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Canonical archival and museum sources confirm the cowboy boot emerged in cattle-trail boot shops in the late 1860s and 1870s with no single inventor. Barbara Brackman's study in Kansas History (Kansas Historical Society, 1995) documents Thomas C. McInerney operating in Abilene by 1868 and notes that Charles Hyer's 1875 date comes from company promotional lore while census and newspaper records place his arrival in Olathe around 1876 and the Hyer shop's founding around 1880; the Texas State Historical Association confirms H. J. Justin opened his Spanish Fort shop in 1879, and the Bata Shoe Museum dates the boot's invention to the late nineteenth century.",
+      "suggested_text": "The cowboy boot took shape in the late 1860s and 1870s in boot shops along the cattle trails in Kansas and Texas, where Texas drovers bought custom boots. Thomas C. McInerney of Abilene, Kansas, began making boots there in 1868 and employed up to twenty men in the summer season making high-heeled, red-topped boots. Charles Hyer of Olathe, Kansas, is traditionally said in company lore to have made a cowboy's custom pair in 1875, though census and newspaper records place his arrival around 1876 and the Hyer brothers' shop around 1880. H. J. 'Daddy Joe' Justin opened his boot shop at Spanish Fort, Texas, on the Chisholm Trail, in 1879. The type has no single originator and is still made by many companies, so it has no end date.",
+      "evidence": [
+        {
+          "title": "Kansas History, Vol. 18, No. 1 (Spring 1995), Barbara Brackman on cowboy boot origins (Kansas Historical Society)",
+          "url": "https://www.kansashistory.gov/publicat/history/1995spring_brackman.pdf",
+          "kind": "archive",
+          "says": "Documents 121 cobblers in Kansas in the 1870s, notes Thomas C. McInerney advertised in the 1870 Abilene Chronicle that he had been making boots since 1868, and finds Charles Hyer absent from the 1875 Kansas census with local Hyer shop ads beginning November 25, 1880."
+        },
+        {
+          "title": "The Legacy of Herman Joseph Justin: Pioneer Bootmaker (Handbook of Texas, TSHA)",
+          "url": "https://www.tshaonline.org/handbook/entries/justin-herman-joseph",
+          "kind": "archive",
+          "says": "States that Herman Joseph Justin opened his boot shop at Spanish Fort on the Chisholm Trail in 1879."
+        },
+        {
+          "title": "Rough & Ready: A History of the Cowboy Boot (Bata Shoe Museum)",
+          "url": "https://batashoemuseum.ca/rough-and-ready/",
+          "kind": "museum",
+          "says": "Dates the invention of the cowboy boot to the late nineteenth century."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "While the TSHA Handbook of Texas confirms H. J. Justin's $35 loan from the Gainesville barber and trail-drive ordering at Spanish Fort, canonical sources dispute or contradict several other details. Kansas Historical Society research (Brackman 1995; Brackman, Chinn, and Hoy 1994) shows John Cubine did not move to Coffeyville until 1876 (a decade after the Civil War, not 'just after') and challenges the direct Mexican vaquero boot lineage in favor of European immigrant bootmakers adapting Wellington and Hessian riding boots. Both Brackman and Bata Shoe Museum Senior Curator Elizabeth Semmelhack also undermine the Hyer pointed-toe story, with Semmelhack noting pointed toes entered cowboy boots with 1890s–1910s men's fashion rather than an 1875 custom request.",
+      "suggested_text": "The boot grew out of older riding and military boots rather than being invented by one maker. After the Civil War, cowboys wore whatever footwear they had—including surplus cavalry boots—and European-trained cobblers in Kansas and Texas trail towns adapted styles such as the English Wellington and Hessian riding boot to drovers' needs (historians debate how much the form owed to Mexican vaquero footwear, since vaqueros often rode in flat-heeled boots or shoes with hooded stirrups called tapaderos). John Cubine, who opened in Chetopa, Kansas, in 1874 and moved to Coffeyville in 1876, popularized the 'Coffeyville boot' with large 'mule-ear' pull straps. Hyer promotional lore has a Colorado cowboy in 1875 asking for a pointed toe, high slanted heel, and scalloped top, though nineteenth-century photos and Bata Shoe Museum research indicate pointed toes actually entered cowboy boot design with broader men's footwear fashion in the 1890s–1910s. In Texas, H. J. Justin used thirty-five dollars borrowed from the Gainesville barber to open his shop at Spanish Fort in 1879, where cowboys ordered boots on the way north and collected them on the way home.",
+      "evidence": [
+        {
+          "title": "Kansas History, Vol. 18, No. 1 (Spring 1995), Barbara Brackman on cowboy boot origins (Kansas Historical Society)",
+          "url": "https://www.kansashistory.gov/publicat/history/1995spring_brackman.pdf",
+          "kind": "archive",
+          "says": "Documents John Cubine opening in Chetopa in 1874 and moving to Coffeyville in 1876 (first Coffeyville Journal ad Oct. 7, 1876), notes Spanish/vaquero horsemen used tapaderos and flat-heeled footwear rather than high-heeled stiff boots, and traces Hyer's 'lone cowboy' invention tale to later promotional copy."
+        },
+        {
+          "title": "Cowboy Boots: The Kansas Story (Kansas State Historical Society, 1994)",
+          "url": "https://www.kansashistory.gov/teachers/pdfs/cowboy_boot_catalog.pdf",
+          "kind": "museum",
+          "says": "Highlights the influence of European immigrant bootmakers (German, Irish, British), notes 19th-century cowboy boots had straight or V-cut tops, high heels, flat toes, and exposed or mule-ear pull straps, and questions attributing the high heel solely to Spanish/charro tradition."
+        },
+        {
+          "title": "Cowboy Boots, the Iconic Expression of Western Wear (quoting Bata Shoe Museum Curator Elizabeth Semmelhack)",
+          "url": "https://www.medicinemangallery.com/blogs/essential-west/beta-shoe-museum-july-2025",
+          "kind": "writeup",
+          "says": "Quotes Semmelhack: 'The pointed toe is often said to have been designed to make it easier for cowboys to slip their feet into their stirrups, but it really only became a part of cowboy boot design when pointy toes in general became popular in men's fashion in the 1890s to 1910s.'"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "garment_id": "detachable-collar-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:31:30+00:00",
+  "seconds": 79.1,
+  "usage": {
+    "prompt": 1174,
+    "output": 3250,
+    "thinking": 5191
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Victoria and Albert Museum dates men's detachable collars to the 1820s without naming a single inventor, while Troy's local histories vary between 1820, 1827, and 1829 for the city's start. Archival trade press (Commercial and Financial Chronicle, 1954) confirms the 1920s collapse of stiff detachable collars as returning WWI soldiers adopted soft attached-collar shirts, and contemporary menswear coverage (Permanent Style) confirms ongoing use for formal evening dress and British barristers.",
+      "suggested_text": "Separate collars appear in the 1820s in both Britain and the United States; Troy, New York, traditionally dates its local invention to 1827 (with commercial production beginning by 1829). Everyday use collapsed in the 1920s as attached soft collars took over after World War I, and by the 1930s few shirtmakers treated them as daily wear. Still made for formal evening dress, barristers, and enthusiasts.",
+      "evidence": [
+        {
+          "title": "Fitzwilliam — Morgan and Ball Outfitters (Victoria and Albert Museum via Google Arts & Culture)",
+          "url": "https://artsandculture.google.com/asset/fitzwilliam-morgan-and-ball-outfitters/kgH-meK67sVPXw?hl=en",
+          "kind": "museum",
+          "says": "Men started wearing detachable collars in the 1820s; most were heavily starched cotton or linen attached with studs."
+        },
+        {
+          "title": "Commercial and Financial Chronicle, Vol. 179, No. 5290 (January 14, 1954)",
+          "url": "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/january-14-1954-555895/fulltext",
+          "kind": "archive",
+          "says": "Tens of thousands of soldiers returning from World War I, used to soft collar-attached army shirts, demanded the same in civilian wear, forcing Cluett, Peabody to shift away from starched detachable collars in the 1920s."
+        },
+        {
+          "title": "When to wear a tie: Personality and opportunity — Permanent Style",
+          "url": "https://www.permanentstyle.com/2024/02/when-to-wear-a-tie-personality-and-opportunity.html",
+          "kind": "writeup",
+          "says": "Male barristers still wear detachable collar shirts so they can switch between a turndown collar and court dress; Permanent Style also documents bespoke evening dress shirts made with detachable stiff wing collars."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "The Hannah Montague story is disputed local tradition: the Albany Institute notes conflicting accounts dating it to 1820 or crediting Rev. Ebenezer Brown in 1827–1829, and even Orlando Montague's trade varies between blacksmith (Albany Institute) and women's shoe merchant/manufacturer (National Park Service NRHP nomination for the Kate Mullany House, citing Carole Turbin). However, the 1900 U.S. Census special report (Bulletin 188, 1902) confirms Brown's commercial start, the 1845 addition of cuffs, and Troy's near-monopoly—accounting for 89.5% of New York's collar and cuff output in a state that produced ~99% of the U.S. total—while Weise (1886) confirms Cluett, Peabody's 1851 River Street roots as Maullin & Blanchard.",
+      "suggested_text": "Local tradition in Troy, New York, credits Hannah Montague—whose husband Orlando is variously described as a blacksmith or a shoe manufacturer—with cutting the collars off his shirts in the 1820s so they could be washed separately. Early industry histories, including the 1900 U.S. Census report, credit retired Methodist minister and dry-goods merchant Rev. Ebenezer Brown with launching commercial manufacture around 1829, paying local women to sew separate linen 'string collars' sold boxed in his shop. Troy grew into the 'Collar City': cuffs were added in 1845, sewing machines arrived in the early 1850s, and by the 1900 U.S. Census Troy alone produced nearly 90% of America's collars and cuffs. The largest maker became Cluett, Peabody & Co., whose roots go back to Maullin & Blanchard, collar makers at 282 River Street from 1851, and whose flagship brand was Arrow.",
+      "evidence": [
+        {
+          "title": "Twelfth Census of the United States, Census Bulletin No. 188: Manufactures — Collars and Cuffs (June 12, 1902)",
+          "url": "https://www2.census.gov/library/publications/decennial/1900/bulletins/manufacturing/188-manufactures-collars-and-cuffs.pdf",
+          "kind": "archive",
+          "says": "Credits retired Methodist minister Ebenezer Brown with first conceiving commercial collar production in Troy, dates cuff making in Troy to 1845, and reports that New York accounted for ~99% of U.S. collar and cuff manufacture with Troy alone producing 89.5% of the state's collars and cuffs."
+        },
+        {
+          "title": "Shirt Collars — Albany Institute of History and Art",
+          "url": "https://www.albanyinstitute.org/online-exhibition/50-objects/section/shirt-collars",
+          "kind": "museum",
+          "says": "Notes that some documents credit Hannah Montague (wife of blacksmith Orlando Montague) in 1820 while other histories credit Rev. Ebenezer Brown in 1827 or 1829; dates cuffs to 1845 and Wheeler & Wilson sewing machines to 1851–1852."
+        },
+        {
+          "title": "National Register of Historic Places Registration Form: Kate Mullany House (National Park Service)",
+          "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/98000453_text",
+          "kind": "archive",
+          "says": "Describes Orlando Montague as 'a prosperous merchant and manufacturer of women's fine shoes,' contradicting the blacksmith version of the local story."
+        }
+      ]
+    }
+  ]
+}

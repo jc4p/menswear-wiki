@@ -1,0 +1,70 @@
+---
+// "On this page" row on desktop; a jump bar with short labels on phones. Not sticky: in-app browsers (X on iOS) pin it mid-screen over the text.
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  items: GarmentPage["contents"];
+}
+const { items } = Astro.props;
+---
+
+<nav class="contents" aria-label="On this page">
+  <div class="inner">
+    <span class="label">On this page</span>
+    {
+      items.map((c) => (
+        <a href={`#${c.id}`}>
+          <span class="long">{c.label}</span>
+          <span class="short">{c.short}</span>
+        </a>
+      ))
+    }
+  </div>
+</nav>
+
+<style>
+  .contents {
+    background: var(--ground);
+    border-top: var(--heavy);
+    border-bottom: var(--heavy);
+  }
+  .inner {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: var(--max);
+    margin-inline: auto;
+    padding: 12px var(--pad);
+    overflow-x: auto;
+    white-space: nowrap;
+    font-weight: 500;
+    scrollbar-width: none;
+  }
+  .label,
+  .long {
+    display: none;
+  }
+  @media (min-width: 960px) {
+    .contents {
+      border-top: 0;
+      border-bottom: var(--hair);
+    }
+    .inner {
+      gap: 32px;
+      padding: 20px var(--pad);
+      font-size: 18px;
+      line-height: 24px;
+    }
+    .label {
+      display: inline;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    .long {
+      display: inline;
+    }
+    .short {
+      display: none;
+    }
+  }
+</style>

@@ -1,0 +1,494 @@
+{
+  "id": "harness-boot",
+  "name": "Harness Boot",
+  "aka": [
+    "motorcycle harness boot"
+  ],
+  "category": "footwear",
+  "type": "work-boots",
+  "lineage": [
+    "moto",
+    "biker"
+  ],
+  "style_tags": [
+    "biker",
+    "hippie",
+    "country",
+    "americana",
+    "heritage"
+  ],
+  "length": "calf",
+  "formality": 1,
+  "summary": "A tall, laceless pull-on leather boot with a square toe and fixed straps meeting at a metal ring on each side of the ankle. Wear it under the jeans, not over them: what should show is the square toe and the ring, nothing more.",
+  "era": {
+    "start_year": 1960,
+    "end_year": null,
+    "text": "Frye of Marlborough, Massachusetts, is the maker most tied to the square-toed pull-on boot with a ring-and-strap harness, and still makes it alongside many other makers, so the type has never stopped. When it began is disputed: Frye-based histories put the first Harness design in 1938 and a relaunch with a stacked heel and wider toe in 1960, but harness boots only show up widely in US newspaper ads in late 1970 and 1971.",
+    "sources": [
+      "idch-frye",
+      "wikipedia-motorcycle-boot",
+      "billings-gazette-1970",
+      "salt-lake-tribune-1971",
+      "frye-heritage"
+    ],
+    "confidence": "disputed",
+    "note": "The International Directory of Company Histories entry on Frye (drawing on Marc Kristal's 2013 Rizzoli brand history) says the harness boot was designed in 1938 and 'in 1960 the harness boot was relaunched with a stacked heel and wider toe'. Wikipedia's motorcycle boot article puts the straps and rings in the 1960s. Frye's own heritage page lists 'the birth of The Harness' straight after its 1960s entry, with no year of its own. Period ads tell a later story: a Billings Gazette ad of 18 December 1970 calls men's harness boots 'the most popular Boot of the season', and a Salt Lake Tribune ad of 27 August 1971 sells Frye harness boots. ASME (2015) says Frye introduced it 'around 1860', which predates Frye's first boots and is ignored here. 1960 is used as the date of the square-toed relaunch, not a proven first year."
+  },
+  "origin": {
+    "text": "Frye, a Massachusetts bootmaker founded in 1863, says it modelled its Harness boot on the boots of Civil War cavalry soldiers: tall, square-toed riding boots. The leather straps and brass ring at the ankle come from horse harness and serve no real fastening purpose. Frye's version became the reference design, and by December 1970 a Montana store was selling men's and boys' harness boots from an unnamed 'famous brand' as the most popular boot of the season.",
+    "sources": [
+      "idch-frye",
+      "frye-heritage",
+      "frye-harness-12r",
+      "standard-strange-engineer",
+      "billings-gazette-1970"
+    ],
+    "confidence": "secondary",
+    "note": "The cavalry inspiration is Frye's own story (heritage page and product copy), repeated by the International Directory of Company Histories ('inspired by Civil War-era cavalry boots ... four leather straps and a brass ring') and Standard & Strange. No independent record shows who first put rings and straps on a square-toed boot. The Billings Gazette ad (18 December 1970) sells men's harness boots as 'slight irregulars from a famous brand' and boys' harness boots, without naming the maker. 'Snoot boot', once listed as another name, is a 1971 ad term for a blunt-toed boot that may or may not carry a harness, so it was dropped."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "A riding boot. The tall shaft protects the leg, the lack of laces means nothing can catch on the machine, and on a motorcycle the thick leather shields the shin from hot exhaust pipes and the engine. The harness itself is decoration taken from horse tack.",
+    "sources": [
+      "wikipedia-motorcycle-boot",
+      "standard-strange-engineer",
+      "frye-heritage"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 20,
+    "max_f": 75,
+    "note": "Comfortable from about 35 to 70 °F. Down to about 20 °F, wear thick wool socks; the current Frye 12R is unlined (1970s Fryes were advertised as fully leather lined), so it isn't warm on its own. Oiled leather and a rubber sole handle rain and slush well, but the shaft is loose, so deep snow gets in over the top. Above 75 °F a tall unlined leather boot gets hot."
+  },
+  "components": {
+    "fabric": [
+      "oil-tanned-leather"
+    ],
+    "construction": [
+      "goodyear-welt"
+    ],
+    "sole": [
+      "composition-sole",
+      "lug-sole"
+    ],
+    "toe": [
+      "square-toe"
+    ],
+    "lacing": [
+      "pull-on"
+    ],
+    "upper": [
+      "harness-ring-strap",
+      "pull-tabs"
+    ],
+    "lining": [],
+    "detail": []
+  },
+  "variants": [
+    {
+      "name": "Frye Harness 12R",
+      "years": "1960s-present",
+      "differences": "The standard version: a 12-inch shaft, square toe, unlined oiled leather, a Goodyear-welted rubber sole, side pull tabs, and a harness with metal rings and small studs. Black is the most common colour; tan and brown versions are also sold.",
+      "sources": [
+        "frye-harness-12r",
+        "frye-heritage",
+        "wikipedia-motorcycle-boot"
+      ],
+      "confidence": "primary",
+      "swatch": []
+    },
+    {
+      "name": "Short harness boot (Frye Harness 8R and similar)",
+      "years": "undated-present",
+      "differences": "Same harness, square toe and unlined leather on an 8-inch shaft, so it fits under straight jeans instead of showing above the hem.",
+      "sources": [
+        "frye-harness-8r"
+      ],
+      "confidence": "primary",
+      "note": "Maker's product page; the launch year is not given, so the years are when the maker's page lists it.",
+      "short_name": "Short harness boot",
+      "swatch": []
+    },
+    {
+      "name": "Heavy work-boot harness (Wesco and similar)",
+      "years": "undated-present",
+      "differences": "Made by work-boot makers such as Wesco, with a hard rubber sole that is either flat or lugged, an optional built-in steel toe, and sometimes an adjustable strap at the top of the shaft instead of pull tabs. These look closer to an engineer boot except for the ring harness.",
+      "sources": [
+        "wikipedia-motorcycle-boot"
+      ],
+      "confidence": "secondary",
+      "note": "Wikipedia gives no date for work-boot makers' harness boots; the years only mark the source, which shows a Wesco pair.",
+      "short_name": "Work-boot harness",
+      "swatch": []
+    },
+    {
+      "name": "Women's and fashion harness boots",
+      "years": "1970s-present",
+      "differences": "Slimmer shafts, higher heels, suede or distressed leather, and shorter ankle versions. Frye sells many women's harness styles alongside the men's boot.",
+      "sources": [
+        "quinn-the-boot"
+      ],
+      "confidence": "secondary",
+      "short_name": "Women's and fashion",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1950s",
+      "scene": "Greasers and postwar bikers",
+      "text": "After the war, tall laceless boots became the motorcycle-club boot, and the look spread to teenage greasers with black leather jackets and Levi's. Most of them wore engineer boots, but a fashion reference lists harness boots alongside engineer boots, creepers and Chuck Taylors as greaser footwear.",
+      "sources": [
+        "blanco-clothing-fashion",
+        "standard-strange-engineer"
+      ],
+      "confidence": "secondary",
+      "note": "Blanco et al. (2015) name harness boots for greasers, which sits awkwardly with the sources that date the harness boot to the 1960s. Ring-strapped boots may simply have been around earlier than Frye's version.",
+      "who": "Greasers and postwar bikers",
+      "short": "Most wore engineer boots, but one reference lists harness boots among greaser footwear."
+    },
+    {
+      "decades": "1970s",
+      "scene": "Long-hairs, counterculture and bikers",
+      "text": "Frye's square-toed harness boot caught on with young people around 1970-71. Store ads from 1971 sold Frye harness boots as back-to-school wear next to bell-bottoms and flares, and a company history says it was worn by rock stars, flower children, revolutionaries and ordinary college students. Bikers took to it at the same time: by 1977 Frye was advertising harness-strapped 'Bike Boots' in Cycle World.",
+      "sources": [
+        "salt-lake-tribune-1971",
+        "idch-frye",
+        "cycle-world-1977"
+      ],
+      "confidence": "secondary",
+      "note": "The Salt Lake Tribune ad (27 August 1971) lists Frye harness boots in a campus-wear spread with bell-bottoms and flares. The counterculture wearers come from the International Directory of Company Histories, which is brand-friendly. The Cycle World ad (Jan-Feb 1977, p.114) is Frye's own.",
+      "who": "Long-hairs, counterculture, bikers",
+      "short": "Sold as back-to-school wear beside bell-bottoms in 1971; Frye advertised harness 'Bike Boots' by 1977."
+    },
+    {
+      "decades": "1970s-2000s",
+      "scene": "Country and western, and women's wardrobes",
+      "text": "Bradley Quinn's history of the boot says the Frye harness boot was often seen on country and western singers and Hollywood stars, and that it found a place in many women's wardrobes.",
+      "sources": [
+        "quinn-the-boot"
+      ],
+      "confidence": "secondary",
+      "who": "Country singers, women's wardrobes",
+      "short": "Often seen on country and western singers and Hollywood stars, and in women's wardrobes."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Downtown New York and the runway",
+      "text": "In 1991 Newsweek reported that 'macho harness boots' were turning up everywhere 'from the streets of Greenwich Village to the runways of Chanel', worn with denim or with chiffon.",
+      "sources": [
+        "newsweek-1991"
+      ],
+      "confidence": "secondary",
+      "who": "Downtown New York, runways",
+      "short": "Newsweek in 1991: 'macho harness boots' from Greenwich Village to Chanel's runways."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage workwear revival",
+      "text": "Along with engineer boots, harness boots came back as heritage footwear for people who don't ride, sold by old American makers such as Frye and Wesco. ASME notes that these makers took tall pull-on boots upscale for women, young professionals and hipsters, and that Wesco sells many of its boots in Asia and Europe purely as fashion.",
+      "sources": [
+        "asme-engineer-boot"
+      ],
+      "confidence": "secondary",
+      "note": "ASME's article is about engineer boots; it mentions the Frye Harness only in passing.",
+      "who": "Heritage workwear revival",
+      "short": "Back with engineer boots as heritage footwear for non-riders, from Frye and Wesco."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "engineer-boot",
+      "relation": "sibling",
+      "note": "The other tall, laceless American biker boot. The engineer boot came out of 1930s work boots (Chippewa, Wesco); the harness boot from riding boots. ASME suggests the engineer boot may have been inspired by the earlier Frye Harness, but that depends on a disputed date.",
+      "sources": [
+        "asme-engineer-boot",
+        "standard-strange-engineer"
+      ]
+    },
+    {
+      "garment_id": "cowboy-boot",
+      "relation": "sibling",
+      "note": "Another tall pull-on riding boot. Frye made cowboy boots before its harness boot, and western-style stores sold harness boots next to cowboy boots by 1970.",
+      "sources": [
+        "frye-heritage",
+        "billings-gazette-1970"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "engineer-boot",
+      "how_to_tell_apart": "Look at the ankle. An engineer boot has a strap across the instep with a working buckle, and usually a second buckled strap at the top of the shaft, plus a rounded toe. A harness boot has fixed straps meeting at a metal ring on each side of the ankle, no buckle to adjust, pull tabs at the top, and usually a square toe.",
+      "sources": [
+        "wikipedia-motorcycle-boot"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Working buckle strap** across the instep, often another at the top; round toe.",
+      "tell_component": "buckle-straps"
+    },
+    {
+      "garment_id": "cowboy-boot",
+      "how_to_tell_apart": "A cowboy boot usually has decorative stitching on the shaft, a rounded to pointed toe and an angled heel, often over an inch high. A harness boot has a plain shaft, a ring-and-strap harness at the ankle, a square toe and a fairly flat rubber heel.",
+      "sources": [
+        "wiki-cowboy-boot",
+        "wikipedia-motorcycle-boot"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Decorative shaft stitching**, a rounded to pointed toe and an angled heel.",
+      "tell_component": "decorative-shaft-stitching"
+    }
+  ],
+  "notable_makers": [
+    "Frye",
+    "Wesco"
+  ],
+  "sources": [
+    {
+      "key": "frye-heritage",
+      "kind": "maker",
+      "title": "Our Heritage (The Frye Company)",
+      "url": "https://thefryecompany.com/pages/heritage"
+    },
+    {
+      "key": "frye-harness-12r",
+      "kind": "maker",
+      "title": "Harness 12R Mens (The Frye Company product page)",
+      "url": "https://www.thefryecompany.com/products/harness-12r-mens"
+    },
+    {
+      "key": "wikipedia-motorcycle-boot",
+      "kind": "writeup",
+      "title": "Motorcycle boot: Harness boots (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Motorcycle_boot"
+    },
+    {
+      "key": "asme-engineer-boot",
+      "kind": "writeup",
+      "title": "Engineers Get the Boot (ASME, Michael MacRae, 2015)",
+      "url": "https://www.asme.org/engineering-topics/articles/technology-and-society/engineers-get-the-boot"
+    },
+    {
+      "key": "standard-strange-engineer",
+      "kind": "retailer",
+      "title": "A History of Engineer Boots (Standard & Strange)",
+      "url": "https://standardandstrange.com/blogs/standard-strange-stories/a-history-of-engineer-boots"
+    },
+    {
+      "key": "blanco-clothing-fashion",
+      "kind": "book",
+      "title": "José Blanco F. et al., Clothing and Fashion: American Fashion from Head to Toe (ABC-CLIO, 2015), p.137",
+      "url": "https://books.google.com/books?id=yETPEAAAQBAJ&pg=RA3-PA137"
+    },
+    {
+      "key": "quinn-the-boot",
+      "kind": "book",
+      "title": "Bradley Quinn, The Boot (Laurence King, 2010), p.88, snippet",
+      "url": "https://books.google.com/books?id=hsnB71JX4QAC&q=%22Harness+boot%2C+often+seen+on+the+feet%22"
+    },
+    {
+      "key": "newsweek-1991",
+      "kind": "book",
+      "title": "Newsweek, vol. 118 (1991), p.8, snippet",
+      "url": "https://books.google.com/books?id=29TjAAAAMAAJ&q=%22harness+boots%22+motorcycle"
+    },
+    {
+      "key": "idch-frye",
+      "kind": "book",
+      "title": "Ed Dinger, 'John A. Frye Company, Inc.', International Directory of Company Histories (via Jrank reference)",
+      "url": "https://reference.jrank.org/histories/John_A_Frye_Company_Inc.html"
+    },
+    {
+      "key": "billings-gazette-1970",
+      "kind": "archive",
+      "title": "Billings Gazette, 18 December 1970, p.84 (store ad)",
+      "url": "https://newspaperarchive.com/billings-gazette-dec-18-1970-p-84/"
+    },
+    {
+      "key": "salt-lake-tribune-1971",
+      "kind": "archive",
+      "title": "Salt Lake Tribune, 27 August 1971, p.2 (store ad)",
+      "url": "https://newspaperarchive.com/salt-lake-tribune-aug-27-1971-p-2/"
+    },
+    {
+      "key": "cycle-world-1977",
+      "kind": "book",
+      "title": "Cycle World, Jan-Feb 1977, p.114 (Frye Bike Boots ad)",
+      "url": "https://books.google.com/books?id=YLL2WNfLalsC&pg=RA5-PA114"
+    },
+    {
+      "key": "frye-harness-8r",
+      "kind": "maker",
+      "title": "Harness 8R Mens (The Frye Company product page)",
+      "url": "https://www.thefryecompany.com/products/harness-8r-mens-black"
+    },
+    {
+      "key": "dress-code-1995",
+      "kind": "book",
+      "title": "Toby Fischer-Mirkin, Dress Code: Understanding the Hidden Meanings of Women's Clothes (1995), p.170, snippet",
+      "url": "https://books.google.com/books?id=a3SBAAAAMAAJ&q=%22harness+boots%22+%22leather+jacket%22"
+    },
+    {
+      "key": "wiki-cowboy-boot",
+      "kind": "writeup",
+      "title": "Cowboy boot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cowboy_boot"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "By its maker's telling, this boot begins with the tall, square-toed riding boots of Civil War cavalry.[^frye-heritage][^idch-frye] Frye, a Massachusetts bootmaker founded in 1863, took leather straps and a brass ring from horse harness and set them at the ankle, where they fasten nothing.[^idch-frye][^frye-heritage] Sources disagree on when. A Frye-based history says the boot was designed in 1938 and relaunched in 1960 with a stacked heel and wider toe; other accounts put the straps and rings in the 1960s.[^idch-frye][^wikipedia-motorcycle-boot]\n\nWhen it caught on is clearer. In December 1970 a Billings store ad called men's harness boots the most popular boot of the season, and by August 1971 Frye's were sold as campus wear beside bell-bottoms and flares.[^billings-gazette-1970][^salt-lake-tribune-1971] A company history lists rock stars, flower children, revolutionaries and ordinary students among its wearers.[^idch-frye] Bikers took to it as well, and by 1977 Frye was selling harness-strapped Bike Boots in Cycle World.[^cycle-world-1977]\n\nLater it turned up on country singers, in women's wardrobes, and in 1991 everywhere from Greenwich Village to the runways of Chanel.[^quinn-the-boot][^newsweek-1991] Today old American makers sell it again as heritage footwear for people who don't ride.[^asme-engineer-boot]",
+    "fit": "Buy it snug across the instep, because that is the only thing holding your foot. It should take a hard pull to get on; a little heel slip at first is normal and settles in. If it slides on easily in the shop, it will flop around in a month.\n\nCheck the toe first. You want a square toe that is broad and low, not one that is wide and flat like a shovel or turned up at the tip; the exaggerated versions look like a 1990s club boot. A low stacked heel gives it the upright stance of a riding boot. The trouser has to cover the shaft cleanly: a straight or bootcut leg with enough room to fall over the boot, hemmed so it rests just above the ring. Slim jeans are the common mistake. They catch on the top of the shaft and leave a lump at mid-calf, which looks worse than either tucking in or going wider.",
+    "wearing": "Black oiled leather, matte rather than polished, with plain rings and little or no studding, goes under raw or dark straight-leg [[selvedge-jeans]] or [[levis-501xx]], with a [[flannel-shirt]], a [[pocket-tee]] or a [[waffle-thermal]], and a [[levis-type-iii-trucker]] or [[double-rider-jacket]] on top. That is the best outfit this boot has. Keep the rest plain and skip heavy studs, chains and a leather jacket covered in hardware.\n\nBrown and tan pull it toward the 1970s and country. They go with a bootcut like the [[levis-517]], [[flares]] or a [[rockmount-snap-shirt]], and look odd with black jeans. Wide-leg jeans and [[painter-pants]] work well too, since only the square toe shows. Tucking jeans into the shaft is a look of its own: do it with a flat, slim leg and commit, or don't. It is the wrong boot for chinos, shorts and anything tailored; dark jeans and a [[chore-coat]] are as smart as it gets.",
+    "keep": [
+      "The ring and fixed straps at the ankle, with plain rings and the straps lying flat.",
+      "A tall, plain pull-on shaft with a straight top and pull tabs. No stitching or decoration on the shaft.",
+      "A square toe that is broad but low, on a short stacked heel.",
+      "Heavy oiled leather with a dull finish. Shiny or patent leather makes it look cheap."
+    ],
+    "fine_to_change": [
+      "Dark brown or tan instead of black, as long as you dress the rest of the outfit for it.",
+      "Suede, which is softer and loses some of the hard edge; keep it for dry days.",
+      "A shorter shaft of about 8 inches, which sits better under straight jeans and is easier for anyone who doesn't ride.",
+      "A lug sole or a steel toe for real work. It makes the boot bulkier and pushes it toward the engineer boot, so pair it with wider trousers.",
+      "Nickel instead of brass rings, a leather lining, or a few small studs."
+    ],
+    "no_longer": [
+      "A working buckle strap across the instep instead of the rings makes it an [[engineer-boot]].",
+      "Stitching on the shaft and a pointed toe on a tall angled heel make it a [[cowboy-boot]].",
+      "A short plain shaft with a round toe and no harness makes it a [[roper-boot]].",
+      "Laces up the front make it a lace-up work boot such as a [[logger-boot]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Harness Boot",
+      "card_line": "Tall laceless pull-on boot with square toe and ring-and-strap harness.",
+      "hero_mode": "rings",
+      "origin_short": "Frye says it modelled the boot on Civil War cavalry boots, adding straps and a brass ring from horse harness that fasten nothing. It caught on around 1970-71.",
+      "wear_short": "Wear it under the jeans, not over them: only the square toe and the ring should show. Matte black oiled leather suits dark straight-leg jeans.",
+      "formality_note": "Dark jeans and a chore coat are as smart as it gets.",
+      "weather_note": "Rain and slush to about 20°F with wool socks; hot above 75°F.",
+      "third_fact_note": "A 12-inch shaft on the standard boot; 8 inches fits under straight jeans.",
+      "era_note": "Frye of Massachusetts, usually dated 1938, relaunched 1960 and still made.",
+      "fit_rule": "Snug across the instep, a hard pull to get on. Square toe broad but low.",
+      "wearing_rule": "Straight, bootcut or wide jeans over the boot, so only the square toe and ring show.",
+      "buying_rule": "Colour is open, but the ring harness, plain pull-on shaft, low square toe and dull oiled leather stay.",
+      "signature": "**Fixed straps meeting at a metal ring** on each ankle side.",
+      "anatomy": [
+        {
+          "component_id": "harness-ring-strap",
+          "label": "Ring-and-strap harness",
+          "note": "Fixed straps meeting at a metal ring; taken from horse tack, it fastens nothing."
+        },
+        {
+          "component_id": "square-toe",
+          "label": "Square toe",
+          "note": "Broad but low. Shovel-flat or upturned versions look like a 1990s club boot."
+        },
+        {
+          "component_id": "pull-tabs",
+          "label": "Side pull tabs",
+          "note": "At the straight top of a plain shaft, with no stitching or decoration."
+        },
+        {
+          "component_id": "lug-sole",
+          "label": "Lug sole",
+          "note": "For real work; it bulks the boot toward the engineer, so wear wider trousers."
+        },
+        {
+          "component_id": "goodyear-welt",
+          "label": "Welted rubber sole",
+          "note": "Goodyear-welted on the standard Frye 12R."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Snug across the instep",
+          "at": {
+            "view": 0,
+            "point": [
+              330,
+              690
+            ]
+          }
+        },
+        {
+          "label": "Broad, low square toe",
+          "component_id": "square-toe"
+        },
+        {
+          "label": "Hem rests above the ring",
+          "component_id": "harness-ring-strap"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "Raw or dark straight [[selvedge-jeans]] or [[levis-501xx]]; brown pairs with a bootcut like [[levis-517]] or [[flares]].",
+          "avoid": "Slim jeans catching on the shaft, which leave a lump at mid-calf."
+        },
+        {
+          "slot": "Up top",
+          "works": "A [[flannel-shirt]], [[pocket-tee]] or [[waffle-thermal]] under a [[levis-type-iii-trucker]] or [[double-rider-jacket]].",
+          "avoid": "Heavy studs, chains and a hardware-covered leather jacket."
+        },
+        {
+          "slot": "Colour",
+          "works": "Matte black oiled leather with plain rings. Brown and tan pull it toward the 1970s and country.",
+          "avoid": "Brown or tan with black jeans; polished leather."
+        },
+        {
+          "slot": "Tucked in",
+          "works": "Tucked in, with a flat, slim leg, if you commit to it."
+        }
+      ],
+      "outfit": [
+        "levis-type-iii-trucker",
+        "flannel-shirt",
+        "levis-501xx"
+      ],
+      "variants_tell": "Frye makes 12-inch and 8-inch shafts, and work-boot makers like Wesco fit hard flat or lugged soles.",
+      "timeline_origin": {
+        "who": "Frye, Marlborough, Massachusetts",
+        "short": "Ring-harness pull-on; Frye says it was modelled on Civil War cavalry boots."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Let only the square toe and the ring show."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "flares",
+      "note": "1971 campus wear: a Salt Lake City store's back-to-school ad sold Frye harness boots in the same spread as bell-bottom jeans and flares.",
+      "sources": [
+        "salt-lake-tribune-1971"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "levis-501xx",
+      "note": "Jeans: in 1991 Newsweek saw harness boots worn with denim from Greenwich Village to the runways, and Frye's own copy for the short Harness 8R says to wear it with plain, fitted black jeans.",
+      "sources": [
+        "newsweek-1991",
+        "frye-harness-8r"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "double-rider-jacket",
+      "note": "The biker look: a 1995 book on the meaning of women's clothes describes harness boots with a studded leather jacket as borrowed symbols of freedom and rebellion, tied to the Hells Angels.",
+      "sources": [
+        "dress-code-1995"
+      ],
+      "confidence": "secondary"
+    }
+  ]
+}

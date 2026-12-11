@@ -1,0 +1,871 @@
+{
+  "garment_id": "m-65-field-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Replace the two angled flapped front pockets with plain slant hand pockets that have no flaps and no snaps. Remove the belt loops in both views, keeping the suspender loops on top of the waistband and the buckled side adjusters.",
+    "Remove all belt loops from the waistband in both views (the vertical tabs sewn across the waistband); keep the two loops sticking up above the waistband and the buckled side adjusters. In the back view remove the curved wrinkle strokes on the seat and legs."
+  ],
+  "status": "approved",
+  "notes": "checked: button fly w/ waist button, plain slant front pockets (fixed from flapped), snap-flap bellows cargo pockets, tie-downs, buckled side adjusters, suspender loops, articulated knee pleats, drawcord hems; removed belt loops (not in entry, though real M-65s have them). Back flap pockets kept: summary says six-pocket, but no back-pocket component in entry.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9943
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          84,
+          28,
+          464,
+          987
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          536,
+          28,
+          916,
+          985
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure visible below waist button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              270,
+              124,
+              302,
+              284
+            ],
+            "marker": [
+              286,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              206,
+              119,
+              366,
+              289
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cargo-pocket",
+        "kind": "pocket",
+        "label": "Cargo pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Large bellowed thigh cargo pockets with snap flaps on both legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              118,
+              312,
+              184,
+              502
+            ],
+            "marker": [
+              150,
+              415
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              65,
+              315,
+              237,
+              498
+            ],
+            "crop_garment": 0.713
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              570,
+              312,
+              636,
+              502
+            ],
+            "marker": [
+              602,
+              415
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              517,
+              315,
+              689,
+              498
+            ],
+            "crop_garment": 0.714
+          }
+        ]
+      },
+      {
+        "id": "side-front-pocket",
+        "kind": "pocket",
+        "label": "Side front pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Plain slant hand pockets at both front hip seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              113,
+              185,
+              251
+            ],
+            "marker": [
+              157,
+              182
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              78,
+              97,
+              238,
+              267
+            ],
+            "crop_garment": 0.642
+          }
+        ]
+      },
+      {
+        "id": "button-in-liner",
+        "kind": "lining",
+        "label": "Button-in liner",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Internal removable liner not visible on exterior drawing",
+        "placements": []
+      },
+      {
+        "id": "cotton-sateen",
+        "kind": "fabric",
+        "label": "Cotton sateen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-sateen / nyco-sateen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              175,
+              255,
+              295
+            ],
+            "marker": [
+              215,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              135,
+              150,
+              295,
+              320
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "nyco-sateen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "nyco-sateen"
+        ]
+      },
+      {
+        "id": "nyco-sateen",
+        "kind": "fabric",
+        "label": "Nylon-cotton sateen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-sateen / nyco-sateen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              175,
+              255,
+              295
+            ],
+            "marker": [
+              215,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              135,
+              150,
+              295,
+              320
+            ],
+            "crop_garment": 0.998,
+            "crop_shared_with": [
+              "cotton-sateen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-sateen"
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Internal hem drawcords exiting eyelets at both leg openings",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              121,
+              910,
+              248,
+              974
+            ],
+            "marker": [
+              198,
+              945
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              104,
+              818,
+              264,
+              989
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              572,
+              910,
+              699,
+              973
+            ],
+            "marker": [
+              631,
+              952
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              556,
+              818,
+              716,
+              988
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "Buckled cinch tabs at both sides of the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              137,
+              75,
+              180,
+              105
+            ],
+            "marker": [
+              158,
+              90
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              100,
+              25,
+              260,
+              196
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              594,
+              74,
+              646,
+              100
+            ],
+            "marker": [
+              620,
+              87
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              555,
+              24,
+              715,
+              195
+            ],
+            "crop_garment": 0.588,
+            "primary_reason": "anatomy close-up distinct from cargo-pocket, drawcord-hem, suspender-loops, cargo-tie-down-tapes, articulated-knee-pleats"
+          }
+        ]
+      },
+      {
+        "id": "suspender-loops",
+        "kind": "waistband",
+        "label": "Suspender loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Two fabric suspender loops rising above the top edge of the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              219,
+              41,
+              237,
+              73
+            ],
+            "marker": [
+              228,
+              55
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              148,
+              0,
+              308,
+              171
+            ],
+            "crop_garment": 0.63
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              40,
+              688,
+              67
+            ],
+            "marker": [
+              679,
+              53
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              599,
+              0,
+              759,
+              171
+            ],
+            "crop_garment": 0.63
+          }
+        ]
+      },
+      {
+        "id": "liner-button-tabs",
+        "kind": "waistband",
+        "label": "Liner button tabs",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Internal waistband tabs not visible from outside",
+        "placements": []
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Wide straight leg running evenly from knee to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              294,
+              638,
+              428,
+              918
+            ],
+            "marker": [
+              362,
+              780
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              216,
+              623,
+              506,
+              933
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "cargo-tie-down-tapes",
+        "kind": "detail",
+        "label": "Cargo pocket tie-downs",
+        "visible": true,
+        "status": "local",
+        "reason": "Paired web tie-down tapes hanging beneath both thigh cargo pockets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              94,
+              389,
+              123,
+              540
+            ],
+            "marker": [
+              107,
+              465
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              46,
+              379,
+              206,
+              550
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              545,
+              389,
+              575,
+              540
+            ],
+            "marker": [
+              559,
+              465
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              502,
+              379,
+              662,
+              550
+            ],
+            "crop_garment": 0.622,
+            "primary_reason": "anatomy close-up distinct from cargo-pocket, drawcord-hem, side-adjusters, suspender-loops, articulated-knee-pleats"
+          }
+        ]
+      },
+      {
+        "id": "articulated-knee-pleats",
+        "kind": "detail",
+        "label": "Articulated knee pleats",
+        "visible": true,
+        "status": "local",
+        "reason": "Paired horizontal pleats sewn at both front knees",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              121,
+              543,
+              259,
+              660
+            ],
+            "marker": [
+              146,
+              554
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              100,
+              506,
+              280,
+              697
+            ],
+            "crop_garment": 0.778
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "bdu-trousers",
+        "tells": [
+          {
+            "feature": "snap-closure flaps on cargo pockets",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              118,
+              312,
+              184,
+              502
+            ],
+            "marker": [
+              167,
+              356
+            ],
+            "crop": [
+              65,
+              315,
+              237,
+              498
+            ],
+            "crop_garment": 0.713,
+            "crop_shared_with": [
+              "jungle-fatigue-trousers/snap-closure flaps on cargo pockets instead of two-button flaps",
+              "baker-pants/flapped cargo pockets on both thighs",
+              "french-m47-trousers/snap-closure flaps on cargo pockets"
+            ]
+          },
+          {
+            "feature": "unreinforced knees with articulated pleats (no knee patches or seat patch as on BDUs; pleated knee shown here; seat also plain in back view [100,580,360,870])",
+            "component_id": "articulated-knee-pleats",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              121,
+              543,
+              259,
+              660
+            ],
+            "marker": [
+              190,
+              600
+            ],
+            "crop": [
+              100,
+              506,
+              280,
+              697
+            ],
+            "crop_garment": 0.778
+          },
+          {
+            "feature": "roomier straight-leg cut to fit over a liner",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              294,
+              638,
+              428,
+              918
+            ],
+            "marker": [
+              362,
+              780
+            ],
+            "crop": [
+              216,
+              623,
+              506,
+              933
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "french-m47-trousers/roomier straight-leg cut"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-1951-field-trousers",
+        "tells": [
+          {
+            "feature": "no extra suspender buttons on the outside of the waistband (uses top suspender loops instead; flat vs oval button profile is not distinguishable in flat drawing [98,278,114,291])",
+            "component_id": "suspender-loops",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              64,
+              405,
+              128
+            ],
+            "marker": [
+              226,
+              98
+            ],
+            "crop": [
+              190,
+              9,
+              350,
+              180
+            ],
+            "crop_garment": 0.693
+          }
+        ]
+      },
+      {
+        "garment_id": "jungle-fatigue-trousers",
+        "tells": [
+          {
+            "feature": "snap-closure flaps on cargo pockets instead of two-button flaps",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              118,
+              312,
+              184,
+              502
+            ],
+            "marker": [
+              167,
+              356
+            ],
+            "crop": [
+              65,
+              315,
+              237,
+              498
+            ],
+            "crop_garment": 0.713,
+            "crop_shared_with": [
+              "bdu-trousers/snap-closure flaps on cargo pockets",
+              "baker-pants/flapped cargo pockets on both thighs",
+              "french-m47-trousers/snap-closure flaps on cargo pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "baker-pants",
+        "tells": [
+          {
+            "feature": "slant side front pockets instead of front patch pockets",
+            "component_id": "side-front-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              113,
+              185,
+              251
+            ],
+            "marker": [
+              157,
+              182
+            ],
+            "crop": [
+              78,
+              97,
+              238,
+              267
+            ],
+            "crop_garment": 0.642
+          },
+          {
+            "feature": "flapped cargo pockets on both thighs",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              118,
+              312,
+              184,
+              502
+            ],
+            "marker": [
+              150,
+              415
+            ],
+            "crop": [
+              65,
+              315,
+              237,
+              498
+            ],
+            "crop_garment": 0.713,
+            "crop_shared_with": [
+              "bdu-trousers/snap-closure flaps on cargo pockets",
+              "jungle-fatigue-trousers/snap-closure flaps on cargo pockets instead of two-button flaps",
+              "french-m47-trousers/snap-closure flaps on cargo pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "french-m47-trousers",
+        "tells": [
+          {
+            "feature": "snap-closure flaps on cargo pockets",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              118,
+              312,
+              184,
+              502
+            ],
+            "marker": [
+              167,
+              356
+            ],
+            "crop": [
+              65,
+              315,
+              237,
+              498
+            ],
+            "crop_garment": 0.713,
+            "crop_shared_with": [
+              "bdu-trousers/snap-closure flaps on cargo pockets",
+              "jungle-fatigue-trousers/snap-closure flaps on cargo pockets instead of two-button flaps",
+              "baker-pants/flapped cargo pockets on both thighs"
+            ]
+          },
+          {
+            "feature": "drawcord hems instead of button tabs above the leg opening",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              121,
+              910,
+              248,
+              974
+            ],
+            "marker": [
+              198,
+              945
+            ],
+            "crop": [
+              104,
+              818,
+              264,
+              989
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "feature": "roomier straight-leg cut",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              294,
+              638,
+              428,
+              918
+            ],
+            "marker": [
+              362,
+              780
+            ],
+            "crop": [
+              216,
+              623,
+              506,
+              933
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "bdu-trousers/roomier straight-leg cut to fit over a liner"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 66.7,
+      "usage": {
+        "prompt": 4715,
+        "output": 1830,
+        "thinking": 8937
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Olive green sateen over the whole trouser: waistband, belt and suspender loops, side waist adjuster tabs, legs, slant pockets, the thigh cargo pockets with their flaps, and the back pocket flaps. Buttons, adjuster buckles, the cargo pocket tie tapes and the hem drawcords as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "in olive (later woodland) sateen"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with olive."
+      },
+      {
+        "field": "variants[0].name",
+        "quote": "Olive green OG-107, cotton sateen vs nylon-cotton sateen"
+      }
+    ]
+  }
+}

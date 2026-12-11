@@ -1,0 +1,83 @@
+{
+  "garment_id": "logger-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:57:45+00:00",
+  "seconds": 105.2,
+  "usage": {
+    "prompt": 1215,
+    "output": 2863,
+    "thinking": 6618
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Period books and historical archives confirm that spiked 'calked shoes' were standard North American logging wear by around 1900—for example, Fannie Hardy Eckstorm's The Penobscot Man (1904) depicts Maine river-drivers in calked shoes, and the National Park Service's North Cascades historical study notes late-19th-century Pacific Northwest loggers wearing calked shoes and stagged pants. USDA records confirm William H. Gibbons's 1918 Forest Service bulletin (No. 711) on Douglas fir logging, and trade histories confirm Wesco's 1918 Portland founding and Danner's 1932–1936 origins, while the text wisely avoids White's Boots' internally disputed founding year.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Penobscot Man (Fannie Hardy Eckstorm, 1904) — Internet Archive",
+          "url": "https://dn790006.ca.archive.org/0/items/penobscotman00ecks/penobscotman00ecks.pdf",
+          "kind": "book",
+          "says": "Describes Maine river-driver Larry Connors wearing 'calked shoes' and knee-cut trousers on a Penobscot log drive."
+        },
+        {
+          "title": "North Cascades: History Basic Data (Chapter 8) — National Park Service",
+          "url": "https://npshistory.com/publications/noca/hbd/chap8.htm",
+          "kind": "archive",
+          "says": "Notes late-19th-century Pacific Northwest loggers 'wearing calked shoes and stagged pants' while felling timber with axes."
+        },
+        {
+          "title": "Numerical List of Current Publications of the USDA — Internet Archive",
+          "url": "https://archive.org/stream/numericallistofc450zimm/numericallistofc450zimm_djvu.txt",
+          "kind": "archive",
+          "says": "Confirms USDA Department Bulletin No. 711, William H. Gibbons, Logging in the Douglas Fir Region (Forest Service, November 14, 1918)."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Lug-sole logger",
+      "verdict": "supported",
+      "finding": "USDA Forest Service standards and National Smokejumper Association archives confirm that tall (minimum 8-inch) leather boots with Vibram-type lug soles are standard wildland firefighting gear, with White's Smokejumper long dominating the field. No independent archival source corroborates White's 1963 date specifically, and court records (Quabaug Rubber Co. v. Fabiano Shoe Co., 1977) note that while Vibram soles were sold in the U.S. since 1937, U.S. licensed production with Quabaug began in 1964—so attributing the 1963 date explicitly to White's ('White's says...') remains accurate.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Fire — Mendocino National Forest (USDA Forest Service)",
+          "url": "https://www.fs.usda.gov/r05/mendocino/fire",
+          "kind": "spec",
+          "says": "Forest Service standards for wildland firefighter boots require 'all leather, non-steel toe, work boots with at least an 8-inch leather upper with Vibram soles.'"
+        },
+        {
+          "title": "Quabaug Rubber Co. v. Fabiano Shoe Co., Inc., 567 F.2d 154 (1st Cir. 1977) — Justia Law",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/F2/567/154/194483/",
+          "kind": "archive",
+          "says": "States that Vibram sold rubber lug soles in Italy and the United States since 1937 and entered into an exclusive U.S. manufacturing license with Quabaug Rubber Co. in 1964."
+        },
+        {
+          "title": "Smokejumper Magazine, April 2024 — EWU Digital Commons",
+          "url": "https://dc.ewu.edu/cgi/viewcontent.cgi?article=1140&context=smokejumper_mag",
+          "kind": "archive",
+          "says": "Notes that White's hand-sewn 'Smokejumper' model with fireproof thread and a Vibram sole 'still dominates the market for those working in wildland fire suppression.'"
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] late 1970s-1980s Pacific Northwest punk",
+      "verdict": "no_better_source",
+      "finding": "The exact passage from Clinton Heylin's Babylon's Burning (2007) could not be verified online, and no other canonical source found confirms Greg Sage citing logger boots as general Northwest punk attire. In accessible interviews (such as In Music We Trust), Sage specifically recalls wearing flannel shirts in 1980 as a personal anti-fashion stance rather than a scene-wide uniform, and elsewhere notes that local punks teased him as a 'logger' for it.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "INTERVIEW: Greg Sage and the Wipers: Return of the Rocker — In Music We Trust",
+          "url": "https://www.inmusicwetrust.com/articles/31h05.html",
+          "kind": "writeup",
+          "says": "Greg Sage recalls wearing flannel shirts in 1980 'because it was the most uncool thing a person could wear at the time,' without mentioning logger boots."
+        }
+      ]
+    }
+  ]
+}

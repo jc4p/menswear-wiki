@@ -1,0 +1,63 @@
+{
+  "garment_id": "ulster-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:14:35+00:00",
+  "seconds": 103.7,
+  "usage": {
+    "prompt": 1173,
+    "output": 2444,
+    "thinking": 4212
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Peer-reviewed dress history by Hannah Rumball-Croft (TEXTILE, 2026) confirms John G. McGee & Co.'s Belfast origin, explosive 1870s–1890s popularity, and widespread imitation by other tailors, while explicitly disputing Jack McCoy's 1866 launch date because no archival or newspaper mention of the Ulster appears before 1868 (alongside the 1867 OED/exhibition date). The 1876 Philadelphia International Exhibition report independently confirms McGee's international prominence by the mid-1870s, and no canonical source supplies a closing date for the limited company formed in 1905.",
+      "suggested_text": "John G. McGee & Co. of Belfast introduced the 'Ulster' overcoat in the late 1860s—sources variously cite 1866 or 1867, though the earliest corroborated newspaper advertisements date to 1868. It was hugely popular from the 1870s to the end of the century and was still advertised as McGee's invention into the 1880s and 1890s. After McGee's death in 1883, his son James ran the firm until 1905, when it became a limited company; no source gives a date when it stopped trading, and by 1953 the Tailor and Cutter treated it as history. Tailors everywhere copied the coat from the 1870s, and other makers still make it.",
+      "evidence": [
+        {
+          "title": "The Ulster Tailor 1828–1883: From Shop Boy to Royal Clothier (TEXTILE, Taylor & Francis, 2026)",
+          "url": "https://doi.org/10.1080/14759756.2026.2637278",
+          "kind": "book",
+          "says": "Hannah Rumball-Croft notes that archival research 'has failed to corroborate the 1866 invention date' given by Jack McCoy (1985), citing 'the absence of any mention of the Ulster before 1868 in McGee's frequent advertisements,' and confirms it was 'imitated and co-opted by practically every tailor in the British Isles and beyond' from the 1870s."
+        },
+        {
+          "title": "International Exhibition, 1876: Reports and Awards (Internet Archive)",
+          "url": "https://archive.org/stream/internationalex01gardgoog/internationalex01gardgoog_djvu.txt",
+          "kind": "archive",
+          "says": "Commends 'John G. McGee & Co., Belfast, Ireland. ULSTER OVERCOATS FOR LADIES AND GENTLEMEN, TRAVELING AND CARRIAGE CLOAKS' for originality, cut, and trimmings."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[5] 2010s-2020s Classic-menswear revival",
+      "verdict": "supported",
+      "finding": "Independent menswear publications including Permanent Style, Put This On, and Die, Workwear! corroborate the 2010s–2020s revival of the Ulster as a heavy double-breasted overcoat championed by Florentine and Neapolitan bespoke tailors (notably Liverano & Liverano and Sartoria Ciardi) and styled over both suits and casual knitwear/jeans with the collar turned up. However, these sources show Florentine bespoke Ulsters cut in heavy tweeds as well as solid dark wool rather than specifically standardizing on '30 oz navy wool.'",
+      "suggested_text": "Menswear writers brought the Ulster back in the 2010s and 2020s as a heavy double-breasted alternative to the plain dark overcoat. Italian bespoke tailors—especially Florentine houses such as Liverano & Liverano alongside Neapolitan makers—popularized it in heavy tweeds and dark wool, and writers recommend wearing it over suits or casually over chunky Aran knitwear and jeans with the broad collar turned up.",
+      "evidence": [
+        {
+          "title": "Liverano ulster coat: Style Breakdown (Permanent Style, Feb 7, 2024)",
+          "url": "https://www.permanentstyle.com/2024/02/liverano-ulster-coat-style-breakdown.html",
+          "kind": "writeup",
+          "says": "Details the widely imitated Florentine bespoke Ulster coat from Liverano & Liverano (in heavy Harris Tweed) and notes the distinctive long single back pleat stitched under the half-belt."
+        },
+        {
+          "title": "Ulster Overcoats (Put This On, Jan 17, 2013)",
+          "url": "https://putthison.com/ulster-overcoats-this-winters-cold-weather-has/",
+          "kind": "writeup",
+          "says": "Describes the long 6x3 or 8x4 double-breasted Ulster with a broad collar 'commonly worn with the back popped up,' noting Neapolitan tailor Antonio Panico wearing a deep navy Ulster over a flannel suit with the collar flipped up."
+        },
+        {
+          "title": "Excited To Wear This Fall (Die, Workwear!, Oct 16, 2023)",
+          "url": "https://dieworkwear.com/2023/10/16/excited-to-wear-this-fall-3/",
+          "kind": "writeup",
+          "says": "Recommends wearing a big overcoat such as an Ulster casually over 'chunky Arans paired with cavalry twills, spongey Shetlands teamed with five-pocket cords, or even a stained sweatshirt worn with jeans.'"
+        }
+      ]
+    }
+  ]
+}

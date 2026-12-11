@@ -1,0 +1,43 @@
+{
+  "garment_id": "mickey-mouse-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:57:00+00:00",
+  "seconds": 131.8,
+  "usage": {
+    "prompt": 902,
+    "output": 2044,
+    "thinking": 4206
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "The Siple–Bazett–L'Hollier–Hood Rubber lineage is confirmed by U.S. Patent 2,433,834 (1948), Leslie L'Hollier and Alice Park's 1967 Natick report Sealed Insulated Military Boots (cited in The Antarctican Society newsletter), and official USMC Korean War histories, whereas claims attributing the boot to Natick or the Navy Clothing and Textile Research Facility at Natick are anachronistic (Natick opened in 1954 and NCTRF did not relocate there until 1967). The only factual error in the text is Bazett's first name: he was physiologist Henry C. Bazett, not Harry Bazett.",
+      "suggested_text": "The idea came from US Army Quartermaster researchers Paul Siple and Henry C. Bazett, who in 1944 built a prototype that sealed insulation between two waterproof layers, breaking with the belief that a boot had to breathe. After the war Leslie L'Hollier of the Hood Rubber Company turned this into a sealed rubber boot with wool pile insulation and trapped air, first for the Army Air Corps and then for Navy submarine crews. After the frostbite disasters of the first Korean winter, including the Chosin Reservoir campaign, the Navy had Hood adapt it as a marching boot for the Marines. The Army tested it in 1951 and ordered it in quantity. Troops called it the Mickey Mouse boot because its size and black colour made their feet look like the cartoon mouse's.",
+      "evidence": [
+        {
+          "title": "Index of Patents Issued from the United States Patent Office (1948) - Internet Archive",
+          "url": "https://archive.org/stream/indexofpatentsis1948unit/indexofpatentsis1948unit_djvu.txt",
+          "kind": "archive",
+          "says": "Lists U.S. Patent 2,433,834 for 'Protective clothing,' issued January 6, 1948 to Henry C. Bazett (Haverford, Pa.) and P. A. Siple (U.S. Army, Arlington, Va.)."
+        },
+        {
+          "title": "The Antarctican Society Newsletter",
+          "url": "https://antarctican.squarespace.com/s/85-86-March-No-4-2n88.pdf",
+          "kind": "archive",
+          "says": "Credits Paul A. Siple's Patent No. 2,433,834 with originating the rubber thermal boot, and cites L'Hollier and Park's Sealed Insulated Military Boots on Hood Rubber development manager Leslie L'Hollier advancing the air-insulation principle."
+        },
+        {
+          "title": "U.S. Marine Operations in Korea, 1950-1953, Volume IV: The East-Central Front (Official USMC History)",
+          "url": "https://www.gutenberg.org/ebooks/65010.epub.noimages",
+          "kind": "book",
+          "says": "Documents the 1951 fielding of the 'thermal boot'—'sometimes dubbed' the 'Mickey Mouse boot'—noting that by December 14, 1951 about 90,000 pairs had been received at San Francisco for Marine forces in Korea."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "garment_id": "ringer-tee",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: rib crew neck and rib sleeve bands (contrast trim shown as hatched rib), pullover, straight hem.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9944
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          45,
+          98,
+          493,
+          905
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          98,
+          955,
+          903
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "Round close neckline finished with a ribbed band.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              113,
+              335,
+              237
+            ],
+            "marker": [
+              269,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              202,
+              112,
+              336,
+              238
+            ],
+            "refined": true,
+            "crop": [
+              184,
+              56,
+              355,
+              299
+            ],
+            "crop_garment": 0.707
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              665,
+              113,
+              797,
+              162
+            ],
+            "marker": [
+              731,
+              144
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              112,
+              797,
+              162
+            ],
+            "refined": true,
+            "crop": [
+              651,
+              34,
+              811,
+              262
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "pullover",
+        "kind": "closure",
+        "label": "Pullover (no opening)",
+        "visible": true,
+        "status": "global",
+        "reason": "Unbroken front chest with no placket or front opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              240,
+              328,
+              440
+            ],
+            "marker": [
+              269,
+              315
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              178,
+              210,
+              360,
+              470
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-jersey",
+        "kind": "fabric",
+        "label": "Cotton jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth knitted jersey body with soft vertical drape folds.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              170,
+              470,
+              365,
+              740
+            ],
+            "marker": [
+              269,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              141,
+              425,
+              394,
+              785
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      },
+      {
+        "id": "rib-knit-armband",
+        "kind": "cuff",
+        "label": "Ribbed sleeve band",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow ribbed knit band finishing each short sleeve opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              54,
+              377,
+              132,
+              492
+            ],
+            "marker": [
+              91,
+              436
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              52,
+              375,
+              134,
+              493
+            ],
+            "refined": true,
+            "crop": [
+              27,
+              321,
+              187,
+              548
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              516,
+              377,
+              594,
+              492
+            ],
+            "marker": [
+              553,
+              436
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              513,
+              375,
+              595,
+              493
+            ],
+            "refined": true,
+            "crop": [
+              487,
+              305,
+              647,
+              532
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat even bottom hem with twin-needle topstitching.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              137,
+              845,
+              400,
+              888
+            ],
+            "marker": [
+              269,
+              866
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              189,
+              753,
+              349,
+              980
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              599,
+              845,
+              862,
+              888
+            ],
+            "marker": [
+              731,
+              866
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              651,
+              753,
+              811,
+              980
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "contrast-rib-trim",
+        "kind": "detail",
+        "label": "Contrast rib trim",
+        "visible": true,
+        "status": "local",
+        "reason": "Slate-blue ribbed neckband and sleeve bands contrasting with the off-white body.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              298,
+              132,
+              334,
+              198
+            ],
+            "marker": [
+              319,
+              165
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "box_first_pass": [
+              202,
+              112,
+              336,
+              238
+            ],
+            "refined": true,
+            "crop": [
+              236,
+              53,
+              396,
+              281
+            ],
+            "crop_garment": 0.637
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              748,
+              113,
+              796,
+              158
+            ],
+            "marker": [
+              770,
+              133
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "box_first_pass": [
+              664,
+              112,
+              797,
+              162
+            ],
+            "refined": true,
+            "crop": [
+              692,
+              41,
+              852,
+              268
+            ],
+            "crop_garment": 0.586,
+            "primary_reason": "anatomy close-up distinct from crew-neck, rib-knit-armband, straight-hem"
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "baseball-tee",
+        "tells": [
+          {
+            "feature": "Curved set-in shoulder seam rather than a diagonal raglan seam to the collar",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              186,
+              155,
+              456
+            ],
+            "marker": [
+              146,
+              300
+            ],
+            "crop": [
+              60,
+              207,
+              220,
+              435
+            ],
+            "crop_garment": 0.849
+          },
+          {
+            "feature": "Narrow contrast rib band at the neckline",
+            "component_id": "contrast-rib-trim",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              112,
+              336,
+              238
+            ],
+            "marker": [
+              319,
+              165
+            ],
+            "crop": [
+              182,
+              48,
+              356,
+              296
+            ],
+            "crop_garment": 0.678,
+            "crop_shared_with": [
+              "navy-issue-t-shirt/Separate contrast-colour ribbed neckband",
+              "vintage-knit-polo/Flat ribbed crew neck with no fold-over collar"
+            ]
+          },
+          {
+            "feature": "Short sleeve matching the body with only a narrow contrast rib band at the end",
+            "component_id": "rib-knit-armband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              404,
+              375,
+              486,
+              493
+            ],
+            "marker": [
+              447,
+              436
+            ],
+            "crop": [
+              354,
+              312,
+              514,
+              540
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "garment_id": "navy-issue-t-shirt",
+        "tells": [
+          {
+            "feature": "Separate contrast-colour ribbed neckband",
+            "component_id": "contrast-rib-trim",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              112,
+              336,
+              238
+            ],
+            "marker": [
+              319,
+              165
+            ],
+            "crop": [
+              182,
+              48,
+              356,
+              296
+            ],
+            "crop_garment": 0.678,
+            "crop_shared_with": [
+              "baseball-tee/Narrow contrast rib band at the neckline",
+              "vintage-knit-polo/Flat ribbed crew neck with no fold-over collar"
+            ]
+          },
+          {
+            "feature": "Separate contrast-colour ribbed sleeve band instead of a simple turned hem",
+            "component_id": "rib-knit-armband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              52,
+              375,
+              134,
+              493
+            ],
+            "marker": [
+              91,
+              436
+            ],
+            "crop": [
+              26,
+              312,
+              186,
+              540
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "garment_id": "vintage-knit-polo",
+        "tells": [
+          {
+            "feature": "Flat ribbed crew neck with no fold-over collar",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              112,
+              336,
+              238
+            ],
+            "marker": [
+              269,
+              220
+            ],
+            "crop": [
+              182,
+              48,
+              356,
+              296
+            ],
+            "crop_garment": 0.678,
+            "crop_shared_with": [
+              "baseball-tee/Narrow contrast rib band at the neckline",
+              "navy-issue-t-shirt/Separate contrast-colour ribbed neckband"
+            ]
+          },
+          {
+            "feature": "Closed pullover front with no buttoned placket",
+            "component_id": "pullover",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              240,
+              328,
+              440
+            ],
+            "marker": [
+              269,
+              315
+            ],
+            "crop": [
+              178,
+              210,
+              360,
+              470
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 91.0,
+      "usage": {
+        "prompt": 4150,
+        "output": 1126,
+        "thinking": 7776
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White cotton jersey body and sleeves; the ribbed crew neckband and both ribbed sleeve bands navy. Nothing else coloured, plain chest.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a white or ecru body and navy rings"
+      },
+      {
+        "field": "summary",
+        "quote": "Best as a white or ecru body with navy or red rings"
+      },
+      {
+        "field": "editorial.keep[2]",
+        "quote": "Set-in short sleeves in the body colour, finished with rib bands"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Leave the chest plain"
+      }
+    ]
+  }
+}

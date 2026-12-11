@@ -1,0 +1,579 @@
+{
+  "garment_id": "waistcoat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: SB 5-button V-neck, collarless, 4 welt pockets, pointed front hem with notch, lining-cloth back (light hatch) with strap and buckle, no edits needed.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9985
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          64,
+          105,
+          474,
+          896
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          525,
+          105,
+          935,
+          847
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Five-button single-breasted center-front closure with buttonholes.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              425,
+              290,
+              792
+            ],
+            "marker": [
+              271,
+              609
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              524,
+              350,
+              694
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a single-breasted front with one column of buttons.",
+        "placements": []
+      },
+      {
+        "id": "waistcoat-welt-pockets",
+        "kind": "pocket",
+        "label": "Waistcoat welt pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Four narrow stitched welt pockets arranged in upper and lower pairs on the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              674,
+              433,
+              720
+            ],
+            "marker": [
+              380,
+              697
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              300,
+              612,
+              460,
+              782
+            ],
+            "crop_garment": 0.967
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              128,
+              240,
+              215,
+              385
+            ],
+            "marker": [
+              172,
+              312
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              83,
+              218,
+              260,
+              407
+            ],
+            "crop_garment": 0.824,
+            "crop_shared_with": [
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              128,
+              240,
+              215,
+              385
+            ],
+            "marker": [
+              172,
+              312
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              83,
+              218,
+              260,
+              407
+            ],
+            "crop_garment": 0.824,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Smooth solid grey cloth shown with no rough texture or tweed pattern.",
+        "placements": []
+      },
+      {
+        "id": "marcella",
+        "kind": "fabric",
+        "label": "Marcella (woven piqué)",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Plain grey tailored cloth shown rather than white woven pique.",
+        "placements": []
+      },
+      {
+        "id": "chalk-stripe",
+        "kind": "pattern",
+        "label": "Chalk stripe / pinstripe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Plain solid front cloth with no vertical stripes.",
+        "placements": []
+      },
+      {
+        "id": "tattersall-check",
+        "kind": "pattern",
+        "label": "Tattersall check",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Plain solid front cloth with no check pattern.",
+        "placements": []
+      },
+      {
+        "id": "pointed-front-hem",
+        "kind": "hem",
+        "label": "Pointed front hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Front edges end in two sharp points with a central inverted-V notch below the bottom button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              790,
+              365,
+              886
+            ],
+            "marker": [
+              227,
+              855
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              153,
+              710,
+              387,
+              959
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      },
+      {
+        "id": "cinch-back",
+        "kind": "hem",
+        "label": "Cinch back",
+        "visible": true,
+        "status": "local",
+        "reason": "Adjustable back waist strap with metal buckle centered across the back panel.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              546,
+              645,
+              914,
+              706
+            ],
+            "marker": [
+              730,
+              672
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              650,
+              590,
+              810,
+              761
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "collarless-neckline",
+        "kind": "lapel",
+        "label": "Collarless neckline",
+        "visible": true,
+        "status": "local",
+        "reason": "Deep V-shaped neckline finished cleanly with topstitching and no collar or lapels.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              116,
+              348,
+              415
+            ],
+            "marker": [
+              309,
+              262
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              190,
+              115,
+              348,
+              412
+            ],
+            "refined": true,
+            "crop": [
+              81,
+              71,
+              446,
+              460
+            ],
+            "crop_garment": 0.728
+          }
+        ]
+      },
+      {
+        "id": "lining-back-panel",
+        "kind": "detail",
+        "label": "Lining-cloth back",
+        "visible": true,
+        "status": "local",
+        "reason": "Entire back panel rendered with diagonal hatching to denote smooth lining cloth distinct from the front.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              535,
+              118,
+              924,
+              834
+            ],
+            "marker": [
+              805,
+              340
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              389,
+              143,
+              1000,
+              795
+            ],
+            "crop_garment": 0.652
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "sweater-vest",
+        "tells": [
+          {
+            "feature": "buttoned front",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              425,
+              290,
+              792
+            ],
+            "marker": [
+              271,
+              609
+            ],
+            "crop": [
+              190,
+              524,
+              350,
+              694
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "gilet/buttoned front"
+            ]
+          },
+          {
+            "feature": "welt pockets",
+            "component_id": "waistcoat-welt-pockets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              674,
+              433,
+              720
+            ],
+            "marker": [
+              380,
+              697
+            ],
+            "crop": [
+              300,
+              612,
+              460,
+              782
+            ],
+            "crop_garment": 0.967
+          },
+          {
+            "feature": "lining-cloth back",
+            "component_id": "lining-back-panel",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              535,
+              118,
+              924,
+              834
+            ],
+            "marker": [
+              805,
+              340
+            ],
+            "crop": [
+              389,
+              143,
+              1000,
+              795
+            ],
+            "crop_garment": 0.652,
+            "crop_shared_with": [
+              "gilet/lining-cloth back"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "gilet",
+        "tells": [
+          {
+            "feature": "buttoned front",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              425,
+              290,
+              792
+            ],
+            "marker": [
+              271,
+              609
+            ],
+            "crop": [
+              190,
+              524,
+              350,
+              694
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "sweater-vest/buttoned front"
+            ]
+          },
+          {
+            "feature": "lining-cloth back",
+            "component_id": "lining-back-panel",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              535,
+              118,
+              924,
+              834
+            ],
+            "marker": [
+              805,
+              340
+            ],
+            "crop": [
+              389,
+              143,
+              1000,
+              795
+            ],
+            "crop_garment": 0.652,
+            "crop_shared_with": [
+              "sweater-vest/lining-cloth back"
+            ]
+          },
+          {
+            "feature": "pointed waist-length hem",
+            "component_id": "pointed-front-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              790,
+              365,
+              886
+            ],
+            "marker": [
+              227,
+              855
+            ],
+            "crop": [
+              153,
+              710,
+              387,
+              959
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 44.0,
+      "usage": {
+        "prompt": 4456,
+        "output": 1113,
+        "thinking": 5435
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-grey wool flannel front: both front panels and welt pockets plain mid-grey. Front buttons horn. The hatched back is lining cloth with a strap and buckle; the lining is grey, toning with the front, following the diagonal hatching, smoother than the flannel with a faint sheen. The strap in the same grey lining cloth; metal buckle as drawn.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a three-piece in mid or charcoal grey flannel or worsted"
+      },
+      {
+        "field": "editorial.fine_to_change[4]",
+        "quote": "Horn or cloth-covered buttons on a suit waistcoat"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "The back is lining cloth with a strap and buckle."
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[1]: back",
+        "quote": "Dark grey twill wool fronts, grey synthetic fabric back",
+        "source": "waistcoat-vam-o1177036-grey",
+        "title": "Waistcoat, single-breasted, grey cloth, ca. 1967 (T.31-2010)",
+        "url": "https://collections.vam.ac.uk/item/O1177036/waistcoat-unknown"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[1]: strap",
+        "quote": "self-fabric waist adjuster fastening with a base metal buckle",
+        "source": "waistcoat-vam-o1177036-grey",
+        "title": "Waistcoat, single-breasted, grey cloth, ca. 1967 (T.31-2010)",
+        "url": "https://collections.vam.ac.uk/item/O1177036/waistcoat-unknown"
+      }
+    ]
+  }
+}

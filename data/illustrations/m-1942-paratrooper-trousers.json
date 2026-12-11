@@ -1,0 +1,639 @@
+{
+  "garment_id": "m-1942-paratrooper-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the 1942 jump trousers with canvas knee reinforcement patches. Front: button fly, belt loops and suspender buttons on the waistband, two slant front hip pockets, one large bellows cargo pocket on the outside of each thigh with a central box pleat and a flap closed by two snaps, a single web tie-down tape on each leg sewn at the inseam and hanging free, a canvas reinforcement patch over each knee, leg tapering to the ankle with ankle ties. Back: plain seat with no back pockets, cargo pockets seen at the sides. No wrinkle strokes.",
+  "edits": [
+    "On each thigh cargo pocket flap, show two snaps side by side instead of one, and add a vertical box pleat down the middle of each cargo pocket body. Remove the curved strokes at the crotch in both views."
+  ],
+  "status": "approved",
+  "notes": "checked: button fly, belt loops + suspender buttons, 2 slant front pockets, bellows thigh cargo pockets with 2-snap flaps, inseam tie-down tapes, canvas knee patches, tapered leg, ankle ties; removed invented back flap pockets (real M-42s did have rear pockets but the entry doesn't list them). Box pleat on cargo pocket not clearly drawn.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9919
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          120,
+          53,
+          441,
+          985
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          558,
+          53,
+          879,
+          985
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Front fly shield with top waistband button and J-stitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              278,
+              94,
+              307,
+              296
+            ],
+            "marker": [
+              293,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              212,
+              110,
+              372,
+              280
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cargo-pocket",
+        "kind": "pocket",
+        "label": "Cargo pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Large flapped thigh pockets on both outer legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              306,
+              198,
+              513
+            ],
+            "marker": [
+              175,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              76,
+              318,
+              252,
+              507
+            ],
+            "crop_garment": 0.675
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              568,
+              306,
+              636,
+              513
+            ],
+            "marker": [
+              612,
+              430
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              514,
+              318,
+              690,
+              507
+            ],
+            "crop_garment": 0.675
+          }
+        ]
+      },
+      {
+        "id": "bellows-flap-pocket",
+        "kind": "pocket",
+        "label": "Bellows flap pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Thigh cargo pockets with expandable bellows gussets, box pleat, and two-snap flap",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              363,
+              306,
+              431,
+              513
+            ],
+            "marker": [
+              415,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              309,
+              318,
+              485,
+              507
+            ],
+            "crop_garment": 0.683
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              800,
+              306,
+              869,
+              513
+            ],
+            "marker": [
+              850,
+              430
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              745,
+              317,
+              924,
+              508
+            ],
+            "crop_garment": 0.682
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled front hip pocket openings on both sides",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              146,
+              124,
+              196,
+              267
+            ],
+            "marker": [
+              171,
+              194
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              91,
+              110,
+              251,
+              281
+            ],
+            "crop_garment": 0.635
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Khaki-olive woven cloth throughout trouser body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              310,
+              185,
+              385,
+              290
+            ],
+            "marker": [
+              348,
+              238
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              268,
+              152,
+              428,
+              323
+            ],
+            "crop_garment": 0.93
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical belt loops stitched around the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              87,
+              236,
+              143
+            ],
+            "marker": [
+              230,
+              115
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              150,
+              30,
+              310,
+              201
+            ],
+            "crop_garment": 0.732
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              714,
+              68,
+              725,
+              124
+            ],
+            "marker": [
+              720,
+              96
+            ],
+            "primary": false,
+            "count_in_view": 5,
+            "crop": [
+              640,
+              9,
+              800,
+              180
+            ],
+            "crop_garment": 0.643
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Four exterior buttons spaced along the front waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              340,
+              99,
+              352,
+              115
+            ],
+            "marker": [
+              346,
+              107
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              266,
+              22,
+              426,
+              192
+            ],
+            "crop_garment": 0.627
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Trouser legs narrow steadily from thigh and knee down to the ankle hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              300,
+              540,
+              422,
+              932
+            ],
+            "marker": [
+              368,
+              820
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              175,
+              568,
+              492,
+              906
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "canvas-reinforcement-patches",
+        "kind": "detail",
+        "label": "Canvas reinforcement patches",
+        "visible": true,
+        "status": "local",
+        "reason": "Rectangular darker olive canvas reinforcement panels stitched over both knees",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              539,
+              260,
+              722
+            ],
+            "marker": [
+              200,
+              630
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              89,
+              512,
+              312,
+              749
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "cargo-tie-down-tapes",
+        "kind": "detail",
+        "label": "Cargo pocket tie-downs",
+        "visible": true,
+        "status": "local",
+        "reason": "Single web tie-down tape sewn into each inseam hanging between the legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              468,
+              278,
+              646
+            ],
+            "marker": [
+              269,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              189,
+              475,
+              349,
+              645
+            ],
+            "crop_garment": 0.85
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              722,
+              468,
+              738,
+              646
+            ],
+            "marker": [
+              730,
+              560
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              650,
+              475,
+              810,
+              645
+            ],
+            "crop_garment": 0.855
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-1943-field-trousers",
+        "tells": [
+          {
+            "feature": "built-in bellows thigh pockets closed by two snaps",
+            "component_id": "bellows-flap-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              363,
+              306,
+              431,
+              513
+            ],
+            "marker": [
+              382,
+              358
+            ],
+            "crop": [
+              309,
+              315,
+              485,
+              504
+            ],
+            "crop_garment": 0.683
+          }
+        ]
+      },
+      {
+        "garment_id": "bdu-trousers",
+        "tells": [
+          {
+            "feature": "wide two-snap cargo pocket flaps",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              306,
+              198,
+              382
+            ],
+            "marker": [
+              179,
+              360
+            ],
+            "crop": [
+              85,
+              259,
+              245,
+              429
+            ],
+            "crop_garment": 0.676
+          },
+          {
+            "feature": "vertical inverted box pleat down center of cargo pocket",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              374,
+              166,
+              510
+            ],
+            "marker": [
+              156,
+              440
+            ],
+            "crop": [
+              77,
+              357,
+              237,
+              527
+            ],
+            "crop_garment": 0.65
+          }
+        ]
+      },
+      {
+        "garment_id": "jungle-fatigue-trousers",
+        "tells": [
+          {
+            "feature": "button fly closure",
+            "component_id": "button-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              278,
+              94,
+              307,
+              296
+            ],
+            "marker": [
+              293,
+              195
+            ],
+            "crop": [
+              212,
+              110,
+              372,
+              280
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "exposed snaps on cargo pocket flaps",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              363,
+              306,
+              429,
+              382
+            ],
+            "marker": [
+              382,
+              360
+            ],
+            "crop": [
+              316,
+              259,
+              476,
+              429
+            ],
+            "crop_garment": 0.684
+          }
+        ]
+      },
+      {
+        "garment_id": "parachute-pants",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 66.6,
+      "usage": {
+        "prompt": 4481,
+        "output": 1658,
+        "thinking": 8633
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Faded khaki-olive cotton twill (olive drab faded towards khaki) over the whole trouser: waistband, belt loops, legs, slash pockets and the bellows thigh pockets with their flaps. The canvas reinforcement panels over the knees a darker green canvas. Buttons, pocket-flap snaps and the hanging tie tapes as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Olive drab cotton twill trousers"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with faded khaki-olive twill, not a fresh dark green"
+      },
+      {
+        "field": "editorial.keep[2]",
+        "quote": "Mid-weight cotton twill in olive drab, best faded towards khaki."
+      },
+      {
+        "field": "variants[2].differences",
+        "quote": "The canvas is darker green when new and fades to slate grey."
+      }
+    ]
+  }
+}

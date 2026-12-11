@@ -1,0 +1,608 @@
+{
+  "garment_id": "pendleton-board-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the plaid as an even, regular check grid of lines over the whole shirt (body, sleeves, collar, pockets and flaps, cuffs, back yoke), aligned at the seams. Coloured: blue, black and grey wool plaid, matte; no red.",
+  "edits": [
+    "Remove all the stray wrinkle and fold lines: the curved lines below the back yoke, the lines on the back body and sleeves, and the small crease lines above the front cuffs. Remove the grey fill inside the front neck."
+  ],
+  "status": "approved",
+  "notes": "checked: camp collar with thread loop, CF buttons, 2 buttoned flap chest pockets, button cuffs, straight hem, unlined; edit removed wrinkle lines. Redrawn with the plaid drawn in (owner-approved 2026-12-10; old flat in _history/pendleton-board-shirt--01.png). Colour: blue, black and grey plaid, matte.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          34,
+          167,
+          488,
+          833
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          512,
+          167,
+          966,
+          833
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "camp-collar",
+        "kind": "collar",
+        "label": "Camp collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Open flat camp collar without a collar stand, with a small button loop on the lapel edge.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              177,
+              165,
+              344,
+              340
+            ],
+            "marker": [
+              206,
+              238
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              178,
+              167,
+              344,
+              338
+            ],
+            "refined": true,
+            "crop": [
+              152,
+              137,
+              369,
+              368
+            ],
+            "crop_garment": 0.766
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              667,
+              165,
+              811,
+              216
+            ],
+            "marker": [
+              739,
+              192
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              667,
+              167,
+              811,
+              214
+            ],
+            "refined": true,
+            "crop": [
+              659,
+              113,
+              819,
+              284
+            ],
+            "crop_garment": 0.607
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front buttoned placket visible on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              336,
+              274,
+              833
+            ],
+            "marker": [
+              261,
+              501
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              181,
+              470,
+              341,
+              641
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of chest pockets with beveled buttoned flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              149,
+              381,
+              231,
+              506
+            ],
+            "marker": [
+              190,
+              410
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              110,
+              358,
+              270,
+              529
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shirt is drawn buttoned closed from the exterior, so interior lining construction is not shown.",
+        "placements": []
+      },
+      {
+        "id": "wool-shirting",
+        "kind": "fabric",
+        "label": "Wool shirting",
+        "visible": true,
+        "status": "global",
+        "reason": "Plaid woven shirting cloth drawn across all body and sleeve panels.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              550,
+              230,
+              725
+            ],
+            "marker": [
+              188,
+              638
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              81,
+              524,
+              294,
+              751
+            ],
+            "crop_garment": 0.987
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style barrel cuffs with cuff buttons clearly shown on the back view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              34,
+              762,
+              102,
+              829
+            ],
+            "marker": [
+              67,
+              795
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              12,
+              688,
+              172,
+              859
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              898,
+              762,
+              966,
+              829
+            ],
+            "marker": [
+              937,
+              794
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              828,
+              688,
+              988,
+              859
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, even bottom hem with no curved shirttails on front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              803,
+              398,
+              833
+            ],
+            "marker": [
+              325,
+              820
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              194,
+              733,
+              354,
+              903
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              602,
+              803,
+              876,
+              833
+            ],
+            "marker": [
+              739,
+              820
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              659,
+              733,
+              819,
+              903
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "boxy-cut",
+        "kind": "detail",
+        "label": "Boxy cut",
+        "visible": true,
+        "status": "global",
+        "reason": "Straight side seams with no waist shaping; the body hangs square to an untucked hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              120,
+              600,
+              260,
+              830
+            ],
+            "marker": [
+              190,
+              720
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              51,
+              566,
+              332,
+              864
+            ],
+            "crop_garment": 0.854
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "flannel-shirt",
+        "tells": [
+          {
+            "feature": "Straight hem with no shirttails",
+            "component_id": "straight-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              803,
+              398,
+              833
+            ],
+            "marker": [
+              325,
+              820
+            ],
+            "crop": [
+              194,
+              733,
+              354,
+              903
+            ],
+            "crop_garment": 0.58,
+            "crop_shared_with": [
+              "overshirt/Straight hem"
+            ]
+          },
+          {
+            "feature": "Two buttoned flap chest pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              149,
+              381,
+              372,
+              506
+            ],
+            "marker": [
+              190,
+              410
+            ],
+            "crop": [
+              116,
+              289,
+              405,
+              598
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "overshirt/Only two flap chest pockets and no lower pockets",
+              "mackinaw-jacket/Only two flap chest pockets and no lower pockets"
+            ]
+          },
+          {
+            "feature": "Thread loop at the collar",
+            "component_id": "camp-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              274,
+              265,
+              320,
+              316
+            ],
+            "marker": [
+              304,
+              298
+            ],
+            "crop": [
+              217,
+              205,
+              377,
+              376
+            ],
+            "crop_garment": 0.974
+          }
+        ]
+      },
+      {
+        "garment_id": "overshirt",
+        "tells": [
+          {
+            "feature": "Only two flap chest pockets and no lower pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              149,
+              381,
+              372,
+              506
+            ],
+            "marker": [
+              190,
+              410
+            ],
+            "crop": [
+              116,
+              289,
+              405,
+              598
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "flannel-shirt/Two buttoned flap chest pockets",
+              "mackinaw-jacket/Only two flap chest pockets and no lower pockets"
+            ]
+          },
+          {
+            "feature": "Straight hem",
+            "component_id": "straight-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              803,
+              398,
+              833
+            ],
+            "marker": [
+              325,
+              820
+            ],
+            "crop": [
+              194,
+              733,
+              354,
+              903
+            ],
+            "crop_garment": 0.58,
+            "crop_shared_with": [
+              "flannel-shirt/Straight hem with no shirttails"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "mackinaw-jacket",
+        "tells": [
+          {
+            "feature": "Shirt-style button front",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              336,
+              274,
+              833
+            ],
+            "marker": [
+              261,
+              501
+            ],
+            "crop": [
+              181,
+              470,
+              341,
+              641
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Only two flap chest pockets and no lower pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              149,
+              381,
+              372,
+              506
+            ],
+            "marker": [
+              190,
+              410
+            ],
+            "crop": [
+              116,
+              289,
+              405,
+              598
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "flannel-shirt/Two buttoned flap chest pockets",
+              "overshirt/Only two flap chest pockets and no lower pockets"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 67.8,
+      "usage": {
+        "prompt": 4115,
+        "output": 1097,
+        "thinking": 9309
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole shirt (body, sleeves, collar, both flap chest pockets and their flaps, cuffs, back yoke) in a blue, black and grey wool plaid, following the check lines already in the drawing: a mid-blue ground crossed by broad black bands, with narrower grey stripes, even and regular in repeat and aligned at the seams. Dry, slightly rough wool with a matte hand: no sheen. Unlined, so the inside seen at the neck is the same plaid. No red. Buttons and the collar thread loop as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a blue, black and grey plaid"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "bright red reads as a hunting shirt"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "The blue, black and grey plaid seen on early Beach Boys record covers"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "muted blues and greys are the most useful"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Plaid wool shirting with a dry, slightly rough hand"
+      },
+      {
+        "field": "editorial.keep[4]",
+        "quote": "Shirt weight and unlined"
+      }
+    ]
+  }
+}

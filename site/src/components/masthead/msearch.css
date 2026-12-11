@@ -1,0 +1,299 @@
+/* Masthead search (msearch.ts); loaded with it, so pages that never search don't pay for it. */
+.ms,
+.ms-close {
+  display: none;
+}
+.masthead.searching .ms {
+  display: block;
+}
+html.ms-lock {
+  overflow: hidden;
+}
+
+.ms-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.ms-field {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 44px;
+  padding: 0 12px;
+  border: var(--heavy);
+  background: var(--ground);
+  cursor: text;
+}
+.ms-field:focus-within {
+  box-shadow: inset 0 0 0 0.75px var(--ink);
+}
+.ms-mag {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.75;
+  stroke-linecap: square;
+}
+.ms-field input {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--ink);
+  caret-color: var(--ink);
+  outline: none;
+  appearance: none;
+}
+.ms-field input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.ms-field input::-webkit-search-cancel-button,
+.ms-field input::-webkit-search-decoration {
+  appearance: none;
+}
+.ms-cancel,
+.ms-close {
+  border: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+/* ---------- the list ---------- */
+.ms-panel {
+  background: var(--ground);
+}
+.ms-irow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px var(--pad) 16px;
+  border-top: var(--hair);
+}
+.ms-irow:first-child {
+  border-top: 0;
+  padding-top: 20px;
+}
+.ms-irow.ms-details {
+  border-top: var(--heavy);
+  padding-bottom: 24px;
+}
+.ms-iname {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+}
+.ms-dots {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 22px;
+}
+.ms-dots li {
+  display: inline;
+}
+.ms-dots li + li::before {
+  content: "\00a0\00a0·\00a0 ";
+  color: var(--muted);
+}
+.ms-hits {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ms-hits li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px var(--pad);
+  border-top: var(--hair);
+  cursor: pointer;
+}
+.ms-hits li:first-child {
+  border-top: 0;
+}
+.ms-hits li[aria-selected="true"] {
+  background: var(--band);
+}
+.ms-icon {
+  flex: 0 0 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ms-icon img {
+  max-width: 48px;
+  max-height: 48px;
+  width: auto;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+.ms-txt {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.ms-nm {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+.ms-nm u {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.ms-sub,
+.ms-ty {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--muted);
+}
+.ms-sub b {
+  color: var(--ink);
+  font-weight: 700;
+}
+.ms-ty {
+  display: none;
+  white-space: nowrap;
+}
+.ms-none {
+  padding: 16px var(--pad);
+  color: var(--muted);
+}
+.ms-none:empty {
+  display: none;
+}
+.ms-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px var(--pad);
+  border-top: var(--heavy);
+  border-bottom: var(--heavy);
+  font-weight: 500;
+}
+.ms-hint {
+  display: none;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.ms:not(.has-hits) .ms-foot,
+.ms:not(.has-hits) .ms-hits,
+.ms.typed .ms-index {
+  display: none;
+}
+
+/* phones: a sheet over the page */
+@media (max-width: 959px) {
+  .masthead.searching .ms {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    overflow-y: auto;
+    background: var(--ground);
+  }
+  .ms-bar {
+    padding: 12px var(--pad);
+    border-bottom: var(--heavy);
+  }
+}
+
+/* desktop: the field takes the nav's place and the list drops down under it */
+@media (min-width: 960px) {
+  .masthead.searching .sections,
+  .masthead.searching [data-msearch] {
+    display: none;
+  }
+  .masthead.searching .ms-close {
+    display: inline;
+  }
+  .masthead.searching .ms {
+    position: relative;
+    flex: 0 1 720px;
+    margin: 0 auto 0 60px;
+  }
+  .ms-field {
+    height: 40px;
+  }
+  .ms-field input {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .ms-cancel {
+    display: none;
+  }
+  .ms-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    border: var(--heavy);
+    border-top: 0;
+  }
+  .ms-irow {
+    flex-direction: row;
+    gap: 16px;
+    padding: 12px 16px;
+  }
+  .ms-irow:first-child {
+    padding-top: 12px;
+  }
+  .ms-irow.ms-details {
+    padding: 14px 16px;
+  }
+  .ms-iname {
+    flex: 0 0 140px;
+    font-size: 18px;
+  }
+  .ms-dots {
+    flex: 1 1 0;
+  }
+  .ms-hits li {
+    gap: 16px;
+    padding: 10px 16px;
+  }
+  .ms-ty {
+    display: block;
+  }
+  .ms-mtype {
+    display: none;
+  }
+  .ms-none {
+    padding: 14px 16px;
+  }
+  .ms-foot {
+    padding: 14px 16px;
+    border-bottom: 0;
+  }
+  .ms-hint {
+    display: block;
+  }
+}

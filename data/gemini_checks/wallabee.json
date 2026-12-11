@@ -1,0 +1,95 @@
+{
+  "garment_id": "wallabee",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:10:45+00:00",
+  "seconds": 125.0,
+  "usage": {
+    "prompt": 1108,
+    "output": 3540,
+    "thinking": 4365
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Mark Palmer's authorised company history, Clarks: Made to Last (Profile Books, 2013), dates the Wallabee's launch to 1967 under Lance Clark's 'Project M' at the Padmore & Barnes factory in Kilkenny, Ireland. Padmore & Barnes confirms it manufactured the Wallabee for Clarks during Clarks' ownership (1964–1987) and that Clarks has sold it continuously since. Clarks' own website alternates between 1967 and 1968 (even on the same product page), reflecting the 1967 Irish production start and the 1968 North American launch.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Clarks: Made to Last: The Story of Britain's Best-Known Shoe Firm (Mark Palmer, 2013) via Google Books",
+          "url": "https://books.google.com/books/about/Clarks_Made_to_Last.html?id=RHfObm1VvSAC",
+          "kind": "book",
+          "says": "Authorised history of Clarks; as quoted in secondary writeups, states Lance Clark's 'Project M' at Padmore & Barnes in Ireland came to fruition in 1967 with the launch of the Wallabee."
+        },
+        {
+          "title": "Padmore & Barnes - About Us",
+          "url": "https://www.padmore-barnes.com/about-us/",
+          "kind": "maker",
+          "says": "Confirms Padmore & Barnes was owned by C. & J. Clark from 1964 to 1987, during which Clarks Wallabee shoes were manufactured at its Kilkenny, Ireland plant, and Clarks has continued selling the Wallabee since."
+        },
+        {
+          "title": "Men's Wallabee Black Suede Shoes - Clarks",
+          "url": "https://www.clarks.com/en-us/wallabee/26155519-p",
+          "kind": "maker",
+          "says": "States 'First introduced in 1967, the Wallabee is an iconic cornerstone of the Clarks Originals collection' while also carrying a 'The original since 1968' banner on the same page."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Smooth leather and other materials",
+      "verdict": "supported",
+      "finding": "Clarks' official UK and US catalogs confirm that alongside suede, the Wallabee is produced in smooth leather, embossed and woven textures, hair-on cow print, and digitally printed nubuck (such as the Wu Wear collaboration). Hypebeast documents the 2012 Oi Polloi x Clarks Originals Wallabee pack made from aniline-dyed, tumbled elk hide ('Unicorn Leather').",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "How to wear Clarks Wallabees - Clarks",
+          "url": "https://www.clarks.com/en-gb/editorial/spotlight-on-clarks-wallabees",
+          "kind": "maker",
+          "says": "Confirms Clarks produces Wallabees in both smooth leather and suede designs."
+        },
+        {
+          "title": "Wu Wear | Wu Tang Wallabees - Clarks Official Site",
+          "url": "https://www.clarks.com/en-us/originals/wu-tang-clan",
+          "kind": "maker",
+          "says": "Documents Wallabee collaborations using digitally printed nubuck uppers alongside Clarks' wider offerings in embossed leather, woven suede, and hair-on printed leather."
+        },
+        {
+          "title": "Oi Polloi x Clarks Originals Unicorn Leather Wallabee Pack - Hypebeast",
+          "url": "https://hypebeast.com/2012/1/oi-polloi-x-clarks-originals-unicorn-leather-wallabee-pack",
+          "kind": "writeup",
+          "says": "Documents the 2012 Oi Polloi x Clarks Originals Wallabee collaboration crafted from aniline-dyed, tumbled elk hides marketed as 'Unicorn Leather'."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[0] late 1960s-1970s North American launch and the counterculture",
+      "verdict": "supported",
+      "finding": "Mark Palmer's authorised history Clarks: Made to Last (2013) confirms the 185 by 45 ft billboard, specifying it was erected in Toronto, Canada. Counterculture adoption is independently corroborated by the 1968 Whole Earth Catalog, which recommended Clarks Wallabees for walking comfort (also cited in Design Anthropology: Object Cultures in Transition). However, the April 26, 1971 JFK airport story of 4,176 'Wallabees' has no independent period documentation and traces solely to Clarks' own 2024 'Wallabee Day' marketing, which itself labels it 'legend.'",
+      "suggested_text": "Clarks promoted the Wallabee's North American launch with a 185 by 45 ft billboard in Toronto, Canada (which Clarks says dubbed the shoe 'Tough'n'Trendy'), and the comfortable, foot-shaped moccasin quickly gained counterculture appeal, earning a listing in the 1968 Whole Earth Catalog. Clarks also repeats an unverified company legend that on April 26, 1971, customs officers at New York's JFK airport prepared cages for a shipment of 4,176 'Wallabees', mistaking the shoes for live animals.",
+      "evidence": [
+        {
+          "title": "Whole Earth Catalog (1968) - Scribd archive scan",
+          "url": "https://www.scribd.com/document/274529076/201033163-The-Whole-Earth-Catalog",
+          "kind": "archive",
+          "says": "Features Clarks Wallabees in the 1968 edition as 'a new design by Clarks of England for complete walking comfort' with natural-contour lasts, calfskin suede uppers, and plantation crepe soles."
+        },
+        {
+          "title": "Design Anthropology: Object Cultures in Transition (Bloomsbury) - excerpt",
+          "url": "https://dokumen.pub/design-anthropology-object-cultures-in-transition-2ndnbsped-1474259049-9781474259040.html",
+          "kind": "book",
+          "says": "Notes that the Whole Earth Catalog's counterculture lexicon of tools for modern living 'ranged from Clarks' Wallabee walking shoes to diagrams for self-build pneumatic bubble shelters.'"
+        },
+        {
+          "title": "What are Wallabees Shoes? | A Guide to Wallabees - Clarks",
+          "url": "https://www.clarks.com/en-us/editorial/what-are-wallabee-shoes",
+          "kind": "maker",
+          "says": "Cites the 185 by 45 ft 'Tough'n'Trendy' billboard and introduces the April 26, 1971 JFK customs story of 4,176 Wallabees with 'Legend has it.'"
+        }
+      ]
+    }
+  ]
+}

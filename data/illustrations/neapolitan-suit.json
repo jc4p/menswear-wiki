@@ -1,0 +1,855 @@
+{
+  "garment_id": "neapolitan-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make the front a 3-roll-2: add a third (top) button sitting on the lapel where it rolls, above the two existing buttons, with the lapel rolling softly over it. Extend each front dart straight down past the patch pocket all the way to the hem.",
+    "Extend each of the two vertical front darts straight down through the patch pocket and on to the bottom hem, so each dart reaches the hem."
+  ],
+  "status": "approved",
+  "notes": "checked: notch lapels, 3-roll-2, barchetta breast pocket, rounded pignata patch pockets, darts extended to hem, spalla camicia puckers at sleevehead, 4 overlapping cuff buttons, side vents, CB seam. 2 edits (added top button, extended darts).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9961
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          38,
+          118,
+          495,
+          883
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          117,
+          960,
+          883
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "spalla-camicia",
+        "kind": "shoulder",
+        "label": "Spalla camicia",
+        "visible": true,
+        "status": "local",
+        "reason": "small gathered puckers clearly drawn along both unpadded sleeveheads in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              102,
+              222,
+              127,
+              290
+            ],
+            "marker": [
+              114,
+              254
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              43,
+              178,
+              203,
+              349
+            ],
+            "crop_garment": 0.597
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              567,
+              222,
+              593,
+              290
+            ],
+            "marker": [
+              580,
+              254
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              507,
+              178,
+              667,
+              349
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "soft unpadded shoulder line sloping gently along the natural shoulder contour",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              170,
+              426,
+              236
+            ],
+            "marker": [
+              382,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              292,
+              125,
+              452,
+              296
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              803,
+              171,
+              892,
+              236
+            ],
+            "marker": [
+              847,
+              200
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              757,
+              126,
+              917,
+              296
+            ],
+            "crop_garment": 0.603
+          }
+        ]
+      },
+      {
+        "id": "three-roll-two",
+        "kind": "closure",
+        "label": "3-roll-2 front",
+        "visible": true,
+        "status": "local",
+        "reason": "three front buttons with the lapel rolling softly over the top button to the fastened middle button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              446,
+              298,
+              670
+            ],
+            "marker": [
+              248,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              429,
+              348,
+              600
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "tailored collar and lapels meeting at a high V-shaped notch on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              195,
+              363,
+              495
+            ],
+            "marker": [
+              326,
+              242
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              263,
+              135,
+              362,
+              490
+            ],
+            "refined": true,
+            "crop": [
+              174,
+              190,
+              447,
+              481
+            ],
+            "crop_garment": 0.97
+          }
+        ]
+      },
+      {
+        "id": "barchetta-breast-pocket",
+        "kind": "pocket",
+        "label": "Barchetta breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "curved boat-shaped welt chest pocket on the wearer's left breast",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              312,
+              341,
+              385,
+              390
+            ],
+            "marker": [
+              348,
+              368
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              268,
+              280,
+              428,
+              451
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "pignata-pocket",
+        "kind": "pocket",
+        "label": "Pignata pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "two rounded-bottom patch hip pockets on the lower front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              635,
+              408,
+              815
+            ],
+            "marker": [
+              376,
+              730
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              264,
+              614,
+              472,
+              836
+            ],
+            "crop_garment": 0.935
+          }
+        ]
+      },
+      {
+        "id": "side-vents",
+        "kind": "vent",
+        "label": "Side vents",
+        "visible": true,
+        "status": "local",
+        "reason": "two vertical slits over each hip at the lower back hem",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              665,
+              642,
+              862
+            ],
+            "marker": [
+              617,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              545,
+              680,
+              705,
+              850
+            ],
+            "crop_garment": 0.9
+          }
+        ]
+      },
+      {
+        "id": "working-sleeve-buttons",
+        "kind": "cuff",
+        "label": "Working sleeve buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "four sleeve cuff buttons each paired with a stitched buttonhole",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              734,
+              545,
+              796
+            ],
+            "marker": [
+              527,
+              757
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              453,
+              680,
+              613,
+              850
+            ],
+            "crop_garment": 0.629
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              47,
+              733,
+              69,
+              795
+            ],
+            "marker": [
+              63,
+              757
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              2,
+              671,
+              162,
+              842
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "overlapping-sleeve-buttons",
+        "kind": "cuff",
+        "label": "Overlapping sleeve buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "four cuff buttons stacked tightly so their edges kiss and overlap",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              919,
+              734,
+              944,
+              796
+            ],
+            "marker": [
+              927,
+              764
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              837,
+              672,
+              997,
+              843
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              465,
+              733,
+              486,
+              795
+            ],
+            "marker": [
+              480,
+              764
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              396,
+              679,
+              556,
+              849
+            ],
+            "crop_garment": 0.628
+          }
+        ]
+      },
+      {
+        "id": "half-lining",
+        "kind": "lining",
+        "label": "Half lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "interior lining panels are not shown on this closed exterior flat drawing",
+        "placements": []
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "interior lining construction cannot be determined from this closed exterior view",
+        "placements": []
+      },
+      {
+        "id": "full-canvas",
+        "kind": "construction",
+        "label": "Full canvas",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal canvas interlining is hidden inside the jacket front",
+        "placements": []
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell linen / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              305,
+              195,
+              405
+            ],
+            "marker": [
+              165,
+              355
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              86,
+              270,
+              246,
+              440
+            ],
+            "crop_garment": 0.995,
+            "crop_shared_with": [
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell linen / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              305,
+              195,
+              405
+            ],
+            "marker": [
+              165,
+              355
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              86,
+              270,
+              246,
+              440
+            ],
+            "crop_garment": 0.995,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "extended-front-dart",
+        "kind": "detail",
+        "label": "Extended front dart",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical front darts run straight down through the patch pockets all the way to the hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              416,
+              196,
+              868
+            ],
+            "marker": [
+              190,
+              550
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              106,
+              519,
+              266,
+              690
+            ],
+            "crop_garment": 0.924
+          }
+        ]
+      },
+      {
+        "id": "double-hand-stitching",
+        "kind": "detail",
+        "label": "Double hand stitching",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "only a single row of edge topstitching is drawn rather than two parallel rows",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "armani-unstructured-suit",
+        "tells": [
+          {
+            "feature": "natural shoulder with puckered sleevehead",
+            "component_id": "spalla-camicia",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              102,
+              222,
+              127,
+              290
+            ],
+            "marker": [
+              114,
+              254
+            ],
+            "crop": [
+              43,
+              178,
+              203,
+              349
+            ],
+            "crop_garment": 0.597,
+            "crop_shared_with": [
+              "drape-suit/sleeve eased into a high armhole with puckers"
+            ]
+          },
+          {
+            "feature": "high gorge and notched lapel",
+            "component_id": "notch-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              263,
+              135,
+              362,
+              490
+            ],
+            "marker": [
+              326,
+              242
+            ],
+            "crop": [
+              184,
+              180,
+              441,
+              455
+            ],
+            "crop_garment": 0.961
+          },
+          {
+            "feature": "curved boat-shaped barchetta breast pocket",
+            "component_id": "barchetta-breast-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              312,
+              341,
+              385,
+              390
+            ],
+            "marker": [
+              348,
+              368
+            ],
+            "crop": [
+              268,
+              280,
+              428,
+              451
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "drape-suit/barchetta breast pocket"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "sack-suit",
+        "tells": [
+          {
+            "feature": "front dart running down to the hem",
+            "component_id": "extended-front-dart",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              416,
+              196,
+              868
+            ],
+            "marker": [
+              190,
+              550
+            ],
+            "crop": [
+              106,
+              519,
+              266,
+              690
+            ],
+            "crop_garment": 0.924
+          },
+          {
+            "feature": "side vents at the back hem",
+            "component_id": "side-vents",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              665,
+              642,
+              862
+            ],
+            "marker": [
+              617,
+              765
+            ],
+            "crop": [
+              545,
+              680,
+              705,
+              850
+            ],
+            "crop_garment": 0.9
+          },
+          {
+            "feature": "curved patch hip pockets",
+            "component_id": "pignata-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              635,
+              408,
+              815
+            ],
+            "marker": [
+              376,
+              730
+            ],
+            "crop": [
+              264,
+              614,
+              472,
+              836
+            ],
+            "crop_garment": 0.935,
+            "crop_shared_with": [
+              "drape-suit/pignata rounded patch pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "drape-suit",
+        "tells": [
+          {
+            "feature": "sleeve eased into a high armhole with puckers",
+            "component_id": "spalla-camicia",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              102,
+              222,
+              127,
+              290
+            ],
+            "marker": [
+              114,
+              254
+            ],
+            "crop": [
+              43,
+              178,
+              203,
+              349
+            ],
+            "crop_garment": 0.597,
+            "crop_shared_with": [
+              "armani-unstructured-suit/natural shoulder with puckered sleevehead"
+            ]
+          },
+          {
+            "feature": "barchetta breast pocket",
+            "component_id": "barchetta-breast-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              312,
+              341,
+              385,
+              390
+            ],
+            "marker": [
+              348,
+              368
+            ],
+            "crop": [
+              268,
+              280,
+              428,
+              451
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "armani-unstructured-suit/curved boat-shaped barchetta breast pocket"
+            ]
+          },
+          {
+            "feature": "pignata rounded patch pockets",
+            "component_id": "pignata-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              635,
+              408,
+              815
+            ],
+            "marker": [
+              376,
+              730
+            ],
+            "crop": [
+              264,
+              614,
+              472,
+              836
+            ],
+            "crop_garment": 0.935,
+            "crop_shared_with": [
+              "sack-suit/curved patch hip pockets"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 115.5,
+      "usage": {
+        "prompt": 4658,
+        "output": 1788,
+        "thinking": 15587
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-grey tropical wool jacket throughout: body, lapels, collar, curved breast pocket, patch pockets, sleeves and back, plain. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with mid-grey or navy in an open-weave tropical wool"
+      }
+    ]
+  }
+}

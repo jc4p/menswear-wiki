@@ -1,0 +1,915 @@
+{
+  "garment_id": "plus-fours",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Classic 1920s tweed golf plus fours: double pleats, slant side pockets, side adjusters with buckles, fishtail back with two brace buttons, two jetted back pockets, knee band closed with a single button. All buttons are plain circles with four holes and absolutely no numbers or marks on them. No stray wrinkle lines at the crotch.",
+  "edits": [
+    "Replace every button (waistband, back brace buttons, knee bands) with a small solid black filled dot, with nothing drawn inside it. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: high rise, double pleats, slant pockets, side adjusters, fishtail back with 2 brace buttons, 2 jetted back pockets, bloused knee overhang, buttoned knee bands. Buttons kept numerals through 3 tries; fixed by asking for solid black dots. Belt loops variant not drawn (side adjusters chosen).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9973
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          85,
+          123,
+          470,
+          898
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          530,
+          102,
+          915,
+          898
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              208,
+              309,
+              401
+            ],
+            "marker": [
+              292,
+              305
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              212,
+              220,
+              372,
+              390
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              208,
+              309,
+              401
+            ],
+            "marker": [
+              292,
+              305
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              212,
+              220,
+              372,
+              390
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "angled front hand pocket opening with topstitching running from waistband to side seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              115,
+              197,
+              165,
+              362
+            ],
+            "marker": [
+              140,
+              280
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              60,
+              194,
+              220,
+              365
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "angled slant front pockets are drawn instead of straight side-seam pockets",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "horizontal double-welted slit pocket cut into the seat with topstitching",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              588,
+              257,
+              688,
+              290
+            ],
+            "marker": [
+              638,
+              273
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              558,
+              188,
+              718,
+              359
+            ],
+            "crop_garment": 0.912
+          }
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-moleskin / wool-flannel / wool-tweed apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              490,
+              425,
+              650
+            ],
+            "marker": [
+              370,
+              570
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              272,
+              466,
+              468,
+              674
+            ],
+            "crop_garment": 0.865,
+            "crop_shared_with": [
+              "cotton-moleskin",
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-moleskin",
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "corduroy",
+        "kind": "fabric",
+        "label": "Corduroy",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no raised vertical corduroy wales are drawn",
+        "placements": []
+      },
+      {
+        "id": "cotton-moleskin",
+        "kind": "fabric",
+        "label": "Cotton moleskin",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-moleskin / wool-flannel / wool-tweed apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              490,
+              425,
+              650
+            ],
+            "marker": [
+              370,
+              570
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              272,
+              466,
+              468,
+              674
+            ],
+            "crop_garment": 0.865,
+            "crop_shared_with": [
+              "wool-tweed",
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel",
+          "wool-tweed"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-moleskin / wool-flannel / wool-tweed apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              490,
+              425,
+              650
+            ],
+            "marker": [
+              370,
+              570
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              272,
+              466,
+              468,
+              674
+            ],
+            "crop_garment": 0.865,
+            "crop_shared_with": [
+              "wool-tweed",
+              "cotton-moleskin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-moleskin",
+          "wool-tweed"
+        ]
+      },
+      {
+        "id": "knee-band",
+        "kind": "hem",
+        "label": "Knee band",
+        "visible": true,
+        "status": "local",
+        "reason": "narrow buttoned band closing the hem of each leg just below the knee",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              833,
+              439,
+              885
+            ],
+            "marker": [
+              380,
+              862
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              320,
+              831,
+              440,
+              886
+            ],
+            "refined": true,
+            "crop": [
+              300,
+              766,
+              460,
+              937
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              766,
+              833,
+              885,
+              885
+            ],
+            "marker": [
+              825,
+              862
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              765,
+              831,
+              886,
+              886
+            ],
+            "refined": true,
+            "crop": [
+              746,
+              766,
+              906,
+              937
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "tall front rise from the high-sitting waistband down to the crotch fork",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              235,
+              136,
+              325,
+              488
+            ],
+            "marker": [
+              277,
+              442
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              163,
+              237,
+              397,
+              487
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "double-pleat",
+        "kind": "waistband",
+        "label": "Double pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of deep pleats on each side of the front descending from the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              334,
+              203,
+              394,
+              462
+            ],
+            "marker": [
+              344,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              284,
+              249,
+              444,
+              419
+            ],
+            "crop_garment": 0.953
+          }
+        ]
+      },
+      {
+        "id": "fishtail-back",
+        "kind": "waistband",
+        "label": "Fishtail back",
+        "visible": true,
+        "status": "local",
+        "reason": "high back waistband rising to a split V-shaped peak with a center notch",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              582,
+              115,
+              863,
+              198
+            ],
+            "marker": [
+              722,
+              170
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              621,
+              49,
+              823,
+              265
+            ],
+            "crop_garment": 0.627
+          }
+        ]
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "buckled adjustment tabs mounted on each side of the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              121,
+              154,
+              180,
+              191
+            ],
+            "marker": [
+              146,
+              172
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              92,
+              111,
+              252,
+              281
+            ],
+            "crop_garment": 0.613
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              580,
+              156,
+              630,
+              187
+            ],
+            "marker": [
+              605,
+              171
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              540,
+              102,
+              700,
+              272
+            ],
+            "crop_garment": 0.608,
+            "primary_reason": "anatomy close-up distinct from knee-band, double-pleat, fishtail-back, suspender-buttons, knee-overhang"
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "brace buttons on the front waistband and flanking the rear fishtail notch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              210,
+              172,
+              231,
+              194
+            ],
+            "marker": [
+              220,
+              183
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              140,
+              98,
+              300,
+              268
+            ],
+            "crop_garment": 0.755,
+            "primary_reason": "anatomy close-up distinct from knee-band, double-pleat, fishtail-back, side-adjusters, knee-overhang"
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              686,
+              130,
+              707,
+              162
+            ],
+            "marker": [
+              696,
+              142
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              616,
+              61,
+              776,
+              231
+            ],
+            "crop_garment": 0.602
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no belt loops on the waistband; side adjusters and brace buttons are drawn instead",
+        "placements": []
+      },
+      {
+        "id": "knee-overhang",
+        "kind": "leg",
+        "label": "Bloused knee overhang",
+        "visible": true,
+        "status": "local",
+        "reason": "full leg cloth drooping and blousing heavily over the closed knee band",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              97,
+              720,
+              260,
+              851
+            ],
+            "marker": [
+              178,
+              795
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              73,
+              672,
+              284,
+              899
+            ],
+            "crop_garment": 0.65
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              542,
+              720,
+              705,
+              851
+            ],
+            "marker": [
+              623,
+              795
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              518,
+              672,
+              729,
+              899
+            ],
+            "crop_garment": 0.65
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "knickerbockers",
+        "tells": [
+          {
+            "feature": "deep bloused cloth drooping visibly over the knee band",
+            "component_id": "knee-overhang",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              97,
+              720,
+              260,
+              851
+            ],
+            "marker": [
+              178,
+              795
+            ],
+            "crop": [
+              73,
+              672,
+              284,
+              899
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "jodhpurs/cloth blousing over the knee rather than running snug down to the ankle",
+              "shooting-breeks/deep cloth overhang hanging over the knee band",
+              "three-quarter-shorts/extra cloth blousing over the knee band"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "jodhpurs",
+        "tells": [
+          {
+            "feature": "cloth blousing over the knee rather than running snug down to the ankle",
+            "component_id": "knee-overhang",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              97,
+              720,
+              260,
+              851
+            ],
+            "marker": [
+              178,
+              795
+            ],
+            "crop": [
+              73,
+              672,
+              284,
+              899
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "knickerbockers/deep bloused cloth drooping visibly over the knee band",
+              "shooting-breeks/deep cloth overhang hanging over the knee band",
+              "three-quarter-shorts/extra cloth blousing over the knee band"
+            ]
+          },
+          {
+            "feature": "knee band closing just below the knee instead of an ankle cuff",
+            "component_id": "knee-band",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              831,
+              440,
+              886
+            ],
+            "marker": [
+              380,
+              862
+            ],
+            "crop": [
+              300,
+              765,
+              460,
+              936
+            ],
+            "crop_garment": 0.587,
+            "crop_shared_with": [
+              "three-quarter-shorts/closed knee band instead of a loose open hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "shooting-breeks",
+        "tells": [
+          {
+            "feature": "deep cloth overhang hanging over the knee band",
+            "component_id": "knee-overhang",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              97,
+              720,
+              260,
+              851
+            ],
+            "marker": [
+              178,
+              795
+            ],
+            "crop": [
+              73,
+              672,
+              284,
+              899
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "knickerbockers/deep bloused cloth drooping visibly over the knee band",
+              "jodhpurs/cloth blousing over the knee rather than running snug down to the ankle",
+              "three-quarter-shorts/extra cloth blousing over the knee band"
+            ]
+          },
+          {
+            "feature": "double-pleated front creating a fuller leg rather than a flat front",
+            "component_id": "double-pleat",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              334,
+              203,
+              394,
+              462
+            ],
+            "marker": [
+              344,
+              295
+            ],
+            "crop": [
+              284,
+              249,
+              444,
+              419
+            ],
+            "crop_garment": 0.953
+          }
+        ]
+      },
+      {
+        "garment_id": "three-quarter-shorts",
+        "tells": [
+          {
+            "feature": "closed knee band instead of a loose open hem",
+            "component_id": "knee-band",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              831,
+              440,
+              886
+            ],
+            "marker": [
+              380,
+              862
+            ],
+            "crop": [
+              300,
+              765,
+              460,
+              936
+            ],
+            "crop_garment": 0.587,
+            "crop_shared_with": [
+              "jodhpurs/knee band closing just below the knee instead of an ankle cuff"
+            ]
+          },
+          {
+            "feature": "extra cloth blousing over the knee band",
+            "component_id": "knee-overhang",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              97,
+              720,
+              260,
+              851
+            ],
+            "marker": [
+              178,
+              795
+            ],
+            "crop": [
+              73,
+              672,
+              284,
+              899
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "knickerbockers/deep bloused cloth drooping visibly over the knee band",
+              "jodhpurs/cloth blousing over the knee rather than running snug down to the ankle",
+              "shooting-breeks/deep cloth overhang hanging over the knee band"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 72.2,
+      "usage": {
+        "prompt": 4772,
+        "output": 1742,
+        "thinking": 9888
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-weight brown wool tweed over the whole garment: waistband, pleats, the full legs and the knee bands, kept a plain, even brown with no check drawn in. Buttons and the side adjuster buckles as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a mid-weight tweed in brown, green or a muted herringbone."
+      },
+      {
+        "field": "summary",
+        "quote": "Tweed knee breeches"
+      }
+    ]
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "garment_id": "racer-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) Make the chest pocket opening a strip of knit rib (fine vertical rib lines like the cuffs) instead of a plain welt. 2) In the back view, remove the horizontal yoke seam across the shoulders and the vertical centre-back seam so the back is one plain panel."
+  ],
+  "status": "approved",
+  "notes": "checked: stand collar with strap through loops and snap at throat, CF zip, 2 epaulets, rib-welt chest pocket, 2 angled welt slash pockets, rib cuffs and waistband, plain back; edit 1 made chest welt rib and removed invented back yoke/CB seam. Note: small plain-fabric tabs either side of zip in the waistband",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          41,
+          83,
+          492,
+          917
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          83,
+          959,
+          918
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": true,
+        "status": "local",
+        "reason": "short upright collar around the neck in both front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              98,
+              328,
+              237
+            ],
+            "marker": [
+              217,
+              132
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              205,
+              99,
+              327,
+              236
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              54,
+              346,
+              281
+            ],
+            "crop_garment": 0.704,
+            "crop_shared_with": [
+              "racer-collar-strap"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              672,
+              98,
+              794,
+              164
+            ],
+            "marker": [
+              712,
+              155
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              673,
+              99,
+              794,
+              162
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              26,
+              813,
+              253
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "racer-collar-strap"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "single zipper running vertically down the center front from collar to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              259,
+              235,
+              273,
+              856
+            ],
+            "marker": [
+              266,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              429,
+              346,
+              656
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "welt-slash-pocket",
+        "kind": "pocket",
+        "label": "Welt slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of angled plain welt hand pockets on the lower front body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              151,
+              552,
+              194,
+              727
+            ],
+            "marker": [
+              172,
+              639
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              92,
+              526,
+              252,
+              753
+            ],
+            "crop_garment": 0.992
+          }
+        ]
+      },
+      {
+        "id": "rib-welt-chest-pocket",
+        "kind": "pocket",
+        "label": "Rib-welt chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "horizontal set-in left chest pocket with vertical knit rib trim",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              348,
+              365,
+              379
+            ],
+            "marker": [
+              329,
+              363
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              249,
+              250,
+              409,
+              477
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "poly-cotton-chintz",
+        "kind": "fabric",
+        "label": "Poly-cotton chintz",
+        "visible": true,
+        "status": "global",
+        "reason": "thin smooth woven shell cloth with slight sheen across the jacket body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              330,
+              240,
+              480
+            ],
+            "marker": [
+              202,
+              405
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              122,
+              291,
+              282,
+              519
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "stretch knit rib cuffs finishing both sleeve ends in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              50,
+              818,
+              111,
+              901
+            ],
+            "marker": [
+              80,
+              860
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              36,
+              702,
+              196,
+              929
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              517,
+              818,
+              578,
+              901
+            ],
+            "marker": [
+              547,
+              860
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              439,
+              702,
+              599,
+              929
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "stretch rib-knit band along the bottom hem in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              772,
+              389,
+              855
+            ],
+            "marker": [
+              345,
+              818
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              144,
+              777,
+              388,
+              856
+            ],
+            "refined": true,
+            "crop": [
+              267,
+              700,
+              427,
+              927
+            ],
+            "crop_garment": 0.603
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              692,
+              780,
+              774,
+              856
+            ],
+            "marker": [
+              733,
+              818
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              611,
+              777,
+              856,
+              854
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              702,
+              813,
+              929
+            ],
+            "crop_garment": 0.669
+          }
+        ]
+      },
+      {
+        "id": "racer-collar-strap",
+        "kind": "detail",
+        "label": "Racer collar strap",
+        "visible": true,
+        "status": "local",
+        "reason": "narrow strap threaded through loops around the stand collar with a snap at the throat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              221,
+              164,
+              311,
+              223
+            ],
+            "marker": [
+              252,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              211,
+              155,
+              321,
+              221
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              80,
+              346,
+              307
+            ],
+            "crop_garment": 0.82,
+            "crop_shared_with": [
+              "stand-collar"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              676,
+              111,
+              790,
+              151
+            ],
+            "marker": [
+              733,
+              131
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              676,
+              113,
+              791,
+              148
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              26,
+              813,
+              253
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "stand-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "narrow buttoned shoulder straps on both shoulders visible in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              123,
+              163,
+              189,
+              234
+            ],
+            "marker": [
+              158,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              89,
+              95,
+              249,
+              323
+            ],
+            "crop_garment": 0.601
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              591,
+              161,
+              655,
+              229
+            ],
+            "marker": [
+              623,
+              191
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              557,
+              92,
+              717,
+              319
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "harrington-jacket",
+        "tells": [
+          {
+            "feature": "snap collar strap threaded through loops",
+            "component_id": "racer-collar-strap",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              211,
+              155,
+              321,
+              221
+            ],
+            "marker": [
+              252,
+              205
+            ],
+            "crop": [
+              186,
+              74,
+              346,
+              302
+            ],
+            "crop_garment": 0.792,
+            "crop_shared_with": [
+              "ma-1/cloth stand collar with strap instead of knit rib collar"
+            ]
+          },
+          {
+            "feature": "narrow shoulder epaulets",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              123,
+              163,
+              189,
+              234
+            ],
+            "marker": [
+              158,
+              195
+            ],
+            "crop": [
+              89,
+              95,
+              249,
+              323
+            ],
+            "crop_garment": 0.601,
+            "crop_shared_with": [
+              "ma-1/shoulder epaulets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "ma-1",
+        "tells": [
+          {
+            "feature": "cloth stand collar with strap instead of knit rib collar",
+            "component_id": "stand-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              99,
+              327,
+              236
+            ],
+            "marker": [
+              217,
+              132
+            ],
+            "crop": [
+              186,
+              54,
+              346,
+              281
+            ],
+            "crop_garment": 0.704,
+            "crop_shared_with": [
+              "harrington-jacket/snap collar strap threaded through loops"
+            ]
+          },
+          {
+            "feature": "shoulder epaulets",
+            "component_id": "epaulets",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              123,
+              163,
+              189,
+              234
+            ],
+            "marker": [
+              158,
+              195
+            ],
+            "crop": [
+              89,
+              95,
+              249,
+              323
+            ],
+            "crop_garment": 0.601,
+            "crop_shared_with": [
+              "harrington-jacket/narrow shoulder epaulets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "cafe-racer-jacket",
+        "tells": [
+          {
+            "feature": "knit rib cuffs instead of zipped cuffs",
+            "component_id": "knit-rib-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              50,
+              818,
+              111,
+              901
+            ],
+            "marker": [
+              80,
+              860
+            ],
+            "crop": [
+              36,
+              702,
+              196,
+              929
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "feature": "knit rib waistband at hem",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              777,
+              388,
+              856
+            ],
+            "marker": [
+              345,
+              818
+            ],
+            "crop": [
+              214,
+              701,
+              374,
+              929
+            ],
+            "crop_garment": 0.673
+          },
+          {
+            "feature": "rib-welted chest pocket instead of zipped pockets",
+            "component_id": "rib-welt-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              348,
+              365,
+              379
+            ],
+            "marker": [
+              329,
+              363
+            ],
+            "crop": [
+              249,
+              250,
+              409,
+              477
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 71.9,
+      "usage": {
+        "prompt": 4345,
+        "output": 1403,
+        "thinking": 9686
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy thin, slightly shiny poly-cotton over the whole jacket in one plain colour: body, sleeves, stand collar and its snap strap, epaulets, and the knit rib cuffs, hem and chest pocket welt in the same navy. Zip and snaps as drawn, neutral. No logo patch.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy, black or mid-grey"
+      },
+      {
+        "field": "summary",
+        "quote": "in a dark plain colour"
+      },
+      {
+        "field": "summary",
+        "quote": "thin, slightly shiny polyester-cotton"
+      }
+    ]
+  }
+}

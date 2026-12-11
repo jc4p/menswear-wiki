@@ -1,0 +1,194 @@
+---
+// "Buying one": keep / fine to change / avoid, what a tailor or cobbler can fix, and the weather note.
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const b = p.buying;
+const lists = [
+  { title: "Keep", items: b.keep },
+  { title: "Fine to change", items: b.change },
+  { title: "Avoid", items: b.avoid },
+].filter((l) => l.items.length);
+---
+
+<section class="buying" aria-labelledby="buying-h">
+  <div class="wrap inner">
+    <div class="row">
+      <div class="side">
+        <h3 id="buying-h" class="h-side">Buying one</h3>
+        <p class="rule-line" set:html={b.rule} />
+      </div>
+      <div class="cols">
+        {
+          lists.map((l) => (
+            <div class="col">
+              <h4 class="h-sub col-head">{l.title}</h4>
+              <ul>
+                {l.items.map((t) => (
+                  <li class="pretty" set:html={t} />
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+
+    {
+      b.fixes.length > 0 && (
+        <div class="row fix">
+          <h4 class="h-sub side-sub">{b.fixTitle}</h4>
+          <div class="fixes">
+            {b.fixes.map((f) => (
+              <div class="level">
+                <p class="small muted level-name">{f.level}</p>
+                <ul>
+                  {f.items.map((i) => (
+                    <li class="pretty">
+                      <strong>{i.part}.</strong> {i.text}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      )
+    }
+
+    <div class="row weather">
+      <h4 class="h-sub side-sub">Weather</h4>
+      <div class="weather-text"><p class="pretty">{b.weather}</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .buying {
+    background: var(--band);
+  }
+  .inner {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 32px;
+    padding-bottom: 36px;
+  }
+  .row,
+  .side,
+  .cols {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .col-head {
+    padding: 14px 0 10px;
+    border-bottom: var(--heavy);
+  }
+  .col li {
+    padding: 12px 0;
+    border-bottom: var(--hair);
+  }
+  .side-sub {
+    padding: 20px 0 10px;
+    border-bottom: var(--heavy);
+  }
+  .row.fix,
+  .row.weather {
+    gap: 0;
+  }
+  .level {
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: var(--hair);
+  }
+  .level-name {
+    flex: 0 0 72px;
+    padding-top: 2px;
+    font-weight: 700;
+  }
+  .level ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .weather-text {
+    padding-top: 10px;
+  }
+
+  @media (min-width: 960px) {
+    .inner {
+      gap: 40px;
+      padding-top: 56px;
+      padding-bottom: 64px;
+    }
+    .row {
+      flex-direction: row;
+      gap: 48px;
+    }
+    .side {
+      flex: 0 0 248px;
+      gap: 16px;
+    }
+    .cols {
+      flex: 1 1 0;
+      flex-direction: row;
+      gap: 32px;
+    }
+    .col {
+      flex: 1 1 0;
+    }
+    .col-head {
+      padding: 0 0 12px;
+    }
+    .col li {
+      padding: 14px 0;
+    }
+    .side-sub {
+      flex: 0 0 248px;
+      padding: 0;
+      border-bottom: 0;
+    }
+    .row.fix,
+    .row.weather {
+      gap: 48px;
+    }
+    .fixes {
+      flex: 1 1 0;
+      display: flex;
+      gap: 32px;
+    }
+    .level {
+      flex: 1 1 0;
+      flex-direction: column;
+      gap: 8px;
+      padding: 14px 0 0;
+      border-top: var(--hair);
+      border-bottom: 0;
+    }
+    .level-name {
+      flex: none;
+      padding: 0;
+    }
+    .level ul {
+      gap: 8px;
+    }
+    .weather .side-sub {
+      padding-top: 14px;
+    }
+    .weather-text {
+      flex: 1 1 0;
+      padding-top: 14px;
+      border-top: var(--hair);
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .weather-text p {
+      max-width: 620px;
+    }
+  }
+</style>

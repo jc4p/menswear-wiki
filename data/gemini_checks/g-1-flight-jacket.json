@@ -1,0 +1,121 @@
+{
+  "garment_id": "g-1-flight-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:03:19+00:00",
+  "seconds": 98.7,
+  "usage": {
+    "prompt": 1845,
+    "output": 4733,
+    "thinking": 6185
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 4,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "The Smithsonian National Air and Space Museum states the G-1 style has been regulation issue since 1938, was standardized in 1940 as the M-422A, and was designated Type G-1 in 1947, whereas collector guides and Wikipedia date the initial M-422 spec to 28 March 1940 (with M-422A following in October 1940). EverySpec and DLA records confirm the jacket remains in active military specification (MIL-J-7823E, later updated to MIL-DTL-7823F in June 2020), while secondary accounts of the late-1970s/early-1980s issue suspension and Secretary of the Navy John Lehman's reinstatement still vary on exact years (1978–1979 through 1981–1983).",
+      "suggested_text": "The Navy introduced the design in the late 1930s, standardized it in 1940 (M-422/M-422A), and redesignated it Type G-1 in 1947. Apart from a temporary suspension of issue from the late 1970s into the early 1980s, it has remained in naval aviation service and is still made commercially.",
+      "evidence": [
+        {
+          "title": "Jacket, Flying, Type G-1, United States Navy, Vice Admiral Walter Carter, Jr. (Smithsonian NASM, A20150572000)",
+          "url": "http://n2t.net/ark:/65665/nv94b6c3ba9-d67a-4cb3-a4e2-1b127d483dc0",
+          "kind": "museum",
+          "says": "Since 1938 the Type G-1 style flight jacket has been regulation issue to aviators of the United States Navy, Marine Corps and Coast Guard; officially standardized in 1940 as the M-422A and designated Type G-1 in 1947."
+        },
+        {
+          "title": "MIL-J-7823E, Military Specification: Jackets, Flyers, Intermediate, Type G-1 (15 Jan 1971)",
+          "url": "http://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-7823E_9437/",
+          "kind": "spec",
+          "says": "Active military specification covering requirements for the intermediate flyer's jacket designated Type G-1."
+        },
+        {
+          "title": "G-1 military flight jacket - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/G-1_military_flight_jacket",
+          "kind": "writeup",
+          "says": "Traces the jacket to the M-422 specification of 28 March 1940, M-422A of 1 October 1940, 55-J-14 (Type G-1), and MIL-J-7823 through current MIL-DTL-7823F."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Goatskin vs. cowhide issue G-1s",
+      "verdict": "supported",
+      "finding": "The military specifications confirm the progression described in the claim: MIL-J-7823E (15 January 1971) still mandated chrome-tanned kidskin or goatskin (KK-L-170), while Amendment 3 (dated 18 October 1984, though indexed as 1994 on EverySpec) replaced it with cattlehide (KK-L-162) permitted to have a goatskin grain finish, and MIL-DTL-7823F (2020) specifies goatskin-grain cattlehide with goatskin as an alternate. Synthetic mouton pile was permitted alongside real mouton from MIL-J-7823D (1966) onward.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "MIL-J-7823E(AS), Jackets, Flyers, Intermediate, Type G-1 (15 Jan 1971)",
+          "url": "http://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-7823E_9437/",
+          "kind": "spec",
+          "says": "Section 3.2.1.1 specifies the outershell shall be fabricated from leather conforming to KK-L-170 (kidskin or goatskin), Type I, Class 2."
+        },
+        {
+          "title": "MIL-J-7823E Amendment 3 - EverySpec",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-7823E_AMENDMENT-3_9438/",
+          "kind": "spec",
+          "says": "Amendment 3 deletes KK-L-170 goatskin and substitutes cattlehide (KK-L-162) that may have a goatskin grain finish."
+        },
+        {
+          "title": "G-1 military flight jacket - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/G-1_military_flight_jacket",
+          "kind": "writeup",
+          "says": "Notes synthetic mouton (MIL-M-6590) was permitted beginning with MIL-J-7823D and cowhide (KK-L-162) was added with MIL-J-7823E Amendment 3."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[0] 1940s-50s Abercrombie & Fitch and returning veterans",
+      "verdict": "no_better_source",
+      "finding": "While Willis & Geiger's long retail relationship with Abercrombie & Fitch and the post-war civilian appeal of flight jackets are documented in books (such as Derek Nelson and Dave Parsons's Hell-Bent for Leather, 1990) and press coverage, no period catalog, maker archive, or museum record was found confirming that Willis & Geiger continued producing the AN-J-3 specifically for Abercrombie & Fitch after the military dropped it. That detail still rests on collector forums and surviving A&F-labeled private-purchase jackets.",
+      "suggested_text": "The jacket reached civilians early. Surviving private-purchase examples of the short-lived joint-service AN-J-3 carry Abercrombie & Fitch labels, and after World War II returning aviators kept their issue jackets and wore them off duty.",
+      "evidence": [
+        {
+          "title": "Hell-Bent for Leather: The Saga of the A-2 and G-1 Flight Jackets (Derek Nelson & Dave Parsons, 1990) - Army Air Corps Museum reference listing",
+          "url": "https://www.armyaircorpsmuseum.org/books/hell-bent-for-leather-the-saga-of-the-a-2-and-g-1-flight-jackets.cfm",
+          "kind": "book",
+          "says": "Traces the post-war popularity of A-2 and G-1 flight jackets among civilians and their transition from military equipment into fashion statements."
+        },
+        {
+          "title": "The Fashion Survivalist - Los Angeles Times (31 Oct 1996)",
+          "url": "https://www.latimes.com/archives/la-xpm-1996-10-31-ls-59497-story.html",
+          "kind": "archive",
+          "says": "Documents Willis & Geiger and Abercrombie & Fitch as traditional American heritage outfitters, though without specific mention of the AN-J-3."
+        },
+        {
+          "title": "Discussion: 'A Better Fighting Garment...' - Vintage Leather Jackets Forum",
+          "url": "https://www.vintageleatherjackets.org/threads/discussion-%E2%80%9Ca-better-fighting-garment%E2%80%A6%E2%80%9D-a-beginner%E2%80%99s-guide-to-the-us-navy%E2%80%99s-wwii-era-and-later-intermediate-flight-jackets.27377/",
+          "kind": "forum",
+          "says": "Collector guide citing private-purchase AN-J-3 jackets sold through Abercrombie & Fitch after the AAF pulled out of the project."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[1] 1986 Top Gun",
+      "verdict": "supported",
+      "finding": "The claim text—which does not assert a specific manufacturer for Tom Cruise's screen jacket—is supported by The Guardian, Heddels, and BAMF Style: Maverick wears a patched G-1 attributed in the film to his late father, Duke Mitchell, bearing his name on the back shoulder and a 'Far East Cruise 63-4' USS Galveston patch with U.S., U.N., Japanese, and Taiwanese flags alongside an assortment of naval and Seabee unit patches. While the screen jacket's exact maker (vintage 55J14 vs. Avirex) remains disputed among collectors and brand histories, the claim's statements about the costume and its cultural impact hold up (with the patch lettering reading '63-4' rather than '63-64').",
+      "suggested_text": "Tom Cruise's Maverick wears a heavily patched G-1. In the story it belonged to his father, Duke Mitchell, a naval aviator lost in 1965: the back carries his name and a 'Far East Cruise 63-4' USS Galveston patch that includes the flags of Japan and Taiwan. The patches mix Navy, Marine Corps and Seabee units, so it is a costume, not an accurate record of one career. The film made the G-1 famous far beyond the Navy.",
+      "evidence": [
+        {
+          "title": "Top Gun: Maverick sparks joy in Taiwan after its flag features on Tom Cruise jacket - The Guardian (1 Jun 2022)",
+          "url": "https://www.theguardian.com/film/2022/jun/01/top-gun-maverick-sparks-joy-in-taiwan-after-its-flag-features-on-tom-cruise-jacket",
+          "kind": "archive",
+          "says": "Confirms Cruise's character wore the jacket in the 1986 Top Gun as a tribute to his late father, with Taiwanese and Japanese flag patches referencing his father's service on the USS Galveston CLG-3."
+        },
+        {
+          "title": "Top Gun - Maverick's G-1 Flight Jacket - BAMF Style (27 Oct 2018)",
+          "url": "https://bamfstyle.com/2018/10/27/top-gun-maverick-g1/",
+          "kind": "writeup",
+          "says": "Documents the back patches including 'Far East Cruise 63-4 | USS Galveston' at top and 'Duke Mitchell' on the back right shoulder."
+        },
+        {
+          "title": "6 Leather Jacket Styles to Know - Heddels (15 Mar 2018)",
+          "url": "https://www.heddels.com/2018/03/leather-jacket-styles-to-know/",
+          "kind": "writeup",
+          "says": "Notes that the Navy G-1 flight jacket was iconically worn by Tom Cruise in the 1986 film Top Gun."
+        }
+      ]
+    }
+  ]
+}

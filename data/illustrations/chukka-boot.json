@@ -1,0 +1,767 @@
+{
+  "garment_id": "chukka-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: ankle height, plain round toe, open lacing with 3 eyelet pairs, welted leather sole, stacked heel",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9976
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          97,
+          314,
+          632,
+          708
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          676,
+          117,
+          903,
+          883
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "matte napped brown suede leather texture across the upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              425,
+              420,
+              545,
+              550
+            ],
+            "marker": [
+              485,
+              485
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              405,
+              400,
+              565,
+              570
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper shows matte napped suede rather than smooth calfskin leather",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "protruding stitched leather welt strip around the sole perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              225,
+              636,
+              390,
+              673
+            ],
+            "marker": [
+              310,
+              661
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              110,
+              593,
+              621,
+              672
+            ],
+            "refined": true,
+            "crop": [
+              230,
+              569,
+              390,
+              740
+            ],
+            "crop_garment": 0.706
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              683,
+              265,
+              712,
+              445
+            ],
+            "marker": [
+              692,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              687,
+              131,
+              892,
+              545
+            ],
+            "refined": true,
+            "crop": [
+              625,
+              267,
+              785,
+              438
+            ],
+            "crop_garment": 0.594,
+            "primary_reason": "anatomy close-up distinct from leather-sole, plain-toe, round-toe, open-lacing"
+          }
+        ]
+      },
+      {
+        "id": "blake-stitch",
+        "kind": "construction",
+        "label": "Blake stitch",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "boot shows an external stitched welt rather than a Blake-stitched sole",
+        "placements": []
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thin smooth brown tanned leather outsole beneath the welt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              106,
+              598,
+              623,
+              696
+            ],
+            "marker": [
+              250,
+              677
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              108,
+              608,
+              621,
+              694
+            ],
+            "refined": true,
+            "crop": [
+              207,
+              520,
+              446,
+              774
+            ],
+            "crop_garment": 0.638
+          }
+        ]
+      },
+      {
+        "id": "studded-rubber-sole",
+        "kind": "sole",
+        "label": "Studded rubber sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "outsole is smooth leather with no molded rubber studs visible",
+        "placements": []
+      },
+      {
+        "id": "crepe-sole",
+        "kind": "sole",
+        "label": "Crepe sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "boot has a thin welted leather sole rather than a thick crepe sole",
+        "placements": []
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "layered brown stacked leather heel block with dark rubber top lift",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              462,
+              632,
+              621,
+              694
+            ],
+            "marker": [
+              550,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              462,
+              578,
+              622,
+              748
+            ],
+            "crop_garment": 0.651
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "unadorned vamp and toe with no cap, seams or decoration",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              118,
+              485,
+              326,
+              650
+            ],
+            "marker": [
+              235,
+              585
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              107,
+              445,
+              337,
+              690
+            ],
+            "crop_garment": 0.613
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              698,
+              144,
+              880,
+              435
+            ],
+            "marker": [
+              788,
+              310
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              665,
+              153,
+              913,
+              418
+            ],
+            "crop_garment": 0.691
+          }
+        ]
+      },
+      {
+        "id": "round-toe",
+        "kind": "toe",
+        "label": "Round toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smoothly curved rounded toe shape without point or square end",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              117,
+              525,
+              230,
+              642
+            ],
+            "marker": [
+              155,
+              578
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              94,
+              498,
+              254,
+              669
+            ],
+            "crop_garment": 0.625
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              140,
+              875,
+              275
+            ],
+            "marker": [
+              785,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              691,
+              104,
+              884,
+              311
+            ],
+            "crop_garment": 0.628
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "three-eyelet quarter flaps sewn over the vamp with open throat",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              326,
+              374,
+              412,
+              502
+            ],
+            "marker": [
+              372,
+              450
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              321,
+              368,
+              425,
+              572
+            ],
+            "refined": true,
+            "crop": [
+              289,
+              353,
+              449,
+              523
+            ],
+            "crop_garment": 0.662
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              456,
+              842,
+              572
+            ],
+            "marker": [
+              783,
+              506
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              703,
+              427,
+              867,
+              578
+            ],
+            "refined": true,
+            "crop": [
+              704,
+              429,
+              864,
+              599
+            ],
+            "crop_garment": 0.993
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth tan leather lining visible along collar opening and interior",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              440,
+              341,
+              591,
+              363
+            ],
+            "marker": [
+              515,
+              351
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              436,
+              274,
+              596,
+              445
+            ],
+            "crop_garment": 0.593
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              728,
+              618,
+              840,
+              845
+            ],
+            "marker": [
+              783,
+              735
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              666,
+              606,
+              902,
+              857
+            ],
+            "crop_garment": 0.609
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "contrasting smooth leather lining is visible inside the boot opening",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "desert-boot",
+        "tells": [
+          {
+            "feature": "thin leather outsole rather than a thick crepe rubber sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              108,
+              608,
+              621,
+              694
+            ],
+            "marker": [
+              250,
+              677
+            ],
+            "crop": [
+              212,
+              539,
+              422,
+              763
+            ],
+            "crop_garment": 0.658,
+            "crop_shared_with": [
+              "wallabee/thin leather sole with separate heel instead of a flat crepe sole"
+            ]
+          },
+          {
+            "feature": "stitched welt along the sole edge",
+            "component_id": "goodyear-welt",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              110,
+              593,
+              621,
+              672
+            ],
+            "marker": [
+              310,
+              661
+            ],
+            "crop": [
+              267,
+              530,
+              459,
+              735
+            ],
+            "crop_garment": 0.739
+          },
+          {
+            "feature": "smooth leather lining inside the opening rather than unlined suede",
+            "component_id": "leather-lining",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              728,
+              618,
+              840,
+              845
+            ],
+            "marker": [
+              783,
+              735
+            ],
+            "crop": [
+              666,
+              606,
+              902,
+              857
+            ],
+            "crop_garment": 0.609
+          }
+        ]
+      },
+      {
+        "garment_id": "chelsea-boot",
+        "tells": [
+          {
+            "feature": "front open lacing through three eyelets instead of elastic side panels",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              321,
+              368,
+              425,
+              572
+            ],
+            "marker": [
+              372,
+              450
+            ],
+            "crop": [
+              249,
+              337,
+              497,
+              603
+            ],
+            "crop_garment": 0.72,
+            "crop_shared_with": [
+              "jodhpur-boot/front open lacing through three eyelets instead of an ankle strap and buckle",
+              "wallabee/quarters sewn on top of the vamp with open lacing"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "jodhpur-boot",
+        "tells": [
+          {
+            "feature": "front open lacing through three eyelets instead of an ankle strap and buckle",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              321,
+              368,
+              425,
+              572
+            ],
+            "marker": [
+              372,
+              450
+            ],
+            "crop": [
+              249,
+              337,
+              497,
+              603
+            ],
+            "crop_garment": 0.72,
+            "crop_shared_with": [
+              "chelsea-boot/front open lacing through three eyelets instead of elastic side panels",
+              "wallabee/quarters sewn on top of the vamp with open lacing"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "wallabee",
+        "tells": [
+          {
+            "feature": "plain vamp with no moccasin toe seam",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              698,
+              144,
+              880,
+              435
+            ],
+            "marker": [
+              788,
+              310
+            ],
+            "crop": [
+              665,
+              153,
+              913,
+              418
+            ],
+            "crop_garment": 0.691
+          },
+          {
+            "feature": "quarters sewn on top of the vamp with open lacing",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              321,
+              368,
+              425,
+              572
+            ],
+            "marker": [
+              372,
+              450
+            ],
+            "crop": [
+              249,
+              337,
+              497,
+              603
+            ],
+            "crop_garment": 0.72,
+            "crop_shared_with": [
+              "chelsea-boot/front open lacing through three eyelets instead of elastic side panels",
+              "jodhpur-boot/front open lacing through three eyelets instead of an ankle strap and buckle"
+            ]
+          },
+          {
+            "feature": "thin leather sole with separate heel instead of a flat crepe sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              108,
+              608,
+              621,
+              694
+            ],
+            "marker": [
+              250,
+              677
+            ],
+            "crop": [
+              212,
+              539,
+              422,
+              763
+            ],
+            "crop_garment": 0.658,
+            "crop_shared_with": [
+              "desert-boot/thin leather outsole rather than a thick crepe rubber sole"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 118.7,
+      "usage": {
+        "prompt": 4528,
+        "output": 1557,
+        "thinking": 14863
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown suede for the whole upper: plain vamp, quarters and the eyestays with their two or three pairs of eyelets. Slim leather sole edge and stacked leather heel in natural leather tone. The leather lining shows only inside the top opening, natural leather, never on the outside. Laces and eyelets as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "In dark brown suede on a slim sole"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with dark brown suede."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "a leather lining and a welted sole of leather or studded rubber"
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      },
+      {
+        "field": "components.heel[0]",
+        "quote": "stacked-leather-heel"
+      }
+    ]
+  }
+}

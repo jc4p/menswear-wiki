@@ -1,0 +1,43 @@
+{
+  "garment_id": "hiking-boot",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:03:39+00:00",
+  "seconds": 61.0,
+  "usage": {
+    "prompt": 1055,
+    "output": 1872,
+    "thinking": 5289
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Canonical sources corroborate both halves of the origin story and resolve the 1979–1980 Gore-Tex date discrepancy. The Fondazione Pirelli archive confirms the September 1935 Punta Rasica snowstorm that killed six climbers in Vitale Bramani's party and led him, with Pirelli, to develop the lugged rubber Carrarmato sole (patented in 1937). W. L. Gore's own history states that Gore entered footwear in 1979 and that Danner and Donner Mountain Corporation began selling the first Gore-Tex boots in 1980—consistent with Guillaume Sacre's U.S. Patent RE34,890 (originally filed August 1981 for a sock-like Gore-Tex shoe liner), which cites August and October 1980 Danner shipping invoices, and with a 1982 Sierra Club Bulletin report.",
+      "suggested_text": "Two people shaped it. On September 15, 1935, six climbers in a party led by Vitale Bramani died in a snowstorm while descending Punta Rasica on the Swiss-Italian border. They wore the usual kit of the time: hobnailed boots on the lower slopes and thin rope- or felt-soled climbing shoes (pedule) higher up, neither of which gripped on ice. Bramani blamed the footwear and, with backing from Pirelli, patented a vulcanized lugged rubber sole—the Carrarmato—in 1937 that worked on rock, scree, forest floor and snow, naming his company Vibram from the first letters of his name. The second change came in the US in the 1970s, when bootmakers set out to make lighter boots for backpackers. Danner of Portland, Oregon, sold its 6490 Mountain Trail Boot in 1973 at 3 lb 14 oz, when many hiking boots weighed about 5 lb. In 1979 Danner's Guillaume 'Willie' Sacre developed the Danner Light, using 1000-denier nylon with leather only at high-wear areas and a patented sock-like Gore-Tex lining. In 1980 Danner and rival Donner Mountain Corporation began selling the first hiking boots made with Gore-Tex, and in the early 1980s the 6490 evolved into the Gore-Tex-lined Mountain Light.",
+      "evidence": [
+        {
+          "title": "I prodotti Pirelli per la montagna: dagli anni Trenta una scalata verso il successo - Fondazione Pirelli",
+          "url": "https://www.fondazionepirelli.org/it/iniziative/storie-dal-mondo-pirelli/i-prodotti-pirelli-per-la-montagna-dagli-anni-trenta-una-scalata-verso-il-successo/",
+          "kind": "archive",
+          "says": "Recounts the 1935 Punta Rasica climb in Val Bregaglia with 19 climbers including Vitale Bramani, where six died of exposure wearing hemp-rope pedule in a sudden snowstorm, prompting Bramani and Pirelli to develop a rubber alpine sole replacing hobnails."
+        },
+        {
+          "title": "Waterproof shoe construction - USRE34890E (reissue of US4599810A) - Google Patents",
+          "url": "https://patents.google.com/patent/USRE34890E/en",
+          "kind": "spec",
+          "says": "Patent by inventor Guillaume Sacre (priority August 6, 1981; assigned to W. L. Gore & Associates) for a sock-like waterproof, vapor-permeable inner shoe liner, citing Danner Shoe Mfg. Co. shipping invoices from August 28 and October 14, 1980."
+        },
+        {
+          "title": "Step Into the History of the Hiking Shoe | GORE-TEX Brand",
+          "url": "https://www.gore-tex.com/blog/step-into-history-of-hiking-shoe",
+          "kind": "maker",
+          "says": "States that the Gore-Tex brand decided to enter footwear in 1979 and that in 1980 two companies—Danner and Donner Mountain Corporation—began selling the first Gore-Tex footwear, using leather mainly to reinforce high-wear areas."
+        }
+      ]
+    }
+  ]
+}

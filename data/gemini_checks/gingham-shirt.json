@@ -1,0 +1,69 @@
+{
+  "garment_id": "gingham-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:51:15+00:00",
+  "seconds": 66.8,
+  "usage": {
+    "prompt": 1160,
+    "output": 2579,
+    "thinking": 5812
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "The broad timeline is sound—the OED records 'gingham' in English by 1615 (cited in British History Online's Dictionary of Traded Goods and Commodities) and no single maker invented the men's gingham shirt—but dating American mentions of men's gingham shirts to the late 19th century is about half a century too late. Period American newspapers in the Library of Congress (Southern Pioneer, Carrollton, Miss., January 22, 1842) and The Portal to Texas History (The Texas State Times, Austin, Tex., April 7, 1855) already advertise ready-made men's 'Gingham Shirts' alongside dress coats, pantaloons, and hickory shirts.",
+      "suggested_text": "Gingham cloth reached Europe in the early 17th century and was a common cotton by the 1800s, though no single maker or year marks the first gingham shirt for men. By the 1840s and 1850s American dry-goods merchants were advertising ready-made men's 'gingham shirts' alongside hickory and linen shirts, and by the 1910s mills sold yarn-dyed gingham in stripes and checks for men's 'negligee' (soft, informal) shirts. The checked gingham button-down became a fixed part of Ivy dress after the Second World War, and the shirt is still made by nearly every shirtmaker.",
+      "evidence": [
+        {
+          "title": "Southern Pioneer, and Carroll, Choctaw and Tallahatchie Counties Advertiser (Carrollton, Miss.), January 22, 1842",
+          "url": "https://www.loc.gov/resource/sn86074084/1842-01-22/ed-1/?sp=2&st=text",
+          "kind": "archive",
+          "says": "General clothing advertisement listing 'Marino and Gingham Shirts' alongside men's coats, pants, vests, and boots."
+        },
+        {
+          "title": "The Texas State Times (Austin, Tex.), Vol. 2, No. 18, April 7, 1855",
+          "url": "https://texashistory.unt.edu/ark:/67531/metapth235754/m1/3/",
+          "kind": "archive",
+          "says": "Clothing advertisement offering 'Cotton and Linen Shirts; Hickory and Gingham Shirts' alongside men's dress coats, overcoats, and pantaloons."
+        },
+        {
+          "title": "Dictionary of Traded Goods and Commodities, 1550–1820: Gingham (British History Online)",
+          "url": "https://www.british-history.ac.uk/no-series/traded-goods-dictionary/1550-1820/gilt-ginger-ginseng",
+          "kind": "archive",
+          "says": "Records the OED earliest English date of use for gingham as 1615 and notes Manchester manufacture by at least the 1760s."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "contradicted",
+      "finding": "The claim conflates the etymology of the word with the origin of the cloth. According to the Dutch Textile Trade Project, British History Online's Dictionary of Traded Goods and Commodities, and The Metropolitan Museum of Art, gingham was an Indian textile (chiefly from Bengal and the Coromandel Coast) woven in plain, striped, and checked patterns—often in cotton or cotton-silk blends—and traded across Asia and to Europe by the Dutch and English East India Companies. Only the English name came via Dutch 'gingang' from Malay 'ginggang'/'genggang' (usually glossed as 'striped'), while Manchester began weaving checked cotton ginghams by at least the 1760s.",
+      "suggested_text": "The cloth came first, the shirt later. Gingham originated in India—chiefly Bengal and the Coromandel Coast—where it was woven from dyed yarns in plain, striped, and checked patterns of cotton or cotton-silk and traded to Southeast Asia and Europe by the Dutch and English East India Companies in the 17th century. The English word (first recorded in 1615) arrived via Dutch 'gingang' from a Malay word usually given as 'ginggang' or 'genggang', meaning striped. By the 1760s Manchester mills were weaving cotton gingham, helping standardize the familiar two-colour check. Cheap, washable, and colourfast because the yarns are dyed before weaving, it was used for work shirts, children's clothes, dresses, and household cloths long before it became a fashion shirt.",
+      "evidence": [
+        {
+          "title": "Gingham — Visual Textile Glossary (The Dutch Textile Trade Project)",
+          "url": "https://dutchtextiletrade.org/textiles/gingham/",
+          "kind": "archive",
+          "says": "Defines gingham as an Indian textile from Bengal and Coromandel made in plain, striped, and checked patterns across multiple fiber types, traded throughout Asia and to the Dutch Republic."
+        },
+        {
+          "title": "Dictionary of Traded Goods and Commodities, 1550–1820: Gingham (British History Online)",
+          "url": "https://www.british-history.ac.uk/no-series/traded-goods-dictionary/1550-1820/gilt-ginger-ginseng",
+          "kind": "archive",
+          "says": "States gingham originated in India (cotton and silk, later pure cotton), woven of dyed yarn in stripes, checks, and other patterns, imported from Madras and the Coast, and manufactured in Manchester at least by the 1760s."
+        },
+        {
+          "title": "Indian Textiles: Trade and Production (The Metropolitan Museum of Art)",
+          "url": "https://www.metmuseum.org/essays/indian-textiles-trade-and-production",
+          "kind": "museum",
+          "says": "Explains that the British and Dutch East India Companies bought textiles in India to exchange for spices in the Malay Islands and export to Europe, citing gingham among the words reflecting Indian textile trade."
+        }
+      ]
+    }
+  ]
+}

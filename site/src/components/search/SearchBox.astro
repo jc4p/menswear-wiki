@@ -1,0 +1,540 @@
+---
+// The search band: a big heading, the field, and a line under it. Typing opens a list of garments called that
+// (line-art icons, nicknames in bold); an empty field lists the sections and the detail guides. On phones the
+// field and list open as a full-screen sheet. Enter opens the highlighted garment; "All results" goes to /search/.
+import { SECTIONS, SECTION_TITLES, guideUrl, sectionUrl } from "../../lib/data";
+import { guideShort, guidesOf, typeGroups } from "../browse/browse";
+
+interface Props {
+  title: string;
+  value?: string;
+  autofocus?: boolean;
+}
+const { title, value = "", autofocus = false } = Astro.props;
+const sections = SECTIONS.map((s) => ({ s, title: SECTION_TITLES[s], types: typeGroups(s) }));
+const guides = SECTIONS.flatMap((s) => guidesOf(s));
+---
+
+<div class="band wrap">
+  <h1 class="display title">{title}</h1>
+  <div class="main">
+    <form class="sbox" action="/search/" method="get" role="search" data-sbox>
+      <div class="slot">
+        <div class="box" data-box>
+          <div class="bar">
+            <label class="field">
+              <svg class="mag" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="8.5" cy="8.5" r="6.25"></circle>
+                <line x1="13.2" y1="13.2" x2="18" y2="18"></line>
+              </svg>
+              <span class="visually-hidden">Garment name or nickname</span>
+              <input
+                type="search"
+                name="q"
+                value={value}
+                placeholder="Name or nickname"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                enterkeyhint="search"
+                role="combobox"
+                aria-autocomplete="list"
+                aria-expanded="false"
+                aria-controls="sbox-list"
+                autofocus={autofocus}
+                data-input
+              />
+            </label>
+            <button type="button" class="cancel" data-cancel>Cancel</button>
+          </div>
+          <div class="panel" hidden data-panel>
+            <div class="index" data-index>
+              {
+                sections.map((x) => (
+                  <div class="irow">
+                    <p class="display iname">
+                      <a href={sectionUrl(x.s)}>{x.title}</a>
+                    </p>
+                    <ul class="dots">
+                      {x.types.map((t) => (
+                        <li>{t.label}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ))
+              }
+              <div class="irow details">
+                <p class="display iname">Details</p>
+                <ul class="dots">
+                  {
+                    guides.map((gd) => (
+                      <li>
+                        <a href={guideUrl(gd.id)}>{guideShort(gd)}</a>
+                      </li>
+                    ))
+                  }
+                </ul>
+              </div>
+            </div>
+            <ul class="hits" id="sbox-list" role="listbox" aria-label="Garments" data-hits></ul>
+            <p class="none" data-none></p>
+            <div class="foot" data-foot>
+              <a href="/search/" data-all></a>
+              <span class="hint">Enter to open the highlighted garment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </form>
+    <div class="under"><slot /></div>
+  </div>
+</div>
+
+<style>
+  .band {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 28px;
+  }
+  .title {
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -0.035em;
+  }
+  .main {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .under {
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--muted);
+  }
+  .under:empty {
+    display: none;
+  }
+
+  /* the slot keeps the field's place when the box lifts into a sheet */
+  .slot {
+    height: 48px;
+    position: relative;
+  }
+  .box {
+    position: relative;
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .field {
+    flex: 1 1 0;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 48px;
+    padding: 0 14px;
+    border: var(--heavy);
+    background: var(--ground);
+    cursor: text;
+  }
+  .field:focus-within {
+    box-shadow: inset 0 0 0 0.75px var(--ink);
+  }
+  .mag {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 1.75;
+    stroke-linecap: square;
+  }
+  input {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 100%;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--ink);
+    caret-color: var(--ink);
+    outline: none;
+    appearance: none;
+  }
+  input::placeholder {
+    color: var(--muted);
+    opacity: 1;
+  }
+  input::-webkit-search-cancel-button,
+  input::-webkit-search-decoration {
+    appearance: none;
+  }
+  .cancel {
+    display: none;
+    border: 0;
+    padding: 0;
+    background: none;
+    font: inherit;
+    font-weight: 500;
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+
+  /* ---------- panel ---------- */
+  .panel {
+    background: var(--ground);
+  }
+  .panel[hidden] {
+    display: none;
+  }
+  .irow {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px var(--pad) 16px;
+    border-top: var(--hair);
+  }
+  .irow:first-child {
+    border-top: 0;
+    padding-top: 20px;
+  }
+  .irow.details {
+    border-top: var(--heavy);
+    padding-bottom: 24px;
+  }
+  .iname {
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+  }
+  .dots {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .dots li {
+    display: inline;
+  }
+  .dots li + li::before {
+    content: "\00a0\00a0·\00a0 ";
+    color: var(--muted);
+  }
+  .hits :global(li) {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px var(--pad);
+    border-top: var(--hair);
+    cursor: pointer;
+  }
+  .hits :global(li:first-child) {
+    border-top: 0;
+  }
+  .hits :global(li[aria-selected="true"]) {
+    background: var(--band);
+  }
+  .hits :global(.icon) {
+    flex: 0 0 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hits :global(.icon img) {
+    max-width: 48px;
+    max-height: 48px;
+    width: auto;
+    height: auto;
+    mix-blend-mode: multiply;
+  }
+  .hits :global(.txt) {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .hits :global(.nm) {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+  }
+  .hits :global(.nm u) {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+  .hits :global(.sub),
+  .hits :global(.ty) {
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--muted);
+  }
+  .hits :global(.sub b) {
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .hits :global(.ty) {
+    display: none;
+    white-space: nowrap;
+  }
+  .none {
+    padding: 16px var(--pad);
+    color: var(--muted);
+  }
+  .none:empty {
+    display: none;
+  }
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px var(--pad);
+    border-top: var(--heavy);
+    border-bottom: var(--heavy);
+    font-weight: 500;
+  }
+  .hint {
+    display: none;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  [data-sbox]:not(.has-hits) .foot,
+  [data-sbox]:not(.has-hits) .hits {
+    display: none;
+  }
+  [data-sbox].typed .index {
+    display: none;
+  }
+
+  /* phones: the open box is a sheet over the page */
+  @media (max-width: 959px) {
+    .box.open {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      overflow-y: auto;
+      background: var(--ground);
+    }
+    .box.open .bar {
+      padding: 12px var(--pad);
+      border-bottom: var(--heavy);
+    }
+    .box.open .field {
+      height: 44px;
+      padding: 0 12px;
+    }
+    .box.open .cancel {
+      display: block;
+    }
+  }
+
+  @media (min-width: 960px) {
+    .band {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 40px;
+      padding-top: 56px;
+    }
+    .title {
+      flex: 0 0 420px;
+      padding-top: 2px;
+      font-size: 64px;
+      line-height: 60px;
+    }
+    .main {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+    .under {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .slot {
+      height: 64px;
+    }
+    .field {
+      height: 64px;
+      padding: 0 20px;
+    }
+    .mag {
+      width: 22px;
+      height: 22px;
+    }
+    input {
+      font-size: 22px;
+      line-height: 32px;
+    }
+    .panel {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      z-index: 20;
+      border: var(--heavy);
+      border-top: 0;
+    }
+    .irow {
+      flex-direction: row;
+      gap: 16px;
+      padding: 12px 16px;
+    }
+    .irow:first-child {
+      padding-top: 12px;
+    }
+    .irow.details {
+      padding: 14px 16px;
+    }
+    .iname {
+      flex: 0 0 140px;
+      font-size: 18px;
+    }
+    .dots {
+      flex: 1 1 0;
+    }
+    .hits :global(li) {
+      gap: 16px;
+      padding: 10px 16px;
+    }
+    .hits :global(.ty) {
+      display: block;
+    }
+    .hits :global(.mobile-type) {
+      display: none;
+    }
+    .none {
+      padding: 14px 16px;
+    }
+    .foot {
+      padding: 14px 16px;
+      border-bottom: 0;
+    }
+    .hint {
+      display: block;
+    }
+  }
+</style>
+
+<script>
+  import { esc, mark, search, type Entry } from "./match";
+
+  let index: Promise<Entry[]> | null = null;
+  const load = () => (index ??= fetch("/search/index.json").then((r) => r.json()));
+  const MAX = 6;
+  const wide = matchMedia("(min-width: 960px)");
+
+  for (const form of document.querySelectorAll<HTMLFormElement>("[data-sbox]")) {
+    const box = form.querySelector<HTMLElement>("[data-box]")!;
+    const input = form.querySelector<HTMLInputElement>("[data-input]")!;
+    const panel = form.querySelector<HTMLElement>("[data-panel]")!;
+    const list = form.querySelector<HTMLUListElement>("[data-hits]")!;
+    const none = form.querySelector<HTMLElement>("[data-none]")!;
+    const all = form.querySelector<HTMLAnchorElement>("[data-all]")!;
+    let urls: string[] = [];
+    let active = -1;
+
+    const select = (i: number) => {
+      active = i;
+      list.querySelectorAll("li").forEach((li, k) => li.setAttribute("aria-selected", String(k === i)));
+      input.setAttribute("aria-activedescendant", i >= 0 ? `sbox-${i}` : "");
+    };
+
+    const open = () => {
+      panel.hidden = false;
+      box.classList.add("open");
+      input.setAttribute("aria-expanded", "true");
+      if (!wide.matches) document.documentElement.style.overflow = "hidden";
+    };
+    const close = () => {
+      panel.hidden = true;
+      box.classList.remove("open");
+      input.setAttribute("aria-expanded", "false");
+      document.documentElement.style.overflow = "";
+    };
+
+    async function render() {
+      const q = input.value.trim();
+      form.classList.toggle("typed", q.length > 0);
+      if (!q) {
+        form.classList.remove("has-hits");
+        none.textContent = "";
+        urls = [];
+        return;
+      }
+      const hits = search(await load(), q).slice(0, MAX);
+      if (input.value.trim() !== q) return; // a newer keystroke won
+      urls = hits.map((h) => h.e.url);
+      form.classList.toggle("has-hits", hits.length > 0);
+      none.textContent = hits.length ? "" : `No garment called “${q}”. Press Enter to search the guide.`;
+      list.innerHTML = hits
+        .map((h, i) => {
+          const e = h.e;
+          const sub = h.via ? `<span class="sub">Also called ${mark(h.via, q, "b")}</span>` : `<span class="sub mobile-type">${esc(e.type)}</span>`;
+          return (
+            `<li id="sbox-${i}" role="option" data-i="${i}">` +
+            `<span class="icon"><img src="${e.icon.src}" srcset="${e.icon.srcset}" sizes="48px" width="${e.icon.w}" height="${e.icon.h}" alt=""></span>` +
+            `<span class="txt"><a class="nm" href="${e.url}" tabindex="-1">${h.via ? esc(e.name) : mark(e.name, q, "u")}</a>${sub}</span>` +
+            `<span class="ty">${esc(e.type)}</span></li>`
+          );
+        })
+        .join("");
+      all.textContent = `All results for “${q}”`;
+      all.href = `/search/?q=${encodeURIComponent(q)}`;
+      select(hits.length ? 0 : -1);
+    }
+
+    input.addEventListener("focus", () => {
+      load();
+      open();
+      render();
+    });
+    input.addEventListener("input", () => {
+      open();
+      render();
+    });
+    input.addEventListener("keydown", (ev) => {
+      if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
+        if (!urls.length) return;
+        ev.preventDefault();
+        const step = ev.key === "ArrowDown" ? 1 : -1;
+        select((active + step + urls.length) % urls.length);
+      } else if (ev.key === "Escape") {
+        close();
+        input.blur();
+      } else if (ev.key === "Enter" && !panel.hidden && active >= 0 && urls[active]) {
+        ev.preventDefault();
+        location.href = urls[active];
+      }
+    });
+    list.addEventListener("mousemove", (ev) => {
+      const li = (ev.target as HTMLElement).closest("li");
+      if (li) select(Number(li.dataset.i));
+    });
+    list.addEventListener("click", (ev) => {
+      const li = (ev.target as HTMLElement).closest("li");
+      if (li) location.href = urls[Number(li.dataset.i)];
+    });
+    form.querySelector("[data-cancel]")!.addEventListener("click", () => {
+      close();
+      input.blur();
+    });
+    document.addEventListener("pointerdown", (ev) => {
+      if (wide.matches && !form.contains(ev.target as Node)) close();
+    });
+    form.addEventListener("submit", (ev) => {
+      if (!input.value.trim()) ev.preventDefault();
+    });
+  }
+</script>

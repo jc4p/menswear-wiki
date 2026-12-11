@@ -1,0 +1,743 @@
+{
+  "garment_id": "hiking-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw a traditional leather hiking boot cut just above the ankle: plain toe with a low rubber rand around the base, eyelets running far down toward the toe with two or three open speed hooks at the top, a padded collar, a welted lug sole. The tongue is a bellows tongue: in the side view a folded gusset panel is clearly visible joining the tongue to the eyelet facing along its full length.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: ankle-plus height, lace-to-toe eyelets with 2 speed hooks at top, padded collar, rubber rand round the base, plain toe, welted lug sole; bellows tongue gusset only faintly visible behind laces (two edits failed to strengthen it, reverted; redo used).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          125,
+          190,
+          608,
+          812
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          667,
+          58,
+          875,
+          952
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "full-grain-leather",
+        "kind": "fabric",
+        "label": "Full-grain leather",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth tan full-grain leather upper across the quarters and vamp",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              410,
+              420,
+              560,
+              625
+            ],
+            "marker": [
+              485,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              388,
+              384,
+              582,
+              661
+            ],
+            "crop_garment": 0.985
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper is smooth full-grain leather rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "nylon-duck",
+        "kind": "fabric",
+        "label": "Nylon duck",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "upper is all leather with no woven nylon canvas panels",
+        "placements": []
+      },
+      {
+        "id": "waterproof-breathable-membrane",
+        "kind": "fabric",
+        "label": "Waterproof-breathable membrane",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal membrane layer is not visible on the drawing",
+        "placements": []
+      },
+      {
+        "id": "stitchdown",
+        "kind": "construction",
+        "label": "Stitchdown",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "sole shows a stitched welt beneath a rubber rand rather than an outward-turned stitchdown upper",
+        "placements": []
+      },
+      {
+        "id": "cemented-sole",
+        "kind": "construction",
+        "label": "Cemented sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "perimeter stitching around the sole edge indicates welted rather than glued cemented construction",
+        "placements": []
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick chunky rubber sole with deep lugged tread blocks and low heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              195,
+              728,
+              385,
+              798
+            ],
+            "marker": [
+              295,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              134,
+              652,
+              599,
+              797
+            ],
+            "refined": true,
+            "crop": [
+              208,
+              649,
+              368,
+              877
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded toe with no moccasin seam or decorative cap",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              154,
+              574,
+              255,
+              662
+            ],
+            "marker": [
+              200,
+              612
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              124,
+              504,
+              284,
+              732
+            ],
+            "crop_garment": 0.603
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              126,
+              832,
+              265
+            ],
+            "marker": [
+              767,
+              190
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              682,
+              75,
+              852,
+              316
+            ],
+            "crop_garment": 0.819
+          }
+        ]
+      },
+      {
+        "id": "lace-to-toe",
+        "kind": "lacing",
+        "label": "Lace-to-toe",
+        "visible": true,
+        "status": "local",
+        "reason": "long lacing running far down the vamp toward the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              235,
+              272,
+              448,
+              624
+            ],
+            "marker": [
+              325,
+              525
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              227,
+              510,
+              684
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              706,
+              292,
+              828,
+              638
+            ],
+            "marker": [
+              767,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              633,
+              274,
+              901,
+              656
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      },
+      {
+        "id": "d-ring-lacing",
+        "kind": "lacing",
+        "label": "D-ring lacing",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "lower lacing uses punched metal eyelets and top uses open speed hooks rather than D-rings",
+        "placements": []
+      },
+      {
+        "id": "bellows-tongue",
+        "kind": "upper",
+        "label": "Bellows tongue",
+        "visible": true,
+        "status": "local",
+        "reason": "tongue joined to the eyelet facings by folded gusset panels visible behind the laces",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              392,
+              204,
+              462,
+              315
+            ],
+            "marker": [
+              422,
+              255
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              340,
+              206,
+              462,
+              485
+            ],
+            "refined": true,
+            "crop": [
+              366,
+              171,
+              526,
+              398
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              720,
+              582,
+              813,
+              688
+            ],
+            "marker": [
+              767,
+              615
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              722,
+              308,
+              812,
+              684
+            ],
+            "refined": true,
+            "crop": [
+              686,
+              521,
+              846,
+              749
+            ],
+            "crop_garment": 0.924
+          }
+        ]
+      },
+      {
+        "id": "padded-collar",
+        "kind": "upper",
+        "label": "Padded collar",
+        "visible": true,
+        "status": "local",
+        "reason": "thick two-tier dark brown foam-padded collar encircling the ankle opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              458,
+              244,
+              575,
+              388
+            ],
+            "marker": [
+              520,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              462,
+              250,
+              574,
+              380
+            ],
+            "refined": true,
+            "crop": [
+              436,
+              202,
+              596,
+              430
+            ],
+            "crop_garment": 0.665
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              662,
+              832,
+              894
+            ],
+            "marker": [
+              767,
+              870
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              700,
+              662,
+              834,
+              892
+            ],
+            "refined": true,
+            "crop": [
+              661,
+              627,
+              873,
+              929
+            ],
+            "crop_garment": 0.645,
+            "crop_shared_with": [
+              "leather-lining"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rubber-rand",
+        "kind": "upper",
+        "label": "Rubber rand",
+        "visible": true,
+        "status": "local",
+        "reason": "low cream protective rubber strip wrapping around the base of the upper above the welt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              295,
+              652,
+              415,
+              724
+            ],
+            "marker": [
+              360,
+              685
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              146,
+              598,
+              594,
+              725
+            ],
+            "refined": true,
+            "crop": [
+              275,
+              574,
+              435,
+              802
+            ],
+            "crop_garment": 0.883
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              718,
+              95,
+              816,
+              156
+            ],
+            "marker": [
+              767,
+              112
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              684,
+              96,
+              858,
+              912
+            ],
+            "refined": true,
+            "crop": [
+              687,
+              18,
+              847,
+              246
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth interior lining visible inside the boot opening from above",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              716,
+              644,
+              816,
+              858
+            ],
+            "marker": [
+              767,
+              755
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              668,
+              612,
+              864,
+              890
+            ],
+            "crop_garment": 0.736,
+            "crop_shared_with": [
+              "padded-collar"
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "moc-toe-work-boot",
+        "tells": [
+          {
+            "feature": "plain toe with no moccasin seam",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              126,
+              832,
+              265
+            ],
+            "marker": [
+              767,
+              190
+            ],
+            "crop": [
+              682,
+              75,
+              852,
+              316
+            ],
+            "crop_garment": 0.819
+          },
+          {
+            "feature": "deep-lugged rubber sole",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              134,
+              652,
+              599,
+              797
+            ],
+            "marker": [
+              295,
+              762
+            ],
+            "crop": [
+              235,
+              536,
+              500,
+              913
+            ],
+            "crop_garment": 0.633,
+            "crop_shared_with": [
+              "duck-boot/separate deep-lugged sole"
+            ]
+          },
+          {
+            "feature": "lacing running far down toward the toes",
+            "component_id": "lace-to-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              706,
+              292,
+              828,
+              638
+            ],
+            "marker": [
+              767,
+              425
+            ],
+            "crop": [
+              633,
+              274,
+              901,
+              656
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      },
+      {
+        "garment_id": "logger-boot",
+        "tells": [
+          {
+            "feature": "ankle-height cut with padded collar around the top",
+            "component_id": "padded-collar",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              462,
+              250,
+              574,
+              380
+            ],
+            "marker": [
+              520,
+              295
+            ],
+            "crop": [
+              438,
+              201,
+              598,
+              429
+            ],
+            "crop_garment": 0.65
+          },
+          {
+            "feature": "low lugged heel rather than a tall raised logger heel",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              444,
+              652,
+              599,
+              795
+            ],
+            "marker": [
+              525,
+              738
+            ],
+            "crop": [
+              421,
+              580,
+              622,
+              867
+            ],
+            "crop_garment": 0.606
+          }
+        ]
+      },
+      {
+        "garment_id": "duck-boot",
+        "tells": [
+          {
+            "feature": "leather upper extending down to the sole base",
+            "component_id": "full-grain-leather",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              310,
+              420,
+              582,
+              670
+            ],
+            "marker": [
+              450,
+              545
+            ],
+            "crop": [
+              269,
+              294,
+              623,
+              796
+            ],
+            "crop_garment": 0.74
+          },
+          {
+            "feature": "separate deep-lugged sole",
+            "component_id": "lug-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              134,
+              652,
+              599,
+              797
+            ],
+            "marker": [
+              295,
+              762
+            ],
+            "crop": [
+              235,
+              536,
+              500,
+              913
+            ],
+            "crop_garment": 0.633,
+            "crop_shared_with": [
+              "moc-toe-work-boot/deep-lugged rubber sole"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 98.7,
+      "usage": {
+        "prompt": 4698,
+        "output": 1762,
+        "thinking": 13329
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole leather upper (vamp, quarters, shaft and padded collar) in brown suede. Red laces. The rubber rand around the base of the upper and the deep lug sole: colour not named, keep as drawn, neutral. Eyelets and D-ring hooks as drawn, neutral. The leather lining shows only inside the collar opening in the top view, colour not named, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with brown or tan suede or oiled leather and red laces."
+      },
+      {
+        "field": "editorial.fine_to_change[3]",
+        "quote": "Red or contrasting laces, which suit brown suede better than anything else."
+      }
+    ]
+  }
+}

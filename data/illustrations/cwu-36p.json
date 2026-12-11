@@ -1,0 +1,632 @@
+{
+  "garment_id": "cwu-36p",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: rounded fabric collar, CF zip, 2 angled-flap patch pockets (no buttons, hook-and-loop), name-tape patch, L sleeve zip pen pocket (mirrors in back), knit cuffs and waistband",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9952
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          37,
+          160,
+          493,
+          840
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          160,
+          962,
+          840
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "rounded-shell-collar",
+        "kind": "collar",
+        "label": "Rounded fold-down collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Rounded fold-down shell collar drawn at the neckline in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              173,
+              335,
+              305
+            ],
+            "marker": [
+              303,
+              256
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              195,
+              173,
+              335,
+              304
+            ],
+            "refined": true,
+            "crop": [
+              175,
+              143,
+              356,
+              335
+            ],
+            "crop_garment": 0.734
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              663,
+              173,
+              805,
+              233
+            ],
+            "marker": [
+              734,
+              203
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              173,
+              804,
+              233
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              118,
+              814,
+              288
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front zipper from neck to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              271,
+              272,
+              776
+            ],
+            "marker": [
+              265,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              185,
+              399,
+              345,
+              570
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of large angled-flap patch pockets on the lower front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              133,
+              484,
+              244,
+              694
+            ],
+            "marker": [
+              188,
+              605
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              57,
+              452,
+              313,
+              726
+            ],
+            "crop_garment": 0.974
+          }
+        ]
+      },
+      {
+        "id": "sleeve-utility-pocket",
+        "kind": "pocket",
+        "label": "Sleeve utility pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Zipped utility pocket with pen slots on the upper left sleeve.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              405,
+              396,
+              476,
+              528
+            ],
+            "marker": [
+              442,
+              460
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              360,
+              376,
+              521,
+              548
+            ],
+            "crop_garment": 0.662
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              524,
+              396,
+              569,
+              519
+            ],
+            "marker": [
+              545,
+              458
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              466,
+              372,
+              626,
+              543
+            ],
+            "crop_garment": 0.599
+          }
+        ]
+      },
+      {
+        "id": "nomex-lining",
+        "kind": "lining",
+        "label": "Nomex lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket is zipped closed, hiding the interior lining.",
+        "placements": []
+      },
+      {
+        "id": "nomex-shell",
+        "kind": "fabric",
+        "label": "Nomex shell",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte sage-green outer shell fabric across the body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              150,
+              320,
+              242,
+              455
+            ],
+            "marker": [
+              196,
+              388
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              114,
+              300,
+              278,
+              475
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Stretch rib-knit cuffs at both wrist ends.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              59,
+              755,
+              124,
+              826
+            ],
+            "marker": [
+              92,
+              792
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              38,
+              670,
+              198,
+              840
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              877,
+              762,
+              941,
+              826
+            ],
+            "marker": [
+              909,
+              794
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              810,
+              663,
+              970,
+              834
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Rib-knit hem band along the bottom waist in both views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              705,
+              386,
+              775
+            ],
+            "marker": [
+              344,
+              742
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              144,
+              706,
+              386,
+              776
+            ],
+            "refined": true,
+            "crop": [
+              265,
+              655,
+              425,
+              825
+            ],
+            "crop_garment": 0.645
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              694,
+              712,
+              774,
+              776
+            ],
+            "marker": [
+              734,
+              742
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              614,
+              706,
+              855,
+              775
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              659,
+              814,
+              829
+            ],
+            "crop_garment": 0.678
+          }
+        ]
+      },
+      {
+        "id": "name-tape-patch",
+        "kind": "detail",
+        "label": "Name-tape patch",
+        "visible": true,
+        "status": "local",
+        "reason": "Rectangular stitched patch on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              298,
+              357,
+              366,
+              403
+            ],
+            "marker": [
+              332,
+              380
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              252,
+              295,
+              412,
+              465
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "cwu-45p",
+        "tells": []
+      },
+      {
+        "garment_id": "l-2b",
+        "tells": [
+          {
+            "feature": "Rounded fabric collar instead of a knit collar",
+            "component_id": "rounded-shell-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              173,
+              335,
+              304
+            ],
+            "marker": [
+              303,
+              256
+            ],
+            "crop": [
+              174,
+              141,
+              356,
+              336
+            ],
+            "crop_garment": 0.726,
+            "crop_shared_with": [
+              "ma-1/Rounded fabric collar instead of a knit rib collar"
+            ]
+          },
+          {
+            "feature": "Plain shoulders with no snap-down epaulets",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              116,
+              218,
+              198,
+              286
+            ],
+            "marker": [
+              158,
+              250
+            ],
+            "crop": [
+              83,
+              174,
+              243,
+              345
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "feature": "Large flapped patch pockets instead of slash pockets",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              133,
+              484,
+              244,
+              694
+            ],
+            "marker": [
+              188,
+              605
+            ],
+            "crop": [
+              57,
+              452,
+              313,
+              726
+            ],
+            "crop_garment": 0.974,
+            "crop_shared_with": [
+              "ma-1/Large flapped patch pockets instead of slanted slash pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "ma-1",
+        "tells": [
+          {
+            "feature": "Rounded fabric collar instead of a knit rib collar",
+            "component_id": "rounded-shell-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              173,
+              335,
+              304
+            ],
+            "marker": [
+              303,
+              256
+            ],
+            "crop": [
+              174,
+              141,
+              356,
+              336
+            ],
+            "crop_garment": 0.726,
+            "crop_shared_with": [
+              "l-2b/Rounded fabric collar instead of a knit collar"
+            ]
+          },
+          {
+            "feature": "Large flapped patch pockets instead of slanted slash pockets",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              133,
+              484,
+              244,
+              694
+            ],
+            "marker": [
+              188,
+              605
+            ],
+            "crop": [
+              57,
+              452,
+              313,
+              726
+            ],
+            "crop_garment": 0.974,
+            "crop_shared_with": [
+              "l-2b/Large flapped patch pockets instead of slash pockets"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.1,
+      "usage": {
+        "prompt": 4335,
+        "output": 1200,
+        "thinking": 7227
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Shell (body, sleeves, fold-down collar, pocket flaps, sleeve pen pocket and the name-tag panel) in matte sage-green, no shine. Zip as drawn, neutral. The knit cuffs and waistband in sage-green knit, dyed to their own sage shade so they may read a touch different in tone from the shell, in a matte rib-knit texture with fine vertical ribs. The lining shows only inside the neck opening: the same sage green as the shell, smooth and matte; never on the outside.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "in matte sage-green Nomex"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Keep it in sage green"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Both are sage green Nomex."
+      },
+      {
+        "field": "coloursrc:csa-mil-j-83382c",
+        "quote": "The wristlets and the material for the waistband shall be USAF Color Shade No. 1525 (see 6.3).",
+        "source": "csa-mil-j-83382c",
+        "title": "MIL-J-83382C, Military Specification: Jacket, Flyer's, Men's, Summer, Fire Resistant, CWU-36/P (30 October 1981)",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-83382C_11051/"
+      },
+      {
+        "field": "coloursrc:csa-mil-j-8279g",
+        "quote": "The color (shade) of the knit wool shall match sage green USAF color shade No. 1525 (see 6.3).",
+        "source": "csa-mil-j-8279g",
+        "title": "MIL-J-8279G, Military Specification: Jacket, Flyer's, Intermediate, Type MA-1",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-8279G_9439/"
+      },
+      {
+        "field": "coloursrc:csa-mil-j-83382c",
+        "quote": "The lining shall conform to type I of MIL-C-83450 except that the shade of the lining shall approximate the shade of the basic fabric.",
+        "source": "csa-mil-j-83382c",
+        "title": "MIL-J-83382C, Military Specification: Jacket, Flyer's, Men's, Summer, Fire Resistant, CWU-36/P (30 October 1981)",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-83382C_11051/"
+      }
+    ]
+  }
+}

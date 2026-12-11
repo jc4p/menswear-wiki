@@ -1,0 +1,43 @@
+{
+  "garment_id": "greatcoat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:15:53+00:00",
+  "seconds": 91.2,
+  "usage": {
+    "prompt": 1016,
+    "output": 2157,
+    "thinking": 5158
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "disputed",
+      "finding": "Canonical military-history sources (such as A. V. Pecheikin in the Russian Ministry of Defense's Military-Historical Journal and Viskovatov) date Russia's army-wide introduction of the shinel to Paul I in 1796–1797 rather than the mid-1760s, and confirm that Russian Presidential Decree No. 1010 of May 23, 1994 officially replaced the traditional shinel with a wool winter overcoat. The claim that the US Army bought its last enlisted wool overcoats in 1947–48 is contradicted by 1950s Quartermaster specifications (e.g., MIL-O-3219C, March 1956, superseding 1952–1953 specs for a man's wool overcoat with removable liner, listed in the U.S. Government Publications Monthly Catalog), while the British 1951 Pattern Dismounted Greatcoat is corroborated by the Royal Anglian Regiment Museum.",
+      "suggested_text": "European armies began issuing standardized cloth greatcoats in the late 18th century: in Russia the shinel was introduced army-wide under Paul I in 1796–1797, and the British Army regularized infantry greatcoat issue between 1798 and 1802. By the First World War every major army issued one. After the Second World War, Western armies largely moved wool greatcoats out of combat into service and dress wear—the US Army replaced its heavy WWII melton overcoat with lighter wool and lined overcoats in the 1950s, while the British Army replaced its 1940 Pattern greatcoat with a 1951 Pattern. The Soviet and Russian forces kept the traditional shinel until May 1994, when Presidential Decree No. 1010 replaced it with a wool winter overcoat. Surplus and reproduction greatcoats are still sold.",
+      "evidence": [
+        {
+          "title": "Военная шинель (A. V. Pecheikin) — Военно-исторический журнал",
+          "url": "https://history.milportal.ru/voennaya-shinel/",
+          "kind": "archive",
+          "says": "States that Paul I began mass-introducing the shinel in 1797 to replace the epancha cloak, and that Russian Presidential Decree No. 1010 of May 23, 1994 replaced the shinel with a unified wool winter overcoat."
+        },
+        {
+          "title": "Monthly Catalog of United States Government Publications, September 1956 (GovInfo)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-a4b3977791d1c4a49511989cc2b4b642/pdf/GOVPUB-GP3-a4b3977791d1c4a49511989cc2b4b642.pdf",
+          "kind": "spec",
+          "says": "Lists Quartermaster specification MIL-O-3219C ('Overcoat, man's, wool with removable liner', March 27, 1956), superseding MIL-O-003219B (QMC, June 8, 1953) and MIL-O-3291A (Oct. 2, 1952)."
+        },
+        {
+          "title": "Dismounted 1951 Pattern British Army Greatcoat — Royal Anglian Regiment Museum",
+          "url": "https://www.royalanglianregiment.com/collection-item/dismounted-1951-pattern-british-army-greatcoat/",
+          "kind": "museum",
+          "says": "Collection record (DUXRA 1996 6001 V) documenting the British Army Dismounted 1951 Pattern Greatcoat."
+        }
+      ]
+    }
+  ]
+}

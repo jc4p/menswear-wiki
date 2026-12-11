@@ -1,0 +1,645 @@
+{
+  "garment_id": "armani-unstructured-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw only the jacket, front view and back view side by side. Draw the original late-1970s version: single-breasted two-button front with the buttons set low, notched lapels with a low gorge (the collar-lapel notch sits well down the chest, giving a long V opening), a curved barchetta breast pocket, two open patch pockets on the hips, soft sloping natural shoulders, ventless back, a small row of buttons at each cuff.",
+  "edits": [
+    "1) Move the lapel notch (the gorge, where collar meets lapel) much lower, to about mid-chest level just above the breast pocket, so the V opening is long and the lapels are narrow. 2) Make the breast pocket a curved barchetta welt: its top edge curves upward like the hull of a small boat, instead of a straight slanted welt.",
+    "Lower the lapel notches on the front view: the small V-notch where the collar meets each lapel must sit at the same height as the breast pocket (about armpit level), not up near the shoulder. Lengthen the collar ends down to meet it. Keep the lapels narrow and keep everything else exactly the same."
+  ],
+  "status": "approved",
+  "notes": "checked: original late-70s version; SB 2-button set low; narrow low-gorge notch lapels; curved barchetta breast pocket; 2 open patch hip pockets; ventless back; cuff buttons.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9962
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          25,
+          120,
+          496,
+          881
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          507,
+          120,
+          971,
+          878
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "tailored collar and narrow lapels meeting at a distinct V-shaped notch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              258,
+              341,
+              562
+            ],
+            "marker": [
+              312,
+              305
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              249,
+              136,
+              341,
+              555
+            ],
+            "refined": true,
+            "crop": [
+              174,
+              259,
+              415,
+              516
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "low-gorge-lapels",
+        "kind": "lapel",
+        "label": "Low-gorge lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "collar-lapel gorge sits low on the chest creating a long narrow V-opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              180,
+              258,
+              262,
+              530
+            ],
+            "marker": [
+              212,
+              275
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              179,
+              134,
+              341,
+              555
+            ],
+            "refined": true,
+            "crop": [
+              105,
+              234,
+              318,
+              461
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "two-button-front",
+        "kind": "closure",
+        "label": "Two-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "single-breasted front with two low-set buttons, top button fastened",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              241,
+              556,
+              282,
+              679
+            ],
+            "marker": [
+              262,
+              568
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              532,
+              342,
+              703
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of open rounded-bottom patch pockets sewn onto the lower front hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              324,
+              642,
+              400,
+              811
+            ],
+            "marker": [
+              362,
+              725
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              263,
+              621,
+              461,
+              832
+            ],
+            "crop_garment": 0.919
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": true,
+        "status": "global",
+        "reason": "open chest reveals unlined interior shell with exposed center-back seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              175,
+              297,
+              415
+            ],
+            "marker": [
+              260,
+              290
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              166,
+              198,
+              355,
+              400
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell linen / rayon / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              330,
+              205,
+              475
+            ],
+            "marker": [
+              168,
+              402
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              80,
+              308,
+              257,
+              497
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "worsted-wool",
+              "rayon"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "rayon",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell linen / rayon / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              330,
+              205,
+              475
+            ],
+            "marker": [
+              168,
+              402
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              80,
+              308,
+              257,
+              497
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "linen",
+              "rayon"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen",
+          "rayon"
+        ]
+      },
+      {
+        "id": "rayon",
+        "kind": "fabric",
+        "label": "Rayon",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell linen / rayon / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              330,
+              205,
+              475
+            ],
+            "marker": [
+              168,
+              402
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              80,
+              308,
+              257,
+              497
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "linen",
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen",
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "wool-tweed",
+        "kind": "fabric",
+        "label": "Wool tweed",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "smooth plain matte cloth without rough tweed texture or pattern",
+        "placements": []
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "softly sloping unpadded shoulder line following the natural shoulder",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              90,
+              166,
+              198,
+              260
+            ],
+            "marker": [
+              138,
+              212
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              68,
+              133,
+              228,
+              304
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              568,
+              168,
+              675,
+              260
+            ],
+            "marker": [
+              622,
+              212
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              549,
+              134,
+              709,
+              305
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "unstructured-construction",
+        "kind": "construction",
+        "label": "Unstructured construction",
+        "visible": true,
+        "status": "global",
+        "reason": "softly draped unbuilt front body without stiff canvas or heavy padding",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              275,
+              415,
+              385,
+              625
+            ],
+            "marker": [
+              330,
+              520
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              202,
+              384,
+              458,
+              656
+            ],
+            "crop_garment": 0.973
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "neapolitan-suit",
+        "tells": [
+          {
+            "feature": "low-gorge narrow lapels",
+            "component_id": "low-gorge-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              134,
+              341,
+              555
+            ],
+            "marker": [
+              212,
+              275
+            ],
+            "crop": [
+              51,
+              120,
+              472,
+              569
+            ],
+            "crop_garment": 0.783,
+            "crop_shared_with": [
+              "sack-suit/low-gorge lapels"
+            ]
+          },
+          {
+            "feature": "low-set front buttons",
+            "component_id": "two-button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              241,
+              556,
+              282,
+              679
+            ],
+            "marker": [
+              262,
+              568
+            ],
+            "crop": [
+              182,
+              532,
+              342,
+              703
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "sack-suit/low-set two-button front"
+            ]
+          },
+          {
+            "feature": "loose softly draped body",
+            "component_id": "unstructured-construction",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              445,
+              394,
+              650
+            ],
+            "marker": [
+              330,
+              520
+            ],
+            "crop": [
+              84,
+              360,
+              434,
+              735
+            ],
+            "crop_garment": 0.957
+          }
+        ]
+      },
+      {
+        "garment_id": "sack-suit",
+        "tells": [
+          {
+            "feature": "low-gorge lapels",
+            "component_id": "low-gorge-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              134,
+              341,
+              555
+            ],
+            "marker": [
+              212,
+              275
+            ],
+            "crop": [
+              51,
+              120,
+              472,
+              569
+            ],
+            "crop_garment": 0.783,
+            "crop_shared_with": [
+              "neapolitan-suit/low-gorge narrow lapels"
+            ]
+          },
+          {
+            "feature": "low-set two-button front",
+            "component_id": "two-button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              241,
+              556,
+              282,
+              679
+            ],
+            "marker": [
+              262,
+              568
+            ],
+            "crop": [
+              182,
+              532,
+              342,
+              703
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "neapolitan-suit/low-set front buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "leisure-suit",
+        "tells": [
+          {
+            "feature": "tailored notch lapels",
+            "component_id": "notch-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              136,
+              341,
+              555
+            ],
+            "marker": [
+              312,
+              305
+            ],
+            "crop": [
+              175,
+              212,
+              415,
+              468
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 87.9,
+      "usage": {
+        "prompt": 4606,
+        "output": 1157,
+        "thinking": 11790
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Greige (warm grey-beige) wool-linen over the whole jacket: body, sleeves, notch lapels, collar, breast pocket welt and patch hip pockets, matte and soft. Unlined, so where the inside shows at the open front and neck it is the same greige cloth. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with greige or taupe in a wool-linen or tropical wool."
+      },
+      {
+        "field": "summary",
+        "quote": "cut in light, drapey cloth in muted greige"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "unlined or close to it"
+      }
+    ]
+  }
+}

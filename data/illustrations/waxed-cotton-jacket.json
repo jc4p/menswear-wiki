@@ -1,0 +1,490 @@
+{
+  "garment_id": "waxed-cotton-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) Remove the snap tab on the collar at the throat. 2) Remove the pairs of snaps on both sleeves (front and back views). 3) Remove the curved wrinkle squiggle lines near the elbows in both views."
+  ],
+  "status": "approved",
+  "notes": "checked: Beaufort version (has game pocket): corduroy collar, CF zip under snap storm flap, 2 bellows flap pockets with 2 snaps, 2 vertical handwarmer pockets, back game pocket opening at the sides, raglan sleeves; edit removed invented throat tab, sleeve snaps and elbow wrinkles",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          19,
+          71,
+          494,
+          930
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          71,
+          980,
+          929
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "corduroy-collar",
+        "kind": "collar",
+        "label": "Corduroy collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed fold-over corduroy collar visible at the neck in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              86,
+              323,
+              261
+            ],
+            "marker": [
+              214,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              191,
+              86,
+              322,
+              261
+            ],
+            "refined": true,
+            "crop": [
+              171,
+              51,
+              343,
+              296
+            ],
+            "crop_garment": 0.748,
+            "crop_shared_with": [
+              "tartan-lining"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              676,
+              87,
+              809,
+              160
+            ],
+            "marker": [
+              742,
+              123
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              676,
+              87,
+              809,
+              159
+            ],
+            "refined": true,
+            "crop": [
+              662,
+              18,
+              822,
+              245
+            ],
+            "crop_garment": 0.599
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Concealed beneath the closed front snap storm flap",
+        "placements": []
+      },
+      {
+        "id": "snap-storm-flap",
+        "kind": "closure",
+        "label": "Snap storm flap",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front storm placket fastened with five visible snaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              212,
+              275,
+              912
+            ],
+            "marker": [
+              248,
+              390
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              349,
+              336,
+              577
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "bellows-flap-pocket",
+        "kind": "pocket",
+        "label": "Bellows flap pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of large lower-front bellows pockets with two-snap rectangular flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              125,
+              657,
+              224,
+              868
+            ],
+            "marker": [
+              174,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              78,
+              625,
+              271,
+              900
+            ],
+            "crop_garment": 0.939
+          }
+        ]
+      },
+      {
+        "id": "vertical-handwarmer-pocket",
+        "kind": "pocket",
+        "label": "Vertical handwarmer pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of near-vertical welt handwarmer pockets set at mid-chest height",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              143,
+              446,
+              193,
+              628
+            ],
+            "marker": [
+              168,
+              537
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              88,
+              423,
+              248,
+              651
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "game-pocket",
+        "kind": "pocket",
+        "label": "Game pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-width lower-back pocket panel with vertical snap-closed side entries",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              621,
+              641,
+              864,
+              895
+            ],
+            "marker": [
+              742,
+              763
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              585,
+              543,
+              900,
+              992
+            ],
+            "crop_garment": 0.781
+          }
+        ]
+      },
+      {
+        "id": "tartan-lining",
+        "kind": "lining",
+        "label": "Tartan lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Checkered tartan lining visible inside the open neckline in the colored view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              225,
+              142,
+              288,
+              212
+            ],
+            "marker": [
+              256,
+              182
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              68,
+              336,
+              296
+            ],
+            "crop_garment": 0.82,
+            "crop_shared_with": [
+              "corduroy-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zip-in-liner",
+        "kind": "lining",
+        "label": "Zip-in liner",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Removable quilted liner is not shown on these closed exterior views",
+        "placements": []
+      },
+      {
+        "id": "waxed-cotton",
+        "kind": "fabric",
+        "label": "Waxed cotton",
+        "visible": true,
+        "status": "global",
+        "reason": "Olive waxed cotton shell with creased matte-sheen finish across the garment",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              285,
+              265,
+              373,
+              425
+            ],
+            "marker": [
+              329,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              249,
+              231,
+              409,
+              459
+            ],
+            "crop_garment": 0.992
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "waxed-motorcycle-jacket",
+        "tells": [
+          {
+            "feature": "Turn-down corduroy collar instead of a belted stand-collar motorcycle cut",
+            "component_id": "corduroy-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              86,
+              322,
+              261
+            ],
+            "marker": [
+              214,
+              185
+            ],
+            "crop": [
+              171,
+              52,
+              342,
+              295
+            ],
+            "crop_garment": 0.753,
+            "crop_shared_with": [
+              "barn-jacket/Tartan lining visible inside the neckline"
+            ]
+          },
+          {
+            "feature": "Two large bellows pockets low on the front instead of four chest-and-hip bellows pockets",
+            "component_id": "bellows-flap-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              125,
+              657,
+              224,
+              868
+            ],
+            "marker": [
+              174,
+              765
+            ],
+            "crop": [
+              78,
+              625,
+              271,
+              900
+            ],
+            "crop_garment": 0.939
+          }
+        ]
+      },
+      {
+        "garment_id": "barn-jacket",
+        "tells": [
+          {
+            "feature": "Studded snap storm flap covering the center front closure",
+            "component_id": "snap-storm-flap",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              212,
+              275,
+              912
+            ],
+            "marker": [
+              248,
+              390
+            ],
+            "crop": [
+              176,
+              349,
+              336,
+              577
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Tartan lining visible inside the neckline",
+            "component_id": "tartan-lining",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              225,
+              142,
+              288,
+              212
+            ],
+            "marker": [
+              256,
+              182
+            ],
+            "crop": [
+              176,
+              68,
+              336,
+              296
+            ],
+            "crop_garment": 0.82,
+            "crop_shared_with": [
+              "waxed-motorcycle-jacket/Turn-down corduroy collar instead of a belted stand-collar motorcycle cut"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 43.8,
+      "usage": {
+        "prompt": 4354,
+        "output": 977,
+        "thinking": 5540
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Olive waxed cotton over the whole outside: body, raglan sleeves, storm flap, the bellows pockets and their flaps, the handwarmer pocket welts and the back game pocket. Dress Gordon tartan lining (white, navy and bottle green) visible only inside the neck opening; never on the outside. Snaps as drawn, neutral. The corduroy collar is a soft mid brown corduroy, with the cord wales shaded so they read as raised ribs with a soft velvety nap against the waxy sheen.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with olive"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Colour: olive first, then navy."
+      },
+      {
+        "field": "summary",
+        "quote": "a tartan lining"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Older Beauforts are lined in Dress Gordon tartan (white, navy and bottle green)"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants (olive Beaufort): collar",
+        "quote": "whose hallmarks include its soft brown corduroy collar",
+        "source": "waxed-cotton-jacket-gentjournal-beaufort",
+        "title": "What gives Barbour's Beaufort Jacket its everlasting appeal? (Josh Lee)",
+        "url": "https://www.thegentlemansjournal.com/article/barbour-beaufort-jacket-history"
+      }
+    ]
+  }
+}

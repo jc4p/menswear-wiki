@@ -1,0 +1,43 @@
+{
+  "garment_id": "baker-pants",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:19:14+00:00",
+  "seconds": 49.5,
+  "usage": {
+    "prompt": 726,
+    "output": 1590,
+    "thinking": 3887
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[2] OG-507 durable press",
+      "verdict": "supported",
+      "finding": "U.S. Army Technical Manual TM 10-8400-201-23 and military specifications MIL-T-43932 and MIL-C-43791 confirm that OG-507 durable press utility trousers were made from Olive Green 507 polyester/cotton durable press twill with a slide-fastener (zipper) fly, while surviving issued garments confirm the 50/50 blend and yellow interior care label instructing not to starch. The 1973 vs. 1975 dates in the note are complementary rather than contradictory: the Army Infantry Board tested the durable press uniform in September 1973, and David Cole's Survey of U.S. Army Uniforms, Weapons and Accoutrements (U.S. Army Center of Military History, 2007, p. 103) records formal authorization under specifications dated August 25, 1975.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "TM 10-8400-201-23: Unit and Direct Support Maintenance Manual, General Repair Procedures for Clothing (U.S. Army, 1990)",
+          "url": "https://ciehub.info/ref/TM/10-8400-201-23.pdf",
+          "kind": "spec",
+          "says": "Chapter 2 lists Trousers, Utility (Durable Press) OG-507 under MIL-T-43932 using polyester/cotton durable press twill (MIL-C-43791), with a slide fastener front closure and button at the top of the waistband."
+        },
+        {
+          "title": "MIL-T-43932: Trousers, Utility, (Durable Press) (DLA QuickSearch / CIE Hub)",
+          "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=24014",
+          "kind": "spec",
+          "says": "Detail specification covering Olive Green shade 507 polyester/cotton durable press utility trousers."
+        },
+        {
+          "title": "David Cole, Survey of U.S. Army Uniforms, Weapons and Accoutrements (U.S. Army Center of Military History, 2007)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Survey_of_U.S._Army_Uniforms%2C_Weapons_and_Accoutrements_%282007%29%2C_by_David_Cole.pdf",
+          "kind": "book",
+          "says": "States on p. 103 that 'A durable press utility uniform made of olive green shade 507, polyester and cotton was authorized under specifications dated August 25, 1975 which remained in use until replaced by the Battle Dress Uniform (BDU) in the mid-1980s.'"
+        }
+      ]
+    }
+  ]
+}

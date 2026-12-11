@@ -1,0 +1,49 @@
+{
+  "garment_id": "m-65-field-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:19:19+00:00",
+  "seconds": 54.9,
+  "usage": {
+    "prompt": 710,
+    "output": 1571,
+    "thinking": 4568
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[4] Commercial 'M-65' cargo pants",
+      "verdict": "contradicted",
+      "finding": "Official maker pages for Rothco, Brandit, and Alpha Industries confirm that all three sell trousers called M-65, but contradict several details of the claim: all three models are 100% cotton rather than nylon-cotton, Brandit and Alpha Industries describe theirs as loose or relaxed fit rather than slim, and Rothco's Vintage M-65 Field Pants retain liner buttons alongside suspender loops, waist tabs, leg ties, and a brass zip fly. Rothco's Vintage Clothing Catalog also shows that the 'Korean War' phrasing was catalog copy for its standard Vintage M-65 Field Pants (item 2601) rather than a separate M-1951-cut model.",
+      "suggested_text": "Rothco, Brandit, Alpha Industries, and other commercial makers sell cargo trousers under the M-65 name, commonly in 100% washed cotton rather than military nylon-cotton sateen and in loose or relaxed cuts. Fidelity to military specifications varies by maker: Rothco's Vintage M-65 Field Pants retain liner buttons, suspender loops, waist tabs, leg ties, and a brass zip fly (and were formerly described in Rothco's catalog as an 'authentic replica of Korean War M-65 field pant'), whereas casual versions such as Alpha Industries' M-65 Pant omit liner buttons and add civilian details.",
+      "evidence": [
+        {
+          "title": "Rothco Vintage M-65 Field Pants",
+          "url": "https://www.rothco.com/product/rothco-vintage-m-65-field-pant",
+          "kind": "maker",
+          "says": "Made from 100% washed cotton with 6 snap-closure pockets, adjustable waist tabs, suspender loops, liner buttons, a brass zipper fly, and leg ties."
+        },
+        {
+          "title": "Rothco's Vintage Clothing Catalog",
+          "url": "https://www.slideshare.net/slideshow/rothcos-vintage-clothing-catalog/49050989",
+          "kind": "maker",
+          "says": "Lists item 2601 'VINTAGE M-65 FIELD PANTS, authentic replica of Korean War M-65 field pant' in 9 oz 100% washed cotton with brass zipper, suspender loops, adjustable waist tabs, and buttons for liner."
+        },
+        {
+          "title": "Brandit Wear — M65 Vintage Pants (1001)",
+          "url": "https://brandit-wear.com/en/M65-Vintage-Pants/1001.1.S",
+          "kind": "maker",
+          "says": "Lists M65 Vintage Pants as 100% cotton with a loose fit, attached leg-pocket straps, and vintage look."
+        },
+        {
+          "title": "Alpha Industries — M-65 Pant",
+          "url": "https://www.alphaindustries.com/products/mbm52500c1-m-65-pant-black",
+          "kind": "maker",
+          "says": "100% cotton, relaxed fit, button and zipper closure, cargo pockets with hidden snaps, metal slide closure on back waistband, and a D-ring on a belt loop; no liner buttons listed."
+        }
+      ]
+    }
+  ]
+}

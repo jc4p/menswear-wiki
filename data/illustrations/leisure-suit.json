@@ -1,0 +1,618 @@
+{
+  "garment_id": "leisure-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Layout: three items side by side: the jacket front view, the jacket back view, and the trousers front view. Draw the classic 1970s polyester leisure suit: a shirt-cut, hip-length jacket with a large collar and wide notched lapels, single-breasted button front with four buttons, two flap patch pockets on the chest and two open patch pockets on the hips, contrast topstitching along lapels, collar, pocket edges and seams, plain back with no vent. Trousers: matching flared leg that widens markedly from the knee down.",
+  "edits": [
+    "On the jacket front and back views, remove the separate cuff bands at the sleeve ends: the sleeves end in a plain hem with a single row of topstitching, no cuff seam. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: layout jacket front/back + trousers front; big collar wide notch lapels; 4-button front; 2 flap patch chest + 2 open patch hip pockets; contrast topstitching; flared trousers; removed invented shirt-style cuff bands.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9952
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "jacket front",
+        "box": [
+          33,
+          146,
+          344,
+          840
+        ]
+      },
+      {
+        "index": 1,
+        "name": "jacket back",
+        "box": [
+          345,
+          146,
+          655,
+          839
+        ]
+      },
+      {
+        "index": 2,
+        "name": "trousers front",
+        "box": [
+          701,
+          73,
+          967,
+          927
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "wide notched lapels and large collar meeting at V-shaped notches on jacket front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              177,
+              238,
+              246,
+              392
+            ],
+            "marker": [
+              222,
+              285
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              113,
+              162,
+              265,
+              386
+            ],
+            "refined": true,
+            "crop": [
+              132,
+              201,
+              292,
+              429
+            ],
+            "crop_garment": 0.96
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "single-breasted four-button center-front closure",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              175,
+              378,
+              204,
+              824
+            ],
+            "marker": [
+              189,
+              491
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              110,
+              450,
+              270,
+              678
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "two open patch pockets sewn onto the lower hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              220,
+              618,
+              282,
+              773
+            ],
+            "marker": [
+              251,
+              695
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              171,
+              582,
+              331,
+              809
+            ],
+            "crop_garment": 0.916
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "two flap patch pockets on the chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              109,
+              362,
+              166,
+              483
+            ],
+            "marker": [
+              138,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              58,
+              309,
+              218,
+              536
+            ],
+            "crop_garment": 0.976
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is drawn closed from the exterior, so interior lining is not visible",
+        "placements": []
+      },
+      {
+        "id": "polyester-double-knit",
+        "kind": "fabric",
+        "label": "Polyester double knit",
+        "visible": true,
+        "status": "global",
+        "reason": "matching smooth double-knit cloth across jacket and trousers",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              102,
+              495,
+              172,
+              608
+            ],
+            "marker": [
+              122,
+              552
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              57,
+              438,
+              217,
+              665
+            ],
+            "crop_garment": 0.973
+          }
+        ]
+      },
+      {
+        "id": "unstructured-construction",
+        "kind": "construction",
+        "label": "Unstructured construction",
+        "visible": true,
+        "status": "global",
+        "reason": "soft shirt-cut drape without rigid chest canvas or stiff tailoring",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              206,
+              495,
+              276,
+              608
+            ],
+            "marker": [
+              256,
+              552
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              161,
+              438,
+              321,
+              665
+            ],
+            "crop_garment": 0.973
+          }
+        ]
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "soft, unpadded shoulder line sloping naturally into the sleeve",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              76,
+              206,
+              134,
+              300
+            ],
+            "marker": [
+              102,
+              242
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              38,
+              149,
+              198,
+              376
+            ],
+            "crop_garment": 0.603
+          },
+          {
+            "view": 1,
+            "view_name": "jacket back",
+            "box": [
+              388,
+              204,
+              452,
+              300
+            ],
+            "marker": [
+              415,
+              242
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              347,
+              148,
+              507,
+              375
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "flared-leg",
+        "kind": "leg",
+        "label": "Flared leg",
+        "visible": true,
+        "status": "global",
+        "reason": "trouser legs widen markedly from the knee down to the hem",
+        "placements": [
+          {
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              709,
+              500,
+              821,
+              912
+            ],
+            "marker": [
+              765,
+              760
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              619,
+              499,
+              910,
+              913
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "contrast-topstitching",
+        "kind": "detail",
+        "label": "Contrast topstitching",
+        "visible": true,
+        "status": "global",
+        "reason": "visible dashed contrast topstitching along lapels, collar, pocket edges, seams and hems",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              212,
+              362,
+              268,
+              483
+            ],
+            "marker": [
+              240,
+              399
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              160,
+              309,
+              320,
+              536
+            ],
+            "crop_garment": 0.977
+          }
+        ]
+      },
+      {
+        "id": "wide-lapels",
+        "kind": "lapel",
+        "label": "Wide collar and lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Large collar and lapels spreading across the chest on the jacket front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              110,
+              160,
+              265,
+              400
+            ],
+            "marker": [
+              135,
+              250
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              78,
+              124,
+              297,
+              436
+            ],
+            "crop_garment": 0.744
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "safari-jacket",
+        "tells": [
+          {
+            "feature": "matching trousers",
+            "component_id": null,
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              709,
+              88,
+              957,
+              912
+            ],
+            "marker": [
+              780,
+              450
+            ],
+            "crop": [
+              542,
+              191,
+              994,
+              833
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "sport-coat/matching trousers"
+            ]
+          },
+          {
+            "feature": "flat patch pockets",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              109,
+              362,
+              166,
+              483
+            ],
+            "marker": [
+              138,
+              435
+            ],
+            "crop": [
+              58,
+              309,
+              218,
+              536
+            ],
+            "crop_garment": 0.976,
+            "crop_shared_with": [
+              "sport-coat/chest patch pockets"
+            ]
+          },
+          {
+            "feature": "contrast topstitching on pocket edges",
+            "component_id": "contrast-topstitching",
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              212,
+              362,
+              268,
+              483
+            ],
+            "marker": [
+              240,
+              399
+            ],
+            "crop": [
+              160,
+              309,
+              320,
+              536
+            ],
+            "crop_garment": 0.977
+          }
+        ]
+      },
+      {
+        "garment_id": "sport-coat",
+        "tells": [
+          {
+            "feature": "full button front",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              175,
+              378,
+              204,
+              824
+            ],
+            "marker": [
+              189,
+              491
+            ],
+            "crop": [
+              110,
+              450,
+              270,
+              678
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "chest patch pockets",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "jacket front",
+            "box": [
+              109,
+              362,
+              166,
+              483
+            ],
+            "marker": [
+              138,
+              435
+            ],
+            "crop": [
+              58,
+              309,
+              218,
+              536
+            ],
+            "crop_garment": 0.976,
+            "crop_shared_with": [
+              "safari-jacket/flat patch pockets"
+            ]
+          },
+          {
+            "feature": "matching trousers",
+            "component_id": null,
+            "view": 2,
+            "view_name": "trousers front",
+            "box": [
+              709,
+              88,
+              957,
+              912
+            ],
+            "marker": [
+              780,
+              450
+            ],
+            "crop": [
+              542,
+              191,
+              994,
+              833
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "safari-jacket/matching trousers"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 107.6,
+      "usage": {
+        "prompt": 4517,
+        "output": 1139,
+        "thinking": 15384
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Tan cotton drill jacket and matching tan trousers: body, collar, lapels, patch pockets and flaps, sleeves, back, waistband, belt loops and trouser legs all tan. All stitching tonal (tan on tan), not contrasting. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with tan, sand, olive or tobacco in cotton drill, linen or washed denim, with tonal stitching."
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Matching trousers with some width below the knee."
+      },
+      {
+        "field": "editorial.fine_to_change[2]",
+        "quote": "Tonal stitching instead of contrast topstitching."
+      }
+    ]
+  }
+}

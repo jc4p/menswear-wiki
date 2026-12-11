@@ -1,0 +1,69 @@
+{
+  "garment_id": "neapolitan-suit",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:10:21+00:00",
+  "seconds": 75.1,
+  "usage": {
+    "prompt": 1366,
+    "output": 1827,
+    "thinking": 5318
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Museum at FIT exhibition 'Elegance in an Age of Crisis: Fashions of the 1930s' (curated by Patricia Mears and G. Bruce Boyer) exhibits 1930s London House jackets from the Rubinacci Museum and dates the deconstructed Neapolitan jacket to the 1930s. Although the maker archives differ by two years—Cesare Attolini dates Vincenzo Attolini's first unstructured jacket to 1930, whereas Rubinacci dates the founding of London House to 1932—both place the shift in the early 1930s, and Maria D'Uonno's 2017 study in MDPI Proceedings clarifies that Antonio Caggiula published Naples's first tailoring manual in 1887 rather than creating unstructured jackets in the 1920s.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Elegance in an Age of Crisis: Fashions of the 1930s — The Museum at FIT",
+          "url": "https://exhibitions.fitnyc.edu/fashions-of-the-1930s/",
+          "kind": "museum",
+          "says": "Exhibits 1930s London House jackets on loan from the Rubinacci Museum and states that Gennaro Rubinacci and his master tailor Vincenzo Attolini deconstructed the suit into a garment as supple as a shirt in the 1930s."
+        },
+        {
+          "title": "Origins — Cesare Attolini",
+          "url": "https://www.cesareattolini.com/pages/origins",
+          "kind": "maker",
+          "says": "States that until 1930 Neapolitan style mainly coincided with English tailoring, until Vincenzo Attolini cut the first unpadded, unlined jacket in 1930."
+        },
+        {
+          "title": "A Handbook for Tailoring Craftsmanship Industries (Maria D'Uonno, MDPI Proceedings, 2017)",
+          "url": "https://www.mdpi.com/2504-3900/1/9/912",
+          "kind": "book",
+          "says": "Credits Vincenzo Attolini as main cutter at London House with deconstructing the British-style jacket, and notes that Antonio Caggiula published his tailoring manual 'L'arte del taglio' in 1887."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "The Museum at FIT ('Elegance in an Age of Crisis', 2014) credits both Gennaro Rubinacci and his master cutter Vincenzo Attolini together at London House, noting Attolini as the first to create deconstructed jackets while working for Rubinacci. However, the two maker archives actively divide the credit—Rubinacci attributes the concept to Gennaro Rubinacci's 1932 London House without naming Attolini, while Cesare Attolini credits Vincenzo Attolini alone in 1930 without naming Rubinacci or London House—and the Museum at FIT frames the Neapolitan jacket as a parallel 1930s development alongside Frederick Scholte's London drape cut rather than a direct copy.",
+      "suggested_text": "Developed in Naples in the early 1930s through the collaboration of Gennaro 'Bebè' Rubinacci (1895-1961), a gentleman from a silk-trading family who founded the English-inspired atelier London House, and his head cutter Vincenzo Attolini. Credit between the two remains disputed: Rubinacci's archive emphasizes Gennaro's vision as an informal style adviser adapting English tailoring for the Neapolitan climate, while the Attolini family credits Vincenzo with cutting and inventing the unpadded, unlined jacket, drawing in part on the softer lines of Roman tailor Domenico Caraceni. Attolini's son Cesare later built the family label, and many Naples tailors trained at London House.",
+      "evidence": [
+        {
+          "title": "Elegance in an Age of Crisis: Fashions of the 1930s — The Museum at FIT",
+          "url": "https://exhibitions.fitnyc.edu/fashions-of-the-1930s/",
+          "kind": "museum",
+          "says": "States that 'Gennaro Rubinacci, and his master tailor, Vincenzo Attolini, literally \"deconstructed\" the suit,' paralleling Frederick Scholte's simultaneous softening of British tailoring with the drape cut in London."
+        },
+        {
+          "title": "Maison Rubinacci — Official History",
+          "url": "https://www.marianorubinacci.com/",
+          "kind": "maker",
+          "says": "Credits founder Gennaro Rubinacci with opening London House in 1932 to merge Neapolitan tailoring with London taste and English cloth, centered on his idea of an unpadded, lightweight jacket."
+        },
+        {
+          "title": "Origins — Cesare Attolini",
+          "url": "https://www.cesareattolini.com/pages/origins",
+          "kind": "maker",
+          "says": "Credits Vincenzo Attolini alone in 1930 with stripping away padding, shoulder pads, and linings to invent the Neapolitan jacket, without mentioning Rubinacci or London House."
+        }
+      ]
+    }
+  ]
+}

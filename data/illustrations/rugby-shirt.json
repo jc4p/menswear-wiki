@@ -1,0 +1,710 @@
+{
+  "garment_id": "rugby-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make the hooped stripes read as broad bands of alternating colour: remove the doubled thin lines and instead draw single horizontal seam-free band boundaries about 8 cm apart, with every other band filled with a light even diagonal hatch to show the second colour, continuing around the body and sleeves on both views. Keep the white collar, placket, emblem and rib cuffs unhatched."
+  ],
+  "status": "approved",
+  "notes": "checked: rugby collar, 3-button half placket, broad hoops (edit: alternate bands hatched), rib cuffs, straight hem, blank shield emblem on L chest (no trademark).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          45,
+          89,
+          490,
+          911
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          89,
+          955,
+          911
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "rugby-collar",
+        "kind": "collar",
+        "label": "Rugby collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Contrast white fold-over woven collar with stitched stand visible at neckline on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              103,
+              332,
+              251
+            ],
+            "marker": [
+              311,
+              180
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              204,
+              104,
+              331,
+              251
+            ],
+            "refined": true,
+            "crop": [
+              185,
+              59,
+              351,
+              295
+            ],
+            "crop_garment": 0.72
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              667,
+              103,
+              797,
+              167
+            ],
+            "marker": [
+              732,
+              135
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              669,
+              104,
+              796,
+              165
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              34,
+              812,
+              261
+            ],
+            "crop_garment": 0.605,
+            "primary_reason": "anatomy close-up distinct from half-placket, knit-rib-cuff, straight-hem, rubber-buttons, embroidered-chest-logo"
+          }
+        ]
+      },
+      {
+        "id": "half-placket",
+        "kind": "closure",
+        "label": "Half placket",
+        "visible": true,
+        "status": "local",
+        "reason": "Short vertical front button placket ending in a stitched box-X at upper chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              239,
+              212,
+              295,
+              388
+            ],
+            "marker": [
+              267,
+              312
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              241,
+              212,
+              294,
+              387
+            ],
+            "refined": true,
+            "crop": [
+              187,
+              186,
+              347,
+              414
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              368,
+              278,
+              388
+            ],
+            "marker": [
+              267,
+              378
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "alt": true,
+            "crop": [
+              187,
+              264,
+              347,
+              492
+            ],
+            "crop_garment": 1.0,
+            "primary_reason": "anatomy close-up distinct from rugby-collar, knit-rib-cuff, straight-hem, rubber-buttons, embroidered-chest-logo"
+          }
+        ]
+      },
+      {
+        "id": "cotton-jersey",
+        "kind": "fabric",
+        "label": "Cotton jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth knitted cotton jersey body fabric throughout the shirt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              195,
+              690,
+              345,
+              773
+            ],
+            "marker": [
+              270,
+              732
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              618,
+              350,
+              845
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "hooped-stripes",
+        "kind": "pattern",
+        "label": "Hooped stripes",
+        "visible": true,
+        "status": "global",
+        "reason": "Broad alternating horizontal colour bands wrapping continuously around body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              407,
+              389,
+              684
+            ],
+            "marker": [
+              268,
+              454
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              111,
+              322,
+              425,
+              769
+            ],
+            "crop_garment": 0.994
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertically ribbed knit cuffs sealing the ends of both long sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              54,
+              814,
+              115,
+              897
+            ],
+            "marker": [
+              83,
+              856
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              27,
+              699,
+              187,
+              926
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              519,
+              814,
+              580,
+              897
+            ],
+            "marker": [
+              548,
+              856
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              498,
+              706,
+              658,
+              934
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat even twin-needle stitched bottom hem across front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              853,
+              394,
+              893
+            ],
+            "marker": [
+              267,
+              876
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              187,
+              754,
+              347,
+              982
+            ],
+            "crop_garment": 0.602
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              605,
+              853,
+              859,
+              893
+            ],
+            "marker": [
+              732,
+              876
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              652,
+              754,
+              812,
+              982
+            ],
+            "crop_garment": 0.602
+          }
+        ]
+      },
+      {
+        "id": "rubber-buttons",
+        "kind": "detail",
+        "label": "Rubber buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Three round buttons fastening the front half-placket and collar opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              261,
+              330,
+              273,
+              347
+            ],
+            "marker": [
+              267,
+              339
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              187,
+              225,
+              347,
+              452
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              248,
+              219,
+              258,
+              233
+            ],
+            "marker": [
+              253,
+              226
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "alt": true,
+            "crop": [
+              173,
+              112,
+              333,
+              340
+            ],
+            "crop_garment": 0.933,
+            "primary_reason": "anatomy close-up distinct from rugby-collar, half-placket, knit-rib-cuff, straight-hem, embroidered-chest-logo"
+          }
+        ]
+      },
+      {
+        "id": "embroidered-chest-logo",
+        "kind": "detail",
+        "label": "Embroidered chest logo",
+        "visible": true,
+        "status": "local",
+        "reason": "Small shield-shaped embroidered crest on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              316,
+              333,
+              344,
+              388
+            ],
+            "marker": [
+              330,
+              360
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              257,
+              247,
+              417,
+              474
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "ralph-lauren-polo",
+        "tells": [
+          {
+            "feature": "Stiff sewn-on contrast woven collar",
+            "component_id": "rugby-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              104,
+              331,
+              251
+            ],
+            "marker": [
+              311,
+              180
+            ],
+            "crop": [
+              185,
+              60,
+              350,
+              295
+            ],
+            "crop_garment": 0.725,
+            "crop_shared_with": [
+              "lacoste-polo/Sewn-on woven collar instead of soft knit collar",
+              "breton-shirt/Woven fold-over collar instead of plain wide neckline"
+            ]
+          },
+          {
+            "feature": "Long sleeves instead of short polo sleeves",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              54,
+              220,
+              152,
+              897
+            ],
+            "marker": [
+              112,
+              560
+            ],
+            "crop": [
+              0,
+              406,
+              217,
+              714
+            ],
+            "crop_garment": 0.637,
+            "crop_shared_with": [
+              "lacoste-polo/Long sleeves instead of short sleeves"
+            ]
+          },
+          {
+            "feature": "Rubber placket buttons",
+            "component_id": "rubber-buttons",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              261,
+              330,
+              273,
+              347
+            ],
+            "marker": [
+              267,
+              339
+            ],
+            "crop": [
+              187,
+              225,
+              347,
+              452
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "lacoste-polo",
+        "tells": [
+          {
+            "feature": "Sewn-on woven collar instead of soft knit collar",
+            "component_id": "rugby-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              104,
+              331,
+              251
+            ],
+            "marker": [
+              311,
+              180
+            ],
+            "crop": [
+              185,
+              60,
+              350,
+              295
+            ],
+            "crop_garment": 0.725,
+            "crop_shared_with": [
+              "ralph-lauren-polo/Stiff sewn-on contrast woven collar",
+              "breton-shirt/Woven fold-over collar instead of plain wide neckline"
+            ]
+          },
+          {
+            "feature": "Long sleeves instead of short sleeves",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              54,
+              220,
+              152,
+              897
+            ],
+            "marker": [
+              112,
+              560
+            ],
+            "crop": [
+              0,
+              406,
+              217,
+              714
+            ],
+            "crop_garment": 0.637,
+            "crop_shared_with": [
+              "ralph-lauren-polo/Long sleeves instead of short polo sleeves"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "breton-shirt",
+        "tells": [
+          {
+            "feature": "Woven fold-over collar instead of plain wide neckline",
+            "component_id": "rugby-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              104,
+              331,
+              251
+            ],
+            "marker": [
+              311,
+              180
+            ],
+            "crop": [
+              185,
+              60,
+              350,
+              295
+            ],
+            "crop_garment": 0.725,
+            "crop_shared_with": [
+              "ralph-lauren-polo/Stiff sewn-on contrast woven collar",
+              "lacoste-polo/Sewn-on woven collar instead of soft knit collar"
+            ]
+          },
+          {
+            "feature": "Buttoned half-placket at the neck",
+            "component_id": "half-placket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              241,
+              212,
+              294,
+              387
+            ],
+            "marker": [
+              267,
+              368
+            ],
+            "crop": [
+              188,
+              186,
+              348,
+              413
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Broad hooped stripes instead of narrow Breton stripes",
+            "component_id": "hooped-stripes",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              407,
+              389,
+              684
+            ],
+            "marker": [
+              268,
+              454
+            ],
+            "crop": [
+              111,
+              322,
+              425,
+              769
+            ],
+            "crop_garment": 0.994
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of half-placket and rubber-buttons within 3% in view 0"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.7,
+      "usage": {
+        "prompt": 4340,
+        "output": 1597,
+        "thinking": 8126
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Broad hoops alternating navy and green across body and sleeves, following the hoop bands already in the drawing (shaded bands navy, plain bands green), even and regular, slightly faded. The woven collar white. The rib cuffs are tonal with the navy hoop they join: the same navy in a rib-knit texture. The half placket is white woven cotton, the same white as the collar. The shield badge on the chest is tonal with the green hoop it sits on: the same green with a faint stitched outline, plain, no letters. Rubber buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a navy body and white collar, then broad two-colour hoops: navy with green, gold or red."
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "best in white against the body colour"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "It looks better worn in than new."
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): editorial.keep: placket",
+        "quote": "a small white collar and placket front with rubber buttons",
+        "source": "rugby-shirt-ivystyle",
+        "title": "Sporting Life: The Rugby Shirt, A Prep Staple Latecomer",
+        "url": "https://www.ivy-style.com/sporting-life-the-rugby-shirt-a-prep-staple-latecomer.html"
+      }
+    ]
+  }
+}

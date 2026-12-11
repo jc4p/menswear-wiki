@@ -1,0 +1,716 @@
+{
+  "garment_id": "jungle-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "On the canvas shaft, replace the diagonal band with narrow vertical webbing reinforcement straps running straight down the side of the shaft from the top band to the leather foot. Remove the pull loop at the back of the shaft. Make the sole a Panama lug sole: widely spaced, angled cleats."
+  ],
+  "status": "approved",
+  "notes": "checked: tall canvas shaft on leather foot, vertical webbing straps + top band, plain toe, eyelet lacing, lugged direct-molded sole; removed invented back pull loop. Screened drain vents are on the inside arch so not visible in the outside profile/top view; sole lugs read more generic than true Panama pattern",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9785
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          59,
+          122,
+          653,
+          894
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          699,
+          94,
+          940,
+          896
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "local",
+        "reason": "olive woven fabric shaft panel between the black leather foot and top collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              331,
+              172,
+              635,
+              716
+            ],
+            "marker": [
+              476,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "marked": true,
+            "crop": [
+              166,
+              125,
+              828,
+              833
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "nylon-duck"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              875,
+              450,
+              907,
+              710
+            ],
+            "marker": [
+              891,
+              570
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              811,
+              492,
+              971,
+              663
+            ],
+            "crop_garment": 0.619,
+            "crop_shared_with": [
+              "nylon-duck"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "nylon-duck"
+        ]
+      },
+      {
+        "id": "nylon-duck",
+        "kind": "fabric",
+        "label": "Nylon duck",
+        "visible": true,
+        "status": "local",
+        "reason": "olive woven fabric shaft panel above the leather foot, visually identical to cotton duck in the drawing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              331,
+              172,
+              635,
+              716
+            ],
+            "marker": [
+              476,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "marked": true,
+            "crop": [
+              166,
+              125,
+              828,
+              833
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "cotton-duck-canvas"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              875,
+              450,
+              907,
+              710
+            ],
+            "marker": [
+              891,
+              570
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "marked": true,
+            "crop": [
+              811,
+              492,
+              971,
+              663
+            ],
+            "crop_garment": 0.619,
+            "crop_shared_with": [
+              "cotton-duck-canvas"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-duck-canvas"
+        ]
+      },
+      {
+        "id": "direct-molded-sole",
+        "kind": "construction",
+        "label": "Direct-molded sole",
+        "visible": true,
+        "status": "local",
+        "reason": "rubber sole molded straight onto the leather upper with a ribbed edge and no stitching",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              360,
+              764,
+              642,
+              878
+            ],
+            "marker": [
+              435,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              70,
+              758,
+              640,
+              836
+            ],
+            "refined": true,
+            "crop": [
+              360,
+              669,
+              637,
+              965
+            ],
+            "crop_garment": 0.63
+          }
+        ]
+      },
+      {
+        "id": "panama-sole",
+        "kind": "sole",
+        "label": "Panama sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick rubber sole with widely spaced angled cleats along the bottom",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              140,
+              790,
+              400,
+              879
+            ],
+            "marker": [
+              295,
+              850
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              69,
+              758,
+              642,
+              880
+            ],
+            "refined": true,
+            "crop": [
+              157,
+              717,
+              374,
+              948
+            ],
+            "crop_garment": 0.659
+          }
+        ]
+      },
+      {
+        "id": "lug-sole",
+        "kind": "sole",
+        "label": "Lug sole",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing specifically shows the Panama sole variant with widely spaced angled cleats",
+        "placements": []
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded leather toe box with no cap seam or decoration",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              80,
+              670,
+              275,
+              822
+            ],
+            "marker": [
+              158,
+              745
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              51,
+              611,
+              304,
+              881
+            ],
+            "crop_garment": 0.601
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              720,
+              122,
+              916,
+              392
+            ],
+            "marker": [
+              818,
+              250
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              678,
+              108,
+              958,
+              406
+            ],
+            "crop_garment": 0.647
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "long row of ten metal eyelets up each side of the front opening with no hooks",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              275,
+              202,
+              470,
+              670
+            ],
+            "marker": [
+              436,
+              448
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              274,
+              198,
+              472,
+              674
+            ],
+            "refined": true,
+            "crop": [
+              174,
+              239,
+              605,
+              699
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              722,
+              388,
+              906,
+              650
+            ],
+            "marker": [
+              816,
+              495
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              724,
+              386,
+              904,
+              654
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              349,
+              973,
+              689
+            ],
+            "crop_garment": 0.598,
+            "primary_reason": "anatomy close-up distinct from cotton-duck-canvas, direct-molded-sole, panama-sole, plain-toe, webbing-reinforcement-straps"
+          }
+        ]
+      },
+      {
+        "id": "webbing-reinforcement-straps",
+        "kind": "upper",
+        "label": "Webbing reinforcement straps",
+        "visible": true,
+        "status": "local",
+        "reason": "narrow ribbed webbing straps stitched vertically down the shaft sides and around the top edge",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              490,
+              244,
+              584,
+              658
+            ],
+            "marker": [
+              537,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              415,
+              320,
+              659,
+              580
+            ],
+            "crop_garment": 0.808
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              870,
+              620,
+              898,
+              725
+            ],
+            "marker": [
+              884,
+              662
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              803,
+              587,
+              963,
+              758
+            ],
+            "crop_garment": 0.637
+          }
+        ]
+      },
+      {
+        "id": "screened-drain-vents",
+        "kind": "detail",
+        "label": "Screened drain vents",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "inner arch side is not shown and no drain vents are drawn",
+        "placements": []
+      },
+      {
+        "id": "spike-protective-plate",
+        "kind": "detail",
+        "label": "Spike-protective plate",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "internal sole component not visible on the outside of the boot",
+        "placements": []
+      },
+      {
+        "id": "leather-foot-fabric-shaft",
+        "kind": "upper",
+        "label": "Leather foot, fabric shaft",
+        "visible": true,
+        "status": "local",
+        "reason": "Black leather foot and counter meeting the olive duck shaft on the side view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              270,
+              540,
+              640,
+              790
+            ],
+            "marker": [
+              520,
+              648
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              214,
+              412,
+              696,
+              925
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "desert-combat-boot",
+        "tells": []
+      },
+      {
+        "garment_id": "jump-boot",
+        "tells": [
+          {
+            "feature": "plain toe without a toe cap",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              720,
+              122,
+              916,
+              392
+            ],
+            "marker": [
+              818,
+              250
+            ],
+            "crop": [
+              678,
+              108,
+              958,
+              406
+            ],
+            "crop_garment": 0.647
+          },
+          {
+            "feature": "webbing reinforcement straps on the shaft",
+            "component_id": "webbing-reinforcement-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              490,
+              244,
+              584,
+              658
+            ],
+            "marker": [
+              537,
+              450
+            ],
+            "crop": [
+              415,
+              320,
+              659,
+              580
+            ],
+            "crop_garment": 0.808
+          },
+          {
+            "feature": "molded rubber lug sole",
+            "component_id": "panama-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              69,
+              758,
+              642,
+              880
+            ],
+            "marker": [
+              295,
+              850
+            ],
+            "crop": [
+              201,
+              657,
+              498,
+              974
+            ],
+            "crop_garment": 0.631,
+            "crop_shared_with": [
+              "desert-boot/lugged rubber sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "desert-boot",
+        "tells": [
+          {
+            "feature": "tall calf-high shaft",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              412,
+              134,
+              636,
+              668
+            ],
+            "marker": [
+              585,
+              340
+            ],
+            "crop": [
+              258,
+              97,
+              841,
+              718
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "feature": "long row of eyelets",
+            "component_id": "eyelet-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              274,
+              198,
+              472,
+              674
+            ],
+            "marker": [
+              436,
+              448
+            ],
+            "crop": [
+              171,
+              236,
+              609,
+              703
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "feature": "lugged rubber sole",
+            "component_id": "panama-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              69,
+              758,
+              642,
+              880
+            ],
+            "marker": [
+              295,
+              850
+            ],
+            "crop": [
+              201,
+              657,
+              498,
+              974
+            ],
+            "crop_garment": 0.631,
+            "crop_shared_with": [
+              "jump-boot/molded rubber lug sole"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 107.2,
+      "usage": {
+        "prompt": 4423,
+        "output": 1139,
+        "thinking": 15142
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Two-tone boot. The lower foot (toe, vamp and the heel counter panel wrapping the back) in black leather, matte or lightly polished. The tall fabric shaft above it in olive-green OG-107 nylon duck. The nylon webbing straps stitched down the side of the shaft and the band around the top are the same OG-107 olive green as the shaft, but must stay clearly legible: a slightly deeper value of that olive with a distinct woven-webbing texture and visible stitch lines, never a new hue. The eyelet facing takes the colour of the panel it belongs to: olive webbing, with the same webbing texture, where it runs up the canvas shaft; black leather where it sits over the black leather foot, in both the side and top views. The direct-molded lug sole is tonal with the black lower: the same black, in matte rubber, its lugs read through shading. Laces neutral dark grey cord, no green tint; eyelets as drawn, neutral metal.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "a black leather foot and an olive (later black) canvas or nylon shaft"
+      },
+      {
+        "field": "summary",
+        "quote": "Get the green shaft over the black foot"
+      },
+      {
+        "field": "variants[2].differences",
+        "quote": "olive-green OG-107 nylon duck shaft with wider nylon webbing straps down the sides"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Green over black is the one to buy."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Leave the leather matte or lightly polished"
+      },
+      {
+        "field": "coloursrc:csa-olivedrab-jungle",
+        "quote": "The last nomenclature for Jungle Boots was Boot, Hot Weather, Type I, Black, Hot-Wet and allowed for both OG107 green and black for the nylon sections of the upper.",
+        "source": "csa-olivedrab-jungle",
+        "title": "Jungle Boots",
+        "url": "https://olive-drab.com/od_soldiers_gear_jungle_boots.php"
+      },
+      {
+        "field": "coloursrc:csa-molloy-785",
+        "quote": "These boots are made from olive drab nylon and black leather.",
+        "source": "csa-molloy-785",
+        "title": "Military Jungle Boot (Barbara H. Hagan School of Nursing Historical Collection)",
+        "url": "https://digitalcommons.molloy.edu/nur_hagan/785"
+      }
+    ]
+  }
+}

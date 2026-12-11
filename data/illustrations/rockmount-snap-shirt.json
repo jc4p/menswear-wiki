@@ -1,0 +1,739 @@
+{
+  "garment_id": "rockmount-snap-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: point collar, snap front, pointed western yokes front and back, 2 chest pockets with sawtooth snap flaps, multi-snap cuffs (3), shirttail hem.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9967
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          53,
+          66,
+          478,
+          934
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          521,
+          66,
+          946,
+          934
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt collar with sharp pointed tips on a collar stand.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              205,
+              81,
+              326,
+              247
+            ],
+            "marker": [
+              295,
+              170
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              206,
+              82,
+              326,
+              245
+            ],
+            "refined": true,
+            "crop": [
+              186,
+              50,
+              346,
+              278
+            ],
+            "crop_garment": 0.751,
+            "crop_shared_with": [
+              "unlined"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              673,
+              81,
+              795,
+              145
+            ],
+            "marker": [
+              734,
+              112
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              674,
+              82,
+              793,
+              144
+            ],
+            "refined": true,
+            "crop": [
+              654,
+              15,
+              814,
+              243
+            ],
+            "crop_garment": 0.599
+          }
+        ]
+      },
+      {
+        "id": "snap-front",
+        "kind": "closure",
+        "label": "Snap front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center front placket closed by a vertical row of seven snaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              184,
+              277,
+              892
+            ],
+            "marker": [
+              266,
+              567
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              422,
+              346,
+              650
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "sawtooth-pocket",
+        "kind": "pocket",
+        "label": "Sawtooth pocket flap",
+        "visible": true,
+        "status": "local",
+        "reason": "Paired chest pockets with M-shaped pointed sawtooth flaps and two snaps each.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              350,
+              236,
+              508
+            ],
+            "marker": [
+              200,
+              380
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              120,
+              315,
+              280,
+              543
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows sawtooth pocket flaps rather than standard straight or single-point chest flaps.",
+        "placements": []
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": true,
+        "status": "global",
+        "reason": "Single-layer shell fabric visible at the interior back neck and inner hem with no lining.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              233,
+              128,
+              298,
+              184
+            ],
+            "marker": [
+              266,
+              155
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              41,
+              346,
+              269
+            ],
+            "crop_garment": 0.711,
+            "crop_shared_with": [
+              "point-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Coloured drawing depicts washed blue workwear cloth rather than smooth dress-shirt poplin.",
+        "placements": []
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell chambray / denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              540,
+              380,
+              740
+            ],
+            "marker": [
+              335,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              244,
+              510,
+              426,
+              770
+            ],
+            "crop_garment": 0.933,
+            "crop_shared_with": [
+              "chambray"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "chambray"
+        ]
+      },
+      {
+        "id": "chambray",
+        "kind": "fabric",
+        "label": "Chambray",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell chambray / denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              540,
+              380,
+              740
+            ],
+            "marker": [
+              335,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              244,
+              510,
+              426,
+              770
+            ],
+            "crop_garment": 0.933,
+            "crop_shared_with": [
+              "denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "denim"
+        ]
+      },
+      {
+        "id": "rayon",
+        "kind": "fabric",
+        "label": "Rayon",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows structured cotton cloth rather than smooth drapey rayon.",
+        "placements": []
+      },
+      {
+        "id": "shotgun-cuff",
+        "kind": "cuff",
+        "label": "Multi-snap cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Long deep barrel cuffs closed by a vertical row of three snaps shown clearly on the back view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              62,
+              792,
+              120,
+              892
+            ],
+            "marker": [
+              91,
+              842
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              40,
+              695,
+              200,
+              923
+            ],
+            "crop_garment": 0.596
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              880,
+              793,
+              937,
+              892
+            ],
+            "marker": [
+              896,
+              842
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              800,
+              695,
+              960,
+              923
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Deeply curved front and back hem rising at the side seams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              825,
+              391,
+              918
+            ],
+            "marker": [
+              220,
+              885
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              752,
+              352,
+              994
+            ],
+            "crop_garment": 0.657
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              825,
+              859,
+              918
+            ],
+            "marker": [
+              734,
+              906
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              649,
+              752,
+              819,
+              994
+            ],
+            "crop_garment": 0.657
+          }
+        ]
+      },
+      {
+        "id": "western-yoke",
+        "kind": "detail",
+        "label": "Western yoke",
+        "visible": true,
+        "status": "local",
+        "reason": "Pointed shaped yokes across both front shoulders and a single-point yoke across the upper back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              127,
+              135,
+              225,
+              286
+            ],
+            "marker": [
+              175,
+              235
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              127,
+              134,
+              225,
+              285
+            ],
+            "refined": true,
+            "crop": [
+              96,
+              97,
+              256,
+              324
+            ],
+            "crop_garment": 0.698
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              595,
+              134,
+              873,
+              309
+            ],
+            "marker": [
+              734,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              594,
+              134,
+              873,
+              309
+            ],
+            "refined": true,
+            "crop": [
+              574,
+              0,
+              894,
+              455
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "pearl-snaps",
+        "kind": "detail",
+        "label": "Pearl snaps",
+        "visible": true,
+        "status": "local",
+        "reason": "Round pearly-centered metal-rimmed snap fasteners on the placket, pocket flaps, gauntlet plackets, and cuffs.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              275,
+              272,
+              291
+            ],
+            "marker": [
+              266,
+              283
+            ],
+            "primary": true,
+            "count_in_view": 11,
+            "crop": [
+              186,
+              169,
+              346,
+              397
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              901,
+              740,
+              913,
+              756
+            ],
+            "marker": [
+              907,
+              748
+            ],
+            "primary": false,
+            "count_in_view": 8,
+            "crop": [
+              822,
+              634,
+              982,
+              862
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "big-yank-work-shirt",
+        "tells": [
+          {
+            "feature": "pointed front western yoke",
+            "component_id": "western-yoke",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              127,
+              134,
+              225,
+              285
+            ],
+            "marker": [
+              175,
+              235
+            ],
+            "crop": [
+              96,
+              96,
+              256,
+              323
+            ],
+            "crop_garment": 0.695
+          },
+          {
+            "feature": "snap front closure",
+            "component_id": "snap-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              254,
+              184,
+              277,
+              892
+            ],
+            "marker": [
+              266,
+              567
+            ],
+            "crop": [
+              186,
+              422,
+              346,
+              650
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "sawtooth chest pocket flaps",
+            "component_id": "sawtooth-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              165,
+              350,
+              236,
+              508
+            ],
+            "marker": [
+              200,
+              380
+            ],
+            "crop": [
+              120,
+              315,
+              280,
+              543
+            ],
+            "crop_garment": 0.997
+          }
+        ]
+      },
+      {
+        "garment_id": "bowling-shirt",
+        "tells": [
+          {
+            "feature": "point collar on a stand",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              82,
+              326,
+              245
+            ],
+            "marker": [
+              295,
+              170
+            ],
+            "crop": [
+              186,
+              50,
+              346,
+              277
+            ],
+            "crop_garment": 0.75
+          },
+          {
+            "feature": "curved shirttail hem",
+            "component_id": "shirttail-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              825,
+              391,
+              918
+            ],
+            "marker": [
+              220,
+              885
+            ],
+            "crop": [
+              182,
+              752,
+              352,
+              994
+            ],
+            "crop_garment": 0.657
+          },
+          {
+            "feature": "long multi-snap cuffs",
+            "component_id": "shotgun-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              880,
+              793,
+              937,
+              892
+            ],
+            "marker": [
+              896,
+              842
+            ],
+            "crop": [
+              800,
+              695,
+              960,
+              923
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 78.4,
+      "usage": {
+        "prompt": 4473,
+        "output": 1464,
+        "thinking": 10219
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Faded blue denim over the whole shirt: body, sleeves, collar, front and back pointed yokes, sawtooth pocket flaps and pockets, placket and long cuffs all the same faded blue. All snaps pearl: pale pearly white.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "The best starting point is faded blue denim or chambray with pearl snaps"
+      },
+      {
+        "field": "editorial.fine_to_change[1]",
+        "quote": "pearl reads Western"
+      }
+    ]
+  }
+}

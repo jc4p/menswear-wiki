@@ -1,0 +1,430 @@
+{
+  "garment_id": "seersucker-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw only the jacket, front view and back view side by side, no trousers. Draw the classic version: single-breasted two-button front (top button fastened), notched lapels of medium width, a straight welt breast pocket, two flap hip pockets, a single centre vent at the back hem, soft natural shoulders, three small buttons at each cuff. Show the seersucker as fine vertical stripe lines.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: jacket only; SB 2-button notch lapels; welt breast pocket; 2 flap hip pockets; centre vent; 3 cuff buttons; stripe hatch for seersucker. Drew the 2-button version, not 3-roll-2/patch pockets.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          71,
+          50,
+          493,
+          951
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          50,
+          926,
+          950
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "two-button-front",
+        "kind": "closure",
+        "label": "Two-button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Single-breasted front with two buttons and the top button fastened",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              264,
+              538,
+              301,
+              695
+            ],
+            "marker": [
+              283,
+              555
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              202,
+              503,
+              362,
+              730
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "three-roll-two",
+        "kind": "closure",
+        "label": "3-roll-2 front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a standard two-button front rather than a 3-roll-2 closure",
+        "placements": []
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal jetted hip pockets with rectangular flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              339,
+              653,
+              405,
+              722
+            ],
+            "marker": [
+              372,
+              687
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              292,
+              574,
+              452,
+              801
+            ],
+            "crop_garment": 0.93
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Hip pockets are flap pockets rather than open patch pockets",
+        "placements": []
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Straight stitched welt pocket on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              321,
+              326,
+              384,
+              369
+            ],
+            "marker": [
+              353,
+              348
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              272,
+              234,
+              432,
+              461
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior front opening shows a plain solid beige lining rather than unlined shell fabric",
+        "placements": []
+      },
+      {
+        "id": "seersucker",
+        "kind": "fabric",
+        "label": "Seersucker",
+        "visible": true,
+        "status": "global",
+        "reason": "Fine vertical blue-and-white seersucker stripes across the entire jacket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              415,
+              386,
+              570
+            ],
+            "marker": [
+              347,
+              492
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              267,
+              379,
+              427,
+              606
+            ],
+            "crop_garment": 0.971
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Medium-width lapels meeting the collar at a clear V-shaped notch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              271,
+              154,
+              364,
+              535
+            ],
+            "marker": [
+              336,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              274,
+              68,
+              363,
+              526
+            ],
+            "refined": true,
+            "crop": [
+              197,
+              133,
+              438,
+              477
+            ],
+            "crop_garment": 0.975
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Single vertical slit up the middle of the back hem with angled tack stitching",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              696,
+              690,
+              724,
+              934
+            ],
+            "marker": [
+              717,
+              812
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              630,
+              698,
+              790,
+              926
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "Soft gently sloping shoulders with minimal padding following the natural line",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              112,
+              218,
+              238
+            ],
+            "marker": [
+              162,
+              162
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              95,
+              68,
+              255,
+              296
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              558,
+              113,
+              654,
+              238
+            ],
+            "marker": [
+              598,
+              162
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              531,
+              69,
+              691,
+              297
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "unstructured-construction",
+        "kind": "construction",
+        "label": "Unstructured construction",
+        "visible": true,
+        "status": "global",
+        "reason": "Soft relaxed drape through the shoulders, chest, and sleeves without rigid padding",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              345,
+              135,
+              428,
+              310
+            ],
+            "marker": [
+              385,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              306,
+              109,
+              466,
+              336
+            ],
+            "crop_garment": 0.736
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "boating-blazer",
+        "tells": [
+          {
+            "feature": "narrow vertical stripes",
+            "component_id": "seersucker",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              415,
+              386,
+              570
+            ],
+            "marker": [
+              347,
+              492
+            ],
+            "crop": [
+              267,
+              379,
+              427,
+              606
+            ],
+            "crop_garment": 0.971
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 66.0,
+      "usage": {
+        "prompt": 4309,
+        "output": 868,
+        "thinking": 8499
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Cotton seersucker jacket in narrow alternating blue and white stripes, following the fine stripe lines already in the drawing on body, sleeves, lapels, collar, pockets and back, kept even and regular. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a narrow blue or grey stripe"
+      },
+      {
+        "field": "summary",
+        "quote": "usually blue, grey or tan on white"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "blue-and-white is now the default"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A narrow stripe"
+      }
+    ]
+  }
+}

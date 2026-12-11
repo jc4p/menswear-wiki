@@ -1,0 +1,520 @@
+{
+  "garment_id": "ammo-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: ankle height, straight cap toe, open lacing with 7 eyelet pairs, leather sole with hobnail studs, iron toe and heel plates, no logos. Pebble grain not rendered (flat style).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          53,
+          237,
+          629,
+          765
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          674,
+          88,
+          919,
+          913
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "pebble-grain-leather",
+        "kind": "fabric",
+        "label": "Pebble-grain leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Textured leather upper visible across the quarters and vamp, with the toe cap polished smooth.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              455,
+              365,
+              575,
+              515
+            ],
+            "marker": [
+              515,
+              440
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              424,
+              342,
+              606,
+              538
+            ],
+            "crop_garment": 0.948
+          }
+        ]
+      },
+      {
+        "id": "hobnail-sole",
+        "kind": "sole",
+        "label": "Hobnailed sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Stacked leather sole with protruding hobnail studs along the forefoot and riveted metal plates at toe and heel.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              165,
+              695,
+              340,
+              754
+            ],
+            "marker": [
+              250,
+              732
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              63,
+              630,
+              620,
+              753
+            ],
+            "refined": true,
+            "crop": [
+              170,
+              639,
+              330,
+              810
+            ],
+            "crop_garment": 0.61
+          }
+        ]
+      },
+      {
+        "id": "cap-toe",
+        "kind": "toe",
+        "label": "Cap toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Separate leather toe piece double-stitched straight across the toe box.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              79,
+              561,
+              201,
+              694
+            ],
+            "marker": [
+              140,
+              618
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              59,
+              541,
+              221,
+              714
+            ],
+            "crop_garment": 0.724
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              698,
+              118,
+              886,
+              301
+            ],
+            "marker": [
+              792,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              670,
+              79,
+              914,
+              340
+            ],
+            "crop_garment": 0.633
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Derby-style eyestay panels stitched on top of the vamp with open flaps at the throat.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              254,
+              495,
+              342,
+              618
+            ],
+            "marker": [
+              298,
+              572
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              262,
+              284,
+              458,
+              614
+            ],
+            "refined": true,
+            "crop": [
+              218,
+              471,
+              378,
+              642
+            ],
+            "crop_garment": 0.831
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              704,
+              384,
+              874,
+              452
+            ],
+            "marker": [
+              720,
+              412
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              705,
+              386,
+              882,
+              668
+            ],
+            "refined": true,
+            "crop": [
+              690,
+              330,
+              856,
+              506
+            ],
+            "crop_garment": 0.96
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Plain row of metal eyelets running all the way up the shaft with no speed hooks.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              271,
+              308,
+              444,
+              551
+            ],
+            "marker": [
+              408,
+              402
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              272,
+              308,
+              444,
+              550
+            ],
+            "refined": true,
+            "crop": [
+              209,
+              272,
+              506,
+              587
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              732,
+              408,
+              845,
+              657
+            ],
+            "marker": [
+              834,
+              504
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              733,
+              408,
+              843,
+              656
+            ],
+            "refined": true,
+            "crop": [
+              640,
+              376,
+              934,
+              689
+            ],
+            "crop_garment": 0.65
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "dms-boot",
+        "tells": [
+          {
+            "feature": "leather sole studded with iron hobnails",
+            "component_id": "hobnail-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              95,
+              665,
+              474,
+              753
+            ],
+            "marker": [
+              250,
+              732
+            ],
+            "crop": [
+              182,
+              595,
+              396,
+              823
+            ],
+            "crop_garment": 0.634,
+            "crop_shared_with": [
+              "dr-martens-1460/leather sole studded with iron hobnails"
+            ]
+          },
+          {
+            "feature": "iron toe plate",
+            "component_id": "hobnail-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              63,
+              630,
+              104,
+              704
+            ],
+            "marker": [
+              82,
+              668
+            ],
+            "crop": [
+              31,
+              575,
+              191,
+              745
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "dr-martens-1460/iron toe plate"
+            ]
+          },
+          {
+            "feature": "iron heel plate",
+            "component_id": "hobnail-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              558,
+              704,
+              619,
+              746
+            ],
+            "marker": [
+              588,
+              728
+            ],
+            "crop": [
+              494,
+              616,
+              654,
+              787
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "dr-martens-1460/iron heel plate"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "dr-martens-1460",
+        "tells": [
+          {
+            "feature": "leather sole studded with iron hobnails",
+            "component_id": "hobnail-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              95,
+              665,
+              474,
+              753
+            ],
+            "marker": [
+              250,
+              732
+            ],
+            "crop": [
+              182,
+              595,
+              396,
+              823
+            ],
+            "crop_garment": 0.634,
+            "crop_shared_with": [
+              "dms-boot/leather sole studded with iron hobnails"
+            ]
+          },
+          {
+            "feature": "iron toe plate",
+            "component_id": "hobnail-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              63,
+              630,
+              104,
+              704
+            ],
+            "marker": [
+              82,
+              668
+            ],
+            "crop": [
+              31,
+              575,
+              191,
+              745
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "dms-boot/iron toe plate"
+            ]
+          },
+          {
+            "feature": "iron heel plate",
+            "component_id": "hobnail-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              558,
+              704,
+              619,
+              746
+            ],
+            "marker": [
+              588,
+              728
+            ],
+            "crop": [
+              494,
+              616,
+              654,
+              787
+            ],
+            "crop_garment": 0.583,
+            "crop_shared_with": [
+              "dms-boot/iron heel plate"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 76.1,
+      "usage": {
+        "prompt": 4069,
+        "output": 1525,
+        "thinking": 9138
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black pebble-grain leather on the vamp, quarters and shaft, left matte. The separate toe cap and the heel counter in smooth black leather, the toe cap polished to a high shine against the matte grain. Leather sole edge and heel stack in natural leather tone. The hobnails and the toe and heel plates on the sole in dull iron grey. Laces and eyelets as drawn, neutral. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black pebble-grain and a smooth toe cap."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Polish the cap hard and leave the grain matte"
+      },
+      {
+        "field": "variants[2].differences",
+        "quote": "black leather from the factory, smooth toe cap and heel counter, pebble-grained vamp and quarters, iron toe and heel plates"
+      },
+      {
+        "field": "summary",
+        "quote": "a hobnailed leather sole and iron plates at heel and toe"
+      },
+      {
+        "field": "origin.text",
+        "quote": "an iron-studded leather sole"
+      }
+    ]
+  }
+}

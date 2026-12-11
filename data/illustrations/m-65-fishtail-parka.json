@@ -1,0 +1,757 @@
+{
+  "garment_id": "m-65-fishtail-parka",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the small rectangular tabs on the sleeve cuffs so the cuffs are plain bands like in the front view."
+  ],
+  "status": "approved",
+  "notes": "checked: stand collar, detachable fur-ruffed hood, CF zip under snap storm flap, 2 snap-flap slit pockets, waist drawcord, fishtail split back hem with drawcords; removed invented cuff tabs",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9959
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          63,
+          33,
+          479,
+          972
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          521,
+          79,
+          936,
+          980
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Upright band collar visible at the neck inside the hood in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              225,
+              103,
+              317,
+              223
+            ],
+            "marker": [
+              242,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              226,
+              104,
+              316,
+              223
+            ],
+            "refined": true,
+            "crop": [
+              191,
+              52,
+              351,
+              279
+            ],
+            "crop_garment": 0.943
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              685,
+              94,
+              771,
+              132
+            ],
+            "marker": [
+              728,
+              114
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              685,
+              95,
+              771,
+              134
+            ],
+            "refined": true,
+            "crop": [
+              648,
+              21,
+              808,
+              248
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Concealed behind the closed front snap storm flap.",
+        "placements": []
+      },
+      {
+        "id": "snap-storm-flap",
+        "kind": "closure",
+        "label": "Snap storm flap",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical front placket with six visible snap fasteners covering the center closure.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              158,
+              287,
+              873
+            ],
+            "marker": [
+              271,
+              415
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              191,
+              374,
+              351,
+              602
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "snap-flap-slit-pocket",
+        "kind": "pocket",
+        "label": "Snap-flap slit pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled lower front slit pockets covered by snap-fastened flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              169,
+              575,
+              214,
+              722
+            ],
+            "marker": [
+              192,
+              648
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              112,
+              535,
+              272,
+              762
+            ],
+            "crop_garment": 0.89
+          }
+        ]
+      },
+      {
+        "id": "button-in-liner",
+        "kind": "lining",
+        "label": "Button-in liner",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Garment is drawn closed so the removable interior liner is not shown.",
+        "placements": []
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Garment is drawn closed so no quilted interior lining is visible.",
+        "placements": []
+      },
+      {
+        "id": "nyco-oxford",
+        "kind": "fabric",
+        "label": "Nylon-cotton oxford",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte olive shell cloth forming the entire outer parka body and sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              280,
+              248,
+              480
+            ],
+            "marker": [
+              212,
+              380
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              120,
+              250,
+              303,
+              510
+            ],
+            "crop_garment": 0.957
+          }
+        ]
+      },
+      {
+        "id": "fishtail-hem",
+        "kind": "hem",
+        "label": "Fishtail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Elongated split back hem with pointed tails and drawstrings, seen fully from behind and peeking below the front hem.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              798,
+              848,
+              965
+            ],
+            "marker": [
+              685,
+              885
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              617,
+              696,
+              831,
+              1000
+            ],
+            "crop_garment": 0.659
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              154,
+              858,
+              389,
+              958
+            ],
+            "marker": [
+              220,
+              890
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              191,
+              772,
+              351,
+              1000
+            ],
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "drawcord-hem"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Drawstrings at the bottom of the fishtail hem, tied round each thigh.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              895,
+              300,
+              960
+            ],
+            "marker": [
+              256,
+              925
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              772,
+              350,
+              1000
+            ],
+            "marked": true,
+            "crop_garment": 0.585,
+            "crop_shared_with": [
+              "fishtail-hem"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              703,
+              900,
+              753,
+              965
+            ],
+            "marker": [
+              728,
+              935
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              648,
+              771,
+              808,
+              998
+            ],
+            "marked": true,
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "detachable-ruff-hood",
+        "kind": "detail",
+        "label": "Detachable fur-ruffed hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Separate fur-trimmed hood with front snap tabs and drawcords mounted over the stand collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              49,
+              364,
+              299
+            ],
+            "marker": [
+              271,
+              75
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              151,
+              4,
+              392,
+              346
+            ],
+            "crop_garment": 0.7
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              640,
+              114,
+              816,
+              287
+            ],
+            "marker": [
+              728,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              614,
+              41,
+              842,
+              366
+            ],
+            "crop_garment": 0.703,
+            "primary_reason": "anatomy close-up distinct from stand-collar, snap-storm-flap, snap-flap-slit-pocket, fishtail-hem"
+          }
+        ]
+      },
+      {
+        "id": "drawcord-waist",
+        "kind": "waistband",
+        "label": "Drawcord waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched waist drawcord channel across front and back, with the two cord ends hanging from front eyelets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              228,
+              530,
+              315,
+              655
+            ],
+            "marker": [
+              240,
+              548
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              190,
+              475,
+              350,
+              705
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              621,
+              530,
+              833,
+              562
+            ],
+            "marker": [
+              728,
+              546
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              648,
+              430,
+              808,
+              660
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-51-fishtail-parka",
+        "tells": [
+          {
+            "feature": "Upright stand collar separate from the hood rather than a shell-integrated hood",
+            "component_id": "stand-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              226,
+              104,
+              316,
+              223
+            ],
+            "marker": [
+              242,
+              185
+            ],
+            "crop": [
+              191,
+              52,
+              351,
+              280
+            ],
+            "crop_garment": 0.944,
+            "crop_shared_with": [
+              "n-3b-parka/Stand collar beneath the detachable hood"
+            ]
+          },
+          {
+            "feature": "Separate fur-ruffed hood fastened onto the collar",
+            "component_id": "detachable-ruff-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              49,
+              364,
+              299
+            ],
+            "marker": [
+              271,
+              75
+            ],
+            "crop": [
+              151,
+              4,
+              392,
+              346
+            ],
+            "crop_garment": 0.7,
+            "crop_shared_with": [
+              "n-3b-parka/Separate hood fastened onto a stand collar rather than a fixed snorkel hood",
+              "m-65-field-jacket/Detachable fur-ruffed hood mounted to the collar rather than a concealed collar hood"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "n-3b-parka",
+        "tells": [
+          {
+            "feature": "Separate hood fastened onto a stand collar rather than a fixed snorkel hood",
+            "component_id": "detachable-ruff-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              49,
+              364,
+              299
+            ],
+            "marker": [
+              271,
+              75
+            ],
+            "crop": [
+              151,
+              4,
+              392,
+              346
+            ],
+            "crop_garment": 0.7,
+            "crop_shared_with": [
+              "m-51-fishtail-parka/Separate fur-ruffed hood fastened onto the collar",
+              "m-65-field-jacket/Detachable fur-ruffed hood mounted to the collar rather than a concealed collar hood"
+            ]
+          },
+          {
+            "feature": "Stand collar beneath the detachable hood",
+            "component_id": "stand-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              226,
+              104,
+              316,
+              223
+            ],
+            "marker": [
+              242,
+              185
+            ],
+            "crop": [
+              191,
+              52,
+              351,
+              280
+            ],
+            "crop_garment": 0.944,
+            "crop_shared_with": [
+              "m-51-fishtail-parka/Upright stand collar separate from the hood rather than a shell-integrated hood"
+            ]
+          },
+          {
+            "feature": "Split fishtail back hem with drawcords",
+            "component_id": "fishtail-hem",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              798,
+              848,
+              965
+            ],
+            "marker": [
+              685,
+              885
+            ],
+            "crop": [
+              617,
+              696,
+              831,
+              1000
+            ],
+            "crop_garment": 0.659,
+            "crop_shared_with": [
+              "m-65-field-jacket/Three-quarter length silhouette ending in a split fishtail back hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-field-jacket",
+        "tells": [
+          {
+            "feature": "Three-quarter length silhouette ending in a split fishtail back hem",
+            "component_id": "fishtail-hem",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              798,
+              848,
+              965
+            ],
+            "marker": [
+              685,
+              885
+            ],
+            "crop": [
+              617,
+              696,
+              831,
+              1000
+            ],
+            "crop_garment": 0.659,
+            "crop_shared_with": [
+              "n-3b-parka/Split fishtail back hem with drawcords"
+            ]
+          },
+          {
+            "feature": "Detachable fur-ruffed hood mounted to the collar rather than a concealed collar hood",
+            "component_id": "detachable-ruff-hood",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              49,
+              364,
+              299
+            ],
+            "marker": [
+              271,
+              75
+            ],
+            "crop": [
+              151,
+              4,
+              392,
+              346
+            ],
+            "crop_garment": 0.7,
+            "crop_shared_with": [
+              "m-51-fishtail-parka/Separate fur-ruffed hood fastened onto the collar",
+              "n-3b-parka/Separate hood fastened onto a stand collar rather than a fixed snorkel hood"
+            ]
+          },
+          {
+            "feature": "Two angled snap-flap slit pockets without the field coat's four-pocket layout",
+            "component_id": "snap-flap-slit-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              169,
+              575,
+              214,
+              722
+            ],
+            "marker": [
+              192,
+              648
+            ],
+            "crop": [
+              112,
+              535,
+              272,
+              762
+            ],
+            "crop_garment": 0.89
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 60.0,
+      "usage": {
+        "prompt": 4402,
+        "output": 1440,
+        "thinking": 7394
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Faded olive cotton-nylon over the whole parka: body, sleeves, stand collar, outside of the hood, storm flap, pocket flaps and the fishtail. The synthetic fur ruff around the hood is natural white: soft off-white tufts with light grey shading, clearly paler than the olive shell. The inside of the hood is olive green wool-and-nylon flannel, soft and matte. The liner showing at the front hem under the fishtail is olive green quilted nylon with olive green bound edges, its quilting read through shading. Snaps, zip pullers and drawcords as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with faded olive"
+      },
+      {
+        "field": "summary",
+        "quote": "in olive cotton-nylon"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Hoods have synthetic fur ruffs"
+      },
+      {
+        "field": "coloursrc:csa-mil-h-43555d",
+        "quote": "The synthetic fur for the ruff shall conform to class 2 of MIL-C-43824, except that the color shall be natural white and the colorfastness requirements are not applicable.",
+        "source": "csa-mil-h-43555d",
+        "title": "MIL-H-43555D, Hood, Extreme Cold Weather Clothing System (ECWCS) with Synthetic Fur Ruff, OG-107 (30 March 1988)",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-H/MIL-H-43555D_49249/"
+      },
+      {
+        "field": "coloursrc:csa-mil-h-43555d",
+        "quote": "The lining for the hood and skirt shall be a 16 ounce wool and nylon flannel conforming to MIL-C-11065. Dyed seconds, provided that their shade closely approximates OG-108, may be used for the hood and skirt lining.",
+        "source": "csa-mil-h-43555d",
+        "title": "MIL-H-43555D, Hood, Extreme Cold Weather Clothing System (ECWCS) with Synthetic Fur Ruff, OG-107 (30 March 1988)",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-H/MIL-H-43555D_49249/"
+      },
+      {
+        "field": "coloursrc:csa-tm-10-8400-201-23-240",
+        "quote": "The extreme cold weather parka liner is an olive green",
+        "source": "csa-tm-10-8400-201-23-240",
+        "title": "TM 10-8400-201-23 (FM 10-16), General Fabric Repair, ch. 12-3 Identification and description",
+        "url": "https://clothingandindividualequipment.tpub.com/TM-10-8400-201-23/css/TM-10-8400-201-23_240.htm"
+      },
+      {
+        "field": "coloursrc:csa-mil-l-43466c",
+        "quote": "The nylon oxford material for facings, neck buttonhole reinforcements, and bias binding shall be 3-ounce, Olive Green 106, conforming to type I, class 2 of MIL-C-508, except the colorfastness requirement for wet-dry cleaning shall not apply.",
+        "source": "csa-mil-l-43466c",
+        "title": "MIL-L-43466C, Liner, Extreme Cold Weather, Parka (22 June 1981)",
+        "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-L/MIL-L-43466C_49262/"
+      }
+    ]
+  }
+}

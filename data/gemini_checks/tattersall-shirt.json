@@ -1,0 +1,69 @@
+{
+  "garment_id": "tattersall-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:12:18+00:00",
+  "seconds": 74.4,
+  "usage": {
+    "prompt": 1026,
+    "output": 2627,
+    "thinking": 5012
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "The Oxford Dictionary of National Biography confirms that Richard Tattersall, former stud-groom to the 2nd Duke of Kingston, leased premises at Hyde Park Corner in 1766 to establish his horse auction house, and the Museum at FIT and Oxford English Dictionary link the check to horse blankets used there, with the OED dating textile and costume senses of 'Tattersall' to the 1890s. However, no museum, archival, or historical textile source corroborates the claim that Lancashire weavers adapted it into cotton twill shirting for farm workers and estate hands; that narrative appears only in modern retailer copy.",
+      "suggested_text": "The pattern takes its name from Tattersall's, the horse auction house that Richard Tattersall—a former stud-groom to the 2nd Duke of Kingston—opened at Hyde Park Corner in 1766. Named after the checked woolen horse blankets used at the market, the pattern entered clothing and textile terminology by the 1890s, appearing on riding waistcoats (still its formal equestrian use) and country shirts. Modern outfitters often claim Lancashire weavers first produced it in cotton twill for farm workers and estate hands before gentlemen adopted it, though no independent historical source documents that step; no single maker is credited with the first shirt.",
+      "evidence": [
+        {
+          "title": "Tattersall family (per. c. 1765–c. 1940), bloodstock auctioneers — Oxford Dictionary of National Biography",
+          "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-64817?p=emailAEhibR3Eco.as&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-64817",
+          "kind": "book",
+          "says": "Richard Tattersall served as stud-groom to Evelyn Pierrepont, 2nd Duke of Kingston, and in 1766 purchased a 99-year lease at Hyde Park Corner from Lord Grosvenor to set up as a horse and hound auctioneer."
+        },
+        {
+          "title": "Tattersall, n. (& adj.) — Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/tattersall_n",
+          "kind": "book",
+          "says": "Dates the betting sense of Tattersall to the 1830s and the costume and textiles senses to the 1890s."
+        },
+        {
+          "title": "The Tailor's Art: Menswear Fabrics — A Glossary (Museum at FIT)",
+          "url": "https://sites.fitnyc.edu/depts/museum/TailorsArt/MenswearFabricsGlossary.htm",
+          "kind": "museum",
+          "says": "Defines tattersall as a smaller-scale regularly spaced plaid of dark lines in two colors on a light ground, named for the London horse market where horse blankets with this design were used."
+        }
+      ]
+    },
+    {
+      "field": "variants[0] English country shirt (cotton twill, point collar)",
+      "verdict": "disputed",
+      "finding": "The claim conflates English country outfitters with Jermyn Street dress shirtmakers: country outfitters such as Cordings cut their tattersalls in cotton twill (or brushed cotton) with a roomy body, long tails, and a single chest pocket, whereas traditional Jermyn Street makers (e.g., Turnbull & Asser) also use poplin, favor spread or point collars, and as Bernhard Roetzel notes in Gentleman, traditionally omit the chest pocket. Check scales ranging from micro-tattersalls to larger checks are well attested by Jermyn Street makers and Permanent Style.",
+      "suggested_text": "The English country outfitter version—exemplified by Cordings—uses cotton twill (or brushed cotton), a point or spread collar meant for a tie, a single chest pocket, long tails, and a roomy body for movement in the field. Jermyn Street shirtmakers also offer tattersalls in poplin as well as twill, typically with a spread or cutaway collar and often without a chest pocket. Checks run from fine 'micro' tattersalls to bold multi-color overchecks.",
+      "evidence": [
+        {
+          "title": "Gentleman: A Timeless Guide to Fashion — Bernhard Roetzel",
+          "url": "https://www.scribd.com/document/1075751879/OceanofPDF-com-Gentleman-a-Timeless-Guide-to-Fashion-Bernhard-Roetzel",
+          "kind": "book",
+          "says": "Notes that traditional English dress shirts do not have breast pockets and typically pair with Kent (point) or cutaway collars."
+        },
+        {
+          "title": "Check mate! A guide to checked shirt patterns — Permanent Style",
+          "url": "https://www.permanentstyle.com/2021/01/check-mate-a-guide-to-checked-shirt-patterns.html",
+          "kind": "writeup",
+          "says": "Describes the tattersall check as a thin-lined, multi-colored check on a white or yellow ground, commonly used on British country shirts."
+        },
+        {
+          "title": "Navy Micro-Tattersall Check Shirt — Turnbull & Asser",
+          "url": "https://turnbullandasser.com/products/navy-micro-tattersall-check-shirt-with-contrast-ta-collar-and-cuffs",
+          "kind": "maker",
+          "says": "Jermyn Street shirtmaker offering micro-tattersall check shirts with its signature spread collar."
+        }
+      ]
+    }
+  ]
+}

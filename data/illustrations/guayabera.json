@@ -1,0 +1,767 @@
+{
+  "garment_id": "guayabera",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Change all four front pockets to flapless patch pockets: remove the pointed flaps, put a single small button at the top centre of each pocket, and continue the vertical pleat lines down through each pocket so they line up with the body pleats. Also remove the grey shading and the small hanging loop inside the neck."
+  ],
+  "status": "approved",
+  "notes": "checked: camp collar with loop, CF buttons, four flapless pleated patch pockets with one top button each, 2 front / 3 back alforzas, pointed western back yoke, buttoned side vents, button cuffs, straight hem",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9966
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          25,
+          86,
+          494,
+          914
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          86,
+          976,
+          914
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Garment has a flat open camp collar rather than a standing point collar.",
+        "placements": []
+      },
+      {
+        "id": "camp-collar",
+        "kind": "collar",
+        "label": "Camp collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat open notched collar lying against the chest without a collar stand.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              98,
+              333,
+              300
+            ],
+            "marker": [
+              210,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              187,
+              101,
+              331,
+              296
+            ],
+            "refined": true,
+            "crop": [
+              163,
+              62,
+              355,
+              336
+            ],
+            "crop_garment": 0.752
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              675,
+              98,
+              807,
+              162
+            ],
+            "marker": [
+              741,
+              130
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              678,
+              101,
+              804,
+              160
+            ],
+            "refined": true,
+            "crop": [
+              661,
+              32,
+              821,
+              259
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full center-front buttoned placket extending from the open collar to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              294,
+              269,
+              897
+            ],
+            "marker": [
+              259,
+              498
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              179,
+              457,
+              339,
+              685
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "pleated-button-patch-pocket",
+        "kind": "pocket",
+        "label": "Pleated button patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Four flapless patch pockets with vertical pleats aligned to the body and a top center button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              371,
+              224,
+              502
+            ],
+            "marker": [
+              190,
+              436
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              110,
+              323,
+              270,
+              550
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              520,
+              244,
+              655
+            ],
+            "marker": [
+              226,
+              588
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              146,
+              474,
+              306,
+              701
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "cotton-poplin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin"
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              520,
+              244,
+              655
+            ],
+            "marker": [
+              226,
+              588
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              146,
+              474,
+              306,
+              701
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen"
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style sleeve cuffs closed with a button visible on the back view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              422,
+              778,
+              484,
+              868
+            ],
+            "marker": [
+              453,
+              823
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              345,
+              678,
+              505,
+              906
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              904,
+              778,
+              966,
+              868
+            ],
+            "marker": [
+              938,
+              825
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              828,
+              678,
+              988,
+              906
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat, even bottom hem designed to be worn untucked.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              125,
+              868,
+              392,
+              897
+            ],
+            "marker": [
+              226,
+              883
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              175,
+              762,
+              335,
+              989
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              868,
+              875,
+              897
+            ],
+            "marker": [
+              704,
+              883
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              661,
+              762,
+              821,
+              989
+            ],
+            "crop_garment": 0.595
+          }
+        ]
+      },
+      {
+        "id": "alforzas",
+        "kind": "detail",
+        "label": "Alforzas",
+        "visible": true,
+        "status": "local",
+        "reason": "Vertical bands of narrow sewn-down pleats running from the yoke to the hem, two on the front and three on the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              260,
+              342,
+              892
+            ],
+            "marker": [
+              328,
+              585
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              248,
+              461,
+              408,
+              688
+            ],
+            "crop_garment": 0.989
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              728,
+              314,
+              754,
+              896
+            ],
+            "marker": [
+              741,
+              580
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              661,
+              487,
+              821,
+              715
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "buttoned-side-vents",
+        "kind": "detail",
+        "label": "Buttoned side vents",
+        "visible": true,
+        "status": "local",
+        "reason": "Short slits at the bottom of both side seams trimmed with two small buttons each.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              377,
+              752,
+              396,
+              886
+            ],
+            "marker": [
+              384,
+              815
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              306,
+              705,
+              466,
+              933
+            ],
+            "crop_garment": 0.657
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              859,
+              752,
+              878,
+              886
+            ],
+            "marker": [
+              866,
+              815
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              788,
+              705,
+              948,
+              933
+            ],
+            "crop_garment": 0.657
+          }
+        ]
+      },
+      {
+        "id": "western-yoke",
+        "kind": "detail",
+        "label": "Western yoke",
+        "visible": true,
+        "status": "local",
+        "reason": "Shaped shoulder yoke with a central point across the back and notched yoke panels at the front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              300,
+              146,
+              395,
+              283
+            ],
+            "marker": [
+              348,
+              235
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              301,
+              148,
+              392,
+              279
+            ],
+            "refined": true,
+            "crop": [
+              268,
+              101,
+              428,
+              328
+            ],
+            "crop_garment": 0.663
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              147,
+              876,
+              321
+            ],
+            "marker": [
+              741,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              607,
+              148,
+              875,
+              319
+            ],
+            "refined": true,
+            "crop": [
+              582,
+              10,
+              900,
+              463
+            ],
+            "crop_garment": 0.66
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "camp-collar-shirt",
+        "tells": [
+          {
+            "feature": "Vertical bands of fine pleats running from yoke to hem",
+            "component_id": "alforzas",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              260,
+              342,
+              892
+            ],
+            "marker": [
+              328,
+              585
+            ],
+            "crop": [
+              248,
+              461,
+              408,
+              688
+            ],
+            "crop_garment": 0.989,
+            "crop_shared_with": [
+              "barong-tagalog/Straight vertical bands of pleats",
+              "aloha-shirt/Stitched vertical pleat bands decorating the front"
+            ]
+          },
+          {
+            "feature": "Four front patch pockets",
+            "component_id": "pleated-button-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              371,
+              224,
+              502
+            ],
+            "marker": [
+              190,
+              436
+            ],
+            "crop": [
+              110,
+              323,
+              270,
+              550
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "barong-tagalog/Four front patch pockets"
+            ]
+          },
+          {
+            "feature": "Buttoned slits at the bottom side seams",
+            "component_id": "buttoned-side-vents",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              377,
+              752,
+              396,
+              886
+            ],
+            "marker": [
+              384,
+              815
+            ],
+            "crop": [
+              306,
+              705,
+              466,
+              933
+            ],
+            "crop_garment": 0.657
+          }
+        ]
+      },
+      {
+        "garment_id": "barong-tagalog",
+        "tells": [
+          {
+            "feature": "Four front patch pockets",
+            "component_id": "pleated-button-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              371,
+              224,
+              502
+            ],
+            "marker": [
+              190,
+              436
+            ],
+            "crop": [
+              110,
+              323,
+              270,
+              550
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "camp-collar-shirt/Four front patch pockets"
+            ]
+          },
+          {
+            "feature": "Straight vertical bands of pleats",
+            "component_id": "alforzas",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              260,
+              342,
+              892
+            ],
+            "marker": [
+              328,
+              585
+            ],
+            "crop": [
+              248,
+              461,
+              408,
+              688
+            ],
+            "crop_garment": 0.989,
+            "crop_shared_with": [
+              "camp-collar-shirt/Vertical bands of fine pleats running from yoke to hem",
+              "aloha-shirt/Stitched vertical pleat bands decorating the front"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "aloha-shirt",
+        "tells": [
+          {
+            "feature": "Stitched vertical pleat bands decorating the front",
+            "component_id": "alforzas",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              260,
+              342,
+              892
+            ],
+            "marker": [
+              328,
+              585
+            ],
+            "crop": [
+              248,
+              461,
+              408,
+              688
+            ],
+            "crop_garment": 0.989,
+            "crop_shared_with": [
+              "camp-collar-shirt/Vertical bands of fine pleats running from yoke to hem",
+              "barong-tagalog/Straight vertical bands of pleats"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 58.4,
+      "usage": {
+        "prompt": 4474,
+        "output": 1840,
+        "thinking": 7659
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "White linen over the whole shirt: body, long sleeves, collar, cuffs, placket, front and back yokes, all four pleated pockets and their flaps, and the side vents. The vertical pleat bands (alforzas) on the front and back are pleats in the same white linen, not embroidery, so they stay white and read only through the fine pleat lines already in the drawing, kept straight and even. Small buttons at the pockets, placket, cuffs and side vents as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with white or ivory linen, long sleeves, pleats and no embroidery."
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "White linen, long sleeves, two chest and two hem pockets, pleated bands with no embroidery"
+      },
+      {
+        "field": "summary",
+        "quote": "In white linen with long sleeves it is the most dressed-up thing a man can wear without a jacket."
+      }
+    ]
+  }
+}

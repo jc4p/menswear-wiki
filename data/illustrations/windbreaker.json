@@ -1,0 +1,747 @@
+{
+  "garment_id": "windbreaker",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the chevron (V-shaped) yoke seam across the chest in the front view and across the upper back in the back view, so the body panels are plain. Keep raglan sleeves, collar with stowed-hood zip, zip pockets and elastic cuffs and hem."
+  ],
+  "status": "approved",
+  "notes": "checked: nylon zip windbreaker version (1960s+): stand collar with stowed-hood zip compartment, CF zip, 2 zip slash pockets, raglan sleeves, elastic cuffs and gathered elastic hem; edit removed chevron yoke (Windrunner variant)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9982
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          26,
+          164,
+          495,
+          836
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          504,
+          164,
+          974,
+          836
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "uses the stowable-hood collar variant rather than a plain stand collar",
+        "placements": []
+      },
+      {
+        "id": "stowable-hood-collar",
+        "kind": "collar",
+        "label": "Collar with stowed hood",
+        "visible": true,
+        "status": "local",
+        "reason": "upright collar with horizontal stowable-hood zipper across the back and wrapping onto the front sides",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              177,
+              329,
+              284
+            ],
+            "marker": [
+              305,
+              232
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              193,
+              178,
+              328,
+              283
+            ],
+            "refined": true,
+            "crop": [
+              170,
+              135,
+              350,
+              326
+            ],
+            "crop_garment": 0.665
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              177,
+              808,
+              244
+            ],
+            "marker": [
+              739,
+              209
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              672,
+              178,
+              807,
+              242
+            ],
+            "refined": true,
+            "crop": [
+              657,
+              123,
+              821,
+              298
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "no fold-over pointed collar is drawn",
+        "placements": []
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "full-length zipper running straight up the center front to the top of the collar",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              224,
+              269,
+              789
+            ],
+            "marker": [
+              260,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              418,
+              340,
+              589
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-slash-pocket",
+        "kind": "pocket",
+        "label": "Zip slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of angled front hand pockets closed with zippers",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              562,
+              183,
+              709
+            ],
+            "marker": [
+              163,
+              636
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              84,
+              550,
+              244,
+              721
+            ],
+            "crop_garment": 0.998
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is zipped closed so interior construction is not visible",
+        "placements": []
+      },
+      {
+        "id": "nylon-lining",
+        "kind": "lining",
+        "label": "Nylon lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is zipped closed so interior lining is not visible",
+        "placements": []
+      },
+      {
+        "id": "blanket-lining",
+        "kind": "lining",
+        "label": "Blanket lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "jacket is zipped closed so interior lining is not visible",
+        "placements": []
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-gabardine / nylon-shell apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              280,
+              350,
+              365,
+              520
+            ],
+            "marker": [
+              322,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              219,
+              324,
+              426,
+              546
+            ],
+            "crop_garment": 0.997,
+            "crop_shared_with": [
+              "cotton-gabardine"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-gabardine"
+        ]
+      },
+      {
+        "id": "cotton-gabardine",
+        "kind": "fabric",
+        "label": "Cotton gabardine",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-gabardine / nylon-shell apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              280,
+              350,
+              365,
+              520
+            ],
+            "marker": [
+              322,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              219,
+              324,
+              426,
+              546
+            ],
+            "crop_garment": 0.997,
+            "crop_shared_with": [
+              "nylon-shell"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "nylon-shell"
+        ]
+      },
+      {
+        "id": "elastic-cuff",
+        "kind": "cuff",
+        "label": "Elastic cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "gathered elastic sleeve cuffs sewn in shell fabric without knit ribbing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              37,
+              778,
+              101,
+              823
+            ],
+            "marker": [
+              68,
+              802
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              16,
+              676,
+              176,
+              847
+            ],
+            "crop_garment": 0.58
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              516,
+              778,
+              580,
+              823
+            ],
+            "marker": [
+              547,
+              802
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              447,
+              676,
+              607,
+              847
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "sleeves have gathered elastic cuffs rather than knit rib cuffs",
+        "placements": []
+      },
+      {
+        "id": "snap-tab-cuff",
+        "kind": "cuff",
+        "label": "Snap-adjustable cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "sleeves have gathered elastic cuffs with no snap tabs",
+        "placements": []
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hem is gathered with sewn-in elastic with no visible drawcord",
+        "placements": []
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hem is a gathered elastic shell waistband rather than a knit rib band",
+        "placements": []
+      },
+      {
+        "id": "raglan-sleeves",
+        "kind": "detail",
+        "label": "Raglan sleeves",
+        "visible": true,
+        "status": "local",
+        "reason": "sleeves extending to the collar with diagonal seams from underarm to neckline in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              36,
+              227,
+              210,
+              822
+            ],
+            "marker": [
+              169,
+              315
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              0,
+              228,
+              452,
+              711
+            ],
+            "crop_garment": 0.781
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              515,
+              228,
+              700,
+              822
+            ],
+            "marker": [
+              648,
+              315
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              367,
+              223,
+              848,
+              736
+            ],
+            "crop_garment": 0.756
+          }
+        ]
+      },
+      {
+        "id": "chevron-yoke",
+        "kind": "detail",
+        "label": "Chevron yoke",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front and back body panels are plain with no chevron yoke seam",
+        "placements": []
+      },
+      {
+        "id": "elastic-hem",
+        "kind": "hem",
+        "label": "Elastic waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "gathered elastic hem band with topstitching along the bottom of the body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              133,
+              752,
+              388,
+              790
+            ],
+            "marker": [
+              195,
+              774
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "marked": true,
+            "crop": [
+              166,
+              686,
+              326,
+              856
+            ],
+            "crop_garment": 0.608
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              612,
+              752,
+              866,
+              790
+            ],
+            "marker": [
+              739,
+              776
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "marked": true,
+            "crop": [
+              659,
+              686,
+              819,
+              856
+            ],
+            "crop_garment": 0.609
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "harrington-jacket",
+        "tells": [
+          {
+            "feature": "collar",
+            "component_id": "stowable-hood-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              193,
+              178,
+              328,
+              283
+            ],
+            "marker": [
+              305,
+              232
+            ],
+            "crop": [
+              173,
+              137,
+              348,
+              324
+            ],
+            "crop_garment": 0.677
+          },
+          {
+            "feature": "cuffs",
+            "component_id": "elastic-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              37,
+              778,
+              101,
+              823
+            ],
+            "marker": [
+              68,
+              802
+            ],
+            "crop": [
+              16,
+              676,
+              176,
+              847
+            ],
+            "crop_garment": 0.58,
+            "crop_shared_with": [
+              "coach-jacket/elastic cuffs"
+            ]
+          },
+          {
+            "feature": "waist",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              133,
+              753,
+              387,
+              790
+            ],
+            "marker": [
+              330,
+              773
+            ],
+            "crop": [
+              199,
+              686,
+              359,
+              857
+            ],
+            "crop_garment": 0.604,
+            "crop_shared_with": [
+              "coach-jacket/elastic waistband"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "coach-jacket",
+        "tells": [
+          {
+            "feature": "front zip",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              224,
+              269,
+              789
+            ],
+            "marker": [
+              260,
+              480
+            ],
+            "crop": [
+              180,
+              418,
+              340,
+              589
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "anorak/full-length front zip"
+            ]
+          },
+          {
+            "feature": "elastic waistband",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              133,
+              753,
+              387,
+              790
+            ],
+            "marker": [
+              330,
+              773
+            ],
+            "crop": [
+              199,
+              686,
+              359,
+              857
+            ],
+            "crop_garment": 0.604,
+            "crop_shared_with": [
+              "harrington-jacket/waist"
+            ]
+          },
+          {
+            "feature": "elastic cuffs",
+            "component_id": "elastic-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              37,
+              778,
+              101,
+              823
+            ],
+            "marker": [
+              68,
+              802
+            ],
+            "crop": [
+              16,
+              676,
+              176,
+              847
+            ],
+            "crop_garment": 0.58,
+            "crop_shared_with": [
+              "harrington-jacket/cuffs"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "track-jacket",
+        "tells": []
+      },
+      {
+        "garment_id": "anorak",
+        "tells": [
+          {
+            "feature": "full-length front zip",
+            "component_id": "center-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              251,
+              224,
+              269,
+              789
+            ],
+            "marker": [
+              260,
+              480
+            ],
+            "crop": [
+              180,
+              418,
+              340,
+              589
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "coach-jacket/front zip"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 97.3,
+      "usage": {
+        "prompt": 4563,
+        "output": 1384,
+        "thinking": 13053
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy matte, close-woven cloth over the whole jacket: body, raglan sleeves, stand collar (inside and out), and the elastic-gathered cuffs and waistband. Zips (front, pockets and the hood zip in the collar) as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "a navy, khaki or olive windbreaker in matte cloth"
+      },
+      {
+        "field": "summary",
+        "quote": "Wear it short, plain and matte"
+      }
+    ]
+  }
+}

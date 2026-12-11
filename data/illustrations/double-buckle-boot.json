@@ -1,0 +1,545 @@
+{
+  "garment_id": "double-buckle-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: roughout lace-up shoe with open lacing, tall smooth cuff with two buckle straps on the outside, Goodyear welt, flat composition sole and heel, mid-calf. Eyelet count ~6 in profile (variant says 7 pairs; entry doesn't specify).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          101,
+          75,
+          570,
+          926
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          673,
+          74,
+          856,
+          926
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "roughout-leather",
+        "kind": "fabric",
+        "label": "Roughout leather",
+        "visible": true,
+        "status": "global",
+        "reason": "matte textured flesh-out brown leather across the lower boot vamp and shaft",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              398,
+              525,
+              508,
+              695
+            ],
+            "marker": [
+              452,
+              610
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              373,
+              496,
+              533,
+              724
+            ],
+            "crop_garment": 0.982
+          }
+        ]
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "stitched leather welt strip running around the sole perimeter",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              235,
+              828,
+              370,
+              875
+            ],
+            "marker": [
+              305,
+              860
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              113,
+              795,
+              552,
+              875
+            ],
+            "refined": true,
+            "crop": [
+              222,
+              734,
+              382,
+              962
+            ],
+            "crop_garment": 0.74
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              725,
+              89,
+              810,
+              135
+            ],
+            "marker": [
+              765,
+              101
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              682,
+              88,
+              848,
+              545
+            ],
+            "refined": true,
+            "crop": [
+              688,
+              46,
+              848,
+              273
+            ],
+            "crop_garment": 0.581,
+            "primary_reason": "anatomy close-up distinct from composition-sole, open-lacing, buckle-straps"
+          }
+        ]
+      },
+      {
+        "id": "composition-sole",
+        "kind": "sole",
+        "label": "Composition sole",
+        "visible": true,
+        "status": "local",
+        "reason": "flat dark rubber-compound outsole and low block heel without deep lugs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              110,
+              812,
+              553,
+              912
+            ],
+            "marker": [
+              210,
+              882
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              110,
+              810,
+              553,
+              912
+            ],
+            "refined": true,
+            "crop": [
+              177,
+              734,
+              360,
+              994
+            ],
+            "crop_garment": 0.654
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "two separate eyelet panels stitched over the vamp with seven pairs of eyelets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              476,
+              395,
+              706
+            ],
+            "marker": [
+              345,
+              585
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              265,
+              463,
+              403,
+              768
+            ],
+            "refined": true,
+            "crop": [
+              231,
+              442,
+              441,
+              740
+            ],
+            "crop_garment": 0.593
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              730,
+              386,
+              809,
+              558
+            ],
+            "marker": [
+              769,
+              462
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              704,
+              368,
+              830,
+              560
+            ],
+            "refined": true,
+            "crop": [
+              690,
+              358,
+              850,
+              586
+            ],
+            "crop_garment": 0.889
+          }
+        ]
+      },
+      {
+        "id": "buckle-straps",
+        "kind": "upper",
+        "label": "Buckle straps",
+        "visible": true,
+        "status": "local",
+        "reason": "two horizontal leather straps with metal pin buckles on the upper cuff",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              410,
+              170,
+              554,
+              255
+            ],
+            "marker": [
+              483,
+              212
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              402,
+              99,
+              562,
+              326
+            ],
+            "crop_garment": 0.841
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              689,
+              537,
+              830,
+              698
+            ],
+            "marker": [
+              703,
+              652
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              668,
+              487,
+              851,
+              748
+            ],
+            "crop_garment": 0.754
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "jump-boot",
+        "tells": [
+          {
+            "feature": "lacing stops at the ankle",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              463,
+              403,
+              768
+            ],
+            "marker": [
+              345,
+              585
+            ],
+            "crop": [
+              195,
+              417,
+              473,
+              814
+            ],
+            "crop_garment": 0.639,
+            "crop_shared_with": [
+              "engineer-boot/laced front over the foot",
+              "monk-strap/laces over the foot instead of instep buckles"
+            ]
+          },
+          {
+            "feature": "separate two-buckle leather cuff above the ankle",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              360,
+              116,
+              562,
+              480
+            ],
+            "marker": [
+              483,
+              212
+            ],
+            "crop": [
+              320,
+              97,
+              602,
+              499
+            ],
+            "crop_garment": 0.609,
+            "crop_shared_with": [
+              "monk-strap/two buckles positioned on a high cuff above the ankle"
+            ]
+          },
+          {
+            "feature": "plain rounded toe with no reinforced toe cap",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              121,
+              690,
+              285,
+              858
+            ],
+            "marker": [
+              195,
+              775
+            ],
+            "crop": [
+              112,
+              645,
+              294,
+              903
+            ],
+            "crop_garment": 0.654
+          }
+        ]
+      },
+      {
+        "garment_id": "engineer-boot",
+        "tells": [
+          {
+            "feature": "laced front over the foot",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              463,
+              403,
+              768
+            ],
+            "marker": [
+              345,
+              585
+            ],
+            "crop": [
+              195,
+              417,
+              473,
+              814
+            ],
+            "crop_garment": 0.639,
+            "crop_shared_with": [
+              "jump-boot/lacing stops at the ankle",
+              "monk-strap/laces over the foot instead of instep buckles"
+            ]
+          },
+          {
+            "feature": "two buckles stacked on the upper cuff",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              405,
+              170,
+              554,
+              424
+            ],
+            "marker": [
+              483,
+              212
+            ],
+            "crop": [
+              363,
+              132,
+              596,
+              462
+            ],
+            "crop_garment": 0.784
+          }
+        ]
+      },
+      {
+        "garment_id": "monk-strap",
+        "tells": [
+          {
+            "feature": "laces over the foot instead of instep buckles",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              265,
+              463,
+              403,
+              768
+            ],
+            "marker": [
+              345,
+              585
+            ],
+            "crop": [
+              195,
+              417,
+              473,
+              814
+            ],
+            "crop_garment": 0.639,
+            "crop_shared_with": [
+              "jump-boot/lacing stops at the ankle",
+              "engineer-boot/laced front over the foot"
+            ]
+          },
+          {
+            "feature": "two buckles positioned on a high cuff above the ankle",
+            "component_id": "buckle-straps",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              360,
+              116,
+              562,
+              480
+            ],
+            "marker": [
+              474,
+              382
+            ],
+            "crop": [
+              320,
+              97,
+              602,
+              499
+            ],
+            "crop_garment": 0.609,
+            "crop_shared_with": [
+              "jump-boot/separate two-buckle leather cuff above the ankle"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 78.7,
+      "usage": {
+        "prompt": 4198,
+        "output": 991,
+        "thinking": 9716
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Brown roughout (suede side out) leather for the laced lower shoe: vamp, quarters and eyestays. The tall cuff and its two straps in smooth brown grain leather. Both buckles plain steel, not brass. Sole, heel, laces and eyelets as drawn, neutral. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with brown roughout."
+      },
+      {
+        "field": "summary",
+        "quote": "wear it in brown roughout"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Flesh-out (suede-side-out) leather on the shoe, smooth grain-out leather on the cuff"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "in plain steel or blackened metal rather than bright brass"
+      }
+    ]
+  }
+}

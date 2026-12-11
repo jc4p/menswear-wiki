@@ -1,0 +1,642 @@
+{
+  "garment_id": "brooks-brothers-ocbd",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, add one small button at the centre back of the collar, just below the collar edge, holding the collar down."
+  ],
+  "status": "approved",
+  "notes": "Pilot set, reviewed by Claude and the user on 2026-12-10.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9973
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          29,
+          67,
+          491,
+          933
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          509,
+          73,
+          970,
+          933
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-down-collar",
+        "kind": "collar",
+        "label": "Button-down collar",
+        "visible": true,
+        "status": "local",
+        "reason": "point collar with small buttons fastening both collar tips to the front and a center back collar button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              82,
+              317,
+              248
+            ],
+            "marker": [
+              288,
+              222
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              204,
+              83,
+              316,
+              246
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              51,
+              340,
+              279
+            ],
+            "crop_garment": 0.752,
+            "crop_shared_with": [
+              "unlined-collar"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              681,
+              88,
+              797,
+              148
+            ],
+            "marker": [
+              739,
+              126
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              682,
+              88,
+              796,
+              146
+            ],
+            "refined": true,
+            "crop": [
+              659,
+              17,
+              819,
+              244
+            ],
+            "crop_garment": 0.586,
+            "primary_reason": "anatomy close-up distinct from button-cuff, shirttail-hem, unlined-collar, back-box-pleat, side-gussets"
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "full-length topstitched center-front placket with seven buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              188,
+              271,
+              889
+            ],
+            "marker": [
+              260,
+              465
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              424,
+              340,
+              652
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "oxford-cloth",
+        "kind": "fabric",
+        "label": "Oxford cloth",
+        "visible": true,
+        "status": "global",
+        "reason": "lightly shaded woven shirt cloth seen across the entire body and sleeves",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              330,
+              238,
+              510
+            ],
+            "marker": [
+              195,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              113,
+              303,
+              277,
+              537
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "rounded single-button barrel cuffs visible on both sleeves with cuff buttons shown in back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              39,
+              787,
+              102,
+              876
+            ],
+            "marker": [
+              70,
+              832
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              22,
+              684,
+              182,
+              911
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              787,
+              581,
+              876
+            ],
+            "marker": [
+              545,
+              832
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              497,
+              675,
+              657,
+              903
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "curved hem rising at the side seams and dipping longer at front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              840,
+              388,
+              916
+            ],
+            "marker": [
+              215,
+              884
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              179,
+              767,
+              339,
+              994
+            ],
+            "crop_garment": 0.636
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              612,
+              840,
+              868,
+              916
+            ],
+            "marker": [
+              740,
+              908
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              660,
+              767,
+              820,
+              994
+            ],
+            "crop_garment": 0.636
+          }
+        ]
+      },
+      {
+        "id": "unlined-collar",
+        "kind": "detail",
+        "label": "Unlined collar",
+        "visible": true,
+        "status": "local",
+        "reason": "soft unlined collar leaves curving gently between the neckband and the buttoned tips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              82,
+              317,
+              248
+            ],
+            "marker": [
+              226,
+              178
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              204,
+              83,
+              316,
+              246
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              51,
+              340,
+              279
+            ],
+            "crop_garment": 0.752,
+            "crop_shared_with": [
+              "button-down-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "back-box-pleat",
+        "kind": "detail",
+        "label": "Back box pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "center-back box pleat descending straight down from the horizontal back yoke seam",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              718,
+              236,
+              762,
+              586
+            ],
+            "marker": [
+              740,
+              330
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              660,
+              289,
+              820,
+              517
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "side-gussets",
+        "kind": "detail",
+        "label": "Side gussets",
+        "visible": true,
+        "status": "local",
+        "reason": "small triangular reinforcing gussets sewn where the side seams meet the hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              130,
+              790,
+              150,
+              852
+            ],
+            "marker": [
+              137,
+              828
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              132,
+              798,
+              145,
+              845
+            ],
+            "refined": true,
+            "crop": [
+              60,
+              703,
+              220,
+              931
+            ],
+            "crop_garment": 0.659
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              610,
+              790,
+              629,
+              852
+            ],
+            "marker": [
+              617,
+              828
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              612,
+              798,
+              625,
+              845
+            ],
+            "refined": true,
+            "crop": [
+              540,
+              703,
+              700,
+              931
+            ],
+            "crop_garment": 0.659
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "gant-locker-loop-shirt",
+        "tells": [
+          {
+            "feature": "back box pleat with no locker loop at the yoke",
+            "component_id": "back-box-pleat",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              718,
+              236,
+              762,
+              586
+            ],
+            "marker": [
+              740,
+              256
+            ],
+            "crop": [
+              660,
+              215,
+              820,
+              443
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "back-collar button at center back of collar",
+            "component_id": "button-down-collar",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              682,
+              88,
+              796,
+              146
+            ],
+            "marker": [
+              739,
+              126
+            ],
+            "crop": [
+              659,
+              16,
+              819,
+              244
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "feature": "longer button-down collar with fuller roll",
+            "component_id": "button-down-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              83,
+              316,
+              246
+            ],
+            "marker": [
+              226,
+              178
+            ],
+            "crop": [
+              180,
+              51,
+              340,
+              278
+            ],
+            "crop_garment": 0.752,
+            "crop_shared_with": [
+              "point-collar-dress-shirt/collar tips fastened to the shirt front with small buttons",
+              "ralph-lauren-polo/button-down shirt collar"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "point-collar-dress-shirt",
+        "tells": [
+          {
+            "feature": "collar tips fastened to the shirt front with small buttons",
+            "component_id": "button-down-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              83,
+              316,
+              246
+            ],
+            "marker": [
+              288,
+              222
+            ],
+            "crop": [
+              180,
+              51,
+              340,
+              278
+            ],
+            "crop_garment": 0.752,
+            "crop_shared_with": [
+              "gant-locker-loop-shirt/longer button-down collar with fuller roll",
+              "ralph-lauren-polo/button-down shirt collar"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "ralph-lauren-polo",
+        "tells": [
+          {
+            "feature": "full-length buttoned center-front placket",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              249,
+              188,
+              271,
+              889
+            ],
+            "marker": [
+              260,
+              560
+            ],
+            "crop": [
+              180,
+              425,
+              340,
+              653
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "button-down shirt collar",
+            "component_id": "button-down-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              83,
+              316,
+              246
+            ],
+            "marker": [
+              232,
+              222
+            ],
+            "crop": [
+              180,
+              51,
+              340,
+              278
+            ],
+            "crop_garment": 0.752,
+            "crop_shared_with": [
+              "gant-locker-loop-shirt/longer button-down collar with fuller roll",
+              "point-collar-dress-shirt/collar tips fastened to the shirt front with small buttons"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 72.3,
+      "usage": {
+        "prompt": 4263,
+        "output": 1251,
+        "thinking": 9534
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Blue cotton oxford cloth over the whole shirt: body, sleeves, button-down collar, cuffs, placket, chest pocket, back yoke and box pleat all the same solid blue, with a faint basketweave texture. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with blue."
+      },
+      {
+        "field": "summary",
+        "quote": "a blue or white body worn slightly rumpled is the version to want"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "Oxford cloth, with its visible basketweave texture."
+      }
+    ]
+  }
+}

@@ -1,0 +1,690 @@
+{
+  "garment_id": "gurkha-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the original British Army khaki drill version: high rise with NO belt loops; the waistband extends into two wide straps that cross over each other at the front of the waist, each fastening with a metal single-prong buckle at the hip; twin forward pleats each side; hidden button fly; side-seam front pockets; one small pleated field dressing pocket high on the wearer's right front hip (viewer's left in front view); two jetted back pockets with no buttons; wide straight leg with a plain hem, no turn-ups.",
+  "edits": [
+    "Make the crossing waist straps clearly readable in the front view: draw two separate wide straps, each about as tall as the waistband, that start at the sides and overlap each other diagonally across the centre front above the fly, the strap from the wearer's left fastening with its buckle at the wearer's right hip and the strap from the wearer's right fastening at the wearer's left hip. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "Redrawn as the original khaki drill issue (draw_as), plus 1 edit to make the crossing straps readable. checked: no belt loops, two straps crossing at the front buckling at each hip, twin pleats, hidden fly, side pockets, flapped field-dressing pocket on wearer's right hip, 2 jetted back pockets, wide leg, plain hem. The field-dressing pocket has a flap but its pleat doesn't show.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.994
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          237,
+          37,
+          472,
+          964
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          528,
+          36,
+          763,
+          964
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              353,
+              132,
+              375,
+              290
+            ],
+            "marker": [
+              364,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              284,
+              97,
+              444,
+              325
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              353,
+              132,
+              375,
+              290
+            ],
+            "marker": [
+              364,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              284,
+              97,
+              444,
+              325
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Front hand pockets set along the side seams on both hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              429,
+              113,
+              456,
+              265
+            ],
+            "marker": [
+              442,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              355,
+              75,
+              515,
+              303
+            ],
+            "crop_garment": 0.621
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              114,
+              281,
+              265
+            ],
+            "marker": [
+              266,
+              190
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "alt": true,
+            "crop": [
+              194,
+              76,
+              354,
+              303
+            ],
+            "crop_garment": 0.612
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Side-seam pockets shown rather than angled slant pockets",
+        "placements": []
+      },
+      {
+        "id": "map-pocket",
+        "kind": "pocket",
+        "label": "Thigh map pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No large flapped thigh map pocket is drawn",
+        "placements": []
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two horizontal buttonless jetted pockets on the seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              563,
+              162,
+              624,
+              185
+            ],
+            "marker": [
+              594,
+              173
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              514,
+              57,
+              674,
+              284
+            ],
+            "crop_garment": 0.785
+          }
+        ]
+      },
+      {
+        "id": "cotton-drill",
+        "kind": "fabric",
+        "label": "Cotton drill/twill",
+        "visible": true,
+        "status": "global",
+        "reason": "Khaki cotton drill cloth shown across the trousers",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              410,
+              336,
+              560
+            ],
+            "marker": [
+              298,
+              485
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              218,
+              371,
+              378,
+              599
+            ],
+            "crop_garment": 0.74
+          }
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Khaki cotton drill version shown rather than linen",
+        "placements": []
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Khaki cotton drill version shown rather than wool flannel",
+        "placements": []
+      },
+      {
+        "id": "turn-ups",
+        "kind": "cuff",
+        "label": "Turn-ups",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs end in plain hems with no folded turn-ups",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under stitched hem at the bottom of each leg",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              246,
+              912,
+              339,
+              949
+            ],
+            "marker": [
+              292,
+              932
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              241,
+              770,
+              401,
+              998
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              536,
+              912,
+              629,
+              949
+            ],
+            "marker": [
+              582,
+              932
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              531,
+              770,
+              691,
+              998
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "extended-waistband",
+        "kind": "waistband",
+        "label": "Extended waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide waistband extending into two crossing straps with buckles at both hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              51,
+              457,
+              134
+            ],
+            "marker": [
+              355,
+              102
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              253,
+              51,
+              457,
+              136
+            ],
+            "refined": true,
+            "crop": [
+              275,
+              0,
+              435,
+              228
+            ],
+            "crop_garment": 0.764
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              551,
+              51,
+              739,
+              110
+            ],
+            "marker": [
+              600,
+              80
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              550,
+              51,
+              740,
+              110
+            ],
+            "refined": true,
+            "crop": [
+              564,
+              0,
+              724,
+              228
+            ],
+            "crop_garment": 0.76,
+            "primary_reason": "anatomy close-up distinct from button-fly, side-seam-pocket, jetted-back-pocket, plain-hem, double-pleat"
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "High waist with long rise extending from natural waist to crotch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              55,
+              395,
+              355
+            ],
+            "marker": [
+              355,
+              315
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              251,
+              72,
+              459,
+              368
+            ],
+            "crop_garment": 0.964
+          }
+        ]
+      },
+      {
+        "id": "double-pleat",
+        "kind": "waistband",
+        "label": "Double pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "Twin forward pleats on each side of the front waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              389,
+              121,
+              429,
+              352
+            ],
+            "marker": [
+              408,
+              200
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              329,
+              128,
+              489,
+              355
+            ],
+            "crop_garment": 0.8
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              281,
+              151,
+              320,
+              352
+            ],
+            "marker": [
+              313,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "alt": true,
+            "crop": [
+              220,
+              138,
+              380,
+              365
+            ],
+            "crop_garment": 0.795,
+            "primary_reason": "anatomy close-up distinct from button-fly, side-seam-pocket, jetted-back-pocket, plain-hem, extended-waistband"
+          }
+        ]
+      },
+      {
+        "id": "single-pleat",
+        "kind": "waistband",
+        "label": "Single pleat",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Two pleats per side shown instead of a single pleat",
+        "placements": []
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Wide straight leg maintaining full width down to the hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              364,
+              550,
+              464,
+              900
+            ],
+            "marker": [
+              415,
+              725
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              284,
+              540,
+              544,
+              910
+            ],
+            "crop_garment": 0.623
+          }
+        ]
+      },
+      {
+        "id": "tapered-leg",
+        "kind": "leg",
+        "label": "Tapered leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Wide straight legs do not narrow toward the hem",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "hollywood-waist-trousers",
+        "tells": [
+          {
+            "feature": "Wide waistband with crossing straps fastening with buckles at the hips",
+            "component_id": "extended-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              51,
+              457,
+              136
+            ],
+            "marker": [
+              355,
+              102
+            ],
+            "crop": [
+              275,
+              0,
+              435,
+              228
+            ],
+            "crop_garment": 0.764,
+            "crop_shared_with": [
+              "army-khaki-chinos/Wide waistband with built-in straps and hip buckles and no belt loops",
+              "grey-flannels/Wide cummerbund-like waistband extending across the front to hip buckles"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "army-khaki-chinos",
+        "tells": [
+          {
+            "feature": "Wide waistband with built-in straps and hip buckles and no belt loops",
+            "component_id": "extended-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              51,
+              457,
+              136
+            ],
+            "marker": [
+              355,
+              102
+            ],
+            "crop": [
+              275,
+              0,
+              435,
+              228
+            ],
+            "crop_garment": 0.764,
+            "crop_shared_with": [
+              "hollywood-waist-trousers/Wide waistband with crossing straps fastening with buckles at the hips",
+              "grey-flannels/Wide cummerbund-like waistband extending across the front to hip buckles"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "grey-flannels",
+        "tells": [
+          {
+            "feature": "Wide cummerbund-like waistband extending across the front to hip buckles",
+            "component_id": "extended-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              51,
+              457,
+              136
+            ],
+            "marker": [
+              355,
+              102
+            ],
+            "crop": [
+              275,
+              0,
+              435,
+              228
+            ],
+            "crop_garment": 0.764,
+            "crop_shared_with": [
+              "hollywood-waist-trousers/Wide waistband with crossing straps fastening with buckles at the hips",
+              "army-khaki-chinos/Wide waistband with built-in straps and hip buckles and no belt loops"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 68.2,
+      "usage": {
+        "prompt": 4794,
+        "output": 1273,
+        "thinking": 9172
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in stone-coloured cotton drill: a pale, warm stone, matte. Both legs, the extended waistband, the crossing waist straps, the side tabs at the back, pleats, the small flap at the front and the back-pocket welts all the same stone drill. The inside of the waistband visible at the top in the same stone. The single-prong strap buckles are plain metal. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "are at their best in stone cotton drill or linen"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with stone or khaki drill"
+      },
+      {
+        "field": "origin.text",
+        "quote": "fasten with metal single-prong buckles"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "garment_id": "deck-shoe",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:10:05+00:00",
+  "seconds": 84.6,
+  "usage": {
+    "prompt": 1184,
+    "output": 3191,
+    "thinking": 4099
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Patent records cited on Google Patents (WO1991005491A1) and Heddels confirm Paul A. Sperry's sole patent US 2,206,860 was filed November 30, 1937 and granted July 9, 1940, while a separate design patent (US D115,636) was issued in July 1939, likely explaining the 1939 date in Sperry's own timeline. Smithsonian Magazine and Heddels corroborate the 1935 New Haven canvas Top-Sider launch and the leather upper following in 1937 / the late 1930s.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "WO1991005491A1 - Shoe sole structures which are siped to provide natural deformation paralleling the foot (Google Patents)",
+          "url": "https://patents.google.com/patent/WO1991005491A1/en",
+          "kind": "archive",
+          "says": "Lists Sperry's Top-Sider sole patents including US2206860A (filed 1937-11-30, granted 1940-07-09) alongside US 2,124,986 and US 2,284,307."
+        },
+        {
+          "title": "Sperry and the Siped Sole - A Precursor to the Boat Shoe - Heddels",
+          "url": "https://www.heddels.com/2018/07/sperry-and-the-siped-sole/",
+          "kind": "writeup",
+          "says": "Documents Sperry's winter 1935 experiments and reproduces the diagram from Paul Sperry's patent application filed November 30, 1937."
+        },
+        {
+          "title": "The Story of the Sperry Top-Sider - Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/story-sperry-top-sider-180967175/",
+          "kind": "writeup",
+          "says": "Notes the original canvas Top-Sider launched in 1935 in New Haven and the leather upper was developed in 1937 (though it erroneously states he filed for the patent in 1940)."
+        }
+      ]
+    },
+    {
+      "field": "variants[4] Paraboot Barth (French)",
+      "verdict": "contradicted",
+      "finding": "Paraboot's own official product pages confirm that the Barth was designed in the 1970s (with another Paraboot page citing the late 1960s) when the French Navy commissioned the brand to equip its submariners. However, both Paraboot and Heddels contradict the claim that the Barth has a thicker, sturdier build than American boat shoes: unlike Paraboot's chunky Norwegian-welted models, the Barth is Blake-stitched, unlined, made in Spain, and features a flexible, low-heeled natural gum sole similar in profile to a classic Sperry.",
+      "suggested_text": "Paraboot's French boat shoe, originally designed in the late 1960s–1970s when the French Navy commissioned the brand to equip its submariners. Unlike Paraboot's heavier Norwegian-welted models, the Barth is hand-sewn, Blake-stitched, unlined, and made in Spain on a flexible, grooved gum sole similar in profile to American boat shoes.",
+      "evidence": [
+        {
+          "title": "BARTH/BROWN MARINE - BROWN Deerskin - Paraboot",
+          "url": "https://www.paraboot.com/en/men/boat-shoes/barth-marine-marron-cerf-marron-2/",
+          "kind": "maker",
+          "says": "States the Barth was originally designed in the 1970s when the French Navy commissioned Paraboot to outfit submariners, and specifies it is Blake-stitched, unlined, made in Spain, with a flexible, grooved rubber sole and low heel."
+        },
+        {
+          "title": "Deck Your Feet Out With Paraboot's Barth Cerf Boat Shoe - Heddels",
+          "url": "https://www.heddels.com/2021/02/deck-feet-paraboots-barth-cerf-boat-shoe/",
+          "kind": "writeup",
+          "says": "Notes that unlike Paraboot's chunky Norwegian-welted shoes, the Barth is Blake-stitched, not made in France, and looks much more like a classic Sperry boat shoe."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1980s Milan's paninari and early British ravers",
+      "verdict": "no_better_source",
+      "finding": "Reputable fashion histories such as Mr Porter's The Journal and the Italian fashion encyclopedia MAM-e tie 1980s Milanese paninari (alongside Moncler puffer jackets) and 1990s British ravers primarily to Timberland's 6-inch waterproof boots rather than its boat shoes. Claims linking Timberland's 1978 3-Eye Lug boat shoe to both the paninari and UK casuals appear only in retailer copy (such as End Clothing) and blogs, and no canonical or strong secondary source confirms that the boat shoe carried into Britain's late-1980s Balearic and acid-house scene.",
+      "suggested_text": "Timberland's chunky 1978 3-Eye Lug boat shoe is sometimes linked in retailer and brand histories to Milan's 1980s paninari alongside Moncler jackets and to British casuals, though mainstream fashion histories associate those scenes—and later UK rave culture—primarily with Timberland's 6-inch waterproof boots.",
+      "evidence": [
+        {
+          "title": "Fashion: The Enduring Legacy Of Timberland | The Journal - Mr Porter",
+          "url": "https://www.mrporter.com/en-ae/journal/fashion/timberland-boots-workwear-25736496",
+          "kind": "writeup",
+          "says": "Attributes the early-1980s Milanese paninari adoption (with rolled-up jeans and puffer jackets) and 1990s UK rave/garage/jungle adoption primarily to Timberland's waterproof work boots."
+        },
+        {
+          "title": "Paninari - MAM-e Enciclopedia della Moda",
+          "url": "https://moda.mam-e.it/paninari/",
+          "kind": "writeup",
+          "says": "Describes the paninari uniform as Moncler down jackets, Armani jeans, Burlington argyle socks, and Timberland footwear ('calzature Timberland') without specifying boat shoes."
+        },
+        {
+          "title": "Timberland Boat Shoe Black Full Grain Woven - End Clothing",
+          "url": "https://www.endclothing.com/products/timberland-boat-shoe-tb0a5pkt01v1",
+          "kind": "retailer",
+          "says": "Retailer copy claims the Timberland 3-Eye Lug boat shoe was 'adopted by American prepsters, Italy's Paninari and generations of UK casuals,' without mentioning Balearic or acid-house ravers."
+        }
+      ]
+    }
+  ]
+}

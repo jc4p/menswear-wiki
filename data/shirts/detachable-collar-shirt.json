@@ -1,0 +1,559 @@
+{
+  "id": "detachable-collar-shirt",
+  "name": "Detachable Collar Shirt",
+  "aka": [
+    "tunic shirt",
+    "neckband shirt",
+    "stiff collar shirt",
+    "false collar shirt"
+  ],
+  "category": "shirt",
+  "type": "dress-shirts",
+  "lineage": [
+    "tailoring",
+    "dress"
+  ],
+  "style_tags": [
+    "tailored",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 4,
+  "summary": "A shirt with only a low band at the neck and a separate collar fixed on with studs, front and back. It was the normal men's shirt from the mid-1800s to the 1920s. Today it earns its trouble in two places: under white tie, where a starched detachable wing collar stays crisper than any sewn-on one, and as a striped day shirt with a plain white turndown or club collar.",
+  "era": {
+    "start_year": 1827,
+    "end_year": null,
+    "text": "Separate collars appear in the 1820s; Troy, New York, dates its local invention to 1827. Everyday use collapsed in the 1920s as attached soft collars took over, and by the 1930s few shirtmakers treated it as daily wear. Still made for formal evening dress, barristers and enthusiasts.",
+    "sources": [
+      "vam-fitzwilliam",
+      "census-1902-collars",
+      "turbin-working-women",
+      "albany-50-collars",
+      "selvedge-collar"
+    ],
+    "confidence": "disputed",
+    "note": "The V&A says men started wearing detachable collars in the 1820s and names no inventor. For Troy's start the dates differ: the 1900 Census report (1902) says 'about seventy-five years ago', i.e. c.1825; Carole Turbin's history gives 1827 for Hannah Lord Montague's collar; the Albany Institute says 'some documents' put the Montague story in 1820 and other histories date Rev. Ebenezer Brown's manufacture to 1827 or 1829. So 1827 is Troy's usual date, not a proven world first."
+  },
+  "origin": {
+    "text": "The usual story comes from Troy, New York: Hannah Montague, wife of Orlando Montague, cut the dirty collars off his shirts so she could wash them on their own instead of laundering the whole shirt. Rev. Ebenezer Brown, a retired Methodist minister with a small dry-goods store, began making collars in quantity, at first in his household and then by paying neighbours' wives and daughters in store goods, and sold them as 'store collars'. These early 'string collars' were tied on with tape. Troy grew into the 'Collar City': cuff and shirt making began there in 1845, sewing machines arrived in the early 1850s, and by 1900 Troy made nearly 90% of America's collars and cuffs. The biggest maker became Cluett, Peabody & Co., whose roots go back to Maullin & Blanchard, collar makers in Troy from 1851, and whose brand was Arrow.",
+    "sources": [
+      "census-1902-collars",
+      "turbin-working-women",
+      "albany-50-collars",
+      "cluett-wiki"
+    ],
+    "confidence": "primary",
+    "note": "The Brown story, the 1845 start of cuffs and the market share come from the 1900 Census report (Troy made 89.5% of New York's collars and cuffs, and New York about 99% of the US total). The Montague part is local tradition: the Census report names only 'the wife of a Troy blacksmith', and the Albany Institute also calls Orlando a blacksmith, but Turbin describes him as 'a prosperous merchant and manufacturer of women's fine shoes'. Sewing-machine dates are from the Albany Institute; the 1851 Maullin & Blanchard start is from the Cluett Peabody history on Wikipedia, and the Albany Institute confirms Cluett, Peabody took over that older business."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Saving laundry. Only the collar touched the neck and got grimy, so it could be washed, starched hard and swapped daily while the shirt body was worn longer. It also let a man of modest means show a clean white collar, the sign of respectability, without owning many white shirts. Once starching took hold, collars were shaped into stiff stand-ups and turndowns worn with a tie or cravat; a white collar on a coloured shirt was normal business wear by the 1890s.",
+    "sources": [
+      "wiki-detachable",
+      "selvedge-collar",
+      "vam-fitzwilliam"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 45,
+    "max_f": 78,
+    "note": "A cotton or linen shirt body is light, but a starched collar buttoned to the throat is hot and stiff in real heat, so it tops out in the high 70s °F. It was built to be worn under a waistcoat and jacket: in the 40s °F wear it as intended, with a three-piece suit or wool waistcoat and an overcoat."
+  },
+  "components": {
+    "collar": [
+      "detachable-collar",
+      "tunic-neckband",
+      "wing-collar",
+      "club-collar"
+    ],
+    "closure": [
+      "button-front"
+    ],
+    "fabric": [
+      "cotton-poplin"
+    ],
+    "cuff": [
+      "button-cuff",
+      "french-cuff"
+    ],
+    "hem": [
+      "shirttail-hem"
+    ],
+    "detail": [
+      "collar-studs"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Starched linen or cotton collar",
+      "years": "1820s-present",
+      "differences": "The original and the 'proper' one: white linen or cotton, starched to a card-like stiffness and pressed into shape. It has to be boiled to remove old starch, re-starched and ironed each wash, which is why commercial collar laundries grew up alongside the factories.",
+      "sources": [
+        "wiki-detachable",
+        "selvedge-collar"
+      ],
+      "confidence": "secondary",
+      "short_name": "Starched collar",
+      "swatch": []
+    },
+    {
+      "name": "Paper, celluloid and rubber collars",
+      "years": "1860s-1920s",
+      "differences": "Cheap substitutes. Linen-covered paper collars were thrown away instead of washed; celluloid (the first commercial plastic) and rubber collars could be wiped clean. They look shinier and more rigid than linen, and fashionable people saw them as a poor man's imitation.",
+      "sources": [
+        "vam-fitzwilliam",
+        "selvedge-collar"
+      ],
+      "confidence": "primary",
+      "short_name": "Paper, celluloid, rubber",
+      "swatch": []
+    },
+    {
+      "name": "Soft and semi-soft collars",
+      "years": "1900s-1930s",
+      "differences": "Flannel collars for day wear became popular in the 1900s. In the 1920s Van Heusen's patented soft collar, made to hold its shape without starch, and fused ('trubenized') collars gave a crisp look with no starch, and led straight to collars sewn on for good.",
+      "sources": [
+        "vam-fitzwilliam",
+        "time-1925-soft-collars",
+        "selvedge-collar"
+      ],
+      "confidence": "secondary",
+      "short_name": "Soft collars",
+      "swatch": []
+    },
+    {
+      "name": "Collar shapes: high stand, wing, turndown, club",
+      "years": "1850s-1930s",
+      "differences": "The same shirt took many collars. Late-Victorian stand-up and wing collars could reach 5 inches high; turndown (fold-over) collars in point or rounded 'club' shapes took over for day wear by the 1910s-20s. Arrow alone sold more than 400 styles.",
+      "sources": [
+        "vam-fitzwilliam",
+        "enc-arrow-man",
+        "vintagedancer-1920s"
+      ],
+      "confidence": "secondary",
+      "short_name": "Collar shapes",
+      "swatch": []
+    },
+    {
+      "name": "Full dress (white tie) shirt",
+      "years": "1800s-present",
+      "differences": "The formal survivor: a white shirt with a stiff starched bib front and single cuffs, worn with a detachable starched wing collar and studs. Once the front and cuffs were also detachable; now only the collar is.",
+      "sources": [
+        "wiki-detachable"
+      ],
+      "confidence": "secondary",
+      "short_name": "Full dress shirt",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1840s-1900s",
+      "scene": "Victorian clerks and the 'white collar'",
+      "text": "The clean white collar became the badge of the office worker and the respectable middle class. In the 1890s a white collar on a coloured or striped shirt was normal business wear, and a high white collar on a white shirt was for evening and weddings. Collars rose to 5 inches or more for formal wear. The term 'white-collar' worker comes straight from it.",
+      "sources": [
+        "vam-fitzwilliam",
+        "selvedge-collar",
+        "turbin-collars"
+      ],
+      "confidence": "secondary",
+      "who": "Victorian clerks",
+      "short": "The clean white collar became the office worker's badge and named the 'white-collar' worker."
+    },
+    {
+      "decades": "1900s-1920s",
+      "scene": "The Arrow Collar Man",
+      "text": "Cluett, Peabody's ads for Arrow collars, drawn by J. C. Leyendecker from about 1905-07 to 1931, created the first male advertising pin-up: a square-jawed, polished young man in a high white collar.",
+      "sources": [
+        "enc-arrow-man",
+        "wiki-arrow",
+        "turbin-collars"
+      ],
+      "confidence": "secondary",
+      "note": "Start dates for the campaign vary: Encyclopedia.com and Wikipedia's lead say 1905, Turbin and the body of Wikipedia say 1907. End dates are given as 1930 or 1931.",
+      "who": "The Arrow Collar Man",
+      "short": "J. C. Leyendecker's Arrow ads made the first male advertising pin-up, in a high white collar."
+    },
+    {
+      "decades": "1910s-1930s",
+      "scene": "Soldiers, youth and the attached soft collar",
+      "text": "Men who wore attached collars in the First World War did not want to go back, and young men took to soft collars. Van Heusen's patented soft collar ate into the hard-collar trade so badly that Cluett, Peabody and others copied it and were sued (TIME, 1925). Cluett's own business moved from collars to collar-attached shirts through the 1920s, and Leyendecker switched to drawing Arrow shirts. By the 1930s the detachable collar was mostly for evening dress.",
+      "sources": [
+        "enc-arrow-man",
+        "time-1925-soft-collars",
+        "cluett-wiki",
+        "selvedge-collar"
+      ],
+      "confidence": "secondary",
+      "who": "Soldiers, youth, soft collars",
+      "short": "After the First World War soft collars took the trade; by the 1930s, mostly evening dress."
+    },
+    {
+      "decades": "1930s-present",
+      "scene": "Holdouts: white tie, the bar, Eton, clergy",
+      "text": "The stiff detachable collar hung on where tradition rules. White tie still calls for a starched wing collar, and the most formal morning dress takes a detachable wing or turndown collar; barristers in the UK, Ireland and Canada wear a wing collar with bands in court; Eton College boys wear stiff collars; and the clerical 'Roman' collar is a detachable collar, now often plastic.",
+      "sources": [
+        "wiki-detachable",
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary",
+      "who": "White tie, the bar, Eton",
+      "short": "Kept for white tie, barristers in court, Eton boys and the clergy's 'Roman' collar."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Peaky Blinders and the period revival",
+      "text": "The BBC's Peaky Blinders (2013-2022), set in 1919-1930s Birmingham, put men back in collarless 'grandad' shirts and striped shirts with white detachable club collars, studded closed with no tie. It sparked a run of retail 'Peaky' shirts, collar bars and Winchester (white collar, striped body) shirts. A small vintage scene still buys starched collars by neck size.",
+      "sources": [
+        "gg-peaky",
+        "vintagedancer-1920s"
+      ],
+      "confidence": "secondary",
+      "who": "Peaky Blinders",
+      "short": "Striped shirts with white detachable club collars, studded closed with no tie."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "spread-collar-dress-shirt",
+      "relation": "successor",
+      "note": "The modern dress shirt is the same shirt with the collar sewn on for good, made possible by soft and fused collars in the 1920s.",
+      "sources": [
+        "vam-fitzwilliam",
+        "time-1925-soft-collars",
+        "selvedge-collar"
+      ]
+    },
+    {
+      "garment_id": "club-collar-shirt",
+      "relation": "successor",
+      "note": "The rounded club collar was a common detachable shape on early-1920s dress shirts; modern club collar shirts sew it on.",
+      "sources": [
+        "vintagedancer-1920s"
+      ]
+    },
+    {
+      "garment_id": "wing-collar-shirt",
+      "relation": "sibling",
+      "note": "The formal branch. Traditional white-tie and morning-dress shirts take a detachable starched wing collar; many modern wing collar shirts have it attached.",
+      "sources": [
+        "wiki-detachable",
+        "wiki-morning-dress"
+      ]
+    },
+    {
+      "garment_id": "grandad-shirt",
+      "relation": "successor",
+      "note": "The collarless band-neck shirt is this shirt worn without its collar, which working men of the period did; it is now sold as a style in its own right.",
+      "sources": [
+        "gg-peaky",
+        "vintagedancer-1920s"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "grandad-shirt",
+      "how_to_tell_apart": "Look at the neckband. A shirt meant for a detachable collar has stud holes in the band, one at the back and one on each side at the front, and usually a very plain, narrow band. A modern grandad shirt is made to be worn as is: a finished band with a normal button at the front and no hole at the back.",
+      "sources": [
+        "wiki-detachable"
+      ],
+      "tell_short": "**A finished band** with a normal front button and no back stud hole.",
+      "tell_component": "tunic-neckband"
+    },
+    {
+      "garment_id": "club-collar-shirt",
+      "how_to_tell_apart": "Try to lift the collar off. A detachable club collar is a separate white piece held on with studs, often on a striped or coloured shirt, and there is a gap at the back where the stud shows. A modern club collar shirt has the rounded collar sewn on, usually in the same fabric as the body, with a normal top button.",
+      "sources": [
+        "wiki-detachable",
+        "gg-peaky"
+      ],
+      "tell_short": "**A rounded collar sewn on**, usually in the body's cloth, normal top button.",
+      "tell_component": "club-collar"
+    },
+    {
+      "garment_id": "wing-collar-shirt",
+      "how_to_tell_apart": "A detachable wing collar is very stiff, glossy with starch and taller, and the shirt underneath has only a band with stud holes. Most tuxedo wing collar shirts have a softer wing collar stitched to the shirt and a normal top button.",
+      "sources": [
+        "wiki-detachable",
+        "wiki-morning-dress"
+      ],
+      "tell_short": "**A softer wing collar stitched on**, with a normal top button.",
+      "tell_component": "wing-collar"
+    }
+  ],
+  "notable_makers": [
+    "Cluett, Peabody & Co. (Arrow)",
+    "Phillips-Jones (Van Heusen)"
+  ],
+  "sources": [
+    {
+      "key": "wiki-detachable",
+      "kind": "writeup",
+      "title": "Detachable collar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Detachable_collar"
+    },
+    {
+      "key": "vam-fitzwilliam",
+      "kind": "museum",
+      "title": "Fitzwilliam collar, Morgan and Ball, London, 1890-1900 (V&A, O40183)",
+      "url": "https://collections.vam.ac.uk/item/O40183/fitzwilliam-collar-morgan-and-ball"
+    },
+    {
+      "key": "albany-50-collars",
+      "kind": "museum",
+      "title": "New York's Capital Region in 50 Objects: Shirt Collars (Albany Institute of History & Art)",
+      "url": "https://www.albanyinstitute.org/online-exhibition/50-objects/section/shirt-collars"
+    },
+    {
+      "key": "selvedge-collar",
+      "kind": "writeup",
+      "title": "How the detachable collar came and went (Selvedge, from the Textile Research Centre Leiden)",
+      "url": "https://www.selvedge.org/blogs/journal/how-the-detachable-collar-came-and-went"
+    },
+    {
+      "key": "cluett-wiki",
+      "kind": "writeup",
+      "title": "Cluett Peabody & Company (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cluett_Peabody_%26_Company"
+    },
+    {
+      "key": "enc-arrow-man",
+      "kind": "writeup",
+      "title": "Arrow Collar Man (St. James Encyclopedia of Popular Culture, via Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/history/culture-magazines/arrow-collar-man"
+    },
+    {
+      "key": "wiki-arrow",
+      "kind": "writeup",
+      "title": "Arrow (brand) / Arrow Collar Man (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arrow_Collar_Man"
+    },
+    {
+      "key": "turbin-collars",
+      "kind": "writeup",
+      "title": "Collars and Consumers: Changing Images of American Manliness and Business, Carole Turbin (Enterprise & Society, abstract)",
+      "url": "https://www.cambridge.org/core/journals/enterprise-and-society/article/collars-and-consumers-changing-images-of-american-manliness-and-business/7D426F66B386ECFB8605A78A8236A093"
+    },
+    {
+      "key": "time-1925-soft-collars",
+      "kind": "archive",
+      "title": "Business & Finance: Soft Collars (TIME, 26 January 1925)",
+      "url": "https://time.com/archive/6862006/business-finance-soft-collars"
+    },
+    {
+      "key": "gg-peaky",
+      "kind": "writeup",
+      "title": "Menswear Expert Reviews Peaky Blinders (Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/peaky-blinders-menswear-review/"
+    },
+    {
+      "key": "vintagedancer-1920s",
+      "kind": "writeup",
+      "title": "1920s Men's Shirts and Collars (Vintage Dancer)",
+      "url": "https://vintagedancer.com/1920s/roaring-1920s-mens-shirts/"
+    },
+    {
+      "key": "census-1902-collars",
+      "kind": "archive",
+      "title": "Twelfth Census of the United States, Census Bulletin No. 188: Manufactures, Collars and Cuffs (1902)",
+      "url": "https://www2.census.gov/library/publications/decennial/1900/bulletins/manufacturing/188-manufactures-collars-and-cuffs.pdf"
+    },
+    {
+      "key": "turbin-working-women",
+      "kind": "book",
+      "title": "Working Women of Collar City: Gender, Class, and Community in Troy, 1864-86, Carole Turbin (2023), p. 20",
+      "url": "https://books.google.com/books?id=VbG1EAAAQBAJ&pg=PA20"
+    },
+    {
+      "key": "wiki-white-tie",
+      "kind": "writeup",
+      "title": "White tie (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/White_tie"
+    },
+    {
+      "key": "wiki-morning-dress",
+      "kind": "writeup",
+      "title": "Morning dress (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Morning_dress"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In Troy, New York, the story goes, a wife tired of washing whole shirts when only the collars were dirty, so she cut them off and washed them on their own.[^census-1902-collars][^turbin-working-women] Sources disagree on her husband's trade and on the year; 1827 is Troy's usual date, not a proven first.[^albany-50-collars][^turbin-working-women][^vam-fitzwilliam] A retired minister, Ebenezer Brown, started making them in quantity and sold them as 'store collars'.[^census-1902-collars]\n\nIt saved on laundry. Only the collar touched the neck, so it could be washed, starched hard and changed daily, and a man of modest means could still show a clean white collar.[^wiki-detachable][^selvedge-collar] By 1900 Troy made nearly 90% of America's collars and cuffs.[^census-1902-collars] The clean collar became the badge of the office worker and gave its name to the 'white-collar' worker.[^vam-fitzwilliam][^turbin-collars]\n\nAfter the First World War, men who had worn attached collars did not want to go back, and soft collars that needed no starch took the trade.[^enc-arrow-man][^time-1925-soft-collars][^selvedge-collar] By the 1930s it was mostly for evening dress.[^selvedge-collar] It lives on in white tie, at the bar and in the clergy's collar,[^wiki-detachable] and Peaky Blinders put the striped shirt with a white club collar back on screen.[^gg-peaky]",
+    "fit": "Get the collar size right before anything else. The collar and the band must be the same neck size or the studs won't line up, and a starched collar doesn't give: it should close with one finger's room. A collar that stands away from the neck, with the tie knot sagging below it, looks borrowed. Match the height to your neck: a long neck can carry a tall wing or stand, a short one wants a low turndown, because a tall collar on a short neck looks like a brace.\n\nDon't cut the body tight. It is worn under a waistcoat, so a skin-fitted body gains nothing and pulls at the studs; it wants a little ease and a tail long enough to stay tucked when you sit. The back stud must be short and flat or it digs in all day.",
+    "wearing": "At night it belongs under a [[tailcoat]] and white [[waistcoat]], with a starched wing collar and a white bow tie. This is where a detachable collar is plainly better than an attached one: nothing sewn on stays that stiff and white all evening. Under a [[morning-coat]] with [[cashmere-stripe-trousers]], wear a stiff white turndown and a tie, and keep the wing collar for evening.\n\nFor day, the best version is a narrow-striped body, blue or brown on white, with a plain white club or point collar and a tie. Put a [[waistcoat]] over it, with [[grey-flannels]] or a three-piece [[sack-suit]] in flannel or tweed, and dark [[derby-shoe]]s or [[oxford-shoe]]s. Keep everything around it heavy and matt: a slim shiny suit or sneakers make the collar look borrowed. Studded shut with no tie, it looks lifted from television; add the tie. It is the wrong shirt for heat and for anything casual. If you want the band neck open, wear a [[grandad-shirt]] instead.",
+    "keep": [
+      "A low, plain neckband with stud holes at the back and front, and no collar sewn on.",
+      "A white collar. A collar in the body's cloth throws away the contrast that makes the shirt worth wearing.",
+      "Proper studs: short and flat at the back, longer at the front.",
+      "Long sleeves with cuffs and a long tail that stays tucked."
+    ],
+    "fine_to_change": [
+      "A semi-stiff collar for day. Full starch is worth the work only for white tie.",
+      "A striped or coloured body; narrow stripes on white look best.",
+      "Any collar shape that suits your neck: wing for evening, point or club turndown for day.",
+      "Button cuffs or French cuffs for day.",
+      "A trimmer body than the old full cut, as long as it still sits easily under a waistcoat."
+    ],
+    "no_longer": [
+      "Sewing the collar on for good makes it an ordinary dress shirt, like a [[spread-collar-dress-shirt]], [[club-collar-shirt]] or [[wing-collar-shirt]], depending on the shape.",
+      "A finished band with a normal top button and no back stud hole makes it a [[grandad-shirt]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Detachable Collar Shirt",
+      "card_line": "Shirt with a low neckband and a separate collar fixed with studs.",
+      "hero_mode": "rings",
+      "origin_short": "In Troy, New York's usual story, dated 1827, a wife cut off her husband's dirty collars to wash them alone. A retired minister then sold them as 'store collars'.",
+      "wear_short": "It earns its trouble in two places: under white tie, with a starched wing collar, and as a striped day shirt with a plain white turndown or club collar.",
+      "formality_note": "White tie and morning dress; wrong for anything casual.",
+      "weather_note": "A starched collar at the throat tops out in the high 70s°F.",
+      "third_fact_value": "Wing, turndown or club",
+      "third_fact_note": "A separate collar studded to a low band; wing for evening, turndown for day.",
+      "era_note": "Dating from the 1820s, separate collars survive with formal evening dress.",
+      "fit_rule": "Collar and band the same neck size, closing with one finger's room; a body with a little ease.",
+      "wearing_rule": "By day, a narrow-striped body with a plain white collar and a tie, under a waistcoat.",
+      "buying_rule": "Any collar shape suits a plain stud-holed neckband, provided the collar is white, the studs proper and the tail long.",
+      "signature": "**A separate white collar** studded onto a low neckband.",
+      "anatomy": [
+        {
+          "component_id": "detachable-collar",
+          "label": "Separate white collar",
+          "note": "Starched, so it stays stiff and white all evening. Must match the band's neck size."
+        },
+        {
+          "component_id": "tunic-neckband",
+          "label": "Low neckband",
+          "note": "Plain, with stud holes at the back and front, and no collar sewn on."
+        },
+        {
+          "component_id": "button-cuff",
+          "label": "Buttoned cuffs",
+          "note": "Long sleeves, finished with buttoned cuffs."
+        },
+        {
+          "component_id": "shirttail-hem",
+          "label": "Long tail",
+          "note": "Long enough to stay tucked when you sit."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "collar-studs",
+          "label": "Collar studs",
+          "note": "Short and flat at the back, or it digs in all day; longer at the front."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Collar closes with finger's room",
+          "component_id": "detachable-collar"
+        },
+        {
+          "label": "A little ease in body",
+          "at": {
+            "view": 0,
+            "point": [
+              175,
+              560
+            ]
+          }
+        },
+        {
+          "label": "Tail stays tucked sitting",
+          "component_id": "shirttail-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Over it",
+          "works": "At night a [[tailcoat]] and white [[waistcoat]]; by day a [[morning-coat]], or a [[waistcoat]] with a flannel or tweed three-piece [[sack-suit]].",
+          "avoid": "A slim, shiny suit, which makes the collar look borrowed."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[cashmere-stripe-trousers]] with morning dress; [[grey-flannels]] by day."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Dark [[derby-shoe]]s or [[oxford-shoe]]s.",
+          "avoid": "Sneakers."
+        },
+        {
+          "slot": "Colour",
+          "works": "A narrow-striped body, blue or brown on white, with a plain white collar."
+        },
+        {
+          "slot": "Tie",
+          "works": "Always: a white bow tie with the wing collar, a tie with a day turndown.",
+          "avoid": "Studded shut with no tie, a television look. For an open band, wear a [[grandad-shirt]]."
+        }
+      ],
+      "outfit": [
+        "waistcoat",
+        "grey-flannels",
+        "derby-shoe"
+      ],
+      "variants_tell": "Collars came in starched linen, paper, celluloid or soft cloth, and in wing, point or club shapes.",
+      "timeline_origin": {
+        "who": "Troy, New York",
+        "short": "By the usual story, collars cut off to wash alone, then made as 'store collars'."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "A plain white collar on a narrow-striped body."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true,
+  "worn_with": [
+    {
+      "garment_id": "tailcoat",
+      "note": "White tie: the tailcoat goes over a stiff-fronted dress shirt with a starched detachable wing collar, from the late 1800s to formal evenings today.",
+      "sources": [
+        "wiki-white-tie",
+        "wiki-detachable"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "morning-coat",
+      "note": "Morning dress for weddings and formal day events: a white detachable turndown collar with a tie, or a high detachable wing collar for the most formal version.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "cashmere-stripe-trousers",
+      "note": "The striped 'cashmere' trousers of morning dress, worn with the same stiff-collared shirt.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "waistcoat",
+      "note": "Worn over it in morning dress and white tie, and in the three-piece suits of 1920s working men as shown in Peaky Blinders; the high-buttoning waistcoat hid all but the collar.",
+      "sources": [
+        "wiki-morning-dress",
+        "wiki-white-tie",
+        "gg-peaky"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "oxford-shoe",
+      "note": "Polished black plain cap-toe Oxfords are the shoe for morning dress.",
+      "sources": [
+        "wiki-morning-dress"
+      ],
+      "confidence": "secondary"
+    }
+  ]
+}

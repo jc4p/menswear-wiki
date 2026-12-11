@@ -1,0 +1,487 @@
+{
+  "garment_id": "board-shorts",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw one version: modern board shorts. Loose shorts with a straight leg ending just above the knee (the leg is a little longer than it is wide; no body). Front: a firm, wide non-elastic waistband with no belt loops. The waistband is split at the centre front over a short fly: two small metal eyelets on each side of the split, laced together with a cord tied in a small bow. Below the lacing a short fly flap with a stitched outline (hook-and-loop underneath, not drawn). One very small key pocket with a flap, sewn on the outer side of the wearer's left leg just below the waistband, with one small round grommet on the pocket. No other pockets: no side pockets, no back pockets. Plain hems with a single row of stitching. Back view: plain back with the waistband and a centre back seam, no pockets, no yoke.",
+  "edits": [
+    "On the front view, draw the lace-up closure clearly: two small round metal eyelets (black outlined rings) on each side of the centre-front split in the waistband, four eyelets in all, with the cord threaded through them in a criss-cross and tied in the small bow. Also make the inside of the waist opening pure white (remove the light grey fill)."
+  ],
+  "status": "approved",
+  "notes": "checked: firm waistband with no belt loops; lace-up fly (four metal eyelets, cord tied in a bow) over a stitched fly flap; small flap key pocket with grommet on the wearer's left leg below the waistband; no side or back pockets; straight loose leg ending above the knee; plain hems; plain back with centre back seam. Plain hem drawn (scalloped hem is a listed alternative).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          49,
+          189,
+          479,
+          811
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          521,
+          189,
+          951,
+          811
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "lace-up-fly",
+        "kind": "closure",
+        "label": "Lace-up fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Four metal eyelets on the split front waistband laced with a cord tied in a bow.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              218,
+              200,
+              311,
+              346
+            ],
+            "marker": [
+              264,
+              253
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              176,
+              178,
+              353,
+              368
+            ],
+            "crop_garment": 0.935
+          }
+        ]
+      },
+      {
+        "id": "hook-and-loop-fly",
+        "kind": "closure",
+        "label": "Velcro fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched short fly flap directly below the lace-up closure.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              263,
+              284,
+              305,
+              477
+            ],
+            "marker": [
+              284,
+              380
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              204,
+              295,
+              364,
+              465
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No buttons drawn on the fly.",
+        "placements": []
+      },
+      {
+        "id": "drawstring-waist",
+        "kind": "closure",
+        "label": "Drawstring waist",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Flat non-elastic split waistband with laced eyelets rather than a gathered drawstring waist.",
+        "placements": []
+      },
+      {
+        "id": "key-pocket",
+        "kind": "pocket",
+        "label": "Key pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small flap pocket with a drainage grommet on the outer left leg below the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              405,
+              316,
+              462,
+              473
+            ],
+            "marker": [
+              435,
+              405
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              354,
+              309,
+              514,
+              480
+            ],
+            "crop_garment": 0.642
+          }
+        ]
+      },
+      {
+        "id": "quick-dry-synthetic",
+        "kind": "fabric",
+        "label": "Quick-dry synthetic",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth lightweight synthetic fabric shown across the shorts.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              85,
+              430,
+              235,
+              620
+            ],
+            "marker": [
+              160,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              44,
+              402,
+              276,
+              648
+            ],
+            "crop_garment": 0.9
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shows smooth synthetic board-short cloth rather than diagonal cotton twill.",
+        "placements": []
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shows smooth lightweight synthetic cloth rather than heavy duck canvas.",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Straight turned-under leg hems finished with a single row of stitching.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              49,
+              758,
+              246,
+              811
+            ],
+            "marker": [
+              148,
+              792
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              68,
+              699,
+              228,
+              870
+            ],
+            "crop_garment": 0.633
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              758,
+              718,
+              811
+            ],
+            "marker": [
+              620,
+              792
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              540,
+              699,
+              700,
+              870
+            ],
+            "crop_garment": 0.635
+          }
+        ]
+      },
+      {
+        "id": "scalloped-hem",
+        "kind": "hem",
+        "label": "Scalloped hem",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Leg hems are straight across with no curved side notch.",
+        "placements": []
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth upper front below the waistband with no pleats.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              82,
+              260,
+              255,
+              385
+            ],
+            "marker": [
+              165,
+              320
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              56,
+              203,
+              281,
+              442
+            ],
+            "crop_garment": 0.882
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs are cut straight rather than wide.",
+        "placements": []
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Straight-cut legs running at a consistent width down to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              265,
+              475,
+              479,
+              811
+            ],
+            "marker": [
+              375,
+              640
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              167,
+              425,
+              577,
+              861
+            ],
+            "crop_garment": 0.72
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining construction cannot be verified from this exterior flat drawing.",
+        "placements": []
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Seams show single or double stitching rather than three parallel rows.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "bermuda-shorts",
+        "tells": [
+          {
+            "feature": "lace-up waist tie through metal eyelets",
+            "component_id": "lace-up-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              218,
+              200,
+              311,
+              346
+            ],
+            "marker": [
+              264,
+              253
+            ],
+            "crop": [
+              176,
+              178,
+              353,
+              368
+            ],
+            "crop_garment": 0.935
+          },
+          {
+            "feature": "short stitched Velcro fly below the lacing",
+            "component_id": "hook-and-loop-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              263,
+              284,
+              305,
+              477
+            ],
+            "marker": [
+              284,
+              380
+            ],
+            "crop": [
+              204,
+              295,
+              364,
+              465
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "plain waistband with no belt loops",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              91,
+              193,
+              437,
+              286
+            ],
+            "marker": [
+              145,
+              240
+            ],
+            "crop": [
+              104,
+              119,
+              331,
+              360
+            ],
+            "crop_garment": 0.701
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.4,
+      "usage": {
+        "prompt": 4610,
+        "output": 1045,
+        "thinking": 7224
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole pair of shorts in solid navy (a very dark blue, never royal or slate blue), a smooth, matte quick-drying synthetic cloth: both legs, the waistband, the fly flap, the small key pocket and its flap all in the same navy. The metal eyelets on the waistband and the grommet on the key pocket are plain dull metal. The lace cord through the eyelets is tonal navy.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "a solid navy or faded olive pair can take any shirt"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Usually one solid colour."
+      },
+      {
+        "field": "new_components:quick-dry-synthetic",
+        "quote": "Smooth, tightly woven polyester or nylon for board shorts and swimwear"
+      },
+      {
+        "field": "new_components:lace-up-fly",
+        "quote": "Metal eyelets on either side of the front opening, laced together with a cord"
+      },
+      {
+        "field": "new_components:key-pocket",
+        "quote": "often vented with a grommet so water drains out"
+      }
+    ]
+  }
+}

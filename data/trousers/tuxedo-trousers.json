@@ -1,0 +1,536 @@
+{
+  "id": "tuxedo-trousers",
+  "name": "Tuxedo Trousers",
+  "aka": [
+    "dinner suit trousers",
+    "black tie trousers",
+    "evening trousers",
+    "tux pants"
+  ],
+  "category": "trousers",
+  "type": "tailored-trousers",
+  "lineage": [
+    "tailoring",
+    "formal"
+  ],
+  "style_tags": [
+    "tailored"
+  ],
+  "length": "full",
+  "formality": 5,
+  "summary": "The trousers of a dinner suit, in the jacket's own black or midnight-blue cloth with a silk stripe down each outseam, no belt loops and no turn-ups. Wear them at the natural waist on braces or side adjusters, so the cummerbund or waistcoat covers the waistband all evening.",
+  "era": {
+    "start_year": 1880,
+    "end_year": null,
+    "text": "The trousers are older than the tuxedo itself. Evening trousers worn with the tailcoat were made in the coat's own cloth by the 1860s and picked up military-style ribbon braid on the outseams in the 1850s. When the tailless dinner jacket arrived for informal evenings in the 1880s (the Prince of Wales was wearing one by 1886, the year it reached Tuxedo Park, New York), it was worn with the same kind of trousers. By the 1920s tailoring journals described a one-inch braid for dinner trousers and two strips for full dress. Still standard black-tie wear today.",
+    "sources": [
+      "btg-early-victorian",
+      "btg-dinner-jacket-debut",
+      "international-tailor-1923"
+    ],
+    "confidence": "secondary",
+    "note": "The start year is given as 1880 for the decade the dinner jacket appeared; the jacket's own first date is disputed (Henry Poole cites an 1865 smoking jacket for the Prince of Wales, while Tuxedo Park lore dates the American debut to October 1886). The trousers themselves continue earlier evening-dress trousers."
+  },
+  "origin": {
+    "text": "No single maker. They are the evening-dress trousers of Victorian Britain, made by the same West End tailors who cut the tailcoat and, later, the dinner jacket (Henry Poole & Co. made an early dinner jacket for the Prince of Wales). The side braid was borrowed from military dress uniforms, where braid on the outseam was common, and civilian tailors had been putting military braid on fashionable legwear since the Napoleonic era. Through the late 19th and early 20th centuries the braid was optional on the trousers worn with a dinner jacket: an 1899 trade paper even reported it was 'gradually dying out' except among military men and some actors. It came back and settled as the rule: one stripe for black tie, two for white tie.",
+    "sources": [
+      "btg-early-victorian",
+      "btg-edwardian",
+      "vam-pantaloons",
+      "wool-cotton-1899",
+      "btg-dinner-jacket-debut"
+    ],
+    "confidence": "secondary"
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Informal evening dress: dinners at home or in the country, restaurants and the theatre, where a tailcoat felt too much. The cut follows from the outfit. The waist sits high so a waistcoat, cummerbund or closed double-breasted jacket covers it all evening; belts are ruled out because they add bulk and show if the trousers slip. The seam is covered with braid or silk facing to match the lapels, side pockets sit in the seam so they don't spoil the line, and the legs have no turn-ups, which were seen as a casual, mud-guarding detail. The cloth is the jacket's own. Barathea, a dense worsted weave that looks matte and very black, is the usual choice; Dormeuil's grain de poudre evening cloth is built on its barathea, and a wool-mohair mix gives a lighter, crisper cloth with a natural shine for hot rooms.",
+    "sources": [
+      "btg-classic-tuxedo",
+      "btg-edwardian",
+      "permanentstyle-black-tie-cloth",
+      "dormeuil-tuxedo-2023"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 40,
+    "max_f": 80,
+    "note": "Usually a mid-weight worsted such as barathea or a wool-mohair blend, worn mostly indoors. On their own they are comfortable from about 55 to 78 °F; lightweight tropical wool or mohair versions handle summer weddings better. For walking between car and venue near 40 °F, the overcoat matters more than the trousers; thin silk or merino long underwear is the only realistic extra layer."
+  },
+  "components": {
+    "closure": [
+      "button-fly",
+      "zip-fly"
+    ],
+    "pocket": [
+      "side-seam-pocket",
+      "jetted-back-pocket"
+    ],
+    "fabric": [
+      "wool-barathea",
+      "mohair-suiting"
+    ],
+    "hem": [
+      "plain-hem"
+    ],
+    "waistband": [
+      "high-rise",
+      "suspender-buttons",
+      "side-adjusters",
+      "flat-front",
+      "single-pleat"
+    ],
+    "leg": [
+      "straight-leg",
+      "tapered-leg"
+    ],
+    "detail": [
+      "silk-side-stripe"
+    ]
+  },
+  "variants": [
+    {
+      "name": "White tie (full dress) trousers",
+      "years": "1850s-present",
+      "differences": "Worn with the tailcoat rather than the dinner jacket. Cut even higher to meet the short waistcoat, and traditionally carry two narrow braids (or one very broad one) on each outseam instead of the single stripe of black tie.",
+      "sources": [
+        "international-tailor-1923",
+        "btg-jazz-age",
+        "btg-1930s"
+      ],
+      "confidence": "secondary",
+      "short_name": "White tie",
+      "swatch": []
+    },
+    {
+      "name": "Braid vs satin vs grosgrain stripe",
+      "years": "1850s-present",
+      "differences": "The original stripe was a woven ribbon braid. After the Second World War a flat strip of satin, matched to the lapel facings, became accepted and is now the usual version; grosgrain (a ribbed silk) goes with grosgrain lapels.",
+      "sources": [
+        "btg-1930s",
+        "btg-classic-tuxedo"
+      ],
+      "confidence": "secondary",
+      "short_name": "Braid, satin, grosgrain",
+      "swatch": []
+    },
+    {
+      "name": "Midnight blue",
+      "years": "1930s-present",
+      "differences": "Very dark navy cloth with black silk facings. Taken up by the Duke of Windsor and Hollywood stars in the 1930s because it reads 'blacker than black' under artificial light.",
+      "sources": [
+        "btg-1930s"
+      ],
+      "confidence": "secondary",
+      "swatch": [
+        {
+          "name": "midnight blue",
+          "hex": "#353C48",
+          "from_drawing": true
+        },
+        {
+          "name": "black",
+          "hex": "#353534",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Ready-to-wear and rental versions",
+      "years": "1930s-present",
+      "differences": "Ready-to-wear dinner suits were mass-marketed from the 1930s by Philadelphia's S. Rudofker's Sons (later After Six), and renting formal wear by the day became an option at the same time. Rental trousers are made with a large share of synthetic fibre so they stand up to wear and stains; the pastel prom and wedding tuxedos of the 1970s were cheap polyester.",
+      "sources": [
+        "btg-1930s",
+        "btg-counterculture",
+        "permanentstyle-black-tie-cloth"
+      ],
+      "confidence": "secondary",
+      "short_name": "Ready-to-wear, rental",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1880s-1910s",
+      "scene": "Edwardian society and the new dinner jacket",
+      "text": "The dinner jacket spread from the Prince of Wales's circle to New York's Tuxedo Park and gave the trousers their American name. In this era the trousers simply matched the jacket; whether they had braid did not much matter, and it could be one stripe or two. Matching the trouser stripe to the lapel facings and the bow tie began just before the First World War.",
+      "sources": [
+        "btg-dinner-jacket-debut",
+        "btg-edwardian"
+      ],
+      "confidence": "secondary",
+      "who": "Edwardian society",
+      "short": "Trousers simply matched the jacket; one stripe or two, or none, mattered little."
+    },
+    {
+      "decades": "1920s-1930s",
+      "scene": "Jazz Age and Hollywood's golden age of evening wear",
+      "text": "Trousers rose high and grew full to match the short evening waistcoat, and the Duke of Windsor made midnight blue and the double-breasted dinner jacket fashionable. Hollywood carried the look worldwide. By 1940 Esquire was warning readers off 'Himalayan high rise trousers' so they wouldn't be mistaken for bandmasters.",
+      "sources": [
+        "btg-jazz-age",
+        "btg-1930s"
+      ],
+      "confidence": "secondary",
+      "who": "Jazz Age and Hollywood",
+      "short": "Trousers rose high and grew full; the Duke of Windsor made midnight blue fashionable."
+    },
+    {
+      "decades": "1960s-1970s",
+      "scene": "Mods, peacocks and the rental tuxedo",
+      "text": "The youth 'peacock revolution' broke black tie's rules. Slim mod-era suits gave way to neo-Edwardian velvet and, in the 1970s, flared trousers, broad lapels and pastel rental tuxedos for proms and weddings. A wide satin-covered waistband was sold to replace what Esquire in 1969 called 'the unsightly scourge called a cummerbund', and magazines showed formal trousers in red and black checks and paisley.",
+      "sources": [
+        "btg-counterculture"
+      ],
+      "confidence": "secondary",
+      "who": "Mods, peacocks, rental tuxedos",
+      "short": "Flares and pastel rentals broke black tie's rules; magazines showed checked and paisley formal trousers."
+    },
+    {
+      "decades": "1966-present",
+      "scene": "Yves Saint Laurent's Le Smoking",
+      "text": "Saint Laurent's 1966 tuxedo for women put the satin-striped trousers on the Paris runway as a statement of androgyny, at a time when women in trousers were still frowned on in many places. It made the striped evening trouser a recurring piece of women's fashion.",
+      "sources": [
+        "btg-women"
+      ],
+      "confidence": "secondary",
+      "who": "Yves Saint Laurent",
+      "short": "Le Smoking put the striped trousers on women in 1966, as a statement of androgyny."
+    },
+    {
+      "decades": "2010s",
+      "scene": "Casual side-stripe trousers",
+      "text": "Side-striped trousers left black tie and became a fashion item. By late 2016 MR PORTER was styling satin-trimmed wool trousers with sneakers and selling drawstring and sweatpant versions. The stripe had become a style detail rather than a dress-code marker, though MR PORTER traced the trend as much to 1970s sportswear and vintage military trousers as to the tuxedo.",
+      "sources": [
+        "mrporter-side-stripe-2016"
+      ],
+      "confidence": "secondary",
+      "note": "MR PORTER (2016) credits the trend to 1970s sportswear and vintage US army officers' trousers; the tuxedo stripe is one ancestor among several, not the sole source.",
+      "who": "MR PORTER",
+      "short": "Satin-trimmed trousers with sneakers, drawstring and sweatpant versions; a style detail, not a dress code."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "cashmere-stripe-trousers",
+      "relation": "sibling",
+      "note": "The daytime formal equivalent, worn with the morning coat: also cut high and held by braces or side adjusters rather than a belt, but striped all through the cloth rather than down the seam.",
+      "sources": [
+        "favourbrook-formal-trousers"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "dinner-jacket",
+      "note": "Black tie since the 1880s: the trousers are cut from the same cloth as the dinner jacket. Edwardian men cared more that the trousers matched the jacket than whether they had braid.",
+      "sources": [
+        "btg-classic-tuxedo",
+        "btg-edwardian"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "tailcoat",
+      "note": "White tie, the older pairing: Victorian evening trousers were cut from the tailcoat's cloth by the 1860s, and from the 1920s full-dress trousers carried two narrow braids or one broad one.",
+      "sources": [
+        "btg-early-victorian",
+        "international-tailor-1923",
+        "btg-jazz-age"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "waistcoat",
+      "note": "Black and white tie: a waistcoat or cummerbund covers the high waistband. Esquire reported in 1933 that new dinner jackets came with a waistcoat of the jacket's cloth, and the white waistcoat had gone back to the tailcoat.",
+      "sources": [
+        "btg-classic-tuxedo",
+        "btg-1930s"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "white-dinner-jacket",
+      "note": "Warm-weather black tie from the 1930s resorts of Palm Beach and Cannes: Esquire in 1936 paired light dinner jackets with black tropical-weight dress trousers.",
+      "sources": [
+        "btg-1930s"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "wing-collar-shirt",
+      "note": "The wing collar became the usual collar on Edwardian evening shirts; by the mid-1930s Esquire noted the soft turndown collar had overtaken it with the dinner jacket.",
+      "sources": [
+        "btg-edwardian",
+        "btg-1930s"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "oxford-shoe",
+      "note": "Patent leather shoes replaced evening dress boots in the Edwardian years; Esquire's 1936 warm-weather black tie paired black dress trousers with patent leather oxfords or pumps.",
+      "sources": [
+        "btg-edwardian",
+        "btg-1930s"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "cashmere-stripe-trousers",
+      "how_to_tell_apart": "Morning-dress trousers have stripes woven all through the cloth and no stripe on the seam. Tuxedo trousers are plain black or midnight blue with a single shiny stripe only down the outside seam.",
+      "sources": [
+        "favourbrook-formal-trousers",
+        "btg-classic-tuxedo"
+      ],
+      "tell_short": "**Stripes woven all through grey cloth**, and none on the seam."
+    },
+    {
+      "garment_id": "adidas-track-pants",
+      "how_to_tell_apart": "Track pant stripes are knit or printed, often three of them, on a stretchy synthetic with an elastic waist and cuffs. A tuxedo stripe is a single band of satin or braid on wool trousers with a fly and a tailored waistband.",
+      "sources": [
+        "btg-classic-tuxedo",
+        "mrporter-side-stripe-2016"
+      ],
+      "tell_short": "**Knit or printed stripes**, often three, on stretchy synthetic with an elastic waist.",
+      "tell_component": "three-stripe-side-tape"
+    }
+  ],
+  "notable_makers": [
+    "After Six",
+    "Saint Laurent"
+  ],
+  "sources": [
+    {
+      "key": "btg-early-victorian",
+      "kind": "writeup",
+      "title": "Early Victorian Men's Clothing: Black Dominates 1840s-1880s (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/black-tie-tuxedo-history/early-victorian-black-dominates/"
+    },
+    {
+      "key": "btg-dinner-jacket-debut",
+      "kind": "writeup",
+      "title": "Late Victorian Dinner Jacket Debut - 1880s (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/black-tie-tuxedo-history/dinner-jacket-debut/"
+    },
+    {
+      "key": "btg-edwardian",
+      "kind": "writeup",
+      "title": "Edwardian Tuxedos & Black Tie - 1900s-1910s (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/black-tie-tuxedo-history/edwardian-tuxedo-black-tie/"
+    },
+    {
+      "key": "btg-jazz-age",
+      "kind": "writeup",
+      "title": "Jazz Age Tuxedo 1920s (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/black-tie-tuxedo-history/jazz-age-tuxedo-1920s/"
+    },
+    {
+      "key": "btg-1930s",
+      "kind": "writeup",
+      "title": "Depression Era Black Tie - 1930s Golden Age of Tuxedos (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/black-tie-tuxedo-history/depression-1930s-black-tie/"
+    },
+    {
+      "key": "btg-counterculture",
+      "kind": "writeup",
+      "title": "Counterculture Black Tie Tuxedo 1960s-1970s (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/black-tie-tuxedo-history/counterculture-black-tie-tuxedo/"
+    },
+    {
+      "key": "btg-classic-tuxedo",
+      "kind": "writeup",
+      "title": "Classic Tuxedo - Dinner Suits (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/classic/tuxedo-dinner-suit/"
+    },
+    {
+      "key": "btg-women",
+      "kind": "writeup",
+      "title": "Women's Tuxedos and Tailcoats (Black Tie Guide, Gentleman's Gazette)",
+      "url": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/advanced/women-tuxedo-tailcoat/"
+    },
+    {
+      "key": "vam-pantaloons",
+      "kind": "museum",
+      "title": "Pantaloon trousers with applied silk braid, Great Britain, 1810-1820, T.41-1986 (Victoria and Albert Museum)",
+      "url": "https://collections.vam.ac.uk/item/O116319/trousers-unknown/"
+    },
+    {
+      "key": "wool-cotton-1899",
+      "kind": "book",
+      "title": "Wool and Cotton Reporter and Financial Gazette (1899), p. 324",
+      "url": "https://books.google.com/books?id=VmJYAAAAYAAJ&pg=PA324"
+    },
+    {
+      "key": "international-tailor-1923",
+      "kind": "book",
+      "title": "The International Tailor, vols. 10-11 (1923), p. 6",
+      "url": "https://books.google.com/books?id=BvFi4UfJ0EEC&q=%22evening+trousers%22+braid+%22outside+seam%22"
+    },
+    {
+      "key": "mrporter-side-stripe-2016",
+      "kind": "writeup",
+      "title": "Three Ways To Wear The Side-Striped Trouser Trend (MR PORTER The Journal, 2016)",
+      "url": "https://www.mrporter.com/en-us/journal/fashion/three-ways-to-wear-the-side-striped-trouser-trend-690046"
+    },
+    {
+      "key": "permanentstyle-black-tie-cloth",
+      "kind": "writeup",
+      "title": "The guide to cloth for black tie or tuxedo (Simon Crompton, Permanent Style, 2016)",
+      "url": "https://www.permanentstyle.com/2016/09/the-guide-to-cloth-for-black-tie-or-tuxedo"
+    },
+    {
+      "key": "dormeuil-tuxedo-2023",
+      "kind": "maker",
+      "title": "Ceremony Meets Modernity in Tuxedo Suits (Dormeuil, 2023)",
+      "url": "https://dormeuil.com/blogs/news/ceremony-meets-modernity-in-tuxedo-suits"
+    },
+    {
+      "key": "favourbrook-formal-trousers",
+      "kind": "maker",
+      "title": "A Guide To Formal Trousers (Favourbrook journal)",
+      "url": "https://favourbrook.com/blogs/journal/how-to-wear-formal-trousers-properly"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Before there was a tuxedo, there were evening trousers. By the 1850s tailcoat trousers had gained a ribbon braid down the outside seam, borrowed from military dress uniform[^btg-early-victorian][^vam-pantaloons], and by the 1860s they matched the coat's cloth[^btg-early-victorian]. The tailless dinner jacket that arrived for informal evenings in the 1880s kept the same trousers. Sources disagree on the jacket's first date, but the Prince of Wales was wearing one by 1886, the year it reached Tuxedo Park, New York, and gave the outfit its American name[^btg-dinner-jacket-debut][^btg-edwardian].\n\nThe cut serves the outfit. The waist sits high so a waistcoat or cummerbund hides it, belts are out, the pockets sit in the seam, and the legs have no turn-ups, which counted as casual[^btg-classic-tuxedo][^btg-edwardian]. The braid nearly vanished: an 1899 trade paper said it was dying out except among military men and some actors[^wool-cotton-1899]. It came back; by the 1920s tailors specified one braid for dinner trousers and two for full dress[^international-tailor-1923].\n\nSince then the stripe has wandered. Saint Laurent put it on women in 1966[^btg-women], and by 2016 it was turning up on trousers worn with sneakers and on drawstring versions, though MR PORTER credited 1970s track pants and old army trousers as much as the tuxedo[^mrporter-side-stripe-2016].",
+    "fit": "The waistband belongs at the natural waist, high enough that no shirt shows below the cummerbund, waistcoat or fastened jacket button when you sit down or reach across a table. Low-rise tuxedo trousers are the most common mistake: a white wedge of shirt under the jacket button makes the outfit look rented. Use braces or side adjusters, never a belt, so the waist can be cut close and stay put.\n\nKeep the leg straight, wide enough at the hem to sit cleanly on the shoe, with a slight break or none; pooled cloth breaks up the clean black line the stripe is drawing. Flat front if you're slim, one pleat if you need room in the seat. A slim, tapered cut works if the rise stays honest and the hem clears the shoe without clinging to the calf. If the stripe twists toward the front, the trousers are hanging wrong: fix the fit.",
+    "wearing": "Wear them with a [[dinner-jacket]] in the same cloth, a cummerbund or low-cut [[waistcoat]], a white shirt with a turndown collar and a black bow tie. Under evening light midnight blue looks deeper than black and gives the black silk stripe and facings something to stand against. Match the stripe to the lapels, satin with satin, grosgrain with grosgrain. Save the [[wing-collar-shirt]] for a [[tailcoat]]; under a dinner jacket it looks fussy. For warm-weather black tie, change only the jacket to a [[white-dinner-jacket]] and keep the trousers black, never pale. Shoes are black patent or a high-shine plain-toe black [[oxford-shoe]] with long black socks. Brogues, brown and suede all fight the stripe.\n\nOff duty they work when everything else is dark and plain: a black rollneck or a white shirt under a dark jacket, so the stripe is the only flourish. Clean black leather sneakers work; a graphic tee and busy trainers make it look like you lost the jacket. Never pair them with a navy or grey suit jacket that doesn't match: the stripe makes the jacket look like a mistake.",
+    "keep": [
+      "A rise at the natural waist, so no shirt shows between the waistband and the cummerbund, waistcoat or jacket button.",
+      "A single silk stripe down each outseam, in the same silk as the lapel facings.",
+      "Cloth that matches the jacket exactly.",
+      "Brace buttons or side adjusters and no belt loops.",
+      "A plain hem with a slight break or none."
+    ],
+    "fine_to_change": [
+      "Wool-mohair or tropical wool instead of barathea: the low sheen looks good at night and breathes in hot rooms.",
+      "A zip fly instead of buttons; nobody sees it.",
+      "A slim, tapered leg, as long as the rise stays high.",
+      "A flat front or a single pleat.",
+      "No back pockets."
+    ],
+    "no_longer": [
+      "Grey cloth with fine stripes woven all through it makes them [[cashmere-stripe-trousers]], for daytime formal wear.",
+      "Belt loops, turn-ups and no seam stripe make them ordinary suit trousers.",
+      "A stretchy knit with an elastic or drawstring waist and printed stripes makes them [[adidas-track-pants]] or [[sweatpants]] with a stripe."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Tuxedo Trousers",
+      "card_line": "Dinner-suit trousers with a silk stripe down each outseam.",
+      "hero_mode": "rings",
+      "origin_short": "Victorian evening trousers, with military-style braid on the outseam by the 1850s and the tailcoat's own cloth by the 1860s. The 1880s dinner jacket kept them.",
+      "wear_short": "Get the rise right: at the natural waist on braces, under a cummerbund or waistcoat. Wear them with a matching dinner jacket, white shirt and black bow tie.",
+      "formality_note": "Black tie, or off duty with a plain dark rollneck.",
+      "weather_note": "Alone about 55 to 78°F; mohair or tropical wool for summer weddings.",
+      "third_fact_value": "Straight or slim tapered",
+      "third_fact_note": "Straight, wide enough at the hem to sit cleanly on the shoe.",
+      "era_note": "Black tie still uses the West End evening trouser of the 1860s.",
+      "fit_rule": "Waistband at the natural waist on braces or side adjusters, so no shirt shows when you sit.",
+      "wearing_rule": "Same cloth as the dinner jacket, stripe matched to the lapels, black patent or high-shine oxfords.",
+      "buying_rule": "Black-tie trousers carry one silk stripe, match the jacket cloth, sit at the natural waist and skip belt loops.",
+      "signature": "**Single silk stripe** down each outseam; no belt loops, no turn-ups.",
+      "anatomy": [
+        {
+          "component_id": "silk-side-stripe",
+          "label": "Silk side stripe",
+          "note": "Same silk as the lapel facings: satin with satin, grosgrain with grosgrain. Two mean white tie."
+        },
+        {
+          "component_id": "side-adjusters",
+          "label": "Side adjusters",
+          "note": "Replace belt loops, so the waist can be cut close and stay put."
+        },
+        {
+          "component_id": "suspender-buttons",
+          "label": "Brace buttons",
+          "note": "For braces, so the high waist stays put all evening."
+        },
+        {
+          "component_id": "plain-hem",
+          "label": "Plain hem",
+          "note": "No turn-ups, which counted as casual; a slight break or none."
+        },
+        {
+          "component_id": "jetted-back-pocket",
+          "label": "Back pockets",
+          "note": "Cut into the seat; leaving them off is fine."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "zip-fly",
+          "label": "Zip fly",
+          "note": "A zip instead of buttons; nobody sees it."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Waistband at the natural waist",
+          "component_id": "suspender-buttons"
+        },
+        {
+          "label": "Stripe hangs straight",
+          "component_id": "silk-side-stripe"
+        },
+        {
+          "label": "Slight break or none",
+          "component_id": "plain-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "A [[dinner-jacket]] in the same cloth, a cummerbund or low-cut [[waistcoat]], a white turndown-collar shirt and a black bow tie.",
+          "avoid": "A [[wing-collar-shirt]] under a [[dinner-jacket]], or a navy or grey suit jacket that doesn't match."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Black patent or a high-shine plain-toe black [[oxford-shoe]], with long black socks.",
+          "avoid": "Brogues, brown and suede, which all fight the stripe."
+        },
+        {
+          "slot": "Colour",
+          "works": "Midnight blue if you buy one pair: it looks deeper than black at night. Black under a [[white-dinner-jacket]].",
+          "avoid": "Pale trousers, even for warm-weather black tie."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "Braces or side adjusters, so the waist is cut close and stays put.",
+          "avoid": "A belt."
+        },
+        {
+          "slot": "Length & break",
+          "works": "A slight break or none, the hem sitting cleanly on the shoe.",
+          "avoid": "Pooled cloth, which breaks up the clean black line."
+        },
+        {
+          "slot": "Off duty",
+          "works": "Everything else dark and plain: a black rollneck, or a white shirt under a dark jacket; clean black leather sneakers.",
+          "avoid": "A graphic tee and busy trainers."
+        }
+      ],
+      "outfit": [
+        "dinner-jacket",
+        "waistcoat",
+        "oxford-shoe"
+      ],
+      "variants_tell": "White-tie pairs carry two braids per leg, black-tie pairs one stripe in braid, satin or grosgrain.",
+      "timeline_origin": {
+        "who": "West End tailors",
+        "short": "The new dinner jacket is worn with the same evening trousers as the tailcoat."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "High enough that no shirt shows, even sitting down."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

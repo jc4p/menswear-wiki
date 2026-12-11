@@ -1,0 +1,580 @@
+{
+  "garment_id": "chore-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the curved wrinkle squiggle lines at the elbows on all four sleeves; keep the sleeves clean."
+  ],
+  "status": "approved",
+  "notes": "1 edit: removed elbow wrinkle squiggles. checked: corduroy point collar, 5-button front, 4 open patch pockets with pencil slot on L chest, button cuffs, double/triple stitching",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          83,
+          491,
+          918
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          508,
+          83,
+          958,
+          917
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style fold-over collar with pointed ends visible on front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              98,
+              331,
+              271
+            ],
+            "marker": [
+              230,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              203,
+              99,
+              330,
+              272
+            ],
+            "refined": true,
+            "crop": [
+              183,
+              65,
+              350,
+              304
+            ],
+            "crop_garment": 0.756,
+            "crop_shared_with": [
+              "corduroy-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "corduroy-collar",
+        "kind": "collar",
+        "label": "Corduroy collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed corduroy texture drawn across the collar in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              98,
+              331,
+              271
+            ],
+            "marker": [
+              303,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              203,
+              99,
+              330,
+              272
+            ],
+            "refined": true,
+            "crop": [
+              183,
+              65,
+              350,
+              304
+            ],
+            "crop_garment": 0.756,
+            "crop_shared_with": [
+              "point-collar"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              668,
+              98,
+              798,
+              173
+            ],
+            "marker": [
+              733,
+              134
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              668,
+              99,
+              798,
+              173
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              27,
+              813,
+              255
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Five-button center-front placket visible on front view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              252,
+              227,
+              281,
+              900
+            ],
+            "marker": [
+              265,
+              508
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              186,
+              446,
+              346,
+              674
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Four open-top patch pockets sewn onto the front body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              657,
+              240,
+              849
+            ],
+            "marker": [
+              192,
+              753
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              104,
+              628,
+              280,
+              878
+            ],
+            "crop_garment": 0.953
+          }
+        ]
+      },
+      {
+        "id": "chest-pencil-slot",
+        "kind": "pocket",
+        "label": "Chest pencil slot",
+        "visible": true,
+        "status": "local",
+        "reason": "Wearer's left chest patch pocket divided by vertical stitching into narrow slots",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              380,
+              371,
+              532
+            ],
+            "marker": [
+              331,
+              455
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              252,
+              342,
+              412,
+              570
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Buttoned-up exterior views do not reveal the interior lining construction",
+        "placements": []
+      },
+      {
+        "id": "blanket-lining",
+        "kind": "lining",
+        "label": "Blanket lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior body lining is hidden on the buttoned-up exterior views",
+        "placements": []
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Coloured drawing shows brown cotton duck canvas rather than indigo denim",
+        "placements": []
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "Heavy matte brown cotton duck canvas shown across the garment body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              542,
+              238,
+              646
+            ],
+            "marker": [
+              193,
+              594
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              113,
+              480,
+              273,
+              708
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Heavy brown duck canvas is depicted rather than diagonal-weave cotton twill",
+        "placements": []
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style buttoned cuffs shown at sleeve ends with buttons visible on back view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              51,
+              795,
+              118,
+              878
+            ],
+            "marker": [
+              84,
+              836
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              26,
+              703,
+              186,
+              930
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              795,
+              585,
+              878
+            ],
+            "marker": [
+              538,
+              837
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              491,
+              703,
+              651,
+              930
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Main seams are drawn with two parallel stitch rows rather than three",
+        "placements": []
+      },
+      {
+        "id": "rivets",
+        "kind": "detail",
+        "label": "Copper rivets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Pocket corners show stitched bar tacks rather than copper rivets",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "french-work-jacket",
+        "tells": [
+          {
+            "feature": "Corduroy collar",
+            "component_id": "corduroy-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              99,
+              330,
+              272
+            ],
+            "marker": [
+              303,
+              188
+            ],
+            "crop": [
+              184,
+              68,
+              349,
+              303
+            ],
+            "crop_garment": 0.767,
+            "crop_shared_with": [
+              "barn-jacket/Corduroy collar"
+            ]
+          },
+          {
+            "feature": "Four front patch pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              380,
+              389,
+              849
+            ],
+            "marker": [
+              192,
+              753
+            ],
+            "crop": [
+              51,
+              310,
+              480,
+              919
+            ],
+            "crop_garment": 0.854
+          }
+        ]
+      },
+      {
+        "garment_id": "barn-jacket",
+        "tells": [
+          {
+            "feature": "Corduroy collar",
+            "component_id": "corduroy-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              99,
+              330,
+              272
+            ],
+            "marker": [
+              303,
+              188
+            ],
+            "crop": [
+              184,
+              68,
+              349,
+              303
+            ],
+            "crop_garment": 0.767,
+            "crop_shared_with": [
+              "french-work-jacket/Corduroy collar"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "detroit-jacket",
+        "tells": [
+          {
+            "feature": "Buttoned center-front placket",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              252,
+              227,
+              281,
+              900
+            ],
+            "marker": [
+              265,
+              508
+            ],
+            "crop": [
+              186,
+              446,
+              346,
+              674
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Straight hip-length hem without waist adjusters",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              850,
+              401,
+              902
+            ],
+            "marker": [
+              340,
+              886
+            ],
+            "crop": [
+              209,
+              761,
+              369,
+              988
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 110.8,
+      "usage": {
+        "prompt": 4440,
+        "output": 1156,
+        "thinking": 14627
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Body, sleeves, cuffs, back and the four patch pockets in brown cotton duck. Buttons metal. The corduroy collar is brown corduroy, a shade off the duck, and must stay clearly legible as corduroy: a slightly deeper value of that brown, with the cord wales already drawn shaded so they read as raised ribs with a soft velvety sheen, never a new hue.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "start with brown duck or faded indigo"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "stiff brown duck (from 1928), a corduroy collar (1930s)"
+      },
+      {
+        "field": "editorial.fine_to_change[5]",
+        "quote": "Buttons: metal on duck and denim"
+      },
+      {
+        "field": "coloursrc:csa-mw-1941-p447",
+        "quote": "Brown Corduroy Collar . • 2 Double Bottom , Flap Patch Pockets .",
+        "source": "csa-mw-1941-p447",
+        "title": "Montgomery Ward Catalogue, Issue 135, page 447 (1941), Google Books snippet",
+        "url": "https://books.google.com/books?id=uWhQAAAAYAAJ&pg=PA447"
+      }
+    ]
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "garment_id": "monk-strap",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the single monk: plain toe with no toe cap and no broguing, one wide strap crossing the instep and fastening with one buckle on the outer side of the foot. In the top view the strap and buckle sit on the viewer's left side, the same outer side shown in the profile.",
+  "edits": [
+    "Redraw the top view (right side of the image) turned so the toe points up toward the top of the image and the heel opening is at the bottom, with the strap and buckle on the viewer's left side. Keep the side view unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: single monk (original variant), plain toe, no broguing, one wide strap + one buckle on outer side (consistent in both views), welted leather sole, stacked heel",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9977
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          84,
+          306,
+          574,
+          696
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          637,
+          57,
+          826,
+          944
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "calfskin-leather",
+        "kind": "fabric",
+        "label": "Calfskin leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, fine-grained dark brown leather upper visible across the shoe.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              435,
+              425,
+              550,
+              575
+            ],
+            "marker": [
+              495,
+              500
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              412,
+              386,
+              572,
+              614
+            ],
+            "crop_garment": 0.893
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The shoe is rendered in smooth calfskin leather rather than napped suede.",
+        "placements": []
+      },
+      {
+        "id": "goodyear-welt",
+        "kind": "construction",
+        "label": "Goodyear welt",
+        "visible": true,
+        "status": "local",
+        "reason": "Protruding stitched welt strip visible around the junction of upper and sole.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              185,
+              628,
+              275,
+              660
+            ],
+            "marker": [
+              225,
+              646
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              94,
+              568,
+              563,
+              661
+            ],
+            "refined": true,
+            "crop": [
+              150,
+              530,
+              310,
+              758
+            ],
+            "crop_garment": 0.619
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              644,
+              240,
+              668,
+              360
+            ],
+            "marker": [
+              654,
+              300
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              646,
+              72,
+              817,
+              515
+            ],
+            "refined": true,
+            "crop": [
+              591,
+              186,
+              751,
+              414
+            ],
+            "crop_garment": 0.588,
+            "primary_reason": "anatomy close-up distinct from leather-sole, stacked-leather-heel, plain-toe, monk-buckle-strap"
+          }
+        ]
+      },
+      {
+        "id": "blake-stitch",
+        "kind": "construction",
+        "label": "Blake stitch",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The drawing shows a protruding Goodyear welt rather than a weltless Blake-stitched edge.",
+        "placements": []
+      },
+      {
+        "id": "leather-sole",
+        "kind": "sole",
+        "label": "Leather sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thin tanned leather outsole visible along the forefoot and waist beneath the welt.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              215,
+              638,
+              365,
+              680
+            ],
+            "marker": [
+              295,
+              668
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              93,
+              580,
+              446,
+              681
+            ],
+            "refined": true,
+            "crop": [
+              210,
+              535,
+              370,
+              762
+            ],
+            "crop_garment": 0.606
+          }
+        ]
+      },
+      {
+        "id": "stacked-leather-heel",
+        "kind": "heel",
+        "label": "Stacked leather heel",
+        "visible": true,
+        "status": "local",
+        "reason": "Layered brown leather heel block with a dark rubber top lift at the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              423,
+              592,
+              563,
+              678
+            ],
+            "marker": [
+              505,
+              638
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              413,
+              521,
+              573,
+              749
+            ],
+            "crop_garment": 0.61
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth, unadorned toe with no toe cap seam or decorative punching.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              101,
+              495,
+              235,
+              642
+            ],
+            "marker": [
+              165,
+              565
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              88,
+              455,
+              248,
+              682
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              655,
+              88,
+              808,
+              330
+            ],
+            "marker": [
+              735,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              637,
+              75,
+              826,
+              343
+            ],
+            "crop_garment": 0.67
+          }
+        ]
+      },
+      {
+        "id": "cap-toe",
+        "kind": "toe",
+        "label": "Cap toe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "The shoe has a plain toe with no separate stitched toe cap.",
+        "placements": []
+      },
+      {
+        "id": "monk-buckle-strap",
+        "kind": "upper",
+        "label": "Monk buckle strap",
+        "visible": true,
+        "status": "local",
+        "reason": "Single wide leather strap crossing the instep and fastening with a metal buckle on the outer side.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              285,
+              345,
+              405,
+              509
+            ],
+            "marker": [
+              355,
+              432
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              265,
+              313,
+              425,
+              541
+            ],
+            "crop_garment": 0.706
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              656,
+              418,
+              805,
+              620
+            ],
+            "marker": [
+              688,
+              548
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              634,
+              381,
+              827,
+              657
+            ],
+            "crop_garment": 0.777
+          }
+        ]
+      },
+      {
+        "id": "broguing",
+        "kind": "detail",
+        "label": "Broguing",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "No decorative punched perforations or toe medallion appear on the shoe.",
+        "placements": []
+      },
+      {
+        "id": "leather-lining",
+        "kind": "lining",
+        "label": "Leather lining",
+        "visible": true,
+        "status": "local",
+        "reason": "Light tan leather interior lining visible inside the collar and footbed opening.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              392,
+              368,
+              541,
+              438
+            ],
+            "marker": [
+              465,
+              418
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              386,
+              300,
+              546,
+              527
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              682,
+              558,
+              792,
+              912
+            ],
+            "marker": [
+              738,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              637,
+              598,
+              837,
+              882
+            ],
+            "crop_garment": 0.633
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "horsebit-loafer",
+        "tells": [
+          {
+            "feature": "Smooth, oxford-like vamp with no moccasin apron seam or metal horsebit",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              655,
+              88,
+              808,
+              425
+            ],
+            "marker": [
+              735,
+              260
+            ],
+            "crop": [
+              624,
+              107,
+              839,
+              413
+            ],
+            "crop_garment": 0.665
+          },
+          {
+            "feature": "Working leather strap that fastens with a buckle on the outer side of the foot",
+            "component_id": "monk-buckle-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              285,
+              345,
+              405,
+              509
+            ],
+            "marker": [
+              355,
+              432
+            ],
+            "crop": [
+              265,
+              313,
+              425,
+              541
+            ],
+            "crop_garment": 0.706,
+            "crop_shared_with": [
+              "derby-shoe/Single buckle strap closure on the outside of the foot with no eyelets or laces",
+              "jodhpur-boot/Buckle strap crossing diagonally over the instep rather than wrapping around the ankle"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "derby-shoe",
+        "tells": [
+          {
+            "feature": "Single buckle strap closure on the outside of the foot with no eyelets or laces",
+            "component_id": "monk-buckle-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              285,
+              345,
+              405,
+              509
+            ],
+            "marker": [
+              355,
+              432
+            ],
+            "crop": [
+              265,
+              313,
+              425,
+              541
+            ],
+            "crop_garment": 0.706,
+            "crop_shared_with": [
+              "horsebit-loafer/Working leather strap that fastens with a buckle on the outer side of the foot",
+              "jodhpur-boot/Buckle strap crossing diagonally over the instep rather than wrapping around the ankle"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "jodhpur-boot",
+        "tells": [
+          {
+            "feature": "Low-cut shoe collar sitting below the ankle rather than an ankle-high boot shaft",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              385,
+              365,
+              555,
+              455
+            ],
+            "marker": [
+              465,
+              430
+            ],
+            "crop": [
+              390,
+              303,
+              555,
+              537
+            ],
+            "crop_garment": 0.611
+          },
+          {
+            "feature": "Buckle strap crossing diagonally over the instep rather than wrapping around the ankle",
+            "component_id": "monk-buckle-strap",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              285,
+              345,
+              405,
+              509
+            ],
+            "marker": [
+              355,
+              432
+            ],
+            "crop": [
+              265,
+              313,
+              425,
+              541
+            ],
+            "crop_garment": 0.706,
+            "crop_shared_with": [
+              "horsebit-loafer/Working leather strap that fastens with a buckle on the outer side of the foot",
+              "derby-shoe/Single buckle strap closure on the outside of the foot with no eyelets or laces"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "creeper",
+        "tells": [
+          {
+            "feature": "Thin leather sole instead of a thick crepe rubber sole",
+            "component_id": "leather-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              93,
+              580,
+              446,
+              681
+            ],
+            "marker": [
+              295,
+              668
+            ],
+            "crop": [
+              177,
+              499,
+              362,
+              762
+            ],
+            "crop_garment": 0.649
+          },
+          {
+            "feature": "Distinct stacked leather heel",
+            "component_id": "stacked-leather-heel",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              423,
+              592,
+              563,
+              678
+            ],
+            "marker": [
+              505,
+              638
+            ],
+            "crop": [
+              413,
+              521,
+              573,
+              749
+            ],
+            "crop_garment": 0.61
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 98.1,
+      "usage": {
+        "prompt": 4535,
+        "output": 1387,
+        "thinking": 12484
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (plain-toe vamp, quarters) and the buckled strap in dark brown calf. Buckle as drawn, neutral metal. Leather sole and stacked leather heel in natural leather tones. The leather lining shows only inside the shoe opening in the top view, colour not named, as drawn, neutral; never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a dark brown calf single monk, plain toe."
+      },
+      {
+        "field": "summary",
+        "quote": "a plain single monk in dark calf is the most useful version"
+      },
+      {
+        "field": "components.sole[0]",
+        "quote": "leather-sole"
+      },
+      {
+        "field": "components.heel[0]",
+        "quote": "stacked-leather-heel"
+      }
+    ]
+  }
+}

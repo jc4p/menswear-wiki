@@ -1,0 +1,511 @@
+{
+  "id": "sweatpants",
+  "name": "Sweatpants / Joggers",
+  "aka": [
+    "sweats",
+    "joggers",
+    "jogging bottoms",
+    "jogging pants",
+    "tracksuit bottoms",
+    "trackies",
+    "trackpants",
+    "tracky daks"
+  ],
+  "category": "trousers",
+  "type": "sport-trousers",
+  "lineage": [
+    "sport",
+    "athletic"
+  ],
+  "style_tags": [
+    "sportswear",
+    "streetwear",
+    "hip-hop"
+  ],
+  "length": "full",
+  "formality": 1,
+  "summary": "Loose, pull-on trousers knitted from cotton sweatshirt fleece, with an elastic drawstring waist and usually ribbed ankle cuffs. Athletes' warm-up kit from the 1920s, everyday leisurewear by the 1980s, and since the 2010s mostly seen as the slimmer, cuffed jogger. Buy heavy grey fleece, get the length right, and keep them away from tailoring.",
+  "era": {
+    "start_year": 1920,
+    "end_year": null,
+    "text": "Knitted 'sweat pants' were standard athletic kit by the mid-1920s: a 1925 American track-and-field manual lists 'sweat-pants' among an athlete's personal equipment, and in 1929 a Michigan school sports bulletin advertised 'sweat pants to match' sweat shirts by the dozen while a South Bend sports shop sold 'sweat pants' in the Notre Dame student magazine. The popular story credits Émile Camuset of Le Coq Sportif with the first pair in the 1920s. No single maker can be said to have stopped; Le Coq Sportif and Champion, the two firms most often named, both still make them.",
+    "sources": [
+      "jones-track-1925",
+      "mhsaa-1929",
+      "nd-scholastic-1929",
+      "wiki-sweatpants",
+      "lcs-wiki",
+      "champion-heritage"
+    ],
+    "confidence": "disputed",
+    "note": "Wikipedia's sweatpants article says Camuset introduced the first sweatpants in the 1920s, but cites no catalogue, patent or other primary evidence. Wikipedia's own Le Coq Sportif article says Camuset founded the firm in 1882 in the woollen trade, issued its first sportswear catalogue (mostly cycling jerseys) in 1929 and launched its tracksuit in 1939, so nothing places a Le Coq Sportif sweatpant ahead of the American ones. The 1925 and 1929 American sources show the garment and the name were already ordinary US athletic goods, so 'first' is unproven. The 1920 start year is a decade estimate."
+  },
+  "origin": {
+    "text": "No single inventor is documented. In France, Le Coq Sportif founder Émile Camuset is credited with knitting soft cotton ribs, brushed fleece and jersey for sportswear in place of the stiff workwear cloths athletes had used, and popular accounts name the brand as the maker of the first sweatpants. In the US, knitting mills and dealers supplying school and college teams sold sweat shirts and matching sweat pants in cotton fleece by the 1920s. The best documented is Champion (founded in Rochester, New York, in 1919 as Knickerbocker Knitting Mills), whose 1952 patent covers 'garments popularly known as sweat shirts and sweat pants' and adds stretchy rib gussets down the inner legs.",
+    "sources": [
+      "port-lcs-tracksuit",
+      "wiki-sweatpants",
+      "lcs-wiki",
+      "mhsaa-1929",
+      "champion-patent-1952",
+      "textileworld-champion"
+    ],
+    "confidence": "disputed",
+    "note": "The Camuset 'first sweatpants' claim rests on Wikipedia's sweatpants article and on Port Magazine, which quotes Le Coq Sportif staff on his fleece and rib knits but does not itself say he made the first sweatpants. Le Coq Sportif's documented sportswear starts with a 1929 catalogue of mostly cycling jerseys (Wikipedia, Le Coq Sportif). Champion's patent is primary but dates from 1952, well after sweat pants were already on sale."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Athletes' warm-up and training wear. Pulled on over shorts before and between events, they kept leg muscles warm and soaked up sweat, which is where the name comes from. Track manuals and coaches' bulletins of the 1920s list them alongside the sweat shirt as standard personal kit; Champion's 1952 patent describes them as worn 'by athletes and others engaged in sports and athletic activities'.",
+    "sources": [
+      "jones-track-1925",
+      "mel-sweatpants",
+      "champion-patent-1952"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 35,
+    "max_f": 70,
+    "note": "Brushed-back cotton fleece is warm but lets wind straight through. On its own it suits about 45-70 °F; lighter French terry (loopback) versions stretch toward 75 °F. Down to the mid-30s °F wear thermal leggings or long johns underneath; in wind or rain, nylon track or shell pants over the top do more than extra fleece."
+  },
+  "components": {
+    "closure": [
+      "drawstring-waist"
+    ],
+    "pocket": [
+      "side-seam-pocket"
+    ],
+    "fabric": [
+      "loopback-fleece"
+    ],
+    "hem": [
+      "rib-ankle-cuff",
+      "plain-hem"
+    ],
+    "waistband": [
+      "elastic-waist",
+      "mid-rise"
+    ],
+    "leg": [
+      "straight-leg",
+      "tapered-leg"
+    ],
+    "detail": [
+      "crotch-gusset"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Plain grey sweatpants",
+      "years": "1920s-present",
+      "differences": "The original: simple knitted grey cotton trousers cut loose so athletes could stretch and run.",
+      "sources": [
+        "wiki-sweatpants",
+        "mel-sweatpants"
+      ],
+      "confidence": "secondary",
+      "swatch": [
+        {
+          "name": "grey",
+          "hex": "#A9AAA6",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Champion Reverse Weave sweatpants",
+      "years": "1950s-present",
+      "differences": "Heavyweight fleece cut so the knit runs sideways to cut shrinkage, with stretchy rib-knit gussets running down the inner legs into the crotch. Matched to the Reverse Weave sweatshirt; prized by vintage collectors.",
+      "sources": [
+        "champion-patent-1952",
+        "textileworld-champion"
+      ],
+      "confidence": "primary",
+      "short_name": "Reverse Weave",
+      "swatch": []
+    },
+    {
+      "name": "Joggers (slim, tapered, cuffed)",
+      "years": "2010s-present",
+      "differences": "Slimmer through the thigh and tapered to a tight elastic cuff that sits above the shoe, so the trainers show. The cut spread beyond fleece to woven and camouflage cloth, so a jogger need not be a sweatpant at all.",
+      "sources": [
+        "complex-jogger"
+      ],
+      "confidence": "secondary",
+      "short_name": "Joggers",
+      "swatch": []
+    },
+    {
+      "name": "Designer and luxury sweatpants",
+      "years": "2010s-present",
+      "differences": "Same shape in dearer cloth. Athleisure brought designer-priced versions, and cashmere sweatpants are the usual example of sportswear bought for the look rather than for exercise.",
+      "sources": [
+        "mel-sweatpants"
+      ],
+      "confidence": "secondary",
+      "short_name": "Designer sweatpants",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1930s-1960s",
+      "scene": "Olympics, college gyms and the 'seventh day' suit",
+      "text": "Through the middle of the century sweatpants stayed athletic kit. Athletes commonly wore them at the 1936 Olympics, and Champion, which made them, had a presence at colleges and school PE programmes across the US. In 1964 Le Coq Sportif launched the 7th Day Suit, a tracksuit meant for the leisurely day off, an early sign of sportswear crossing into weekend clothes.",
+      "sources": [
+        "mel-sweatpants",
+        "textileworld-champion",
+        "port-lcs-tracksuit"
+      ],
+      "confidence": "secondary",
+      "who": "Olympians and college gyms",
+      "short": "Still athletic kit; Le Coq Sportif's 7th Day Suit of 1964 aimed at the day off."
+    },
+    {
+      "decades": "1970s",
+      "scene": "The jogging boom and Rocky",
+      "text": "When jogging became a national craze in the US, people first ran in the fleece sweatpants and hooded sweatshirts that already existed, then in purpose-made jogging suits. In Rocky (1976), Sylvester Stallone trains through Philadelphia in a plain grey sweatsuit and runs up the Art Museum steps, which fixed grey sweats as the image of hard, unglamorous training.",
+      "sources": [
+        "encyclopedia-jogging-suits",
+        "mel-sweatpants",
+        "didinger-sports-movies"
+      ],
+      "confidence": "secondary",
+      "who": "Joggers and Rocky",
+      "short": "Joggers first ran in fleece sweats; Rocky (1976) made grey ones the image of hard training."
+    },
+    {
+      "decades": "1980s-1990s",
+      "scene": "Fitness boom, hip-hop and the 'you've given up' backlash",
+      "text": "Gym culture and aerobics moved sweatpants from sport into general leisurewear, and hip-hop made the tracksuit a street uniform. They still carried a stigma: in a 1993 episode of Seinfeld, Jerry tells George that wearing sweatpants in public tells the world 'you've given up', and many nightclubs and some German cafés banned them.",
+      "sources": [
+        "mel-sweatpants",
+        "wiki-sweatpants"
+      ],
+      "confidence": "secondary",
+      "who": "Gyms, hip-hop, Seinfeld",
+      "short": "Into general leisurewear, with a stigma: Jerry tells George sweatpants in public say 'you've given up'."
+    },
+    {
+      "decades": "2000s",
+      "scene": "UK 'trackies' and chav stereotype",
+      "text": "In Britain, jogging bottoms worn outside the gym or the house were tied to the 'chav' stereotype of rough kids hanging around town centres, a stigma that lasted until joggers turned fashionable.",
+      "sources": [
+        "complex-jogger"
+      ],
+      "confidence": "secondary",
+      "who": "British 'trackies'",
+      "short": "Worn outside the gym or the house, they were tied to the 'chav' stereotype."
+    },
+    {
+      "decades": "2010s",
+      "scene": "Joggers, sneaker culture and athleisure",
+      "text": "Sneakerheads wanted trousers that showed off their shoes instead of pin-rolling their jeans. The California brand Publish began selling 'jogger pants' in 2010, after its brand manager came back from London with a pair of Marc Jacobs cinch-bottom trousers, and Ronnie Fieg's Kith Mercer pant, which grew out of a pair he altered when he opened Kith in 2011, made the cuffed jogger a fixture of the New York scene. Athleisure hit the mainstream in 2013 and made sweats acceptable for most social occasions and even some offices.",
+      "sources": [
+        "complex-jogger",
+        "mel-sweatpants"
+      ],
+      "confidence": "secondary",
+      "who": "Sneakerheads and athleisure",
+      "short": "Publish sold 'jogger pants' from 2010; Kith's Mercer pant fixed the cuffed jogger in New York."
+    },
+    {
+      "decades": "2020s",
+      "scene": "Lockdown and working from home",
+      "text": "When the Covid-19 lockdowns sent office workers home in spring 2020, sweatpants became the default work-from-home trouser. Searches for sweatpants and joggers jumped that April, and US sweatpant sales rose over 2020 while clothing sales overall fell.",
+      "sources": [
+        "lyst-2020",
+        "npd-2021"
+      ],
+      "confidence": "secondary",
+      "who": "Lockdown home workers",
+      "short": "The default work-from-home trouser in 2020, as US sweatpant sales rose while clothing fell."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "adidas-track-pants",
+      "relation": "sibling",
+      "note": "The synthetic tracksuit trouser for the same warm-up job. Adidas's 1975 nylon and polyester jogging suit had pants with an internal drawcord, ankle zips and three stripes down the side seams, and by the 1980s-1990s such suits were smoother and shinier.",
+      "sources": [
+        "encyclopedia-jogging-suits"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "russell-crewneck-sweatshirt",
+      "note": "1920s school and college athletes: dealers sold sweat pants 'to match' sweat shirts by the dozen, and Champion's 1952 patent still treats the sweat shirt and sweat pants as a pair.",
+      "sources": [
+        "mhsaa-1929",
+        "nd-scholastic-1929",
+        "champion-patent-1952"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "hooded-sweatshirt",
+      "note": "1970s American joggers: the first jogging suits were simply fleece sweatpants and hooded sweatshirts, before purpose-made nylon and polyester suits.",
+      "sources": [
+        "encyclopedia-jogging-suits"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "champion-reverse-weave",
+      "note": "Hip-hop's golden age and West Coast skaters, 1980s-1990s: by Champion's own account the Reverse Weave hoodie and matching sweats were worn as a set by artists and musicians in music videos, on album covers and at concerts.",
+      "sources": [
+        "champion-heritage"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "running-sneaker",
+      "note": "2010s sneakerheads: cuffed joggers were worn to show off the shoes, and American sneakerheads followed the UK in pairing them with running shoes.",
+      "sources": [
+        "complex-jogger"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "adidas-track-pants",
+      "how_to_tell_apart": "Feel and shine. Track pants are smooth, slightly shiny nylon or polyester, usually with stripes down the side seams and zips at the ankle. Sweatpants are matte cotton fleece, soft and fuzzy inside, with no side stripes.",
+      "sources": [
+        "encyclopedia-jogging-suits"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Smooth, slightly shiny nylon or polyester**, with side stripes and ankle zips.",
+      "tell_component": "three-stripe-side-tape"
+    }
+  ],
+  "notable_makers": [
+    "Champion",
+    "Le Coq Sportif",
+    "Publish",
+    "Kith"
+  ],
+  "sources": [
+    {
+      "key": "wiki-sweatpants",
+      "kind": "writeup",
+      "title": "Sweatpants (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sweatpants"
+    },
+    {
+      "key": "mel-sweatpants",
+      "kind": "writeup",
+      "title": "The Cultural History of Sweatpants, Brian VanHooker (MEL Magazine, 2017)",
+      "url": "https://melmagazine.com/en-us/story/the-cultural-history-of-sweatpants"
+    },
+    {
+      "key": "port-lcs-tracksuit",
+      "kind": "writeup",
+      "title": "The Seventh Day Suit, David Hellqvist (Port Magazine)",
+      "url": "https://www.port-magazine.com/fashion/the-seventh-day-suit/"
+    },
+    {
+      "key": "jones-track-1925",
+      "kind": "book",
+      "title": "Thomas Edward Jones, Track and Field: Principles and Details of Training and Practice for Each Event (Scribner, 1925), p. 146",
+      "url": "https://books.google.com/books?id=B5suAQAAIAAJ&q=%22sweat-pants%22+Jones+%22track+and+field%22+1925"
+    },
+    {
+      "key": "mhsaa-1929",
+      "kind": "book",
+      "title": "Michigan High School Athletic Association, Bulletin (1929), p. 31 (dealer advertisement)",
+      "url": "https://books.google.com/books?id=wDziAAAAMAAJ&q=%22sweat+pants%22+Spalding"
+    },
+    {
+      "key": "champion-patent-1952",
+      "kind": "archive",
+      "title": "US Patent 2,613,360, 'Athletic garment or the like', Champion Knitwear Co. (filed 1951, granted 14 October 1952)",
+      "url": "https://patents.google.com/patent/US2613360"
+    },
+    {
+      "key": "champion-heritage",
+      "kind": "maker",
+      "title": "Our Heritage: Over 100 Years of Champion (Champion)",
+      "url": "https://www.champion.com/pages/about-champion"
+    },
+    {
+      "key": "textileworld-champion",
+      "kind": "writeup",
+      "title": "Champion Athleticwear Celebrates 100 Years (Textile World, 2019)",
+      "url": "https://www.textileworld.com/textile-world/features/2019/09/champion-athleticwear-celebrates-100-years/"
+    },
+    {
+      "key": "encyclopedia-jogging-suits",
+      "kind": "book",
+      "title": "'Jogging Suits', in Fashion, Costume, and Culture (Gale), via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/jogging-suits"
+    },
+    {
+      "key": "didinger-sports-movies",
+      "kind": "book",
+      "title": "Ray Didinger and Glen Macnow, The Ultimate Book of Sports Movies (2010), p. 3",
+      "url": "https://books.google.com/books?id=tVCYaoMmBCIC&pg=PA3"
+    },
+    {
+      "key": "complex-jogger",
+      "kind": "writeup",
+      "title": "How the Jogger Pant Infiltrated Sneaker Culture, Matt Welty (Complex, 2014)",
+      "url": "https://www.complex.com/sneakers/a/matt-welty/how-the-jogger-pant-infiltrated-sneaker-culture"
+    },
+    {
+      "key": "lyst-2020",
+      "kind": "retailer",
+      "title": "Lyst Year in Fashion 2020",
+      "url": "https://www.lyst.com/year-in-fashion-2020/"
+    },
+    {
+      "key": "nd-scholastic-1929",
+      "kind": "archive",
+      "title": "The Notre Dame Scholastic, vol. 63 no. 9 (15 November 1929), dealer advertisement listing 'sweat shirts, sweat pants, sweat coats, sweat sox'",
+      "url": "https://archives.nd.edu/Scholastic/VOL_0063/VOL_0063_ISSUE_0009.pdf"
+    },
+    {
+      "key": "lcs-wiki",
+      "kind": "writeup",
+      "title": "Le Coq Sportif (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Le_Coq_Sportif"
+    },
+    {
+      "key": "npd-2021",
+      "kind": "writeup",
+      "title": "U.S. Consumers Find Comfort in Apparel and Footwear in 2020, as 'Wear to Work' Fashion is Redefined, According to NPD (NPD Group press release, 11 February 2021)",
+      "url": "https://www.prweb.com/releases/u_s_consumers_find_comfort_in_apparel_and_footwear_in_2020_as_wear_to_work_fashion_is_redefined_according_to_npd/prweb17726394.htm"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Athletes of the 1920s needed something to pull on over their shorts between events, to keep their legs warm and soak up sweat[^jones-track-1925][^mel-sweatpants]. A 1925 American track manual lists 'sweat-pants' as personal kit, and by 1929 dealers were selling them by the dozen to match sweat shirts[^jones-track-1925][^mhsaa-1929][^nd-scholastic-1929]. The popular story credits Émile Camuset of Le Coq Sportif with the first pair, but nothing places his ahead of the American ones[^wiki-sweatpants][^lcs-wiki]. Champion's 1952 patent, with rib gussets down the inner legs, is the best-documented design[^champion-patent-1952].\n\nFor decades they stayed in the gym[^textileworld-champion][^mel-sweatpants]. The 1970s jogging boom took them onto the street, and Rocky (1976) made plain grey sweats the picture of hard, unglamorous training[^encyclopedia-jogging-suits][^didinger-sports-movies]. They also carried a stigma. In a 1993 Seinfeld episode Jerry tells George that sweatpants in public say 'you've given up'[^mel-sweatpants][^wiki-sweatpants], and in Britain trackies came to mean 'chav'[^complex-jogger].\n\nSneakerheads turned that around from about 2010 with the slim, cuffed jogger, cut to show off their shoes[^complex-jogger]. Athleisure made sweats fine for errands[^complex-jogger][^mel-sweatpants], and the 2020 lockdowns made them the default work-from-home trouser[^lyst-2020][^npd-2021].",
+    "fit": "Watch the length. A ribbed cuff should sit at the ankle bone with the leg blousing a little above it; pushed up to mid-calf it looks like a child's growth spurt, and a cuff stretched over the shoe looks like it's losing a fight. An open hem should just touch the top of the trainer and stop there, because fleece pooled at the heel goes grey and frayed within a month.\n\nThe leg should hang from the seat, never cling. The skinny, tight-cuffed jogger of the 2010s now looks dated; a fuller, straight or gently tapered leg looks easier and flatters more builds. Going big and slouchy is fine if the cloth is heavy enough to drape rather than balloon. Size for inseam and let the drawcord take care of the waist.",
+    "wearing": "Get them in heather grey and a heavy fleece. Weight is the biggest upgrade there is: thin fleece clings, pills and shows every crease, while heavy fleece holds a shape. Navy is the next colour; black fades to a tired brownish grey after a few washes. The best way to wear them is as a matching grey sweatsuit with a [[russell-crewneck-sweatshirt]], [[champion-reverse-weave]] or [[hooded-sweatshirt]], which looks more put together than odd fleece separates. A [[pocket-tee]] or [[waffle-thermal]] works underneath, and a [[coach-jacket]], [[ma-1]], [[fleece-jacket]] or [[down-jacket]] goes over the top. Keep the top at least as heavy as the bottom; a thin tee over thick sweats looks unfinished.\n\nWear [[running-sneaker]]s or, failing that, [[court-sneaker]]s, always with sports socks. Chunkier trainers balance a fuller leg; slim plimsoll-type shoes look lost under one. A navy or grey pair in good fleece with a [[crewneck-sweater]] or [[overshirt]] is as dressed as they go. Leave out leather shoes, collared dress shirts and any kind of [[sport-coat]]. They are for travel, weekends, the gym and home, and the wrong trouser for anywhere you'd be judged on effort.",
+    "keep": [
+      "Knitted cotton fleece, matte outside and soft inside",
+      "An elastic pull-on waist with a drawcord and no fly",
+      "A soft leg that hangs from the seat rather than clinging",
+      "A ribbed cuff at the ankle bone, or a plain hem that stops at the shoe"
+    ],
+    "fine_to_change": [
+      "Colour, though heather grey and navy look best",
+      "Heavy loopback, French terry or cashmere in place of brushed fleece, as long as it drapes",
+      "A fuller, straighter or wider leg",
+      "A slimmer tapered jogger, if the cuff still sits at the ankle and the thigh isn't tight",
+      "Zip pockets, a back pocket or a flat drawcord",
+      "Adding or dropping the rib gussets in the inner leg"
+    ],
+    "no_longer": [
+      "Shiny tricot with side stripes and ankle zips makes it [[adidas-track-pants]]",
+      "Woven twill with a webbing belt in the waist makes it closer to [[gramicci-pants]]",
+      "A cuffed cut in woven twill, nylon or camouflage cloth is a jogger pant, not a sweatpant",
+      "Fleece so thin and tight it clings like a legging is underwear, not trousers"
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Sweatpants",
+      "card_line": "Loose pull-on fleece trousers with a drawstring waist and ribbed cuffs.",
+      "hero_mode": "rings",
+      "origin_short": "Athletes' warm-up kit, pulled over shorts to keep legs warm and soak up sweat. A 1925 track manual lists them; Champion patented its design in 1952.",
+      "wear_short": "Buy heavy heather-grey fleece, get the length right and wear them as a matching sweatsuit with running sneakers. Keep them away from tailoring.",
+      "formality_note": "A crewneck sweater or overshirt is as smart as sweatpants get.",
+      "weather_note": "Alone about 45 to 70°F; thermals underneath down to the mid-30s.",
+      "third_fact_value": "Straight or tapered",
+      "third_fact_note": "Hangs from the seat; the slim jogger tapers to a tight cuff.",
+      "era_note": "Champion still makes the sweat pants American athletes wore by the mid-1920s.",
+      "fit_rule": "Cuff at the ankle bone, the leg blousing a little above; it hangs from the seat, never clings.",
+      "wearing_rule": "A matching grey sweatsuit, running sneakers and sports socks; keep the top at least as heavy.",
+      "buying_rule": "Knitted cotton fleece hangs soft from a drawcord pull-on waist; colour and leg width are free.",
+      "signature": "**Ribbed ankle cuffs** on soft grey fleece, with a drawcord waist.",
+      "anatomy": [
+        {
+          "component_id": "rib-ankle-cuff",
+          "label": "Ribbed ankle cuff",
+          "note": "Sits at the ankle bone; stretched over the shoe, it looks like it's losing a fight."
+        },
+        {
+          "component_id": "drawstring-waist",
+          "label": "Drawcord waist",
+          "note": "Pull-on elastic waist, no fly. Size for inseam and let the drawcord take care of the waist."
+        },
+        {
+          "component_id": "crotch-gusset",
+          "label": "Crotch gusset",
+          "note": "Room to move; Champion's 1952 patent ran rib gussets down the inner legs."
+        },
+        {
+          "component_id": "side-seam-pocket",
+          "label": "Side-seam pockets",
+          "note": "Openings run straight down the side seam. Zip pockets are fine."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Cuff at the ankle bone",
+          "component_id": "rib-ankle-cuff"
+        },
+        {
+          "label": "Leg hangs, never clings",
+          "at": {
+            "view": 0,
+            "point": [
+              330,
+              650
+            ]
+          }
+        },
+        {
+          "label": "Drawcord takes the waist",
+          "component_id": "drawstring-waist"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "A matching grey [[russell-crewneck-sweatshirt]], [[champion-reverse-weave]] or [[hooded-sweatshirt]]; a [[coach-jacket]], [[ma-1]], [[fleece-jacket]] or [[down-jacket]] over it.",
+          "avoid": "A thin tee over thick sweats, a collared dress shirt or any [[sport-coat]]."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[running-sneaker]]s first, [[court-sneaker]]s second, always with sports socks; chunkier trainers under a fuller leg.",
+          "avoid": "Leather shoes, or slim plimsoll-type shoes lost under a full leg."
+        },
+        {
+          "slot": "Length & break",
+          "works": "A ribbed cuff at the ankle bone, or an open hem that just touches the top of the trainer.",
+          "avoid": "A cuff pushed up to mid-calf, or fleece pooled at the heel."
+        },
+        {
+          "slot": "Colour",
+          "works": "Heather grey in heavy fleece first, then navy.",
+          "avoid": "Black, which fades to a tired brownish grey."
+        },
+        {
+          "slot": "Occasion",
+          "works": "Travel, weekends, the gym and home.",
+          "avoid": "Anywhere you'd be judged on effort."
+        }
+      ],
+      "outfit": [
+        "russell-crewneck-sweatshirt",
+        "running-sneaker"
+      ],
+      "variants_tell": "Champion Reverse Weave has rib gussets down the inner leg, and joggers taper to a tight cuff above the shoe.",
+      "timeline_origin": {
+        "who": "School and college athletes",
+        "short": "Knitted sweat pants become standard warm-up kit, sold to match sweat shirts."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Sit the ribbed cuff at the ankle bone."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

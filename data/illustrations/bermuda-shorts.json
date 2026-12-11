@@ -1,0 +1,705 @@
+{
+  "garment_id": "bermuda-shorts",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw tailored walk shorts, not full-length trousers: each leg ends just above the knee, so the leg below the crotch is only about as long as the distance from the waistband down to the crotch. Draw the plain solid-cloth (cotton twill) version: no plaid, no check, no texture. Front: a straight waistband with a single button closing it above the zip fly (fly shown as a curved J-stitch line), one slanted side pocket each side, flat front with no pleats, belt loops spaced around the waistband. Back: two jetted back pockets as narrow horizontal welts, no flaps, no buttons. Straight legs with a plain hem shown by a stitch line about an inch above the leg opening.",
+  "edits": [
+    "1) In the back view, remove the two short vertical dart lines that run down from the waistband to the back pockets; leave the pockets themselves. 2) Make every grey-filled area pure white: the inside of the front waistband at the top and the inside edges of the two front slant pockets. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: flat front with no pleats, waistband button over zip fly (J-stitch), slant side pockets, belt loops, two jetted back pockets with no flaps or buttons, straight leg ending above the knee, plain hem stitch line. Back darts removed (not in components). Drawn in plain cloth; madras and other cloths are colour/variant only.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9962
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          62,
+          188,
+          481,
+          814
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          519,
+          186,
+          938,
+          814
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "curved J-stitch fly below front waistband button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              268,
+              268,
+              308,
+              452
+            ],
+            "marker": [
+              288,
+              358
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              208,
+              273,
+              368,
+              443
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of angled side pockets on front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              84,
+              253,
+              138,
+              440
+            ],
+            "marker": [
+              110,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              29,
+              260,
+              189,
+              430
+            ],
+            "crop_garment": 0.64
+          }
+        ]
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of narrow horizontal welt pockets on back seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              573,
+              316,
+              689,
+              340
+            ],
+            "marker": [
+              631,
+              328
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              551,
+              243,
+              711,
+              413
+            ],
+            "crop_garment": 0.995
+          }
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-twill / linen / wool-flannel apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              115,
+              500,
+              235,
+              670
+            ],
+            "marker": [
+              175,
+              585
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              71,
+              474,
+              279,
+              696
+            ],
+            "crop_garment": 0.948,
+            "crop_shared_with": [
+              "wool-flannel",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen",
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-twill / linen / wool-flannel apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              115,
+              500,
+              235,
+              670
+            ],
+            "marker": [
+              175,
+              585
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              71,
+              474,
+              279,
+              696
+            ],
+            "crop_garment": 0.948,
+            "crop_shared_with": [
+              "cotton-twill",
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-twill",
+          "linen"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-twill / linen / wool-flannel apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              115,
+              500,
+              235,
+              670
+            ],
+            "marker": [
+              175,
+              585
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              71,
+              474,
+              279,
+              696
+            ],
+            "crop_garment": 0.948,
+            "crop_shared_with": [
+              "cotton-twill",
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-twill",
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "madras",
+        "kind": "fabric",
+        "label": "Madras",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "plain solid cloth shown without madras plaid",
+        "placements": []
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth unpleated front below waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              318,
+              268,
+              415,
+              395
+            ],
+            "marker": [
+              366,
+              332
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              286,
+              246,
+              446,
+              417
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "vertical belt loops spaced around front and back waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              214,
+              204,
+              285
+            ],
+            "marker": [
+              195,
+              250
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              115,
+              164,
+              275,
+              335
+            ],
+            "crop_garment": 0.847
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              720,
+              187,
+              736,
+              260
+            ],
+            "marker": [
+              728,
+              224
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              648,
+              138,
+              808,
+              309
+            ],
+            "crop_garment": 0.706
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "straight tailored leg ending above the knee",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              520,
+              480,
+              808
+            ],
+            "marker": [
+              382,
+              650
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              206,
+              477,
+              558,
+              851
+            ],
+            "crop_garment": 0.712
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "plain turned-under leg hems with single topstitch line",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              62,
+              762,
+              252,
+              813
+            ],
+            "marker": [
+              157,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              77,
+              702,
+              237,
+              873
+            ],
+            "crop_garment": 0.628
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              520,
+              762,
+              709,
+              813
+            ],
+            "marker": [
+              614,
+              798
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              534,
+              702,
+              694,
+              873
+            ],
+            "crop_garment": 0.628
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "khaki-drill-shorts",
+        "tells": [
+          {
+            "feature": "flat front with no pleats",
+            "component_id": "flat-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              318,
+              268,
+              415,
+              395
+            ],
+            "marker": [
+              366,
+              332
+            ],
+            "crop": [
+              286,
+              246,
+              446,
+              417
+            ],
+            "crop_garment": 0.999,
+            "crop_shared_with": [
+              "gurkha-trousers/flat front without pleats"
+            ]
+          },
+          {
+            "feature": "trim straight leg rather than a wide hem",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              520,
+              480,
+              808
+            ],
+            "marker": [
+              382,
+              650
+            ],
+            "crop": [
+              206,
+              477,
+              558,
+              851
+            ],
+            "crop_garment": 0.712,
+            "crop_shared_with": [
+              "gurkha-trousers/straight leg rather than a wide hem",
+              "board-shorts/tailored straight leg cut above the knee rather than long loose swim legs"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "gurkha-trousers",
+        "tells": [
+          {
+            "feature": "ordinary belt loops for a separate belt instead of built-in overlapping waistband belts",
+            "component_id": "belt-loops",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              214,
+              204,
+              285
+            ],
+            "marker": [
+              195,
+              250
+            ],
+            "crop": [
+              115,
+              164,
+              275,
+              335
+            ],
+            "crop_garment": 0.847
+          },
+          {
+            "feature": "flat front without pleats",
+            "component_id": "flat-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              318,
+              268,
+              415,
+              395
+            ],
+            "marker": [
+              366,
+              332
+            ],
+            "crop": [
+              286,
+              246,
+              446,
+              417
+            ],
+            "crop_garment": 0.999,
+            "crop_shared_with": [
+              "khaki-drill-shorts/flat front with no pleats"
+            ]
+          },
+          {
+            "feature": "straight leg rather than a wide hem",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              520,
+              480,
+              808
+            ],
+            "marker": [
+              382,
+              650
+            ],
+            "crop": [
+              206,
+              477,
+              558,
+              851
+            ],
+            "crop_garment": 0.712,
+            "crop_shared_with": [
+              "khaki-drill-shorts/trim straight leg rather than a wide hem",
+              "board-shorts/tailored straight leg cut above the knee rather than long loose swim legs"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "board-shorts",
+        "tells": [
+          {
+            "feature": "tailored straight leg cut above the knee rather than long loose swim legs",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              284,
+              520,
+              480,
+              808
+            ],
+            "marker": [
+              382,
+              650
+            ],
+            "crop": [
+              206,
+              477,
+              558,
+              851
+            ],
+            "crop_garment": 0.712,
+            "crop_shared_with": [
+              "khaki-drill-shorts/trim straight leg rather than a wide hem",
+              "gurkha-trousers/straight leg rather than a wide hem"
+            ]
+          },
+          {
+            "feature": "tailored trouser zip fly rather than a swim-short fly fastening",
+            "component_id": "zip-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              268,
+              268,
+              308,
+              452
+            ],
+            "marker": [
+              288,
+              358
+            ],
+            "crop": [
+              208,
+              273,
+              368,
+              443
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "flapless jetted back pockets instead of sealing flapped pockets",
+            "component_id": "jetted-back-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              573,
+              316,
+              689,
+              340
+            ],
+            "marker": [
+              631,
+              328
+            ],
+            "crop": [
+              551,
+              243,
+              711,
+              413
+            ],
+            "crop_garment": 0.995
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 73.0,
+      "usage": {
+        "prompt": 4484,
+        "output": 1296,
+        "thinking": 10520
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole shorts in matte khaki cotton twill: a mid khaki, light sandy tan with a faint yellow-green lean, not pale cream and not brown. Waistband, belt loops, back pocket welts, slant pocket edges and fly all the same khaki cloth. The waistband button is a plain tonal khaki button. The inside of the waistband visible at the top and the inside of the pockets in the same khaki. Matte cotton: no sheen, no fading, no pattern.",
+    "sources": [
+      {
+        "field": "variants[1].differences",
+        "quote": "the same tailored cut and belt loops in cotton twill, usually khaki or a plain colour"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "The best place to start is khaki, stone or navy cotton twill"
+      },
+      {
+        "field": "components.fabric[0]",
+        "quote": "cotton-twill"
+      }
+    ]
+  }
+}

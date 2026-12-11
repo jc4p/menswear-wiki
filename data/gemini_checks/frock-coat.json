@@ -1,0 +1,43 @@
+{
+  "garment_id": "frock-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:12:01+00:00",
+  "seconds": 52.1,
+  "usage": {
+    "prompt": 1203,
+    "output": 1439,
+    "thinking": 4056
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The claim's timeline is well supported by canonical sources, including FIT's Fashion History Timeline (citing The Fairchild Dictionary of Fashion and V&A records for its c. 1816 rise, waist seam, and 1840s status as standard daywear), The Metropolitan Museum of Art (noting its 19th-century dominance and post-WWI decline), and Philip Mansel's Dressed to Rule (confirming Edward VIII banned frock coats at court in 1936). Current UK Army Dress Regulations and Encyclopædia Britannica confirm its continued use in British military ceremonial dress and Hasidic Jewish dress; the text already avoids the minor historiographical disputes noted (18th-century vs. military origins and George V's 1926 Chelsea Flower Show attire).",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "frock coat | Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/frock-coat/",
+          "kind": "writeup",
+          "says": "Citing The Fairchild Dictionary of Fashion, states the frock coat was important from 1816 until the end of the 19th century, with a fitted waist attached by a waistline seam to a knee-length skirt, and was worn afterward by dignitaries and older men."
+        },
+        {
+          "title": "Frock coat (ca. 1840, C.I.38.23.39) - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/84364",
+          "kind": "museum",
+          "says": "Notes that in the 19th century the frock coat became a symbol of British masculinity and empire, and that its popularity waned after World War I."
+        },
+        {
+          "title": "Army dress regulations all ranks - GOV.UK",
+          "url": "https://assets.publishing.service.gov.uk/media/5a8236df40f0b62305b93169/2017-03109.pdf",
+          "kind": "spec",
+          "says": "Current British Army Dress Regulations continue to list the frock coat as an official order of dress alongside Mess Dress and No. 1 Dress."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+---
+// Versions: text only, with a colour swatch only where the data names the colours.
+import type { GarmentPage } from "../../lib/garment-page";
+
+interface Props {
+  page: GarmentPage;
+}
+const { page: p } = Astro.props;
+const v = p.versions;
+const cols = Math.min(v.rows.length, 4);
+---
+
+{
+  v.rows.length > 0 && (
+    <section id="versions" class="versions wrap" aria-labelledby="versions-h">
+      <header class="head">
+        <h2 id="versions-h" class="h-chapter">
+          Versions
+        </h2>
+        {v.intro && <p class="intro muted pretty">{v.intro}</p>}
+      </header>
+      <ul class="rows" style={`--cols: ${cols}`}>
+        {v.rows.map((r) => (
+          <li>
+            <h3 class="h-sub">{r.name}</h3>
+            <p class="small muted tnum">{r.years}</p>
+            {r.swatches.length > 0 && (
+              <ul class="swatches">
+                {r.swatches.map((s) => (
+                  <li style={`background-color: ${s.hex}`} title={s.name}>
+                    <span class="visually-hidden">{s.name}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <p class="text pretty" set:html={r.text} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+<style>
+  .versions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 40px;
+    padding-bottom: 36px;
+    border-top: var(--heavy);
+  }
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .rows {
+    display: flex;
+    flex-direction: column;
+    border-top: var(--heavy);
+  }
+  .rows > li {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 0;
+    border-bottom: var(--hair);
+  }
+  .swatches {
+    display: flex;
+    gap: 6px;
+  }
+  .swatches li {
+    width: 16px;
+    height: 16px;
+    border: var(--hair);
+  }
+
+  @media (min-width: 960px) {
+    .versions {
+      gap: 32px;
+      padding-top: 72px;
+      padding-bottom: 64px;
+    }
+    .head {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 8px;
+    }
+    .intro {
+      width: 420px;
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .rows {
+      display: grid;
+      grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+      gap: 40px;
+      border-top: 0;
+    }
+    .rows > li {
+      gap: 6px;
+      padding: 16px 0 0;
+      border-top: var(--heavy);
+      border-bottom: 0;
+    }
+    .swatches {
+      padding-top: 4px;
+    }
+    .swatches li {
+      width: 20px;
+      height: 20px;
+    }
+    .text {
+      padding-top: 6px;
+    }
+  }
+</style>

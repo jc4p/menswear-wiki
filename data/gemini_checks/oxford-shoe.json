@@ -1,0 +1,69 @@
+{
+  "garment_id": "oxford-shoe",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:05:24+00:00",
+  "seconds": 93.5,
+  "usage": {
+    "prompt": 1270,
+    "output": 2070,
+    "thinking": 5615
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Oxford English Dictionary confirms that both 'Oxford shoe' (earliest attestation 1843) and the shoe sense of 'Oxonian' (1840s) enter print in the 1840s, and Joseph Sparkes Hall's The Book of the Feet (London, 1846; first American edition from the 2nd London ed., New York, 1847) provides the earliest verifiable technical description. However, Costume Institute records at the Metropolitan Museum of Art note that boots remained the dominant men's daytime footwear through the first quarter of the 20th century, with low shoes displacing them in the 1920s rather than the early 1900s.",
+      "suggested_text": "The earliest known print references to 'Oxford shoe' (1843) and the shoe sense of 'Oxonian' (1840s) date to the 1840s, according to the Oxford English Dictionary. The oldest detailed description that can be checked comes from the London bootmaker Joseph Sparkes Hall in The Book of the Feet (London, 1846; first American edition, New York, 1847), which praises the 'Oxonian Shoe' as 'the best shoe for walking and for wear', one that 'laces up in front with three or four holes'. Oxfords remained mostly a casual or walking shoe while boots dominated men's daytime wear through the first quarter of the 20th century, finally replacing the boot as the everyday men's shoe in the 1920s. No single maker originated the type, and it is still made everywhere, so it has no end year.",
+      "evidence": [
+        {
+          "title": "Oxford shoe, n. — Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/oxford-shoe_n",
+          "kind": "archive",
+          "says": "The earliest known use of the noun Oxford shoe is in the 1840s; OED's earliest evidence is from 1843, in the writing of 'Medicus'."
+        },
+        {
+          "title": "The Book of the Feet: A History of Boots and Shoes, by Joseph Sparkes Hall (Project Gutenberg #56978)",
+          "url": "https://www.gutenberg.org/ebooks/56978",
+          "kind": "book",
+          "says": "The Oxonian Shoe is, however, a very useful article, and if properly made, is the best shoe for walking and for wear. It laces up in front with three or four holes, and sits snug about the quarters and heel."
+        },
+        {
+          "title": "Hurd Shoe Co. — Balmorals (ca. 1910), The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/158747",
+          "kind": "museum",
+          "says": "Throughout the 19th century and the first quarter of the 20th century, the boot was the dominant form of men's footwear."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "The pre-1840s origin of the Oxford remains unverified in primary sources, with shoe historians and museum records repeating the Oxford University 'Oxonian' half-boot story (variously dated to c. 1800 or 1825) alongside the Scottish/Balmoral tradition. Primary evidence shows that 'Oxford shoe' (OED, 1843) and Sparkes Hall's front-laced 'Oxonian Shoe' with a 'seam across the instep' (1846) predate Prince Albert's 1852 purchase of Balmoral and the Balmoral boot's rise in the 1850s, indicating the Balmoral popularized closed-tab lacing in boots and lent American English the synonym 'bal' rather than inventing the low shoe.",
+      "suggested_text": "Its pre-1840s origin is unverified, and two main stories circulate with no single inventor. The usual account traces it to the Oxonian, a half-boot with side slits said to have been worn by Oxford University students in the early 1800s whose lacing moved to the front as the shaft dropped below the ankle; by 1843 'Oxford shoe' appeared in print, and in 1846 Joseph Sparkes Hall described a front-laced Oxonian shoe with three or four pairs of holes, cut snug around the heel, with a 'seam across the instep' consistent with closed lacing. A second tradition links the closed-lace cut to Balmoral, the Scottish estate purchased by Prince Albert in 1852, when closed-tab laced ankle boots called Balmorals came into fashion; while the Balmoral boot postdates the earliest Oxford shoes, it popularized closed lacing and gave American usage 'Balmoral' or 'bal' as a synonym for the Oxford.",
+      "evidence": [
+        {
+          "title": "The Book of the Feet: A History of Boots and Shoes, by Joseph Sparkes Hall (Project Gutenberg #56978)",
+          "url": "https://www.gutenberg.org/ebooks/56978",
+          "kind": "book",
+          "says": "Describes the Oxonian Shoe as lacing up in front with three or four holes, sitting snug about the quarters and heel, with 'the seam across the instep, girding and making it difficult to get the shoe on'."
+        },
+        {
+          "title": "Hurd Shoe Co. — Balmorals (1915–25), The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/158749",
+          "kind": "museum",
+          "says": "The Balmoral boot, named for the Scottish estate purchased by Queen Victoria when the style was first popularized, is distinguished by the whole vamp and ankle-high top with closed-tab lacing."
+        },
+        {
+          "title": "Oxonian, n. & adj. — Oxford English Dictionary",
+          "url": "https://www.oed.com/dictionary/oxonian_n",
+          "kind": "archive",
+          "says": "Records the footwear sense of 'Oxonian' as emerging in the 1840s, alongside the 1843 OED attestation for 'Oxford shoe' (predating the 1857 OED attestation for 'Balmoral' boots)."
+        }
+      ]
+    }
+  ]
+}

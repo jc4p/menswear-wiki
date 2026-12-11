@@ -1,0 +1,63 @@
+{
+  "garment_id": "racer-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:27:49+00:00",
+  "seconds": 76.7,
+  "usage": {
+    "prompt": 1176,
+    "output": 2962,
+    "thinking": 5240
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "USPTO Registration No. 1,086,489 resolves the 1975 vs. 1980 discrepancy: the 'Members Only' trademark records a first use in commerce of July 1, 1975 (originally registered by International Trends, Ltd. before assignment to Europe Craft Imports Inc.), whereas a contemporaneous September 17, 1990 Scripps Howard profile quoting Herb Goldsmith directly states the racer jacket itself (style No. 97751) was introduced in 1980. The Washington Post obituary confirms Goldsmith and Ed Wachtel took over Europe Craft Imports in 1961, sold it to Marcade Group Inc. in 1987, and Goldsmith departed five years later in 1992; the mark is now owned by JR Apparel World LLC.",
+      "suggested_text": "The Members Only trademark was first used in commerce in July 1975 (originally registered by International Trends, Ltd. and assigned to New York importer Europe Craft Imports, run by Herb Goldsmith and Ed Wachtel). Goldsmith developed the racer jacket (internally style No. 97751) in the late 1970s, and it debuted in US stores around 1980 at $55. It peaked in the mid-to-late 1980s; Goldsmith and Wachtel sold Europe Craft to Marcade Group in 1987, and by the early 1990s the brand had faded into discount chains before later revivals. Now owned by JR Apparel World LLC, the Members Only brand still produces the design as the 'Classic Iconic Racer'.",
+      "evidence": [
+        {
+          "title": "MEMBERS ONLY Trademark of JR Apparel World LLC - Registration Number 1086489 - Serial Number 73114094",
+          "url": "https://trademarks.justia.com/731/14/members-73114094.html",
+          "kind": "archive",
+          "says": "USPTO record for word mark MEMBERS ONLY (filed Jan. 31, 1977; registered Feb. 28, 1978) listing First Use in Commerce as 1975-07-01, original registrant International Trends, Ltd., followed by Europe Craft Imports Inc. and current owner JR Apparel World LLC."
+        },
+        {
+          "title": "News Newspaper Archives, Sep 17, 1990, p. 48 (Scripps Howard News Service)",
+          "url": "https://newspaperarchive.com/news-sep-17-1990-p-48/",
+          "kind": "archive",
+          "says": "Period profile quoting Herb Goldsmith stating that the racing jacket (known internally as No. 97751) had sold over 10 million units 'since it was introduced in 1980.'"
+        },
+        {
+          "title": "Herb Goldsmith, whose Members Only jacket became an '80s fashion staple, dies at 92 - The Washington Post",
+          "url": "https://www.washingtonpost.com/local/obituaries/herb-goldsmith-whose-members-only-jacket-became-an-80s-fashion-staple-dies-at-92/2020/03/15/9198b562-66cf-11ea-9923-57073adce27c_story.html",
+          "kind": "writeup",
+          "says": "Goldsmith and Ed Wachtel took over Europe Craft Imports in 1961, developed style No. 97751 in the late 1970s, and sold Europe Craft Imports to Marcade Group Inc. in 1987, with Goldsmith staying five more years."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "disputed",
+      "finding": "Primary and firsthand accounts differ on the exact inspiration, fabric sourcing, and color count. In the Washington Post obituary, Europe Craft merchandising director Ron Finestone stated that he—not Goldsmith—found the shiny chintz in Japan and brought it to New York, where Goldsmith combined it with an 'unusual ladies' jacket' he had seen in Germany to create prototype No. 97751; meanwhile, Goldsmith himself told Scripps Howard in 1990 that the glazed-chintz jacket came in 24 colors rather than 40.",
+      "suggested_text": "Developed by Herb Goldsmith at Europe Craft Imports, a New York menswear importer he ran with Ed Wachtel. According to Europe Craft merchandising director Ron Finestone, Goldsmith combined elements of an unusual women's jacket he had seen in Germany (other accounts describe a military- or bomber-style jacket with epaulets and a Nehru collar) with shiny glazed chintz fabric Finestone sourced in Japan. Released internally as style No. 97751 with a slim fit, rib-knit cuffs and hem, epaulets, and a snapped collar strap in two dozen or more colors, the line was named after a 'Members Only' sign Goldsmith spotted at his Long Island country club.",
+      "evidence": [
+        {
+          "title": "Herb Goldsmith, whose Members Only jacket became an '80s fashion staple, dies at 92 - The Washington Post",
+          "url": "https://www.washingtonpost.com/local/obituaries/herb-goldsmith-whose-members-only-jacket-became-an-80s-fashion-staple-dies-at-92/2020/03/15/9198b562-66cf-11ea-9923-57073adce27c_story.html",
+          "kind": "writeup",
+          "says": "Reports via phone interview with merchandising director Ron Finestone that Finestone found a bolt of shiny chintz in Japan and brought it to Goldsmith, who had come across 'an unusual ladies' jacket in Germany,' combining both into product No. 97751 before coining the name from a Long Island country club sign."
+        },
+        {
+          "title": "News Newspaper Archives, Sep 17, 1990, p. 48 (Scripps Howard News Service)",
+          "url": "https://newspaperarchive.com/news-sep-17-1990-p-48/",
+          "kind": "archive",
+          "says": "Quotes Goldsmith directly describing style No. 97751 as made in glazed chintz with a narrow button tab through the collar and pocket label, noting it came in 24 colors."
+        }
+      ]
+    }
+  ]
+}

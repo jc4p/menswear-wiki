@@ -1,0 +1,501 @@
+{
+  "id": "cwu-36p",
+  "name": "CWU-36/P Flight Jacket",
+  "aka": [
+    "CWU-36/P summer flyer's jacket",
+    "Jacket, Flyer's, Men's, Summer, Fire Resistant, CWU-36/P",
+    "CWU-36",
+    "36/P",
+    "Nomex summer flight jacket",
+    "MA-2"
+  ],
+  "category": "jacket",
+  "type": "flight-jackets",
+  "lineage": [
+    "military",
+    "flight"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "heritage"
+  ],
+  "length": "waist",
+  "formality": 2,
+  "summary": "A thin, unpadded US Air Force summer flight jacket in matte sage-green Nomex, with a fold-down fabric collar, knit cuffs and waistband, two flapped front pockets and a zip pen pocket on the left sleeve. It is the summer partner of the quilted CWU-45/P and a flatter, quieter cousin of the MA-1. It looks best plain: in its own green, without patches, over a white T-shirt or grey sweatshirt with blue jeans.",
+  "era": {
+    "start_year": 1975,
+    "end_year": null,
+    "text": "The first version of its specification, MIL-J-83382 ('Jacket, Flyer's, Men's, Summer, Fire Resistant, CWU-36/P'), is dated 28 May 1975, and it was revised in 1976, 1978 and 1981. A 1976 Air Force newsletter told crews a jacket under the 'CWU-36/P' name would be coming, and it replaced the nylon L-2B. Revision C (1981, amended 1985) is still listed as active, and current Air Force dress rules still authorize the CWU-36/P with the flight suit, so it is still being issued. Civilian copies in plain nylon are also made.",
+    "sources": [
+      "globalspec-mil-j-83382-history",
+      "assist-mil-j-83382",
+      "mac-flyer-1976",
+      "dafi-36-2903-amc",
+      "heddels-flight-jackets-2"
+    ],
+    "confidence": "primary",
+    "note": "The revision dates (base 28 May 1975, a Revision A amendment of 2 Nov 1976, B of 2 May 1978, C of 30 Oct 1981, C Amendment 1 of 1 Nov 1985) come from the GlobalSpec document history. DLA's ASSIST lists the spec as Active. The 1976 MAC Flyer says the jacket 'will be available' (future tense), so it probably reached crews in about 1976-78. Heddels, Grailed and We Are The Mighty say 1972, which is probably the date of the wider Nomex CWU program rather than this jacket. DAFI 36-2903 (AMC supplement, para. 9.5.1) authorizes 'Flyers, Jacket CWU-36/P & CWU-45/P' with the flight duty uniform."
+  },
+  "origin": {
+    "text": "A US Air Force design, procured under military specification MIL-J-83382 ('Jacket, Flyer's, Men's, Summer, Fire Resistant, CWU-36/P'), with the Air Force as the preparing activity and the Navy as a co-custodian. It was a fire-resistant replacement for nylon flight jackets, made in the same style as the Nomex CWU-45/P winter jacket. Several contractors made it, including Centre Manufacturing in the early years and Avirex from the early 1980s.",
+    "sources": [
+      "mil-j-83382c",
+      "vlj-first-pattern",
+      "heddels-flight-jackets-2"
+    ],
+    "confidence": "primary",
+    "note": "Spec title, custodians and materials come from MIL-J-83382C (1981). The 'similar to the CWU-45/P' and Centre Manufacturing details come from a collector's forum post; the Avirex contracts from Heddels."
+  },
+  "spec_id": "MIL-J-83382",
+  "designed_for": {
+    "text": "A light utility jacket for aircrew, worn over the CWU-27/P Nomex flight coverall in mild weather. The whole jacket, including the shell, thread, zipper tapes and lining, is made of flame-resistant aramid, so that it chars instead of melting onto the skin in a cockpit fire, as nylon jackets could.",
+    "sources": [
+      "mil-j-83382c",
+      "watm-top-gun-jackets"
+    ],
+    "confidence": "primary",
+    "note": "Section 6.1 of the spec gives the use (with the CWU-27/P coveralls), and section 3.1 lists aramid shell cloth (MIL-C-81814), aramid lining (MIL-C-83450), aramid thread and nonmelting polyamide zipper tapes. We Are The Mighty explains the reason, that nylon MA-1s would melt onto the wearer."
+  },
+  "temp_spec": {
+    "min_f": 50,
+    "max_f": null,
+    "label": "USAF summer flyer's jacket, 50 °F and above",
+    "sources": [
+      "mil-j-83382c"
+    ],
+    "confidence": "primary",
+    "note": "Section 6.1 of MIL-J-83382C (1981): 'intended to be worn, as a utility jacket with the CWU-27/P coveralls, in temperature of 50 degrees Fahrenheit and above.'"
+  },
+  "temp_practical": {
+    "min_f": 45,
+    "max_f": 68,
+    "note": "A spring and autumn jacket. Over a T-shirt it is comfortable from about 55 to 68 °F. Down to about 45 °F you need a sweater or sweatshirt underneath. It has no insulation, so in colder weather you want the quilted CWU-45/P instead. Nomex blocks wind well but isn't waterproof."
+  },
+  "components": {
+    "collar": [
+      "rounded-shell-collar"
+    ],
+    "closure": [
+      "center-zip"
+    ],
+    "pocket": [
+      "flap-patch-pocket",
+      "sleeve-utility-pocket"
+    ],
+    "lining": [
+      "nomex-lining"
+    ],
+    "fabric": [
+      "nomex-shell"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "knit-rib-waistband"
+    ],
+    "detail": [
+      "name-tape-patch"
+    ]
+  },
+  "variants": [
+    {
+      "name": "First pattern with bi-swing back",
+      "years": "1970s-early 1980s",
+      "differences": "The earliest jackets have a 'bi-swing' back, with action pleats behind the shoulders so the arms can reach forward. The Air Force later let crews have the bi-swing sewn shut, and later jackets have a plain back. Collectors look for the early bi-swing jackets.",
+      "sources": [
+        "mac-flyer-1976",
+        "aerospace-safety-1979",
+        "nomex-maintenance-1984",
+        "vlj-first-pattern"
+      ],
+      "confidence": "secondary",
+      "note": "The 1976 MAC Flyer and a 1979 ad in the Air Force's Aerospace Safety magazine both list a 'bi-swing back for freedom of movement'. A 1984 Air Force manual, Maintenance Instructions: NOMEX Flight Gear, gives a 'modification to close bi-swing on jackets CWU-36/P and CWU-45/P' as an individual option. No document was found giving the exact year production switched to a plain back. Collectors on VintageLeatherJackets.org put it in the early 1980s.",
+      "short_name": "Bi-swing first pattern",
+      "swatch": []
+    },
+    {
+      "name": "Air Force vs. Navy issue",
+      "years": "1970s-present",
+      "differences": "Both are sage green Nomex. Air Force jackets usually have hook-and-loop patches sewn on in a standard layout, for a name tag, rank on the shoulders and unit patches. Navy jackets usually have only the name-tag patch, and the other patches are sewn on by the owner. The knit cuffs and waistband are sage green too, dyed to their own shade, so they can look slightly different from the shell; the lining matches the shell.",
+      "sources": [
+        "watm-top-gun-jackets",
+        "vlj-cwu-36p",
+        "mil-j-83382c",
+        "mil-j-8279g"
+      ],
+      "confidence": "secondary",
+      "short_name": "Air Force, Navy",
+      "swatch": []
+    },
+    {
+      "name": "Civilian nylon copies",
+      "years": "1980s-present",
+      "differences": "Sold by surplus shops, mail-order catalogues and makers like Alpha Industries, and by the late 1980s marketed as streetwear under the name 'MA-2'. Same shape and pockets, but the shell is ordinary nylon or polyester instead of Nomex, so it is shinier, cheaper and not flame-resistant. Look for a 'Nomex' or 'aramid' line and a MIL-J-83382 contract number on the label to tell a real one.",
+      "sources": [
+        "economist-1991-ad",
+        "watm-top-gun-jackets",
+        "vlj-cwu-36p",
+        "bamfstyle-tgm-cwu"
+      ],
+      "confidence": "secondary",
+      "note": "A 1991 ad in The Economist offers 'the official military issue CWU-36 flight jacket' recreated 'in lightweight aeronautical nylon'. We Are The Mighty mentions Alpha's commercial versions; a collector on VintageLeatherJackets.org notes nylon civilian versions exist alongside cheap surplus Nomex ones. BAMF Style says the Cobles Clothing Company reportedly introduced the 'MA-2' name in the late 1980s for civilian versions.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1980s-1990s",
+      "scene": "Surplus shops and mail-order military Americana",
+      "text": "Once the CWU-36/P was standard Air Force issue, civilian versions followed. By the late 1980s they were sold as streetwear under the name 'MA-2'. A 1991 mail-order ad in The Economist offered the 'CWU-36 flight jacket worn by U.S. Air Force pilots' recreated in nylon in Air Force sage green, while real Nomex jackets turned up in surplus stores.",
+      "sources": [
+        "economist-1991-ad",
+        "bamfstyle-tgm-cwu",
+        "vlj-cwu-36p"
+      ],
+      "confidence": "secondary",
+      "who": "Surplus shops and mail order",
+      "short": "Civilian copies sold as streetwear 'MA-2' by the late 1980s; real Nomex ones reached surplus stores."
+    },
+    {
+      "decades": "2020s",
+      "scene": "Top Gun: Maverick",
+      "text": "In Top Gun: Maverick (2022), Tom Cruise's character swaps his Navy G-1 leather jacket for a patched sage-green CWU-36/P, worn open over a white T-shirt with jeans and cowboy boots. Reproductions and commercial copies followed.",
+      "sources": [
+        "watm-top-gun-jackets",
+        "bamfstyle-tgm-cwu"
+      ],
+      "confidence": "secondary",
+      "note": "We Are The Mighty says the tag and lining are never seen in the film, so it could also be a CWU-45/P, and reads it as a 36/P because of the San Diego setting. BAMF Style reads it as a 36/P from its light weight and the lack of a storm flap behind the zip, and quotes costume designer Marlene Stewart saying the jackets were custom made.",
+      "who": "Top Gun: Maverick",
+      "short": "Tom Cruise's character wears a patched sage-green one over a white tee with jeans."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "l-2b",
+      "relation": "predecessor",
+      "note": "The nylon summer flight jacket that the CWU-36/P replaced.",
+      "sources": [
+        "vlj-first-pattern",
+        "vlj-cwu-36p"
+      ]
+    },
+    {
+      "garment_id": "cwu-45p",
+      "relation": "sibling",
+      "note": "The insulated winter version, with the same shape, collar and pockets. The two were introduced together as summer and winter weights of the same Nomex jacket.",
+      "sources": [
+        "watm-top-gun-jackets",
+        "heddels-flight-jackets-2"
+      ]
+    },
+    {
+      "garment_id": "ma-1",
+      "relation": "sibling",
+      "note": "The nylon intermediate-weather jacket of the earlier generation. Nylon could melt in a fire, and the Nomex CWU jackets took over its role for aircrew, keeping its knit cuffs, hem and sleeve pocket but adding a fabric collar.",
+      "sources": [
+        "heddels-flight-jackets-2",
+        "bamfstyle-tgm-cwu",
+        "watm-top-gun-jackets"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "cwu-45p",
+      "how_to_tell_apart": "Squeeze it and look at the inside. They look the same from the outside, but the CWU-45/P is quilted and noticeably thicker, with batting inside, while the CWU-36/P is a single thin shell with a flat, light lining. The label also names the type and spec (MIL-J-83382 for the 36/P).",
+      "sources": [
+        "watm-top-gun-jackets",
+        "mil-j-83382c"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Quilted and noticeably thicker**, with batting inside; the outside looks the same."
+    },
+    {
+      "garment_id": "l-2b",
+      "how_to_tell_apart": "Look at the collar, shoulders and pockets. The L-2B has a knit collar, snap-down epaulets and slash pockets, in shiny nylon. The CWU-36/P has a rounded fabric collar, no epaulets, large flapped cargo pockets, and matte Nomex.",
+      "sources": [
+        "heddels-flight-jackets-2"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Snap-down epaulets**, a knit collar and slash pockets, in shiny nylon.",
+      "tell_component": "epaulets"
+    },
+    {
+      "garment_id": "ma-1",
+      "how_to_tell_apart": "Look at the collar and pockets. The MA-1 has a knit rib collar, slanted slash pockets and a shiny nylon shell. The CWU-36/P has a rounded fabric collar, large flapped cargo pockets and a matte Nomex shell, and is thin and unpadded.",
+      "sources": [
+        "heddels-flight-jackets-2",
+        "bamfstyle-tgm-cwu"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Slanted slash pockets** and a knit rib collar on a shiny nylon shell.",
+      "tell_component": "snap-flap-slash-pocket"
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "cwu-27p-flight-suit",
+      "note": "Its issue partner: the spec makes it a utility jacket over the CWU-27/P Nomex flight coverall, and Air Force and Navy rules allow it with the flight suit (the Navy only on base).",
+      "sources": [
+        "mil-j-83382c",
+        "dafi-36-2903-amc",
+        "bamfstyle-tgm-cwu"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "navy-issue-t-shirt",
+      "note": "Tom Cruise as Maverick in Top Gun: Maverick (2022) wears it open over a plain white crew-neck T-shirt, in line with Navy rules for white undershirts.",
+      "sources": [
+        "bamfstyle-tgm-cwu"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "cowboy-boot",
+      "note": "Maverick's off-duty outfit in Top Gun: Maverick (2022): the CWU-36/P with jeans and brown leather cowboy boots.",
+      "sources": [
+        "bamfstyle-tgm-cwu"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "notable_makers": [
+    "Centre Manufacturing",
+    "Avirex",
+    "Alpha Industries"
+  ],
+  "sources": [
+    {
+      "key": "mil-j-83382c",
+      "kind": "spec",
+      "title": "MIL-J-83382C, Military Specification: Jacket, Flyer's, Men's, Summer, Fire Resistant, CWU-36/P (30 October 1981), via EverySpec",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-83382C_11051/"
+    },
+    {
+      "key": "mac-flyer-1976",
+      "kind": "book",
+      "title": "The MAC Flyer (US Air Force Military Airlift Command), 1976, p. 20",
+      "url": "https://books.google.com/books?id=mB-3I15RJC4C&pg=RA7-PA20"
+    },
+    {
+      "key": "vlj-first-pattern",
+      "kind": "forum",
+      "title": "N.O.S. Centre Mfg. Co. CWU-36/P, MIL-J-83382B(USAF), first pattern (VintageLeatherJackets.org, 2024)",
+      "url": "https://vintageleatherjackets.org/threads/n-o-s-centre-mfg-co-inc-type-cwu-36-p-summer-mens-flyers%E2%80%99-jacket-mil-j-83382b-usaf-first-pattern.36241/"
+    },
+    {
+      "key": "vlj-cwu-36p",
+      "kind": "forum",
+      "title": "CWU-36/P (VintageLeatherJackets.org, 2012)",
+      "url": "https://www.vintageleatherjackets.org/threads/cwu-36-p.13195/"
+    },
+    {
+      "key": "heddels-flight-jackets-2",
+      "kind": "writeup",
+      "title": "American Flight Jackets From 1947 to Present: The Complete Guide (Heddels)",
+      "url": "https://heddels-newsletter.beehiiv.com/p/american-flight-jackets-from-1947-to-present-the-complete-guide"
+    },
+    {
+      "key": "watm-top-gun-jackets",
+      "kind": "writeup",
+      "title": "The history behind Maverick's jackets in both Top Gun movies (We Are The Mighty)",
+      "url": "https://www.wearethemighty.com/articles/the-history-behind-mavericks-jackets-in-both-top-gun-movies/"
+    },
+    {
+      "key": "economist-1991-ad",
+      "kind": "book",
+      "title": "The Economist, vol. 319 (1991), p. 43, mail-order advertisement",
+      "url": "https://books.google.com/books?id=8cZIAAAAYAAJ&q=%22CWU-36%22+fashion+OR+style+OR+wore+OR+worn+jacket"
+    },
+    {
+      "key": "globalspec-mil-j-83382-history",
+      "kind": "spec",
+      "title": "MIL-J-83382, Jacket, Flyer's, Men's Summer, Fire Resistant CWU-36/P: document history (GlobalSpec standards record)",
+      "url": "https://standards.globalspec.com/std/113337/mil-j-83382"
+    },
+    {
+      "key": "assist-mil-j-83382",
+      "kind": "spec",
+      "title": "ASSIST-QuickSearch document details: MIL-J-83382 (DLA), status Active",
+      "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=33675"
+    },
+    {
+      "key": "dafi-36-2903-amc",
+      "kind": "archive",
+      "title": "DAFI 36-2903, Dress and Personal Appearance, AMC Supplement (Department of the Air Force e-Publishing), para. 9.5.1",
+      "url": "https://static.e-publishing.af.mil/production/1/amc/publication/dafi36-2903_amcsup/dafi36-2903_amcsup.pdf"
+    },
+    {
+      "key": "aerospace-safety-1979",
+      "kind": "book",
+      "title": "Aerospace Safety (US Air Force), vol. 35 (1979), CWU-36/P advertisement",
+      "url": "https://books.google.com/books?id=ZL9_FhZV2_EC&pg=RA2-PT1"
+    },
+    {
+      "key": "nomex-maintenance-1984",
+      "kind": "book",
+      "title": "Maintenance Instructions: NOMEX Flight Gear (US Air Force, 1984): modification to close bi-swing",
+      "url": "https://books.google.com/books?id=LdMXAAAAYAAJ&pg=PP41"
+    },
+    {
+      "key": "bamfstyle-tgm-cwu",
+      "kind": "writeup",
+      "title": "Top Gun: Maverick — CWU Flight Jacket and Jeans (BAMF Style, 2023)",
+      "url": "https://bamfstyle.com/2023/08/19/top-gun-maverick-cwu/"
+    },
+    {
+      "key": "mil-j-8279g",
+      "kind": "spec",
+      "title": "MIL-J-8279G, Military Specification: Jacket, Flyer's, Intermediate, Type MA-1",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-8279G_9439/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Nylon melts. In a cockpit fire an older nylon flight jacket could fuse to the skin, so the US Air Force specified a summer jacket made entirely of flame-resistant aramid, down to the thread, zipper tapes and lining, to be worn over the Nomex flight coverall in mild weather[^mil-j-83382c][^watm-top-gun-jackets]. The first spec is dated 28 May 1975[^globalspec-mil-j-83382-history], and a 1976 Air Force newsletter told crews it was on its way[^mac-flyer-1976]. Some histories give 1972 instead[^heddels-flight-jackets-2]. It replaced the nylon L-2B and was cut like its insulated twin, the CWU-45/P[^vlj-cwu-36p][^vlj-first-pattern].\n\nEarly jackets had a bi-swing back for reaching forward, and crews were later allowed to have it sewn shut[^mac-flyer-1976][^nomex-maintenance-1984]. By the late 1980s nylon copies were sold as streetwear under the name 'MA-2'[^bamfstyle-tgm-cwu], a 1991 mail-order ad sold one on the idea that real Air Force pilots wore it[^economist-1991-ad], and real Nomex ones turned up in surplus stores[^vlj-cwu-36p]. Top Gun: Maverick (2022) put a patched sage-green one on Tom Cruise's character, though it may be a CWU-45/P, and the 'Maverick' copies followed[^watm-top-gun-jackets][^bamfstyle-tgm-cwu].\n\nIt never left service. The spec is still listed as active, and Air Force dress rules still authorize it with the flight suit[^assist-mil-j-83382][^dafi-36-2903-amc].",
+    "fit": "Size it like a light shirt-jacket, not a bomber. The knit waistband should sit at the top of the hip with the body blousing just slightly over it; that small blouse gives it the flight-jacket shape, and much more balloons like a parachute. Leave room for a sweatshirt and no more. The sleeves should be long enough that the cuffs stack a little and stay put when you reach forward.\n\nIssue jackets are cut boxy for wear over a flight suit and swamp a slim frame unless you go down a size. A slimmer modern cut is the better buy for most people, as long as the hem still reaches the hip. If you want it cropped, crop it to the belt and keep the body roomy; short and tight together looks like it shrank. Never size up for a padded-bomber look: the thin shell just hangs in folds.",
+    "wearing": "Keep it in sage green and keep everything around it plain. The best version is the simplest: open over a white [[navy-issue-t-shirt]], with mid-blue straight [[levis-501xx]] and white [[canvas-high-top]]s or [[desert-boot]]s. In autumn put a grey [[russell-crewneck-sweatshirt]] or a navy [[crewneck-sweater]] under it. Sage sits best against blue, grey, white and the stone of [[army-khaki-chinos]]. Avoid olive trousers like [[m-65-field-trousers]] or [[baker-pants]]: two greens a shade apart look mismatched. Skip the [[hooded-sweatshirt]] underneath too, because a hood piled on the fabric collar looks crowded.\n\nWear it bare or with a single name tag, and save a full set of squadron patches for the flight line. Leave the collar flat, never popped. Its smartest outing is over a [[brooks-brothers-ocbd]] with chinos. Stop there: with pressed trousers and dress shoes the rib knit and sleeve pocket look like a mistake. It isn't a rain jacket and it isn't warm, so once a sweater underneath isn't enough, switch to the [[cwu-45p]].",
+    "keep": [
+      "The rounded fold-down collar cut from the shell cloth. It separates this jacket from an [[ma-1]].",
+      "A thin, unpadded shell with a flat lining, so it stays light.",
+      "A matte finish. Shine makes a copy look cheap.",
+      "Knit rib cuffs and a knit rib waistband, with the hem at the top of the hip.",
+      "Two flapped front pockets and the zip pen pocket on the left sleeve."
+    ],
+    "fine_to_change": [
+      "Cotton or nylon instead of Nomex, as long as the cloth is matte. A dull twill or matte nylon keeps the look; shiny nylon cheapens it.",
+      "Navy, tan or olive instead of sage green. Navy is the best alternative. Black hides the collar and pocket flaps that give the jacket its shape.",
+      "Snaps instead of hook-and-loop on the pockets, or no patch panels at all. Clean is better: empty hook-and-loop strips look unfinished.",
+      "A slimmer cut, or a plain back instead of the bi-swing. Both look better off duty than the issue fit."
+    ],
+    "no_longer": [
+      "Quilted, insulated lining makes it a [[cwu-45p]].",
+      "A knit rib collar, slash pockets and shiny nylon make it an [[l-2b]], or an [[ma-1]] if it is padded.",
+      "A fold-down fur collar moves it to a [[b-15-flight-jacket]], or a [[g-1-flight-jacket]] in leather.",
+      "A two-button stand collar and a tartan lining make it a [[harrington-jacket]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "CWU-36/P Flight Jacket",
+      "card_line": "A thin, unpadded US Air Force summer flight jacket in sage Nomex.",
+      "hero_mode": "rings",
+      "origin_short": "Nylon could melt onto the skin in a cockpit fire, so the US Air Force specified a summer jacket made entirely of flame-resistant aramid. The first spec is dated 1975; it replaced the nylon L-2B.",
+      "wear_short": "Keep it plain: sage green, no patches, open over a white tee or grey sweatshirt with blue jeans. Once a sweater underneath isn't enough, switch to the CWU-45/P.",
+      "formality_note": "Fine with chinos and an oxford shirt, but not pressed trousers.",
+      "weather_note": "Over a tee from about 55 to 68°F; a sweater down to 45°F.",
+      "third_fact_note": "Rib waistband at the top of the hip. Crop it only to the belt.",
+      "era_note": "A US aircrew jacket first specified in 1975, issued to this day.",
+      "fit_rule": "Size it like a light shirt-jacket: room for a sweatshirt and no more, the body blousing only slightly.",
+      "wearing_rule": "Sage green, open over a white tee with mid-blue straight jeans. Keep everything around it plain.",
+      "buying_rule": "Nomex, cotton or nylon, so long as it stays thin and matte, with a rounded shell-cloth collar and rib knits.",
+      "signature": "**Rounded fabric collar** on a thin, matte, unpadded shell.",
+      "anatomy": [
+        {
+          "component_id": "rounded-shell-collar",
+          "label": "Rounded fabric collar",
+          "note": "Cut from the shell cloth, not knit; it separates this jacket from an MA-1. Leave it flat."
+        },
+        {
+          "component_id": "flap-patch-pocket",
+          "label": "Flapped front pockets",
+          "note": "Two flapped front pockets. Snaps instead of hook-and-loop are fine."
+        },
+        {
+          "component_id": "sleeve-utility-pocket",
+          "label": "Sleeve pen pocket",
+          "note": "A zip pocket on the left sleeve, with pen slots on the outside."
+        },
+        {
+          "component_id": "name-tape-patch",
+          "label": "Name-tape patch",
+          "note": "Wear it bare or with one name tag. Skip the full set of patches."
+        },
+        {
+          "component_id": "knit-rib-cuff",
+          "label": "Rib cuffs",
+          "note": "Long enough sleeves that the cuffs stack a little and stay put when you reach."
+        },
+        {
+          "component_id": "knit-rib-waistband",
+          "label": "Rib waistband",
+          "note": "Sits at the top of the hip, with the body blousing just slightly over it."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "nomex-lining",
+          "label": "Flat Nomex lining",
+          "note": "Thin and unpadded, dyed to match. A quilted lining makes it a CWU-45/P."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Waistband at top of hip",
+          "component_id": "knit-rib-waistband"
+        },
+        {
+          "label": "Cuffs stack a little",
+          "component_id": "knit-rib-cuff"
+        },
+        {
+          "label": "Body blouses only slightly",
+          "at": {
+            "view": 0,
+            "point": [
+              170,
+              715
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A white [[navy-issue-t-shirt]]; in autumn a grey [[russell-crewneck-sweatshirt]] or navy [[crewneck-sweater]]; at its smartest, a [[brooks-brothers-ocbd]].",
+          "avoid": "A [[hooded-sweatshirt]]: the hood piled on the fabric collar looks crowded."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Mid-blue straight [[levis-501xx]], or [[army-khaki-chinos]] in stone.",
+          "avoid": "Olive [[m-65-field-trousers]] or [[baker-pants]]: two greens a shade apart look like a mismatched uniform."
+        },
+        {
+          "slot": "Shoes",
+          "works": "White [[canvas-high-top]]s or [[desert-boot]]s.",
+          "avoid": "Dress shoes, which make the rib knit and sleeve pocket look like a mistake."
+        },
+        {
+          "slot": "Colour",
+          "works": "Sage green, against blue, grey, white and stone. Navy is the best alternative.",
+          "avoid": "Black, which hides the collar and pocket flaps that give it shape."
+        },
+        {
+          "slot": "Patches",
+          "works": "Bare, or a single name tag.",
+          "avoid": "A full set of squadron patches anywhere but a flight line."
+        }
+      ],
+      "outfit": [
+        "navy-issue-t-shirt",
+        "levis-501xx",
+        "canvas-high-top"
+      ],
+      "variants_tell": "Early jackets have a bi-swing back. Air Force ones carry more patches, and civilian copies are ordinary nylon.",
+      "timeline_origin": {
+        "who": "US Air Force",
+        "short": "Specifies an all-aramid summer flight jacket to replace the nylon L-2B."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "A thin, unpadded shell with a matte finish."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

@@ -1,0 +1,325 @@
+---
+import Base from "../layouts/Base.astro";
+import Art from "../components/Art.astro";
+import SearchBox from "../components/search/SearchBox.astro";
+import Lineup from "../components/browse/Lineup.astro";
+import { SECTIONS, SECTION_TITLES, garmentUrl, guideUrl, illustration, md, sectionUrl } from "../lib/data";
+import { guidesOf, primer, startHere } from "../components/browse/browse";
+
+const TRY = ["bomber", "trucker jacket", "Gucci loafer", "cords"];
+const tryHref = (q: string) => `/search/?q=${encodeURIComponent(q)}`;
+
+// Start here: 3 large, then 5 small. Tall drawings go by height, wide ones (shoes) by width.
+const start = startHere(8).map((it, i) => {
+  const img = illustration(it.g.id).hero;
+  const a = img.width / img.height;
+  const big = i < 3;
+  const ph = big ? 320 : 190;
+  const tall = 1 / a > 0.6;
+  const w = Math.round(tall ? ph * a : big ? 420 : ph * 1.25);
+  const wm = Math.round(tall ? 120 * a : 110);
+  return { ...it, img, big, w, wm, ph };
+});
+
+const primers = SECTIONS.map((s) => ({ s, ...primer(s), guides: guidesOf(s) }));
+---
+
+<Base search={false} title="menswear.wiki" description="A field guide to men’s clothes: what each garment is, where it came from, how it should fit and what to wear it with.">
+  <SearchBox title="Find a garment">
+    Try {
+      TRY.map((q, i) => (
+        <Fragment>
+          {i > 0 && (i === TRY.length - 1 ? " or " : ", ")}
+          <a href={tryHref(q)}>{q}</a>
+        </Fragment>
+      ))
+    }.
+  </SearchBox>
+
+  <section class="lineup wrap" aria-label="Sections">
+    <Lineup />
+  </section>
+
+  <section class="chapter wrap" aria-labelledby="start-h">
+    <header class="chead">
+      <h2 id="start-h" class="h-chapter start-title">Start with what goes with everything</h2>
+    </header>
+    <ul class="start">
+      {
+        start.map((it) => (
+          <li class:list={["item", { big: it.big }]} style={`--w: ${it.w}px; --wm: ${it.wm}px; --ph: ${it.ph}px;`}>
+            <a class="pic" href={garmentUrl(it.g)} tabindex="-1" aria-hidden="true">
+              <Art image={it.img} alt="" display={it.w} sizes={`(min-width: 960px) ${it.w}px, ${it.wm}px`} />
+            </a>
+            <div class="body">
+              <h3 class="display name">
+                <a href={garmentUrl(it.g)}>{it.g.page.short_name}</a>
+              </h3>
+              <p class="advice pretty" set:html={md(it.g.page.wear_short)} />
+              <p class="goes">
+                Goes with{" "}
+                {it.goesWith.map((o, k) => (
+                  <Fragment>
+                    {k > 0 && (k === it.goesWith.length - 1 ? " and " : ", ")}
+                    <a href={garmentUrl(o)}>{o.page.short_name}</a>
+                  </Fragment>
+                ))}
+                .
+              </p>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="chapter wrap" aria-labelledby="first-h">
+    <header class="chead">
+      <h2 id="first-h" class="h-chapter first-title">What to look at first</h2>
+    </header>
+    <ul class="primers">
+      {
+        primers.map((p) => (
+          <li class="prow">
+            <h3 class="display psec">
+              <a href={sectionUrl(p.s)}>{SECTION_TITLES[p.s]}</a>
+            </h3>
+            <div class="ptext">
+              <p class="display plead">{p.lead}</p>
+              <p class="prest muted">{p.rest}</p>
+            </div>
+            {p.guides.length > 0 && (
+              <ul class="pguides">
+                {p.guides.map((gd) => (
+                  <li>
+                    <a href={guideUrl(gd.id)}>{gd.title}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .lineup {
+    padding-top: 36px;
+    padding-bottom: 40px;
+  }
+
+  .chapter {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 40px;
+    padding-bottom: 36px;
+    border-top: var(--heavy);
+  }
+  .chead {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .start-title {
+    max-width: 300px;
+  }
+  .first-title {
+    max-width: 236px;
+  }
+
+  /* start here */
+  .item {
+    display: flex;
+    gap: 16px;
+    padding: 18px 0;
+    border-top: var(--hair);
+  }
+  .item:first-child {
+    border-top: var(--heavy);
+  }
+  .pic {
+    flex: 0 0 110px;
+    height: 124px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .pic :global(img) {
+    width: var(--wm);
+    height: auto;
+  }
+  .item:has(.pic:hover) .name a {
+    text-decoration-thickness: 2px;
+  }
+  .body {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .name {
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+  }
+  .goes {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  /* what to look at first */
+  .prow {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 0 22px;
+    border-top: var(--hair);
+  }
+  .prow:first-child {
+    border-top: var(--heavy);
+  }
+  .psec {
+    display: none;
+  }
+  .ptext {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .plead {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: -0.01em;
+    text-wrap: pretty;
+  }
+  .prest {
+    text-wrap: pretty;
+  }
+  .pguides {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 2px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+  }
+
+  @media (min-width: 960px) {
+    .lineup {
+      padding-top: 64px;
+      padding-bottom: 72px;
+    }
+    .chapter {
+      gap: 48px;
+      padding-top: 72px;
+      padding-bottom: 80px;
+    }
+    .chead {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 40px;
+    }
+    .start-title {
+      max-width: 680px;
+    }
+    .first-title {
+      max-width: 760px;
+    }
+
+    .start {
+      display: grid;
+      grid-template-columns: repeat(15, minmax(0, 1fr));
+      column-gap: 32px;
+      row-gap: 56px;
+      padding-top: 8px;
+    }
+    .item,
+    .item:first-child {
+      grid-column: span 3;
+      flex-direction: column;
+      gap: 16px;
+      padding: 0;
+      border: 0;
+    }
+    .item.big {
+      grid-column: span 5;
+      gap: 20px;
+    }
+    .pic {
+      flex: none;
+      height: var(--ph);
+      align-items: flex-end;
+      justify-content: flex-start;
+    }
+    .pic :global(img) {
+      width: min(var(--w), 100%);
+    }
+    .body {
+      gap: 8px;
+      padding-top: 16px;
+      border-top: var(--hair);
+    }
+    .big .body {
+      border-top: var(--heavy);
+    }
+    .big .name {
+      font-size: 28px;
+      line-height: 32px;
+      letter-spacing: -0.02em;
+    }
+    .big .advice {
+      font-size: 18px;
+      line-height: 28px;
+      max-width: 380px;
+    }
+    .goes {
+      padding-top: 4px;
+    }
+    .big .goes {
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    .chapter:last-child {
+      gap: 40px;
+      padding-bottom: 72px;
+    }
+    .prow,
+    .prow:first-child {
+      flex-direction: row;
+      gap: 40px;
+      padding: 28px 0 32px;
+    }
+    .psec {
+      display: block;
+      flex: 0 1 300px;
+      min-width: 150px;
+      font-size: 28px;
+      line-height: 32px;
+      letter-spacing: -0.025em;
+    }
+    .ptext {
+      flex: 0 1 600px;
+      gap: 10px;
+    }
+    .plead {
+      font-size: 22px;
+      line-height: 28px;
+    }
+    .prest {
+      max-width: 520px;
+    }
+    .pguides {
+      flex: 1 1 0;
+      gap: 8px;
+      padding: 2px 0 0 40px;
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+</style>

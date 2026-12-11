@@ -1,0 +1,569 @@
+{
+  "id": "baker-pants",
+  "name": "OG-107 Utility Trousers (Baker Pants)",
+  "aka": [
+    "OG-107s",
+    "OG-107 fatigue pants",
+    "utility trousers",
+    "baker pants",
+    "bakers pants",
+    "army greens",
+    "sateen fatigue pants"
+  ],
+  "category": "trousers",
+  "type": "military-trousers",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "workwear",
+    "americana",
+    "skinhead",
+    "heritage",
+    "hippie"
+  ],
+  "length": "full",
+  "formality": 2,
+  "summary": "Plain, straight-legged US Army work trousers in olive cotton sateen, with two big patch pockets on the front and buttoned flaps over the seat pockets. The best of the military trousers to wear off-duty: tougher and more interesting than chinos, cleaner than cargos. Buy them in olive sateen, cut roomy, and treat them like jeans.",
+  "era": {
+    "start_year": 1952,
+    "end_year": 1989,
+    "text": "The Army's specification for cotton utility trousers in Olive Green 107 (MIL-T-838B) is dated November 1952, during the Korean War. They stayed standard issue through the 1960s and 1970s, with a poly-cotton OG-507 version added in the mid-1970s, and were replaced by the camouflage BDU from 1981, a changeover Wikipedia says was complete by about 1988-89. Copies have been made for civilians ever since.",
+    "sources": [
+      "cole-army-survey",
+      "ciehub-mil-t-838",
+      "heddels-og107",
+      "wiki-og107"
+    ],
+    "confidence": "primary",
+    "note": "The Army Center of Military History survey (Cole, p. 103), Heddels and the CIE Hub spec history date the first trouser spec to 21 November 1952; Standard & Strange instead says the first specs for trousers and jacket came in August and November 1953. Cole adds that production began in 1953, which reconciles the two. End dates vary: Heddels and Standard & Strange say 'phased out by 1981', Wikipedia says issue lasted until 1989. end_year follows Wikipedia's 1989, when the OG-507 version went out of production and the BDU changeover was complete; 1981 is when replacement began."
+  },
+  "origin": {
+    "text": "Designed and issued by the US Army Quartermaster Corps. After the 1949 Army Uniform Board split uniforms into dress/duty clothing and 'field and work' clothing, Korean War textile research produced an 8.5 oz carded cotton sateen meant to outlast the WWII herringbone twill (HBT) fatigues while staying light. The new shade, Olive Green 107, replaced WWII olive drab, partly for a more uniform look and partly because cheap OD surplus had become the everyday clothing of labourers and the poor. The cut itself barely changed: the 1947 HBT trousers are essentially the same pattern.",
+    "sources": [
+      "heddels-og107",
+      "standard-strange-og107",
+      "ciehub-mil-t-838"
+    ],
+    "confidence": "secondary"
+  },
+  "spec_id": "MIL-T-838",
+  "designed_for": {
+    "text": "Everyday work and field wear for soldiers of all ranks, worn with the matching OG-107 utility shirt and bloused into combat boots. The 1975 spec calls them the standard trouser to go with the OG-107 utility shirt. Meant to be loose, in practice they became the daily garrison uniform, often tailored slim, starched stiff and pressed with sharp creases; soldiers called putting on a fresh pair 'breaking starch'.",
+    "sources": [
+      "mil-t-838l",
+      "standard-strange-og107"
+    ],
+    "confidence": "primary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 45,
+    "max_f": 85,
+    "note": "8.5-10 oz sateen is a medium-weight cotton, a little heavier than most chinos but lighter than denim. Comfortable on its own from about 55 to 85 °F; it breathes but stays hot and slow to dry in real humidity. Down to the mid-40s °F add long johns or thermal bottoms underneath. Below that, wool or heavy denim is the better pick."
+  },
+  "components": {
+    "closure": [
+      "button-fly"
+    ],
+    "pocket": [
+      "patch-pocket",
+      "flap-patch-pocket"
+    ],
+    "fabric": [
+      "cotton-sateen"
+    ],
+    "waistband": [
+      "belt-loops",
+      "flat-front"
+    ],
+    "leg": [
+      "straight-leg"
+    ],
+    "hem": [
+      "plain-hem"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Early issue (Type I/II, alpha sized)",
+      "years": "1952-1964",
+      "differences": "Sized Small, Medium, Large rather than by waist and inseam, with a buttoned adjustment tab at each side of the waist. Buttons are usually brown 'dished' plastic, the rear flaps square.",
+      "sources": [
+        "standard-strange-og107",
+        "wiki-og107"
+      ],
+      "confidence": "secondary",
+      "short_name": "Early alpha-sized issue",
+      "swatch": []
+    },
+    {
+      "name": "Later cotton issue (Type III, measured sizes)",
+      "years": "1964-1970s",
+      "differences": "The commonest vintage pair. From late 1964 they were sized by waist and inseam (e.g. 32x31), the waist adjustment tabs were dropped, and the buttons became dull green plastic. Still 100% cotton sateen. The 1975 spec describes belt loops, two front patch pockets and two flapped hip pockets, and covers both a button-fly type and a zip-fly type.",
+      "sources": [
+        "heddels-og107",
+        "standard-strange-og107",
+        "mil-t-838l"
+      ],
+      "confidence": "secondary",
+      "short_name": "Type III issue",
+      "swatch": []
+    },
+    {
+      "name": "OG-507 durable press",
+      "years": "1975-1980s",
+      "differences": "A polyester-cotton durable press twill in Olive Green 507, a visibly different green from OG-107, made so it needed no starching. The Army began testing it in 1973 and authorized it under specifications dated 25 August 1975 (MIL-T-43932). Unlike the sateen fatigues it has slanted slash pockets in front instead of patch pockets, and a zip fly with a button at the waistband.",
+      "sources": [
+        "cole-army-survey",
+        "tm-10-8400-201-23",
+        "standard-strange-og107",
+        "heddels-og107"
+      ],
+      "confidence": "primary",
+      "note": "Not a real conflict: Standard & Strange dates the start of testing to 1973; the Army Center of Military History survey (Cole, p. 103) dates the authorizing specification to 25 August 1975, matching Wikipedia's 1975. Pockets, cloth and zip fly are from TM 10-8400-201-23.",
+      "swatch": []
+    },
+    {
+      "name": "Private-purchase fatigues",
+      "years": "1950s-1970s",
+      "differences": "Because soldiers had to 'break starch' daily, many bought extra sets from commercial makers, including Fruit of the Loom and small firms in Japan near US bases. They look like issue but have commercial labels and sometimes tailor-added pockets, such as calf pockets for jeep drivers.",
+      "sources": [
+        "standard-strange-og107"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Modern 'baker pants' and fatigue-pant reproductions",
+      "years": "2000s-present",
+      "differences": "Civilian versions from brands such as orSlow, Iron Heart, Japan Blue, Tellason, Imogene + Willie and The Real McCoy's. Often in heavier 'back' or reverse sateen (10 oz), sometimes garment-dyed or sulfur-dyed to fade, in slimmer or wider cuts than issue. Cheaper versions sold as 'baker pants' come in other colours and cloths, including chambray and sweatshirt fleece.",
+      "sources": [
+        "heddels-og107",
+        "snkrdunk-baker"
+      ],
+      "confidence": "secondary",
+      "short_name": "Modern reproductions",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1960s-1970s",
+      "scene": "Surplus stores, students, hippies and anti-war veterans",
+      "text": "Surplus OG-107s sold cheaply in Army & Navy stores, and college students and hippies wore them as cheap, tough clothes that opted out of consumer fashion. Vietnam Veterans Against the War protested in their issued fatigues to show they had served.",
+      "sources": [
+        "standard-strange-og107",
+        "heddels-og107"
+      ],
+      "confidence": "secondary",
+      "who": "Students, hippies, anti-war veterans",
+      "short": "Cheap surplus that opted out of fashion; veterans protested in their issued fatigues."
+    },
+    {
+      "decades": "1960s-1970s",
+      "scene": "Yosemite climbers and early outdoor wear",
+      "text": "Before specialist outdoor brands, the Yosemite climbing scene wore surplus fatigue trousers for their durability, low price and big pockets.",
+      "sources": [
+        "standard-strange-og107",
+        "heddels-og107"
+      ],
+      "confidence": "secondary",
+      "who": "Yosemite climbers",
+      "short": "Wore surplus fatigues for durability, low price and big pockets, before specialist outdoor brands."
+    },
+    {
+      "decades": "1960s",
+      "scene": "First-wave skinheads in Britain",
+      "text": "British skinheads wore US surplus trousers they called 'army greens' (also 'dockers'), with braces, Ben Sherman shirts, and commando or industrial boots. Nick Knight's Skinhead (1982) lists army greens among the basics of the look, and Peter Leese's history of postwar Britain lists 'Ben Sherman shirts, narrow denim trousers, Army greens and braces, donkey jackets' as the skinhead uniform.",
+      "sources": [
+        "knight-skinhead",
+        "standard-strange-og107",
+        "leese-britain-1945"
+      ],
+      "confidence": "secondary",
+      "note": "Knight names 'army greens' but no source here proves every pair was an OG-107 rather than another olive surplus trouser.",
+      "who": "First-wave British skinheads",
+      "short": "'Army greens' with braces, Ben Sherman shirts and commando or industrial boots."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "M*A*S*H on television",
+      "text": "The cast of M*A*S*H (1972-1983) wore OG-107 fatigues for eleven seasons, putting them on TV every week. The show is set in the Korean War, when the uniform was brand new.",
+      "sources": [
+        "heddels-og107",
+        "standard-strange-og107"
+      ],
+      "confidence": "secondary",
+      "who": "M*A*S*H on television",
+      "short": "The cast wore OG-107 fatigues for eleven seasons, in a Korean War setting."
+    },
+    {
+      "decades": "1990s-2020s",
+      "scene": "Japan and the 'baker pants' name",
+      "text": "Japanese vintage and reproduction brands took up the sateen fatigue pant and sold it as 'baker pants' (ベイカーパンツ). Nobody has a documented reason for the name. Japanese writeups repeat a story that bakers wore them but admit there is no record of which bakers or when, and Heddels calls the name 'a Japanese-born fashionism' with no grounding in the trousers' history.",
+      "sources": [
+        "heddels-og107",
+        "snkrdunk-baker",
+        "otokomaeken-baker"
+      ],
+      "confidence": "secondary",
+      "who": "Japanese brands",
+      "short": "Sold as 'baker pants', a name with no documented reason; the bakers story has no record."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage menswear and the fatigue-pant revival",
+      "text": "By the late 2010s OG-107-style fatigue pants were sold by makers from mass-market to high-end, some under the 'baker pants' name, by Japanese labels such as orSlow and American ones such as Tellason and Imogene + Willie.",
+      "sources": [
+        "heddels-og107"
+      ],
+      "confidence": "secondary",
+      "who": "Heritage menswear revival",
+      "short": "By the late 2010s sold from mass-market to high-end, by orSlow, Tellason and others."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "hbt-fatigue-trousers",
+      "relation": "predecessor",
+      "note": "The WWII and postwar herringbone twill fatigues. The 1947 HBT trousers are essentially the same cut, in a different cloth and colour.",
+      "sources": [
+        "heddels-og107"
+      ]
+    },
+    {
+      "garment_id": "jungle-fatigue-trousers",
+      "relation": "sibling",
+      "note": "The Vietnam-era tropical combat trousers in the same OG-107 shade but in lighter poplin or ripstop with thigh cargo pockets. They replaced the sateen fatigues in combat units in Vietnam.",
+      "sources": [
+        "wiki-og107"
+      ]
+    },
+    {
+      "garment_id": "bdu-trousers",
+      "relation": "successor",
+      "note": "The woodland camouflage BDU replaced the OG-107/OG-507 utility uniform from 1981.",
+      "sources": [
+        "standard-strange-og107",
+        "wiki-og107"
+      ]
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "relation": "sibling",
+      "note": "The Army's khaki cotton twill trouser. The first WWII herringbone twill fatigues, forerunners of the OG-107, were cut from the same pattern as the 1937 khaki trousers.",
+      "sources": [
+        "usww2-6254"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "og-107-utility-shirt",
+      "note": "The matching shirt (issued as a 'jacket') in the same OG-107 sateen; with the trousers and cap it made up the Army's utility uniform from 1952 into the 1980s.",
+      "sources": [
+        "ciehub-og107-uniform"
+      ]
+    },
+    {
+      "garment_id": "combat-boot",
+      "note": "US soldiers, 1950s-1980s: the utility uniform was worn with black leather combat boots, the trouser legs bloused over the polished boot tops.",
+      "sources": [
+        "ciehub-og107-uniform",
+        "standard-strange-og107"
+      ]
+    },
+    {
+      "garment_id": "ben-sherman-shirt",
+      "note": "First-wave British skinheads, late 1960s: Ben Sherman shirts with army greens and braces.",
+      "sources": [
+        "leese-britain-1945",
+        "knight-skinhead"
+      ]
+    },
+    {
+      "garment_id": "donkey-jacket",
+      "note": "First-wave British skinheads, late 1960s: the donkey jacket is listed with army greens and Ben Sherman shirts as part of the skinhead uniform.",
+      "sources": [
+        "leese-britain-1945"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "jungle-fatigue-trousers",
+      "how_to_tell_apart": "Same green, but jungle fatigues have cargo pockets on each thigh and are made of lighter cotton poplin. OG-107 fatigues have no thigh pockets, just patch pockets on the front and flapped patch pockets on the seat, in 8.5 oz cotton sateen.",
+      "sources": [
+        "wiki-og107"
+      ],
+      "tell_short": "**Cargo pockets on each thigh**, in lighter cotton poplin.",
+      "tell_component": "cargo-pocket"
+    },
+    {
+      "garment_id": "m-65-field-trousers",
+      "how_to_tell_apart": "M-65 trousers have flapped cargo pockets on the thighs, waist adjustment straps, drawcords at the hems, buttons inside for a quilted liner, and a nylon-cotton sateen. The OG-107 has only front patch pockets and flapped seat pockets, belt loops and a plain hemmed bottom.",
+      "sources": [
+        "ciehub-cw-trousers",
+        "mil-t-838l"
+      ],
+      "tell_short": "**Flapped thigh cargo pockets**, waist straps and drawcords at the hems.",
+      "tell_component": "cargo-pocket"
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "how_to_tell_apart": "Army khakis are tan cotton twill. Fatigues are olive green sateen with large patch pockets sewn onto the front and buttoned flaps over the seat pockets.",
+      "sources": [
+        "usww2-6254",
+        "heddels-og107"
+      ],
+      "tell_short": "**Tan cotton twill** instead of olive sateen."
+    },
+    {
+      "garment_id": "painter-pants",
+      "how_to_tell_apart": "Painter pants have a hammer loop and a narrow rule pocket on the leg. Fatigue pants have neither, and come in olive sateen.",
+      "sources": [
+        "ward-1959",
+        "heddels-og107"
+      ],
+      "tell_short": "**A hammer loop** and a narrow rule pocket on the leg.",
+      "tell_component": "hammer-loop"
+    }
+  ],
+  "notable_makers": [
+    "orSlow",
+    "The Real McCoy's",
+    "Iron Heart",
+    "Japan Blue",
+    "Tellason",
+    "Imogene + Willie"
+  ],
+  "sources": [
+    {
+      "key": "mil-t-838l",
+      "kind": "spec",
+      "title": "MIL-T-838L, Military Specification: Trousers, Utility (10 October 1975), EverySpec",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-T/MIL-T-838L_38217/"
+    },
+    {
+      "key": "cole-army-survey",
+      "kind": "book",
+      "title": "David Cole, Survey of U.S. Army Uniforms, Weapons and Accoutrements (U.S. Army Center of Military History, 2007), p. 103",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Survey_of_U.S._Army_Uniforms%2C_Weapons_and_Accoutrements_%282007%29%2C_by_David_Cole.pdf"
+    },
+    {
+      "key": "tm-10-8400-201-23",
+      "kind": "spec",
+      "title": "TM 10-8400-201-23, General Repair Procedures for Clothing, ch. 2: Trousers, Utility (Durable Press) OG-507 (CIE Hub copy)",
+      "url": "https://ciehub.info/ref/TM/10-8400-201-23.pdf"
+    },
+    {
+      "key": "ciehub-mil-t-838",
+      "kind": "writeup",
+      "title": "MIL-T-838: revision history (CIE Hub)",
+      "url": "https://ciehub.info/spec/DTL/MIL-T-838.html"
+    },
+    {
+      "key": "ciehub-og107-uniform",
+      "kind": "writeup",
+      "title": "OG-107 Utility Uniform (CIE Hub)",
+      "url": "https://ciehub.info/clothing/UtilityUniformOG107.html"
+    },
+    {
+      "key": "heddels-og107",
+      "kind": "writeup",
+      "title": "Fatigue Fashion: History of the OG-107 Trousers, Charles McFarlane (Heddels, 2019, updated)",
+      "url": "https://www.heddels.com/?p=133238"
+    },
+    {
+      "key": "standard-strange-og107",
+      "kind": "writeup",
+      "title": "A True 'OG': The US Army's Olive Green Utility Uniform (Standard & Strange, 2019)",
+      "url": "https://standardandstrange.com/blogs/standard-strange-stories/a-true-og-the-us-army-s-olive-green-utility-uniform"
+    },
+    {
+      "key": "wiki-og107",
+      "kind": "writeup",
+      "title": "OG-107 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/OG-107"
+    },
+    {
+      "key": "knight-skinhead",
+      "kind": "book",
+      "title": "Nick Knight, Skinhead (Omnibus Press, 1982)",
+      "url": "https://books.google.com/books?id=nS2ly9Sy9UQC&q=skinheads+%22army+greens%22+trousers"
+    },
+    {
+      "key": "snkrdunk-baker",
+      "kind": "writeup",
+      "title": "メンズ向けベイカーパンツのおすすめ9選 (SNKRDUNK Magazine)",
+      "url": "https://snkrdunk.com/articles/23316"
+    },
+    {
+      "key": "otokomaeken-baker",
+      "kind": "writeup",
+      "title": "The Complete Guide to Baker Pants (Otokomaeken)",
+      "url": "https://en.otokomaeken.com/mensfashion/365539"
+    },
+    {
+      "key": "leese-britain-1945",
+      "kind": "book",
+      "title": "Peter Leese, Britain Since 1945: Aspects of Identity (Palgrave Macmillan, 2006)",
+      "url": "https://books.google.com/books?id=J_hGEAAAQBAJ&pg=PT119"
+    },
+    {
+      "key": "ciehub-cw-trousers",
+      "kind": "writeup",
+      "title": "M-65 Cold Weather Field Trousers (MIL-T-43497) (CIE Hub)",
+      "url": "https://ciehub.info/clothing/CW/M65/TrousersCWField.html"
+    },
+    {
+      "key": "usww2-6254",
+      "kind": "writeup",
+      "title": "U.S. Army Enlisted Men's Trousers: Special Cotton Khaki Trousers, Specification 6-254 (usww2uniforms.com)",
+      "url": "https://sewingiscool.usww2uniforms.com/6-254sck.html"
+    },
+    {
+      "key": "ward-1959",
+      "kind": "book",
+      "title": "Montgomery Ward catalogue (1959), p. 519: 'Painters' and Carpenters' Overalls ... Hammer loop and rule pocket'",
+      "url": "https://books.google.com/books?id=XiCbG-M9tewC&q=painters+pants+rule+pocket"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Korean War textile researchers wanted a cloth that would outlast the herringbone twill fatigues of the Second World War and still stay light. They settled on an 8.5 oz cotton sateen in a new shade, Olive Green 107, chosen partly because cheap olive drab surplus had become the everyday clothing of labourers and the poor[^heddels-og107][^standard-strange-og107][^ciehub-mil-t-838]. The trouser spec is dated November 1952, though one account puts the first specs in 1953[^cole-army-survey][^ciehub-mil-t-838][^standard-strange-og107]. The cut barely changed from the 1947 HBT pattern[^heddels-og107].\n\nSoldiers wore them daily in garrison, often tailored slim and starched stiff; pulling on a fresh pair was 'breaking starch'[^standard-strange-og107]. Surplus sets went for as little as $2, and students, hippies and Yosemite climbers took them up because they were cheap and tough[^standard-strange-og107][^heddels-og107]. British skinheads wore what they called army greens, though no source proves every pair was an OG-107[^knight-skinhead][^standard-strange-og107]. M*A*S*H put them on television every week[^heddels-og107].\n\nThe camouflage BDU began replacing them in 1981[^standard-strange-og107][^wiki-og107]. Japanese makers then revived them as 'baker pants', a name nobody can explain: the story that bakers wore them has no record behind it[^heddels-og107][^snkrdunk-baker][^otokomaeken-baker]. Today makers from mass-market to high-end sell versions of them[^heddels-og107].",
+    "fit": "Go roomy and straight. These look best with a full leg that falls in a column from the seat, a little wider than a straight jean at the hem, so the front patch pockets hang flat. Slim, tapered pairs are the common mistake: the pockets pull open across the thigh and the trousers end up looking like odd chinos.\n\nWear them at the natural waist and short, with no break. A wide leg cropped just above the ankle, or turned up once in a deep roll, is the best modern version. Long and pooling over the shoe, they look straight out of the surplus bin.",
+    "wearing": "Pair them the way you would jeans, just in a different colour. Olive goes with white, grey, navy and ecru: a white [[pocket-tee]] or [[navy-issue-t-shirt]], a grey [[russell-crewneck-sweatshirt]], a navy [[crewneck-sweater]], a [[us-navy-chambray-shirt]] or a [[breton-shirt]]. A navy [[chore-coat]] or [[french-work-jacket]] on top is the best jacket pairing. Avoid another olive military piece on top, like an [[m-65-field-jacket]]: the greens never match and the outfit looks like surplus kit. The matching [[og-107-utility-shirt]] works only when both pieces are faded to the same tone, worn as a set on purpose.\n\nFor shoes, white [[canvas-high-top]] or [[plimsoll]] with a cropped pair in summer; suede [[desert-boot]] or a [[moc-toe-work-boot]] in colder months. Shiny black dress shoes look wrong against the matte cotton. They are weekend and casual-office trousers; keep them away from a tie or a tailored jacket.",
+    "keep": [
+      "Two large patch pockets sewn onto the front, open at the top. Buy these over chinos for them.",
+      "Buttoned flaps over the seat pockets.",
+      "A full, straight leg with a plain turned hem: no thigh pockets, no ankle ties.",
+      "Dense cotton sateen with its slight sheen. Twill or canvas makes generic work pants.",
+      "A flat front with belt loops."
+    ],
+    "fine_to_change": [
+      "A zip fly instead of buttons.",
+      "Heavier back sateen, garment-dyeing or sulfur-dyeing. Faded olive looks better than fresh.",
+      "Navy, ecru or black in the same sateen. Olive still goes with white, grey, navy and ecru.",
+      "A wider or cropped leg than issue.",
+      "Dropping the side adjustment tabs."
+    ],
+    "no_longer": [
+      "Bellows cargo pockets on the thighs make it a [[jungle-fatigue-trousers]], [[bdu-trousers]] or [[m-65-field-trousers]] type of cargo pant.",
+      "Slanted pockets set into the side seams with welt back pockets make it closer to [[army-khaki-chinos]] or a [[dickies-874]].",
+      "A hammer loop and a narrow rule pocket on the leg make it [[painter-pants]].",
+      "Drawcords or ties at the ankle push it towards field and combat trousers.",
+      "Sweatshirt fleece or stretch jersey with patch pockets is a jogger borrowing the name; the sateen is the garment."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "OG-107 Utility Trousers",
+      "card_line": "Straight olive sateen Army work trousers with big front patch pockets.",
+      "hero_mode": "rings",
+      "origin_short": "Korean War textile research produced an 8.5 oz cotton sateen meant to outlast WWII herringbone fatigues and stay light, in a new Olive Green 107. The trouser spec is dated November 1952.",
+      "wear_short": "Wear them like jeans in a different colour: olive sateen, cut roomy and straight, worn short. Tougher and more interesting than chinos, cleaner than cargos.",
+      "formality_note": "Weekends and the casual office, without a tie or tailoring.",
+      "weather_note": "Fine alone from 55 to 85°F; long johns underneath to the mid-40s.",
+      "third_fact_note": "A full, straight column from the seat, a little wider than straight jeans.",
+      "era_note": "A US Army specification of November 1952, copied for civilians ever since.",
+      "fit_rule": "Roomy and straight at the natural waist, so the front pockets hang flat; short, with no break.",
+      "wearing_rule": "Pair them like jeans: olive with white, grey, navy or ecru, and no other olive military pieces.",
+      "buying_rule": "Look for big front patch pockets, flapped seat pockets, a straight leg and cotton sateen.",
+      "signature": "**Big front patch pockets** and buttoned seat flaps, in olive sateen.",
+      "anatomy": [
+        {
+          "component_id": "patch-pocket",
+          "label": "Front patch pockets",
+          "note": "Two large pockets sewn on, open at the top. Buy these over chinos for them."
+        },
+        {
+          "component_id": "flap-patch-pocket",
+          "label": "Buttoned seat flaps",
+          "note": "Buttoned flaps over the seat pockets; square on early alpha-sized pairs."
+        },
+        {
+          "component_id": "button-fly",
+          "label": "Button fly",
+          "note": "Buttons became dull green plastic from late 1964. A zip fly is fine."
+        },
+        {
+          "component_id": "belt-loops",
+          "label": "Belt loops",
+          "note": "On a flat front. Early pairs also had buttoned side tabs, which are fine to drop."
+        },
+        {
+          "component_id": "plain-hem",
+          "label": "Plain turned hem",
+          "note": "No ankle ties or drawcords; those push it towards field and combat trousers."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Roomy, straight column leg",
+          "at": {
+            "view": 0,
+            "point": [
+              210,
+              650
+            ]
+          }
+        },
+        {
+          "label": "Pockets hang flat",
+          "component_id": "patch-pocket"
+        },
+        {
+          "label": "Short, with no break",
+          "component_id": "plain-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "A white [[pocket-tee]] or [[navy-issue-t-shirt]], grey [[russell-crewneck-sweatshirt]], navy [[crewneck-sweater]] or [[us-navy-chambray-shirt]]; a navy [[chore-coat]] over it.",
+          "avoid": "Another olive military piece like an [[m-65-field-jacket]]. The greens never match, and it looks like surplus kit."
+        },
+        {
+          "slot": "Shoes",
+          "works": "White [[canvas-high-top]]s or [[plimsoll]]s with a cropped pair in summer; suede [[desert-boot]]s or a [[moc-toe-work-boot]] when it's colder.",
+          "avoid": "Shiny black dress shoes, which look wrong against the matte cotton."
+        },
+        {
+          "slot": "Length & break",
+          "works": "Short, no break: a wide leg cropped just above the ankle, or turned up once in a deep roll.",
+          "avoid": "Long and pooling over the shoe, straight out of the surplus bin."
+        },
+        {
+          "slot": "Colour",
+          "works": "Olive with white, grey, navy and ecru. The matching [[og-107-utility-shirt]] only when both are faded to the same tone."
+        },
+        {
+          "slot": "Occasion",
+          "works": "Weekends and the casual office: wear them like jeans in a different colour.",
+          "avoid": "A tie or a tailored jacket."
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "chore-coat",
+        "desert-boot"
+      ],
+      "variants_tell": "Early pairs are alpha-sized with waist tabs. OG-507 is poly-cotton with slanted front pockets.",
+      "timeline_origin": {
+        "who": "US Army Quartermaster Corps",
+        "short": "Cotton sateen utility trousers in Olive Green 107, until the camouflage BDU replaced them."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Go roomy and straight so the patch pockets hang flat."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

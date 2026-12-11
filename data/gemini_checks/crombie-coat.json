@@ -1,0 +1,95 @@
+{
+  "garment_id": "crombie-coat",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:14:43+00:00",
+  "seconds": 97.6,
+  "usage": {
+    "prompt": 1663,
+    "output": 3715,
+    "thinking": 7801
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Oxford English Dictionary dates its earliest recorded citation for 'Crombie' to 1951 (rather than 1951 being the year the word was added to the dictionary). UK Parliament Hansard records confirm the closure of Grandholm Mills in Aberdeen was announced around early June 1991 (with final staff leaving in 1992 per the Press and Journal), and City A.M. confirms Crombie ceased trading during the 2020 lockdown and was acquired by Crombie 1805 Ltd in March 2022, though its website currently offers bespoke service by invitation rather than an open ready-to-wear shop.",
+      "suggested_text": "The name goes back to the Crombie mill, which started weaving cloth near Aberdeen in 1805. Coats came later: tailors made overcoats from Crombie cloth and sewed in Crombie labels, and the word stuck to the coat. The Oxford English Dictionary's earliest recorded citation for 'Crombie' as a coat or jacket made by J. & J. Crombie Ltd dates to 1951. For most of its history Crombie was a weaver; the Press and Journal says it first made its own ready-to-wear clothing (in Leeds) in 1985. Closure of the Aberdeen mill was announced in June 1991 and completed in 1992. The company stopped trading in 2020, was bought by new owners in 2022 as Crombie 1805 Ltd, and now advertises bespoke garments by invitation.",
+      "evidence": [
+        {
+          "title": "Oxford English Dictionary (index showing Crombie, n. 1951–)",
+          "url": "https://www.oed.com/dictionary/crome_v",
+          "kind": "book",
+          "says": "Lists the noun entry as 'Crombie, n. 1951–', indicating 1951 is the earliest recorded attestation."
+        },
+        {
+          "title": "Written Answers: Illingworth Morris and Crombie Mills — Hansard, UK Parliament (20 February 1997)",
+          "url": "https://hansard.parliament.uk/html/%E2%80%8CCommons/1997-02-20/WrittenAnswers",
+          "kind": "archive",
+          "says": "Department records note a discussion with J. and J. Crombie on or around 3 June 1991 regarding 'the closure of Grandholm Mills, which had just been announced.'"
+        },
+        {
+          "title": "Crombie snapped up by private investors for undisclosed sum — City A.M. (25 March 2022)",
+          "url": "https://www.cityam.com/crombie-snapped-up-by-private-investors-for-undisclosed-sum/",
+          "kind": "writeup",
+          "says": "Crombie ceased trading during the first 2020 lockdown and was acquired in March 2022 under the name Crombie 1805, led by managing director Gordon Ritchie."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Primary 19th-century exhibition records confirm Crombie & Co. won a Prize Medal for Scotch tweeds at the 1851 Great Exhibition in London and J. & J. Crombie exhibited tweeds at the 1855 Paris Exposition Universelle. Historic Environment Scotland records confirm the move from Cothal to the larger Grandholm Works in 1859, and the Encyclopedia of Clothing and Fashion confirms the 1805 founding and the evolution of Crombie's Elysian overcoatings into the Crombie coat style.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Great London Exhibition 1851: Awards — Bibliothèque nationale de France (Gallica)",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6541637x.r=new+york.langFR.textePage",
+          "kind": "archive",
+          "says": "Lists an 1851 Great Exhibition award for 'Crombie and Co., United Kingdom, Scotch tweeds.'"
+        },
+        {
+          "title": "St Meddens, Cothal, Fintray (Listed Building LB13001) — Historic Environment Scotland",
+          "url": "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,LB13001",
+          "kind": "archive",
+          "says": "Notes that John Crombie's son James and grandson Theodore took over the family woollen business and moved it to the larger Grandholm Works in Aberdeen in 1859."
+        },
+        {
+          "title": "Scottish Dress — Encyclopedia of Clothing and Fashion (Vol. 3)",
+          "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/scottish-dress",
+          "kind": "book",
+          "says": "J. & J. Crombie of Grandholm, founded in 1805, became renowned for its Elysian overcoatings, which subsequently led to the development of the Crombie coat style."
+        }
+      ]
+    },
+    {
+      "field": "often_confused_with[0] chesterfield-coat",
+      "verdict": "disputed",
+      "finding": "Menswear references agree that 'Crombie' began as a cloth and brand name rather than a distinct cut and in late-20th-century British usage became largely synonymous with the Chesterfield. However, Tony Glenville's rule that a Crombie is always single-breasted, fly-fronted, and plain is contradicted by other sources: Bernhard Roetzel's Gentleman describes the Crombie coat with an open button facing, and Crombie's own catalogue has long included velvet-collared models (such as the Retro) as well as double-breasted coats.",
+      "suggested_text": "Often you can't tell, because 'Crombie' began as a cloth and label name rather than a distinct cut, and many Crombies are simply Chesterfields with a Crombie label. Some writers try to separate them—Tony Glenville calls the Crombie always single-breasted, fly-fronted, plain, and heavier than a trimmed Chesterfield, while Bernhard Roetzel describes it with an open button facing—but in practice Crombie itself has sold velvet-collared coats (such as its Retro model) and double-breasted styles. In everyday British use, 'Crombie' usually means the dark single-breasted melton version adopted by mods and skinheads.",
+      "evidence": [
+        {
+          "title": "Gentleman: A Timeless Guide to Fashion — Bernhard Roetzel (Ullmann Medien)",
+          "url": "https://www.ullmannmedien.com/wp-content/uploads/2013/02/leseprobe-gentleman-gb-hfullmann-978-3-8480-0262-7.pdf",
+          "kind": "book",
+          "says": "Defines the Chesterfield as traditionally single-breasted in gray herringbone with a black velvet collar, and the Crombie Coat as 'a dark-blue single-breasted city coat with an open button facing.'"
+        },
+        {
+          "title": "Overcoats: A Short History of Long Coats — Cathcart London",
+          "url": "https://www.cathcartlondon.com/en-us/blogs/cathcart-london-journal/overcoats-a-short-history-of-long-coats",
+          "kind": "writeup",
+          "says": "Notes that the modern single-breasted, fly-fronted Chesterfield—often with a velvet collar—also became known in the second half of the 20th century as a 'Crombie' after the cloth label sewn inside."
+        },
+        {
+          "title": "Coats — Belgian Dandy (quoting Crombie's Retro coat specification)",
+          "url": "https://belgiandandy.blogspot.com/search/label/Coats",
+          "kind": "writeup",
+          "says": "Quotes Crombie's description of its signature fly-front Retro overcoat in navy or black, featuring a red lining and 'a distinctive velvet collar.'"
+        }
+      ]
+    }
+  ]
+}

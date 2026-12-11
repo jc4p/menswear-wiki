@@ -1,0 +1,69 @@
+{
+  "garment_id": "armani-unstructured-suit",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:11:09+00:00",
+  "seconds": 59.9,
+  "usage": {
+    "prompt": 1147,
+    "output": 2545,
+    "thinking": 3334
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Official and museum archives reconcile the 1975 vs. 1976 dating: Giorgio Armani S.p.A. was founded in Milan on July 24, 1975 (FIT SPARC, V&A, Guggenheim), and Armani staged his first menswear runway show in October 1975 for the Spring/Summer 1976 season, which Archivio Armani identifies alongside L'Uomo Vogue (October 1975) as the start of his deconstructed revolution. The Met Museum's Costume Institute notes that he created the unstructured men's jacket in the mid-1970s (though its object metadata lists the house as founded in 1974), while Giorgio Armani's official site continues to sell fully deconstructed, unlined jackets including—but not limited to—the Upton line.",
+      "suggested_text": "Armani founded Giorgio Armani S.p.A. in Milan in July 1975 and showed his first menswear collection that October for the Spring/Summer 1976 season. The unstructured jacket was his breakthrough of the mid-1970s and became a signature men's look of the 1980s. The house still makes soft, unlined, deconstructed jackets, including the Upton line, so the end year is open.",
+      "evidence": [
+        {
+          "title": "Archivio Armani: Giorgio Armani's Living Legacy",
+          "url": "https://archivio.armani.com/en",
+          "kind": "maker",
+          "says": "Dates the start of Armani's 'deconstructed revolution' to L'Uomo Vogue no. 40 (October 1975) and the Giorgio Armani Spring/Summer 1976 fashion show."
+        },
+        {
+          "title": "Giorgio Armani - Ensemble - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/96171",
+          "kind": "museum",
+          "says": "States 'Armani created the now iconic unstructured jacket for his men's collections during the mid-1970s period,' while listing the design house as founded in 1974."
+        },
+        {
+          "title": "Upton Line single-breasted jacket in linen canvas | Giorgio Armani",
+          "url": "https://www.armani.com/en-ca/giorgio-armani/upton-line-single-breasted-jacket-in-linen-canvas-cod-GM000140-TE10954-UB115?xse_prod_code=GM000140_TE10954_UB115&xse=sm_el_ea1ada217f504edfac0cc5b6885d14e8",
+          "kind": "maker",
+          "says": "Describes the current Upton Line jacket as having 'a streamlined, completely deconstructed fit' with fluid lines."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[4] mid-late 1980s Miami Vice and The Untouchables",
+      "verdict": "disputed",
+      "finding": "Miami Vice was created by Anthony Yerkovich (Michael Mann was executive producer), and Armani's actual presence on the show is widely overstated: season-one costume designer Jodie Tillen told TV Insider there was 'not one piece of Armani clothing' in her season because she considered it too conservative and favored Versace, though Mann championed the blazer-over-T-shirt aesthetic. For The Untouchables (1987), Armani supplied the 1930s-inspired tailoring (with retail counterparts sold in his boutiques, per Permanent Style), but Oscar-nominated costume designer Marilyn Vance told The Hollywood Reporter (via The Guardian) that she had to hire tailors in Chicago to completely rework Armani's garments for filming.",
+      "suggested_text": "Miami Vice popularized the soft jacket over a T-shirt, worn with loafers and no socks, as a 1980s television look driven by executive producer Michael Mann. Although widely associated with Armani, season-one costume designer Jodie Tillen stated she used no Armani in the first year—favoring Versace—with Armani pieces appearing only in later seasons. Armani also supplied 1930s-style tailoring for Brian De Palma's The Untouchables (1987), which costume designer Marilyn Vance reworked for filming, and counterparts were sold in Giorgio Armani boutiques.",
+      "evidence": [
+        {
+          "title": "The 5 TV Shows of the '80s That Rewrote the Rules of Fashion - TV Insider",
+          "url": "https://www.tvinsider.com/74215/the-5-tv-shows-of-the-80s-that-rewrote-the-rules-of-fashion/",
+          "kind": "writeup",
+          "says": "Quotes season-one costume designer Jodie Tillen: 'There was not one piece of Armani clothing in the year that I was there... It's too conservative,' noting she preferred Versace while crediting executive producer Michael Mann with the T-shirt-under-blazer aesthetic."
+        },
+        {
+          "title": "The perfect cut | Movies | The Guardian",
+          "url": "https://www.theguardian.com/film/2008/may/04/fashion.shopping",
+          "kind": "archive",
+          "says": "Reports that costume designer Marilyn Vance told The Hollywood Reporter she 'spent a fortune hiring every tailor in Chicago' to 'completely rework' Armani's designs for The Untouchables (1987)."
+        },
+        {
+          "title": "An ode to the Armani jacket - Permanent Style",
+          "url": "https://www.permanentstyle.com/2025/09/an-ode-to-the-armani-jacket.html",
+          "kind": "writeup",
+          "says": "Notes that Armani created wardrobe pieces for most characters in The Untouchables (1987) and that 'doppelgängers were made available in Giorgio Armani boutiques around the world.'"
+        }
+      ]
+    }
+  ]
+}

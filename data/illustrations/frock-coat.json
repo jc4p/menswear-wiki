@@ -1,0 +1,597 @@
+{
+  "garment_id": "frock-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "no edits. checked: DB Prince Albert (6 buttons), peak lapels with silk hatch, waist seam, full skirt meeting at CF with level knee hem, no outside hip pockets, 2 hip buttons at back waist seam, centre vent with pleats, sleeve buttons",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9961
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          74,
+          45,
+          467,
+          956
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          532,
+          44,
+          925,
+          956
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "sharp peak lapels pointing up toward the shoulders",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              230,
+              123,
+              358,
+              407
+            ],
+            "marker": [
+              337,
+              163
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              231,
+              126,
+              356,
+              404
+            ],
+            "refined": true,
+            "crop": [
+              128,
+              88,
+              460,
+              442
+            ],
+            "crop_garment": 0.843,
+            "crop_shared_with": [
+              "silk-faced-lapels"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "coat has peak lapels rather than notched lapels",
+        "placements": []
+      },
+      {
+        "id": "silk-faced-lapels",
+        "kind": "lapel",
+        "label": "Silk-faced lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "ribbed silk facing drawn across the front of both lapels",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              230,
+              123,
+              358,
+              407
+            ],
+            "marker": [
+              282,
+              268
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              231,
+              126,
+              356,
+              404
+            ],
+            "refined": true,
+            "crop": [
+              128,
+              88,
+              460,
+              442
+            ],
+            "crop_garment": 0.843,
+            "crop_shared_with": [
+              "peak-lapels"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "wide overlapping front closure with two parallel columns of three buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              308,
+              334,
+              510
+            ],
+            "marker": [
+              275,
+              372
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              148,
+              278,
+              394,
+              540
+            ],
+            "crop_garment": 0.917
+          }
+        ]
+      },
+      {
+        "id": "single-breasted-front",
+        "kind": "closure",
+        "label": "Single-breasted front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "coat has a double-breasted front closure",
+        "placements": []
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "single vertical slit up the middle of the back skirt with topstitched overlap",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              722,
+              570,
+              755,
+              943
+            ],
+            "marker": [
+              741,
+              740
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              658,
+              670,
+              818,
+              841
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "tail-pockets",
+        "kind": "pocket",
+        "label": "Tail pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hidden inside the back skirt pleats and not shown on the exterior drawing",
+        "placements": []
+      },
+      {
+        "id": "wool-broadcloth",
+        "kind": "fabric",
+        "label": "Wool broadcloth",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-broadcloth / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              205,
+              376,
+              325
+            ],
+            "marker": [
+              345,
+              265
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              266,
+              180,
+              426,
+              350
+            ],
+            "crop_garment": 0.991,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-broadcloth / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              205,
+              376,
+              325
+            ],
+            "marker": [
+              345,
+              265
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              266,
+              180,
+              426,
+              350
+            ],
+            "crop_garment": 0.991,
+            "crop_shared_with": [
+              "wool-broadcloth"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-broadcloth"
+        ]
+      },
+      {
+        "id": "full-skirt",
+        "kind": "hem",
+        "label": "Full skirt all round",
+        "visible": true,
+        "status": "local",
+        "reason": "knee-length skirt sewn below the waist seam meeting straight at centre front with level hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              482,
+              402,
+              944
+            ],
+            "marker": [
+              315,
+              800
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              73,
+              500,
+              468,
+              920
+            ],
+            "crop_garment": 0.72
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              598,
+              482,
+              860,
+              943
+            ],
+            "marker": [
+              645,
+              760
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              492,
+              444,
+              970,
+              953
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "waist-seam",
+        "kind": "detail",
+        "label": "Waist seam",
+        "visible": true,
+        "status": "local",
+        "reason": "horizontal seam running around the natural waist joining fitted body to skirt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              306,
+              476,
+              365,
+              498
+            ],
+            "marker": [
+              333,
+              488
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              172,
+              478,
+              367,
+              498
+            ],
+            "refined": true,
+            "crop": [
+              256,
+              402,
+              416,
+              572
+            ],
+            "crop_garment": 0.893
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              698,
+              477,
+              759,
+              498
+            ],
+            "marker": [
+              728,
+              488
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              631,
+              478,
+              826,
+              494
+            ],
+            "refined": true,
+            "crop": [
+              648,
+              402,
+              808,
+              573
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "hip-buttons",
+        "kind": "detail",
+        "label": "Hip buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of buttons placed on the back waist seam at the head of the skirt pleats",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              683,
+              477,
+              700,
+              499
+            ],
+            "marker": [
+              691,
+              488
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              612,
+              403,
+              772,
+              573
+            ],
+            "crop_garment": 0.904
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "morning-coat",
+        "tells": [
+          {
+            "feature": "straight-hanging front skirt meeting at centre front with level hem instead of curving back into tails",
+            "component_id": "full-skirt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              482,
+              402,
+              944
+            ],
+            "marker": [
+              233,
+              830
+            ],
+            "crop": [
+              73,
+              505,
+              468,
+              926
+            ],
+            "crop_garment": 0.718,
+            "crop_shared_with": [
+              "tailcoat/full skirt extending down over the front of the thighs rather than cutting across at the waist"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "chesterfield-coat",
+        "tells": [
+          {
+            "feature": "horizontal waist seam joining the fitted body to the skirt",
+            "component_id": "waist-seam",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              172,
+              478,
+              367,
+              498
+            ],
+            "marker": [
+              333,
+              488
+            ],
+            "crop": [
+              202,
+              403,
+              362,
+              573
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "tailcoat",
+        "tells": [
+          {
+            "feature": "full skirt extending down over the front of the thighs rather than cutting across at the waist",
+            "component_id": "full-skirt",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              482,
+              402,
+              944
+            ],
+            "marker": [
+              315,
+              710
+            ],
+            "crop": [
+              73,
+              503,
+              468,
+              923
+            ],
+            "crop_garment": 0.719,
+            "crop_shared_with": [
+              "morning-coat/straight-hanging front skirt meeting at centre front with level hem instead of curving back into tails"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 83.8,
+      "usage": {
+        "prompt": 4386,
+        "output": 1827,
+        "thinking": 7658
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black wool double-breasted frock coat: body, waist seam, skirt, sleeves and back all plain black. The hatched peak-lapel facings are black silk, smoother with a slightly shinier sheen than the matte wool. The lining visible at the neck opening, sleeve ends and inside the back vent is black silk, smooth with a faint sheen; never on the outside. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "For a wedding, the best version is a black or midnight-navy double-breasted coat"
+      },
+      {
+        "field": "fashion_history[1].text",
+        "quote": "black or blue-black wool"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "usually peaked lapels faced in silk"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[0]: facings",
+        "quote": "lapels in black silk.",
+        "source": "frock-coat-wales-a7e85b63",
+        "title": "Frock coat, early 20th c (1895-1905?)",
+        "url": "https://museum.wales/collections/online/object/a7e85b63-6006-36ef-a970-506e31b1f1db"
+      },
+      {
+        "field": "pending (coloursrc/b/additions.json): variants[0]: lining",
+        "quote": "Black wool, black silk lining.",
+        "source": "frock-coat-wam-ch1981-425",
+        "title": "FROCK-COAT, CH1981.425",
+        "url": "https://museum.wa.gov.au/online-collections/content/CH1981.425"
+      }
+    ]
+  }
+}

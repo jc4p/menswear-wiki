@@ -1,0 +1,557 @@
+{
+  "garment_id": "camp-moccasin",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic camp moccasin: a soft one-piece leather moccasin wrapping up from under the foot, with a hand-stitched U-shaped plug seam over the toe and NO separate eyelet facing panels or quarter overlays. Two eyelets per side punched near the front of the collar; a single rawhide lace runs all the way around the collar through slits and the eyelets and ties in a bow at the front over the plug. A thin, completely flat rubber sole of even thickness from toe to heel, with NO raised heel and no heel step. No tabs or loops on the sides.",
+  "edits": [
+    "In the side view: 1) remove the separate overlay panel that carries the eyelets (the stitched patch behind the bow running back to the heel), so the side of the shoe is one smooth piece of leather from the toe seam to the heel, with the lace running along the top edge of the collar; 2) remove the small buckle-like rectangular tab on the side next to the toe seam."
+  ],
+  "status": "approved",
+  "notes": "checked: one-piece moccasin wrap with hand-sewn U plug seam, no eyelet overlay panels, rawhide lace round the collar tied in a bow at the front, flat thin rubber sole with no heel",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9916
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          74,
+          347,
+          644,
+          655
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          691,
+          101,
+          926,
+          899
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "oil-tanned-leather",
+        "kind": "fabric",
+        "label": "Oil-tanned leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, waxy dark brown oil-tanned leather upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              385,
+              500,
+              605,
+              588
+            ],
+            "marker": [
+              500,
+              545
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              383,
+              430,
+              597,
+              658
+            ],
+            "crop_garment": 0.892
+          }
+        ]
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Smooth oil-tanned leather is drawn rather than napped suede",
+        "placements": []
+      },
+      {
+        "id": "moccasin-construction",
+        "kind": "construction",
+        "label": "Moccasin construction",
+        "visible": true,
+        "status": "global",
+        "reason": "One-piece leather wraps up from the sole edge to meet the hand-sewn plug",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              91,
+              492,
+              355,
+              608
+            ],
+            "marker": [
+              225,
+              566
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              82,
+              399,
+              364,
+              701
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "composition-sole",
+        "kind": "sole",
+        "label": "Composition sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thin, flat molded rubber sole running continuously from toe to heel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              270,
+              592,
+              440,
+              642
+            ],
+            "marker": [
+              355,
+              618
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              84,
+              550,
+              633,
+              642
+            ],
+            "refined": true,
+            "crop": [
+              275,
+              532,
+              435,
+              702
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      },
+      {
+        "id": "moc-toe",
+        "kind": "toe",
+        "label": "Moc toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Hand-stitched U-shaped apron seam joining the flat plug around the toe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              100,
+              475,
+              347,
+              536
+            ],
+            "marker": [
+              200,
+              526
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              142,
+              420,
+              302,
+              591
+            ],
+            "crop_garment": 0.778
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              717,
+              138,
+              892,
+              465
+            ],
+            "marker": [
+              804,
+              149
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              592,
+              138,
+              931,
+              499
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "rawhide-laces",
+        "kind": "lacing",
+        "label": "Rawhide laces",
+        "visible": true,
+        "status": "local",
+        "reason": "Square-cut tan rawhide lace tied in a bow at the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              245,
+              393,
+              342,
+              504
+            ],
+            "marker": [
+              298,
+              414
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              214,
+              363,
+              374,
+              534
+            ],
+            "crop_garment": 0.705
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              732,
+              348,
+              877,
+              456
+            ],
+            "marker": [
+              804,
+              418
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              710,
+              301,
+              899,
+              503
+            ],
+            "crop_garment": 0.996
+          }
+        ]
+      },
+      {
+        "id": "collar-lacing",
+        "kind": "lacing",
+        "label": "Collar lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Single lace threaded through eyelets all the way around the collar and tied in front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              405,
+              461,
+              491,
+              508
+            ],
+            "marker": [
+              447,
+              485
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              245,
+              393,
+              595,
+              518
+            ],
+            "refined": true,
+            "crop": [
+              368,
+              399,
+              528,
+              570
+            ],
+            "crop_garment": 0.86
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              871,
+              555,
+              897,
+              672
+            ],
+            "marker": [
+              883,
+              614
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              715,
+              348,
+              896,
+              826
+            ],
+            "refined": true,
+            "crop": [
+              803,
+              528,
+              963,
+              699
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "deck-shoe",
+        "tells": [
+          {
+            "feature": "Slip-on instep with eyelets only around the collar and no separate lace-up facing",
+            "component_id": "collar-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              245,
+              393,
+              595,
+              518
+            ],
+            "marker": [
+              447,
+              485
+            ],
+            "crop": [
+              267,
+              293,
+              571,
+              618
+            ],
+            "crop_garment": 0.644,
+            "crop_shared_with": [
+              "penny-loafer/Rawhide lace threaded around the collar and tied over the instep instead of a penny strap",
+              "driving-moccasin/Rawhide lace running around the collar and tied at the front"
+            ]
+          },
+          {
+            "feature": "Flat composition rubber sole rather than a siped deck sole",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              84,
+              550,
+              633,
+              642
+            ],
+            "marker": [
+              355,
+              618
+            ],
+            "crop": [
+              243,
+              476,
+              467,
+              716
+            ],
+            "crop_garment": 0.665,
+            "crop_shared_with": [
+              "penny-loafer/Soft, flat rubber sole",
+              "driving-moccasin/Full, flat rubber sole rather than rubber studs"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "penny-loafer",
+        "tells": [
+          {
+            "feature": "Rawhide lace threaded around the collar and tied over the instep instead of a penny strap",
+            "component_id": "collar-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              245,
+              393,
+              595,
+              518
+            ],
+            "marker": [
+              447,
+              485
+            ],
+            "crop": [
+              267,
+              293,
+              571,
+              618
+            ],
+            "crop_garment": 0.644,
+            "crop_shared_with": [
+              "deck-shoe/Slip-on instep with eyelets only around the collar and no separate lace-up facing",
+              "driving-moccasin/Rawhide lace running around the collar and tied at the front"
+            ]
+          },
+          {
+            "feature": "Soft, flat rubber sole",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              84,
+              550,
+              633,
+              642
+            ],
+            "marker": [
+              355,
+              618
+            ],
+            "crop": [
+              243,
+              476,
+              467,
+              716
+            ],
+            "crop_garment": 0.665,
+            "crop_shared_with": [
+              "deck-shoe/Flat composition rubber sole rather than a siped deck sole",
+              "driving-moccasin/Full, flat rubber sole rather than rubber studs"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "driving-moccasin",
+        "tells": [
+          {
+            "feature": "Full, flat rubber sole rather than rubber studs",
+            "component_id": "composition-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              84,
+              550,
+              633,
+              642
+            ],
+            "marker": [
+              355,
+              618
+            ],
+            "crop": [
+              243,
+              476,
+              467,
+              716
+            ],
+            "crop_garment": 0.665,
+            "crop_shared_with": [
+              "deck-shoe/Flat composition rubber sole rather than a siped deck sole",
+              "penny-loafer/Soft, flat rubber sole"
+            ]
+          },
+          {
+            "feature": "Rawhide lace running around the collar and tied at the front",
+            "component_id": "collar-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              245,
+              393,
+              595,
+              518
+            ],
+            "marker": [
+              447,
+              485
+            ],
+            "crop": [
+              267,
+              293,
+              571,
+              618
+            ],
+            "crop_garment": 0.644,
+            "crop_shared_with": [
+              "deck-shoe/Slip-on instep with eyelets only around the collar and no separate lace-up facing",
+              "penny-loafer/Rawhide lace threaded around the collar and tied over the instep instead of a penny strap"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 86.6,
+      "usage": {
+        "prompt": 4479,
+        "output": 1085,
+        "thinking": 11602
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown oiled leather for the whole upper: the U-shaped moc-toe apron with its raised hand-sewn seam, the vamp and the sides, all the same brown. The lace running through the collar eyelets and tied in a bow in natural rawhide (pale tan). The thin, flat rubber sole dark, not white. Eyelets as drawn, neutral. Unlined: the inside shows only through the opening, as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with mid or dark brown oiled leather"
+      },
+      {
+        "field": "summary",
+        "quote": "a rawhide lace through eyelets around the collar, and a thin, flat rubber sole with no real heel"
+      },
+      {
+        "field": "editorial.fine_to_change[2]",
+        "quote": "A tougher, resoleable sole, kept thin and dark. A white sole pushes it toward a boat shoe."
+      },
+      {
+        "field": "components.lacing[0]",
+        "quote": "rawhide-laces"
+      }
+    ]
+  }
+}

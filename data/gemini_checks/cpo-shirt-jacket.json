@@ -1,0 +1,89 @@
+{
+  "garment_id": "cpo-shirt-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:21:34+00:00",
+  "seconds": 160.4,
+  "usage": {
+    "prompt": 1349,
+    "output": 4417,
+    "thinking": 7600
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "contradicted",
+      "finding": "Official U.S. Navy records confirm a dark navy-blue flannel CPO shirt existed well before WWI (already specified as a three-button pullover in the 1905 Uniform Regulations) and remained regulation through WWII (1941 Uniform Regulations; Navy Dept. Spec. 55-S-19b). However, the claim that it was phased out in the 1960s is contradicted by Naval History and Heritage Command records, which show the officer/CPO blue flannel shirt was still authorized in the 1970s and even expanded as an option to E-6 and below under the July 1, 1973 uniform program, before gradually giving way to blended/synthetic Winter Blue shirts (phased out in December 2010).",
+      "suggested_text": "The Navy prescribed a dark blue flannel pullover shirt for chief petty officers at least as early as 1905, and in 1913 a blue flannel shirt was extended to enlisted men. In the late 1920s (1927), the Navy converted the chief petty officer's shirt into a full button-front style, which is the garment now called the CPO. It remained regulation through the Second World War and well into the 1970s—even being expanded as an optional uniform for junior enlisted sailors in 1973—before the Navy transitioned to lighter blended Winter Blue shirts (themselves phased out in 2010). Civilian and reproduction CPOs are still made.",
+      "evidence": [
+        {
+          "title": "Uniform Regulations of the United States Navy (1905) — Internet Archive",
+          "url": "https://archive.org/stream/1905UniformRegulationsOfTheUnitedStatesNavy/1905RegulationsUniformsUsNavy_djvu.txt",
+          "kind": "archive",
+          "says": "Prescribes for chief petty officers, officers' stewards, officers' cooks, and bandsmen: 'Dark navy-blue flannel, with a small turn-down collar of the same material; three small-size black navy buttons on front and one on each cuff.'"
+        },
+        {
+          "title": "United States Government Publications Monthly Catalog, February 1944 (GovInfo)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-a5278f74240d08f9ce5c9260aef3cd9e/pdf/GOVPUB-GP3-a5278f74240d08f9ce5c9260aef3cd9e.pdf",
+          "kind": "spec",
+          "says": "Lists Navy Department Specification 55-S-19b, 'Shirts, flannel, blue; Jan. 8, 1944.'"
+        },
+        {
+          "title": "Uniform Changes — Naval History and Heritage Command",
+          "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/uniforms-usnavy/uniform-changes.html",
+          "kind": "archive",
+          "says": "Documents the July 1, 1973 uniform program: 'As part of the new uniform program, 1st class petty officers and below may purchase and wear at their option the officer/CPO blue flannel shirt.'"
+        }
+      ]
+    },
+    {
+      "field": "variants[0] Two-pocket issue CPO",
+      "verdict": "supported",
+      "finding": "The description of the standard surplus two-pocket wool CPO shirt is supported, and maritime uniform research citing the official U.S. Navy Uniform Regulations resolves the pocket-timeline dispute in favor of the two-to-one-to-two sequence: Change 5 to the 1922 Uniform Regulations (late 1920s) introduced the button-front shirt with two flapped patch pockets, the May 1941 regulations removed the right pocket, and the 1951 regulations restored both pockets.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Uniforming United States Lines Unlicensed Crew — Ian Watts",
+          "url": "https://ianewatts.org/uniforming-united-states-lines-unlicensed-crew/",
+          "kind": "writeup",
+          "says": "Cites Uniform Regulations, United States Navy, Change 5 (1924–1929) as introducing the button-up shirt with 'two patch pockets with flaps,' and notes that 'both pockets returned per regulations published in 1951' after the 1941 single-pocket revision."
+        },
+        {
+          "title": "Uniform Regulations, United States Navy, 1941 (B17 Museum Utzenstorf PDF)",
+          "url": "https://b17museum.ch/newspdf/270.pdf",
+          "kind": "archive",
+          "says": "Section 4-31(c) prescribes the 'dark navy blue flannel' shirt with attached collar for CPOs (referencing Plates 40–61), and Section 2-101(b) authorizes it for officers at sea."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Single-pocket wartime CPO",
+      "verdict": "supported",
+      "finding": "Uniform history citing the May 1941 U.S. Navy Uniform Regulations supports dating the single-left-pocket CPO shirt to the WWII era rather than the 1930s, though the regulations themselves give no stated rationale for omitting the right chest pocket. Major Japanese reproduction makers including Buzz Rickson's and The Real McCoy's specifically reproduce this single-pocket, scalloped/arched-flap pattern.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Uniforming United States Lines Unlicensed Crew — Ian Watts",
+          "url": "https://ianewatts.org/uniforming-united-states-lines-unlicensed-crew/",
+          "kind": "writeup",
+          "says": "States that the late-1920s two-pocket shirt 'remained in stasis until May 1941 until new regulations dictated the removal of the right chest pocket,' adding that 'there is no stated rationale for the omission of the pocket.'"
+        },
+        {
+          "title": "Lot No. BR24961 / C.P.O. Shirts 'Naval Clothing Factory' — Buzz Rickson's (Toyo Enterprise)",
+          "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000582/",
+          "kind": "maker",
+          "says": "Notes that Buzz Rickson's chose to reproduce the version with 'a single pocket on the left chest, with a wing-shaped flap.'"
+        },
+        {
+          "title": "U.S.N. Wool Blue Flannel Shirt / U.S.S. Brooklyn — The Real McCoy's",
+          "url": "https://therealmccoys.com/products/u-s-n-wool-blue-flannel-shirt-u-s-s-brooklyn_140-navy",
+          "kind": "maker",
+          "says": "Describes its reproduction as 'originally issued to Chief Petty Officers in the early 1940s, this single-pocket shirt... includes an arched pocket flap.'"
+        }
+      ]
+    }
+  ]
+}

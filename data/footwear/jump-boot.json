@@ -1,0 +1,491 @@
+{
+  "id": "jump-boot",
+  "name": "Jump Boot (Corcoran)",
+  "aka": [
+    "Corcorans",
+    "paratrooper boots",
+    "Boots, Parachute Jumper",
+    "M1942 jump boot",
+    "para boots"
+  ],
+  "category": "footwear",
+  "type": "military-boots",
+  "lineage": [
+    "military",
+    "airborne"
+  ],
+  "style_tags": [
+    "military",
+    "skinhead",
+    "biker"
+  ],
+  "length": "mid-calf",
+  "formality": 2,
+  "summary": "A 10-inch smooth leather lace-up boot made for US Army paratroopers in the Second World War, with a cap toe, laces to the top of the shaft and a heel angled at the front. 'Corcoran' is the best-known maker's name. It looks best in brown, with the trousers bloused or tucked so the full shaft shows, alongside olive field clothes and heavy denim.",
+  "era": {
+    "start_year": 1942,
+    "end_year": 1945,
+    "text": "Designed in 1941 at Fort Benning and issued to parachute troops from 1942. The first Quartermaster specification for 'Boots, Parachute Jumper's' is dated 20 August 1942, and it was revised on 26 July 1943. The Army planned to replace jump boots with the M-1943 buckle boot, but paratroopers kept wearing them to the end of the war, and in 1945 jump boots were restored as the authorized footwear for all paratroopers. The Quartermaster stopped issuing them in 1945, which is the end date here. After the war, airborne soldiers bought Corcorans privately, by mail order, and wore them as a mark of status. Today the Army authorizes parachute-qualified soldiers in airborne and special forces units to wear jump boots with their dress uniforms. Corcoran still makes jump boots commercially, but that is a private maker's product, not Army issue, so it does not keep the era open.",
+    "sources": [
+      "lemons-addendum-p217",
+      "wiki-us-army-ww2-uniforms",
+      "army-navy-register-1952",
+      "bando-vanguard-p284",
+      "leatherneck-1951",
+      "wiki-jump-boot"
+    ],
+    "confidence": "secondary",
+    "note": "Lemons gives the QM specification dates (8-20-42 and 7-26-43). Wikipedia says the M43 boots were to replace jump boots but paratroopers wore them through the war. The 1952 Army and Navy Register says jump boots were sold at Fort Benning 'in 1945, when Quartermaster stopped issuing them', which is the basis for the 1945 end date. Bando says jump boots were restored as the authorized footwear for all paratroopers in 1945, so wear was authorized after issue stopped. Wikipedia, citing AR 670-1 para 27-3, says parachute-qualified soldiers in airborne or special forces units may wear jump boots with dress uniforms."
+  },
+  "origin": {
+    "text": "Designed by William P. Yarborough, then a test officer with the parachute units at Fort Benning, Georgia, along with the parachutist badge and the M1942 jump uniform. About a dozen factories made the wartime boots, the most important being the Corcoran Company of Stoughton, Massachusetts; the International Shoe Company was another. Corcoran's name stuck, and after the war it kept selling the boots to soldiers directly by mail order.",
+    "sources": [
+      "army-yarborough",
+      "airborne-museum-ridgway",
+      "lemons-vol6-p63",
+      "leatherneck-1951"
+    ],
+    "confidence": "secondary",
+    "note": "army.mil credits Yarborough with designing the jump boots. The Airborne Museum record says 'a dozen of factories, the most important being the Corcoran Company of Stoughton', and Lemons names Corcoran and International Shoe among the makers. The 1951 Leatherneck ad shows Corcoran's mail-order sales."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Parachute landings. The tall lacing and reinforced toe and heel gave ankle support on hard landings. The boot did away with the canvas leggings that ordinary infantry wore over low service shoes, because leggings could catch on the parachute's rigging lines.",
+    "sources": [
+      "smith-us-paratrooper-p45",
+      "wiki-jump-boot"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 30,
+    "max_f": 75,
+    "note": "A plain unlined leather boot with no insulation. With wool socks it is fine down to around freezing. Below that, or in wet snow, the smooth leather and shallow-treaded sole are cold and slippery. Over about 75 °F the tall shaft gets hot."
+  },
+  "components": {
+    "fabric": [],
+    "construction": [
+      "goodyear-welt"
+    ],
+    "sole": [
+      "composition-sole"
+    ],
+    "heel": [
+      "beveled-jump-heel"
+    ],
+    "toe": [
+      "cap-toe"
+    ],
+    "lacing": [
+      "eyelet-lacing"
+    ],
+    "upper": [],
+    "detail": []
+  },
+  "variants": [
+    {
+      "name": "WWII brown jump boot",
+      "years": "1942-1945",
+      "differences": "The original. Russet-brown leather with a toe cap, a rubber-composition sole and a heel with an angled front face, laced through about twelve pairs of eyelets (eleven to thirteen on surviving pairs).",
+      "sources": [
+        "lemons-vol6-p63",
+        "airborne-museum-ridgway"
+      ],
+      "confidence": "secondary",
+      "note": "Lemons lists russet brown, twelve pairs of eyelets, toe cap, composite sole and angled heel face. The Airborne Museum record gives 11 to 13 pairs of eyelets with a rubber heel and sole.",
+      "short_name": "WWII brown",
+      "swatch": [
+        {
+          "name": "brown",
+          "hex": "#9B6D56",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Black jump boot",
+      "years": "1950s-present",
+      "differences": "The same boot in black, kept at a mirror shine for parade and dress wear. Corcoran was already advertising black as well as tan by mail in 1951.",
+      "sources": [
+        "leatherneck-1951",
+        "wiki-jump-boot"
+      ],
+      "confidence": "secondary",
+      "swatch": [
+        {
+          "name": "black",
+          "hex": "#1C1C1C",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Side-zip jump boot",
+      "years": "2000s-present",
+      "differences": "Modern versions with a zip up the inside of the shaft, so the boot can come off without unlacing. US forces have never authorised zipped jump boots.",
+      "sources": [
+        "wiki-jump-boot"
+      ],
+      "confidence": "secondary",
+      "note": "Wikipedia illustrates the article with a Bates Enforcer 11-inch side-zip paratrooper jump boot (photo uploaded 2006) and says zipped jump boots were not authorized for US forces.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s-1960s",
+      "scene": "US paratroopers and the 'leg' divide",
+      "text": "Jump boots became the badge of airborne soldiers. Only men who had earned their wings were allowed to blouse their trousers over them, and a non-jumper 'leg' caught in town in jump boots and bloused trousers was in trouble. Troopers spit-shined them, and after the war many bought Corcorans privately by mail order through service magazines.",
+      "sources": [
+        "bando-screaming-eagles-p24",
+        "wiki-jump-boot",
+        "leatherneck-1951"
+      ],
+      "confidence": "secondary",
+      "note": "Bando describes the 'leg soldier who dared go to town wearing jump boots with bloused trousers' and says student parachutists could not blouse their trousers until they had their wings. Wikipedia describes jump boots as an earned mark of distinction, polished to a spit-shine. The 1951 Leatherneck ad shows Corcoran's mail-order sales to servicemen.",
+      "who": "US paratroopers",
+      "short": "The badge of airborne men: only those with wings could blouse trousers over them."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Skinheads in Germany",
+      "text": "Heavy black jump boots, worn with bomber jackets, were part of the neo-Nazi skinhead look in 1990s Germany, alongside the better-known Dr. Martens.",
+      "sources": [
+        "kushner-white-terror"
+      ],
+      "confidence": "secondary",
+      "note": "Kushner describes 1990s German neo-Nazi skinheads wearing heavy black 'jump boots' with bomber jackets.",
+      "who": "Skinheads in Germany",
+      "short": "Heavy black jump boots with bomber jackets were part of the 1990s neo-Nazi skinhead look."
+    },
+    {
+      "decades": "2010s",
+      "scene": "Motorcyclists",
+      "text": "Motorcycle writers recommend Corcorans as an affordable riding boot. They have a high shaft, a steel shank and internal ankle support, they look ordinary off the bike, and any shoe repairer can resole them.",
+      "sources": [
+        "rideapart-corcoran"
+      ],
+      "confidence": "secondary",
+      "who": "Motorcyclists",
+      "short": "Recommended as an affordable riding boot: high shaft, steel shank, and any repairer can resole it."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "russet-service-shoe",
+      "relation": "predecessor",
+      "note": "When the jump boot was designed in 1941, US infantry wore the low, smooth russet Type I and Type II service shoes with M-1938 canvas leggings laced over them. The leggings could catch on the parachute's rigging lines, and the jump boot replaced that pairing for paratroopers.",
+      "sources": [
+        "usww2-service-shoes",
+        "smith-us-paratrooper-p45",
+        "wiki-jump-boot"
+      ]
+    },
+    {
+      "garment_id": "double-buckle-boot",
+      "relation": "successor",
+      "note": "The M-1943 two-buckle combat boot was meant to replace jump boots, but paratroopers kept wearing jump boots to the end of the war.",
+      "sources": [
+        "wiki-us-army-ww2-uniforms"
+      ]
+    },
+    {
+      "garment_id": "service-shoe",
+      "relation": "sibling",
+      "note": "The roughout Type III service shoe came after the jump boot, not before it: the jump boot's first specification is dated August 1942, and Type III deliveries began in April 1943. Both replaced the russet shoe for different troops, the jump boot for paratroopers and the Type III, still worn with leggings, for troops going overseas.",
+      "sources": [
+        "lemons-addendum-p217",
+        "usww2-service-shoes"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "m-1942-paratrooper-trousers",
+      "note": "US paratroopers, 1942-1945: the M42 jump uniform's trousers were worn with jump boots instead of the infantry's low shoes and leggings, bloused over the boot tops.",
+      "sources": [
+        "wiki-us-army-ww2-uniforms",
+        "bando-screaming-eagles-p24"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "m-1942-paratrooper-jacket",
+      "note": "US paratroopers, 1942-1945: the M42 jump coat, with four snap-closed patch pockets and a zippered knife pocket, was the top half of the uniform worn with jump boots, through Normandy and for most troopers to the end of the war.",
+      "sources": [
+        "wiki-us-army-ww2-uniforms"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "ma-1",
+      "note": "Neo-Nazi skinheads in 1990s Germany wore heavy black jump boots with bomber jackets.",
+      "sources": [
+        "kushner-white-terror"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "double-buckle-boot",
+      "how_to_tell_apart": "Look at the top of the shaft. The buckle boot is a low boot with a rough-out leather cuff closed by two buckles. The jump boot is laced all the way up in smooth leather, with no buckles.",
+      "sources": [
+        "lemons-vol6-p63",
+        "wiki-jump-boot"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Rough-out leather cuff closed by two buckles** on a lower boot.",
+      "tell_component": "buckle-straps"
+    },
+    {
+      "garment_id": "jungle-boot",
+      "how_to_tell_apart": "Look at the upper. The jungle boot has an olive canvas or nylon shaft and a deep lugged sole. The jump boot is all smooth leather with a flatter sole.",
+      "sources": [
+        "lemons-vol6-p63",
+        "wiki-jump-boot"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Olive canvas or nylon shaft** over a deep lugged sole.",
+      "tell_component": "panama-sole"
+    },
+    {
+      "garment_id": "dr-martens-1460",
+      "how_to_tell_apart": "Look at the toe and the sole. The 1460 has a soft plain toe, eight eyelets, yellow welt stitching and a cushioned PVC sole with a heel loop. The jump boot has a hard cap toe, laces higher up the shin and has a plain dark sole with an angled heel.",
+      "sources": [
+        "lemons-vol6-p63",
+        "wiki-jump-boot"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Yellow welt stitching**, a soft plain toe, eight eyelets and a cushioned sole.",
+      "tell_component": "contrast-welt-stitching"
+    }
+  ],
+  "notable_makers": [
+    "Corcoran",
+    "International Shoe Company"
+  ],
+  "sources": [
+    {
+      "key": "wiki-jump-boot",
+      "kind": "writeup",
+      "title": "Jump boot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jump_boot"
+    },
+    {
+      "key": "wiki-us-army-ww2-uniforms",
+      "kind": "writeup",
+      "title": "United States Army uniforms in World War II: paratrooper uniform (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_States_Army_uniforms_in_World_War_II"
+    },
+    {
+      "key": "lemons-vol6-p63",
+      "kind": "book",
+      "title": "Charles Lemons, Uniforms of the US Army Ground Forces 1939-1945, Volume 6: Footwear (2015), p. 63",
+      "url": "https://books.google.com/books?id=6vvxCQAAQBAJ&pg=PA63"
+    },
+    {
+      "key": "lemons-addendum-p217",
+      "kind": "book",
+      "title": "Charles Lemons, Uniforms of the US Army Ground Forces 1939-1945, Addendum (2011), p. 217",
+      "url": "https://books.google.com/books?id=db19AwAAQBAJ&pg=PA217"
+    },
+    {
+      "key": "smith-us-paratrooper-p45",
+      "kind": "book",
+      "title": "Carl Smith, US Paratrooper 1941-45 (Osprey, 2012), p. 45",
+      "url": "https://books.google.com/books?id=1JceDAAAQBAJ&pg=PA45"
+    },
+    {
+      "key": "leatherneck-1951",
+      "kind": "book",
+      "title": "Quantico Leatherneck, vol. 34 no. 10 (1951), p. 10: Corcoran mail-order advertisement",
+      "url": "https://books.google.com/books?id=zDEMAQAAMAAJ&q=%22Corcoran%22+%22jump+boots%22"
+    },
+    {
+      "key": "kushner-white-terror",
+      "kind": "book",
+      "title": "Jacob Kushner, White Terror: A True Story of Murder, Bombings and Germany's Battle Against the Far Right (2024)",
+      "url": "https://books.google.com/books?id=_frbEAAAQBAJ&pg=PT43"
+    },
+    {
+      "key": "rideapart-corcoran",
+      "kind": "writeup",
+      "title": "Corcoran Jump Boots: Gear Review (RideApart)",
+      "url": "https://rideapart.com/articles/gear-review-corcoran-jump-boots"
+    },
+    {
+      "key": "army-yarborough",
+      "kind": "writeup",
+      "title": "How a perpetual desire for innovation ... led William P. Yarborough to create the Green Berets (U.S. Army, army.mil)",
+      "url": "https://www.army.mil/article/289866/how_a_perpetual_desire_for_innovation_and_thinking_outside_the_box_led_william_p_yarborough_to_create_the_green_berets"
+    },
+    {
+      "key": "airborne-museum-ridgway",
+      "kind": "museum",
+      "title": "Major-General Ridgway's jump boots (Airborne Museum, Sainte-Mere-Eglise, collection record)",
+      "url": "https://airborne-museum.org/en/collection/major-general-ridgways-jump-boots/"
+    },
+    {
+      "key": "corcoran-historic-maker",
+      "kind": "maker",
+      "title": "Corcoran Jump Boot: 10\" Historic Unlined (Soft Toe) (Carolina Shoe / Corcoran)",
+      "url": "https://www.carolinashoe.com/en/corcoran-historic-10-inch-soft-toe-jump-boot-16439.html"
+    },
+    {
+      "key": "usww2-service-shoes",
+      "kind": "writeup",
+      "title": "U.S. Army Men's Shoes: Service Shoes, QMC 9-6F and BQD 110 (usww2uniforms.com)",
+      "url": "https://usww2uniforms.com/9-6F.html"
+    },
+    {
+      "key": "army-navy-register-1952",
+      "kind": "book",
+      "title": "Army and Navy Register, vol. 73 (1952), p. 15, 'Jump Boots', snippet",
+      "url": "https://books.google.com/books?id=tIG5e9RzBTcC&q=%22In+1945,+when%22+%22jump+boots%22"
+    },
+    {
+      "key": "bando-vanguard-p284",
+      "kind": "book",
+      "title": "Mark A. Bando, Vanguard of the Crusade: The 101st Airborne Division in World War II (2003), p. 284, snippet",
+      "url": "https://books.google.com/books?id=XokhAQAAIAAJ&q=%22jump+boots+were+restored%22"
+    },
+    {
+      "key": "bando-screaming-eagles-p24",
+      "kind": "book",
+      "title": "Mark Bando, 101st Airborne: The Screaming Eagles at Normandy (2011), p. 24",
+      "url": "https://books.google.com/books?id=4NpvfWCdXe4C&pg=PA24"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Early American paratroopers had a footwear problem. Ordinary infantry wore low service shoes with canvas leggings, and leggings could catch on a parachute's rigging lines.[^smith-us-paratrooper-p45][^wiki-jump-boot] At Fort Benning, test officer William P. Yarborough designed one to go with the new jump uniform and badge.[^army-yarborough] It was tall smooth leather laced to the top of the shaft, with a toe cap and a heel whose front face sloped away, built to hold the ankle on a hard landing.[^lemons-vol6-p63][^smith-us-paratrooper-p45]\n\nAbout a dozen factories made it, Corcoran of Stoughton, Massachusetts, the most important.[^airborne-museum-ridgway] The Army meant to replace it with the M-1943 buckle boot, but paratroopers kept theirs to the end of the war.[^wiki-us-army-ww2-uniforms] Only men who had earned their wings could blouse their trousers over it, and a 'leg' caught in town doing so was in trouble.[^bando-screaming-eagles-p24] Troopers spit-shined the leather.[^wiki-jump-boot] After the war they kept buying Corcorans by mail order.[^leatherneck-1951]\n\nLater owners were less proud company. Heavy black jump boots and bomber jackets were part of the neo-Nazi skinhead look in 1990s Germany.[^kushner-white-terror] Motorcyclists came for plainer reasons: a high shaft, ankle support and a sole any repairer can replace.[^rideapart-corcoran] Corcoran still makes a brown one modelled on its wartime boot.[^corcoran-historic-maker]",
+    "fit": "The jump boot is a tall boot, so show it. Blouse or tuck the trousers over the top of the shaft and the cap toe, the long run of laces and the angled heel all show; let a full trouser leg stack over it and it becomes an anonymous black lump. If you wear it under trousers, choose a straight leg with no break that clears the shaft cleanly. Skinny trousers pulled over the top bunch around the calf and look worst of all.\n\nThe boot itself should be snug from instep to calf, held by the laces rather than a narrow last, with room for one wool sock. Keep the toe round and full under its cap. Chiselled or slimmed-down versions lose the soldierly weight. A slim tapered fatigue trouser tucked into black boots is a fair modern look; make sure the trouser is roomy enough to fold over the top, not clinging to the shaft.",
+    "wearing": "Brown sits with olive drab, khaki and faded indigo, looks better a little scuffed, and doesn't need a parade shine. Wear it with [[m-1942-paratrooper-trousers]], [[m-65-field-trousers]] or [[baker-pants]] bloused over the top, or with straight, heavy [[levis-501xx]] cuffed just above the shaft, and put an [[m-65-field-jacket]], an [[og-107-utility-shirt]] or a [[chore-coat]] on top. On a motorcycle, a [[double-rider-jacket]] or [[waxed-motorcycle-jacket]] and heavy denim are right.\n\nBlack at a mirror shine is the dress version. It looks sharp with pressed olive or khaki and out of place with anything frayed. Black boots, turned-up jeans and an [[ma-1]] together still signal skinhead, so change one of the three unless that is what you mean. Keep it away from tailoring and shorts; it is too tall and too heavy for both. It is an autumn-to-spring boot: hot in summer, and the smooth sole slides on ice.",
+    "keep": [
+      "A shaft around 10 inches high, reaching mid-calf. Cut lower, it is just a lace-up boot.",
+      "Laces through a plain row of eyelets from instep to top, with no speed hooks.",
+      "A toe cap stitched straight across a round, full toe.",
+      "A low heel with its front face angled. This is the detail that marks it out.",
+      "Smooth leather and a flat, plain sole that sits close to the ground."
+    ],
+    "fine_to_change": [
+      "Brown or black. Brown is the easier one to wear.",
+      "A leather lining or padded collar for comfort, as long as it doesn't show from outside.",
+      "A zip up the inside of the shaft. It makes the boot much easier to put on and changes nothing from the outside.",
+      "A slightly slimmer last, kept round at the toe."
+    ],
+    "no_longer": [
+      "A canvas or nylon shaft over a deep lugged sole makes it a [[jungle-boot]].",
+      "A shorter boot with a buckled leather cuff makes it a [[double-buckle-boot]].",
+      "A plain soft toe, eight eyelets, yellow welt stitching and a cushioned sole make it a [[dr-martens-1460]].",
+      "Speed hooks, padded nylon panels and a chunky lugged sole make it a generic modern combat boot."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Jump Boot",
+      "card_line": "Tall cap-toe paratrooper boot, laced to the top, with an angled heel.",
+      "hero_mode": "rings",
+      "origin_short": "Designed in 1941 at Fort Benning by William P. Yarborough for US paratroopers, replacing leggings that could catch on rigging lines. Corcoran was the best-known maker.",
+      "wear_short": "Blouse or tuck the trousers so the full shaft shows. Brown sits with olive field clothes and heavy denim.",
+      "formality_note": "Wear it with field clothes and denim, away from tailoring.",
+      "weather_note": "Unlined: wool socks to around freezing; hot over about 75°F; slides on ice.",
+      "third_fact_note": "Around 10 inches, to mid-calf; cut lower, it's just a lace-up boot.",
+      "era_note": "US paratroopers got it from 1942, and Corcoran makes it today.",
+      "fit_rule": "Snug from instep to calf, held by the laces, with room for one wool sock.",
+      "wearing_rule": "Blouse or tuck the trousers so the cap toe, laces and angled heel all show.",
+      "buying_rule": "A 10-inch shaft, plain eyelets, a cap toe and that angled heel; brown, black or side-zipped all work.",
+      "signature": "**Angled-front heel** under a tall cap-toe boot laced to the top.",
+      "anatomy": [
+        {
+          "component_id": "eyelet-lacing",
+          "label": "Laces to the top",
+          "note": "A plain row of about twelve pairs of eyelets, instep to top, no speed hooks."
+        },
+        {
+          "component_id": "cap-toe",
+          "label": "Straight toe cap",
+          "note": "Reinforces a round, full toe. Chiselled, slimmed versions lose the soldierly weight."
+        },
+        {
+          "component_id": "beveled-jump-heel",
+          "label": "Angled-front heel",
+          "note": "Low and broad, its front face sloped so it can't catch on rigging lines."
+        },
+        {
+          "component_id": "composition-sole",
+          "label": "Flat composition sole",
+          "note": "Plain and flat, sitting close to the ground. The shallow tread slides on ice."
+        },
+        {
+          "component_id": "goodyear-welt",
+          "label": "Goodyear welt",
+          "note": "Easy to resole; motorcyclists note any shoe repairer can do it."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Snug from instep to calf",
+          "component_id": "eyelet-lacing"
+        },
+        {
+          "label": "Toe round and full",
+          "component_id": "cap-toe"
+        },
+        {
+          "label": "Trousers bloused over the shaft",
+          "at": {
+            "view": 0,
+            "point": [
+              490,
+              200
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Trousers",
+          "works": "[[m-1942-paratrooper-trousers]], [[m-65-field-trousers]] or [[baker-pants]] bloused over the top, or heavy [[levis-501xx]] cuffed just above the shaft.",
+          "avoid": "A full leg stacked over it, or skinny trousers bunching at the calf. Never tailoring or shorts."
+        },
+        {
+          "slot": "Up top",
+          "works": "An [[m-65-field-jacket]], [[og-107-utility-shirt]] or [[chore-coat]]; on a motorcycle, a [[double-rider-jacket]] or [[waxed-motorcycle-jacket]].",
+          "avoid": "Black boots, turned-up jeans and an [[ma-1]] together, which still signal skinhead."
+        },
+        {
+          "slot": "Socks",
+          "works": "One wool sock; the boot should leave room for it."
+        },
+        {
+          "slot": "Colour",
+          "works": "Brown, which sits with olive drab, khaki and faded indigo and looks better scuffed.",
+          "avoid": "Mirror-shined black with anything frayed; save it for pressed olive or khaki."
+        },
+        {
+          "slot": "Season",
+          "works": "Autumn to spring.",
+          "avoid": "Summer, when the tall shaft is hot, and ice, where the smooth sole slides."
+        }
+      ],
+      "outfit": [
+        "m-65-field-jacket",
+        "levis-501xx"
+      ],
+      "timeline_origin": {
+        "who": "William P. Yarborough",
+        "short": "Designed at Fort Benning with the jump uniform and badge; issued to parachute troops from 1942."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Tuck or blouse the trousers so the full shaft shows."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

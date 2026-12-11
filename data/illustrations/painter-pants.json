@@ -1,0 +1,840 @@
+{
+  "garment_id": "painter-pants",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Classic white cotton drill painter pants, straight loose leg, zip fly, flat front. Front: two slanted front pockets, plus a small rectangular watch pocket sewn just below the waistband above the front pocket on the wearer's right (viewer's left), and a tall narrow rule patch pocket on the outer side of the wearer's right leg at upper thigh. Hammer loop hanging at the outer side of the wearer's left leg at hip level. Back: two open patch pockets. Plain hem.",
+  "edits": [
+    "1) The waistband button has the number 13 on it: replace it with a small solid black filled dot. 2) In the front view, inside the top corner of the slanted front pocket on the viewer's left, add a small rectangular watch pocket outlined with dashed stitching, like the coin pocket on jeans, without removing the slanted pocket opening. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: zip fly, flat front, belt loops, 2 slant front pockets, watch pocket above wearer's R front pocket, rule pocket on wearer's R thigh, hammer loop wearer's L hip (mirrors correctly), 2 open patch back pockets, straight leg, plain hem, double-needle seams. Button fly variant not drawn; triple stitching reads as double.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9946
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          129,
+          66,
+          473,
+          935
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          527,
+          65,
+          871,
+          935
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "J-stitched front fly closure with a single top waistband button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              143,
+              328,
+              293
+            ],
+            "marker": [
+              311,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              232,
+              133,
+              392,
+              303
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "front closure is a zip fly rather than a row of fly buttons",
+        "placements": []
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "two angled front side pocket openings sewn into the side seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              360,
+              126,
+              442,
+              270
+            ],
+            "marker": [
+              401,
+              204
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              313,
+              104,
+              489,
+              292
+            ],
+            "crop_garment": 0.729
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "two open five-sided patch pockets sewn onto the seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              575,
+              175,
+              677,
+              323
+            ],
+            "marker": [
+              625,
+              248
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              536,
+              153,
+              716,
+              345
+            ],
+            "crop_garment": 0.902
+          }
+        ]
+      },
+      {
+        "id": "rule-pocket",
+        "kind": "pocket",
+        "label": "Rule pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "tall narrow utility rule pocket sewn down the outer right thigh",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              365,
+              169,
+              506
+            ],
+            "marker": [
+              155,
+              435
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              82,
+              350,
+              242,
+              521
+            ],
+            "crop_garment": 0.616
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              800,
+              297,
+              858,
+              490
+            ],
+            "marker": [
+              830,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              749,
+              306,
+              909,
+              476
+            ],
+            "crop_garment": 0.67
+          }
+        ]
+      },
+      {
+        "id": "watch-pocket",
+        "kind": "pocket",
+        "label": "Watch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "small top-stitched watch pocket tucked inside the top corner of the right front pocket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              150,
+              219,
+              228
+            ],
+            "marker": [
+              192,
+              176
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              116,
+              104,
+              276,
+              274
+            ],
+            "crop_garment": 0.742
+          }
+        ]
+      },
+      {
+        "id": "cotton-drill",
+        "kind": "fabric",
+        "label": "Cotton drill/twill",
+        "visible": true,
+        "status": "global",
+        "reason": "natural off-white mid-weight cotton drill cloth with soft workwear drape",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              480,
+              435,
+              700
+            ],
+            "marker": [
+              380,
+              590
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              246,
+              447,
+              514,
+              733
+            ],
+            "crop_garment": 0.652
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "five belt loops attached around the waistband, two at front and three at back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              235,
+              100,
+              252,
+              160
+            ],
+            "marker": [
+              243,
+              130
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              164,
+              43,
+              324,
+              213
+            ],
+            "crop_garment": 0.77
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              694,
+              79,
+              708,
+              140
+            ],
+            "marker": [
+              701,
+              110
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              621,
+              23,
+              781,
+              193
+            ],
+            "crop_garment": 0.657
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth front waist panel with no pleats",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              145,
+              388,
+              285
+            ],
+            "marker": [
+              248,
+              225
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              172,
+              85,
+              416,
+              345
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "mid-rise"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mid-rise",
+        "kind": "waistband",
+        "label": "Mid rise",
+        "visible": true,
+        "status": "global",
+        "reason": "waistband proportion sitting at a standard mid-rise above the crotch",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              255,
+              80,
+              345,
+              350
+            ],
+            "marker": [
+              300,
+              315
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              110,
+              417,
+              360
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "flat-front"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "full straight leg cut running evenly from thigh to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              495,
+              285,
+              920
+            ],
+            "marker": [
+              210,
+              700
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              30,
+              511,
+              412,
+              919
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "simple single-stitched turned-under hem at each leg opening",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              894,
+              271,
+              922
+            ],
+            "marker": [
+              205,
+              908
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              125,
+              799,
+              285,
+              969
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              542,
+              894,
+              673,
+              922
+            ],
+            "marker": [
+              608,
+              908
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              528,
+              799,
+              688,
+              969
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "hammer-loop",
+        "kind": "detail",
+        "label": "Hammer loop",
+        "visible": true,
+        "status": "local",
+        "reason": "fabric hammer loop stitched from below the left back pocket to the side seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              443,
+              321,
+              464,
+              363
+            ],
+            "marker": [
+              453,
+              342
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              359,
+              257,
+              519,
+              427
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              536,
+              298,
+              604,
+              363
+            ],
+            "marker": [
+              560,
+              344
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              490,
+              245,
+              650,
+              416
+            ],
+            "crop_garment": 0.639
+          }
+        ]
+      },
+      {
+        "id": "flat-felled-seams",
+        "kind": "detail",
+        "label": "Flat-felled seams",
+        "visible": true,
+        "status": "global",
+        "reason": "two parallel rows of topstitching along the outseams, inseams, and center back seam",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              434,
+              460,
+              458,
+              720
+            ],
+            "marker": [
+              446,
+              590
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              359,
+              505,
+              519,
+              675
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "main seams have two parallel rows of stitching rather than three",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "carhartt-b01-double-knee",
+        "tells": [
+          {
+            "feature": "single-layer front knee with no double-knee reinforcement panel",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              322,
+              540,
+              450,
+              725
+            ],
+            "marker": [
+              386,
+              632
+            ],
+            "crop": [
+              273,
+              512,
+              499,
+              753
+            ],
+            "crop_garment": 0.641
+          }
+        ]
+      },
+      {
+        "garment_id": "army-khaki-chinos",
+        "tells": [
+          {
+            "feature": "narrow rule and tool pocket on the outer leg",
+            "component_id": "rule-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              800,
+              297,
+              858,
+              490
+            ],
+            "marker": [
+              830,
+              430
+            ],
+            "crop": [
+              749,
+              306,
+              909,
+              476
+            ],
+            "crop_garment": 0.67,
+            "crop_shared_with": [
+              "dickies-874/rule and tool pocket on the outer leg"
+            ]
+          },
+          {
+            "feature": "fabric hammer loop on the outer leg",
+            "component_id": "hammer-loop",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              536,
+              298,
+              604,
+              363
+            ],
+            "marker": [
+              560,
+              344
+            ],
+            "crop": [
+              490,
+              245,
+              650,
+              416
+            ],
+            "crop_garment": 0.639,
+            "crop_shared_with": [
+              "dickies-874/hammer loop on the outer leg"
+            ]
+          },
+          {
+            "feature": "full straight leg cut",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              495,
+              285,
+              920
+            ],
+            "marker": [
+              210,
+              700
+            ],
+            "crop": [
+              30,
+              511,
+              412,
+              919
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "garment_id": "dickies-874",
+        "tells": [
+          {
+            "feature": "rule and tool pocket on the outer leg",
+            "component_id": "rule-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              800,
+              297,
+              858,
+              490
+            ],
+            "marker": [
+              830,
+              430
+            ],
+            "crop": [
+              749,
+              306,
+              909,
+              476
+            ],
+            "crop_garment": 0.67,
+            "crop_shared_with": [
+              "army-khaki-chinos/narrow rule and tool pocket on the outer leg"
+            ]
+          },
+          {
+            "feature": "hammer loop on the outer leg",
+            "component_id": "hammer-loop",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              536,
+              298,
+              604,
+              363
+            ],
+            "marker": [
+              560,
+              344
+            ],
+            "crop": [
+              490,
+              245,
+              650,
+              416
+            ],
+            "crop_garment": 0.639,
+            "crop_shared_with": [
+              "army-khaki-chinos/fabric hammer loop on the outer leg"
+            ]
+          },
+          {
+            "feature": "uncreased front leg with no permanent pressed center crease",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              325,
+              450,
+              448,
+              840
+            ],
+            "marker": [
+              386,
+              645
+            ],
+            "crop": [
+              227,
+              474,
+              546,
+              816
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "garment_id": "bib-overalls",
+        "tells": [
+          {
+            "feature": "standard trouser waistband ending at the waist with no bib or shoulder straps",
+            "component_id": "mid-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              162,
+              78,
+              434,
+              150
+            ],
+            "marker": [
+              280,
+              118
+            ],
+            "crop": [
+              208,
+              22,
+              384,
+              209
+            ],
+            "crop_garment": 0.686
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 78.6,
+      "usage": {
+        "prompt": 4614,
+        "output": 1809,
+        "thinking": 9978
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Natural ecru (undyed) cotton drill over the whole trouser, not optic white: waistband, belt loops, legs, front and back pockets, the rule pocket, the tool pocket and the hammer loop all the same ecru. The waistband button as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with natural (ecru) drill, not optic white."
+      },
+      {
+        "field": "summary",
+        "quote": "in white or undyed cotton drill"
+      },
+      {
+        "field": "summary",
+        "quote": "Start with natural rather than optic white"
+      }
+    ]
+  }
+}

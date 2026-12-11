@@ -1,0 +1,95 @@
+{
+  "garment_id": "double-breasted-suit",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:10:22+00:00",
+  "seconds": 75.2,
+  "usage": {
+    "prompt": 1504,
+    "output": 3688,
+    "thinking": 5211
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Costume histories confirm the double-breasted reefer jacket was worn by men from c. 1860 for sailing and seaside wear (Joan Nunn, Fashion in Costume, 1200–2000; FIT Fashion History Timeline) and that double-breasted lounge suits were established by the late 19th century. Farid Chenoune (A History of Men's Fashion) confirms the double-breasted jacket played a modest role before 1914, rose alongside the single-breasted suit after WWI, and peaked after 1930, while FIT's Fashion History Timeline (citing Daniel Milford-Cottam) documents its late-1970s/1980s revival.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Victorian Men's Fashions, 1850-1900: Coats and Jackets (Joan Nunn, Fashion in Costume, 1200-2000)",
+          "url": "https://victorianweb.org/art/costume/nunn18.html",
+          "kind": "book",
+          "says": "The double-breasted reefer, cut to crotch level with three or four pairs of buttons, was worn from 1860 and in dark blue serge was considered suitable for seaside wear."
+        },
+        {
+          "title": "A History of Men's Fashion (Farid Chenoune)",
+          "url": "https://www.scribd.com/document/788502762/History-of-Mens-Fashion-Farid-Chenoune-Z-lib-org",
+          "kind": "book",
+          "says": "Distantly related to the nautical pea coat (or reefer), the double-breasted jacket entered modern wardrobes prior to 1914, became a driving force after WWI, and reached the height of popularity after 1930."
+        },
+        {
+          "title": "1970-1979 | Fashion History Timeline (FIT)",
+          "url": "https://fashionhistory.fitnyc.edu/1970-1979/",
+          "kind": "museum",
+          "says": "Citing Daniel Milford-Cottam (Fashion in the 1970s), notes that toward the end of the 1970s double-breasted suits with wider shoulders began returning to fashion heading into the 1980s."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Four-on-one (4x1, 'Kent')",
+      "verdict": "disputed",
+      "finding": "Canonical menswear writers agree Prince George, Duke of Kent, popularized fastening only the bottom button of a double-breasted jacket for a long lapel roll (Alan Flusser, Clothes and the Man), but sources disagree on which button count carries the 'Kent' name. Permanent Style applies 'Kent' to the 4x1 configuration, Ivy Style (citing The Rake) restricts it to a low-fastened 4x2 while treating 4x1 separately, and other tailoring sources apply it to 6x1 as well.",
+      "suggested_text": "Only four buttons, fastening on the lower one, so the jacket buttons low with a deep V of shirt and tie showing. Often called the 'Kent' after Prince George, Duke of Kent—who popularized fastening only the bottom button for a long lapel roll—though tailors and menswear writers disagree on whether the name applies strictly to a 4x1, a low-fastened 4x2, or also to a 6x1. Common in the 1980s power suit, often with wide padded shoulders and a shorter jacket.",
+      "evidence": [
+        {
+          "title": "Clothes and the Man (Alan Flusser)",
+          "url": "https://www.siamcostumes.com/cutters_guides/pdf/clothes_and_the_man_the_principles_of_fine_mens_dress.pdf",
+          "kind": "book",
+          "says": "Credits the Duke of Kent as the first to appear wearing a double-breasted jacket with only the bottom button fastened and a long, rolled lapel, without limiting the style to a four-button count."
+        },
+        {
+          "title": "Make Mine A Double: Chens On DB For The Rake - Ivy Style",
+          "url": "https://www.ivy-style.com/make-mine-a-double-chens-on-db-for-the-rake.html",
+          "kind": "writeup",
+          "says": "Distinguishes a 4x1 from 'a 4 x 2 rolled to the lower button, with the top buttons placed directly above the bottom,' which it defines as the Kent."
+        },
+        {
+          "title": "Groupthink: A tale of noughties nostalgia - Permanent Style",
+          "url": "https://www.permanentstyle.com/2026/07/groupthink-a-tale-of-noughties-nostalgia.html",
+          "kind": "writeup",
+          "says": "Refers to 'a double-breasted with the 4x1 \"Kent\" keystone buttoning point, so named for the Duke of Kent.'"
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1940s Wartime cloth rationing",
+      "verdict": "contradicted",
+      "finding": "Primary government records show two inaccuracies in the current text. In Britain, the May 1942 Making of Civilian Clothing (Restrictions) Orders prohibited double-breasted jackets and turn-ups across all commercially made civilian suits—not just Utility clothing—and these men's austerity restrictions were lifted in February 1944, explaining later CC41 double-breasted suits (UK Parliament Hansard, 6 April 1944; Cambridge University Press, Making Do). In the US, War Production Board Order L-224 (Federal Register, 27 October 1942 and 15 December 1942) did not ban regular double-breasted lounge jackets; it banned wool cloth in double-breasted tuxedo coats, prohibited matching vests for double-breasted suits, and capped sack-coat lengths.",
+      "suggested_text": "Because the overlap uses more cloth, the double-breasted jacket was a wartime target. In Britain, the Board of Trade's May 1942 austerity regulations forbade double-breasted jackets and trouser turn-ups on all commercially made civilian suits (both Utility and non-Utility) until the men's suit restrictions were lifted in February 1944. In the US, War Production Board General Limitation Order L-224 (October 1942) capped the length of all men's sack coats, prohibited matching vests with double-breasted suits, and banned wool cloth in double-breasted tuxedo coats.",
+      "evidence": [
+        {
+          "title": "AUSTERITY SUITS (Hansard, 6 April 1944) - UK Parliament",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1944/apr/06/austerity-suits",
+          "kind": "archive",
+          "says": "Records that under the Board of Trade Statutory Rules and Orders, men's austerity suits 'should not be double-breasted' and trousers could not have turn-ups, and notes the February 1944 transition back to unrestricted styles."
+        },
+        {
+          "title": "Federal Register, Tuesday, October 27, 1942 — WPB General Limitation Order L-224 (§ 3126.1)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1942-10-27/pdf/FR-1942-10-27.pdf",
+          "kind": "spec",
+          "says": "Prohibits putting any wool cloth into process 'in the manufacture of a full-dress coat, a cutaway coat, or a double-breasted tuxedo coat.'"
+        },
+        {
+          "title": "Federal Register, Tuesday, December 15, 1942 — WPB General Limitation Order L-224, as Amended Dec. 12, 1942",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1942-12-15/pdf/FR-1942-12-15.pdf",
+          "kind": "spec",
+          "says": "Prohibits a vest for a 'double-breasted suit of the same or matching material' and caps men's sack coat length at 29¾ inches for a size 37 regular."
+        }
+      ]
+    }
+  ]
+}

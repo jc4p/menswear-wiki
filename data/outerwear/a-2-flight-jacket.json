@@ -1,0 +1,561 @@
+{
+  "id": "a-2-flight-jacket",
+  "name": "A-2 Flight Jacket",
+  "aka": [
+    "Type A-2",
+    "Jacket, Flying, Type A-2",
+    "A2 jacket",
+    "A-2 bomber jacket"
+  ],
+  "category": "jacket",
+  "type": "flight-jackets",
+  "lineage": [
+    "military",
+    "flight"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "heritage"
+  ],
+  "length": "waist",
+  "formality": 2,
+  "summary": "The WWII American aircrew's brown leather jacket: waist-length, with a snap-down shirt collar, a zip front, shoulder straps, two flap pockets and knit cuffs and waistband. Wear it short and close in dark brown leather, over a sweatshirt or tee with chinos and brown boots.",
+  "era": {
+    "start_year": 1931,
+    "end_year": null,
+    "text": "Adopted by the Army Air Corps in 1931 (production approved 9 May 1931), with specification 94-3040 cleared for procurement on 18 August 1932. Made in large numbers into WWII. On 24 May 1943 it was changed from Standard to Limited Standard and replaced on paper by the AN-J-3, though the last A-2 contracts were placed in December 1943 and airmen kept wearing them. The spec was cancelled on 26 February 1951 in favour of MIL-J-6251 (the B-15C). The US Air Force brought it back in 1988, and it is still issued and made commercially.",
+    "sources": [
+      "nara-spec-94-3040",
+      "afmag-jacket-lives-forever",
+      "wiki-a-2"
+    ],
+    "confidence": "primary",
+    "note": "The National Archives spec file holds the 18 August 1932 spec, the 24 May 1943 change to Limited Standard (replaced by AN-J-3, 'future procurement not contemplated') and the 26 February 1951 cancellation. The 9 May 1931 date is from Air Force Magazine and Wikipedia; the December 1943 contracts are from Wikipedia only. Air Force Magazine's claim that Hap Arnold cancelled the order in 1942 is not borne out by the 1943 form."
+  },
+  "origin": {
+    "text": "Designed by the US Army Air Corps under specification 94-3040 to replace the A-1, which had a knit collar and a button front. Made by many civilian contractors, including Rough Wear, David D. Doniger, J.A. Dubow and Goldsmith, and in Australia by Simpsons Gloves.",
+    "sources": [
+      "nara-spec-94-3040",
+      "wiki-a-2",
+      "afmag-jacket-lives-forever"
+    ],
+    "confidence": "secondary",
+    "note": "The 1932 spec names drawing 30-1415 (Air Force Magazine prints 31-1415) and early orders to P. Goldsmith Sons, Security Sportswear and Werber; the other wartime makers are from Wikipedia."
+  },
+  "spec_id": "94-3040",
+  "designed_for": {
+    "text": "A light 'summer' flying jacket for Air Corps aircrew. Its leather shell and cotton lining were warm enough for a heated or semi-heated cockpit, such as a fighter's, but not for high-altitude cold; bomber crews were often better served by the fleece-lined B-3. Until the war only commissioned officers received it; enlisted aircrew got it later.",
+    "sources": [
+      "afmag-jacket-lives-forever",
+      "analogshift-a-2"
+    ],
+    "confidence": "secondary",
+    "note": "Air Force Magazine calls the original the 'Type A-2 Summer Flying Jacket'. The cockpit, B-3 and officers-first details are from Analog:Shift only."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 40,
+    "max_f": 65,
+    "note": "Over a T-shirt it is comfortable from the low 50s to mid 60s °F. Down to about 40 °F, wear a sweater or flannel shirt underneath. The leather blocks wind well, but the thin lining adds little warmth and the waist-length cut leaves your hips cold. No official temperature rating was found."
+  },
+  "components": {
+    "collar": [
+      "point-collar"
+    ],
+    "closure": [
+      "center-zip",
+      "inner-wind-flap"
+    ],
+    "pocket": [
+      "flap-patch-pocket"
+    ],
+    "lining": [
+      "cotton-lining"
+    ],
+    "fabric": [
+      "horsehide-leather",
+      "goatskin-leather",
+      "steerhide-leather"
+    ],
+    "cuff": [
+      "knit-rib-cuff"
+    ],
+    "hem": [
+      "knit-rib-waistband"
+    ],
+    "detail": [
+      "epaulets",
+      "collar-throat-hook",
+      "leather-name-tag"
+    ]
+  },
+  "variants": [
+    {
+      "name": "WWII original (horsehide, cowhide or goatskin)",
+      "years": "1931-1943",
+      "differences": "Seal brown (dark) or russet (reddish light brown) leather, slim and short by modern standards, with snaps hidden under the collar points and pocket flaps. Horsehide came first. Cowhide was approved in 1940 and goatskin in 1941, so wartime jackets vary by contractor. Linings were cotton or rayon, not silk, and the shade varies widely. The knit wool cuffs and waistband are brown, and brown rayon linings are common.",
+      "sources": [
+        "nara-spec-94-3040",
+        "nasm-chennault-a-2",
+        "wiki-a-2",
+        "wiki-g-1"
+      ],
+      "confidence": "secondary",
+      "note": "The October 1931 draft spec called for a silk lining, but it is struck from the 1932 spec; Chennault's wartime jacket at the Smithsonian has a rayon lining, and Wikipedia says all contracts used cotton. Air Force Magazine (1993) says the first linings were spun silk, which no spec or surviving jacket here backs. The 1940 cowhide and 1941 goatskin dates are from Wikipedia.",
+      "short_name": "WWII original",
+      "swatch": []
+    },
+    {
+      "name": "Painted-back jackets",
+      "years": "1942-1945",
+      "differences": "Wartime jackets with nose art, pin-ups, squadron insignia, aircraft names and rows of painted bombs (one per mission) on the back. Squadron artists or local street artists usually painted them. Many fakes are painted on plain wartime jackets.",
+      "sources": [
+        "collectorsweekly-war-paint",
+        "afmag-jacket-lives-forever"
+      ],
+      "confidence": "secondary",
+      "note": "Air Force Magazine says German propaganda photos of a downed B-17 crew in 'Murder Incorporated' jackets (1943) led the War Department to ban unauthorized designs. Collectors Weekly says commanders were mostly lenient, and that the practice ended with the war and the switch to nylon jackets.",
+      "swatch": []
+    },
+    {
+      "name": "USAF reissue (goatskin)",
+      "years": "1988-present",
+      "differences": "Seal-brown goatskin, issued again from May 1988 to aircrew in mission roles. The first contract went to Cooper Sportswear, and later ones to Avirex, Cockpit USA and others. A 1996 redesign added side-entry hand pockets and an inside wallet pocket and dropped the neck hook. Painting it is not allowed.",
+      "sources": [
+        "afmag-jacket-lives-forever",
+        "wiki-a-2",
+        "analogshift-a-2"
+      ],
+      "confidence": "secondary",
+      "note": "Air Force Magazine and Wikipedia give the Cooper contract and May 1988 first deliveries; the 1996 redesign and the painting ban are from Analog:Shift only.",
+      "swatch": []
+    },
+    {
+      "name": "Japanese and other reproductions",
+      "years": "1980s-present",
+      "differences": "Close copies of specific wartime contracts in horsehide tanned to match the originals, with period zips and wool knits. The best-known makers are The Real McCoy's and Buzz Rickson's in Japan and Eastman Leather.",
+      "sources": [
+        "heddels-buzz-ricksons",
+        "jawiki-real-mccoys",
+        "analogshift-a-2"
+      ],
+      "confidence": "secondary",
+      "note": "The 1987 start (Okamoto's Popeye run) is from Japanese Wikipedia.",
+      "short_name": "Reproductions",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s-1950s",
+      "scene": "Veterans and Hollywood leading men",
+      "text": "Airmen kept their A-2s after the war, and hundreds more were sold as surplus. Hollywood used it as shorthand for the ex-flyer or veteran: Robert Cummings as an aircraft mechanic in Saboteur (1942) and William Holden in Picnic (1955).",
+      "sources": [
+        "afmag-jacket-lives-forever",
+        "bamf-a-2-tag",
+        "bamf-saboteur",
+        "bamf-picnic"
+      ],
+      "confidence": "secondary",
+      "who": "Veterans and Hollywood",
+      "short": "Airmen kept theirs; films used it for the ex-flyer or veteran, as in Saboteur and Picnic."
+    },
+    {
+      "decades": "1960s",
+      "scene": "Steve McQueen in The Great Escape",
+      "text": "As Capt. Virgil Hilts in The Great Escape (1963), McQueen wore a dark brown horsehide A-2 over a short-sleeved sweatshirt and khaki chinos. That casual mix became the jacket's best-known civilian look and is still copied. Bob Crane wore one as Colonel Hogan in TV's Hogan's Heroes.",
+      "sources": [
+        "bamf-great-escape",
+        "bamf-a-2-tag"
+      ],
+      "confidence": "secondary",
+      "note": "BAMF Style covers McQueen's jacket (a reproduction) and Hogan's Heroes.",
+      "who": "Steve McQueen",
+      "short": "Dark brown horsehide over a short-sleeved sweatshirt and chinos in The Great Escape (1963)."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "Avirex and the American heritage revival",
+      "text": "In the early 1970s Jeff Clyman, an airshow pilot, wore his father's A-2 at shows and kept getting asked where to buy one. He founded Avirex in 1975 and the mail-order 'Cockpit' catalogue in 1977-78 to sell replica flight jackets to civilians. Sam Shepard wore an A-2 as Chuck Yeager in The Right Stuff (1983).",
+      "sources": [
+        "cockpit-story",
+        "analogshift-a-2"
+      ],
+      "confidence": "secondary",
+      "note": "Avirex and Cockpit dates are from Cockpit USA's own history; The Right Stuff is from Analog:Shift.",
+      "who": "Avirex",
+      "short": "Airshow pilot Jeff Clyman founded Avirex in 1975 to sell replica flight jackets to civilians."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Indiana Jones (A-2-inspired, not an A-2)",
+      "text": "Indiana Jones's brown leather jacket in Raiders of the Lost Ark (1981) is often called an A-2, but it isn't one. Costume designer Deborah Nadoolman asked for 'military-style plain cuffed and plain hemmed' jackets, and wartime A-2s were tried and rejected. The final jacket was built in London by Peter Botwright on his own pattern, with A-2 pockets and an action-pleated back added.",
+      "sources": [
+        "indygear-raiders-jacket"
+      ],
+      "confidence": "secondary",
+      "note": "IndyGear.net, drawing on Nadoolman's sketchbooks, says the Western Costume stock A-2s did not suit, and that Botwright used his 'James Dean' pattern with A-2 pockets and an action pleat.",
+      "who": "Indiana Jones",
+      "short": "Often called an A-2, but it isn't: a London-built jacket with A-2 pockets."
+    },
+    {
+      "decades": "1970s-2020s",
+      "scene": "Japan: collectors and reproduction makers",
+      "text": "Japanese collectors started buying wartime A-2s about 30 years after the war, especially painted ones, and pushed prices up. In 1987 Tokyo illustrator Hiroshi Okamoto made a 300-jacket A-2 run for a Popeye magazine feature, then founded Real McCoy's Japan in 1988; the A-2 is still The Real McCoy's signature item. Buzz Rickson's (Toyo Enterprises, founded 1993) followed with spec-exact horsehide copies.",
+      "sources": [
+        "collectorsweekly-war-paint",
+        "jawiki-real-mccoys",
+        "heddels-buzz-ricksons"
+      ],
+      "confidence": "secondary",
+      "note": "The Real McCoy's dates (1987 Popeye run, 1988 founding) are from Japanese Wikipedia; the company went bankrupt in 2001 and was revived under new owners in 2002, and Okamoto later left to start Toys McCoy. Collectors Weekly covers the Japanese buying; Heddels covers Buzz Rickson's.",
+      "who": "Japanese collectors and makers",
+      "short": "Collectors pushed prices up; Real McCoy's (1988) and Buzz Rickson's made spec-exact copies."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "a-1-flight-jacket",
+      "relation": "predecessor",
+      "note": "The Army Air Corps' earlier leather jacket, with a knit collar and a button front. The A-2 swapped those for a leather shirt collar and a zip.",
+      "sources": [
+        "wiki-a-2"
+      ]
+    },
+    {
+      "garment_id": "g-1-flight-jacket",
+      "relation": "sibling",
+      "note": "The Navy's leather flight jacket, begun as spec M-422 in 1940 and still issued today.",
+      "sources": [
+        "wiki-g-1"
+      ]
+    },
+    {
+      "garment_id": "b-3-shearling-jacket",
+      "relation": "sibling",
+      "note": "The fleece-lined sheepskin jacket USAAF bomber crews were often better served by, since the A-2 suited a heated cockpit rather than high-altitude cold.",
+      "sources": [
+        "analogshift-a-2",
+        "collectorsweekly-war-paint"
+      ]
+    },
+    {
+      "garment_id": "b-15-flight-jacket",
+      "relation": "successor",
+      "note": "When the A-2 spec was cancelled in 1951 it was replaced by MIL-J-6251, the B-15C, a cloth jacket with a fur collar.",
+      "sources": [
+        "wiki-a-2"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "g-1-flight-jacket",
+      "how_to_tell_apart": "Look at the collar and the back. The G-1 has a fur (mouton) collar and a bi-swing back with pleats behind the shoulders. The A-2 has a plain leather collar and a smooth one-piece back.",
+      "sources": [
+        "wiki-g-1"
+      ],
+      "tell_short": "**Mouton fur collar** and pleats behind the shoulders.",
+      "tell_component": "mouton-fur-collar"
+    },
+    {
+      "garment_id": "indiana-jones-jacket",
+      "how_to_tell_apart": "Look at the cuffs, hem and back. The A-2 has knit cuffs and a knit waistband. The Indiana Jones jacket has plain leather cuffs and hem, buckled adjuster straps on the sides of the waist, and pleats behind the arms.",
+      "sources": [
+        "indygear-raiders-jacket"
+      ],
+      "tell_short": "**Plain leather cuffs and hem**, with buckled straps at the waist sides."
+    },
+    {
+      "garment_id": "a-1-flight-jacket",
+      "how_to_tell_apart": "Look at the collar and the front. The A-1 has a knit stand collar and closes with buttons. The A-2 has a fold-down leather collar and a zip.",
+      "sources": [
+        "wiki-a-2"
+      ],
+      "tell_short": "**Knit stand collar** and a button front."
+    }
+  ],
+  "notable_makers": [
+    "Rough Wear Clothing Co.",
+    "David D. Doniger & Co.",
+    "J.A. Dubow Mfg. Co.",
+    "Cooper Sportswear",
+    "Avirex",
+    "Cockpit USA",
+    "The Real McCoy's",
+    "Buzz Rickson's",
+    "Eastman Leather Clothing"
+  ],
+  "sources": [
+    {
+      "key": "wiki-a-2",
+      "kind": "writeup",
+      "title": "A-2 jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/A-2_jacket"
+    },
+    {
+      "key": "afmag-jacket-lives-forever",
+      "kind": "writeup",
+      "title": "The Jacket That Lives Forever (Carroll V. Glines, Air Force Magazine, September 1993)",
+      "url": "https://www.airandspaceforces.com/article/0993jacket/"
+    },
+    {
+      "key": "collectorsweekly-war-paint",
+      "kind": "writeup",
+      "title": "WWII War Paint: How Bomber-Jacket Art Emboldened Our Boys (Collectors Weekly)",
+      "url": "https://www.collectorsweekly.com/articles/wwii-war-paint/"
+    },
+    {
+      "key": "analogshift-a-2",
+      "kind": "retailer",
+      "title": "A Brief History of the A-2 Flight Jacket (Analog:Shift, 2023)",
+      "url": "https://www.analogshift.com/blogs/transmissions/a-2-flight-jacket-history"
+    },
+    {
+      "key": "cockpit-story",
+      "kind": "maker",
+      "title": "The Cockpit Story (Cockpit USA)",
+      "url": "https://www.cockpitusa.com/the-cockpit-story/"
+    },
+    {
+      "key": "heddels-buzz-ricksons",
+      "kind": "writeup",
+      "title": "Buzz Rickson's: Exacting Reproduction Garments (Heddels, 2019)",
+      "url": "https://www.heddels.com/2019/05/buzz-ricksons-exacting-reproduction-garments/"
+    },
+    {
+      "key": "bamf-a-2-tag",
+      "kind": "writeup",
+      "title": "Tagged: A-2 Flight Jacket (BAMF Style)",
+      "url": "https://bamfstyle.com/tag/a-2-flight-jacket/"
+    },
+    {
+      "key": "bamf-great-escape",
+      "kind": "writeup",
+      "title": "Steve McQueen as Hilts in The Great Escape (BAMF Style, 2013)",
+      "url": "https://bamfstyle.com/2013/03/25/great-escape-hilts/"
+    },
+    {
+      "key": "indygear-raiders-jacket",
+      "kind": "writeup",
+      "title": "The Raiders Jacket (IndyGear.net)",
+      "url": "https://indygear.net/?p=518"
+    },
+    {
+      "key": "wiki-g-1",
+      "kind": "writeup",
+      "title": "G-1 military flight jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/G-1_military_flight_jacket"
+    },
+    {
+      "key": "nara-spec-94-3040",
+      "kind": "archive",
+      "title": "Air Corps Specification 94-3040, Jackets, Flying, Type A-2: file copies 1931-1951 (National Archives, reproduced by Good Wear Leather)",
+      "url": "https://goodwearleather.com/acmedepot/a2jacket/A2_SpecDocuments.pdf"
+    },
+    {
+      "key": "nasm-chennault-a-2",
+      "kind": "museum",
+      "title": "Jacket, Flying, Type A-2, Gen. Claire Chennault (Smithsonian National Air and Space Museum, A19781378000)",
+      "url": "https://airandspace.si.edu/collection-objects/jacket-flying-type-2-united-states-army-air-forces-gen-claire-chennault/nasm_A19781378000"
+    },
+    {
+      "key": "jawiki-real-mccoys",
+      "kind": "writeup",
+      "title": "リアルマッコイズ / The Real McCoy's (Japanese Wikipedia)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%83%E3%82%B3%E3%82%A4%E3%82%BA"
+    },
+    {
+      "key": "bamf-saboteur",
+      "kind": "writeup",
+      "title": "Saboteur: Bob Cummings' Heroic Leather Flight Jacket (BAMF Style, 2022)",
+      "url": "https://bamfstyle.com/2022/04/19/saboteur-flight-jacket/"
+    },
+    {
+      "key": "bamf-picnic",
+      "kind": "writeup",
+      "title": "William Holden in Picnic (BAMF Style, 2019)",
+      "url": "https://bamfstyle.com/2019/09/02/picnic-william-holden/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In 1931 the Army Air Corps wanted a light summer jacket for its aircrew, warm enough for a heated cockpit but not for the cold of high altitude[^afmag-jacket-lives-forever][^analogshift-a-2]. It kept the leather of the older A-1 but swapped its knit collar and buttons for a shirt collar and a zip[^wiki-a-2]. Specification 94-3040 was cleared for procurement in 1932[^nara-spec-94-3040], and civilian contractors made it in large numbers into the war[^wiki-a-2]. Crews painted the backs with nose art, squadron insignia and a bomb for every mission[^collectorsweekly-war-paint].\n\nIn 1943 it was replaced on paper[^nara-spec-94-3040], but airmen kept wearing it, and after the war they took theirs home while more were sold as surplus[^afmag-jacket-lives-forever]. Hollywood made it shorthand for the ex-flyer[^bamf-a-2-tag]. Steve McQueen wore a dark brown horsehide one over a sweatshirt and chinos in The Great Escape (1963), and that mix became its best-known civilian look[^bamf-great-escape].\n\nAn airshow pilot who kept being asked where to buy his father's A-2 founded Avirex in 1975 to sell replicas[^cockpit-story]. Japanese collectors and makers followed with spec-exact horsehide copies[^collectorsweekly-war-paint][^heddels-buzz-ricksons]. In 1988 the US Air Force brought it back, and it is still issued[^afmag-jacket-lives-forever][^wiki-a-2].",
+    "fit": "Wear it short and close. The knit waistband should sit at your belt, and the leather should blouse over it a little; once the band drops to the hip the jacket stops being an A-2 and becomes a generic brown leather blouson. Shoulders on the bone, enough room for a sweater and no more. Let the sleeves run a touch long so they stack above the knit cuffs: that bunching is part of the look, and a sleeve that ends cleanly at the wrist looks skimpy.\n\nAn oversized version works only if it stays short. Widen the body and drop the shoulder if you like, but keep the hem at the waist, or it looks like a dad jacket. A slimmer cut than the wartime one looks good; a longer one never does.",
+    "wearing": "The best way to wear it is still the plainest: a grey [[russell-crewneck-sweatshirt]] or a white [[pocket-tee]], [[army-khaki-chinos]] or straight rigid [[levis-501xx]], and brown rough-out or suede boots such as a [[service-shoe]] or [[chukka-boot]]. Wear it open. Zipped to the top it goes boxy and the collar stands awkwardly; keep the collar points snapped down, because a loose flapping collar looks cheap. A [[us-navy-chambray-shirt]] or [[flannel-shirt]] underneath works, but tuck it in, since a shirt tail hanging below the knit waistband ruins the line. A hoodie underneath fights the collar and makes the jacket look smaller.\n\nBrown boots, not black. Its smartest is a [[brooks-brothers-ocbd]] with [[grey-flannels]] and a [[desert-boot]]; it never goes over tailoring. Skip repro squadron patches and fake painted backs; a plain jacket worn hard looks better. Let the leather scuff and crease rather than polishing it to a shine.",
+    "keep": [
+      "Brown leather, ideally a dark seal brown.",
+      "The plain leather shirt collar with its points snapped down.",
+      "Knit cuffs and a knit waistband that sits at the waist.",
+      "Two flap patch pockets on the chest and straps on the shoulders.",
+      "A smooth one-piece back."
+    ],
+    "fine_to_change": [
+      "Horsehide, goatskin or cowhide; horsehide and goat age best, and smooth cowhide often looks plasticky.",
+      "Russet or black leather, though black makes it look like any generic leather jacket.",
+      "A slimmer body, or a wider one with a dropped shoulder as long as the length stays short.",
+      "Side-entry hand pockets, an inside pocket, a warmer lining, a modern zip.",
+      "No name tag or neck hook."
+    ],
+    "no_longer": [
+      "A fur collar and pleats behind the shoulders make it a [[g-1-flight-jacket]].",
+      "A cloth shell with a fur collar makes it a [[b-15-flight-jacket]], and a nylon one with a knit collar an [[ma-1]].",
+      "Plain leather cuffs and hem with side buckle straps make it an Indiana Jones-style jacket.",
+      "A knit stand collar and a button front take it back to the A-1.",
+      "A hem that drops below the hip makes it a leather blouson, not an A-2."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "A-2 Flight Jacket",
+      "card_line": "The WWII aircrew's waist-length brown leather jacket with knit cuffs.",
+      "hero_mode": "rings",
+      "origin_short": "The Army Air Corps adopted it in 1931 as a light summer jacket for aircrew, swapping the A-1's knit collar and buttons for a shirt collar and a zip.",
+      "wear_short": "Short and close in dark brown leather. Wear it open over a sweatshirt or tee, with chinos or straight jeans and brown boots.",
+      "formality_note": "Goes as far as an oxford shirt and flannels.",
+      "weather_note": "A tee from the low 50s to mid 60s; a sweater near 40°F.",
+      "third_fact_note": "Waist-length: the knit band sits at your belt, never down at the hip.",
+      "era_note": "An Army Air Corps jacket of 1931, reissued since 1988.",
+      "fit_rule": "Short and close: the knit waistband sits at your belt, with sleeves a touch long to stack.",
+      "wearing_rule": "Wear it open, collar points snapped down, with brown boots, not black.",
+      "buying_rule": "Horsehide, goat or cowhide, as long as it is brown, with a snapped-down shirt collar and knit cuffs and waistband.",
+      "signature": "**Snap-down shirt collar** on brown leather, with knit cuffs and waistband.",
+      "anatomy": [
+        {
+          "component_id": "point-collar",
+          "label": "Snap-down shirt collar",
+          "note": "Plain leather, with snaps hidden under the points. Keep them snapped; a flapping collar looks cheap."
+        },
+        {
+          "component_id": "epaulets",
+          "label": "Shoulder straps",
+          "note": "Straps on the shoulders, originally for gear or rank insignia."
+        },
+        {
+          "component_id": "flap-patch-pocket",
+          "label": "Flap chest pockets",
+          "note": "Two on the chest, with snaps hidden under the flaps on wartime jackets."
+        },
+        {
+          "component_id": "knit-rib-cuff",
+          "label": "Knit cuffs",
+          "note": "Let the sleeves run a touch long so they stack above the cuffs."
+        },
+        {
+          "component_id": "knit-rib-waistband",
+          "label": "Knit waistband",
+          "note": "Sits at your belt, with the leather blousing over it a little."
+        },
+        {
+          "component_id": "leather-name-tag",
+          "label": "Leather name tag",
+          "note": "Over the left chest, stamped with name, rank or wings. Fine to leave off."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "cotton-lining",
+          "label": "Cotton lining",
+          "note": "Cotton or rayon on wartime jackets, not silk. Adds little warmth."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Waistband sits at the belt",
+          "component_id": "knit-rib-waistband"
+        },
+        {
+          "label": "Sleeves stack above the cuffs",
+          "component_id": "knit-rib-cuff"
+        },
+        {
+          "label": "Shoulders on the bone",
+          "at": {
+            "view": 0,
+            "point": [
+              125,
+              235
+            ]
+          }
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A grey [[russell-crewneck-sweatshirt]] or white [[pocket-tee]]; a tucked [[us-navy-chambray-shirt]] or [[flannel-shirt]].",
+          "avoid": "A hoodie, which fights the collar, or a shirt tail hanging below the waistband."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[army-khaki-chinos]] or straight rigid [[levis-501xx]]; [[grey-flannels]] with a [[brooks-brothers-ocbd]] at its smartest.",
+          "avoid": "Tailoring. It never goes over it."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Brown rough-out or suede boots, such as a [[service-shoe]] or [[chukka-boot]]; a [[desert-boot]] at its smartest.",
+          "avoid": "Black boots."
+        },
+        {
+          "slot": "Colour",
+          "works": "Dark brown first; russet works too. Let it scuff and crease rather than polishing it.",
+          "avoid": "Repro patches and fake painted backs. In black it looks like a generic leather jacket."
+        },
+        {
+          "slot": "Front",
+          "works": "Open, with the collar points snapped down.",
+          "avoid": "Zipped to the top: it goes boxy and the collar stands awkwardly."
+        }
+      ],
+      "outfit": [
+        "russell-crewneck-sweatshirt",
+        "army-khaki-chinos",
+        "service-shoe"
+      ],
+      "variants_tell": "Wartime hides vary by contractor, and the 1996 reissue redesign added side-entry hand pockets.",
+      "timeline_origin": {
+        "who": "US Army Air Corps",
+        "short": "A light summer jacket for aircrew, replacing the knit-collared, button-front A-1."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Knit waistband right at the belt, leather bloused over it."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "deepened": true,
+  "verified": false,
+  "worn_with": [
+    {
+      "garment_id": "russell-crewneck-sweatshirt",
+      "note": "Steve McQueen as Hilts in The Great Escape (1963) wore his horsehide A-2 over a short-sleeved slate-blue sweatshirt.",
+      "sources": [
+        "bamf-great-escape"
+      ]
+    },
+    {
+      "garment_id": "army-khaki-chinos",
+      "note": "Khaki chino trousers under the A-2 on screen: Robert Cummings in Saboteur (1942), William Holden in Picnic (1955) and Steve McQueen in The Great Escape (1963).",
+      "sources": [
+        "bamf-saboteur",
+        "bamf-picnic",
+        "bamf-great-escape"
+      ]
+    },
+    {
+      "garment_id": "us-navy-chambray-shirt",
+      "note": "A blue chambray work shirt under the jacket: Robert Cummings as an aircraft-factory worker in Saboteur (1942) and William Holden as an Army veteran in Picnic (1955), whose shirt BAMF Style calls almost certainly Navy surplus.",
+      "sources": [
+        "bamf-saboteur",
+        "bamf-picnic"
+      ]
+    },
+    {
+      "garment_id": "service-shoe",
+      "note": "McQueen wore tan roughout M-43 service boots with his A-2 and chinos in The Great Escape (1963).",
+      "sources": [
+        "bamf-great-escape"
+      ]
+    }
+  ]
+}

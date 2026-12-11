@@ -1,0 +1,43 @@
+{
+  "garment_id": "grey-flannels",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:29:02+00:00",
+  "seconds": 53.2,
+  "usage": {
+    "prompt": 682,
+    "output": 1623,
+    "thinking": 3411
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "fashion_history[2] 1920s-60s British schoolboys",
+      "verdict": "supported",
+      "finding": "Academic histories and retail archives confirm that grey flannel shorts for younger boys progressing to long grey flannel trousers for older boys were the standard English school uniform until easy-care Terylene/worsted blends replaced them in the 1960s and 1970s. However, Kate Stephenson's University of York PhD thesis (published as A Cultural History of School Uniform, 2021) shows that grey flannel schoolwear and shorts for younger boys became standard predominantly from the 1920s (interwar period) onwards, rather than the early 1900s when knickerbockers still prevailed.",
+      "suggested_text": "Grey flannel, as shorts for younger boys and long trousers for older ones, was the normal English school trouser from the 1920s until crease-holding Terylene blends replaced it in the 1960s and 70s. For generations of British men, grey flannels were the first trousers they ever wore.",
+      "evidence": [
+        {
+          "title": "Kate Stephenson, \"It's not for the sake of a ribboned coat\": A History of British School Uniform (PhD thesis, University of York, 2016)",
+          "url": "https://etheses.whiterose.ac.uk/id/eprint/12647/1/PhD%20WHOLE.pdf",
+          "kind": "book",
+          "says": "Documents that Stowe School (opened 1923) pioneered weekday grey flannel suits that other schools imitated into the blazer-and-flannels uniform, that shorts for younger boys were adopted predominantly from the interwar period onwards, and that post-WWII synthetic fibres (including polyester) were adopted in schoolwear for drip-dry, heat-set crease retention."
+        },
+        {
+          "title": "Marks & Spencer Archive — Kidswear and Schoolwear Timeline",
+          "url": "https://archive.marksandspencer.com/timeline/kidswear-and-schoolwear/",
+          "kind": "archive",
+          "says": "Records M&S selling hard-wearing, easy-care Terylene/worsted school trousers by the early 1970s (citing St Michael News, July 1973), following the retailer's 1954 introduction of Terylene and the 1960s shift to synthetic fabrics."
+        },
+        {
+          "title": "Emanuel School Archives — From the Archives: Emanuel in the 1930s and 1940s",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhdci-TGiznw8nf5ahAYvsXHRJ44yYjpQ-xyhy4PBzrthrDw_xjJNRb3WmfTgl6izMvrczXeB3IBSAqAaUopXMzY27R_gtH4eLwMRlKJjF9LViMSy9mcNAdKlxRsCDYusZPNcr9Otm7CJpBbxcUaR_Izah9nMinJW-r_kx8RcZ_ww==",
+          "kind": "archive",
+          "says": "Memoir of Professor David Stockton (at Emanuel School 1937–44) recalling boys wearing grey flannel shorts until age 13 or 14, then progressing to long grey flannel trousers in the third form."
+        }
+      ]
+    }
+  ]
+}

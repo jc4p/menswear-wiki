@@ -1,0 +1,485 @@
+{
+  "garment_id": "duck-boot",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the small rectangle on the heel of the rubber bottom and the vertical line in the middle of the rubber bottom's side, in the side view. In the side view, show the bellows tongue: a folded leather gusset joining the tongue edge to the upper, visible behind the laces from the bottom eyelet up to the top."
+  ],
+  "status": "approved",
+  "notes": "checked: molded rubber bottom with stitched leather shaft, chain-tread edge, eyelet lacing (7), bellows tongue gusset, mid-calf. Removed invented heel label and side seam on rubber.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9979
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          108,
+          73,
+          631,
+          937
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          691,
+          56,
+          891,
+          946
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "natural-rubber",
+        "kind": "fabric",
+        "label": "Natural rubber",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth molded dark brown waterproof rubber forming the lower boot shell",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              465,
+              685,
+              616,
+              825
+            ],
+            "marker": [
+              540,
+              755
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              442,
+              615,
+              639,
+              895
+            ],
+            "crop_garment": 0.878
+          }
+        ]
+      },
+      {
+        "id": "full-grain-leather",
+        "kind": "fabric",
+        "label": "Full-grain leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth tan leather forming the upper shaft stitched onto the rubber shell",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              460,
+              235,
+              595,
+              625
+            ],
+            "marker": [
+              525,
+              430
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              352,
+              180,
+              703,
+              680
+            ],
+            "crop_garment": 0.656
+          }
+        ]
+      },
+      {
+        "id": "rubber-shell-bottom",
+        "kind": "construction",
+        "label": "Rubber shell bottom",
+        "visible": true,
+        "status": "local",
+        "reason": "One-piece molded rubber foot shell ending at a triple-stitched seam around the ankle",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              118,
+              650,
+              622,
+              922
+            ],
+            "marker": [
+              310,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              200,
+              505,
+              548,
+              1000
+            ],
+            "crop_garment": 0.687
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              700,
+              71,
+              882,
+              495
+            ],
+            "marker": [
+              783,
+              220
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              655,
+              97,
+              927,
+              483
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "chain-tread-sole",
+        "kind": "sole",
+        "label": "Chain-tread sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Shallow molded rubber outsole with interlocking oval chain-link tread wrapping the toe and forefoot",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              175,
+              835,
+              348,
+              924
+            ],
+            "marker": [
+              255,
+              885
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              118,
+              775,
+              616,
+              922
+            ],
+            "refined": true,
+            "crop": [
+              181,
+              763,
+              344,
+              995
+            ],
+            "crop_garment": 0.645
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Plain rows of metal eyelets running all the way up the shaft with crisscrossed laces and no speed hooks",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              314,
+              172,
+              453,
+              650
+            ],
+            "marker": [
+              428,
+              409
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              315,
+              175,
+              452,
+              648
+            ],
+            "refined": true,
+            "crop": [
+              219,
+              154,
+              580,
+              668
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              723,
+              412,
+              841,
+              652
+            ],
+            "marker": [
+              823,
+              480
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              724,
+              412,
+              842,
+              652
+            ],
+            "refined": true,
+            "crop": [
+              672,
+              376,
+              892,
+              688
+            ],
+            "crop_garment": 0.725
+          }
+        ]
+      },
+      {
+        "id": "bellows-tongue",
+        "kind": "upper",
+        "label": "Bellows tongue",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-height leather tongue with folded gussets visible behind the laces and tucking into the shaft sides",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              398,
+              88,
+              485,
+              200
+            ],
+            "marker": [
+              412,
+              155
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              322,
+              90,
+              484,
+              600
+            ],
+            "refined": true,
+            "crop": [
+              372,
+              50,
+              532,
+              278
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              728,
+              594,
+              838,
+              721
+            ],
+            "marker": [
+              783,
+              635
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              728,
+              415,
+              838,
+              720
+            ],
+            "refined": true,
+            "crop": [
+              703,
+              544,
+              863,
+              771
+            ],
+            "crop_garment": 0.933
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "wellington-boot",
+        "tells": [
+          {
+            "feature": "Rubber shell ends around the ankle with a stitched seam to the upper shaft",
+            "component_id": "rubber-shell-bottom",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              118,
+              650,
+              622,
+              922
+            ],
+            "marker": [
+              420,
+              710
+            ],
+            "crop": [
+              198,
+              505,
+              546,
+              1000
+            ],
+            "crop_garment": 0.685,
+            "crop_shared_with": [
+              "hiking-boot/One-piece molded rubber shell wrapping the foot with a stitched seam to the leather upper"
+            ]
+          },
+          {
+            "feature": "Lace-up eyelet front rather than a pull-on shaft without laces",
+            "component_id": "eyelet-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              315,
+              175,
+              452,
+              648
+            ],
+            "marker": [
+              428,
+              409
+            ],
+            "crop": [
+              221,
+              158,
+              577,
+              665
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "garment_id": "hiking-boot",
+        "tells": [
+          {
+            "feature": "One-piece molded rubber shell wrapping the foot with a stitched seam to the leather upper",
+            "component_id": "rubber-shell-bottom",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              118,
+              650,
+              622,
+              922
+            ],
+            "marker": [
+              420,
+              710
+            ],
+            "crop": [
+              198,
+              505,
+              546,
+              1000
+            ],
+            "crop_garment": 0.685,
+            "crop_shared_with": [
+              "wellington-boot/Rubber shell ends around the ankle with a stitched seam to the upper shaft"
+            ]
+          },
+          {
+            "feature": "Shallow molded chain-tread sole integral to the rubber shell rather than a separate lug sole",
+            "component_id": "chain-tread-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              118,
+              775,
+              616,
+              922
+            ],
+            "marker": [
+              250,
+              885
+            ],
+            "crop": [
+              202,
+              618,
+              470,
+              1000
+            ],
+            "crop_garment": 0.689
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 80.0,
+      "usage": {
+        "prompt": 4290,
+        "output": 1177,
+        "thinking": 10442
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Tan leather for the laced upper shaft, collar and bellows tongue. Brown rubber for the whole moulded bottom: toe, vamp shell, sides, heel and the chain-tread sole. The stitched line where the leather meets the rubber stays visible. Laces and eyelets as drawn, neutral. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Tan leather on brown rubber is the version to own first"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "in tan or brown leather on brown rubber"
+      }
+    ]
+  }
+}

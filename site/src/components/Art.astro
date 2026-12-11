@@ -1,0 +1,18 @@
+---
+// A drawing as responsive webp. `display` is the largest CSS width it is shown at; widths never exceed the source.
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+
+interface Props {
+  image: ImageMetadata;
+  alt: string;
+  display: number;
+  sizes: string;
+  class?: string;
+  loading?: "eager" | "lazy";
+}
+const { image, alt, display, sizes, class: cls, loading = "lazy" } = Astro.props;
+const widths = [...new Set([0.5, 1, 1.5, 2].map((k) => Math.min(image.width, Math.round(display * k))))].sort((a, b) => a - b);
+---
+
+<Image src={image} alt={alt} widths={widths} sizes={sizes} quality={82} class={cls} loading={loading} decoding="async" />

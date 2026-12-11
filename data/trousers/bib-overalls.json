@@ -1,0 +1,585 @@
+{
+  "id": "bib-overalls",
+  "name": "Bib Overalls",
+  "aka": [
+    "overalls",
+    "bibs",
+    "dungarees",
+    "bib-and-brace overalls",
+    "apron overalls"
+  ],
+  "category": "trousers",
+  "type": "work-trousers",
+  "lineage": [
+    "workwear",
+    "work"
+  ],
+  "style_tags": [
+    "workwear",
+    "americana",
+    "country",
+    "hip-hop",
+    "streetwear",
+    "heritage",
+    "hippie"
+  ],
+  "length": "full",
+  "formality": 1,
+  "summary": "Loose work trousers with a bib over the chest and two shoulder straps, made to go on over a man's clothes and take the dirt. Wear them in your real waist size or one up, in brown duck, hickory stripe or rigid dark denim, with one plain shirt underneath and boots below. They are the most dressed-down trousers there are, and nothing smart rescues them.",
+  "era": {
+    "start_year": 1856,
+    "end_year": null,
+    "text": "The earliest firm evidence is an 1856 Boston catalogue (Geo. N. Davis & Bro.) selling waterproofed overalls to meat packers, butchers and fishermen. Ann Hemken's 1993 Iowa State thesis, the only full study of the garment, says this is probably not the earliest form, and that bib overalls were likely being made commercially by the mid-1800s. By the early 1900s many firms from Vermont to Kansas and Canada made them. Still made for work by Carhartt, Dickies, Round House and others, and sold as fashion.",
+    "sources": [
+      "hemken-1993",
+      "wiki-overalls"
+    ],
+    "confidence": "secondary",
+    "note": "1856 is the date of the earliest evidence Hemken found, not a known invention date. Wikipedia, citing James Sullivan's Jeans (2006), says 'overalls' appear in writing as early as 1776, but in that period the word covered several garments, including plain over-trousers, so it does not prove a bib."
+  },
+  "origin": {
+    "text": "No single inventor. Bib overalls grew out of 19th-century protective clothing: a pair of loose trousers with an apron-like bib, worn over a man's ordinary shirt and trousers to keep them clean. Early ones were simple, with the bib cut in one piece with the legs, narrow straps buttoned at the back, a single button at each hip, patch pockets and narrow legs. Around 1900 the bib became a separate piece with pockets, straps got wider and gained metal clasps, and tool pockets were added. The big American makers grew up selling them to railroad men: Hamilton Carhartt turned his Detroit business over to work clothes in 1889, making overalls of duck and denim for railroad workers, and Grove Manufacturing (later OshKosh B'Gosh) started in 1895 making hickory-stripe workwear for railroad workers and farmers.",
+    "sources": [
+      "hemken-1993",
+      "carhartt-patent-1915",
+      "encyclopedia-carhartt",
+      "oshkosh-history"
+    ],
+    "confidence": "secondary",
+    "note": "Seamwork (2020) says Lee patented 'the first mass-produced bib overall' in 1921, and other web pages give 1911. That is wrong: Hamilton Carhartt's own bib overalls patent (US 1,152,289, granted 31 August 1915) predates it, and Hemken lists bib overall patents from 1872 onward. Patents covered improvements to the garment, not its invention."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Hard, dirty manual work. The overalls went on over a man's other clothes and took the dirt, so he could take them off and look clean again; early ads sold them on saving your 'good' clothes and cutting laundry. As factories grew, a closer cut also kept loose clothing out of machinery. The bib pockets held a watch, pencil or notebook, and the rule pocket and hammer loop held tools. By the 1930s they were the everyday clothes of farmers, miners, loggers and railroad workers, especially in the South and Midwest.",
+    "sources": [
+      "hemken-1993",
+      "wiki-overalls"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 35,
+    "max_f": 78,
+    "note": "Unlined denim or duck bibs are heavy, and the bib adds a layer over your chest and belly. Comfortable on their own from about 50 to 78 °F; above that the cloth and the bib get hot. Down to the mid-30s °F wear long johns underneath and a flannel shirt and chore coat on top. Below that, quilt-lined or insulated bibs are made for exactly this."
+  },
+  "components": {
+    "closure": [
+      "side-button-opening",
+      "button-fly"
+    ],
+    "pocket": [
+      "bib-pocket",
+      "slant-pocket",
+      "patch-pocket",
+      "rule-pocket"
+    ],
+    "fabric": [
+      "denim",
+      "cotton-duck-canvas"
+    ],
+    "pattern": [
+      "hickory-stripe"
+    ],
+    "hem": [
+      "plain-hem"
+    ],
+    "waistband": [
+      "bib-and-brace"
+    ],
+    "leg": [
+      "straight-leg",
+      "wide-leg"
+    ],
+    "detail": [
+      "overall-buckles",
+      "hammer-loop",
+      "triple-stitched-seams"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Hickory stripe (railroad) overalls",
+      "years": "1900s-present",
+      "differences": "Narrow blue-and-white or black-and-white stripes woven into heavy cotton instead of plain blue denim. The stripes hid soot and grease, and they became the uniform of railroad engineers, brakemen and firemen, often worn with a matching striped engineer cap. Hemken dates the name 'hickory stripe' to about 1906; relatives such as Express and Liberty stripes followed.",
+      "sources": [
+        "hemken-1993",
+        "heddels-stripes",
+        "oshkosh-history"
+      ],
+      "confidence": "secondary",
+      "short_name": "Hickory stripe overalls",
+      "swatch": [
+        {
+          "name": "blue",
+          "hex": "#2E4A7A",
+          "from_drawing": false
+        },
+        {
+          "name": "white",
+          "hex": "#F2F2EE",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Brown duck canvas bibs",
+      "years": "1889-present",
+      "differences": "Stiff, tightly woven cotton duck, usually brown, instead of denim: stronger, and more resistant to wind and snags. Carhartt's first overalls in 1889 were duck and denim, and duck is still the main cloth of its work clothes for building and farm workers.",
+      "sources": [
+        "encyclopedia-carhartt",
+        "complex-overalls"
+      ],
+      "confidence": "secondary",
+      "short_name": "Brown duck bibs",
+      "swatch": [
+        {
+          "name": "brown",
+          "hex": "#A77F55",
+          "from_drawing": true
+        }
+      ]
+    },
+    {
+      "name": "Back styles: low-back, high-back, vest-back",
+      "years": "1900s-present",
+      "differences": "The original 'low-back' simply had the straps sewn or buttoned to the back waistband. Later 'high-back' bibs carry a panel up the back, and 'vest-back' bibs have a vest-shaped back with adjustable straps; OshKosh launched its Vestbak in 1924. Most work bibs now have straps crossing in an X or meeting in a Y at the back.",
+      "sources": [
+        "hemken-1993",
+        "oshkosh-history"
+      ],
+      "confidence": "secondary",
+      "short_name": "Back styles",
+      "swatch": []
+    },
+    {
+      "name": "Lined winter bibs",
+      "years": "1940s-present",
+      "differences": "A warm lining inside a windproof shell, worn over ordinary clothes in the cold. In the Second World War the US Navy issued blue, wool-lined, 'overall-type' trousers of jungle cloth for deck watches, with a matching zippered jacket.",
+      "sources": [
+        "all-hands-1944"
+      ],
+      "confidence": "primary",
+      "swatch": []
+    },
+    {
+      "name": "Fashion overalls and shortalls",
+      "years": "1960s-present",
+      "differences": "Lighter denim, stonewash, colours and prints, slimmer or very baggy cuts, sometimes without the tool pockets. Shortalls cut the legs to shorts. Children's overalls (sold as 'Brownie overalls' from the late 1890s, and OshKosh Play-O-alls from 1962) are the version most people grew up in.",
+      "sources": [
+        "hemken-1993",
+        "oshkosh-history",
+        "wiki-overalls"
+      ],
+      "confidence": "secondary",
+      "short_name": "Fashion overalls",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1920",
+      "scene": "The Overalls Clubs protest",
+      "text": "In spring 1920 'Overalls Clubs' formed across the country, mostly in the South, wearing overalls to protest the high price of clothing and profiteering. In New York judges heard cases and bankers walked Wall Street in them, and on 24 April a theatrical club staged an 'Overalls Parade'. It drew far fewer marchers than promised and faded within weeks, but it was the first time overalls were worn as a statement rather than for work.",
+      "sources": [
+        "gotham-1920",
+        "wiki-overalls"
+      ],
+      "confidence": "secondary",
+      "who": "The Overalls Clubs",
+      "short": "Protested clothing prices in spring 1920; the first time overalls were worn as a statement."
+    },
+    {
+      "decades": "1960s",
+      "scene": "Civil rights: SNCC field workers",
+      "text": "Young activists of the Student Nonviolent Coordinating Committee working in the rural South swapped their church clothes for denim, including bib overalls, the clothes of the sharecroppers they were registering to vote. Historian Tanisha C. Ford shows it began as a practical choice and became the SNCC uniform, a deliberate break with middle-class 'respectable' dress. Stokely Carmichael was photographed in overalls in Mississippi in 1966.",
+      "sources": [
+        "jstor-daily-sncc",
+        "seamwork-history"
+      ],
+      "confidence": "secondary",
+      "who": "SNCC field workers",
+      "short": "Took up sharecroppers' denim, including bibs, as a uniform breaking with 'respectable' dress."
+    },
+    {
+      "decades": "1960s-1970s",
+      "scene": "Hippies and back-to-the-land youth",
+      "text": "Bib overalls in denim, corduroy and colours became common among young Americans from the late 1960s, part of the all-denim, rural look of the counterculture. Even OshKosh, until then a work and children's brand, sold bell-bottoms and bright prints.",
+      "sources": [
+        "wiki-overalls",
+        "seamwork-history",
+        "oshkosh-history"
+      ],
+      "confidence": "secondary",
+      "who": "Hippies, back-to-the-land youth",
+      "short": "Denim, corduroy and coloured bibs from the late 1960s; even OshKosh sold bright prints."
+    },
+    {
+      "decades": "1982",
+      "scene": "Dexys Midnight Runners",
+      "text": "For the album Too-Rye-Ay and the single 'Come On Eileen', Kevin Rowland put the band in scruffy dungarees, neckerchiefs and waistcoats, like a travelling troupe of farmhands, and the dungarees became the image of the song.",
+      "sources": [
+        "udiscover-dexys"
+      ],
+      "confidence": "secondary",
+      "who": "Dexys Midnight Runners",
+      "short": "Scruffy dungarees became the image of 'Come On Eileen'."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Hip-hop and R&B: one strap down",
+      "text": "Baggy denim overalls with one strap left hanging were a defining look of the decade. TLC, the Fugees, Tupac, Kris Kross and Will Smith all wore them, often in light-wash denim. Rap and hip-hop groups also wore real Carhartt workwear in videos and on stage, and the 1993 workwear boom put Carhartt in Vogue and Harper's Bazaar.",
+      "sources": [
+        "highsnobiety-90s",
+        "encyclopedia-carhartt",
+        "complex-overalls"
+      ],
+      "confidence": "secondary",
+      "who": "Hip-hop and R&B",
+      "short": "Baggy, one strap down: TLC, the Fugees, Tupac, Kris Kross and Will Smith."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage workwear and the 90s revival",
+      "text": "With the return of vintage workwear and 1990s streetwear, overalls came back for men and women: streetwear labels put them in their collections, and style writers recommended workwear makers' brown duck bibs as well as stonewashed denim. Designers now put them in ready-to-wear collections for men, women and children.",
+      "sources": [
+        "highsnobiety-90s",
+        "complex-overalls",
+        "wiki-overalls"
+      ],
+      "confidence": "secondary",
+      "who": "Heritage workwear revival",
+      "short": "Back for men and women; writers recommended brown duck bibs as well as stonewashed denim."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "levis-501xx",
+      "relation": "sibling",
+      "note": "Levi's called its riveted jeans 'waist overalls' to tell them apart from bib overalls. Both were denim work trousers worn over other clothes, and Levi's has made bib overalls too.",
+      "sources": [
+        "seamwork-history",
+        "wiki-overalls",
+        "complex-overalls"
+      ]
+    },
+    {
+      "garment_id": "carhartt-b01-double-knee",
+      "relation": "sibling",
+      "note": "Carhartt's waist-high duck work trouser. Carhartt's first products, in 1889, were overalls of duck and denim; by the mid-1920s the firm was also making pants, and it used heavyweight cotton duck for most of its clothes.",
+      "sources": [
+        "encyclopedia-carhartt"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "big-yank-work-shirt",
+      "note": "1930s farmers, railroaders and miners: overalls were the commonest work garment and went over any work shirt, cotton or chambray in warm weather and flannel in winter.",
+      "sources": [
+        "vd-1930s-workwear"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "chore-coat",
+      "note": "Labourers, railroad workers and farmers from the late 1800s on: the chore coat's loose cut was made to throw over a set of overalls.",
+      "sources": [
+        "heddels-chore"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "n-1-deck-jacket",
+      "note": "US Navy sailors on winter deck watches in the Second World War: the zippered, lined deck jacket was issued with matching wool-lined, overall-type trousers, both worn over regular clothing.",
+      "sources": [
+        "all-hands-1944"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "hooded-sweatshirt",
+      "note": "1990s hip-hop and R&B fans and skaters wore baggy denim dungarees over T-shirts and hoodies; Complex still suggests a hoodie for a skate look.",
+      "sources": [
+        "highsnobiety-90s",
+        "complex-overalls"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "coveralls",
+      "how_to_tell_apart": "Coveralls (a boilersuit) are one piece with sleeves and a full front opening, usually a zip, and cover the back and arms. Bib overalls stop at the chest and leave the arms and most of the back bare, held up only by straps.",
+      "sources": [
+        "wiki-overalls"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**One piece with sleeves** and a full front opening, usually a zip."
+    },
+    {
+      "garment_id": "navy-dungarees",
+      "how_to_tell_apart": "The name overlaps: in Britain 'dungarees' means bib overalls, but US Navy dungarees are ordinary denim or chambray-weight trousers with no bib or straps.",
+      "sources": [
+        "wiki-overalls"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Ordinary denim trousers** with no bib or straps; only the name overlaps."
+    },
+    {
+      "garment_id": "painter-pants",
+      "how_to_tell_apart": "Painter's pants end at the waist with belt loops. If there is no bib and no shoulder straps, it is not overalls.",
+      "sources": [
+        "wiki-overalls"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Ends at the waist** with belt loops; no bib, no shoulder straps.",
+      "tell_component": "belt-loops"
+    }
+  ],
+  "notable_makers": [
+    "Carhartt",
+    "OshKosh B'Gosh",
+    "Lee",
+    "Levi Strauss & Co.",
+    "Dickies",
+    "Round House"
+  ],
+  "sources": [
+    {
+      "key": "hemken-1993",
+      "kind": "book",
+      "title": "Ann Hemken, The Development and Use of Bib Overalls in the United States, 1856-1945 (MS thesis, Iowa State University, 1993)",
+      "url": "https://dr.lib.iastate.edu/handle/20.500.12876/75885"
+    },
+    {
+      "key": "carhartt-patent-1915",
+      "kind": "spec",
+      "title": "US Patent 1,152,289, Overalls (Hamilton Carhartt and Hamilton Carhartt Jr., filed 1914, granted 1915)",
+      "url": "https://patents.google.com/patent/US1152289A/en"
+    },
+    {
+      "key": "wiki-overalls",
+      "kind": "writeup",
+      "title": "Overalls (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Overalls"
+    },
+    {
+      "key": "seamwork-history",
+      "kind": "writeup",
+      "title": "A History of Overalls, Riley Smith (Seamwork, 2020)",
+      "url": "https://www.seamwork.com/articles/a-history-of-overalls"
+    },
+    {
+      "key": "oshkosh-history",
+      "kind": "maker",
+      "title": "The OshKosh B'gosh Timeline, 1895-Now (OshKosh B'gosh / Carter's)",
+      "url": "https://www.carters.com/b/oshkosh/history"
+    },
+    {
+      "key": "encyclopedia-carhartt",
+      "kind": "writeup",
+      "title": "Carhartt, Inc. (International Directory of Company Histories, via Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/carhartt-inc"
+    },
+    {
+      "key": "gotham-1920",
+      "kind": "writeup",
+      "title": "The New York City Overalls Parade, 1920, Jonathan Goldman (Gotham Center for New York City History, 2020)",
+      "url": "https://www.gothamcenter.org/blog/the-new-york-city-overalls-parade-1920"
+    },
+    {
+      "key": "jstor-daily-sncc",
+      "kind": "writeup",
+      "title": "Why Black Women Activists Started Wearing Denim (JSTOR Daily, on Tanisha C. Ford, 'SNCC Women, Denim, and the Politics of Dress', 2013)",
+      "url": "https://daily.jstor.org/why-black-women-activists-started-wearing-denim/"
+    },
+    {
+      "key": "heddels-stripes",
+      "kind": "writeup",
+      "title": "Wabash, Hickory, and Liberty Oh My: A Guide to Workwear Stripes (Heddels)",
+      "url": "https://www.heddels.com/?p=117651"
+    },
+    {
+      "key": "udiscover-dexys",
+      "kind": "writeup",
+      "title": "'Come On Eileen': The Story Behind Dexys Midnight Runners' Biggest Hit (uDiscover Music)",
+      "url": "https://www.udiscovermusic.com/stories/come-on-eileen-dexy-midnight-runners-song"
+    },
+    {
+      "key": "highsnobiety-90s",
+      "kind": "writeup",
+      "title": "90s Hip-Hop Fashion (Highsnobiety)",
+      "url": "https://www.highsnobiety.com/p/90s-hip-hop-fashion/"
+    },
+    {
+      "key": "complex-overalls",
+      "kind": "writeup",
+      "title": "How to Wear Overalls: A Helpful Guide (Complex)",
+      "url": "https://www.complex.com/style/a/gregory-babcock/how-to-wear-overalls-men"
+    },
+    {
+      "key": "heddels-chore",
+      "kind": "writeup",
+      "title": "History of the Chore Coat: Outerwear That's Put to Task (Heddels)",
+      "url": "https://www.heddels.com/?p=120382"
+    },
+    {
+      "key": "all-hands-1944",
+      "kind": "archive",
+      "title": "'How to Beat Old Man Winter', All Hands 322 (January 1944), reprinted in Cold Weather / Foul Weather Wear (Navy Department Library)",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/uniforms-usnavy/cold-weather-foul-weather-wear.html"
+    },
+    {
+      "key": "vd-1930s-workwear",
+      "kind": "writeup",
+      "title": "1930s Men's Workwear (Vintage Dancer)",
+      "url": "https://vintagedancer.com/1930s/1930s-mens-workwear/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In 1856 a Boston catalogue offered waterproofed overalls to meat packers, butchers and fishermen. It is the earliest firm record, though probably not the first pair made.[^hemken-1993] The idea was simple: loose trousers with an apron-like bib, pulled on over a man's ordinary clothes so they took the dirt instead.[^hemken-1993] Early ads sold them on saving your good clothes and cutting the laundry.[^hemken-1993][^wiki-overalls]\n\nRailroads built the big makers. Hamilton Carhartt turned his Detroit business over to work clothes in 1889, making duck and denim overalls for railroad men,[^encyclopedia-carhartt] and the firm that became OshKosh B'Gosh started in 1895 with hickory-stripe workwear for railroad workers and farmers.[^oshkosh-history] By the 1930s bibs were the everyday clothes of farmers, miners, loggers and railroad workers, especially in the South and Midwest.[^hemken-1993][^wiki-overalls]\n\nThen they began to mean something. In 1920 Overalls Clubs wore them to protest the price of clothes.[^gotham-1920][^wiki-overalls] In the 1960s SNCC field workers in the rural South took up the sharecroppers' denim as their uniform.[^jstor-daily-sncc][^seamwork-history] By the 1990s, worn baggy with one strap down, they were a defining look of hip-hop.[^highsnobiety-90s][^complex-overalls] Farm and building crews still buy them in brown duck, and designers still send them down the runway.[^encyclopedia-carhartt][^complex-overalls][^wiki-overalls]",
+    "fit": "Buy your real waist size or one up, not three. Set the straps so the bib's top edge sits at mid-chest; a bib hanging at the navel is the most common mistake and makes them look borrowed. The seat and thigh should hang free, and the leg should drop straight to the boot with a small break or one turn-up. The look is a single loose column from chest to shoe.\n\nSlimmer is fine if the leg stays straight; a taper to the ankle makes them look like a romper. A wide leg cropped just above the ankle also works, but only over a heavy boot or a thick-soled shoe that can hold up that much cloth.",
+    "wearing": "Pick brown duck or hickory stripe. Both look like real work clothes and age better than light stonewash, which looks like a 1990s throwback. Underneath, one plain layer: a [[pocket-tee]], a [[henley]], a [[waffle-thermal]], or a chambray shirt like the [[us-navy-chambray-shirt]]. A [[flannel-shirt]] is good in autumn. Keep it trim; a bulky top under the bib bunches at the sides. Over the top, a [[chore-coat]] or [[barn-jacket]]. On the feet, a [[moc-toe-work-boot]] or [[logger-boot]]; a [[canvas-high-top]] makes them lighter and younger.\n\nThe overalls are already the loudest thing you can wear, so don't stack more workwear props on top, like a bandana with flannel, a chore coat and work boots. Wear both straps up; one hanging is a 90s reference and only works if you mean it. Don't try to smarten them. A blazer, dress shirt or loafers fight the bib and lose; a clean [[brooks-brothers-ocbd]] is as far up as they go.",
+    "keep": [
+      "The bib and two shoulder straps; without them they are just work trousers.",
+      "Strap ends you can adjust, usually buckles hooking onto buttons on the bib.",
+      "Side button openings at the hips and no belt.",
+      "A bib pocket.",
+      "A loose, full-length leg, straight or wide."
+    ],
+    "fine_to_change": [
+      "Cloth and colour: corduroy, moleskin, black or washed denim all work; brown duck and hickory stripe are the best place to start.",
+      "A zip fly instead of buttons.",
+      "Dropping the rule pocket and hammer loop.",
+      "Any back: plain low-back, X or Y straps, or a vest-back.",
+      "Double knees.",
+      "A slimmer straight leg, or a wide leg cropped above the ankle."
+    ],
+    "no_longer": [
+      "Add sleeves and a full front zip and it is a pair of [[coveralls]].",
+      "Drop the bib and straps for a waistband with belt loops and it is [[painter-pants]] or [[carhartt-b01-double-knee]] trousers.",
+      "Taper the leg tight to the ankle and the single loose column from chest to shoe is gone."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Bib Overalls",
+      "card_line": "Loose work trousers with a chest bib and two shoulder straps.",
+      "hero_mode": "rings",
+      "origin_short": "No single inventor: loose trousers with an apron-like bib, worn over a man's clothes to take the dirt. The earliest firm record is an 1856 Boston catalogue, probably not the first.",
+      "wear_short": "Your real waist size or one up, in brown duck, hickory stripe or rigid dark denim, with one plain shirt underneath and boots below. Nothing smart rescues them.",
+      "formality_note": "The most dressed-down trousers there are, smartest with a clean OCBD.",
+      "weather_note": "Alone from about 50 to 78°F; long johns underneath to the mid-30s.",
+      "third_fact_value": "Straight or wide",
+      "third_fact_note": "One loose column from chest to shoe; never tapered to the ankle.",
+      "era_note": "A Boston catalogue sold them in 1856. Carhartt and others make them.",
+      "fit_rule": "Your real waist size or one up; bib at mid-chest, leg dropping straight to the boot.",
+      "wearing_rule": "Brown duck or hickory stripe, one plain trim layer underneath, boots below, both straps up.",
+      "buying_rule": "Without the bib and adjustable straps they're work trousers; hip buttons and a full leg matter too.",
+      "signature": "**Bib and shoulder straps** over loose, full-length work trousers.",
+      "anatomy": [
+        {
+          "component_id": "bib-and-brace",
+          "label": "Bib and shoulder straps",
+          "note": "Set the straps so the bib's top edge sits at mid-chest, not at the navel."
+        },
+        {
+          "component_id": "overall-buckles",
+          "label": "Strap buckles",
+          "note": "Metal buckles hook onto buttons on the bib, so the straps adjust."
+        },
+        {
+          "component_id": "bib-pocket",
+          "label": "Bib pocket",
+          "note": "For a watch, pencil or notebook."
+        },
+        {
+          "component_id": "side-button-opening",
+          "label": "Hip button openings",
+          "note": "Buttoned openings at each hip, and no belt."
+        },
+        {
+          "component_id": "rule-pocket",
+          "label": "Rule pocket",
+          "note": "A narrow tool pocket on the leg. Fine to drop."
+        },
+        {
+          "component_id": "hammer-loop",
+          "label": "Hammer loop",
+          "note": "Holds a hammer on the leg; dropping it is fine."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Bib top at mid-chest",
+          "component_id": "bib-and-brace"
+        },
+        {
+          "label": "Seat and thigh hang free",
+          "at": {
+            "view": 0,
+            "point": [
+              340,
+              660
+            ]
+          }
+        },
+        {
+          "label": "Small break or one turn-up",
+          "component_id": "plain-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "One plain, trim layer: a [[pocket-tee]], [[henley]], [[waffle-thermal]] or [[us-navy-chambray-shirt]]; a [[flannel-shirt]] in autumn. A [[chore-coat]] or [[barn-jacket]] over it.",
+          "avoid": "A bulky top that bunches under the bib; a blazer or dress shirt, which fight the bib and lose."
+        },
+        {
+          "slot": "Shoes",
+          "works": "A [[moc-toe-work-boot]] or [[logger-boot]]; a [[canvas-high-top]] makes them lighter and younger.",
+          "avoid": "Loafers."
+        },
+        {
+          "slot": "Length & break",
+          "works": "Straight to the boot with a small break or one turn-up; a wide leg cropped above the ankle over heavy boots.",
+          "avoid": "A taper to the ankle, which makes them look like a romper."
+        },
+        {
+          "slot": "Colour",
+          "works": "Brown duck or hickory stripe first; both look like real work clothes and age better.",
+          "avoid": "Light stonewash, which looks like a 1990s throwback."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "Both straps up, set so the bib sits at mid-chest.",
+          "avoid": "One strap hanging: a 90s reference that only works if you mean it."
+        },
+        {
+          "slot": "Workwear props",
+          "works": "Let the overalls be the loudest thing; keep the rest plain.",
+          "avoid": "Overalls, flannel, chore coat, bandana and work boots all at once."
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "chore-coat",
+        "moc-toe-work-boot"
+      ],
+      "variants_tell": "Railroad pairs are hickory stripe, work pairs often brown duck, and backs run low, high or vest-shaped.",
+      "timeline_origin": {
+        "who": "Boston catalogue",
+        "short": "Waterproofed overalls for meat packers, butchers and fishermen: the earliest firm record, probably not the first."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Set the bib at mid-chest, never down at the navel."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

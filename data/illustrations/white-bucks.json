@@ -1,0 +1,526 @@
+{
+  "garment_id": "white-bucks",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: plain-toe derby, open lacing with 4-5 eyelets, goodyear-welted rubber sole and heel, no trims (red sole colour not shown in line art)",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          62,
+          354,
+          630,
+          689
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          671,
+          106,
+          905,
+          894
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "matte off-white napped buckskin leather across the entire upper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              455,
+              465,
+              595,
+              585
+            ],
+            "marker": [
+              525,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              434,
+              428,
+              616,
+              622
+            ],
+            "crop_garment": 0.974
+          }
+        ]
+      },
+      {
+        "id": "brick-rubber-sole",
+        "kind": "sole",
+        "label": "Brick-red rubber sole",
+        "visible": true,
+        "status": "local",
+        "reason": "flat brick-red rubber sole with matching heel block and stitched welt",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              435,
+              572,
+              624,
+              676
+            ],
+            "marker": [
+              540,
+              628
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              72,
+              568,
+              620,
+              675
+            ],
+            "refined": true,
+            "crop": [
+              425,
+              513,
+              634,
+              735
+            ],
+            "crop_garment": 0.634
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              710,
+              114,
+              842,
+              175
+            ],
+            "marker": [
+              775,
+              128
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              681,
+              119,
+              894,
+              880
+            ],
+            "refined": true,
+            "crop": [
+              696,
+              83,
+              856,
+              253
+            ],
+            "crop_garment": 0.618
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded toe with no toe cap, seam or broguing",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              86,
+              474,
+              285,
+              630
+            ],
+            "marker": [
+              178,
+              555
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              76,
+              435,
+              295,
+              669
+            ],
+            "crop_garment": 0.634
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              694,
+              137,
+              880,
+              415
+            ],
+            "marker": [
+              785,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              643,
+              122,
+              931,
+              430
+            ],
+            "crop_garment": 0.598
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "derby eyelet flaps stitched on top of the vamp with open front gap",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              278,
+              372,
+              402,
+              510
+            ],
+            "marker": [
+              330,
+              445
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              272,
+              369,
+              422,
+              549
+            ],
+            "refined": true,
+            "crop": [
+              256,
+              351,
+              424,
+              531
+            ],
+            "crop_garment": 0.664
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              710,
+              408,
+              852,
+              560
+            ],
+            "marker": [
+              780,
+              465
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              702,
+              394,
+              862,
+              560
+            ],
+            "refined": true,
+            "crop": [
+              688,
+              385,
+              874,
+              583
+            ],
+            "crop_garment": 0.946
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "saddle-shoe",
+        "tells": [
+          {
+            "feature": "Derby quarters curving to the sole with no saddle strap across the middle",
+            "component_id": "open-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              272,
+              369,
+              452,
+              595
+            ],
+            "marker": [
+              385,
+              505
+            ],
+            "crop": [
+              224,
+              335,
+              500,
+              629
+            ],
+            "crop_garment": 0.693
+          },
+          {
+            "feature": "Plain toe with no toe cap",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              694,
+              137,
+              880,
+              415
+            ],
+            "marker": [
+              785,
+              270
+            ],
+            "crop": [
+              643,
+              122,
+              931,
+              430
+            ],
+            "crop_garment": 0.598,
+            "crop_shared_with": [
+              "spectator-shoe/Plain unbrogued toe with no toe cap"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "spectator-shoe",
+        "tells": [
+          {
+            "feature": "Plain unbrogued toe with no toe cap",
+            "component_id": "plain-toe",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              694,
+              137,
+              880,
+              415
+            ],
+            "marker": [
+              785,
+              270
+            ],
+            "crop": [
+              643,
+              122,
+              931,
+              430
+            ],
+            "crop_garment": 0.598,
+            "crop_shared_with": [
+              "saddle-shoe/Plain toe with no toe cap"
+            ]
+          },
+          {
+            "feature": "Unbrogued heel with no separate stitched heel counter panel",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              455,
+              413,
+              617,
+              595
+            ],
+            "marker": [
+              550,
+              520
+            ],
+            "crop": [
+              425,
+              386,
+              647,
+              622
+            ],
+            "crop_garment": 0.71
+          }
+        ]
+      },
+      {
+        "garment_id": "court-sneaker",
+        "tells": [
+          {
+            "feature": "Welted flat rubber sole with separate heel rather than a thick cupsole",
+            "component_id": "brick-rubber-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              72,
+              568,
+              620,
+              675
+            ],
+            "marker": [
+              540,
+              628
+            ],
+            "crop": [
+              326,
+              482,
+              587,
+              761
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "plimsoll/Substantial welted rubber sole with distinct heel rather than a thin flat sole"
+            ]
+          },
+          {
+            "feature": "Thin unpadded dress-shoe collar rather than a padded collar",
+            "component_id": null,
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              410,
+              600,
+              470
+            ],
+            "marker": [
+              500,
+              450
+            ],
+            "crop": [
+              427,
+              362,
+              587,
+              533
+            ],
+            "crop_garment": 0.615
+          },
+          {
+            "feature": "Plain-toe derby lace-up construction",
+            "component_id": "open-lacing",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              702,
+              394,
+              862,
+              560
+            ],
+            "marker": [
+              780,
+              465
+            ],
+            "crop": [
+              678,
+              366,
+              886,
+              588
+            ],
+            "crop_garment": 0.904
+          }
+        ]
+      },
+      {
+        "garment_id": "plimsoll",
+        "tells": [
+          {
+            "feature": "Substantial welted rubber sole with distinct heel rather than a thin flat sole",
+            "component_id": "brick-rubber-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              72,
+              568,
+              620,
+              675
+            ],
+            "marker": [
+              540,
+              628
+            ],
+            "crop": [
+              326,
+              482,
+              587,
+              761
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "court-sneaker/Welted flat rubber sole with separate heel rather than a thick cupsole"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 54.9,
+      "usage": {
+        "prompt": 4111,
+        "output": 1009,
+        "thinking": 7108
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole upper (vamp, quarters, eyelet tabs, tongue) one colour all over: off-white buckskin suede with a soft nap, not bright optic white, slightly scuffed rather than chalk-clean. Laces white. The thin flat sole and heel brick-red rubber, so a red edge shows all round in the side view. Inside the shoe opening: neutral, as drawn.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "A plain-toe derby in white buckskin or suede on a brick-red rubber sole."
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "One colour all over, off-white rather than bright white."
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "A thin, flat brick-red rubber sole."
+      },
+      {
+        "field": "origin.text",
+        "quote": "'white buckskin shoes had thick red rubber soles and wide white laces'"
+      }
+    ]
+  }
+}

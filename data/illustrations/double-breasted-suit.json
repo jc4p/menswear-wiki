@@ -1,0 +1,751 @@
+{
+  "garment_id": "double-breasted-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw only the jacket, no trousers: jacket front view and jacket back view side by side. Classic 6x2 double-breasted: six buttons in two parallel vertical columns of three, the lower two rows fastening; wide peak lapels; welt breast pocket; flap hip pockets; front darts; four buttons at each cuff; side vents at the back hem, centre-back seam.",
+  "edits": [
+    "In the front view, the lowest position of the viewer's-left button column has only a buttonhole: draw a button there so both columns have three buttons, six in total. In the back view, remove the two small vertical rectangles at the side seams near the waist."
+  ],
+  "status": "approved",
+  "notes": "redo as jacket only, 6x2. checked: peak lapels, six buttons in 2 columns (lower two rows fastening), welt breast, 2 flap pockets, darts, 4 cuff buttons, side vents, CB seam. Edit added missing 6th button and removed invented tabs on the back side seams. Small step at the front hem underlap is a harmless artifact.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9966
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          49,
+          48,
+          488,
+          952
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          512,
+          48,
+          950,
+          951
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide overlapping front with six buttons in two parallel columns of three.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              425,
+              335,
+              936
+            ],
+            "marker": [
+              270,
+              576
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              102,
+              444,
+              445,
+              932
+            ],
+            "crop_garment": 0.918
+          }
+        ]
+      },
+      {
+        "id": "jigger-button",
+        "kind": "closure",
+        "label": "Jigger button",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Internal button hidden behind the overlapping front.",
+        "placements": []
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide lapels sweeping up to pointed peaks toward the shoulders.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              224,
+              158,
+              365,
+              572
+            ],
+            "marker": [
+              315,
+              260
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              225,
+              158,
+              366,
+              568
+            ],
+            "refined": true,
+            "crop": [
+              112,
+              104,
+              479,
+              626
+            ],
+            "crop_garment": 0.854
+          }
+        ]
+      },
+      {
+        "id": "notch-lapels",
+        "kind": "lapel",
+        "label": "Notched lapels",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Jacket has peak lapels rather than notched lapels.",
+        "placements": []
+      },
+      {
+        "id": "flap-pockets",
+        "kind": "pocket",
+        "label": "Flap pockets",
+        "visible": true,
+        "status": "local",
+        "reason": "Two horizontal hip pockets covered by rectangular flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              328,
+              656,
+              396,
+              727
+            ],
+            "marker": [
+              362,
+              692
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              282,
+              578,
+              442,
+              805
+            ],
+            "crop_garment": 0.918
+          }
+        ]
+      },
+      {
+        "id": "jetted-pockets",
+        "kind": "pocket",
+        "label": "Jetted pockets",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Hip pockets have flaps rather than plain jetted openings.",
+        "placements": []
+      },
+      {
+        "id": "welt-breast-pocket",
+        "kind": "pocket",
+        "label": "Welt breast pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Straight stitched welt pocket on the wearer's left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              314,
+              325,
+              377,
+              373
+            ],
+            "marker": [
+              345,
+              349
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              266,
+              235,
+              426,
+              463
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "side-vents",
+        "kind": "vent",
+        "label": "Side vents",
+        "visible": true,
+        "status": "local",
+        "reason": "Two vertical vent slits at the lower side-back seams.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              825,
+              740,
+              855,
+              928
+            ],
+            "marker": [
+              839,
+              855
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              760,
+              720,
+              920,
+              948
+            ],
+            "crop_garment": 0.789
+          }
+        ]
+      },
+      {
+        "id": "ventless-back",
+        "kind": "vent",
+        "label": "Ventless back",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Back hem shows two side vents rather than an unbroken hem.",
+        "placements": []
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Centre-back seam is closed to the hem with side vents instead.",
+        "placements": []
+      },
+      {
+        "id": "padded-shoulder",
+        "kind": "shoulder",
+        "label": "Padded shoulder",
+        "visible": true,
+        "status": "local",
+        "reason": "Clean, straight, slightly squared tailored shoulder line.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              335,
+              110,
+              424,
+              225
+            ],
+            "marker": [
+              385,
+              165
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              294,
+              63,
+              454,
+              290
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              792,
+              114,
+              886,
+              225
+            ],
+            "marker": [
+              845,
+              165
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              754,
+              57,
+              914,
+              285
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      },
+      {
+        "id": "roped-shoulder",
+        "kind": "shoulder",
+        "label": "Roped shoulder",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Smooth sleevehead with no raised roped ridge.",
+        "placements": []
+      },
+      {
+        "id": "natural-shoulder",
+        "kind": "shoulder",
+        "label": "Natural shoulder",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Shoulders are straight and structured rather than soft and sloping.",
+        "placements": []
+      },
+      {
+        "id": "full-canvas",
+        "kind": "construction",
+        "label": "Full canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell full-canvas / fused-construction / half-canvas apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              260,
+              218,
+              425
+            ],
+            "marker": [
+              178,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              100,
+              229,
+              260,
+              456
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "half-canvas",
+              "fused-construction"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "fused-construction",
+          "half-canvas"
+        ]
+      },
+      {
+        "id": "half-canvas",
+        "kind": "construction",
+        "label": "Half canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell full-canvas / fused-construction / half-canvas apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              260,
+              218,
+              425
+            ],
+            "marker": [
+              178,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              100,
+              229,
+              260,
+              456
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "full-canvas",
+              "fused-construction"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "full-canvas",
+          "fused-construction"
+        ]
+      },
+      {
+        "id": "fused-construction",
+        "kind": "construction",
+        "label": "Fused construction",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell full-canvas / fused-construction / half-canvas apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              260,
+              218,
+              425
+            ],
+            "marker": [
+              178,
+              345
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              100,
+              229,
+              260,
+              456
+            ],
+            "crop_garment": 0.993,
+            "crop_shared_with": [
+              "full-canvas",
+              "half-canvas"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "full-canvas",
+          "half-canvas"
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              745,
+              365,
+              885
+            ],
+            "marker": [
+              300,
+              815
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              221,
+              699,
+              384,
+              931
+            ],
+            "crop_garment": 0.995,
+            "crop_shared_with": [
+              "wool-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-flannel"
+        ]
+      },
+      {
+        "id": "wool-flannel",
+        "kind": "fabric",
+        "label": "Wool flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell wool-flannel / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              745,
+              365,
+              885
+            ],
+            "marker": [
+              300,
+              815
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              221,
+              699,
+              384,
+              931
+            ],
+            "crop_garment": 0.995,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "pinstripe",
+        "kind": "pattern",
+        "label": "Pinstripe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Solid plain cloth with no pinstripes drawn.",
+        "placements": []
+      },
+      {
+        "id": "chalk-stripe",
+        "kind": "pattern",
+        "label": "Chalk stripe / pinstripe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Solid plain cloth with no chalk stripes drawn.",
+        "placements": []
+      },
+      {
+        "id": "darted-front",
+        "kind": "detail",
+        "label": "Darted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Two vertical front darts extending from chest level to the hip pockets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              184,
+              428,
+              204,
+              666
+            ],
+            "marker": [
+              195,
+              545
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              114,
+              431,
+              274,
+              659
+            ],
+            "crop_garment": 0.952
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "drape-suit",
+        "tells": [
+          {
+            "feature": "Moderately proportioned shoulders rather than broad drape shoulders",
+            "component_id": "padded-shoulder",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              335,
+              110,
+              424,
+              225
+            ],
+            "marker": [
+              385,
+              165
+            ],
+            "crop": [
+              294,
+              63,
+              454,
+              290
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "feature": "Flat, smooth chest without extra drape fullness",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              260,
+              218,
+              425
+            ],
+            "marker": [
+              178,
+              345
+            ],
+            "crop": [
+              100,
+              229,
+              260,
+              456
+            ],
+            "crop_garment": 0.993
+          },
+          {
+            "feature": "Smooth upper back across shoulder blades without extra drape fullness",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              610,
+              175,
+              852,
+              360
+            ],
+            "marker": [
+              680,
+              265
+            ],
+            "crop": [
+              574,
+              50,
+              888,
+              497
+            ],
+            "crop_garment": 0.843
+          }
+        ]
+      },
+      {
+        "garment_id": "navy-blazer",
+        "tells": []
+      },
+      {
+        "garment_id": "dinner-jacket",
+        "tells": [
+          {
+            "feature": "Plain cloth peak lapels with edge stitching rather than silk-faced lapels",
+            "component_id": "peak-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              225,
+              158,
+              366,
+              568
+            ],
+            "marker": [
+              315,
+              260
+            ],
+            "crop": [
+              112,
+              102,
+              479,
+              624
+            ],
+            "crop_garment": 0.853
+          },
+          {
+            "feature": "Ordinary rimmed four-hole suit buttons rather than smooth silk-covered buttons",
+            "component_id": "double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              291,
+              560,
+              313,
+              592
+            ],
+            "marker": [
+              302,
+              576
+            ],
+            "crop": [
+              222,
+              462,
+              382,
+              690
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 102.0,
+      "usage": {
+        "prompt": 4803,
+        "output": 1435,
+        "thinking": 14210
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Plain navy worsted jacket throughout: body, sleeves, peak lapels, collar, flap pockets and back, no stripe. All front and cuff buttons horn in a dark tone that sinks into the navy cloth.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a navy or mid-grey worsted 6x2, plain or with a chalk stripe"
+      },
+      {
+        "field": "summary",
+        "quote": "in navy or grey worsted"
+      },
+      {
+        "field": "editorial.keep[3]",
+        "quote": "Buttons in horn or a dark tone that sinks into the cloth."
+      }
+    ]
+  }
+}

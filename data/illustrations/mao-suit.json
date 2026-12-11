@@ -1,0 +1,524 @@
+{
+  "garment_id": "mao-suit",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw only the jacket, front view and back view side by side, no trousers. Draw the classic Zhongshan version: five buttons up the centre front, a small turn-down collar on a band closed at the throat, two flap patch breast pockets with a buttoned flap, two larger lower bellows pockets with buttoned flaps, vertical front darts from chest to lower pockets, three buttons at each cuff, plain back with no vent.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: jacket only; 5 CF buttons; small turn-down collar closed at throat; 2 flap patch breast pockets + 2 lower bellows flap pockets, buttoned flaps; front darts; 3 cuff buttons; no vent.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          48,
+          63,
+          480,
+          938
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          522,
+          63,
+          949,
+          934
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "turn-down-band-collar",
+        "kind": "collar",
+        "label": "Closed turn-down collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Small fold-down collar on a band closing at the throat, shown front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              78,
+              326,
+              238
+            ],
+            "marker": [
+              230,
+              165
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              202,
+              77,
+              326,
+              239
+            ],
+            "refined": true,
+            "crop": [
+              183,
+              43,
+              345,
+              273
+            ],
+            "crop_garment": 0.738
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              673,
+              78,
+              797,
+              145
+            ],
+            "marker": [
+              735,
+              110
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              674,
+              77,
+              797,
+              144
+            ],
+            "refined": true,
+            "crop": [
+              655,
+              10,
+              815,
+              238
+            ],
+            "crop_garment": 0.593,
+            "primary_reason": "anatomy close-up distinct from button-front, flap-patch-pocket, bellows-flap-pocket, collar-throat-hook, sleeve-buttons"
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Five-button center-front placket running from throat to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              209,
+              280,
+              921
+            ],
+            "marker": [
+              264,
+              458
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              185,
+              417,
+              345,
+              645
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of chest patch pockets with pointed buttoned flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              331,
+              366,
+              480
+            ],
+            "marker": [
+              330,
+              415
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              250,
+              292,
+              410,
+              519
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "bellows-flap-pocket",
+        "kind": "pocket",
+        "label": "Bellows flap pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of larger lower hip pockets with side gussets and buttoned flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              652,
+              394,
+              867
+            ],
+            "marker": [
+              352,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              253,
+              620,
+              449,
+              899
+            ],
+            "crop_garment": 0.916
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-twill / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              225,
+              218,
+              315
+            ],
+            "marker": [
+              185,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              105,
+              156,
+              265,
+              384
+            ],
+            "crop_garment": 0.929,
+            "crop_shared_with": [
+              "cotton-twill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-twill"
+        ]
+      },
+      {
+        "id": "cotton-twill",
+        "kind": "fabric",
+        "label": "Cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-twill / worsted-wool apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              152,
+              225,
+              218,
+              315
+            ],
+            "marker": [
+              185,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              105,
+              156,
+              265,
+              384
+            ],
+            "crop_garment": 0.929,
+            "crop_shared_with": [
+              "worsted-wool"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "worsted-wool"
+        ]
+      },
+      {
+        "id": "collar-throat-hook",
+        "kind": "detail",
+        "label": "Collar throat hook",
+        "visible": true,
+        "status": "local",
+        "reason": "Small hook-and-eye closure drawn on the collar band above the top button",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              253,
+              183,
+              275,
+              212
+            ],
+            "marker": [
+              264,
+              198
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              256,
+              185,
+              272,
+              211
+            ],
+            "refined": true,
+            "crop": [
+              184,
+              84,
+              344,
+              311
+            ],
+            "crop_garment": 0.912
+          }
+        ]
+      },
+      {
+        "id": "darted-front",
+        "kind": "detail",
+        "label": "Darted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of vertical front waist darts running between chest and hip pockets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              483,
+              207,
+              658
+            ],
+            "marker": [
+              199,
+              570
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              119,
+              457,
+              279,
+              684
+            ],
+            "crop_garment": 0.954
+          }
+        ]
+      },
+      {
+        "id": "sleeve-buttons",
+        "kind": "cuff",
+        "label": "Sleeve buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Row of three cuff buttons at each sleeve end, seen face-on from back and in profile from front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              463,
+              760,
+              473,
+              829
+            ],
+            "marker": [
+              468,
+              795
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              351,
+              681,
+              511,
+              908
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              909,
+              766,
+              929,
+              833
+            ],
+            "marker": [
+              918,
+              798
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              821,
+              675,
+              981,
+              903
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "nehru-jacket",
+        "tells": [
+          {
+            "feature": "Small folded-down collar on a band closed at the throat",
+            "component_id": "turn-down-band-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              202,
+              77,
+              326,
+              239
+            ],
+            "marker": [
+              230,
+              165
+            ],
+            "crop": [
+              183,
+              43,
+              345,
+              273
+            ],
+            "crop_garment": 0.738
+          },
+          {
+            "feature": "Chest patch pocket with pointed buttoned flap",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              293,
+              331,
+              366,
+              480
+            ],
+            "marker": [
+              330,
+              415
+            ],
+            "crop": [
+              250,
+              292,
+              410,
+              519
+            ],
+            "crop_garment": 0.999
+          },
+          {
+            "feature": "Lower buttoned-flap bellows patch pocket",
+            "component_id": "bellows-flap-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              652,
+              394,
+              867
+            ],
+            "marker": [
+              352,
+              765
+            ],
+            "crop": [
+              253,
+              620,
+              449,
+              899
+            ],
+            "crop_garment": 0.916
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 47.8,
+      "usage": {
+        "prompt": 4301,
+        "output": 1225,
+        "thinking": 6204
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy worsted jacket throughout: body, turn-down collar and band, four flapped patch pockets, sleeves and back, plain. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "As a suit, start with navy or charcoal worsted and wear it buttoned to the top."
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Navy, charcoal and olive are the safest"
+      }
+    ]
+  }
+}

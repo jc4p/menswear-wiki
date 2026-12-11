@@ -1,0 +1,837 @@
+{
+  "garment_id": "bdu-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: button fly, slant pockets, 2 bellowed flapped cargo pockets, 2 button-flap back pockets, belt loops + side adjuster buckles, double knee, reinforced seat, ankle drawcords, straight leg.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9964
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          125,
+          50,
+          457,
+          985
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          543,
+          49,
+          875,
+          985
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Top waist button and stitched fly placket on front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              288,
+              96,
+              317,
+              272
+            ],
+            "marker": [
+              302,
+              185
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              222,
+              100,
+              382,
+              270
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled front side pocket openings on both hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              151,
+              113,
+              199,
+              248
+            ],
+            "marker": [
+              174,
+              178
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              95,
+              95,
+              255,
+              266
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      },
+      {
+        "id": "cargo-pocket",
+        "kind": "pocket",
+        "label": "Cargo pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Large bellowed thigh pockets with rectangular flaps on both legs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              312,
+              207,
+              505
+            ],
+            "marker": [
+              172,
+              418
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              83,
+              314,
+              262,
+              505
+            ],
+            "crop_garment": 0.679
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              555,
+              312,
+              621,
+              505
+            ],
+            "marker": [
+              588,
+              418
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              502,
+              318,
+              674,
+              501
+            ],
+            "crop_garment": 0.673
+          }
+        ]
+      },
+      {
+        "id": "button-flap-back-pocket",
+        "kind": "pocket",
+        "label": "Button-flap back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two back pockets closed with rectangular buttoned flaps",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              589,
+              156,
+              677,
+              205
+            ],
+            "marker": [
+              633,
+              182
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              553,
+              95,
+              713,
+              266
+            ],
+            "crop_garment": 0.884
+          }
+        ]
+      },
+      {
+        "id": "nyco-twill",
+        "kind": "fabric",
+        "label": "Nylon-cotton twill",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-ripstop / nyco-twill apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              326,
+              185,
+              415,
+              295
+            ],
+            "marker": [
+              370,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              290,
+              155,
+              450,
+              325
+            ],
+            "crop_garment": 0.9,
+            "crop_shared_with": [
+              "cotton-ripstop"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-ripstop"
+        ]
+      },
+      {
+        "id": "cotton-ripstop",
+        "kind": "fabric",
+        "label": "Cotton ripstop",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-ripstop / nyco-twill apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              326,
+              185,
+              415,
+              295
+            ],
+            "marker": [
+              370,
+              240
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              290,
+              155,
+              450,
+              325
+            ],
+            "crop_garment": 0.9,
+            "crop_shared_with": [
+              "nyco-twill"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "nyco-twill"
+        ]
+      },
+      {
+        "id": "us-woodland-camo",
+        "kind": "pattern",
+        "label": "US Woodland camouflage",
+        "visible": true,
+        "status": "global",
+        "reason": "Four-colour green, brown, sand and black irregular woodland camouflage throughout",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              168,
+              278,
+              298
+            ],
+            "marker": [
+              226,
+              232
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              146,
+              148,
+              306,
+              318
+            ],
+            "crop_garment": 0.98
+          }
+        ]
+      },
+      {
+        "id": "ankle-ties",
+        "kind": "hem",
+        "label": "Ankle ties",
+        "visible": true,
+        "status": "local",
+        "reason": "Drawcord ties emerging from the outer hem of each leg",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              135,
+              929,
+              160,
+              971
+            ],
+            "marker": [
+              149,
+              950
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              104,
+              810,
+              264,
+              981
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              553,
+              929,
+              578,
+              971
+            ],
+            "marker": [
+              566,
+              950
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              522,
+              811,
+              682,
+              982
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide belt loops spaced around the front and back waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              229,
+              83,
+              243,
+              135
+            ],
+            "marker": [
+              236,
+              109
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              156,
+              22,
+              316,
+              193
+            ],
+            "crop_garment": 0.731
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              635,
+              64,
+              647,
+              117
+            ],
+            "marker": [
+              641,
+              91
+            ],
+            "primary": true,
+            "count_in_view": 5,
+            "crop": [
+              561,
+              9,
+              721,
+              179
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "Buckled waist adjuster tabs on both sides of the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              154,
+              75,
+              207,
+              107
+            ],
+            "marker": [
+              176,
+              90
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              122,
+              26,
+              282,
+              197
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              579,
+              75,
+              626,
+              99
+            ],
+            "marker": [
+              610,
+              87
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              537,
+              28,
+              697,
+              199
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Straight cut running at an even width from knee to ankle hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              668,
+              441,
+              934
+            ],
+            "marker": [
+              378,
+              800
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              230,
+              648,
+              505,
+              942
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "double-knee",
+        "kind": "detail",
+        "label": "Double knee",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched second-layer reinforcement panels across both front knees",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              458,
+              279,
+              673
+            ],
+            "marker": [
+              210,
+              565
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              79,
+              426,
+              341,
+              705
+            ],
+            "crop_garment": 0.641
+          }
+        ]
+      },
+      {
+        "id": "reinforced-seat",
+        "kind": "detail",
+        "label": "Reinforced seat",
+        "visible": true,
+        "status": "local",
+        "reason": "Oval stitched second-layer reinforcement patch over the seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              643,
+              206,
+              774,
+              444
+            ],
+            "marker": [
+              680,
+              290
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              563,
+              170,
+              854,
+              480
+            ],
+            "crop_garment": 0.969
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "jungle-fatigue-trousers",
+        "tells": [
+          {
+            "feature": "double-layer knee reinforcement patches",
+            "component_id": "double-knee",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              458,
+              279,
+              673
+            ],
+            "marker": [
+              210,
+              565
+            ],
+            "crop": [
+              79,
+              426,
+              341,
+              705
+            ],
+            "crop_garment": 0.641,
+            "crop_shared_with": [
+              "m-65-field-trousers/doubled knee reinforcement panels"
+            ]
+          },
+          {
+            "feature": "reinforced seat patch",
+            "component_id": "reinforced-seat",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              643,
+              206,
+              774,
+              444
+            ],
+            "marker": [
+              680,
+              290
+            ],
+            "crop": [
+              563,
+              170,
+              854,
+              480
+            ],
+            "crop_garment": 0.969,
+            "crop_shared_with": [
+              "m-65-field-trousers/reinforced seat patch"
+            ]
+          },
+          {
+            "feature": "buckled side adjuster straps at the waist",
+            "component_id": "side-adjusters",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              154,
+              75,
+              207,
+              107
+            ],
+            "marker": [
+              176,
+              90
+            ],
+            "crop": [
+              122,
+              26,
+              282,
+              197
+            ],
+            "crop_garment": 0.592
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-field-trousers",
+        "tells": [
+          {
+            "feature": "slimmer straight-leg cut",
+            "component_id": "straight-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              668,
+              441,
+              934
+            ],
+            "marker": [
+              378,
+              800
+            ],
+            "crop": [
+              230,
+              648,
+              505,
+              942
+            ],
+            "crop_garment": 0.581
+          },
+          {
+            "feature": "doubled knee reinforcement panels",
+            "component_id": "double-knee",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              141,
+              458,
+              279,
+              673
+            ],
+            "marker": [
+              210,
+              565
+            ],
+            "crop": [
+              79,
+              426,
+              341,
+              705
+            ],
+            "crop_garment": 0.641,
+            "crop_shared_with": [
+              "jungle-fatigue-trousers/double-layer knee reinforcement patches"
+            ]
+          },
+          {
+            "feature": "reinforced seat patch",
+            "component_id": "reinforced-seat",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              643,
+              206,
+              774,
+              444
+            ],
+            "marker": [
+              680,
+              290
+            ],
+            "crop": [
+              563,
+              170,
+              854,
+              480
+            ],
+            "crop_garment": 0.969,
+            "crop_shared_with": [
+              "jungle-fatigue-trousers/reinforced seat patch"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "baker-pants",
+        "tells": [
+          {
+            "feature": "flapped cargo pockets on both thighs",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              138,
+              312,
+              207,
+              505
+            ],
+            "marker": [
+              172,
+              418
+            ],
+            "crop": [
+              83,
+              314,
+              262,
+              505
+            ],
+            "crop_garment": 0.679
+          },
+          {
+            "feature": "slant front side pockets instead of patch pockets",
+            "component_id": "slant-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              151,
+              113,
+              199,
+              248
+            ],
+            "marker": [
+              174,
+              178
+            ],
+            "crop": [
+              95,
+              95,
+              255,
+              266
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.0,
+      "usage": {
+        "prompt": 4329,
+        "output": 1623,
+        "thinking": 7869
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "All the cloth (both legs front and back, waistband, belt loops, side adjuster tabs, cargo pockets and flaps, back pocket flaps, the doubled knee and seat patches) is matte nylon-cotton twill printed in US woodland camouflage: large irregular blobs in four colours, green, brown, sand and black. The drawing has no camo lines, so lay the blobs evenly and continuously over every cloth surface at a large, regular scale, washed and faded so the greens lean grey. Buttons, adjuster buckles and ankle drawcords as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "a roomy straight-leg six-pocket cargo pant in woodland camouflage"
+      },
+      {
+        "field": "summary",
+        "quote": "Woodland is the reason to own them"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Faded woodland is the best version."
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "a pair washed until the greens go grey looks like it has lived"
+      },
+      {
+        "field": "origin.text",
+        "quote": "printed in a new four-colour woodland pattern"
+      },
+      {
+        "field": "components.json:us-woodland-camo",
+        "quote": "Four-colour green, brown, sand and black camouflage of large irregular blobs"
+      },
+      {
+        "field": "editorial.keep[4]",
+        "quote": "A tough, matte twill or ripstop."
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "garment_id": "detroit-jacket",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:22:35+00:00",
+  "seconds": 98.2,
+  "usage": {
+    "prompt": 1136,
+    "output": 2624,
+    "thinking": 4855
+  },
+  "search_queries": [
+    "\"103828\" \"elbow gussets\" OR \"waist\" OR \"snap\" Carhartt Detroit",
+    "\"Detroit Jacket\" \"1954\" \"Dave Moore\" Carhartt",
+    "\"Carhartt\" \"Detroit Jacket\" \"2019\" OR \"2024\" \"103828\" OR \"106234\"",
+    "site:carhartt.com \"103828\" \"Detroit\"",
+    "\"103828\" \"collar\" \"matches\" OR \"matching\" OR \"contrast\" Carhartt Detroit",
+    "\"Carhartt\" \"103828\" \"2019\" redesign \"J01\" OR \"J001\""
+  ],
+  "grounded_pages": [
+    {
+      "title": "carhartt.com",
+      "url": "https://www.carhartt.com/blog-icons-re-engineered"
+    },
+    {
+      "title": "substack.com",
+      "url": "https://phoebewallhoward.substack.com/p/one-mans-vintage-carhartt-collection"
+    },
+    {
+      "title": "stridewise.com",
+      "url": "https://stridewise.com/carhartt-detroit-jacket-carl-murawski/"
+    },
+    {
+      "title": "carhartt.com",
+      "url": "https://www.carhartt.com/product/103828-BRNLREG"
+    },
+    {
+      "title": "reddit.com",
+      "url": "https://www.reddit.com/r/Carhartt/comments/xvsswm/a_question_about_the_detroit_jacket_103828/"
+    },
+    {
+      "title": "reddit.com",
+      "url": "https://www.reddit.com/r/Carhartt/comments/uxjzik/this_is_the_current_duck_detroit_jacket_on_their/"
+    },
+    {
+      "title": "reddit.com",
+      "url": "https://www.reddit.com/r/Carhartt/comments/15tc33e/better_to_buy_a_modern_detroit_or_go_vintage/"
+    }
+  ],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Carhartt's own 2024 Re-Engineered launch page and a 2025 feature interviewing Carhartt archivist Dave Moore at Dearborn headquarters both confirm the 1954 introduction. Archival reporting with Moore (Stridewise, 2024) confirms it debuted in blue denim as the 'Zipper Jacket', added a brown duck version in 1955, and was officially named the 'Detroit Jacket' in 1998 rather than 1988. Carhartt's product pages confirm the 2019 redesign (#103828) and the 2024 Re-Engineered Rugged Flex edition (#106234).",
+      "suggested_text": "Carhartt introduced the jacket in 1954 in blue denim and sold it for decades simply as the 'Zipper Jacket'. A brown duck version followed in 1955, and duck became the standard. Carhartt did not officially name it the Detroit Jacket until 1998. It has been produced continuously in various iterations ever since, including a major 2019 redesign (style #103828) and a 2024 Re-Engineered Rugged Flex version (style #106234).",
+      "evidence": [
+        {
+          "title": "Icons Re-Engineered: Legendary Styles with a Modern-Day Build | Carhartt",
+          "url": "https://www.carhartt.com/blog-icons-re-engineered",
+          "kind": "maker",
+          "says": "States the Detroit Jacket 'Originally launched in 1954' and compares the blanket-lined #103828 against the June 2024 Re-Engineered Rugged Flex #106234."
+        },
+        {
+          "title": "One man's vintage Carhartt collection helps guide what's coming next",
+          "url": "https://phoebewallhoward.substack.com/p/one-mans-vintage-carhartt-collection",
+          "kind": "writeup",
+          "says": "Profiles Carhartt archivist Dave Moore showing the Carhartt Archive's oldest Detroit Jacket, confirming it was introduced in 1954."
+        },
+        {
+          "title": "The Evolution of Carhartt's Detroit Jacket | Stridewise",
+          "url": "https://stridewise.com/carhartt-detroit-jacket-carl-murawski/",
+          "kind": "writeup",
+          "says": "Draws on an archive visit with Dave Moore to date the blue denim Zipper Jacket to 1954, the Brown Duck version to 1955, and the 'Detroit Jacket' name to 1998."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] 2019 redesign (103828, 'Iconic J01')",
+      "verdict": "contradicted",
+      "finding": "Carhartt's official specification for style #103828 confirms the longer droptail hem (27.5\" back length in Regular Medium), 12-oz ringspun cotton duck, blanket-lined body, quilted nylon sleeves, and two inside pockets, but it does not list elbow gussets (it has a pleated bi-swing back) and omits adjustable waist snaps. Carhartt's 2024 comparison page confirms #103828 retains a corduroy-trimmed collar with under-collar hood snaps, while the 2024 #106234 restores a shorter straight hem with snap-adjustable waist tabs. Enthusiast documentation confirms that the Carhartt Brown #103828 still uses a darker contrast corduroy collar and that purist complaints centered on the droptail hem, wider waist, downgraded blanket lining, and dropped waist snaps (which some third-party listings erroneously still claim).",
+      "suggested_text": "Carhartt's first major redesign of the jacket in decades, replacing the J001 and J97. It is cut longer and wider at the waist, with a dropped tail at the back and no adjustable waist snaps. Made in 12-oz ringspun cotton duck, it retains a corduroy-trimmed collar with under-collar hood snaps, a pleated bi-swing back, a blanket-lined body, quilted nylon sleeve linings for easy layering, and two inside pockets. Purists criticized the droptail hem, boxier waist without snap tabs, and thinner blanket lining.",
+      "evidence": [
+        {
+          "title": "Carhartt J01 Men's Iconic Duck Blanket Lined Detroit Jacket",
+          "url": "https://www.carhartt.com/product/103828-BRNLREG",
+          "kind": "maker",
+          "says": "Official #103828 spec lists 12-oz 100% ringspun cotton duck, droptail hem (27.5\" Regular Medium back length), blanket body lining, quilted nylon sleeves, pleated bi-swing back, snap-adjustable cuffs, and two inside pockets—with no elbow gussets or waist snaps."
+        },
+        {
+          "title": "Icons Re-Engineered: Legendary Styles with a Modern-Day Build | Carhartt",
+          "url": "https://www.carhartt.com/blog-icons-re-engineered",
+          "kind": "maker",
+          "says": "Confirms #103828 has a corduroy-trimmed collar with under-collar snaps, blanket body lining, and quilted nylon sleeves, contrasted with the 2024 #106234's shorter 25.5\" straight hem with snap-adjustable waist."
+        },
+        {
+          "title": "A question about the Detroit jacket 103828. : r/Carhartt - Reddit",
+          "url": "https://www.reddit.com/r/Carhartt/comments/xvsswm/a_question_about_the_detroit_jacket_103828/",
+          "kind": "forum",
+          "says": "Notes that although Carhartt's 2021 US and 2022 EU catalog copy erroneously mentioned 'adjustable snap side tabs', physical #103828 jackets lack waist snaps and fit wider at the waist than earlier models."
+        }
+      ]
+    }
+  ]
+}

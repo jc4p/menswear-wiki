@@ -1,0 +1,69 @@
+{
+  "garment_id": "zoot-suit-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:35:04+00:00",
+  "seconds": 63.6,
+  "usage": {
+    "prompt": 1279,
+    "output": 1846,
+    "thinking": 4706
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Museum and scholarly sources corroborate this timeline: LACMA curators date the style's urban dance-hall heyday to the 1930s and early 1940s (with their extant suit dated 1940–1942) and note that March 1942 War Production Board fabric restrictions curtailed production, while Britannica and Smithsonian Magazine confirm the mid-1930s Harlem drape-suit roots, Clyde Duncan's February 1940 Gainesville order pictured in Men's Apparel Reporter in February 1941 (reported by Meyer Berger in the June 11, 1943 New York Times), the style's fading by the 1950s, and its later theatrical, swing-revival, and Chicano afterlife.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Search for an Authentic Zoot Suit — LACMA Unframed",
+          "url": "https://unframed.lacma.org/2016/01/26/search-authentic-zoot-suit",
+          "kind": "museum",
+          "says": "Dates LACMA's authentic zoot suit (M.2011.94a-b) to 1940–1942, links the style to urban dance halls of the 1930s and early 1940s, and notes that March 1942 War Production Board restrictions limited its production."
+        },
+        {
+          "title": "Zoot suit — Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/zoot-suit",
+          "kind": "writeup",
+          "says": "Traces Harlem tailoring to the mid-to-late 1930s (citing Kathy Peiss), cites Clyde Duncan's 1940 Georgia order published in Men's Apparel Reporter in February 1941, notes March 1942 wool rationing, and places the fad's decline by the 1950s followed by theatrical and 1990s swing revivals."
+        },
+        {
+          "title": "A Brief History of the Zoot Suit — Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/arts-culture/brief-history-zoot-suit-180958507/",
+          "kind": "writeup",
+          "says": "Places the zoot suit's roots in mid-1930s Harlem dance-hall 'drape' suits, notes that the craze faded in the 1950s, and highlights its revival in Luis Valdez's 1978 Chicano play Zoot Suit and later subcultures."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "supported",
+      "finding": "Historian Kathy Peiss (Zoot Suit, 2011), LACMA curators, Britannica, and Smithsonian Magazine all agree the style had no single designer, evolving from the 1930s London drape suit among working-class Black youths and obscure tailors who often retailored oversized suits. Smithsonian Magazine confirms Harold Fox's exact quote ('It came right off the street and out of the ghetto') alongside competing origin claims, and Britannica (drawing on Meyer Berger's June 11, 1943 New York Times report) confirms Clyde Duncan's February 1940 custom order in Gainesville, Georgia as the first photographed for Men's Apparel Reporter as well as the African American rhyming-slang etymology.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Zoot Suit: The Enigmatic Career of an Extreme Style — Kathy Peiss (University of Pennsylvania Press, 2011)",
+          "url": "https://www.pennpress.org/9780812223033/zoot-suit/",
+          "kind": "book",
+          "says": "Documents how poor African American men and obscure tailors developed the 'drape shape' in Harlem before it spread nationwide and internationally."
+        },
+        {
+          "title": "A Brief History of the Zoot Suit — Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/arts-culture/brief-history-zoot-suit-180958507/",
+          "kind": "writeup",
+          "says": "Quotes Chicago clothier and bandleader Harold Fox ('It came right off the street and out of the ghetto'), notes competing claims from Chicago, Harlem, and Memphis, and explains that there was no single designer—men bought suits two sizes too large and had them retailored, with the name coming from African American slang."
+        },
+        {
+          "title": "Zoot suit — Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/zoot-suit",
+          "kind": "writeup",
+          "says": "Notes the murky, multiple origin stories—including adaptation of the London drape suit, African American rhyming slang, Harold Fox's claim, and busboy Clyde Duncan's 1940 Gainesville, Georgia custom order photographed for the February 1941 Men's Apparel Reporter."
+        }
+      ]
+    }
+  ]
+}

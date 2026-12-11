@@ -1,0 +1,599 @@
+{
+  "garment_id": "vintage-knit-polo",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove all curved wrinkle lines at the armholes and down the sides on both views. Remove the grey fill inside the neck opening (leave it white). Give the collar fine vertical knit-rib lines and one contrasting stripe near its edge, matching the striped rib on the cuffs and waistband."
+  ],
+  "status": "approved",
+  "notes": "checked: knit fold-over collar with stripe, 2-button half placket, short sleeves with striped rib armbands, striped rib waistband, no pockets; wrinkle lines and grey neck fill removed",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9978
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          44,
+          163,
+          494,
+          837
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          163,
+          955,
+          837
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "johnny-collar",
+        "kind": "collar",
+        "label": "Johnny collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "drawing shows a buttoned half-placket polo collar rather than a buttonless V-neck Johnny collar",
+        "placements": []
+      },
+      {
+        "id": "knit-collar",
+        "kind": "collar",
+        "label": "Knit polo collar",
+        "visible": true,
+        "status": "local",
+        "reason": "soft fold-over ribbed knit collar with striped edge visible on front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              197,
+              176,
+              341,
+              300
+            ],
+            "marker": [
+              222,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              196,
+              176,
+              342,
+              301
+            ],
+            "refined": true,
+            "crop": [
+              175,
+              138,
+              363,
+              338
+            ],
+            "crop_garment": 0.717
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              659,
+              176,
+              803,
+              232
+            ],
+            "marker": [
+              730,
+              202
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              657,
+              176,
+              803,
+              232
+            ],
+            "refined": true,
+            "crop": [
+              651,
+              119,
+              811,
+              289
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "half-placket",
+        "kind": "closure",
+        "label": "Half placket",
+        "visible": true,
+        "status": "local",
+        "reason": "short three-button placket opening at the center front neck",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              247,
+              265,
+              291,
+              407
+            ],
+            "marker": [
+              269,
+              328
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              244,
+              264,
+              293,
+              406
+            ],
+            "refined": true,
+            "crop": [
+              189,
+              251,
+              349,
+              421
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "fine-gauge-knit",
+        "kind": "fabric",
+        "label": "Fine-gauge knit",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell fine-gauge-knit / textured-nylon-knit apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              450,
+              340,
+              620
+            ],
+            "marker": [
+              270,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              166,
+              424,
+              374,
+              646
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "textured-nylon-knit"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "textured-nylon-knit"
+        ]
+      },
+      {
+        "id": "textured-nylon-knit",
+        "kind": "fabric",
+        "label": "Textured nylon knit",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell fine-gauge-knit / textured-nylon-knit apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              200,
+              450,
+              340,
+              620
+            ],
+            "marker": [
+              270,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              166,
+              424,
+              374,
+              646
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "fine-gauge-knit"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "fine-gauge-knit"
+        ]
+      },
+      {
+        "id": "rib-knit-armband",
+        "kind": "cuff",
+        "label": "Ribbed sleeve band",
+        "visible": true,
+        "status": "local",
+        "reason": "narrow striped rib-knit band finishing each short sleeve",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              55,
+              434,
+              137,
+              504
+            ],
+            "marker": [
+              96,
+              470
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              55,
+              433,
+              138,
+              506
+            ],
+            "refined": true,
+            "crop": [
+              24,
+              376,
+              184,
+              547
+            ],
+            "crop_garment": 0.585
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              863,
+              434,
+              945,
+              504
+            ],
+            "marker": [
+              904,
+              470
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              862,
+              433,
+              945,
+              506
+            ],
+            "refined": true,
+            "crop": [
+              816,
+              376,
+              976,
+              547
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "short sleeves finish in upper-arm bands rather than long-sleeve wrist cuffs",
+        "placements": []
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "straight stretch rib-knit band finishing the bottom hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              228,
+              772,
+              310,
+              823
+            ],
+            "marker": [
+              269,
+              799
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              142,
+              766,
+              395,
+              824
+            ],
+            "refined": true,
+            "crop": [
+              189,
+              712,
+              349,
+              883
+            ],
+            "crop_garment": 0.648
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              690,
+              772,
+              772,
+              823
+            ],
+            "marker": [
+              731,
+              799
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              604,
+              766,
+              857,
+              824
+            ],
+            "refined": true,
+            "crop": [
+              651,
+              712,
+              811,
+              883
+            ],
+            "crop_garment": 0.648
+          }
+        ]
+      },
+      {
+        "id": "striped-rib-trim",
+        "kind": "detail",
+        "label": "Striped rib trim",
+        "visible": true,
+        "status": "local",
+        "reason": "contrasting double stripes knitted into the ribbed collar, armbands, and waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              765,
+              395,
+              821
+            ],
+            "marker": [
+              355,
+              794
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "box_first_pass": [
+              142,
+              766,
+              395,
+              824
+            ],
+            "refined": true,
+            "crop": [
+              264,
+              700,
+              424,
+              871
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              605,
+              765,
+              685,
+              821
+            ],
+            "marker": [
+              645,
+              794
+            ],
+            "primary": false,
+            "count_in_view": 4,
+            "box_first_pass": [
+              604,
+              766,
+              857,
+              824
+            ],
+            "refined": true,
+            "crop": [
+              576,
+              700,
+              736,
+              871
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "lacoste-polo",
+        "tells": [
+          {
+            "feature": "larger knit collar that lies flat",
+            "component_id": "knit-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              196,
+              176,
+              342,
+              301
+            ],
+            "marker": [
+              222,
+              245
+            ],
+            "crop": [
+              174,
+              137,
+              364,
+              340
+            ],
+            "crop_garment": 0.713
+          },
+          {
+            "feature": "straight knit rib waistband at the hem instead of a tennis-tail hem",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              766,
+              395,
+              824
+            ],
+            "marker": [
+              269,
+              799
+            ],
+            "crop": [
+              189,
+              710,
+              349,
+              880
+            ],
+            "crop_garment": 0.662,
+            "crop_shared_with": [
+              "camp-collar-shirt/knit rib waistband instead of a loose hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "camp-collar-shirt",
+        "tells": [
+          {
+            "feature": "half-placket pullover opening instead of a full button front",
+            "component_id": "half-placket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              244,
+              264,
+              293,
+              406
+            ],
+            "marker": [
+              269,
+              328
+            ],
+            "crop": [
+              188,
+              250,
+              348,
+              420
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "knit rib waistband instead of a loose hem",
+            "component_id": "knit-rib-waistband",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              766,
+              395,
+              824
+            ],
+            "marker": [
+              269,
+              799
+            ],
+            "crop": [
+              189,
+              710,
+              349,
+              880
+            ],
+            "crop_garment": 0.662,
+            "crop_shared_with": [
+              "lacoste-polo/straight knit rib waistband at the hem instead of a tennis-tail hem"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 42.4,
+      "usage": {
+        "prompt": 4266,
+        "output": 1064,
+        "thinking": 5483
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy fine-gauge knit over the body and sleeves; the knit collar, sleeve bands and waistband navy as the ground. The thin stripes drawn in the collar, sleeve bands and waistband stay clearly legible as stripes: a slightly lighter value of the same navy, thin and even, never a new hue. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy, cream, chocolate brown or bottle green in fine cotton or merino"
+      },
+      {
+        "field": "editorial.fine_to_change[3]",
+        "quote": "Thin stripes, tipping or a muted jacquard."
+      }
+    ]
+  }
+}

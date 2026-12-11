@@ -1,0 +1,554 @@
+{
+  "id": "safari-jacket",
+  "name": "Safari Jacket",
+  "aka": [
+    "bush jacket",
+    "saharienne",
+    "sahariana"
+  ],
+  "category": "jacket",
+  "type": "field-jackets",
+  "lineage": [
+    "military",
+    "bush"
+  ],
+  "style_tags": [
+    "military",
+    "resort",
+    "heritage",
+    "tailored"
+  ],
+  "length": "hip",
+  "formality": 3,
+  "summary": "A light, hip-length cotton jacket cut like a long shirt, with a self-fabric belt, shoulder straps and four flapped pockets, the lower two expanding. It came out of British tropical khaki and hunting clothes. Wear it loose and long, in a dry khaki or stone cotton, over a T-shirt with pale trousers: it is the one proper jacket that works in real heat.",
+  "era": {
+    "start_year": 1860,
+    "end_year": null,
+    "text": "The earliest documented form is the Anglo-Indian hunting jacket: in The Wild Sports of India (1860) Captain Henry Shakespear describes his tail-less shooting jacket, cut about four inches below the waist with five front pockets for knife, telescope, powder flask, caps and bullets. Light khaki drill tunics with shoulder straps and pleated, flapped breast pockets were British tropical uniform by the Boer War (1899-1902), though they still had stand collars and belt hooks rather than a cloth belt. Abercrombie & Fitch supplied Theodore Roosevelt's 1909-10 African safari, but Roosevelt himself describes wearing a khaki-coloured flannel shirt and khaki trousers, not a safari jacket. The words 'safari suit' (1935) and 'safari jacket' (1938) come later. There is no single originator, and hunting outfitters still make safari jackets for actual safaris, so the end year is left open.",
+    "sources": [
+      "shakespear-1860",
+      "awm-kd-tunic",
+      "tr-center-af",
+      "roosevelt-agt",
+      "oed-safari-suit",
+      "analog-shift-safari"
+    ],
+    "confidence": "disputed",
+    "note": "1860 is Shakespear's book, the earliest first-hand description found of a short, many-pocketed hunting jacket, though it has no belt or shoulder straps. The Australian War Memorial's Boer War KD tunic has pleated breast pockets, shoulder straps and belt hooks but a stand collar and no lower bellows pockets. Theodore Roosevelt Center letters show A&F making Roosevelt's boots, leggings and tents; Analog Shift's claim that he bought clothing designed by Ben Willis is not borne out by Roosevelt's own account. The OED dates 'safari suit' to 1935 and 'safari jacket' to 1938."
+  },
+  "origin": {
+    "text": "Two lines meet in it. The British Army's khaki drill (KD) uniforms, first worn by the Corps of Guides in India in 1848 and used as combat dress from about 1900 to 1949, gave it the light khaki cotton, belt, pleated pockets and shoulder straps; by 1943 the KD shirt was being replaced by a cotton KD bush jacket. Anglo-Indian hunters had short, many-pocketed shooting jackets made for the jungle, and American outfitters later turned the same features into safari clothes: Willis & Geiger, founded in 1928, made Hemingway's bush jacket in the 1930s.",
+    "sources": [
+      "wiki-khaki-drill",
+      "shakespear-1860",
+      "analog-shift-safari",
+      "esquire-1990-wg"
+    ],
+    "confidence": "secondary",
+    "note": "Willis & Geiger's own 1990 Esquire ad says 'In the 1930's we made this jacket for Ernest Hemingway'; Analog Shift says he wore it on his 1933 safari and dates the firm to 1928."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Hunting and travel in hot, dry bush country, in India and Africa. The pale khaki blended with dust and grass, the light cotton drill or poplin stayed cool, the short skirt had no tails to catch on thorns, and the big pockets carried ammunition, a knife and small gear. Soldiers wore the same cut in desert and tropical campaigns.",
+    "sources": [
+      "shakespear-1860",
+      "wiki-khaki-drill",
+      "wiki-safari-jacket"
+    ],
+    "confidence": "secondary",
+    "note": "Shakespear (1860) gives the hunting use and pocket contents; Wikipedia's khaki drill and safari jacket articles cover the military and safari use."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 60,
+    "max_f": 90,
+    "note": "A hot-weather jacket: unlined cotton or linen worn over a T-shirt or open-necked shirt from the mid-60s into the high 80s °F. Down to about 60 °F, wear it over a long-sleeved shirt or a thin merino sweater; below that it is too thin and lets wind through."
+  },
+  "components": {
+    "collar": [
+      "convertible-collar"
+    ],
+    "closure": [
+      "button-front"
+    ],
+    "pocket": [
+      "box-pleat-flap-pocket",
+      "bellows-flap-pocket"
+    ],
+    "lining": [
+      "unlined"
+    ],
+    "fabric": [
+      "cotton-drill",
+      "cotton-poplin",
+      "cotton-gabardine",
+      "linen"
+    ],
+    "cuff": [
+      "button-cuff"
+    ],
+    "hem": [
+      "self-belt"
+    ],
+    "detail": [
+      "epaulets"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Military KD bush jacket",
+      "years": "1940s-1950s",
+      "differences": "The British Army issue version, in khaki drill for the desert and the Mediterranean or in jungle-green Aertex for the war against Japan in the Far East. The 1950-pattern Aertex bush jacket fitted badly and was disliked, and was replaced by a copy of the Gurkha regiments' jungle-green shirt.",
+      "sources": [
+        "wiki-khaki-drill"
+      ],
+      "confidence": "secondary",
+      "short_name": "KD bush jacket",
+      "swatch": []
+    },
+    {
+      "name": "Outfitter hunting jacket",
+      "years": "1930s-present",
+      "differences": "The civilian version from outfitters in cotton drill or poplin, built for actual safaris. Willis & Geiger made Hemingway's bush jacket in the 1930s and Abercrombie & Fitch advertised safari jackets in 1939.",
+      "sources": [
+        "esquire-1990-wg",
+        "wiki-safari-jacket"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Designer saharienne",
+      "years": "1967-present",
+      "differences": "Yves Saint Laurent's fashion version, in cotton gabardine, made for town rather than the bush and sold ready-to-wear from 1969. The men's Rive Gauche tunic of about 1970 kept the four pockets and belt.",
+      "sources": [
+        "musee-ysl-saharienne",
+        "met-ysl-safari-tunic"
+      ],
+      "confidence": "primary",
+      "swatch": []
+    },
+    {
+      "name": "1970s safari suit",
+      "years": "1970s-1990s",
+      "differences": "Jacket and matching trousers or shorts, often in polyester or another synthetic, worn as a lighter alternative to a lounge suit, sometimes with a shirt and tie. Popular in 1970s Australia, and office and government wear in India into the late 1990s.",
+      "sources": [
+        "wiki-safari-jacket"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1930s-1950s",
+      "scene": "Hemingway and Hollywood safari films",
+      "text": "Hemingway wore a Willis & Geiger bush jacket on his 1933 safari, the trip behind stories like 'The Snows of Kilimanjaro'. Hollywood followed, with Gregory Peck in The Snows of Kilimanjaro (1952) and Clark Gable in Mogambo (1953).",
+      "sources": [
+        "analog-shift-safari",
+        "esquire-1990-wg"
+      ],
+      "confidence": "secondary",
+      "who": "Hemingway and Hollywood",
+      "short": "Hemingway's Willis & Geiger bush jacket on his 1933 safari; then Peck and Gable on film."
+    },
+    {
+      "decades": "1960s-1970s",
+      "scene": "Yves Saint Laurent, Ted Lapidus and Paris fashion",
+      "text": "Yves Saint Laurent showed safari jackets in 1967 and his spring/summer 1968 'African' collection, inspired by Afrika Korps uniforms and European men's clothes in Africa. A one-off design for a 1968 Paris Vogue shoot made it famous. Rive Gauche sold it ready-to-wear from 1969, and a men's version appears on a dandy in Life magazine's 'Male Plumage' story of 1970. Ted Lapidus is also credited with putting the safari look into fashion.",
+      "sources": [
+        "musee-ysl-saharienne",
+        "met-ysl-safari-tunic",
+        "wiki-safari-jacket"
+      ],
+      "confidence": "primary",
+      "note": "The Musée YSL dates the first runway jackets to 1967; the Met ties the men's tunic to the spring/summer 1968 collection.",
+      "who": "Saint Laurent and Lapidus",
+      "short": "Saint Laurent showed it from 1967 and sold it ready-to-wear from 1969; Lapidus is also credited."
+    },
+    {
+      "decades": "1970s",
+      "scene": "Roger Moore's Bond and the safari suit",
+      "text": "Roger Moore's James Bond wore safari jackets in The Man with the Golden Gun (1974) and three more Bond films. The safari suit became mass 1970s menswear: in 1974 Australia's federal parliament allowed safari jackets with a shirt and tie and the Northern Territory assembly followed, and in India cheap local polyester made the safari suit standard office and government wear into the late 1990s, tied to the 'License Raj'.",
+      "sources": [
+        "analog-shift-safari",
+        "bamf-mwtgg-green",
+        "wiki-safari-jacket"
+      ],
+      "confidence": "secondary",
+      "who": "Roger Moore's Bond",
+      "short": "In Bond films from 1974; Australia's parliament allowed it; polyester safari suits became Indian office wear."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "Banana Republic's 'travel and safari' catalogs",
+      "text": "Banana Republic, then a mail-order company that called itself 'a safari clothing company', offered surplus bush jackets from 1979, Willis & Geiger-made 'Kenya Safari' jackets from 1980, and its own Ventile poplin safari line from 1984.",
+      "sources": [
+        "br-safari-archive"
+      ],
+      "confidence": "secondary",
+      "who": "Banana Republic",
+      "short": "A 'safari clothing company' selling surplus bush jackets from 1979 and its own line from 1984."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Menswear revival and the shacket",
+      "text": "After going out of style in the 1990s and 2000s, the safari jacket came back in the 2010s, with labels and retailers making it in everything from cotton drill to linen and corduroy. A pared-down cousin, the shirt-jacket or 'shacket', caught on with the hipster vintage-workwear crowd in the UK and Europe from the mid-2010s.",
+      "sources": [
+        "analog-shift-safari",
+        "wiki-safari-jacket"
+      ],
+      "confidence": "secondary",
+      "who": "Menswear revival, the shacket",
+      "short": "Back in the 2010s, from cotton drill to linen and corduroy; the plainer shacket followed."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "norfolk-jacket",
+      "relation": "sibling",
+      "note": "The British belted tweed shooting jacket, fashionable from the 1860s, made for shooting at home rather than in the tropics.",
+      "sources": [
+        "wiki-norfolk-jacket"
+      ]
+    },
+    {
+      "garment_id": "m-43-field-jacket",
+      "relation": "sibling",
+      "note": "The US Army's Second World War field jacket, which Analog:Shift points to as sharing many of the wartime bush jacket's features.",
+      "sources": [
+        "analog-shift-safari"
+      ]
+    },
+    {
+      "garment_id": "overshirt",
+      "relation": "inspired",
+      "note": "The 2010s shirt-jacket or 'shacket' is a variant of the bush jacket, some with its belt, epaulets and pocket flaps and some without.",
+      "sources": [
+        "wiki-safari-jacket"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "tassel-loafer",
+      "note": "Roger Moore's James Bond in The Man with the Golden Gun (1974) wore a green safari shirt-jacket in Bangkok with cream linen trousers and brown tasselled loafers.",
+      "sources": [
+        "bamf-mwtgg-green"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "chukka-boot",
+      "note": "A 2015 Put This On piece on safari jackets wears one with a thin T-shirt, jeans and unlined chukka boots.",
+      "sources": [
+        "putthison-safari"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "breton-shirt",
+      "note": "The same 2015 Put This On piece shows a safari jacket over a striped Breton shirt and jeans.",
+      "sources": [
+        "putthison-safari"
+      ],
+      "confidence": "anecdotal"
+    },
+    {
+      "garment_id": "khaki-drill-shorts",
+      "note": "Sporting outfitters sold the tropical kit to civilians: in 1939 Abercrombie & Fitch advertised safari jackets, shorts and trousers for sport and leisure.",
+      "sources": [
+        "wiki-safari-jacket"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "linen-trousers",
+      "note": "Roger Moore's James Bond in The Man with the Golden Gun (1974) wore his green safari shirt-jacket in Bangkok with linen trousers and leather loafers.",
+      "sources": [
+        "bamf-mwtgg-green"
+      ],
+      "confidence": "anecdotal"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "khaki-drill-bush-shirt",
+      "how_to_tell_apart": "Look at the weight and the lower pockets. The bush shirt is a shirt-weight shirt, often in Aertex. The safari jacket is sturdier cotton drill or poplin, hangs to the hip and has four pockets, the lower two big bellows pockets below a belt.",
+      "sources": [
+        "wiki-khaki-drill",
+        "wiki-safari-jacket"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Shirt-weight cloth**, often Aertex: a shirt, not a hip-length jacket."
+    },
+    {
+      "garment_id": "norfolk-jacket",
+      "how_to_tell_apart": "Look at the cloth and the front. The Norfolk is tweed with box pleats running down the front and back. The safari jacket is light cotton with epaulets and four bellows pockets, and no pleats down the body.",
+      "sources": [
+        "wiki-norfolk-jacket",
+        "wiki-safari-jacket"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Box pleats** running down the front and back, in tweed.",
+      "tell_component": "norfolk-pleats"
+    },
+    {
+      "garment_id": "overshirt",
+      "how_to_tell_apart": "Look for the belt, shoulder straps and expanding pockets. Shirt-jackets and overshirts have patch pockets and often drop the belt, epaulets and pocket flaps. A safari jacket keeps a self-belt, epaulets and four flapped bellows pockets.",
+      "sources": [
+        "wiki-safari-jacket"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Patch pockets**, and often no belt, shoulder straps or pocket flaps."
+    }
+  ],
+  "notable_makers": [
+    "Willis & Geiger",
+    "Abercrombie & Fitch",
+    "Yves Saint Laurent",
+    "Ted Lapidus",
+    "Banana Republic"
+  ],
+  "sources": [
+    {
+      "key": "wiki-safari-jacket",
+      "kind": "writeup",
+      "title": "Safari jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Safari_jacket"
+    },
+    {
+      "key": "wiki-khaki-drill",
+      "kind": "writeup",
+      "title": "Khaki drill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khaki_drill"
+    },
+    {
+      "key": "analog-shift-safari",
+      "kind": "writeup",
+      "title": "A Brief History of the Safari Jacket (Analog:Shift, Oren Hartov, 2024)",
+      "url": "https://www.analogshift.com/blogs/transmissions/safari-jacket-history"
+    },
+    {
+      "key": "musee-ysl-saharienne",
+      "kind": "museum",
+      "title": "1968: First Safari Jacket (Musée Yves Saint Laurent Paris)",
+      "url": "https://museeyslparis.com/en/biography/premiere-saharienne-pe"
+    },
+    {
+      "key": "met-ysl-safari-tunic",
+      "kind": "museum",
+      "title": "Tunic, Yves Saint Laurent Rive Gauche men's 'Safari' jacket, ca. 1970 (The Met, 2013.115a, b)",
+      "url": "https://www.metmuseum.org/art/collection/search/185045"
+    },
+    {
+      "key": "br-safari-archive",
+      "kind": "writeup",
+      "title": "Banana Republic safari jackets, 1979-1984: from surplus to Ventile poplin (Robyn Adams, Abandoned Republic archive, hosted by Banana Republic)",
+      "url": "https://bananarepublic.gap.com/static_content/onesitecategory/components/mfe/banana/ventile-poplin-safari-jacket/"
+    },
+    {
+      "key": "esquire-1990-wg",
+      "kind": "book",
+      "title": "Willis & Geiger advertisement, Esquire vol. 114 (1990), p. 101",
+      "url": "https://books.google.com/books?id=FUlXAAAAYAAJ&q=%22Willis+%26+Geiger%22+Hemingway+%22bush+jacket%22"
+    },
+    {
+      "key": "shakespear-1860",
+      "kind": "book",
+      "title": "Henry Shakespear, The Wild Sports of India (1860), p. 208",
+      "url": "https://books.google.com/books?id=vc8YAAAAYAAJ&pg=PA208"
+    },
+    {
+      "key": "awm-kd-tunic",
+      "kind": "museum",
+      "title": "Khaki drill service dress tunic: British Army, Boer War (Australian War Memorial, REL28371.001)",
+      "url": "https://collection.awm.gov.au/C397896"
+    },
+    {
+      "key": "tr-center-af",
+      "kind": "archive",
+      "title": "Abercrombie & Fitch letters to Theodore Roosevelt and William Loeb, 1908-09 (Theodore Roosevelt Center, Library of Congress Manuscript Division)",
+      "url": "https://www.theodorerooseveltcenter.org/subject/abercrombie-fitch/"
+    },
+    {
+      "key": "roosevelt-agt",
+      "kind": "book",
+      "title": "Theodore Roosevelt, African Game Trails (1910), on his own khaki flannel shirt and trousers",
+      "url": "https://books.google.com/books?id=OI6gEQAAQBAJ&pg=PT246"
+    },
+    {
+      "key": "oed-safari-suit",
+      "kind": "book",
+      "title": "'safari suit, n.' and nearby 'safari jacket, n.' (Oxford English Dictionary, revised 2011)",
+      "url": "https://www.oed.com/dictionary/safari-suit_n"
+    },
+    {
+      "key": "wiki-norfolk-jacket",
+      "kind": "writeup",
+      "title": "Norfolk jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Norfolk_jacket"
+    },
+    {
+      "key": "bamf-mwtgg-green",
+      "kind": "writeup",
+      "title": "Bond's Green Safari Jacket in The Man with the Golden Gun (BAMF Style, 2019)",
+      "url": "https://bamfstyle.com/2019/06/19/bond-mwtgg-green-safari/"
+    },
+    {
+      "key": "putthison-safari",
+      "kind": "writeup",
+      "title": "Safari Jackets for When It's Miserably Hot (Derek Guy, Put This On, 2015)",
+      "url": "https://www.putthison.com/safari-jackets-for-when-its-miserably-hot-its/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In 1860 Captain Henry Shakespear described the shooting jacket he wore in India: no tails, cut about four inches below the waist, with five front pockets for knife, telescope, powder flask, caps and bullets.[^shakespear-1860] The British Army's khaki drill supplied the rest of the look, the light khaki cotton, shoulder straps, pleated pockets and belt, and by 1943 soldiers had a cotton KD bush jacket.[^wiki-khaki-drill][^awm-kd-tunic] Nobody can claim to have invented it.[^analog-shift-safari]\n\nAmerican outfitters made it safari clothing. Willis & Geiger later advertised that it made Hemingway's bush jacket in the 1930s,[^esquire-1990-wg] and Hollywood put the look on Gregory Peck and Clark Gable.[^analog-shift-safari] Then Paris took it to town. Yves Saint Laurent showed safari jackets from 1967 and sold them ready-to-wear from 1969.[^musee-ysl-saharienne][^met-ysl-safari-tunic] Roger Moore's Bond wore them in the 1970s, and in India the polyester safari suit stayed office and government wear into the late 1990s.[^analog-shift-safari][^wiki-safari-jacket]\n\nIt faded in the 1990s and 2000s, then returned in the 2010s in cloths from cotton drill to linen and corduroy, with the plainer shirt-jacket following behind it.[^analog-shift-safari][^wiki-safari-jacket] It is still a rare thing: a proper jacket made for heat.",
+    "fit": "Cut it like a big shirt, not a blazer. No shoulder padding, plenty of room through the chest and waist, and a hem that covers the seat so the bellows pockets sit on the hips. The common mistake is a jacket that is too short and too trim: the pockets ride up onto the ribs, and the belt has nothing to gather. Sleeves should roll above the elbow without a fight.\n\nThe belt is for shape, not for holding anything in. Tie it loosely or leave the buckle open and let the ends hang; cinched tight it pulls the skirt into a peplum and drags it straight back to 1974. An oversized version works well if it is longer and boxier in proportion, with a dropped shoulder. A cropped one doesn't: it needs the lower pockets, and a short body leaves nowhere for them to go.",
+    "wearing": "Buy mid-khaki or stone in a dry, matte cotton drill or cotton-linen; olive is the next choice. Put it over a white or ecru T-shirt or an open-collared [[camp-collar-shirt]], with cream, white or light stone trousers a touch full in the leg, or with faded [[selvedge-jeans]]. Suede [[desert-boot]]s, [[penny-loafer]]s without socks or [[espadrille]]s finish it. The jacket should be the darkest or most textured thing you wear, so keep the rest pale and plain.\n\nThe ways it goes wrong: head-to-toe khaki with a wide-brimmed hat; a shirt and tie under it, which is a 1970s office; and shiny polyester, which looks cheap at any distance. A matching suit only works in linen or cotton, worn open over a T-shirt. It is the wrong jacket anywhere a [[sport-coat]] is expected, and pointless below about 60 °F.",
+    "keep": [
+      "The four flapped pockets, especially the two expanding ones below the belt. Without them it is a different jacket.",
+      "A self-fabric belt, worn loose.",
+      "A soft shirt collar worn open, never buttoned to the neck.",
+      "Shoulder straps, kept flat and narrow.",
+      "Light, unlined cloth and a length that covers the seat."
+    ],
+    "fine_to_change": [
+      "Linen or a cotton-linen blend, which wrinkles well and suits it better than crisp gabardine.",
+      "Olive, stone, tobacco or navy. Navy is the dressiest and loses the most character.",
+      "An oversized, longer and boxier cut, if the proportions all grow together.",
+      "Notch lapels, which make it more of a safari jacket than a shirt-jacket; keep them small.",
+      "Horn or corozo buttons in place of plain ones, which lift it more than any other single change."
+    ],
+    "no_longer": [
+      "Dropping the belt, the shoulder straps and the lower bellows pockets leaves an [[overshirt]].",
+      "Shirt-weight cloth with only two chest pockets, meant to be tucked in, makes it a [[khaki-drill-bush-shirt]].",
+      "A zip front, a stand collar and heavy cotton sateen make it a field jacket like the [[m-65-field-jacket]].",
+      "Tweed with box pleats running down the front and back makes it a [[norfolk-jacket]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Safari Jacket",
+      "card_line": "Light, belted cotton jacket with four flapped pockets.",
+      "hero_mode": "rings",
+      "origin_short": "In 1860 Captain Henry Shakespear described his tail-less, many-pocketed Indian shooting jacket. British Army khaki drill added the rest; American outfitters made it safari clothing.",
+      "wear_short": "Wear it loose and long, in a dry khaki or stone cotton, over a T-shirt with pale trousers. It is the one proper jacket that works in real heat.",
+      "formality_note": "Casual heat wear, out of place wherever a sport coat is expected.",
+      "weather_note": "Over a T-shirt into the high 80s°F; a thin sweater near 60°F.",
+      "third_fact_note": "Hip length, covering the seat so the bellows pockets sit on the hips.",
+      "era_note": "Anglo-Indian hunters wore it by 1860, and outfitters make it for safaris.",
+      "fit_rule": "Cut like a big shirt: no padding, room through chest and waist, a hem covering the seat.",
+      "wearing_rule": "Make the jacket the darkest or most textured thing you wear; keep the rest pale and plain.",
+      "buying_rule": "Any colour works with four flapped pockets, a loose self-belt, an open collar and light, unlined cloth.",
+      "signature": "**Four flapped pockets**, the lower two expanding, below a self-belt.",
+      "anatomy": [
+        {
+          "component_id": "bellows-flap-pocket",
+          "label": "Lower bellows pockets",
+          "note": "Expanding, below the belt, sitting on the hips. Without them it is a different jacket."
+        },
+        {
+          "component_id": "box-pleat-flap-pocket",
+          "label": "Pleated chest pockets",
+          "note": "Box-pleated patch pockets with buttoned flaps, as on British khaki drill."
+        },
+        {
+          "component_id": "self-belt",
+          "label": "Loose self-belt",
+          "note": "For shape, not for holding anything in. Tie it loosely or leave the buckle open."
+        },
+        {
+          "component_id": "epaulets",
+          "label": "Shoulder straps",
+          "note": "Kept flat and narrow."
+        },
+        {
+          "component_id": "convertible-collar",
+          "label": "Open shirt collar",
+          "note": "Soft and worn open, never buttoned to the neck."
+        },
+        {
+          "component_id": "button-cuff",
+          "label": "Button cuffs",
+          "note": "Sleeves should roll above the elbow without a fight."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "unlined",
+          "label": "Unlined",
+          "note": "Light, unlined cloth keeps it a jacket for heat."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "No shoulder padding",
+          "at": {
+            "view": 0,
+            "point": [
+              121,
+              237
+            ]
+          }
+        },
+        {
+          "label": "Hem covers the seat",
+          "at": {
+            "view": 0,
+            "point": [
+              350,
+              890
+            ]
+          }
+        },
+        {
+          "label": "Belt tied loosely",
+          "component_id": "self-belt"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A white or ecru T-shirt or an open-collared [[camp-collar-shirt]].",
+          "avoid": "A shirt and tie, which is a 1970s office."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Cream, white or light stone, a touch full in the leg, or faded [[selvedge-jeans]].",
+          "avoid": "Head-to-toe khaki with a wide-brimmed hat."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Suede [[desert-boot]]s, [[penny-loafer]]s without socks, or [[espadrille]]s."
+        },
+        {
+          "slot": "Colour",
+          "works": "Mid-khaki or stone in a dry, matte drill or cotton-linen; olive next.",
+          "avoid": "Shiny polyester, which looks cheap at any distance."
+        },
+        {
+          "slot": "As a suit",
+          "works": "A matching suit only in linen or cotton, worn open over a T-shirt."
+        }
+      ],
+      "outfit": [
+        "camp-collar-shirt",
+        "selvedge-jeans",
+        "desert-boot"
+      ],
+      "variants_tell": "Army ones are khaki drill or Aertex, designer ones cotton gabardine, and a safari suit adds matching trousers.",
+      "timeline_origin": {
+        "who": "Anglo-Indian hunters, British Army",
+        "short": "Tail-less shooting jackets with many pockets, and khaki drill uniform with straps and pleated pockets."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Worn loose and long, it works in real heat."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

@@ -1,0 +1,547 @@
+{
+  "id": "track-jacket",
+  "name": "Track Jacket",
+  "aka": [
+    "track top",
+    "tracksuit top",
+    "warm-up jacket",
+    "trackie top"
+  ],
+  "category": "jacket",
+  "type": "casual-jackets",
+  "lineage": [
+    "sport",
+    "athletic"
+  ],
+  "style_tags": [
+    "sportswear",
+    "casuals",
+    "hip-hop",
+    "britpop",
+    "streetwear"
+  ],
+  "length": "waist",
+  "formality": 1,
+  "summary": "A light, unpadded zip-front jacket in smooth knit tricot or nylon, with a short stand collar, ribbed or elasticated cuffs and hem, and contrast stripes or piping down the sleeves. It is the top half of a tracksuit, made for athletes to wear over their kit before and after events. It looks best short, close and zipped most of the way up, worn on its own over a T-shirt with jeans rather than as half of a matching set.",
+  "era": {
+    "start_year": 1952,
+    "end_year": null,
+    "text": "Zip-front tracksuit jackets were in use by the early 1950s: the Olympic Museum holds an Umbro tracksuit jacket with a zip worn by British sprinter Heather Armitage at the 1952 Helsinki Olympics. The modern synthetic three-stripe track top followed in 1966-67, when adidas and the German textile maker Georg Schwahn began making zip-front tracksuits in a nylon-wool mix; adidas named a model after Franz Beckenbauer in 1967, and by 1969 the West German football team trained in matching tracksuits. The track jacket is a generic type with no single originator and is still made everywhere, so it has no end date.",
+    "sources": [
+      "olympic-museum-armitage-1952",
+      "adidas-tracksuit-history"
+    ],
+    "confidence": "primary",
+    "note": "Start year moved from 1967 to 1952 on the strength of the Olympic Museum record (Umbro, 'Zip fastener', Helsinki 1952). adidas's own history gives 1966 for production at Schwahn and 1967 for the first models ('Inform', 'Super', 'Nylstretch-Baumwolle') and the Beckenbauer; that is the start of the track top's familiar form, not of the zip warm-up jacket. Le Coq Sportif's undated 'Sunday suit' (Wikipedia; the brand says 1939) was a matching warm-up outfit, not shown to be a zip jacket, so it is left out."
+  },
+  "origin": {
+    "text": "adidas, which until the mid-1960s made almost only shoes, worked with the German textile firm Georg Schwahn on a warm-up suit in a nylon-wool mix. The top had a centre zip and the three stripes down the arms; the trousers had heel loops. adidas then signed Bayern Munich's Franz Beckenbauer and named a tracksuit after him. Italian tennis brands such as Sergio Tacchini, Fila and Ellesse later made tracksuits of their own, which British football casuals took up.",
+    "sources": [
+      "adidas-tracksuit-history",
+      "wikipedia-tracksuit",
+      "grailed-casuals",
+      "hs-tracksuit-timeline"
+    ],
+    "confidence": "secondary",
+    "note": "The adidas account is the maker's own story and reads as marketing; its claim to have started the tracksuit sits uneasily with Wikipedia's earlier Le Coq Sportif 'Sunday suit', a matching top and sweatpants not shown to be a zip jacket. Highsnobiety also says warm-up suits were nothing new in 1967, and that adidas added new fabrics and bold branding."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Keeping athletes warm before and after competition and during breaks. It goes on over competition clothing such as a running vest and shorts and comes off just before the event. adidas pitched it as a lighter replacement for the heavy wool and cotton pullovers athletes used to warm up in.",
+    "sources": [
+      "adidas-tracksuit-history",
+      "wikipedia-tracksuit"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 50,
+    "max_f": 70,
+    "note": "Over a T-shirt it suits mild days around 60-70 °F. Near 50 °F you need a long-sleeve tee or a thin sweater underneath, and in wind it feels colder than it looks, since knit tricot lets air through. Nylon versions block wind better but get clammy when you move."
+  },
+  "components": {
+    "collar": [
+      "stand-collar"
+    ],
+    "closure": [
+      "center-zip"
+    ],
+    "pocket": [
+      "zip-slash-pocket"
+    ],
+    "lining": [
+      "unlined"
+    ],
+    "fabric": [
+      "tricot",
+      "nylon-shell",
+      "velour"
+    ],
+    "pattern": [],
+    "cuff": [
+      "knit-rib-cuff",
+      "elastic-cuff"
+    ],
+    "hem": [
+      "knit-rib-waistband"
+    ],
+    "waistband": [],
+    "leg": [],
+    "detail": [
+      "three-stripe-side-tape",
+      "embroidered-chest-logo"
+    ]
+  },
+  "variants": [
+    {
+      "name": "adidas Beckenbauer track top",
+      "years": "1967-present",
+      "differences": "The template: a warm-up top in a nylon-wool mix with a centre zip and three stripes down each sleeve, named after Franz Beckenbauer. The trefoil logo was designed for the 1972 Munich Olympics so the brand would stand out on tracksuit tops. adidas says later tracksuits have often gone back to the Beckenbauer.",
+      "sources": [
+        "adidas-tracksuit-history"
+      ],
+      "confidence": "primary",
+      "note": "adidas gives 1966 for production at Schwahn, 1967 for the first models and the Beckenbauer naming, and 1972 for the trefoil.",
+      "short_name": "Beckenbauer track top",
+      "swatch": []
+    },
+    {
+      "name": "Italian tennis-brand track tops",
+      "years": "1970s-1980s",
+      "differences": "Tracksuit tops by Sergio Tacchini, Fila and Ellesse, brands known for tennis in Italy rather than athletics, with the brand's logo on the chest. These were the casuals' track tops.",
+      "sources": [
+        "grailed-casuals",
+        "tribe-book"
+      ],
+      "confidence": "secondary",
+      "short_name": "Italian tennis tops",
+      "swatch": []
+    },
+    {
+      "name": "Velour track top",
+      "years": "late 1970s-2000s",
+      "differences": "Same cut in plush cut-pile velour instead of smooth tricot. Velour was the most common tracksuit fabric by the late 1970s and came back in the 2000s.",
+      "sources": [
+        "wikipedia-tracksuit"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Shell suit",
+      "years": "late 1980s-early 1990s",
+      "differences": "A shiny version in nylon, or a mix of cellulose triacetate and polyester, in loud colour combinations. It arrived in the late 1980s, was popular with hip-hop and breakdancing crowds, and lasted only a few years.",
+      "sources": [
+        "wikipedia-tracksuit"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1960s-1970s",
+      "scene": "Olympic athletes and the jogging boom",
+      "text": "Tommie Smith and John Carlos wore tracksuit tops on the 1968 Olympic podium, which Wikipedia says helped popularise tracksuits in Britain. In France, Horst Dassler began selling adidas tracksuits to families as leisurewear. By the end of the decade the American jogging boom put track tops on ordinary people.",
+      "sources": [
+        "mrporter-tracksuit",
+        "wikipedia-tracksuit",
+        "adidas-tracksuit-history"
+      ],
+      "confidence": "secondary",
+      "who": "Olympians and joggers",
+      "short": "Smith and Carlos wore tracksuit tops on the 1968 podium; the jogging boom followed."
+    },
+    {
+      "decades": "1970s-1980s",
+      "scene": "UK football casuals",
+      "text": "Liverpool fans following their club into Europe brought home continental sportswear, and casuals (also called dressers, scallies and Perry boys) made Sergio Tacchini, Fila and Ellesse tracksuits a terrace uniform, dropping a label as soon as a rival firm caught up. One account in Tribe dates Tacchini's peak to 1982-83. Wearing tracksuits, polos and adidas trainers instead of skinhead boots also helped them avoid police attention at grounds.",
+      "sources": [
+        "grailed-casuals",
+        "wikipedia-casuals",
+        "tribe-book"
+      ],
+      "confidence": "secondary",
+      "who": "UK football casuals",
+      "short": "Tacchini, Fila and Ellesse tracksuits became a terrace uniform, dropped once a rival caught up."
+    },
+    {
+      "decades": "1980s",
+      "scene": "Hip-hop and breakdancing: Run-DMC",
+      "text": "Run-DMC wore adidas tracksuits with unlaced adidas shoes and made the tracksuit the unofficial uniform of hip-hop. Their 1986 single 'My Adidas' led to the first formal endorsement deal between a rap act and a sportswear brand. New York b-boys had already taken up the adidas tracksuit because the thin synthetic sets didn't restrict their moves.",
+      "sources": [
+        "mrporter-tracksuit",
+        "osu-run-dmc",
+        "wikipedia-tracksuit",
+        "hs-tracksuit-timeline"
+      ],
+      "confidence": "secondary",
+      "who": "Run-DMC and b-boys",
+      "short": "adidas tracksuits with unlaced shoes; 'My Adidas' (1986) led to the first rap-sportswear endorsement deal."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Britpop: Oasis and Blur",
+      "text": "Britpop drew on the same terrace sportswear the casuals wore. Oasis, Blur and The Stone Roses took up the adidas tracksuit, with the jacket zipped up to the chin. Noel Gallagher's adidas zip-ups became part of the look, Andrew Groves of the University of Westminster lists Umbro training tops among the Gallaghers' football-culture clothes, and Damon Albarn turned out in a Kappa jacket at the 1996 music-industry 'Soccer Six' tournament.",
+      "sources": [
+        "irishnews-britpop",
+        "mrporter-oasis-style",
+        "hs-tracksuit-timeline"
+      ],
+      "confidence": "secondary",
+      "note": "All three are retrospective press pieces (the Irish News one is PA copy with PA photos from 1996); no period source or book naming a specific track top was found.",
+      "who": "Britpop: Oasis and Blur",
+      "short": "adidas tracksuits zipped to the chin, Umbro training tops, and a Kappa jacket in 1996."
+    },
+    {
+      "decades": "2000s",
+      "scene": "Grime and The Royal Tenenbaums",
+      "text": "In Britain, tracksuits became part of grime and its scene, and tabloids tied them to gang culture. In Wes Anderson's The Royal Tenenbaums (2001), Ben Stiller's character and his two sons wear matching tracksuits, a sign the look had reached parody.",
+      "sources": [
+        "wikipedia-tracksuit",
+        "mrporter-tracksuit"
+      ],
+      "confidence": "secondary",
+      "who": "Grime, The Royal Tenenbaums",
+      "short": "Part of grime in Britain; matching tracksuits in a 2001 Wes Anderson film signalled parody."
+    },
+    {
+      "decades": "2010s",
+      "scene": "Gucci, Gosha Rubchinskiy and post-Soviet streetwear",
+      "text": "Designers brought the track top back to the runway. Alessandro Michele showed tracksuits for Gucci in AW16. Gosha Rubchinskiy paid homage to Sergio Tacchini, Kappa and Fila at Pitti Uomo, and his AW17 show in Kaliningrad launched a collaboration with adidas that ran to the 2018 World Cup, styled like 'Russian boys after they finish playing football'.",
+      "sources": [
+        "mrporter-tracksuit",
+        "grailed-casuals",
+        "wmag-gosha-aw17"
+      ],
+      "confidence": "secondary",
+      "who": "Gucci and Gosha Rubchinskiy",
+      "short": "Gucci showed tracksuits for AW16; Rubchinskiy's AW17 show launched an adidas collaboration."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "sweatpants",
+      "relation": "sibling",
+      "note": "Warm-up trousers. Le Coq Sportif made the first in 1920, and tracksuit bottoms are also called sweatpants.",
+      "sources": [
+        "wikipedia-tracksuit"
+      ]
+    },
+    {
+      "garment_id": "russell-crewneck-sweatshirt",
+      "relation": "predecessor",
+      "note": "Heavy wool and cotton pullovers were what athletes warmed up in before the nylon track top replaced them.",
+      "sources": [
+        "adidas-tracksuit-history"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "adidas-track-pants",
+      "note": "The matching bottom of the same tracksuit. Worn as a full set by New York b-boys and Run-DMC in the 1980s, and by Oasis, Blur and The Stone Roses in the 1990s.",
+      "sources": [
+        "hs-tracksuit-timeline",
+        "adidas-tracksuit-history"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "basketball-sneaker",
+      "note": "Run-DMC in the mid-1980s: adidas tracksuits with adidas shell-toe sneakers worn without laces.",
+      "sources": [
+        "hs-tracksuit-timeline",
+        "osu-run-dmc"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "running-sneaker",
+      "note": "1990s Rotterdam gabber ravers at parties like Thunderdome wore tracksuits with Nike Air Max.",
+      "sources": [
+        "hs-tracksuit-timeline"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "wallabee",
+      "note": "Oasis in the 1990s: adidas sportswear and Umbro training tops on top, Clarks Wallabees and Desert Boots on the feet.",
+      "sources": [
+        "mrporter-oasis-style"
+      ],
+      "confidence": "anecdotal"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "windbreaker",
+      "how_to_tell_apart": "Feel the fabric. A windbreaker is a thin, crisp synthetic shell built to block wind, often with an elastic waistband and sometimes a hood. A track top is a soft knit that stretches and drapes, with a stand collar and stripes or piping on the sleeves.",
+      "sources": [
+        "wiki-windbreaker"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Crisp synthetic shell** built to block wind, sometimes with a hood."
+    },
+    {
+      "garment_id": "coach-jacket",
+      "how_to_tell_apart": "The coach jacket is nylon, closes with snaps and has a fold-down shirt collar and a drawcord hem. The track top has a zip, a stand collar and ribbed or elastic cuffs and hem.",
+      "sources": [
+        "permanent-style-coach"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Snaps and a fold-down shirt collar**, with a drawcord hem.",
+      "tell_component": "snap-front"
+    },
+    {
+      "garment_id": "harrington-jacket",
+      "how_to_tell_apart": "Both are light and waist-length with elasticated cuffs and hem, but the Harrington is water-resistant cotton poplin with a vented back yoke and a tartan lining. The track top is an unlined knit with stripes or piping on the sleeves.",
+      "sources": [
+        "heddels-harrington"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Cotton poplin** with a vented back yoke and a tartan lining.",
+      "tell_component": "umbrella-yoke"
+    }
+  ],
+  "notable_makers": [
+    "adidas",
+    "Sergio Tacchini",
+    "Fila",
+    "Ellesse",
+    "Kappa",
+    "Umbro"
+  ],
+  "sources": [
+    {
+      "key": "olympic-museum-armitage-1952",
+      "kind": "museum",
+      "title": "Helsinki 1952, tracksuit jacket of Heather Joy Armitage (GBR) (Olympic Museum, Lausanne, ref. 76045)",
+      "url": "https://olympic-museum-artefacts.zetcom.net/en/collection/item/126543/"
+    },
+    {
+      "key": "adidas-tracksuit-history",
+      "kind": "maker",
+      "title": "The History of the Tracksuit: From Athletes to Athleisure (adidas Group magazine)",
+      "url": "https://company.adidas.com/en/magazine/innovation/the-history-of-the-tracksuit-from-athletes-to-athleisure"
+    },
+    {
+      "key": "wikipedia-tracksuit",
+      "kind": "writeup",
+      "title": "Tracksuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tracksuit"
+    },
+    {
+      "key": "mrporter-tracksuit",
+      "kind": "writeup",
+      "title": "A Brief History Of The Tracksuit (MR PORTER Journal)",
+      "url": "https://www.mrporter.com/en-it/journal/fashion/a-brief-history-of-the-tracksuit-811450"
+    },
+    {
+      "key": "wikipedia-casuals",
+      "kind": "writeup",
+      "title": "Casual (subculture) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Casual_(subculture)"
+    },
+    {
+      "key": "grailed-casuals",
+      "kind": "writeup",
+      "title": "Football Fashion and Casuals: Sportswear's Globalization and Normalization (Grailed Dry Clean Only)",
+      "url": "https://www.grailed.com/drycleanonly/casuals-fashion-history-football"
+    },
+    {
+      "key": "tribe-book",
+      "kind": "book",
+      "title": "Martin Roach, Ian Snowball & Pete McKenna, Tribe: A Personal History of British Subculture (2015)",
+      "url": "https://books.google.com/books?id=LSa3DwAAQBAJ&pg=PT41"
+    },
+    {
+      "key": "osu-run-dmc",
+      "kind": "museum",
+      "title": "Walk This Way: New School Rap, Run DMC and Adidas (Ohio State University Historic Costume Collection, Fashion2Fiber)",
+      "url": "https://fashion2fiber.osu.edu/exhibits/show/fashion-and-music/1980s--the-mtv-era/rap-and-fashion/walk-this-way--new-school-rap-"
+    },
+    {
+      "key": "wmag-gosha-aw17",
+      "kind": "writeup",
+      "title": "Gosha Rubchinskiy's Kaliningrad show, Fall 2017 (W Magazine)",
+      "url": "https://www.wmagazine.com/story/gosha-rubchinskiy-kaliningrad-show-fall-2017-sweaty-russian-boys"
+    },
+    {
+      "key": "irishnews-britpop",
+      "kind": "writeup",
+      "title": "Oasis UK tour: the best Britpop fashion of the era (Irish News / PA)",
+      "url": "https://www.irishnews.com/life/oasis-uk-tour-the-best-britpop-fashion-of-the-era-56B355SMKZLZVJMFG2DLWY6RFI/"
+    },
+    {
+      "key": "mrporter-oasis-style",
+      "kind": "writeup",
+      "title": "Why Oasis' Style Will Live Forever (MR PORTER Journal)",
+      "url": "https://www.mrporter.com/en-us/journal/fashion/oasis-style-25269442"
+    },
+    {
+      "key": "hs-tracksuit-timeline",
+      "kind": "writeup",
+      "title": "The adidas tracksuit timeline (Highsnobiety)",
+      "url": "https://highsnobiety.com/p/adidas-tracksuit-timeline"
+    },
+    {
+      "key": "wiki-windbreaker",
+      "kind": "writeup",
+      "title": "Windbreaker (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Windbreaker"
+    },
+    {
+      "key": "permanent-style-coach",
+      "kind": "writeup",
+      "title": "The coach jacket: A practical weekend layer (Permanent Style, 2025)",
+      "url": "https://www.permanentstyle.com/?p=106990"
+    },
+    {
+      "key": "heddels-harrington",
+      "kind": "writeup",
+      "title": "The Harrington Jacket: A Hit Across the Pond (Heddels, 2019)",
+      "url": "https://www.heddels.com/?p=132322"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Athletes once warmed up in heavy wool and cotton pullovers[^adidas-tracksuit-history]. Zip-front tracksuit jackets were already about by 1952, when sprinter Heather Armitage wore an Umbro one at the Helsinki Olympics[^olympic-museum-armitage-1952]. The shape most people picture came in the late 1960s, when adidas, then mostly a shoemaker, worked with the textile firm Georg Schwahn on a nylon-wool warm-up suit with a centre zip and three stripes down the arms[^adidas-tracksuit-history][^wikipedia-tracksuit]. By the company's own account it named one after Franz Beckenbauer in 1967[^adidas-tracksuit-history].\n\nIt did not stay on the track. Tommie Smith and John Carlos wore tracksuit tops on the 1968 Olympic podium, and the jogging boom put them on ordinary people[^mrporter-tracksuit][^wikipedia-tracksuit]. British football casuals made Italian tennis tops a terrace uniform[^grailed-casuals][^wikipedia-casuals]. Run-DMC turned the adidas tracksuit into street prestige wear[^mrporter-tracksuit][^osu-run-dmc], and Britpop borrowed the same terrace sportswear[^irishnews-britpop][^mrporter-oasis-style].\n\nBy 2001 a tracksuit could be a joke in a Wes Anderson film[^mrporter-tracksuit]. Fifteen years later Gucci and Gosha Rubchinskiy had it back on the runway[^mrporter-tracksuit][^wmag-gosha-aw17]. Few garments have been kit, uniform and punchline in one lifetime.",
+    "fit": "Short and close. The ribbed hem should sit at the belt and grip there, the shoulder seam should land on the shoulder, and the cuffs should hold at the wrist bone without stacking. Keep the outline tight and compact. The most common mistake is sizing up for comfort, which leaves the hem blousing over the hips and the sleeves bunched at the wrist, so it looks like borrowed kit.\n\nIf you want it roomy, go boxy and keep it short: a wide body that still stops at the waist works; a long baggy one looks like loungewear. Zip it at least to the chest. Fully open, the light knit hangs limp and the stand collar flops; zipped to the chin, with the collar standing up against the neck, it has the terrace look the garment is known for.",
+    "wearing": "Navy, black or bottle green in matte tricot, with white or cream stripes, is the easy version. High-shine tricot and loud colour-blocking only work if everything else you wear is plain. Wear it split, over a white [[pocket-tee]] or a [[ringer-tee]], with straight mid-blue jeans like [[levis-501xx]] or plain [[army-khaki-chinos]], and low, slim trainers: [[court-sneaker]] or a retro [[running-sneaker]]. Suede [[wallabee]] or [[desert-boot]] give it a terrace edge and make it look more considered than chunky trainers do.\n\nOne sporty piece at a time. A track top with jeans is a choice; with [[sweatpants]] it is a lazy day. Wear the full tracksuit only as an exact matching set, top and bottom from the same cloth and colour, and keep the trainers clean. Don't put a [[hooded-sweatshirt]] under it: the hood crowds the stand collar, and it looks like layers of gym kit. In cooler weather a fine [[crewneck-sweater]] underneath works, and so does a dark track top under an open navy [[chesterfield-coat]], the one place it meets tailoring and works because the coat is plain and the track top is dark. Under a sport coat or anywhere with a dress code it looks wrong.",
+    "keep": [
+      "A full centre zip and a short stand collar that stands up when zipped.",
+      "Ribbed or elasticated cuffs and hem that grip, so it holds its short shape.",
+      "Waist length.",
+      "Contrast down the sleeves: stripes, piping or a colour-blocked panel. A plain sleeve makes it a generic zip jacket.",
+      "A light, soft fabric with some give."
+    ],
+    "fine_to_change": [
+      "Colour. Dark and plain with contrast stripes is the safest; loud blocking works only with plain everything else.",
+      "Fabric: matte tricot is the best starting point, but recycled polyester, velour or a soft nylon all work. Velour pulls it toward loungewear.",
+      "A slimmer, boxier or cropped cut, as long as the hem stays at the waist.",
+      "Zip hand pockets, or none.",
+      "A small chest logo or none. A large one dates it to a single brand and season."
+    ],
+    "no_longer": [
+      "A crisp, rustling woven shell with a hood or drawcord hem makes it a [[windbreaker]].",
+      "Snaps, a fold-down shirt collar and a drawcord hem make it a [[coach-jacket]].",
+      "Woven poplin with a two-button collar and a tartan lining makes it a [[harrington-jacket]].",
+      "Cotton fleece with a hood makes it a zip [[hooded-sweatshirt]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "Track Jacket",
+      "card_line": "Light knit zip top with a stand collar and sleeve stripes.",
+      "hero_mode": "rings",
+      "origin_short": "Zip tracksuit jackets were in use by 1952. In 1966-67 adidas and Georg Schwahn made the three-stripe nylon-wool top, a lighter replacement for heavy warm-up pullovers.",
+      "wear_short": "Short, close and zipped most of the way up, worn on its own over a T-shirt with jeans rather than as half of a matching set.",
+      "formality_note": "Strictly casual. Skip it under sport coats or with dress codes.",
+      "weather_note": "Over a T-shirt at 60-70°F; a long-sleeve tee or thin sweater near 50°F.",
+      "third_fact_note": "Waist length: the ribbed hem sits at the belt and grips there.",
+      "era_note": "Zip tracksuit tops were around by 1952 and are made everywhere.",
+      "fit_rule": "Short and close: hem gripping at the belt, shoulder seams on the shoulder, cuffs at the wrist bone.",
+      "wearing_rule": "One sporty piece at a time: a track top with jeans, not with sweatpants.",
+      "buying_rule": "It needs a full zip, stand collar, gripping cuffs and hem, waist length and contrasting sleeves; fabric can vary.",
+      "signature": "**Contrast stripes down the sleeves**, a stand collar and a zip.",
+      "anatomy": [
+        {
+          "component_id": "three-stripe-side-tape",
+          "label": "Sleeve stripes",
+          "note": "Stripes, piping or a colour-blocked panel. A plain sleeve makes it a generic zip jacket."
+        },
+        {
+          "component_id": "stand-collar",
+          "label": "Short stand collar",
+          "note": "Stands against the neck when zipped; fully open, it flops."
+        },
+        {
+          "component_id": "center-zip",
+          "label": "Full centre zip",
+          "note": "Zip it at least to the chest; to the chin for the terrace look."
+        },
+        {
+          "component_id": "zip-slash-pocket",
+          "label": "Zip hand pockets",
+          "note": "Zip pockets, or none at all."
+        },
+        {
+          "component_id": "knit-rib-cuff",
+          "label": "Ribbed cuffs",
+          "note": "Hold at the wrist bone without stacking. Elastic cuffs are fine."
+        },
+        {
+          "component_id": "knit-rib-waistband",
+          "label": "Ribbed hem",
+          "note": "Sits at the belt and grips there, holding the short shape."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "unlined",
+          "label": "Unlined knit",
+          "note": "A light, soft fabric with some give and no lining."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Hem grips at the belt",
+          "component_id": "knit-rib-waistband"
+        },
+        {
+          "label": "Cuffs at the wrist bone",
+          "component_id": "knit-rib-cuff"
+        },
+        {
+          "label": "Zipped at least to chest",
+          "component_id": "center-zip"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Underneath",
+          "works": "A white [[pocket-tee]] or a [[ringer-tee]]; a fine [[crewneck-sweater]] in cooler weather.",
+          "avoid": "A [[hooded-sweatshirt]]: the hood crowds the stand collar."
+        },
+        {
+          "slot": "Trousers",
+          "works": "Straight mid-blue jeans like [[levis-501xx]], or plain [[army-khaki-chinos]].",
+          "avoid": "[[sweatpants]], which make it a lazy day. Wear the full tracksuit only as an exact matching set."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Low, slim trainers: a [[court-sneaker]] or retro [[running-sneaker]]. Suede [[wallabee]]s or [[desert-boot]]s give a terrace edge.",
+          "avoid": "Chunky trainers, which look less considered."
+        },
+        {
+          "slot": "Colour",
+          "works": "Navy, black or bottle green in matte tricot, with white or cream stripes.",
+          "avoid": "High-shine tricot and loud colour-blocking, unless everything else is plain."
+        },
+        {
+          "slot": "Over it",
+          "works": "A dark track top under an open navy [[chesterfield-coat]], the one place it meets tailoring.",
+          "avoid": "A [[sport-coat]] over it."
+        }
+      ],
+      "outfit": [
+        "pocket-tee",
+        "levis-501xx",
+        "court-sneaker"
+      ],
+      "variants_tell": "Smooth tricot, plush velour or shiny shell-suit nylon, with an adidas or Italian tennis logo on the chest.",
+      "timeline_origin": {
+        "who": "No single originator",
+        "short": "Zip tracksuit jackets by 1952; adidas and Georg Schwahn's three-stripe top followed in 1966-67."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Wear it alone, not as half of a matching set."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

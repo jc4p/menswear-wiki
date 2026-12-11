@@ -1,0 +1,69 @@
+{
+  "garment_id": "british-battledress-trousers",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T05:19:16+00:00",
+  "seconds": 53.7,
+  "usage": {
+    "prompt": 827,
+    "output": 2086,
+    "thinking": 3684
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "variants[6] Designer versions (e.g. Nigel Cabourn British Army Pant)",
+      "verdict": "supported",
+      "finding": "Nigel Cabourn's own editorial archives ('The Roll Call: Military Trousers', 2021; 'Styling Story 007', 2024) confirm the British Army Pant retains the P37's asymmetric right field-dressing pocket and left thigh map pocket while replacing wool serge with cotton-linen, twill, canvas, and denim, adding military-style belt loops and a relaxed silhouette (straight-legged in Lybro editions, loose-tapered in Mainline). Put This On (2021) also notes the relaxed-legged cut.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Roll Call: Military Trousers - Nigel Cabourn",
+          "url": "https://www.cabourn.com/blogs/journal/the-roll-call-military-trousers",
+          "kind": "maker",
+          "says": "Takes its shape from 1938 British Army Battle Dress trousers with the asymmetrical right field-dressing pocket and left bellows map pocket, swapping wool for a cotton-linen blend."
+        },
+        {
+          "title": "Styling Story 007 - Nigel Cabourn",
+          "url": "https://www.cabourn.com/blogs/journal/styling-story-007",
+          "kind": "maker",
+          "says": "Notes the British Army Pants have appeared in twill, canvas, and Japanese denim with a loose fit, thigh pocket, and military-style belt loops."
+        },
+        {
+          "title": "Our Beloved Sponsors - Put This On",
+          "url": "https://putthison.com/our-beloved-sponsors-81/",
+          "kind": "writeup",
+          "says": "Highlights Nigel Cabourn's relaxed-legged British Army Pant as a wider-legged military-inspired workwear trouser."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[3] 2010s-20s Heritage menswear and reproductions",
+      "verdict": "contradicted",
+      "finding": "Nigel Cabourn's maker archive confirms the British Army Pant was a fixture of the Lybro workwear range (as well as Mainline) in cotton-linen, canvas, and denim, and re-enactor suppliers What Price Glory (WPG) and Kay Canvas do make wool serge P37 battledress trouser reproductions. However, J. Peterman's mail-order 'British Army Trousers' (No. 6746) is explicitly a cotton-canvas replica of the 1960 Pattern British Combat Trouser with reinforced knees, not a P37 battledress trouser.",
+      "suggested_text": "Nigel Cabourn made a 'British Army Pant' a fixture of his Lybro workwear line (and Mainline), keeping the small right-hip pocket and large left-thigh map pocket in cotton-linen, canvas, and denim. Wool serge reproductions sold to re-enactors (WPG, Kay Canvas) keep the original P37 cut, while mail-order versions such as J. Peterman's 'British Army Trousers' replicate the successor 1960 Pattern combat trouser in cotton canvas.",
+      "evidence": [
+        {
+          "title": "British Army Trousers - J. Peterman",
+          "url": "https://jpeterman.com/products/british-army-trousers",
+          "kind": "retailer",
+          "says": "Describes British Army Trousers (No. 6746) as a 'replica of the famous 1960 Pattern British Combat Trouser in heavyweight slub cotton canvas' with reinforced knees, pleated field dressing pocket, and thigh map pocket."
+        },
+        {
+          "title": "The Roll Call: Military Trousers - Nigel Cabourn",
+          "url": "https://www.cabourn.com/blogs/journal/the-roll-call-military-trousers",
+          "kind": "maker",
+          "says": "States the British Army Pants 'have been a fixture of the Lybro work-wear range for the last few years' with the small right field-dressing pocket and large left map pocket."
+        },
+        {
+          "title": "UK P-37 Battledress Trousers - What Price Glory",
+          "url": "https://onlinemilitaria.net/shopreviewlist.asp?id=1109",
+          "kind": "retailer",
+          "says": "Re-enactor wool serge reproduction of the UK P-37 Battledress Trousers sold by What Price Glory."
+        }
+      ]
+    }
+  ]
+}

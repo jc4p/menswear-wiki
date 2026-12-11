@@ -1,0 +1,45 @@
+---
+// A guide drawing: black line art on white paper, multiplied onto the stone ground, with its caption.
+import Art from "../Art.astro";
+import type { Figure } from "./guide-page";
+
+interface Props {
+  figure: Figure;
+  /** largest CSS width it is shown at */
+  display: number;
+  sizes: string;
+  /** tallest it may be on desktop, so wide comparison strips and tall single drawings sit evenly */
+  maxH: number;
+  /** always that tall on desktop, so drawings side by side line up their captions */
+  fixed?: boolean;
+}
+const { figure: f, display, sizes, maxH, fixed = false } = Astro.props;
+---
+
+<figure class:list={["drawing", { fixed }]} style={`--max-h: ${maxH}px;`}>
+  <Art image={f.image} alt="" display={display} sizes={sizes} class="drawing-img" />
+  <figcaption class="small muted pretty">{f.caption}</figcaption>
+</figure>
+
+<style>
+  .drawing {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .drawing :global(.drawing-img) {
+    width: 100%;
+    height: auto;
+    max-height: calc(var(--max-h) * 0.7);
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+  @media (min-width: 960px) {
+    .drawing :global(.drawing-img) {
+      max-height: var(--max-h);
+    }
+    .drawing.fixed :global(.drawing-img) {
+      height: var(--max-h);
+    }
+  }
+</style>

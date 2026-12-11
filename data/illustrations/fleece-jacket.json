@@ -1,0 +1,570 @@
+{
+  "garment_id": "fleece-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "In the back view, remove the horizontal yoke seam across the upper back so the back is one plain panel. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: stand collar, CF zip, zip chest pocket, 2 zip slash pockets, elastic cuffs, hem drawcord toggle. Removed invented back yoke.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9964
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          27,
+          142,
+          493,
+          858
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          146,
+          973,
+          858
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Short upright collar shown standing around the neck in both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              155,
+              328,
+              279
+            ],
+            "marker": [
+              295,
+              232
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              192,
+              156,
+              328,
+              275
+            ],
+            "refined": true,
+            "crop": [
+              172,
+              123,
+              348,
+              311
+            ],
+            "crop_garment": 0.709
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              670,
+              157,
+              809,
+              236
+            ],
+            "marker": [
+              740,
+              197
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              672,
+              159,
+              808,
+              234
+            ],
+            "refined": true,
+            "crop": [
+              649,
+              100,
+              830,
+              293
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length exposed zipper running straight up the center front from hem to collar.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              210,
+              270,
+              828
+            ],
+            "marker": [
+              260,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              434,
+              340,
+              604
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-slash-pocket",
+        "kind": "pocket",
+        "label": "Zip slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled lower front hand pockets closed with zippers.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              137,
+              590,
+              177,
+              752
+            ],
+            "marker": [
+              157,
+              671
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              77,
+              586,
+              237,
+              756
+            ],
+            "crop_garment": 0.928
+          }
+        ]
+      },
+      {
+        "id": "zip-chest-pocket",
+        "kind": "pocket",
+        "label": "Zip chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single horizontal zippered pocket with a hanging pull tab on the left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              378,
+              373,
+              432
+            ],
+            "marker": [
+              332,
+              388
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              248,
+              320,
+              408,
+              490
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior lining construction is not visible in these closed front and back views.",
+        "placements": []
+      },
+      {
+        "id": "polyester-fleece",
+        "kind": "fabric",
+        "label": "Polyester fleece",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte, soft brushed flat fleece texture rendered evenly across the jacket body.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              145,
+              320,
+              238,
+              480
+            ],
+            "marker": [
+              192,
+              400
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              94,
+              296,
+              289,
+              504
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "high-pile-fleece",
+        "kind": "fabric",
+        "label": "High-pile fleece",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing depicts flat brushed fleece rather than long shaggy or curly high-pile fleece.",
+        "placements": []
+      },
+      {
+        "id": "elastic-cuff",
+        "kind": "cuff",
+        "label": "Elastic cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Gathered elastic sleeve ends without knit ribbing visible on both wrists in front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              45,
+              788,
+              107,
+              843
+            ],
+            "marker": [
+              76,
+              825
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              22,
+              707,
+              182,
+              877
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              893,
+              788,
+              955,
+              843
+            ],
+            "marker": [
+              924,
+              825
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              827,
+              699,
+              987,
+              870
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched bottom hem channel with an exposed drawcord toggle at the left side seam.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              792,
+              394,
+              842
+            ],
+            "marker": [
+              385,
+              825
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              254,
+              716,
+              414,
+              887
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              792,
+              874,
+              842
+            ],
+            "marker": [
+              615,
+              825
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              586,
+              716,
+              746,
+              887
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "hooded-sweatshirt",
+        "tells": [
+          {
+            "feature": "Stand collar instead of a hood",
+            "component_id": "stand-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              192,
+              156,
+              328,
+              275
+            ],
+            "marker": [
+              295,
+              232
+            ],
+            "crop": [
+              172,
+              121,
+              348,
+              310
+            ],
+            "crop_garment": 0.699
+          },
+          {
+            "feature": "Elastic cuffs instead of knit ribbed cuffs",
+            "component_id": "elastic-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              45,
+              788,
+              107,
+              843
+            ],
+            "marker": [
+              76,
+              825
+            ],
+            "crop": [
+              22,
+              707,
+              182,
+              877
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "track-jacket/Elastic cuffs instead of ribbed cuffs"
+            ]
+          },
+          {
+            "feature": "Drawcord hem instead of a ribbed hem",
+            "component_id": "drawcord-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              126,
+              792,
+              394,
+              842
+            ],
+            "marker": [
+              385,
+              825
+            ],
+            "crop": [
+              254,
+              716,
+              414,
+              887
+            ],
+            "crop_garment": 0.589
+          }
+        ]
+      },
+      {
+        "garment_id": "track-jacket",
+        "tells": [
+          {
+            "feature": "Plain sleeves with no stripes down the sides",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              37,
+              272,
+              134,
+              795
+            ],
+            "marker": [
+              82,
+              540
+            ],
+            "crop": [
+              0,
+              437,
+              177,
+              626
+            ],
+            "crop_garment": 0.711
+          },
+          {
+            "feature": "Elastic cuffs instead of ribbed cuffs",
+            "component_id": "elastic-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              45,
+              788,
+              107,
+              843
+            ],
+            "marker": [
+              76,
+              825
+            ],
+            "crop": [
+              22,
+              707,
+              182,
+              877
+            ],
+            "crop_garment": 0.586,
+            "crop_shared_with": [
+              "hooded-sweatshirt/Elastic cuffs instead of knit ribbed cuffs"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "quilted-jacket",
+        "tells": [
+          {
+            "feature": "Plain single-layer body panels with no diamond or channel quilting stitch lines",
+            "component_id": "polyester-fleece",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              625,
+              270,
+              855,
+              730
+            ],
+            "marker": [
+              740,
+              500
+            ],
+            "crop": [
+              503,
+              246,
+              979,
+              754
+            ],
+            "crop_garment": 0.824
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 55.8,
+      "usage": {
+        "prompt": 4206,
+        "output": 1165,
+        "thinking": 6873
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Forest green brushed polyester fleece over the whole jacket: body, sleeves, stand collar (both faces, since the fleece is fuzzy on both sides and unlined), elastic cuffs and hem, all the same matte forest green. Zips, zip pullers and the hem cord toggle as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a mid-weight fleece in forest green, navy, brown, or undyed cream for pile"
+      },
+      {
+        "field": "summary",
+        "quote": "brushed polyester fleece, fuzzy on both sides"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      }
+    ]
+  }
+}

@@ -1,0 +1,834 @@
+{
+  "garment_id": "cashmere-stripe-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: cashmere stripe, high rise, single pleat, side-seam pockets, side adjusters, braces buttons, fishtail back, jetted back pockets, crease, plain hem, no belt loops.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9963
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          146,
+          65,
+          435,
+          954
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          564,
+          46,
+          853,
+          954
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              137,
+              317,
+              298
+            ],
+            "marker": [
+              302,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              222,
+              132,
+              382,
+              303
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              137,
+              317,
+              298
+            ],
+            "marker": [
+              302,
+              215
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              222,
+              132,
+              382,
+              303
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of front hand pockets opening along the outer hip edges.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              156,
+              126,
+              194,
+              279
+            ],
+            "marker": [
+              173,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              102,
+              117,
+              262,
+              288
+            ],
+            "crop_garment": 0.607
+          }
+        ]
+      },
+      {
+        "id": "jetted-back-pocket",
+        "kind": "pocket",
+        "label": "Jetted back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of horizontal double-jetted pockets cut into the seat.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              598,
+              178,
+              680,
+              202
+            ],
+            "marker": [
+              639,
+              190
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              559,
+              105,
+              719,
+              275
+            ],
+            "crop_garment": 0.842
+          }
+        ]
+      },
+      {
+        "id": "worsted-wool",
+        "kind": "fabric",
+        "label": "Worsted wool",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, firm tailored trouser suiting cloth shown throughout.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              162,
+              330,
+              215,
+              460
+            ],
+            "marker": [
+              188,
+              395
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              108,
+              310,
+              268,
+              480
+            ],
+            "crop_garment": 0.694
+          }
+        ]
+      },
+      {
+        "id": "cashmere-stripe",
+        "kind": "pattern",
+        "label": "Cashmere stripe",
+        "visible": true,
+        "status": "global",
+        "reason": "Grouped multi-tone vertical stripes running throughout the mid-grey cloth.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              350,
+              418,
+              520
+            ],
+            "marker": [
+              388,
+              435
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              263,
+              324,
+              470,
+              546
+            ],
+            "crop_garment": 0.718
+          }
+        ]
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under hem with blind-stitch line and no turn-ups.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              899,
+              267,
+              942
+            ],
+            "marker": [
+              213,
+              922
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              133,
+              784,
+              293,
+              955
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              577,
+              899,
+              685,
+              942
+            ],
+            "marker": [
+              631,
+              922
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              551,
+              784,
+              711,
+              955
+            ],
+            "crop_garment": 0.585
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "Deep rise from crotch to high-sitting waistband cut for braces.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              82,
+              340,
+              355
+            ],
+            "marker": [
+              268,
+              265
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              160,
+              80,
+              420,
+              357
+            ],
+            "crop_garment": 0.967
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Pairs of braces buttons on the front waistband and single buttons flanking the back notch.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              203,
+              104,
+              244,
+              127
+            ],
+            "marker": [
+              212,
+              115
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              144,
+              30,
+              304,
+              201
+            ],
+            "crop_garment": 0.588
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              680,
+              71,
+              697,
+              91
+            ],
+            "marker": [
+              688,
+              81
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              608,
+              4,
+              768,
+              174
+            ],
+            "crop_garment": 0.599,
+            "crop_shared_with": [
+              "fishtail-back"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "Buckled adjustment tabs at both sides of the waistband in place of belt loops.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              157,
+              90,
+              203,
+              123
+            ],
+            "marker": [
+              180,
+              107
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              129,
+              43,
+              289,
+              214
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              588,
+              92,
+              631,
+              121
+            ],
+            "marker": [
+              610,
+              107
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              544,
+              43,
+              704,
+              214
+            ],
+            "crop_garment": 0.586,
+            "primary_reason": "anatomy close-up distinct from plain-hem, suspender-buttons, fishtail-back, single-pleat, crease"
+          }
+        ]
+      },
+      {
+        "id": "fishtail-back",
+        "kind": "waistband",
+        "label": "Fishtail back",
+        "visible": true,
+        "status": "local",
+        "reason": "High V-peaked rear waistband split by a central notch with braces buttons.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              590,
+              59,
+              827,
+              127
+            ],
+            "marker": [
+              708,
+              100
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              625,
+              4,
+              791,
+              181
+            ],
+            "crop_garment": 0.617,
+            "crop_shared_with": [
+              "suspender-buttons"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "single-pleat",
+        "kind": "waistband",
+        "label": "Single pleat",
+        "visible": true,
+        "status": "local",
+        "reason": "One pleat per side at the front running into the leg crease.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              217,
+              134,
+              236,
+              278
+            ],
+            "marker": [
+              226,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              146,
+              121,
+              306,
+              291
+            ],
+            "crop_garment": 0.886
+          }
+        ]
+      },
+      {
+        "id": "double-pleat",
+        "kind": "waistband",
+        "label": "Double pleat",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Only a single pleat per side is drawn at the front.",
+        "placements": []
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Front has single pleats rather than a flat front.",
+        "placements": []
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Legs fall straight from thigh to hem with minimal taper.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              500,
+              422,
+              920
+            ],
+            "marker": [
+              392,
+              710
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              233,
+              571,
+              493,
+              849
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "crease",
+        "kind": "detail",
+        "label": "Permanent crease",
+        "visible": true,
+        "status": "local",
+        "reason": "Pressed vertical crease running down the centre of each leg.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              204,
+              500,
+              238,
+              700
+            ],
+            "marker": [
+              221,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              210,
+              275,
+              231,
+              938
+            ],
+            "refined": true,
+            "crop": [
+              141,
+              515,
+              301,
+              685
+            ],
+            "crop_garment": 0.732
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              622,
+              520,
+              656,
+              720
+            ],
+            "marker": [
+              639,
+              620
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              628,
+              325,
+              650,
+              938
+            ],
+            "refined": true,
+            "crop": [
+              559,
+              535,
+              719,
+              705
+            ],
+            "crop_garment": 0.722
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "pinstripe-suit-trousers",
+        "tells": [
+          {
+            "feature": "Grouped multi-tone cashmere stripe rather than evenly spaced single thin pinstripes",
+            "component_id": "cashmere-stripe",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              350,
+              418,
+              520
+            ],
+            "marker": [
+              388,
+              435
+            ],
+            "crop": [
+              263,
+              324,
+              470,
+              546
+            ],
+            "crop_garment": 0.718,
+            "crop_shared_with": [
+              "tuxedo-trousers/All-over woven cashmere stripes across the cloth instead of plain dark cloth with an outer-seam braid",
+              "grey-flannels/Grouped cashmere stripe pattern across the cloth instead of plain grey"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "tuxedo-trousers",
+        "tells": [
+          {
+            "feature": "All-over woven cashmere stripes across the cloth instead of plain dark cloth with an outer-seam braid",
+            "component_id": "cashmere-stripe",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              350,
+              418,
+              520
+            ],
+            "marker": [
+              388,
+              435
+            ],
+            "crop": [
+              263,
+              324,
+              470,
+              546
+            ],
+            "crop_garment": 0.718,
+            "crop_shared_with": [
+              "pinstripe-suit-trousers/Grouped multi-tone cashmere stripe rather than evenly spaced single thin pinstripes",
+              "grey-flannels/Grouped cashmere stripe pattern across the cloth instead of plain grey"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "grey-flannels",
+        "tells": [
+          {
+            "feature": "Grouped cashmere stripe pattern across the cloth instead of plain grey",
+            "component_id": "cashmere-stripe",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              315,
+              350,
+              418,
+              520
+            ],
+            "marker": [
+              388,
+              435
+            ],
+            "crop": [
+              263,
+              324,
+              470,
+              546
+            ],
+            "crop_garment": 0.718,
+            "crop_shared_with": [
+              "pinstripe-suit-trousers/Grouped multi-tone cashmere stripe rather than evenly spaced single thin pinstripes",
+              "tuxedo-trousers/All-over woven cashmere stripes across the cloth instead of plain dark cloth with an outer-seam braid"
+            ]
+          },
+          {
+            "feature": "High fishtail back waistband with braces buttons",
+            "component_id": "fishtail-back",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              590,
+              59,
+              827,
+              127
+            ],
+            "marker": [
+              708,
+              100
+            ],
+            "crop": [
+              625,
+              4,
+              791,
+              181
+            ],
+            "crop_garment": 0.617
+          },
+          {
+            "feature": "Plain turned-under hem with no turn-ups",
+            "component_id": "plain-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              159,
+              899,
+              267,
+              942
+            ],
+            "marker": [
+              213,
+              922
+            ],
+            "crop": [
+              133,
+              784,
+              293,
+              955
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of suspender-buttons and fishtail-back within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 94.9,
+      "usage": {
+        "prompt": 4454,
+        "output": 1670,
+        "thinking": 12559
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Smooth mid-grey worsted wool ground for both legs, waistband, fishtail back and side-adjuster tabs. The vertical stripes follow the stripe lines already in the drawing: narrow stripes of black, silver and white in a quiet, fairly close grouped repeat on the mid-grey, kept even and regular across both legs front and back. The overall effect is a quiet mid-grey, not bold or high-contrast. Jetted back-pocket welts in the same striped cloth. Brace buttons, fly button and side-adjuster buckles as drawn, neutral. The inside of the waistband visible at the top stays a plain neutral tone.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Grey worsted trousers woven with a grouped stripe of black, silver and white"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a mid-grey ground and a quiet, fairly close stripe."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Mid to charcoal grey with narrow stripes of black, silver and white in various repeats."
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "The grouped stripe on a mid-grey ground, quiet rather than bold"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "Smooth worsted, not a soft or napped cloth"
+      }
+    ]
+  }
+}

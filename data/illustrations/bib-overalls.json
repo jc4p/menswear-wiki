@@ -1,0 +1,776 @@
+{
+  "garment_id": "bib-overalls",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: bib with split bib pocket, braces with overall buckles on bib buttons, side button openings, button fly, slant pockets, 2 back patch pockets, rule pocket wearer's right and hammer loop wearer's left (mirrored correctly), triple stitching, straight leg.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9956
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          274,
+          32,
+          472,
+          967
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          528,
+          32,
+          726,
+          967
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "side-button-opening",
+        "kind": "closure",
+        "label": "Side button opening",
+        "visible": true,
+        "status": "local",
+        "reason": "Paired metal side buttons closing each hip opening at and below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              427,
+              344,
+              451,
+              415
+            ],
+            "marker": [
+              440,
+              403
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              352,
+              266,
+              512,
+              493
+            ],
+            "crop_garment": 0.61
+          }
+        ]
+      },
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched J-fly placket at center front with buttons concealed behind placket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              369,
+              380,
+              389,
+              498
+            ],
+            "marker": [
+              379,
+              438
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              299,
+              325,
+              459,
+              553
+            ],
+            "crop_garment": 0.977
+          }
+        ]
+      },
+      {
+        "id": "bib-pocket",
+        "kind": "pocket",
+        "label": "Bib pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Multi-section open patch utility pocket centered on the front chest bib",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              329,
+              224,
+              415,
+              330
+            ],
+            "marker": [
+              372,
+              277
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              292,
+              163,
+              452,
+              391
+            ],
+            "crop_garment": 0.791
+          }
+        ]
+      },
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Angled side-entry front trouser pockets below the waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              289,
+              375,
+              329,
+              486
+            ],
+            "marker": [
+              308,
+              428
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              229,
+              317,
+              389,
+              544
+            ],
+            "crop_garment": 0.613
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two open-top pentagonal patch pockets sewn onto the back seat",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              553,
+              411,
+              613,
+              527
+            ],
+            "marker": [
+              583,
+              465
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              503,
+              355,
+              663,
+              583
+            ],
+            "crop_garment": 0.746
+          }
+        ]
+      },
+      {
+        "id": "rule-pocket",
+        "kind": "pocket",
+        "label": "Rule pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow layered utility rule pocket on the outer right thigh",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              283,
+              537,
+              291,
+              658
+            ],
+            "marker": [
+              286,
+              600
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              229,
+              484,
+              389,
+              711
+            ],
+            "crop_garment": 0.602
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              682,
+              509,
+              717,
+              655
+            ],
+            "marker": [
+              700,
+              610
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              612,
+              468,
+              772,
+              696
+            ],
+            "crop_garment": 0.604
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Coloured drawing shows tan canvas rather than indigo denim",
+        "placements": []
+      },
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "Heavy tan-brown matte cotton duck canvas rendered across the garment in coloured view",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              620,
+              355,
+              760
+            ],
+            "marker": [
+              330,
+              690
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              250,
+              576,
+              410,
+              804
+            ],
+            "crop_garment": 0.692
+          }
+        ]
+      },
+      {
+        "id": "hickory-stripe",
+        "kind": "pattern",
+        "label": "Hickory stripe",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Solid tan fabric with no stripe pattern",
+        "placements": []
+      },
+      {
+        "id": "plain-hem",
+        "kind": "hem",
+        "label": "Plain hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Simple turned-under stitched trouser hems with no cuffs or ties",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              931,
+              358,
+              954
+            ],
+            "marker": [
+              320,
+              943
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              270,
+              772,
+              430,
+              1000
+            ],
+            "crop_garment": 0.59
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              538,
+              931,
+              613,
+              954
+            ],
+            "marker": [
+              576,
+              943
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              526,
+              772,
+              686,
+              1000
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "bib-and-brace",
+        "kind": "waistband",
+        "label": "Bib and braces",
+        "visible": true,
+        "status": "local",
+        "reason": "Front chest bib panel held up by shoulder straps crossing into a high back panel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              47,
+              449,
+              378
+            ],
+            "marker": [
+              372,
+              204
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              266,
+              118,
+              478,
+              419
+            ],
+            "crop_garment": 0.589
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              548,
+              47,
+              706,
+              378
+            ],
+            "marker": [
+              627,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              510,
+              111,
+              721,
+              412
+            ],
+            "crop_garment": 0.582,
+            "primary_reason": "anatomy close-up distinct from side-button-opening, bib-pocket, rule-pocket, overall-buckles, hammer-loop"
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Trouser legs run straight from thigh to hem with minimal taper",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              381,
+              580,
+              462,
+              950
+            ],
+            "marker": [
+              422,
+              810
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              316,
+              613,
+              527,
+              913
+            ],
+            "crop_garment": 0.593
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs are straight-cut rather than wide-leg",
+        "placements": []
+      },
+      {
+        "id": "overall-buckles",
+        "kind": "detail",
+        "label": "Overall buckles",
+        "visible": true,
+        "status": "local",
+        "reason": "Metal slide adjusters and clasp hooks fastening shoulder straps to bib buttons",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              316,
+              115,
+              344,
+              202
+            ],
+            "marker": [
+              329,
+              131
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              265,
+              74,
+              425,
+              301
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              571,
+              122,
+              598,
+              201
+            ],
+            "marker": [
+              584,
+              175
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              519,
+              69,
+              679,
+              296
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "hammer-loop",
+        "kind": "detail",
+        "label": "Hammer loop",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched fabric loop sewn on the outer left leg below the back pocket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              454,
+              531,
+              464,
+              563
+            ],
+            "marker": [
+              459,
+              547
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              357,
+              433,
+              517,
+              661
+            ],
+            "crop_garment": 0.618
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              536,
+              507,
+              572,
+              563
+            ],
+            "marker": [
+              550,
+              548
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              481,
+              421,
+              641,
+              649
+            ],
+            "crop_garment": 0.602
+          }
+        ]
+      },
+      {
+        "id": "triple-stitched-seams",
+        "kind": "detail",
+        "label": "Triple-stitched seams",
+        "visible": true,
+        "status": "global",
+        "reason": "Three parallel rows of reinforcement stitching along the main outer leg seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              680,
+              296,
+              835
+            ],
+            "marker": [
+              289,
+              755
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              238,
+              644,
+              398,
+              871
+            ],
+            "crop_garment": 0.587
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "coveralls",
+        "tells": [
+          {
+            "feature": "Bib stopping at the chest with shoulder straps instead of sleeves and a full front opening",
+            "component_id": "bib-and-brace",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              47,
+              449,
+              378
+            ],
+            "marker": [
+              372,
+              204
+            ],
+            "crop": [
+              266,
+              118,
+              478,
+              419
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "navy-dungarees/Chest bib and shoulder straps rising above the waist",
+              "painter-pants/Chest bib and shoulder straps extending above a beltless waist"
+            ]
+          },
+          {
+            "feature": "Cross-back straps leaving the arms and most of the back bare",
+            "component_id": "bib-and-brace",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              548,
+              47,
+              706,
+              378
+            ],
+            "marker": [
+              627,
+              210
+            ],
+            "crop": [
+              510,
+              111,
+              721,
+              412
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "garment_id": "navy-dungarees",
+        "tells": [
+          {
+            "feature": "Chest bib and shoulder straps rising above the waist",
+            "component_id": "bib-and-brace",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              47,
+              449,
+              378
+            ],
+            "marker": [
+              372,
+              204
+            ],
+            "crop": [
+              266,
+              118,
+              478,
+              419
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "coveralls/Bib stopping at the chest with shoulder straps instead of sleeves and a full front opening",
+              "painter-pants/Chest bib and shoulder straps extending above a beltless waist"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "painter-pants",
+        "tells": [
+          {
+            "feature": "Chest bib and shoulder straps extending above a beltless waist",
+            "component_id": "bib-and-brace",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              47,
+              449,
+              378
+            ],
+            "marker": [
+              372,
+              204
+            ],
+            "crop": [
+              266,
+              118,
+              478,
+              419
+            ],
+            "crop_garment": 0.589,
+            "crop_shared_with": [
+              "coveralls/Bib stopping at the chest with shoulder straps instead of sleeves and a full front opening",
+              "navy-dungarees/Chest bib and shoulder straps rising above the waist"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 106.7,
+      "usage": {
+        "prompt": 4517,
+        "output": 1642,
+        "thinking": 14336
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole garment in stiff brown cotton duck canvas: bib, bib pocket, shoulder straps, back panel, both legs, all patch, rule and back pockets and the hammer loop in the same brown duck. The inside of the cloth visible behind the straps and at the bib edges is the same brown, slightly duller. The strap clasps/buckles are plain metal. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with brown duck or hickory stripe."
+      },
+      {
+        "field": "summary",
+        "quote": "in brown duck, hickory stripe or rigid dark denim"
+      },
+      {
+        "field": "variants[1].differences",
+        "quote": "Stiff, tightly woven cotton duck, usually brown, instead of denim"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "brown duck and hickory stripe are the best place to start"
+      },
+      {
+        "field": "origin.text",
+        "quote": "straps got wider and gained metal clasps"
+      }
+    ]
+  }
+}

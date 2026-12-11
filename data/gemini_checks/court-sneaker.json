@@ -1,0 +1,69 @@
+{
+  "garment_id": "court-sneaker",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T07:11:07+00:00",
+  "seconds": 79.8,
+  "usage": {
+    "prompt": 1184,
+    "output": 2751,
+    "thinking": 5359
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Thomas Turner's scholarly history The Sports Shoe: A History from Field to Fashion (Bloomsbury, 2019) documents rubber-soled leather lawn-tennis shoes in Britain in 1889–90 (citing the weekly Pastime on Manfield and Sons' buckskin, calf, and Russia leather models), notes that vulcanized canvas shoes then dominated from the 1920s until Adidas France introduced the white oxhide, molded-sole Haillet in the mid-1960s, and confirms its renaming for Stan Smith. The Bata Shoe Museum's Out of the Box exhibition and book confirm the dual-endorsement transition ending in 1978, and the International Directory of Company Histories (Vol. 33) confirms K-Swiss launched the Classic in California in 1966.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The Sports Shoe: A History from Field to Fashion (Thomas Turner, Bloomsbury, 2019)",
+          "url": "https://www.perlego.com/book/875739/the-sports-shoe-a-history-from-field-to-fashion-pdf",
+          "kind": "book",
+          "says": "Quotes the London sports weekly Pastime (1889–90) on Manfield and Sons offering lawn-tennis shoes where 'every kind of rubber sole is united with canvas, buckskin, calf, and Russia [leather]'."
+        },
+        {
+          "title": "The Rise of Sneaker Culture (CBS News, on Bata Shoe Museum's Out of the Box)",
+          "url": "https://www.cbsnews.com/pictures/the-rise-of-sneaker-culture/",
+          "kind": "writeup",
+          "says": "Summarizes Elizabeth Semmelhack's Out of the Box exhibition: the Robert Haillet carried both Haillet's signature on the upper and Stan Smith's portrait and signature on the tongue before Haillet's name was dropped by 1978."
+        },
+        {
+          "title": "K-Swiss Inc. — International Directory of Company Histories, Vol. 33 (Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/k-swiss-inc",
+          "kind": "book",
+          "says": "Confirms Swiss brothers Art and Earnest Brunner moved to California in 1966, founded K-Swiss, and launched their leather tennis shoe, the Classic."
+        }
+      ]
+    },
+    {
+      "field": "fashion_history[2] 1980s-1990s Everyday white sneaker and West Coast hip-hop",
+      "verdict": "disputed",
+      "finding": "The Los Angeles Times (2022) confirms the Stan Smith entered the Guinness Book of World Records in 1988 at about 22 million pairs sold, and the Reebok Archive confirms the garment-leather Club C launched in 1985. Photographic and interview evidence confirms Dr. Dre (Janette Beckman's 1990 Los Angeles portrait) and Ice-T wore white K-Swiss Classics, but no reliable source links DJ Quik to the shoe, and the claim that the Air Force 1 displaced K-Swiss in the 1990s is contradicted by Los Angeles Times reporting showing K-Swiss Classic sales surging in the late 1990s and early 2000s with hip-hop-backed ads.",
+      "suggested_text": "By the 1980s the Stan Smith had lost ground on court to newer shoes but sold heavily as casual wear, reaching about 22 million pairs by 1988 and earning a place in the Guinness Book of World Records. Reebok's soft-leather Club C (1985) joined it. In 1990s Los Angeles, the K-Swiss Classic became a staple of West Coast hip-hop style, worn by rappers such as Dr. Dre and Ice-T, and saw renewed commercial growth in the late 1990s and early 2000s through hip-hop-scored ad campaigns.",
+      "evidence": [
+        {
+          "title": "50 years after Stan Smith's Wimbledon title, shoe line a feat — Los Angeles Times (July 9, 2022)",
+          "url": "https://www.latimes.com/sports/story/2022-07-07/stan-smith-tennis-shoes-wimbledon-champion-50-years-ago",
+          "kind": "archive",
+          "says": "Reports that Stan Smith's shoe made the Guinness Book of World Records in 1988 for the most pairs sold at approximately 22 million."
+        },
+        {
+          "title": "Dr. Dre Wears a Mickey Mouse Watch — Hodinkee (August 25, 2021)",
+          "url": "https://www.hodinkee.com/articles/that-time-dr-dre-wore-a-mickey-mouse-watch",
+          "kind": "writeup",
+          "says": "Documents photographer Janette Beckman's 1990 Los Angeles portrait of N.W.A. co-founder Dr. Dre wearing a Raiders hat, Jordan track jacket, and a pair of K-Swiss sneakers."
+        },
+        {
+          "title": "K-Swiss Is Making Big Strides Without Utilizing Star Power — Los Angeles Times (December 30, 2002)",
+          "url": "https://www.latimes.com/archives/la-xpm-2002-dec-30-fi-kswiss30-story.html",
+          "kind": "archive",
+          "says": "Reports that K-Swiss Classic shipments jumped 160% to 943,000 pairs in a single quarter in late 2002, driven by rap-beat television commercials."
+        }
+      ]
+    }
+  ]
+}

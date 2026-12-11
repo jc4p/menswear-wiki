@@ -1,0 +1,655 @@
+{
+  "garment_id": "espadrille",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Draw the classic flat slip-on espadrille: plain canvas upper with toe and vamp in one piece, hand-stitched to a flat coiled jute rope sole with a thin rubber pad underneath. No ribbons, ties or straps. In the top view the inside is a plain fabric-covered insole, not exposed rope.",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: classic flat slip-on per summary (redo), one-piece canvas toe/vamp, hand-stitched to coiled jute rope sole with thin rubber pad. Ankle ribbon ties are listed in components but belong to the Catalan variant; deliberately not drawn.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9975
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          56,
+          354,
+          644,
+          682
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          674,
+          69,
+          926,
+          932
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "cotton-duck-canvas",
+        "kind": "fabric",
+        "label": "Cotton duck canvas",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-duck-canvas / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              425,
+              622,
+              585
+            ],
+            "marker": [
+              515,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              384,
+              361,
+              653,
+              649
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "linen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "linen"
+        ]
+      },
+      {
+        "id": "linen",
+        "kind": "fabric",
+        "label": "Linen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-duck-canvas / linen apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              415,
+              425,
+              622,
+              585
+            ],
+            "marker": [
+              515,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              384,
+              361,
+              653,
+              649
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "cotton-duck-canvas"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-duck-canvas"
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": true,
+        "status": "global",
+        "reason": "visible interior wall of upper is single-layer shell fabric with no separate lining",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              370,
+              402,
+              605,
+              495
+            ],
+            "marker": [
+              480,
+              448
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              377,
+              328,
+              604,
+              569
+            ],
+            "crop_garment": 0.59
+          }
+        ]
+      },
+      {
+        "id": "hand-stitched-rope-sole",
+        "kind": "construction",
+        "label": "Upper stitched to rope sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thick vertical stitches join the canvas upper directly along the top edge of the rope sole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              215,
+              586,
+              385,
+              624
+            ],
+            "marker": [
+              300,
+              603
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              68,
+              547,
+              632,
+              618
+            ],
+            "refined": true,
+            "crop": [
+              220,
+              520,
+              380,
+              690
+            ],
+            "crop_garment": 0.862
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              735,
+              78,
+              850,
+              122
+            ],
+            "marker": [
+              792,
+              92
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              685,
+              83,
+              915,
+              917
+            ],
+            "refined": true,
+            "crop": [
+              712,
+              35,
+              872,
+              205
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "jute-rope-sole",
+        "kind": "sole",
+        "label": "Jute rope sole",
+        "visible": true,
+        "status": "local",
+        "reason": "braided jute rope sole band wraps around the full perimeter of the shoe",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              295,
+              602,
+              465,
+              656
+            ],
+            "marker": [
+              380,
+              636
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              66,
+              550,
+              633,
+              658
+            ],
+            "refined": true,
+            "crop": [
+              300,
+              544,
+              460,
+              714
+            ],
+            "crop_garment": 0.7
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              893,
+              280,
+              920,
+              420
+            ],
+            "marker": [
+              909,
+              350
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              685,
+              83,
+              915,
+              917
+            ],
+            "refined": true,
+            "crop": [
+              817,
+              265,
+              977,
+              435
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "composition-sole",
+        "kind": "sole",
+        "label": "Composition sole",
+        "visible": true,
+        "status": "local",
+        "reason": "thin flat rubber outsole pad attached beneath the rope sole",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              482,
+              635,
+              632,
+              663
+            ],
+            "marker": [
+              555,
+              652
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              69,
+              611,
+              629,
+              668
+            ],
+            "refined": true,
+            "crop": [
+              475,
+              556,
+              635,
+              727
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "smooth rounded canvas toe with no cap, seams, or decoration",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              76,
+              455,
+              235,
+              595
+            ],
+            "marker": [
+              160,
+              535
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              52,
+              415,
+              259,
+              635
+            ],
+            "crop_garment": 0.593
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              697,
+              102,
+              903,
+              320
+            ],
+            "marker": [
+              800,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              666,
+              68,
+              934,
+              354
+            ],
+            "crop_garment": 0.635
+          }
+        ]
+      },
+      {
+        "id": "pull-on",
+        "kind": "lacing",
+        "label": "Pull-on",
+        "visible": true,
+        "status": "local",
+        "reason": "laceless slip-on opening with small side gussets and no fastenings",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              250,
+              368,
+              415,
+              520
+            ],
+            "marker": [
+              365,
+              478
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              225,
+              330,
+              440,
+              558
+            ],
+            "crop_garment": 0.594
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              705,
+              350,
+              895,
+              550
+            ],
+            "marker": [
+              798,
+              445
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              676,
+              318,
+              924,
+              582
+            ],
+            "crop_garment": 0.85
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "skate-shoe",
+        "tells": [
+          {
+            "feature": "band of coiled rope around the sole edge",
+            "component_id": "jute-rope-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              66,
+              550,
+              633,
+              658
+            ],
+            "marker": [
+              380,
+              636
+            ],
+            "crop": [
+              212,
+              464,
+              476,
+              744
+            ],
+            "crop_garment": 0.716,
+            "crop_shared_with": [
+              "plimsoll/braided rope sole sidewall instead of smooth rubber foxing",
+              "deck-shoe/rope-edged sole"
+            ]
+          },
+          {
+            "feature": "visible stitches joining the canvas upper to the rope sole",
+            "component_id": "hand-stitched-rope-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              68,
+              547,
+              632,
+              618
+            ],
+            "marker": [
+              300,
+              603
+            ],
+            "crop": [
+              261,
+              490,
+              434,
+              675
+            ],
+            "crop_garment": 0.943
+          }
+        ]
+      },
+      {
+        "garment_id": "plimsoll",
+        "tells": [
+          {
+            "feature": "laceless slip-on instep",
+            "component_id": "pull-on",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              705,
+              350,
+              895,
+              550
+            ],
+            "marker": [
+              798,
+              445
+            ],
+            "crop": [
+              676,
+              318,
+              924,
+              582
+            ],
+            "crop_garment": 0.85,
+            "crop_shared_with": [
+              "deck-shoe/laceless slip-on vamp and plain collar with no laces"
+            ]
+          },
+          {
+            "feature": "braided rope sole sidewall instead of smooth rubber foxing",
+            "component_id": "jute-rope-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              66,
+              550,
+              633,
+              658
+            ],
+            "marker": [
+              380,
+              636
+            ],
+            "crop": [
+              212,
+              464,
+              476,
+              744
+            ],
+            "crop_garment": 0.716,
+            "crop_shared_with": [
+              "skate-shoe/band of coiled rope around the sole edge",
+              "deck-shoe/rope-edged sole"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "deck-shoe",
+        "tells": [
+          {
+            "feature": "rope-edged sole",
+            "component_id": "jute-rope-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              66,
+              550,
+              633,
+              658
+            ],
+            "marker": [
+              380,
+              636
+            ],
+            "crop": [
+              212,
+              464,
+              476,
+              744
+            ],
+            "crop_garment": 0.716,
+            "crop_shared_with": [
+              "skate-shoe/band of coiled rope around the sole edge",
+              "plimsoll/braided rope sole sidewall instead of smooth rubber foxing"
+            ]
+          },
+          {
+            "feature": "laceless slip-on vamp and plain collar with no laces",
+            "component_id": "pull-on",
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              705,
+              350,
+              895,
+              550
+            ],
+            "marker": [
+              798,
+              445
+            ],
+            "crop": [
+              676,
+              318,
+              924,
+              582
+            ],
+            "crop_garment": 0.85,
+            "crop_shared_with": [
+              "plimsoll/laceless slip-on instep"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 87.5,
+      "usage": {
+        "prompt": 4323,
+        "output": 1179,
+        "thinking": 11846
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Navy cotton canvas for the whole upper: vamp and heel. The coiled rope band around the sole in pale natural jute, nearly white, following the rope texture already drawn. The thin rubber pad under the rope as drawn, neutral. The stitches binding canvas to rope as drawn, neutral. Unlined: the inside shows the same navy canvas, only through the opening.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with navy, then ecru."
+      },
+      {
+        "field": "summary",
+        "quote": "Buy it in plain navy or ecru canvas on a flat sole"
+      },
+      {
+        "field": "variants[3].differences",
+        "quote": "Almost all modern soles are jute, which is softer and pale, nearly white when new."
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      }
+    ]
+  }
+}

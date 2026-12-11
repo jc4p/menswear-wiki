@@ -1,0 +1,43 @@
+{
+  "garment_id": "sack-suit",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:10:09+00:00",
+  "seconds": 62.3,
+  "usage": {
+    "prompt": 1005,
+    "output": 1831,
+    "thinking": 4311
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "No primary period catalog settles the exact debut year, and authoritative sources remain split across the turn of the 20th century: Alan Flusser's Clothes and the Man (1985) dates the Brooks Brothers sack suit to 'near the turn of the century,' George Plimpton and Ivy Style cite 1895 (with Ivy Style noting from Brooks' own book Generations of Style that the three-button cut arrived after 1918), while Brooks' heritage timeline and secondary histories cite 1901. Brooks Brothers' current product pages for the reissued No. 1 Sack Suit state it was 'Perfected by us in the 1910s and reintroduced today,' and Ivy Style (2013, 2020, 2024) and InsideHook (2024) confirm both the 2010s shift to the slimmer Cambridge sack and the 2024 reissue.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Clothes and The Man: The Principles of Fine Men's Dress (Alan Flusser, Villard Books, 1985)",
+          "url": "https://www.scribd.com/document/799385385/Clothes-and-the-Man-the-Principles-of-Fine-Men-s-Dress-Flusser-Alan-J-1985-New-York-Villard-Books-9780394546230-753ff33c62c482b31c7e",
+          "kind": "book",
+          "says": "The sack, or Brooks Brothers natural-shoulder, suit was 'first popularized near the turn of the century' with a shapeless, nondarted jacket, soft unpadded shoulders, flap pockets, and a single rear vent."
+        },
+        {
+          "title": "Men's American-Made No.1 Sack Suit in Wool | Brooks Brothers",
+          "url": "https://www.brooksbrothers.com/american-made-no.1-sack-suit-in-wool/MK01320.html",
+          "kind": "maker",
+          "says": "The No. 1 Sack Suit: a Brooks Brothers icon. Perfected by us in the 1910s and reintroduced today with heritage details: our signature 3/2 roll lapel, unpadded shoulders, undarted front and flat-front trouser."
+        },
+        {
+          "title": "The Rise And Fall Of The Ivy League Look | Ivy Style",
+          "url": "https://www.ivy-style.com/the-rise-and-fall-of-the-ivy-league-look.html",
+          "kind": "writeup",
+          "says": "Dates the No. 1 Sack Suit to 1895 (noting it became three-button after 1918 per Brooks Brothers' book Generations of Style by John William Cooke) and reports that Brooks Brothers had replaced it with the slimmer 'Cambridge' version."
+        }
+      ]
+    }
+  ]
+}

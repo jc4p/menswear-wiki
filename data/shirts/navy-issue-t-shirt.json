@@ -1,0 +1,541 @@
+{
+  "id": "navy-issue-t-shirt",
+  "name": "US Navy T-Shirt",
+  "aka": [
+    "skivvy shirt",
+    "skivvy tee",
+    "skivvies",
+    "gob shirt",
+    "light undershirt",
+    "quarter-sleeve undershirt",
+    "crew-neck undershirt",
+    "white tee"
+  ],
+  "category": "shirt",
+  "type": "tees",
+  "lineage": [
+    "military",
+    "undershirt"
+  ],
+  "style_tags": [
+    "military",
+    "americana",
+    "rockabilly",
+    "hip-hop",
+    "minimalist",
+    "heritage"
+  ],
+  "length": "hip",
+  "formality": 1,
+  "summary": "A plain white crew-neck undershirt in light cotton knit with very short sleeves, written into the US Navy's uniform regulations by 1913. Sailors wore it alone on deck, soldiers wore it alone in the Pacific in WWII, and after the war it became the plain white T-shirt. Wear it white, close-fitting and with a flat neck, with denim, khaki and work jackets; it stops at a blazer and never goes under a suit.",
+  "era": {
+    "start_year": 1913,
+    "end_year": null,
+    "text": "The Navy's 1913 Uniform Regulations describe a 'light undershirt' of the lightest cotton, buttonless, with sleeves 'only long enough to cover the armpit'. 1913 is the year museums and the 2013 'T-shirt turns 100' coverage use. The Navy still prescribes a plain undershirt with quarter-length sleeves, crew neck required with the jumper and aboard ship, and the Defense Department still buys a cotton quarter-sleeve undershirt.",
+    "sources": [
+      "usn-regs-1913",
+      "vam-tshirts-1",
+      "henry-ford-tees",
+      "navy-art-3501-101",
+      "everyspec-a-a-50013"
+    ],
+    "confidence": "primary",
+    "note": "The 1913 regulations show the shirt existed by then, not that it was new that year; earlier editions weren't checked. The V&A calls the 1913 shirt woollen, but the regulation text says the light undershirt was cotton (the heavy one was wool and cotton). The Kansas City Star notes that European navies already wore light summer undershirts, so 1913 is the US Navy's date, not the first T-shirt."
+  },
+  "origin": {
+    "text": "Issued by the US Navy to enlisted men. The 1913 regulations set three undershirts: a heavy one knitted of wool and cotton, bleached white, with an elastic 'collarette' at the neck, no buttons and long sleeves; a medium one at half the weight with sleeves that stop above the elbow; and the light one, the same pattern in the lightest durable cotton with sleeves just covering the armpit. It followed the white flannel undershirts that sailors had long worn under their jumpers and stripped down to on deck. Fruit of the Loom supplied white T-shirts to the Navy from the 1910s, and Hanes became a major military supplier.",
+    "sources": [
+      "usn-regs-1913",
+      "heddels-skivvy",
+      "vam-tshirts-1",
+      "encyclopedia-tshirt"
+    ],
+    "confidence": "primary",
+    "note": "The regulation text is from Google Books snippets of the 1913 edition (paragraphs 192-194). The medium undershirt is described only by Heddels, which also wrongly calls the cloth 'woven'; the regulation says 'knitted'. The Fruit of the Loom and Hanes roles come from the Encyclopedia of Clothing and Fashion entry and weren't checked against company records."
+  },
+  "spec_id": "A-A-50013",
+  "designed_for": {
+    "text": "Underwear for sailors: a light, washable layer under the jumper that could be worn alone on deck at sea. Cotton dried faster than the itchy wool undershirts it joined, and with no buttons it went on quickly. The Navy still requires the crew-neck version with jumper uniforms and aboard ship.",
+    "sources": [
+      "usn-regs-1913",
+      "vam-tshirts-1",
+      "encyclopedia-tshirt",
+      "hnn-kc-star",
+      "navy-art-3501-101"
+    ],
+    "confidence": "secondary",
+    "note": "spec_id is the current Defense Department commercial item description for a cotton quarter-sleeve undershirt (A-A-50013G, 2009), not the 1913 regulation."
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 65,
+    "max_f": 95,
+    "note": "Worn alone it's a hot-weather shirt, comfortable from the mid-60s °F up to the hottest days. Below that it becomes what it was made for, a base layer: under a chambray or flannel shirt into the 50s °F, and under a sweatshirt and jacket in winter."
+  },
+  "components": {
+    "collar": [
+      "crew-neck"
+    ],
+    "closure": [
+      "pullover"
+    ],
+    "fabric": [
+      "cotton-jersey"
+    ],
+    "detail": [
+      "quarter-sleeves",
+      "stenciled-markings"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Original quarter-sleeve skivvy (1910s-1940s)",
+      "years": "1913-1940s",
+      "differences": "Thin, light cotton knit, a long body for tucking in, and very short sleeves that stop just past the armpit. The owner's name was stencilled on it. Looks small and clingy next to a modern tee.",
+      "sources": [
+        "usn-regs-1913",
+        "heddels-skivvy",
+        "encyclopedia-tshirt"
+      ],
+      "confidence": "secondary",
+      "short_name": "Original skivvy",
+      "swatch": []
+    },
+    {
+      "name": "WWII khaki and olive undershirts",
+      "years": "1944-1945",
+      "differences": "White shirts made soldiers easy targets in the jungle, so troops dyed them, and from 1944 khaki tees replaced the white ones as standard issue for troops in the South Pacific.",
+      "sources": [
+        "vam-tshirts-2",
+        "encyclopedia-tshirt"
+      ],
+      "confidence": "secondary",
+      "short_name": "WWII khaki undershirts",
+      "swatch": [
+        {
+          "name": "khaki",
+          "hex": "#C3B091",
+          "from_drawing": false
+        },
+        {
+          "name": "olive",
+          "hex": "#6B6B3A",
+          "from_drawing": false
+        }
+      ]
+    },
+    {
+      "name": "Reproduction skivvies (Japanese and US)",
+      "years": "2000s-present",
+      "differences": "Repro makers copy the 1930s-40s issue undershirt. Buzz Rickson's knits its version from 20-count yarn with two-needle stitching and sells it in a copy of a government-issue packet. Heddels lists The Real McCoy's, Mister Freedom, Eastman and Warehouse among the makers of skivvy tees; weight and fit vary by maker.",
+      "sources": [
+        "toyo-br78960",
+        "heddels-skivvy"
+      ],
+      "confidence": "secondary",
+      "note": "The Buzz Rickson's details are from Toyo Enterprise's own product page. No source found dates the first reproductions; 2000s is an estimate.",
+      "short_name": "Reproduction skivvies",
+      "swatch": []
+    },
+    {
+      "name": "Current Navy issue undershirt",
+      "years": "1970s-present",
+      "differences": "Plain white, in 100% cotton or poly/cotton, with quarter-length sleeves; crew or V-neck is allowed, but the crew neck is required with the jumper and aboard ship. The sailor's name is marked on the outside front near the hem.",
+      "sources": [
+        "heddels-skivvy",
+        "navy-art-3501-101"
+      ],
+      "confidence": "primary",
+      "note": "Heddels cites the 1970 regulations for a 'white cotton or polycotton undershirt with quarter sleeves'; the rest is the current regulation.",
+      "short_name": "Current Navy issue",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1920s-1930s",
+      "scene": "Name, campus sport and the first civilian tees",
+      "text": "F. Scott Fitzgerald's This Side of Paradise (1920) already lists a 'T shirt' in a student's kit. In 1932 USC put plain tees under its football pads, and students started wearing them. In 1938 Sears sold tees as outerwear, calling them 'gob' shirts after the slang for a sailor.",
+      "sources": [
+        "vam-tshirts-2"
+      ],
+      "confidence": "secondary",
+      "who": "Students and Sears",
+      "short": "USC put tees under football pads in 1932; Sears sold 'gob' shirts as outerwear in 1938."
+    },
+    {
+      "decades": "1940s",
+      "scene": "World War II",
+      "text": "The Army adopted the shirt in 1942, and troops in the Pacific heat wore it alone as outerwear. In 1941 Sears re-advertised it as an Army-style shirt with the line 'You don't need to be a soldier to have your own personal T-shirt', and returning servicemen kept wearing it after the war.",
+      "sources": [
+        "vam-tshirts-2",
+        "henry-ford-tees",
+        "encyclopedia-tshirt"
+      ],
+      "confidence": "secondary",
+      "who": "US Army, World War II",
+      "short": "Adopted by the Army in 1942; Pacific troops wore it alone and kept it after."
+    },
+    {
+      "decades": "1950s",
+      "scene": "Brando, Dean and the greasers",
+      "text": "Marlon Brando wore a sweat-soaked white tee as Stanley Kowalski in A Streetcar Named Desire (1951), then a T-shirt under a black leather jacket in The Wild One (1953). James Dean wore a white tee under his red jacket in Rebel Without a Cause (1955). White tee, jeans and motorcycle jacket became the uniform of rebellious youth, and some schools banned the tee as too informal.",
+      "sources": [
+        "encyclopedia-tshirt",
+        "henry-ford-tees",
+        "asme-engineers-boot",
+        "heddels-rebel-2023"
+      ],
+      "confidence": "secondary",
+      "who": "Brando, Dean, greasers",
+      "short": "White tee, jeans and motorcycle jacket became rebel youth's uniform; some schools banned it."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Designer minimalism",
+      "text": "Designers took up the plain tee: Bruce Weber's photographs for Calvin Klein made it a 1990s image of minimalism, and designers including Giorgio Armani, Helmut Lang and Tom Ford wore it as their own uniform.",
+      "sources": [
+        "encyclopedia-tshirt"
+      ],
+      "confidence": "secondary",
+      "who": "Calvin Klein, Armani, Lang",
+      "short": "Bruce Weber's Calvin Klein photos made it a 1990s image of minimalism."
+    },
+    {
+      "decades": "2000s",
+      "scene": "Hip-hop and the tall white tee",
+      "text": "Rappers made a crisp white tee, regular or 'tall', the centre of an outfit, often topped with a gold or platinum chain. Retailers came to associate the tall tee with gang culture.",
+      "sources": [
+        "xxl-white-tee",
+        "complex-tall-tee"
+      ],
+      "confidence": "secondary",
+      "who": "Hip-hop",
+      "short": "A crisp white tee, regular or tall, centre of the outfit, often with a chain."
+    },
+    {
+      "decades": "2000s-present",
+      "scene": "Japanese repro and heritage menswear",
+      "text": "Japanese reproduction brands and streetwear labels went back to the issue undershirt itself, and heritage shops now sell exact copies of WWII skivvies in government-style packets.",
+      "sources": [
+        "heddels-skivvy",
+        "toyo-br78960"
+      ],
+      "confidence": "secondary",
+      "who": "Japanese repro, heritage shops",
+      "short": "Exact copies of WWII skivvies, sold in government-style packets."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "us-navy-chambray-shirt",
+      "relation": "sibling",
+      "note": "The sailor's chambray working shirt; Heddels shows period photos of sailors in skivvy tees and chambrays together.",
+      "sources": [
+        "heddels-skivvy"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "double-rider-jacket",
+      "note": "1950s: Brando wore a T-shirt under a black leather jacket in The Wild One (1953), and white tee, jeans and black leather motorcycle jacket became the uniform of the decade's young nonconformists.",
+      "sources": [
+        "encyclopedia-tshirt",
+        "asme-engineers-boot"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "levis-501xx",
+      "note": "The same 1950s rebel look: Brando's Wild One outfit paired the T-shirt with rolled-up Levi's, and white tee and blue jeans went together from then on.",
+      "sources": [
+        "asme-engineers-boot",
+        "encyclopedia-tshirt"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "engineer-boot",
+      "note": "The boots that finished Brando's Wild One outfit of leather jacket, T-shirt and rolled-up Levi's, copied by 1950s bikers and teenagers.",
+      "sources": [
+        "asme-engineers-boot"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "windbreaker",
+      "note": "James Dean in Rebel Without a Cause (1955): the red jacket over a white T-shirt and jeans, a look Heddels says came to stand for 1950s menswear.",
+      "sources": [
+        "heddels-rebel-2023"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "armani-unstructured-suit",
+      "note": "1980s: Don Johnson's Sonny Crockett in Miami Vice wore T-shirts under unstructured jackets; Michael Mann credits Armani for the idea.",
+      "sources": [
+        "thr-miami-vice"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "pocket-tee",
+      "how_to_tell_apart": "A pocket tee has a patch pocket on the left chest; the issue undershirt never had one. The original issue shirt also has very short sleeves ending just past the armpit and a long body for tucking in.",
+      "sources": [
+        "usn-regs-1913",
+        "heddels-skivvy"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A patch pocket** on the left chest.",
+      "tell_component": "patch-pocket"
+    },
+    {
+      "garment_id": "ringer-tee",
+      "how_to_tell_apart": "A ringer has a neck band and sleeve bands in a contrasting colour. The Navy tee is one plain colour, white, neck band included.",
+      "sources": [
+        "usn-regs-1913",
+        "navy-art-3501-101"
+      ],
+      "confidence": "primary",
+      "tell_short": "**Contrast-colour bands** at the neck and sleeves.",
+      "tell_component": "contrast-rib-trim"
+    },
+    {
+      "garment_id": "henley",
+      "how_to_tell_apart": "A henley has a short buttoned placket at the neck. The Navy tee has no buttons at all, just a round knit neck band.",
+      "sources": [
+        "usn-regs-1913"
+      ],
+      "confidence": "primary",
+      "tell_short": "**A short buttoned placket** at the neck.",
+      "tell_component": "henley-placket"
+    }
+  ],
+  "notable_makers": [
+    "Fruit of the Loom",
+    "Hanes",
+    "Buzz Rickson's",
+    "The Real McCoy's",
+    "Warehouse & Co.",
+    "Mister Freedom",
+    "Eastman"
+  ],
+  "sources": [
+    {
+      "key": "usn-regs-1913",
+      "kind": "spec",
+      "title": "Uniform Regulations, United States Navy, Together with Uniform Regulations Common to Both Navy and Marine Corps (Navy Department, 1913), p. 60, paras. 192-194",
+      "url": "https://books.google.com/books?id=VO4WAQAAIAAJ&pg=PA60"
+    },
+    {
+      "key": "navy-art-3501-101",
+      "kind": "spec",
+      "title": "US Navy Uniform Regulations, Article 3501.101: Undershirt, White (MyNavy HR)",
+      "url": "https://www.mynavyhr.navy.mil/References/US-Navy-Uniforms/Uniform-Regulations/Uniform-Components/3501_101/"
+    },
+    {
+      "key": "everyspec-a-a-50013",
+      "kind": "spec",
+      "title": "A-A-50013G, Commercial Item Description: Undershirt, Quarter-Sleeve (2009), EverySpec",
+      "url": "https://everyspec.com/COMML_ITEM_DESC/A-A-50000_A-A-50999/A-A-50013G_32138/"
+    },
+    {
+      "key": "vam-tshirts-1",
+      "kind": "museum",
+      "title": "T-Shirts 101, Kristian Volsing (V&A Blog, 2014)",
+      "url": "https://www.vam.ac.uk/blog/news/t-shirts-101-part-1"
+    },
+    {
+      "key": "vam-tshirts-2",
+      "kind": "museum",
+      "title": "T-Shirts 101 - Part 2, Kristian Volsing (V&A Blog, 2014)",
+      "url": "https://www.vam.ac.uk/blog/news/t-shirts-101-part-2"
+    },
+    {
+      "key": "henry-ford-tees",
+      "kind": "museum",
+      "title": "Tees-R-Us: From Underwear to Everywhere, Aimee Burpee (The Henry Ford)",
+      "url": "https://www.thehenryford.org/collections/explore/tees-r-us--from-underwear-to-everywhere"
+    },
+    {
+      "key": "encyclopedia-tshirt",
+      "kind": "writeup",
+      "title": "T-Shirt (Encyclopedia of Clothing and Fashion, via Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/t-shirt-0"
+    },
+    {
+      "key": "hnn-kc-star",
+      "kind": "writeup",
+      "title": "Let's celebrate the 100th anniversary of the T-shirt (Kansas City Star, 2013, via History News Network)",
+      "url": "https://www.historynewsnetwork.org/article/152673"
+    },
+    {
+      "key": "heddels-skivvy",
+      "kind": "writeup",
+      "title": "Moments in Time: Skivvy T-Shirts (Heddels newsletter)",
+      "url": "https://heddels-newsletter.beehiiv.com/p/june-3-moments-in-time-skivvy-t-shirts"
+    },
+    {
+      "key": "xxl-white-tee",
+      "kind": "writeup",
+      "title": "Rappers in white T-shirts (XXL)",
+      "url": "https://www.xxlmag.com/rappers-white-t-shirt/"
+    },
+    {
+      "key": "complex-tall-tee",
+      "kind": "writeup",
+      "title": "#TBT: Detailing the Rise and Fall of the Tall Tee (Complex)",
+      "url": "https://www.complex.com/style/a/cameron-wolf/tbt-detailing-rise-and-fall-of-tall-tee"
+    },
+    {
+      "key": "toyo-br78960",
+      "kind": "maker",
+      "title": "Lot No. BR78960 / Buzz Rickson's Package T-Shirt Government Issue (Toyo Enterprise online store)",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000974/"
+    },
+    {
+      "key": "asme-engineers-boot",
+      "kind": "writeup",
+      "title": "Engineers Get the Boot (Michael MacRae, ASME, 2015)",
+      "url": "https://www.asme.org/topics-resources/content/engineers-get-the-boot"
+    },
+    {
+      "key": "heddels-rebel-2023",
+      "kind": "writeup",
+      "title": "Working Titles: Rebel Without a Cause (Heddels, 2023)",
+      "url": "https://www.heddels.com/2023/08/working-titles-rebel-without-a-cause/"
+    },
+    {
+      "key": "thr-miami-vice",
+      "kind": "writeup",
+      "title": "Miami Vice costume designers interview (The Hollywood Reporter)",
+      "url": "https://www.hollywoodreporter.com/lifestyle/style/miami-vice-michael-mann-costume-designers-interview-menswear-1235961920/"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Sailors had long stripped down to white flannel undershirts to work on deck[^vam-tshirts-1][^encyclopedia-tshirt]. By 1913 the US Navy's uniform regulations set out something lighter: a buttonless knitted undershirt in the lightest durable cotton, with sleeves 'only long enough to cover the armpit'[^usn-regs-1913]. Cotton dried faster and itched less than wool, and with no buttons it went on quickly[^vam-tshirts-1][^encyclopedia-tshirt][^hnn-kc-star]. Museums use 1913 as the date, though the regulations only show the shirt existed by then, not that it was new[^usn-regs-1913][^vam-tshirts-1][^henry-ford-tees].\n\nThe Army adopted it in 1942, and in the Pacific heat soldiers wore it alone[^vam-tshirts-2]. White made them easy targets in the jungle, so they dyed it, and from 1944 khaki tees were standard issue there[^vam-tshirts-2][^encyclopedia-tshirt]. Men came home and kept wearing it[^encyclopedia-tshirt]. Then Brando and Dean wore it on screen, white tee, jeans and leather became the uniform of rebellious youth, and some schools banned it[^encyclopedia-tshirt][^henry-ford-tees][^heddels-rebel-2023].\n\nThe Navy still requires a plain white crew-neck undershirt with quarter-length sleeves under the jumper and aboard ship[^navy-art-3501-101], and the Defense Department still buys a cotton quarter-sleeve undershirt[^everyspec-a-a-50013]. Repro makers now copy the wartime issue, some down to the government-style packet[^heddels-skivvy][^toyo-br78960].",
+    "fit": "Snug, not tight: close through the chest and upper arm, with enough room over the stomach that it doesn't outline it. The sleeves end high on the arm, above mid-bicep; once they reach toward the elbow it looks like a souvenir shirt. Check the neck band. It should be narrow, lie flat and sit at the base of the neck. A wide band looks cheap and a stretched one looks finished.\n\nUntucked, the hem lands at mid-fly. The long tail of the issue cut bunches below the belt when it hangs loose, so keep that cut for tucking in or for under a shirt. Oversized works with a dropped shoulder, a short hem and the neck still close, worn with wide trousers. A big tee with a loose neck and a long hem over slim jeans just looks like the wrong size.",
+    "wearing": "Its best company is denim and khaki: [[levis-501xx]] or [[army-khaki-chinos]], [[canvas-high-top]] or [[plimsoll]] shoes, and a work or military jacket over it, a [[double-rider-jacket]], [[levis-type-iii-trucker]], [[chore-coat]] or [[m-65-field-jacket]]. That outfit still works because nothing in it is trying. Worn alone, pick a jersey heavy enough that nothing shows through; the thin issue weight belongs under something. As a base layer, let a sliver of white crew neck show at the open collar of a [[us-navy-chambray-shirt]], [[flannel-shirt]] or [[og-107-utility-shirt]]. It frames the face better than bare skin or a V-neck.\n\nIt dresses up as far as a [[navy-blazer]] or soft [[sport-coat]] with chinos, and no further: under a suit it looks like you forgot the shirt. White is the colour to own. Grey marl is a good second; khaki and olive look best with other military pieces. Replace it when the collar goes wavy or the white turns dingy, because a tired white tee makes the whole outfit look tired.",
+    "keep": [
+      "A round, buttonless crew neck with a narrow knit band that lies flat",
+      "Plain cotton jersey",
+      "Short sleeves that end high on the arm",
+      "One colour throughout, neck band included: no pocket, no print, no contrast trim"
+    ],
+    "fine_to_change": [
+      "Heavier jersey than the light issue shirt, which is better when it's worn alone",
+      "Sleeves a little longer than the quarter sleeve, as long as they stay well above the elbow",
+      "Side seams or a tubular body",
+      "A shorter body cut to be worn untucked",
+      "A boxy or oversized cut, if the neck stays close and the hem stays short",
+      "Grey marl, khaki, olive or another solid colour instead of white"
+    ],
+    "no_longer": [
+      "A chest pocket makes it a [[pocket-tee]]",
+      "Contrast bands at the neck and sleeves make it a [[ringer-tee]]",
+      "A buttoned placket at the neck makes it a [[henley]]",
+      "A raised waffle knit makes it a [[waffle-thermal]]"
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "US Navy T-Shirt",
+      "card_line": "The US Navy's plain white crew-neck undershirt, in light cotton knit.",
+      "hero_mode": "signature",
+      "origin_short": "Written into the US Navy's uniform regulations by 1913: a buttonless undershirt in the lightest cotton, with sleeves just covering the armpit, that sailors could wear alone on deck.",
+      "wear_short": "White, close-fitting, with a flat neck. Wear it with denim, khaki and work jackets; it stops at a blazer and never goes under a suit.",
+      "formality_note": "Takes a blazer or soft sport coat over it, but no suit.",
+      "weather_note": "Alone from the mid-60s°F up; a base layer under shirts below that.",
+      "third_fact_note": "A round, buttonless crew neck with a narrow band that lies flat.",
+      "era_note": "In US Navy regulations from 1913, and the Navy prescribes it now.",
+      "fit_rule": "Snug, not tight; sleeves end above mid-bicep; a narrow neck band that lies flat.",
+      "wearing_rule": "Denim, khaki and a work or military jacket over it. Nothing in the outfit is trying.",
+      "buying_rule": "Buy plain jersey in one colour with a flat, buttonless crew neck, heavier if you'll wear it alone.",
+      "signature": "**Plain white cotton jersey**, buttonless crew neck, very short sleeves.",
+      "anatomy": [
+        {
+          "component_id": "crew-neck",
+          "label": "Flat crew neck",
+          "note": "Narrow, flat, at the base of the neck. A wide band looks cheap; a stretched one, finished."
+        },
+        {
+          "component_id": "quarter-sleeves",
+          "label": "Quarter sleeves",
+          "note": "In 1913, 'only long enough to cover the armpit'. Keep them well above the elbow."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "stenciled-markings",
+          "label": "Stencilled name",
+          "note": "The owner's name was stencilled on it; current issue marks it near the front hem."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Snug, not tight",
+          "at": {
+            "view": 0,
+            "point": [
+              200,
+              520
+            ]
+          }
+        },
+        {
+          "label": "Sleeves above mid-bicep",
+          "component_id": "quarter-sleeves"
+        },
+        {
+          "label": "Neck band lies flat",
+          "component_id": "crew-neck"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Over it",
+          "works": "A [[double-rider-jacket]], [[levis-type-iii-trucker]], [[chore-coat]] or [[m-65-field-jacket]]; or a [[us-navy-chambray-shirt]] with a sliver showing.",
+          "avoid": "A suit. It looks like you forgot the shirt."
+        },
+        {
+          "slot": "Trousers",
+          "works": "[[levis-501xx]] or [[army-khaki-chinos]]."
+        },
+        {
+          "slot": "Shoes",
+          "works": "[[canvas-high-top]] or [[plimsoll]] shoes."
+        },
+        {
+          "slot": "Colour",
+          "works": "White first; grey marl second; khaki and olive with other military pieces.",
+          "avoid": "A dingy white or a wavy collar. Replace it."
+        },
+        {
+          "slot": "Tucked or not",
+          "works": "Untucked, the hem lands at mid-fly. Keep the long issue cut for tucking in or under a shirt.",
+          "avoid": "A long tail bunched below the belt, or a big loose-necked tee over slim jeans."
+        }
+      ],
+      "outfit": [
+        "double-rider-jacket",
+        "levis-501xx",
+        "canvas-high-top"
+      ],
+      "variants_tell": "Early skivvies are thin with very short sleeves; wartime ones went khaki; repros copy the 1930s-40s shirt.",
+      "timeline_origin": {
+        "who": "US Navy",
+        "short": "Regulations set a light, buttonless cotton undershirt with sleeves just covering the armpit."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Keep it white, close-fitting and flat at the neck."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

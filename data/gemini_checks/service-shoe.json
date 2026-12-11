@@ -1,0 +1,72 @@
+{
+  "garment_id": "service-shoe",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T06:55:39+00:00",
+  "seconds": 51.5,
+  "usage": {
+    "prompt": 692,
+    "output": 1276,
+    "thinking": 3510
+  },
+  "search_queries": [
+    "\"At The Front\" OR \"WWII Impressions\" roughout service shoes",
+    "John Lofgren M-43 service shoe Horween Chromexcel roughout",
+    "site:buzzricksons.jp BR02800"
+  ],
+  "grounded_pages": [
+    {
+      "title": "johnlofgren.com",
+      "url": "https://johnlofgren.com/collections/m-43"
+    },
+    {
+      "title": "heddels.com",
+      "url": "https://www.heddels.com/2025/12/franklin-poe-opens-pre-orders-for-john-lofgrens-m-43-service-boots-in-horween-cxl-roughout/"
+    },
+    {
+      "title": "buzzricksons.jp",
+      "url": "https://www.buzzricksons.jp/news/5437/"
+    },
+    {
+      "title": "buzzricksons.jp",
+      "url": "https://www.buzzricksons.jp/news/5437/"
+    },
+    {
+      "title": "wwiiimpressions.com",
+      "url": "https://www.wwiiimpressions.com/collections/footwear-army"
+    },
+    {
+      "title": "wwiiimpressions.com",
+      "url": "https://www.wwiiimpressions.com/collections/usmc-footwear"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "variants[2] Japanese and heritage reproductions",
+      "verdict": "supported",
+      "finding": "Buzz Rickson's official catalog confirms the BR02800 'Type M-43' uses wax-treated reverse-upper leather (¥86,900), and Heddels and John Lofgren's site confirm Lofgren's Japan-made M-43 uses Horween Chromexcel roughout with a Goodyear storm welt and Vibram sole ($900). Specialist reenactor suppliers such as WWII Impressions offer lower-priced roughout reproductions (~$230), but the blanket claim that heritage versions are 'built better and cost far more than surplus originals' is anecdotal and does not account for the scarcity of surviving WWII originals.",
+      "suggested_text": "Japanese heritage makers produce both faithful reproductions and upgraded interpretations sold as the 'M-43 service shoe,' such as Buzz Rickson's BR02800 (wax-treated roughout cowhide, Goodyear welt) and John Lofgren's version in Horween Chromexcel roughout with a Goodyear storm welt and Vibram sole. Lower-priced reproductions made for WWII reenactors are also sold by specialist suppliers.",
+      "evidence": [
+        {
+          "title": "Lot No. BR02800 / SHOE, SERVICE, REVERSE UPPER, COMPOSITION SOLE Type M-43",
+          "url": "https://www.buzzricksons.jp/news/5437/",
+          "kind": "maker",
+          "says": "Lists Buzz Rickson's Lot No. BR02800 as 'Type M-43' in reverse-upper (rough side out) leather treated with penetrating wax, retailing at ¥86,900."
+        },
+        {
+          "title": "Franklin & Poe Opens Pre-Orders for John Lofgren's M-43 Service Boots in Horween CXL Roughout - Heddels",
+          "url": "https://www.heddels.com/2025/12/franklin-poe-opens-pre-orders-for-john-lofgrens-m-43-service-boots-in-horween-cxl-roughout/",
+          "kind": "writeup",
+          "says": "Describes John Lofgren's Japan-made M-43 Service Boots in Horween Chromexcel roughout with Goodyear storm welt and Vibram 700 sole/heel as an upgraded version of the WWII M-1943 boot."
+        },
+        {
+          "title": "USN/USMC Footwear – WWII Impressions, Inc.",
+          "url": "https://www.wwiiimpressions.com/collections/usmc-footwear",
+          "kind": "retailer",
+          "says": "Lists WWII reenactor reproduction reverse-upper (roughout) boots built with Goodyear leather welts, steel shanks, and WWII-style rubber soles."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "garment_id": "double-rider-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "On the front view, draw the short zipper at the end of each sleeve (as in the back view) and remove the horizontal cuff-band seam line near the bottom of each front sleeve. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: asymmetric zip, snap-down notch lapels, epaulets, angled zip chest pocket, 2 zip slash pockets, snap-flap coin pocket, belt with buckle and loops, zip cuffs both views. Fixed front cuffs (added zips, removed invented cuff band).",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          44,
+          101,
+          487,
+          915
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          513,
+          101,
+          956,
+          915
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "asymmetric-zip",
+        "kind": "closure",
+        "label": "Asymmetric zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Off-center front zipper running up from the buckle toward the right lapel",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              266,
+              339,
+              829
+            ],
+            "marker": [
+              231,
+              502
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              104,
+              304,
+              445,
+              788
+            ],
+            "crop_garment": 0.968
+          }
+        ]
+      },
+      {
+        "id": "zip-slash-pocket",
+        "kind": "pocket",
+        "label": "Zip slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled zippered hand pockets on the lower front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              149,
+              547,
+              196,
+              719
+            ],
+            "marker": [
+              172,
+              635
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              92,
+              519,
+              252,
+              747
+            ],
+            "crop_garment": 0.961
+          }
+        ]
+      },
+      {
+        "id": "zip-chest-pocket",
+        "kind": "pocket",
+        "label": "Zip chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single angled zippered pocket on the wearer's left chest",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              282,
+              370,
+              366,
+              488
+            ],
+            "marker": [
+              324,
+              429
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              244,
+              315,
+              404,
+              543
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "snap-flap-coin-pocket",
+        "kind": "pocket",
+        "label": "Snap-flap coin pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small pointed flap pocket with a snap fastener low on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              280,
+              644,
+              338,
+              709
+            ],
+            "marker": [
+              309,
+              682
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              229,
+              563,
+              389,
+              790
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "quilted-lining",
+        "kind": "lining",
+        "label": "Quilted lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Visible neck interior shows smooth unquilted lining without quilting stitches",
+        "placements": []
+      },
+      {
+        "id": "steerhide-leather",
+        "kind": "fabric",
+        "label": "Steerhide/cowhide leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell horsehide-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              375,
+              215,
+              525
+            ],
+            "marker": [
+              182,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              102,
+              336,
+              262,
+              564
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "horsehide-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "horsehide-leather"
+        ]
+      },
+      {
+        "id": "horsehide-leather",
+        "kind": "fabric",
+        "label": "Horsehide leather",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell horsehide-leather / steerhide-leather apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              375,
+              215,
+              525
+            ],
+            "marker": [
+              182,
+              450
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              102,
+              336,
+              262,
+              564
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "steerhide-leather"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "steerhide-leather"
+        ]
+      },
+      {
+        "id": "zip-cuff",
+        "kind": "cuff",
+        "label": "Zip cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Short vertical zippers at both sleeve ends visible on front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              52,
+              710,
+              116,
+              902
+            ],
+            "marker": [
+              81,
+              805
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              26,
+              665,
+              192,
+              902
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              521,
+              710,
+              585,
+              902
+            ],
+            "marker": [
+              556,
+              805
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              499,
+              669,
+              665,
+              905
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "belted-waist",
+        "kind": "hem",
+        "label": "Belted waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Buckled leather waist belt running through belt loops along the front and back hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              137,
+              736,
+              395,
+              818
+            ],
+            "marker": [
+              264,
+              781
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              184,
+              663,
+              344,
+              891
+            ],
+            "crop_garment": 0.749
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              736,
+              864,
+              809
+            ],
+            "marker": [
+              734,
+              775
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              654,
+              659,
+              814,
+              886
+            ],
+            "crop_garment": 0.767
+          }
+        ]
+      },
+      {
+        "id": "snap-down-notch-lapels",
+        "kind": "lapel",
+        "label": "Snap-down notch lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide notched collar and lapels secured flat with four metal snaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              232,
+              230,
+              344,
+              475
+            ],
+            "marker": [
+              310,
+              322
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              178,
+              117,
+              353,
+              476
+            ],
+            "refined": true,
+            "crop": [
+              176,
+              193,
+              400,
+              512
+            ],
+            "crop_garment": 0.993
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned shoulder straps along both shoulders visible from front and back",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              121,
+              183,
+              192,
+              254
+            ],
+            "marker": [
+              158,
+              213
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              89,
+              115,
+              249,
+              343
+            ],
+            "crop_garment": 0.616
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              591,
+              182,
+              661,
+              253
+            ],
+            "marker": [
+              626,
+              213
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              559,
+              114,
+              719,
+              342
+            ],
+            "crop_garment": 0.622
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "cafe-racer-jacket",
+        "tells": [
+          {
+            "feature": "Wide snap-down notch lapels instead of a short stand collar",
+            "component_id": "snap-down-notch-lapels",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              178,
+              117,
+              353,
+              476
+            ],
+            "marker": [
+              315,
+              320
+            ],
+            "crop": [
+              101,
+              63,
+              430,
+              530
+            ],
+            "crop_garment": 0.743
+          },
+          {
+            "feature": "Angled asymmetric front zip instead of a straight center zip",
+            "component_id": "asymmetric-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              266,
+              339,
+              829
+            ],
+            "marker": [
+              231,
+              502
+            ],
+            "crop": [
+              104,
+              304,
+              445,
+              788
+            ],
+            "crop_garment": 0.968,
+            "crop_shared_with": [
+              "a-2-flight-jacket/Angled asymmetric front zip instead of a straight center zip"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "a-2-flight-jacket",
+        "tells": [
+          {
+            "feature": "Zip cuffs instead of knit rib cuffs",
+            "component_id": "zip-cuff",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              52,
+              710,
+              116,
+              902
+            ],
+            "marker": [
+              81,
+              805
+            ],
+            "crop": [
+              26,
+              665,
+              192,
+              902
+            ],
+            "crop_garment": 0.584
+          },
+          {
+            "feature": "Belted leather waist hem instead of a knit rib waistband",
+            "component_id": "belted-waist",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              137,
+              736,
+              395,
+              818
+            ],
+            "marker": [
+              264,
+              781
+            ],
+            "crop": [
+              184,
+              663,
+              344,
+              891
+            ],
+            "crop_garment": 0.749
+          },
+          {
+            "feature": "Angled asymmetric front zip instead of a straight center zip",
+            "component_id": "asymmetric-zip",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              208,
+              266,
+              339,
+              829
+            ],
+            "marker": [
+              231,
+              502
+            ],
+            "crop": [
+              104,
+              304,
+              445,
+              788
+            ],
+            "crop_garment": 0.968,
+            "crop_shared_with": [
+              "cafe-racer-jacket/Angled asymmetric front zip instead of a straight center zip"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 70.3,
+      "usage": {
+        "prompt": 4308,
+        "output": 1574,
+        "thinking": 8990
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "The whole jacket (body, sleeves, lapels, epaulets, coin pocket, belt and belt loops, back) in black leather. Zips, snaps and the belt buckle nickel (silver metal). The lining shows only inside the neck opening; its colour is not given, keep neutral there and never on the outside.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Get it short, snug and black"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black"
+      },
+      {
+        "field": "editorial.fine_to_change[4]",
+        "quote": "Blackened hardware instead of nickel."
+      }
+    ]
+  }
+}

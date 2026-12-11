@@ -1,0 +1,633 @@
+{
+  "garment_id": "dr-martens-1460",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: 8 eyelets open lacing, plain round toe, heel pull loop, welt stitch (contrast shown as dashed line), grooved air-cushioned PVC sole, ankle height, no lettering on loop.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9968
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "side (outer)",
+        "box": [
+          60,
+          223,
+          614,
+          817
+        ]
+      },
+      {
+        "index": 1,
+        "name": "top",
+        "box": [
+          668,
+          105,
+          906,
+          897
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "corrected-grain-leather",
+        "kind": "fabric",
+        "label": "Corrected-grain leather",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth, glossy black leather surface shown across the boot upper.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              425,
+              370,
+              555,
+              590
+            ],
+            "marker": [
+              495,
+              480
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              356,
+              337,
+              624,
+              623
+            ],
+            "crop_garment": 0.804
+          }
+        ]
+      },
+      {
+        "id": "heat-sealed-welt",
+        "kind": "construction",
+        "label": "Heat-sealed welt",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched welt ledge fused directly to the top edge of the grooved PVC sole.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              390,
+              700,
+              560,
+              748
+            ],
+            "marker": [
+              465,
+              725
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              74,
+              683,
+              601,
+              773
+            ],
+            "refined": true,
+            "crop": [
+              392,
+              639,
+              552,
+              809
+            ],
+            "crop_garment": 0.901
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              860,
+              240,
+              896,
+              440
+            ],
+            "marker": [
+              885,
+              330
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              678,
+              119,
+              896,
+              858
+            ],
+            "refined": true,
+            "crop": [
+              793,
+              252,
+              953,
+              423
+            ],
+            "crop_garment": 0.607,
+            "primary_reason": "anatomy close-up distinct from air-cushioned-sole, plain-toe, eyelet-lacing, pull-tabs, contrast-welt-stitching"
+          }
+        ]
+      },
+      {
+        "id": "air-cushioned-sole",
+        "kind": "sole",
+        "label": "Air-cushioned sole",
+        "visible": true,
+        "status": "local",
+        "reason": "Thick, horizontally grooved PVC sole with lugged tread and heel block.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              70,
+              695,
+              606,
+              806
+            ],
+            "marker": [
+              535,
+              758
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              69,
+              696,
+              605,
+              806
+            ],
+            "refined": true,
+            "crop": [
+              313,
+              606,
+              584,
+              895
+            ],
+            "crop_garment": 0.644
+          }
+        ]
+      },
+      {
+        "id": "plain-toe",
+        "kind": "toe",
+        "label": "Plain toe",
+        "visible": true,
+        "status": "local",
+        "reason": "Smooth rounded toe box with no toe cap, seams, or decoration.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              89,
+              586,
+              265,
+              738
+            ],
+            "marker": [
+              165,
+              665
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              63,
+              540,
+              291,
+              784
+            ],
+            "crop_garment": 0.638
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              693,
+              144,
+              880,
+              390
+            ],
+            "marker": [
+              785,
+              255
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              637,
+              112,
+              936,
+              432
+            ],
+            "crop_garment": 0.582
+          }
+        ]
+      },
+      {
+        "id": "open-lacing",
+        "kind": "lacing",
+        "label": "Open lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Derby eyelet quarters sewn over the vamp with open flaps at the base.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              248,
+              520,
+              378,
+              662
+            ],
+            "marker": [
+              285,
+              612
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              250,
+              306,
+              434,
+              655
+            ],
+            "refined": true,
+            "crop": [
+              226,
+              499,
+              400,
+              683
+            ],
+            "crop_garment": 0.84
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              703,
+              368,
+              863,
+              495
+            ],
+            "marker": [
+              725,
+              388
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              702,
+              368,
+              869,
+              626
+            ],
+            "refined": true,
+            "crop": [
+              679,
+              321,
+              887,
+              542
+            ],
+            "crop_garment": 0.934
+          }
+        ]
+      },
+      {
+        "id": "eyelet-lacing",
+        "kind": "lacing",
+        "label": "Eyelet lacing",
+        "visible": true,
+        "status": "local",
+        "reason": "Plain row of eight metal eyelets up each side with no speed hooks.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              262,
+              332,
+              420,
+              596
+            ],
+            "marker": [
+              395,
+              432
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              261,
+              331,
+              418,
+              595
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              304,
+              502,
+              647
+            ],
+            "crop_garment": 0.586
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              728,
+              392,
+              838,
+              597
+            ],
+            "marker": [
+              826,
+              446
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              728,
+              391,
+              836,
+              597
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              361,
+              908,
+              628
+            ],
+            "crop_garment": 0.747
+          }
+        ]
+      },
+      {
+        "id": "pull-tabs",
+        "kind": "upper",
+        "label": "Pull tabs",
+        "visible": true,
+        "status": "local",
+        "reason": "Fabric pull loop sewn into the top of the heel backstay.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              559,
+              236,
+              604,
+              336
+            ],
+            "marker": [
+              593,
+              270
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              450,
+              236,
+              610,
+              407
+            ],
+            "crop_garment": 0.48
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              762,
+              815,
+              807,
+              884
+            ],
+            "marker": [
+              785,
+              850
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              704,
+              742,
+              864,
+              913
+            ],
+            "crop_garment": 0.605,
+            "primary_reason": "anatomy close-up distinct from heat-sealed-welt, air-cushioned-sole, plain-toe, eyelet-lacing, contrast-welt-stitching"
+          }
+        ]
+      },
+      {
+        "id": "contrast-welt-stitching",
+        "kind": "detail",
+        "label": "Contrast welt stitching",
+        "visible": true,
+        "status": "local",
+        "reason": "Yellow welt stitching running around the perimeter of the sole ledge.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              160,
+              722,
+              330,
+              764
+            ],
+            "marker": [
+              240,
+              748
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              81,
+              684,
+              595,
+              759
+            ],
+            "refined": true,
+            "crop": [
+              167,
+              658,
+              327,
+              828
+            ],
+            "crop_garment": 0.829
+          },
+          {
+            "view": 1,
+            "view_name": "top",
+            "box": [
+              735,
+              123,
+              825,
+              168
+            ],
+            "marker": [
+              780,
+              136
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              684,
+              128,
+              890,
+              852
+            ],
+            "refined": true,
+            "crop": [
+              700,
+              76,
+              860,
+              246
+            ],
+            "crop_garment": 0.61
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "jump-boot",
+        "tells": [
+          {
+            "feature": "Ankle-height lacing with eight eyelets",
+            "component_id": "eyelet-lacing",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              261,
+              331,
+              418,
+              595
+            ],
+            "marker": [
+              395,
+              432
+            ],
+            "crop": [
+              190,
+              297,
+              512,
+              640
+            ],
+            "crop_garment": 0.593
+          },
+          {
+            "feature": "Plain rounded toe with no toe cap",
+            "component_id": "plain-toe",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              89,
+              586,
+              265,
+              738
+            ],
+            "marker": [
+              165,
+              665
+            ],
+            "crop": [
+              63,
+              540,
+              291,
+              784
+            ],
+            "crop_garment": 0.638
+          },
+          {
+            "feature": "Grooved air-cushioned sole",
+            "component_id": "air-cushioned-sole",
+            "view": 0,
+            "view_name": "side (outer)",
+            "box": [
+              69,
+              696,
+              605,
+              806
+            ],
+            "marker": [
+              535,
+              758
+            ],
+            "crop": [
+              315,
+              608,
+              583,
+              894
+            ],
+            "crop_garment": 0.644
+          }
+        ]
+      },
+      {
+        "garment_id": "solovair-boot",
+        "tells": []
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 104.3,
+      "usage": {
+        "prompt": 4260,
+        "output": 1325,
+        "thinking": 13289
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black smooth polished leather for the whole upper: vamp, quarters, eyestays and collar. Yellow welt stitching all round the welt, following the stitch line in the drawing. The heel loop black and plain, as drawn. Laces and eyelets as drawn, neutral. The grooved air-cushioned sole in smoke: a dark, smoky, translucent grey with a faint warm amber-brown tint, a little lighter and warmer than the black leather, in matte moulded rubber; its horizontal grooves and the two bands of its edge read through shading as two slightly different values of that smoke. The inside of the shoe shows only through the opening; keep it as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "black smooth leather, laced to the top"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black smooth leather"
+      },
+      {
+        "field": "summary",
+        "quote": "yellow welt stitching"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "a black heel loop woven with 'AirWair with Bouncing Soles', and the grooved, two-tone-edged sole"
+      },
+      {
+        "field": "coloursrc:csa-drm-1460-laceless",
+        "quote": "The boot features triple row Puritan stitching, our instantly recognizable scripted heel loop and yellow welt stitching, and a grooved DMS sole in smoke.",
+        "source": "csa-drm-1460-laceless",
+        "title": "1460 Laceless Smooth Leather Slip on Boots in Black",
+        "url": "https://www.drmartens.com/us/en/1460-laceless-smooth-leather-slip-on-boots-black/p/42288001"
+      }
+    ]
+  }
+}

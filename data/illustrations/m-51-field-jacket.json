@@ -1,0 +1,649 @@
+{
+  "garment_id": "m-51-field-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) Make the two lower front pockets full rectangular patch pockets: draw the pocket body outline with topstitching below each flap, same size as the chest pockets. 2) Remove all the small gathering marks and wrinkle squiggles at the waist and at the side seams in both views; keep the waist drawcord channel as two straight dashed lines.",
+    "Remove the short curved squiggle lines floating just outside the body at waist height on both sides in both views, and the small diagonal crease marks at the lower corners of the chest pockets. Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, CF closure under snap storm flap, 2 snap-flap chest patch pockets, 2 snap-flap lower patch pockets, epaulets, waist drawcord, buttoned cuff tabs, hood buttons under collar (back); fixed lower pockets to full patch, removed squiggles",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9967
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          21,
+          120,
+          495,
+          880
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          120,
+          978,
+          880
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "fold-over shirt-style collar with pointed tips at the neckline",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              133,
+              331,
+              285
+            ],
+            "marker": [
+              297,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              186,
+              134,
+              330,
+              284
+            ],
+            "refined": true,
+            "crop": [
+              163,
+              108,
+              353,
+              310
+            ],
+            "crop_garment": 0.751
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              668,
+              133,
+              815,
+              204
+            ],
+            "marker": [
+              742,
+              162
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              670,
+              134,
+              814,
+              203
+            ],
+            "refined": true,
+            "crop": [
+              662,
+              83,
+              822,
+              254
+            ],
+            "crop_garment": 0.602
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "hidden beneath the closed snap storm flap",
+        "placements": []
+      },
+      {
+        "id": "snap-storm-flap",
+        "kind": "closure",
+        "label": "Snap storm flap",
+        "visible": true,
+        "status": "local",
+        "reason": "center-front fabric placket closed with five exposed snaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              239,
+              278,
+              865
+            ],
+            "marker": [
+              252,
+              493
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              178,
+              462,
+              338,
+              633
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of rectangular chest patch pockets with snapped flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              350,
+              226,
+              499
+            ],
+            "marker": [
+              181,
+              388
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              90,
+              328,
+              272,
+              521
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-patch-pocket",
+        "kind": "pocket",
+        "label": "Flap patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "pair of lower rectangular patch pockets with snapped flaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              294,
+              631,
+              394,
+              813
+            ],
+            "marker": [
+              345,
+              728
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              233,
+              604,
+              455,
+              840
+            ],
+            "crop_garment": 0.929
+          }
+        ]
+      },
+      {
+        "id": "button-in-liner",
+        "kind": "lining",
+        "label": "Button-in liner",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "interior removable liner is not shown on the closed jacket",
+        "placements": []
+      },
+      {
+        "id": "cotton-sateen",
+        "kind": "fabric",
+        "label": "Cotton sateen",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth, tightly woven olive cotton sateen cloth throughout the shell",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              286,
+              505,
+              384,
+              578
+            ],
+            "marker": [
+              335,
+              542
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              255,
+              456,
+              415,
+              627
+            ],
+            "crop_garment": 0.96
+          }
+        ]
+      },
+      {
+        "id": "button-sleeve-tab",
+        "kind": "cuff",
+        "label": "Buttoned sleeve tab",
+        "visible": true,
+        "status": "local",
+        "reason": "pointed buttoned adjustment tabs on the back of both cuffs",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              758,
+              586,
+              815
+            ],
+            "marker": [
+              550,
+              787
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              472,
+              686,
+              632,
+              856
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "id": "drawcord-waist",
+        "kind": "waistband",
+        "label": "Drawcord waist",
+        "visible": true,
+        "status": "local",
+        "reason": "internal waist drawcord casing with cord ends exiting front eyelets",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              125,
+              582,
+              391,
+              706
+            ],
+            "marker": [
+              214,
+              601
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              107,
+              483,
+              409,
+              805
+            ],
+            "crop_garment": 0.939
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              609,
+              582,
+              875,
+              612
+            ],
+            "marker": [
+              742,
+              597
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              662,
+              512,
+              822,
+              682
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "buttoned shoulder straps on both shoulders",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              98,
+              194,
+              179,
+              263
+            ],
+            "marker": [
+              138,
+              224
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              64,
+              150,
+              224,
+              321
+            ],
+            "crop_garment": 0.604
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              581,
+              194,
+              661,
+              258
+            ],
+            "marker": [
+              620,
+              222
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              547,
+              148,
+              707,
+              319
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "button-on-hood",
+        "kind": "detail",
+        "label": "Button-on hood",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "detachable cloth hood is not drawn, only its under-collar attachment buttons",
+        "placements": []
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Sources put a second drawcord in the hem; the drawing shows a plain hem with no cord.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-65-field-jacket",
+        "tells": [
+          {
+            "feature": "flat pointed shirt-style collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              134,
+              330,
+              284
+            ],
+            "marker": [
+              297,
+              220
+            ],
+            "crop": [
+              164,
+              109,
+              352,
+              309
+            ],
+            "crop_garment": 0.756,
+            "crop_shared_with": [
+              "m-51-fishtail-parka/shirt-style pointed collar"
+            ]
+          },
+          {
+            "feature": "buttoned cuff tabs",
+            "component_id": "button-sleeve-tab",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              518,
+              758,
+              586,
+              815
+            ],
+            "marker": [
+              550,
+              787
+            ],
+            "crop": [
+              472,
+              686,
+              632,
+              856
+            ],
+            "crop_garment": 0.588
+          }
+        ]
+      },
+      {
+        "garment_id": "m-43-field-jacket",
+        "tells": [
+          {
+            "feature": "snap storm flap covering the center front",
+            "component_id": "snap-storm-flap",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              238,
+              239,
+              278,
+              865
+            ],
+            "marker": [
+              252,
+              493
+            ],
+            "crop": [
+              178,
+              462,
+              338,
+              633
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "snaps on the pocket flaps",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              136,
+              350,
+              226,
+              499
+            ],
+            "marker": [
+              181,
+              388
+            ],
+            "crop": [
+              90,
+              328,
+              272,
+              521
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "m-51-fishtail-parka",
+        "tells": [
+          {
+            "feature": "hip-length straight hem without a fishtail back",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              597,
+              815,
+              886,
+              866
+            ],
+            "marker": [
+              742,
+              848
+            ],
+            "crop": [
+              662,
+              755,
+              822,
+              926
+            ],
+            "crop_garment": 0.638
+          },
+          {
+            "feature": "shirt-style pointed collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              186,
+              134,
+              330,
+              284
+            ],
+            "marker": [
+              297,
+              220
+            ],
+            "crop": [
+              164,
+              109,
+              352,
+              309
+            ],
+            "crop_garment": 0.756,
+            "crop_shared_with": [
+              "m-65-field-jacket/flat pointed shirt-style collar"
+            ]
+          },
+          {
+            "feature": "four outside flap pockets",
+            "component_id": "flap-patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              350,
+              394,
+              813
+            ],
+            "marker": [
+              345,
+              728
+            ],
+            "crop": [
+              17,
+              326,
+              497,
+              837
+            ],
+            "crop_garment": 0.863
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 91.3,
+      "usage": {
+        "prompt": 4391,
+        "output": 1308,
+        "thinking": 12283
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Faded olive green cotton sateen over the whole jacket: body, flat pointed collar, storm flap, four snap-flap pockets, epaulets and cuff tabs, all one olive. Buttons brown. Snaps and drawcord as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with olive sateen"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "faded olive is best"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Olive green OG-107 sateen shell"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "later ones have smaller brown, then green, buttons"
+      }
+    ]
+  }
+}

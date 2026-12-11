@@ -1,0 +1,555 @@
+{
+  "id": "bdu-trousers",
+  "name": "BDU Trousers",
+  "aka": [
+    "BDU pants",
+    "Battle Dress Uniform trousers",
+    "woodland camo pants",
+    "M81 pants",
+    "Trousers, Camouflage Pattern, Combat"
+  ],
+  "category": "trousers",
+  "type": "military-trousers",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "hip-hop",
+    "streetwear",
+    "skate",
+    "punk"
+  ],
+  "length": "full",
+  "formality": 1,
+  "summary": "The trousers of the US Battle Dress Uniform, issued from 1981 to the late 2000s: a roomy straight-leg six-pocket cargo pant in woodland camouflage, with doubled knees and seat, waist adjusters and ankle drawcords. Buy them faded, a little big, and wear them with plain, heavy things on top and solid boots or chunky shoes below. Pick woodland camo; a solid-colour pair is just a work pant.",
+  "era": {
+    "start_year": 1981,
+    "end_year": 2008,
+    "text": "The Army made the temperate BDU its field and garrison uniform on 1 October 1981, and the other services adopted it in the early 1980s. It was replaced service by service in the 2000s: the Marines moved to MARPAT by 2004-05, the Army formally retired the BDU in April 2008, and the Air Force in 2011. BDU-style trousers are still made by civilian makers and worn by police tactical teams and rescue crews.",
+    "sources": [
+      "ssd-1981-history",
+      "wiki-bdu",
+      "wiki-us-woodland"
+    ],
+    "confidence": "secondary",
+    "note": "The 1 October 1981 date comes from the Army's own annual history, quoted by Soldier Systems and by Wikipedia (DAHSUM FY1982); retirement dates are from Wikipedia. end_year is the Army's (the originating service) formal retirement on 30 April 2008; the Air Force kept it to 2011 and the Coast Guard to 2012."
+  },
+  "origin": {
+    "text": "Developed by the US Army Natick Research and Development Command with the Infantry School's Directorate of Combat Developments, which wrote the requirement for a camouflaged field uniform system; the Army approved it on 25 June 1979. The uniform was cut in 50/50 cotton-nylon twill with reinforced elbows, knees and seat, and printed in a new four-colour woodland pattern: the brown-dominant Vietnam-era ERDL pattern enlarged by 60 percent and darkened, to work at the longer ranges expected in a European war. It replaced the plain olive-green OG-107 fatigues across the services by 1989.",
+    "sources": [
+      "wiki-bdu",
+      "wiki-us-woodland",
+      "ssd-1981-history"
+    ],
+    "confidence": "secondary"
+  },
+  "spec_id": "MIL-T-44047",
+  "designed_for": {
+    "text": "Everyday field and garrison wear for all US soldiers, as the trouser half of a camouflaged 'Battle Dress System' meant to cover temperate, desert, tropical and arctic theatres. The 1991 spec says the trousers are worn 'as an outer garment': the twill Type I 'in foliated areas', the poplin Type III 'in hot humid areas' and Types IV and V in deserts. The print reflected infrared like foliage, and the doubled knees and seat were for kneeling and sitting on the ground. The care label tells soldiers to blouse the trousers outside their boots.",
+    "sources": [
+      "mil-t-44047e",
+      "ssd-1981-history"
+    ],
+    "confidence": "primary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 40,
+    "max_f": 80,
+    "note": "The standard temperate trousers are a fairly heavy 50/50 nylon-cotton twill: comfortable on their own from about 55 to 80 °F, and the Army itself found them too hot for tropical summers. Down to about 40 °F wear long johns or waffle thermals underneath; below that soldiers added wind-resistant over-trousers. For hot weather pick the lighter ripstop version."
+  },
+  "components": {
+    "closure": [
+      "button-fly"
+    ],
+    "pocket": [
+      "slant-pocket",
+      "cargo-pocket",
+      "button-flap-back-pocket"
+    ],
+    "fabric": [
+      "nyco-twill",
+      "cotton-ripstop"
+    ],
+    "pattern": [
+      "us-woodland-camo"
+    ],
+    "hem": [
+      "ankle-ties"
+    ],
+    "waistband": [
+      "belt-loops",
+      "side-adjusters"
+    ],
+    "leg": [
+      "straight-leg"
+    ],
+    "detail": [
+      "double-knee",
+      "reinforced-seat"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Temperate (Type I), nylon-cotton twill",
+      "years": "1981-2008",
+      "differences": "The original and most common: 50/50 nylon-cotton twill in woodland camouflage, with seat and knee patches. Noticeably heavy and stiff; 1981 issue shrank about an inch in the wash, which led to strict care instructions.",
+      "sources": [
+        "mil-t-44047e",
+        "wiki-bdu"
+      ],
+      "confidence": "primary",
+      "short_name": "Temperate twill",
+      "swatch": []
+    },
+    {
+      "name": "Hot weather (Type III), ripstop",
+      "years": "1980s-2008",
+      "differences": "After troops overheated in the 1983 Grenada invasion, the Army tested a lighter version from 1984. It is the same cut in a thinner ripstop poplin, recognisable by the small grid woven into the cloth. First made in cotton; later versions use 50/50 nylon-cotton ripstop.",
+      "sources": [
+        "wiki-bdu",
+        "mil-t-44047e",
+        "fas-bdu-fabrics"
+      ],
+      "confidence": "secondary",
+      "note": "The 1991 spec calls Type III 'cotton poplin'; the 1995 Natick article describes hot-weather BDU cloth as 50/50 nylon-cotton ripstop poplin. When the fabric changed was not confirmed.",
+      "short_name": "Hot-weather ripstop",
+      "swatch": []
+    },
+    {
+      "name": "Desert patterns (DBDU 'chocolate chip' and three-colour DCU)",
+      "years": "1981-2000s",
+      "differences": "The same trousers printed for desert use: the six-colour 'chocolate chip' pattern worn in the 1991 Gulf War, then the three-colour desert pattern from the early 1990s, both in twill and poplin.",
+      "sources": [
+        "wiki-bdu",
+        "mil-t-44047e"
+      ],
+      "confidence": "secondary",
+      "short_name": "Desert patterns",
+      "swatch": []
+    },
+    {
+      "name": "Commercial BDU pants (solid colours and other camos)",
+      "years": "1980s-present",
+      "differences": "Civilian versions of the same six-pocket cut by makers such as Propper, Tru-Spec and Rothco, in solid colours and many camouflages, worn by police tactical teams, search-and-rescue crews and the public. Some have a zip fly instead of buttons.",
+      "sources": [
+        "wiki-bdu",
+        "ano-bdu-pants"
+      ],
+      "confidence": "secondary",
+      "note": "Wikipedia covers police and rescue use and civilian makers in other patterns; the surplus retailer Army Navy Outdoors names Propper, Tru-Spec and Rothco and the zip-fly option.",
+      "short_name": "Commercial BDU pants",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1990s",
+      "scene": "New York hip-hop: Boot Camp Clik and the surplus look",
+      "text": "Brooklyn's Boot Camp Clik (Black Moon, Smif-N-Wessun, Heltah Skeltah, O.G.C.) built their image on army surplus: in the video for the 'Buck Em Down' remix the crew marches in fatigues, and Complex credits them with making camouflage with Timberland boots a mid-1990s rap uniform. Woodland camo cargo pants were also worn by Chuck D, Tupac Shakur and the Notorious B.I.G.",
+      "sources": [
+        "complex-rapper-trends",
+        "boombox-bcc",
+        "heddels-cargo"
+      ],
+      "confidence": "secondary",
+      "who": "Boot Camp Clik",
+      "short": "Made camouflage with Timberland boots a mid-1990s rap uniform, Complex credits."
+    },
+    {
+      "decades": "1990s",
+      "scene": "Hardcore punk and militant straight edge",
+      "text": "In 1990s American hardcore, the militant wing of the straight-edge scene dressed the part: camouflage pants and hats and bandanas.",
+      "sources": [
+        "haenfler-straight-edge"
+      ],
+      "confidence": "secondary",
+      "note": "Haenfler (2006) says camouflage pants, not BDUs by name.",
+      "who": "Militant straight edge",
+      "short": "The hardcore scene's militant wing wore camouflage pants, hats and bandanas."
+    },
+    {
+      "decades": "1990s-2000s",
+      "scene": "Skaters and the mall cargo",
+      "text": "Skaters took up cargo pants for their room and pockets, alongside hip-hop and streetwear. By the early 2000s cargos were mainstream mall wear.",
+      "sources": [
+        "heddels-cargo"
+      ],
+      "confidence": "secondary",
+      "who": "Skaters and the mall",
+      "short": "Skaters liked cargos' room and pockets; by the early 2000s cargos were mall wear."
+    },
+    {
+      "decades": "1990s-2020s",
+      "scene": "Streetwear camo: Supreme, BAPE, WTAPS",
+      "text": "Streetwear brands made camouflage a fixture: Supreme has used it since its 1994 start, A Bathing Ape introduced its own 1st Camo in 1996, and WTAPS has used woodland for decades.",
+      "sources": [
+        "complex-camo-streetwear"
+      ],
+      "confidence": "secondary",
+      "who": "Supreme, BAPE, WTAPS",
+      "short": "Supreme has used camo since 1994, BAPE's 1st Camo arrived in 1996; WTAPS uses woodland."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Japan's 'City Boy' look and the cargo revival",
+      "text": "The Japanese magazine Popeye's 'City Boy' style mixed oversized American basics with cargo pants, real surplus and reproductions alike.",
+      "sources": [
+        "heddels-cargo"
+      ],
+      "confidence": "secondary",
+      "who": "Japan's City Boy look",
+      "short": "Popeye mixed oversized American basics with cargo pants, surplus and reproductions alike."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "baker-pants",
+      "relation": "predecessor",
+      "note": "The plain olive-green OG-107 utility trousers that the BDU replaced across the services between 1981 and 1989.",
+      "sources": [
+        "wiki-bdu",
+        "wiki-og107"
+      ]
+    },
+    {
+      "garment_id": "jungle-fatigue-trousers",
+      "relation": "predecessor",
+      "note": "The Vietnam-era tropical combat trousers: lightweight poplin with a cargo pocket on each leg, later also printed in ERDL camouflage, the pattern enlarged and darkened to make woodland. Vietnam-era field uniforms were rushed back to Grenada in 1983 when the BDU proved too hot.",
+      "sources": [
+        "wiki-og107",
+        "wiki-us-woodland",
+        "wiki-bdu"
+      ]
+    },
+    {
+      "garment_id": "m-1942-paratrooper-trousers",
+      "relation": "derived_from",
+      "note": "The Second World War paratrooper trousers put large cargo pockets on American thighs, starting the line that leads to the BDU.",
+      "sources": [
+        "militarytimes-cargo"
+      ]
+    },
+    {
+      "garment_id": "m-65-field-trousers",
+      "relation": "sibling",
+      "note": "The cold-weather field trousers of the previous generation: the same thigh-pocket idea in a much roomier cut, made to take a quilted liner.",
+      "sources": [
+        "heddels-cargo"
+      ]
+    },
+    {
+      "garment_id": "british-battledress-trousers",
+      "relation": "predecessor",
+      "note": "The British 1937 battledress trousers carried an early thigh pocket, the starting point of the military cargo pant.",
+      "sources": [
+        "militarytimes-cargo"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "jungle-boot",
+      "note": "US Army soldiers, 1980s-2000s: the 1987 uniform regulation allowed jungle boots in place of black combat boots with the woodland BDU, with the trousers bloused over them.",
+      "sources": [
+        "ar670-1-1987",
+        "mil-t-44047e"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "m-65-field-jacket",
+      "note": "US soldiers from 1981: the M-65 field jacket was issued in woodland camouflage to go with the BDU, worn over it in cold or wet weather.",
+      "sources": [
+        "wikipedia-m65"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "timberland-6-inch",
+      "note": "Mid-1990s Brooklyn hip-hop: Boot Camp Clik made camo with Timberlands, wheat or 'Beef and Broccoli', their crew look.",
+      "sources": [
+        "complex-rapper-trends"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "hooded-sweatshirt",
+      "note": "Mid-1990s Brooklyn hip-hop: Timbs and hoodies were Boot Camp Clik's everyday dress alongside their army-surplus camo.",
+      "sources": [
+        "boombox-bcc",
+        "complex-rapper-trends"
+      ],
+      "confidence": "secondary"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "jungle-fatigue-trousers",
+      "how_to_tell_apart": "Look for the patches: BDU trousers have a second layer of cloth over the knees and seat and buckled adjuster straps at the waist. Jungle trousers are light poplin, and the camouflaged ones use ERDL, whose blobs are smaller and lighter than woodland's.",
+      "sources": [
+        "mil-t-44047e",
+        "wiki-og107",
+        "wiki-us-woodland"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Light poplin**, no knee or seat patches; camouflaged ones use smaller ERDL blobs."
+    },
+    {
+      "garment_id": "m-65-field-trousers",
+      "how_to_tell_apart": "M-65 field trousers are nylon or nylon-cotton, usually plain olive, and cut much roomier so a quilted liner fits underneath. BDU trousers are slimmer, usually woodland camo, with doubled knees and seat.",
+      "sources": [
+        "heddels-cargo",
+        "wiki-bdu"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Usually plain olive, much roomier**, cut to fit a quilted liner underneath."
+    },
+    {
+      "garment_id": "baker-pants",
+      "how_to_tell_apart": "Baker pants have no thigh pockets: two front patch pockets and two button-flap back patch pockets on plain olive cotton sateen. BDU trousers have flapped cargo pockets on both thighs.",
+      "sources": [
+        "wiki-og107",
+        "mil-t-44047e"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**No thigh pockets**: two front patch pockets on plain olive sateen.",
+      "tell_component": "patch-pocket"
+    }
+  ],
+  "notable_makers": [
+    "Propper",
+    "Tru-Spec",
+    "Rothco"
+  ],
+  "sources": [
+    {
+      "key": "mil-t-44047e",
+      "kind": "spec",
+      "title": "MIL-T-44047E, Trousers, Camouflage Pattern, Combat (26 June 1991), EverySpec",
+      "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-T/MIL-T-44047E_9088/"
+    },
+    {
+      "key": "ssd-1981-history",
+      "kind": "writeup",
+      "title": "1981 Army Clothing History, quoting the Army's official history for 1981 (Soldier Systems Daily, 2019)",
+      "url": "https://soldiersystems.net/2019/02/03/1981-army-clothing-history/"
+    },
+    {
+      "key": "wiki-bdu",
+      "kind": "writeup",
+      "title": "Battle Dress Uniform (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_Dress_Uniform"
+    },
+    {
+      "key": "wiki-us-woodland",
+      "kind": "writeup",
+      "title": "U.S. Woodland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/U.S._Woodland"
+    },
+    {
+      "key": "fas-bdu-fabrics",
+      "kind": "archive",
+      "title": "Reversible camouflage BDU fabric, Army Warrior (Natick), December 1995, mirrored by FAS",
+      "url": "https://man.fas.org/dod-101/sys/land/docs/warrior_95_dec_fabrics.htm"
+    },
+    {
+      "key": "complex-rapper-trends",
+      "kind": "writeup",
+      "title": "Style Trends Started by Rappers: Camo and Timberlands (Complex)",
+      "url": "https://www.complex.com/style/a/jian-deleon/style-trends-started-by-rappers"
+    },
+    {
+      "key": "boombox-bcc",
+      "kind": "writeup",
+      "title": "Why We Love Boot Camp Clik (The Boombox)",
+      "url": "https://theboombox.com/why-we-love-boot-camp-clik/"
+    },
+    {
+      "key": "haenfler-straight-edge",
+      "kind": "book",
+      "title": "Ross Haenfler, Straight Edge: Hardcore Punk, Clean Living Youth, and Social Change (Rutgers, 2006), p. 89",
+      "url": "https://books.google.com/books?id=H0YElaqf3JEC&pg=PA89"
+    },
+    {
+      "key": "heddels-cargo",
+      "kind": "writeup",
+      "title": "The history of cargo pants (Heddels)",
+      "url": "https://www.heddels.com/?p=205907"
+    },
+    {
+      "key": "complex-camo-streetwear",
+      "kind": "writeup",
+      "title": "The history of camouflage in streetwear (Complex)",
+      "url": "https://www.complex.com/style/2019/08/history-of-camouflage-in-streetwear"
+    },
+    {
+      "key": "militarytimes-cargo",
+      "kind": "writeup",
+      "title": "A brief history of cargo pants, the military's greatest fashion contribution (Military Times, 2020)",
+      "url": "https://www.militarytimes.com/off-duty/military-culture/2020/09/12/a-brief-history-of-cargo-pants-the-militarys-greatest-fashion-contribution"
+    },
+    {
+      "key": "ano-bdu-pants",
+      "kind": "retailer",
+      "title": "Which BDU Pant Should You Buy? (Army Navy Outdoors, 2026)",
+      "url": "https://armynavyoutdoors.com/blog/which-bdu-pant-should-you-buy/"
+    },
+    {
+      "key": "wiki-og107",
+      "kind": "writeup",
+      "title": "OG-107 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/OG-107"
+    },
+    {
+      "key": "ar670-1-1987",
+      "kind": "archive",
+      "title": "AR 670-1, Wear and Appearance of Army Uniforms and Insignia (Update 2, 20 May 1987; paras 3-2, 6-2, 27-4, 31-2) (CIE Hub)",
+      "url": "https://ciehub.info/ref/AR/670-1_1987.pdf"
+    },
+    {
+      "key": "wikipedia-m65",
+      "kind": "writeup",
+      "title": "M-1965 field jacket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/M-1965_field_jacket"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In June 1979 the US Army approved a camouflaged field uniform meant for every soldier.[^wiki-bdu][^ssd-1981-history] The Natick laboratories cut it in tough 50/50 nylon-cotton twill with reinforced knees and seat, and printed it in a new woodland pattern: the Vietnam-era ERDL, enlarged and darkened to work at the longer ranges of a European war.[^wiki-bdu][^wiki-us-woodland] The doubled cloth was for kneeling and sitting on the ground, and the care label told soldiers to blouse the trousers outside their boots.[^mil-t-44047e]\n\nThe Army made it standard on 1 October 1981, and by 1989 it had replaced the plain olive OG-107 fatigues across the services.[^ssd-1981-history][^wiki-bdu] It ran hot. Troops overheated in Grenada in 1983, and a lighter ripstop version followed.[^wiki-bdu] The Army retired the uniform in 2008, but civilian makers still turn out the trousers for police, rescue crews and everyone else.[^wiki-bdu]\n\nLong before then they had left the base. Brooklyn's Boot Camp Clik made camo and Timberlands a mid-1990s rap uniform,[^complex-rapper-trends][^boombox-bcc] militant straight-edge kids wore camouflage pants,[^haenfler-straight-edge] and skaters liked the room and the pockets.[^heddels-cargo] In the 2010s baggy surplus cargos found a place in Japan's City Boy look.[^heddels-cargo]",
+    "fit": "Buy them a size roomy and cinch the waist with the side adjusters. The cargo pockets should hang flat on a loose thigh; pulled tight across the leg, the pockets bulge and the trousers look shrunk. The knee patches should sit on your knees, which also tells you the rise is right. Keep the leg straight: a tapered or skinny BDU loses its roomy shape.\n\nTake care with the hem. With boots, pull the drawcords and let the cloth blouse over the top, as it was meant to. With sneakers, either cinch them just above the shoe or cut them to sit on the shoe with a small break. Long and loose so they drag on the ground is the most common mistake. Wash a pair before you shorten it; the twill shrinks.",
+    "wearing": "Faded woodland is the best version. A crisp new pair looks stiff and slightly shiny, like gear bought for a paintball weekend; a pair washed until the greens go grey looks like it has lived. Put it under one plain, heavy piece: a grey [[hooded-sweatshirt]], a white [[pocket-tee]], a navy [[crewneck-sweater]] or an olive [[ma-1]]. Plain olive also works with it: an [[m-65-field-jacket]] or [[og-107-utility-shirt]]. Keep camo to the trousers, and skip graphic tees or a busy [[flannel-shirt]], which fight the print. Don't add tactical extras either, such as a webbing belt or a boonie hat.\n\nBoots suit them best: wheat [[timberland-6-inch]], black [[dr-martens-1460]] or [[jungle-boot]]s, with the hem bloused or loose over the shaft. Chunky [[skate-shoe]]s and [[canvas-high-top]]s work for the skate version. Slim leather shoes get swallowed by the leg. An oversized pair cinched hard at the waist and ankle with a short, boxy top is a good modern take; a long top over baggy camo just looks shapeless. These are weekend, gig and workshop trousers. Never with tailoring.",
+    "keep": [
+      "The six-pocket layout: slant front pockets, a flapped cargo pocket on each thigh and button-flap back pockets.",
+      "A roomy straight leg with drawcords at the ankle to cinch and blouse the hem.",
+      "The doubled knees and seat; they give the trouser its shape and are the clearest sign it is a BDU.",
+      "Side adjuster straps at the waist alongside the belt loops.",
+      "A tough, matte twill or ripstop. Faded is better than new."
+    ],
+    "fine_to_change": [
+      "Another camouflage, or desert patterns; solid olive or khaki also works but makes it an ordinary work pant, and black looks like a security guard's.",
+      "A zip fly instead of buttons.",
+      "All-cotton cloth or a heavily washed, faded finish, which usually looks better than the original nylon blend.",
+      "An oversized or cropped leg, as long as it stays straight and the hem is cinched or cut, not left dragging."
+    ],
+    "no_longer": [
+      "Take away the thigh cargo pockets and it becomes a plain fatigue trouser, closer to [[baker-pants]].",
+      "Cut very full in smooth sateen with buttons inside the waist for a liner, it is [[m-65-field-trousers]].",
+      "Thin ripstop with no knee or seat patches in small-scale ERDL camo is [[jungle-fatigue-trousers]].",
+      "A tapered or skinny leg with stretch cloth is a camo jogger, not a BDU.",
+      "Shiny nylon with zips all over is [[parachute-pants]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "BDU Trousers",
+      "card_line": "Roomy woodland-camo six-pocket cargo trousers with doubled knees and seat.",
+      "hero_mode": "rings",
+      "origin_short": "The US Army approved a camouflaged field uniform in June 1979: tough nylon-cotton twill with doubled knees and seat, in woodland camouflage scaled up for a European war's longer ranges.",
+      "wear_short": "Buy them faded, in woodland, and a little big. Put plain, heavy things on top and solid boots or chunky shoes below.",
+      "formality_note": "Weekend, gig and workshop trousers, kept away from tailoring.",
+      "weather_note": "Alone from 55 to 80°F; long johns or thermals down to about 40°F.",
+      "third_fact_note": "Roomy and straight; a tapered or skinny pair loses the shape worth wearing.",
+      "era_note": "Civilian firms make the trousers the US Army issued from 1981.",
+      "fit_rule": "A size roomy, waist cinched, cargo pockets flat on a loose thigh, leg kept straight.",
+      "wearing_rule": "Faded woodland under one plain, heavy piece, with boots and the hem bloused.",
+      "buying_rule": "Six pockets, doubled knees and seat, waist adjusters and ankle drawcords; another camo or a zip fly is fine.",
+      "signature": "**Doubled knees and seat** and thigh cargo pockets, in woodland camo.",
+      "anatomy": [
+        {
+          "component_id": "cargo-pocket",
+          "label": "Thigh cargo pockets",
+          "note": "A flapped pocket on each thigh. It should hang flat on a loose thigh, not bulge."
+        },
+        {
+          "component_id": "double-knee",
+          "label": "Doubled knees",
+          "note": "For kneeling on the ground. The patches should sit on your knees, which confirms the rise."
+        },
+        {
+          "component_id": "reinforced-seat",
+          "label": "Doubled seat",
+          "note": "A second layer for sitting on the ground; with the knees, the clearest BDU sign."
+        },
+        {
+          "component_id": "side-adjusters",
+          "label": "Waist adjusters",
+          "note": "Adjuster straps beside the belt loops. Buy a size roomy and cinch the waist with them."
+        },
+        {
+          "component_id": "ankle-ties",
+          "label": "Ankle drawcords",
+          "note": "Pull them so the hem blouses over boots, or cinch just above sneakers."
+        },
+        {
+          "component_id": "button-flap-back-pocket",
+          "label": "Button-flap back pockets",
+          "note": "Flaps button over both seat pockets, completing the six-pocket layout."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "A size roomy, waist cinched",
+          "component_id": "side-adjusters"
+        },
+        {
+          "label": "Knee patches on the knees",
+          "component_id": "double-knee"
+        },
+        {
+          "label": "Hem bloused or cinched",
+          "component_id": "ankle-ties"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "One plain, heavy piece: a grey [[hooded-sweatshirt]], white [[pocket-tee]], navy [[crewneck-sweater]] or olive [[ma-1]]. Plain olive also works, like an [[m-65-field-jacket]].",
+          "avoid": "Camo top and bottom; graphic tees or a busy [[flannel-shirt]], which fight the print."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Boots suit them best: wheat [[timberland-6-inch]], black [[dr-martens-1460]] or [[jungle-boot]]s. Chunky [[skate-shoe]]s or [[canvas-high-top]]s for the skate version.",
+          "avoid": "Slim leather shoes, which get swallowed by the leg."
+        },
+        {
+          "slot": "Length & break",
+          "works": "With boots, pull the drawcords and blouse the cloth over the top. With sneakers, cinch above the shoe or cut to a small break.",
+          "avoid": "Long and loose so they drag on the ground: the most common mistake."
+        },
+        {
+          "slot": "Colour",
+          "works": "Faded woodland, washed until the greens go grey.",
+          "avoid": "A crisp new pair, stiff and slightly shiny, like gear for a paintball weekend."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "Cinch the waist with the side adjusters.",
+          "avoid": "A webbing belt and a boonie hat with these, or any other tactical extras."
+        },
+        {
+          "slot": "Proportion",
+          "works": "Oversized, cinched hard at waist and ankle, with a short, boxy top.",
+          "avoid": "A long top over baggy camo, which looks shapeless."
+        }
+      ],
+      "outfit": [
+        "hooded-sweatshirt",
+        "timberland-6-inch"
+      ],
+      "variants_tell": "Original pairs are heavy twill, hot-weather ones a ripstop with a small grid, desert ones chocolate-chip camouflage.",
+      "timeline_origin": {
+        "who": "US Army Natick",
+        "short": "Approved in 1979 as a camouflaged field uniform for every soldier; standard from 1981."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Cinch the hem and blouse it over boots."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false
+}

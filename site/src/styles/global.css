@@ -1,0 +1,180 @@
+/* Stone: tokens, type and the few shared patterns. Page parts keep their own layout in scoped styles. */
+@import "@fontsource/schibsted-grotesk/800.css";
+@import "@fontsource-variable/hanken-grotesk/index.css";
+
+:root {
+  --ground: #f5f4f0;
+  --band: #ebe9e3;
+  --ink: #141413;
+  --muted: #5e5d58;
+  --rule: #d6d3cb;
+  --track: #c9c6bd;
+  --verm: #c2341a; /* marks only: hero rings, lookalike circles, fit dots and leaders */
+
+  --display: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --body: "Hanken Grotesk Variable", "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+
+  --pad: 20px; /* page gutter: 20 on phones, 64 on desktop */
+  --max: 1440px;
+  --heavy: 1.5px solid var(--ink);
+  --hair: 1px solid var(--rule);
+}
+@media (min-width: 960px) {
+  :root {
+    --pad: clamp(32px, 4.45vw, 64px);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  background: var(--ground);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+strong {
+  font-weight: 700;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* ---------- shared type ---------- */
+.display {
+  font-family: var(--display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.muted {
+  color: var(--muted);
+}
+.label {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.small {
+  font-size: 14px;
+  line-height: 20px;
+}
+.lead {
+  font-size: 18px;
+  line-height: 28px;
+}
+.more {
+  font-weight: 500;
+}
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+.pretty {
+  text-wrap: pretty;
+}
+
+/* chapter heads: Anatomy, How to wear it, The story ... */
+.h-chapter {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 40px;
+  letter-spacing: -0.035em;
+}
+/* side heads: Fit, Wear it with, Buying one */
+.h-side {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: -0.025em;
+}
+/* small heads: In the shop, Keep, part names */
+.h-sub {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+}
+@media (min-width: 960px) {
+  .h-chapter {
+    font-size: 64px;
+    line-height: 60px;
+  }
+  .h-sub {
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+/* rule lines: the one-line takeaway of a section, in bold */
+.rule-line {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 700;
+}
+
+/* page width */
+.wrap {
+  width: 100%;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

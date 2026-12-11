@@ -1,0 +1,528 @@
+{
+  "id": "navy-dungarees",
+  "name": "US Navy Denim Dungarees",
+  "aka": [
+    "dungaree trousers",
+    "Navy dungarees",
+    "USN dungarees",
+    "Navy bell-bottoms",
+    "bell-bottom dungarees"
+  ],
+  "category": "trousers",
+  "type": "work-trousers",
+  "lineage": [
+    "military",
+    "naval"
+  ],
+  "style_tags": [
+    "military",
+    "workwear",
+    "americana",
+    "heritage",
+    "hippie"
+  ],
+  "length": "full",
+  "formality": 1,
+  "summary": "The US Navy's blue denim working trousers, worn for dirty jobs aboard ship from the early 1900s until 2001. Worn tucked and belted at the navel with a short top, the high waist and wide leg give a long, easy line that ordinary jeans can't. The straight-legged wartime cut is plainer; the postwar bell-bottom is louder and more 1970s.",
+  "era": {
+    "start_year": 1901,
+    "end_year": 2001,
+    "text": "Navy regulations first authorized denim jumpers and trousers in 1901, and the 1913 Uniform Regulations give a full specification for 'dungaree trousers'. They stayed the enlisted sailor's working trousers through both world wars and the Cold War. In 1997 the Navy began testing replacements, and the bell-bottom dungarees were phased out in favour of straight-leg polyester-cotton 'utilities', which became mandatory on 1 January 2001. Japanese and European reproduction makers still make copies of the WWII pattern.",
+    "sources": [
+      "star-bulletin-1999",
+      "heddels-navy-denim",
+      "usn-regs-1913",
+      "nhhc-all-hands-1997"
+    ],
+    "confidence": "secondary",
+    "note": "The 1901 date comes from the Star-Bulletin (citing the Navy) and Heddels; the earliest regulation text seen here is 1913."
+  },
+  "origin": {
+    "text": "Issued by the US Navy to enlisted sailors (and allowed for officers from 1913) as a working uniform, worn with a denim jumper or, later, a chambray shirt. The 1913 regulations describe the trousers as blue denim of about 6.5 to 7 oz, with 'one seam on the inside of each leg' (so no outside seam), a fly front closed with four black metal buttons, and a gusset at the centre back pulled in with a metal buckle. The cloth name 'dungaree' is older and Indian: it was a coarse cotton cloth exported from Bombay, probably named after Dongri, a hill village on Bombay harbour.",
+    "sources": [
+      "usn-regs-1913",
+      "star-bulletin-1999",
+      "heddels-navy-denim",
+      "hankin-hanklyn-janklin"
+    ],
+    "confidence": "primary"
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Dirty work aboard ship, so that the dress blues and whites stayed clean. Heddels says they were first worn by engineers and men in the gun turrets, and only where the regular uniform would get soiled. The wide leg was a sailor tradition: the Navy says bell-bottoms let men roll the legs above the knee to wash down decks and pull the trousers off over boots if they went overboard, and that knotted trousers could trap air as a float.",
+    "sources": [
+      "heddels-navy-denim",
+      "star-bulletin-1999",
+      "gale-bell-bottoms"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 55,
+    "max_f": 88,
+    "note": "The issue denim was light (about 6.5-7 oz; reproductions are usually around 10 oz) and the wide leg lets air move, so they stay comfortable into the high 80s °F. Below about 55 °F wear long johns or thermal leggings underneath; light denim blocks little wind and loses its warmth when wet."
+  },
+  "components": {
+    "closure": [
+      "button-fly"
+    ],
+    "pocket": [
+      "patch-pocket"
+    ],
+    "fabric": [
+      "denim"
+    ],
+    "hem": [
+      "plain-hem"
+    ],
+    "waistband": [
+      "high-rise",
+      "belt-loops",
+      "back-cinch"
+    ],
+    "leg": [
+      "wide-leg",
+      "flared-leg"
+    ],
+    "detail": [
+      "no-outseam"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Early pattern (1913 regulations)",
+      "years": "1913-1920s",
+      "differences": "Light 6.5-7 oz blue denim, legs with only an inside seam, four-button fly in black metal buttons, and a back gusset with a single metal buckle instead of belt loops. Wide but not always belled.",
+      "sources": [
+        "usn-regs-1913",
+        "heddels-navy-denim"
+      ],
+      "confidence": "primary",
+      "short_name": "1913 pattern",
+      "swatch": []
+    },
+    {
+      "name": "WWII pattern (1941 regulations)",
+      "years": "1941-1950s",
+      "differences": "Very high rise, wide leg, belt loops for the black web belt, and two big front patch pockets that wrap around from the waist onto the thigh. Many have no outseam; a later wartime cut has outseams and smaller patch pockets and seems to be more common. This is the version the reproduction makers copy.",
+      "sources": [
+        "heddels-navy-denim",
+        "rmc-dungarees",
+        "nmah-dungarees"
+      ],
+      "confidence": "secondary",
+      "note": "Heddels could not find when the outseam version was introduced. It shows a Cold War-era pair (Intrepid Museum) still cut without outseams.",
+      "short_name": "WWII pattern",
+      "swatch": []
+    },
+    {
+      "name": "Postwar bell-bottom dungarees",
+      "years": "1950s-2001",
+      "differences": "The version most people picture: dark denim with a fly front, front patch pockets with slash openings, two back patch pockets, and legs flaring to about 12 inches at the hem. Worn with a light blue chambray shirt until replaced by straight-leg utilities.",
+      "sources": [
+        "cg-manual-1964",
+        "star-bulletin-1999",
+        "our-navy-1953"
+      ],
+      "confidence": "secondary",
+      "note": "When the issue pattern first flared is not documented in the sources seen. The earliest dated mention found is a 1953 Our Navy magazine price list offering 'Bell Bottom Dungarees'; the 1964 Coast Guard manual and the 1999 Star-Bulletin describe the late form.",
+      "swatch": []
+    },
+    {
+      "name": "Reproductions",
+      "years": "2000s-present",
+      "differences": "Japanese and European copies of the WWII pattern, usually in 10 oz denim (heavier than the 6.5-7 oz issue cloth). The closest copies keep the legs with no outseam and the wrap-around patch pockets; The Real McCoy's cuts from the 1941 regulations and stamps a U.S.N. anchor on the top fly button. Pike Brothers, Bow Wow and Dawson Denim make others.",
+      "sources": [
+        "rmc-dungarees",
+        "pike-1940-dungarees",
+        "bowwow-m44",
+        "heddels-navy-denim"
+      ],
+      "confidence": "secondary",
+      "note": "Maker pages (The Real McCoy's, Pike Brothers) state their own construction; Heddels lists Dawson Denim. Bow Wow is seen only via a stockist.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s",
+      "scene": "Wartime sailors and the press",
+      "text": "In WWII the dungarees and chambray shirt were the everyday working uniform at sea, and LIFE and Navy photographers pictured crews, Seabees and freed prisoners of war wearing them. That image of the working sailor sat in the public mind alongside the dress blues.",
+      "sources": [
+        "heddels-navy-denim",
+        "nmah-dungarees"
+      ],
+      "confidence": "secondary",
+      "who": "Wartime sailors and the press",
+      "short": "With a chambray shirt, the everyday working uniform at sea, pictured by LIFE and Navy photographers."
+    },
+    {
+      "decades": "1960s",
+      "scene": "Hippies and the Army-Navy surplus store",
+      "text": "Young people turned away from expensive, conservative clothes and shopped at Army-Navy surplus stores, where they found the Navy's denim bell-bottoms. Embroidered and patched, they became a sign of the hippie counterculture and of anti-war feeling. Because flares weren't yet sold in ordinary shops, many people sewed triangles of cloth into straight-leg jeans to copy them.",
+      "sources": [
+        "gale-bell-bottoms",
+        "levi-bell-bottoms",
+        "gac-flares"
+      ],
+      "confidence": "secondary",
+      "who": "Hippies, Army-Navy stores",
+      "short": "Surplus bell-bottoms, embroidered and patched, became a sign of the counterculture and anti-war feeling."
+    },
+    {
+      "decades": "1960s-1970s",
+      "scene": "Flares go mainstream",
+      "text": "Rock stars took up bell-bottoms, and by the early 1970s the surplus look had become a commercial cut: Levi's and others made flares for men and women. By the mid-1970s they no longer carried any political meaning, and punk dropped them for narrow legs.",
+      "sources": [
+        "gac-flares",
+        "levi-bell-bottoms",
+        "gale-bell-bottoms"
+      ],
+      "confidence": "secondary",
+      "who": "Flares go mainstream",
+      "short": "Rock stars took up bell-bottoms; by the early 1970s Levi's and others made flares."
+    },
+    {
+      "decades": "2000s-2020s",
+      "scene": "Japanese reproduction and heritage menswear",
+      "text": "After the Navy dropped them in 2001, the WWII pattern found a new audience among vintage collectors and the heritage denim crowd. Japanese makers such as The Real McCoy's and Bow Wow copy the seamless-side legs and wrap-around pockets, usually alongside reproductions of the dungaree jumper and chambray shirt.",
+      "sources": [
+        "heddels-navy-denim",
+        "rmc-dungarees",
+        "bowwow-m44"
+      ],
+      "confidence": "secondary",
+      "who": "Japanese repro, heritage menswear",
+      "short": "After 2001, makers like The Real McCoy's and Bow Wow copied the WWII pattern."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "navy-13-button-trousers",
+      "relation": "sibling",
+      "note": "The Navy's dress trousers, worn by the same sailors when not at dirty work. They share the bell-bottom sailor tradition but close with a 13-button broad-fall front instead of a fly.",
+      "sources": [
+        "star-bulletin-1999",
+        "heddels-navy-denim"
+      ]
+    },
+    {
+      "garment_id": "flares",
+      "relation": "inspired",
+      "note": "Surplus Navy bell-bottoms were the first bell-bottoms hippies wore, before the fashion industry made flares of its own.",
+      "sources": [
+        "gale-bell-bottoms",
+        "levi-bell-bottoms"
+      ]
+    }
+  ],
+  "worn_with": [
+    {
+      "garment_id": "us-navy-chambray-shirt",
+      "note": "The light blue shirt of the dungaree working uniform in the 1941 regulations, with a black web belt and denim jumper. Sailors still wore chambray with bell-bottom dungarees until the 1999-2001 switch to utilities.",
+      "sources": [
+        "heddels-navy-denim",
+        "star-bulletin-1999"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "dungaree-jumper",
+      "note": "The denim jumper issued with the trousers as one outfit: a pullover in the 1913 regulations, a full-button jacket from 1918, and part of the WWII dungaree uniform.",
+      "sources": [
+        "usn-regs-1913",
+        "heddels-navy-denim"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "navy-issue-t-shirt",
+      "note": "Stripped down to the undershirt for work in heat: a 1944 wartime account describes a sailor 'in dungarees and skivvy shirt'.",
+      "sources": [
+        "where-away-1944"
+      ],
+      "confidence": "anecdotal"
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "flares",
+      "how_to_tell_apart": "Navy dungarees have patch pockets sewn onto the front, a button fly and, on many WWII pairs, no outside leg seam at all. Civilian flares are the fashion industry's own cut, and home-made 1960s pairs are straight-leg jeans with a triangle of cloth sewn into the outside seam.",
+      "sources": [
+        "heddels-navy-denim",
+        "usn-regs-1913",
+        "levi-bell-bottoms",
+        "gale-bell-bottoms"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A triangle sewn into the outseam** on home-made 1960s pairs; no front patch pockets."
+    },
+    {
+      "garment_id": "bib-overalls",
+      "how_to_tell_apart": "Bib overalls have a chest bib and shoulder straps. Navy dungarees are waist-high trousers held up by a back cinch or a belt through belt loops.",
+      "sources": [
+        "usn-regs-1913",
+        "heddels-navy-denim"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A chest bib and shoulder straps** instead of a waistband.",
+      "tell_component": "bib-and-brace"
+    },
+    {
+      "garment_id": "navy-13-button-trousers",
+      "how_to_tell_apart": "The dress trousers close with a broad front flap fastened by 13 buttons and have no fly. Dungarees are blue cotton denim with an ordinary button fly and patch pockets.",
+      "sources": [
+        "star-bulletin-1999",
+        "usn-regs-1913",
+        "heddels-navy-denim"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A 13-button flap front** and no fly, in dark navy wool serge.",
+      "tell_component": "broadfall-front"
+    }
+  ],
+  "notable_makers": [
+    "The Real McCoy's",
+    "Bow Wow",
+    "Dawson Denim",
+    "Pike Brothers"
+  ],
+  "sources": [
+    {
+      "key": "heddels-navy-denim",
+      "kind": "writeup",
+      "title": "Wartime Blues Part I - Denim Uniforms of the U.S. Navy (Heddels, 2023)",
+      "url": "https://www.heddels.com/2023/06/wartime-blues-part-i-denim-uniforms-of-the-u-s-navy/"
+    },
+    {
+      "key": "usn-regs-1913",
+      "kind": "spec",
+      "title": "Uniform Regulations, United States Navy (1913), p. 58: dungaree trousers",
+      "url": "https://books.google.com/books?id=g94YrZk7SuAC&pg=PA58"
+    },
+    {
+      "key": "star-bulletin-1999",
+      "kind": "writeup",
+      "title": "Navy getting new look as bell bottoms are phased out, Gregg K. Kakesako (Honolulu Star-Bulletin, 30 Aug 1999)",
+      "url": "https://archives.starbulletin.com/1999/08/30/news/story5.html"
+    },
+    {
+      "key": "nhhc-all-hands-1997",
+      "kind": "archive",
+      "title": "Pants/Bell-Bottoms: 'New Look for Navy?' (All Hands no. 959, March 1997), Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/uniforms-usnavy/pants-bell-bottoms.html"
+    },
+    {
+      "key": "cg-manual-1964",
+      "kind": "book",
+      "title": "The Coast Guardsman's Manual (1964): dungaree trousers",
+      "url": "https://books.google.com/books?id=jDyd5uoUIkYC&q=%22dungaree+trousers%22+%22patch+pockets%22+navy+bell"
+    },
+    {
+      "key": "nmah-dungarees",
+      "kind": "museum",
+      "title": "Navy Dungarees and 'Dixie Cup' Hat, ca. 1939-1945, National Museum of American History 1977.0245.091",
+      "url": "https://www.si.edu/object/nmah_459006"
+    },
+    {
+      "key": "gale-bell-bottoms",
+      "kind": "book",
+      "title": "'Bell-Bottoms', Bowling, Beatniks, and Bell-Bottoms: Pop Culture of 20th-Century America (Gale), via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/culture-magazines/bell-bottoms"
+    },
+    {
+      "key": "levi-bell-bottoms",
+      "kind": "maker",
+      "title": "Throwback Thursday: How the Bell-Bottom Got its Groove (Levi Strauss & Co., 2014)",
+      "url": "https://www.levistrauss.com/2014/09/25/throwback-thursday-how-the-bell-bottom-got-its-groove/"
+    },
+    {
+      "key": "gac-flares",
+      "kind": "writeup",
+      "title": "Five Facts About the Fashion for Flares (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/1wXxni1iClf3og"
+    },
+    {
+      "key": "rmc-dungarees",
+      "kind": "maker",
+      "title": "U.S. Navy Denim Dungaree Trousers MP23007 (The Real McCoy's product page)",
+      "url": "https://therealmccoys.com/products/u-s-navy-denim-dungaree-trousers_141-indigo"
+    },
+    {
+      "key": "bowwow-m44",
+      "kind": "retailer",
+      "title": "Bow Wow USN M44 Dungaree Trousers, Side Seamless (Annms)",
+      "url": "https://annmsshop.com/products/usn-m44-dungaree-trousers-side-seamless-indigo-aging"
+    },
+    {
+      "key": "pike-1940-dungarees",
+      "kind": "maker",
+      "title": "1940 USN Dungarees 10oz indigo (Pike Brothers product page)",
+      "url": "https://www.pikebrothers.com/en/1940-USN-Dungarees-10oz-indigo/P0101-21-0003-W32-L32"
+    },
+    {
+      "key": "hankin-hanklyn-janklin",
+      "kind": "book",
+      "title": "Nigel B. Hankin, Hanklyn-Janklin (1997), p. 85: dungaree",
+      "url": "https://books.google.com/books?id=E2saAQAAIAAJ&q=dungaree+Dongri+Bombay+coarse+cotton+cloth+etymology"
+    },
+    {
+      "key": "our-navy-1953",
+      "kind": "archive",
+      "title": "Our Navy, vol. 48 (1953), p. 45: price list with 'Bell Bottom Dungarees'",
+      "url": "https://books.google.com/books?id=Ph2iRduU3pgC&q=%22bell-bottom+dungarees%22+navy"
+    },
+    {
+      "key": "where-away-1944",
+      "kind": "book",
+      "title": "George Sessions Perry and Isabel Leighton, Where Away: A Modern Odyssey (1944), p. 90",
+      "url": "https://books.google.com/books?id=V9NCAAAAIAAJ&q=%22dungarees%22+%22skivvy+shirt%22+navy+deck"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "Dirty work aboard ship ruined good uniforms. So sailors were given blue denim to wear instead, first allowed in 1901 by later accounts[^star-bulletin-1999][^heddels-navy-denim], though the earliest regulations on record here date from 1913[^usn-regs-1913]. Engineers and men in the gun turrets wore them first, and only where the dress blues and whites would get soiled[^heddels-navy-denim]. The 1913 rules called for light denim, a four-button fly in black metal, a buckled gusset at the back, and legs with one seam on the inside only[^usn-regs-1913]. The wide leg was sailor tradition: the Navy says it let men roll them above the knee to wash down decks[^star-bulletin-1999].\n\nIn the Second World War, dungarees and a chambray shirt were the everyday working clothes at sea, and photographers put them in front of the public[^heddels-navy-denim][^nmah-dungarees]. In the 1960s young people found the bell-bottoms in Army-Navy surplus stores, patched them and wore them against the war[^gale-bell-bottoms][^levi-bell-bottoms]. The fashion industry soon cut flares of its own[^gac-flares][^levi-bell-bottoms].\n\nThe Navy swapped them for straight-leg utilities, compulsory from 1 January 2001[^star-bulletin-1999][^nhhc-all-hands-1997]. Japanese and European makers still copy the wartime pattern, seamless sides and all[^heddels-navy-denim][^rmc-dungarees].",
+    "fit": "Wear them at the navel, not the hips. The high rise sets these apart from wide jeans, and it only shows if the waistband sits at your real waist with a belt pulled snug. Let the seat and thigh stay roomy and the leg fall wide from the hip with no taper; a pair that narrows below the knee and then widens is a flare. Full length is best: the hem should cover most of the shoe and stop just short of the floor at the heel, with no turn-up and no stacked folds. A cropped pair works if cut clean just above the ankle bone and worn with a low shoe. Don't stop halfway down the shin.",
+    "wearing": "Tuck everything in. A short, plain top shows off the waist and makes the legs look long: a [[us-navy-chambray-shirt]], a white [[navy-issue-t-shirt]], a [[breton-shirt]], or a [[crewneck-sweater]] that stops at the belt. An untucked shirt or a long hoodie hides the rise so they look like baggy jeans. Keep the jacket short too: a [[n-1-deck-jacket]] or [[peacoat]] is right; a long overcoat buries the line. For shoes, go low, round-toed and solid: [[deck-shoe]]s, [[plimsoll]]s or a [[canvas-high-top]] in summer, [[service-shoe]]s or [[moc-toe-work-boot]]s otherwise. Slim, pointed shoes disappear under the hem.\n\nMid-to-dark indigo in a light cloth is the best starting point; heavy denim makes a wide leg stand out like a tube. Denim with denim works here better than with most jeans, because the uniform was exactly that: a chambray shirt under a darker denim pair is the best outfit they make. They are for weekends, workshops and hot days. Don't wear them with tailoring or try to dress them up past a tucked [[brooks-brothers-ocbd]].",
+    "keep": [
+      "A high rise that sits at the natural waist",
+      "A leg that is wide from the hip down, straight or flaring",
+      "Patch pockets sewn onto the front instead of scoop pockets",
+      "A button fly and blue cotton denim",
+      "No rivets"
+    ],
+    "fine_to_change": [
+      "Heavier denim than the light issue cloth, raw or washed",
+      "An outside leg seam, as on later wartime and postwar pairs",
+      "Belt loops, a back cinch or both",
+      "A cropped length, if it is cut cleanly above the ankle",
+      "A faded, light-blue wash for summer"
+    ],
+    "no_longer": [
+      "A five-pocket layout with scoop pockets and rivets makes flared ones [[flares]], or straight ones ordinary [[selvedge-jeans]]",
+      "A chest bib and shoulder straps make them [[bib-overalls]]",
+      "Dark wool with a buttoned front flap and no fly makes them [[navy-13-button-trousers]]",
+      "A low rise and a leg that tapers below the knee leave just a pair of jeans"
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "US Navy Denim Dungarees",
+      "card_line": "The US Navy's high-waisted, wide-legged blue denim working trousers.",
+      "hero_mode": "signature",
+      "origin_short": "Blue denim working trousers for dirty jobs aboard ship, so the dress blues and whites stayed clean. First allowed in 1901 by later accounts; the 1913 regulations spell out the pattern.",
+      "wear_short": "Wear them tucked and belted at the navel with a short top so the high waist and wide leg give a long line. Look for the straight-legged wartime cut.",
+      "formality_note": "For weekends and workshops, dressed up no further than a tucked button-down.",
+      "weather_note": "Comfortable into the high 80s; long johns below about 55°F.",
+      "third_fact_value": "Wide: straight or flared",
+      "third_fact_note": "Wide from the hip down; postwar pairs flare to about 12 inches.",
+      "era_note": "US Navy issue from 1901, by later accounts; makers still copy them.",
+      "fit_rule": "At the navel, belted snug; a roomy seat, a wide leg with no taper, the hem near the floor.",
+      "wearing_rule": "Tuck everything in, keep the top and jacket short, and wear low, round-toed, solid shoes.",
+      "buying_rule": "Rivet-free denim with patch pockets on the front, a button fly, a high rise and a wide leg.",
+      "signature": "**High rise, wide leg**, front patch pockets and no rivets.",
+      "anatomy": [
+        {
+          "component_id": "patch-pocket",
+          "label": "Front patch pockets",
+          "note": "Sewn on instead of scoop pockets; on WWII pairs they wrap from the waist onto the thigh."
+        },
+        {
+          "component_id": "button-fly",
+          "label": "Button fly",
+          "note": "Four black metal buttons on the 1913 pattern; The Real McCoy's stamps an anchor on the top one."
+        },
+        {
+          "component_id": "back-cinch",
+          "label": "Back cinch",
+          "note": "The early pattern had a buckled back gusset instead of belt loops."
+        },
+        {
+          "component_id": "belt-loops",
+          "label": "Belt loops",
+          "note": "For the black web belt on the WWII pattern. Loops, a cinch or both are fine."
+        },
+        {
+          "component_id": "plain-hem",
+          "label": "Plain hem",
+          "note": "Covers most of the shoe, stopping just short of the floor at the heel. No turn-up."
+        }
+      ],
+      "inside": [
+        {
+          "component_id": "no-outseam",
+          "label": "No outseam",
+          "note": "Many WWII pairs cut each leg with only an inside seam; later pairs added outseams."
+        }
+      ],
+      "fit_points": [
+        {
+          "label": "Waistband at the navel",
+          "component_id": "belt-loops"
+        },
+        {
+          "label": "Wide from the hip down",
+          "at": {
+            "view": 0,
+            "point": [
+              400,
+              600
+            ]
+          }
+        },
+        {
+          "label": "Hem just off the floor",
+          "component_id": "plain-hem"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "Tucked in: a [[us-navy-chambray-shirt]], a white [[navy-issue-t-shirt]], a [[breton-shirt]], or a [[crewneck-sweater]] that stops at the belt.",
+          "avoid": "An untucked shirt or a long hoodie, which hides the rise so they look like baggy jeans."
+        },
+        {
+          "slot": "Jacket",
+          "works": "Short: an [[n-1-deck-jacket]] or [[peacoat]].",
+          "avoid": "A long overcoat, which buries the line."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Low, round-toed and solid: [[deck-shoe]]s, [[plimsoll]]s or a [[canvas-high-top]] in summer; [[service-shoe]]s or [[moc-toe-work-boot]]s otherwise.",
+          "avoid": "Slim, pointed shoes, which disappear under the hem."
+        },
+        {
+          "slot": "Length & break",
+          "works": "Full length with no turn-up and no stacked folds, or cropped clean just above the ankle bone with a low shoe.",
+          "avoid": "Halfway down the shin; crop clean above the ankle bone or go full length."
+        },
+        {
+          "slot": "Colour",
+          "works": "Mid-to-dark indigo in a light cloth. A chambray shirt under a darker pair is the best outfit they make.",
+          "avoid": "Heavy denim, which makes a wide leg stand out like a tube."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "A belt pulled snug at the natural waist."
+        }
+      ],
+      "outfit": [
+        "us-navy-chambray-shirt",
+        "n-1-deck-jacket",
+        "service-shoe"
+      ],
+      "variants_tell": "Early pairs have no outside leg seam. Wartime ones add big wraparound front pockets, and postwar pairs flare.",
+      "timeline_origin": {
+        "who": "US Navy",
+        "short": "Denim working trousers for enlisted sailors; utilities replaced them on 1 January 2001."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Belted at the navel, they give a long, easy line."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "verified": false,
+  "deepened": true
+}

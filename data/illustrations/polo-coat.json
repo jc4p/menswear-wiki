@@ -1,0 +1,508 @@
+{
+  "garment_id": "polo-coat",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "Classic double-breasted half-belted polo coat, below-knee length: the hem falls clearly below the knee, far below the fingertips. Double-breasted 6x3: six plain buttons in three pairs, drawn as plain circles with nothing inside them. Peak lapels. Two large patch pockets on the hips; no chest pocket. Set-in sleeves with turnback cuffs, with a small row of three plain buttons on each sleeve just above the cuff. Back: half-belt across the waist with two plain buttons, centre vent below it. No grey fills anywhere.",
+  "edits": [
+    "Fix the proportions so the coat reads as below-knee length: in both views shorten the sleeves so the turnback cuffs end level with the middle of the patch pockets, leaving a long stretch of coat body below the cuffs. Keep the hem where it is and keep every other detail exactly the same."
+  ],
+  "status": "approved",
+  "notes": "Redo + 2 edits (1st edit, lengthen body, had no effect and was reverted; 2nd fixed proportion by bringing cuffs to wrist height at the patch pockets). checked: below-knee hem, DB 6x3 plain buttons (no marks), peak lapels, 2 patch pockets, no chest pocket, turnback cuffs, 3 sleeve buttons (back view), half-belt with 2 buttons, centre vent, no grey fills.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9938
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          122,
+          49,
+          436,
+          951
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          564,
+          49,
+          877,
+          950
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "double-breasted-front",
+        "kind": "closure",
+        "label": "Double-breasted front",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide overlapping front closed with six buttons in two parallel columns",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              226,
+              325,
+              332,
+              582
+            ],
+            "marker": [
+              281,
+              451
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              162,
+              286,
+              396,
+              621
+            ],
+            "crop_garment": 0.942
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Two large open patch pockets with topstitched edges sewn onto the hips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              514,
+              371,
+              675
+            ],
+            "marker": [
+              345,
+              595
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              266,
+              481,
+              426,
+              708
+            ],
+            "crop_garment": 0.788
+          }
+        ]
+      },
+      {
+        "id": "camel-hair",
+        "kind": "fabric",
+        "label": "Camel hair",
+        "visible": true,
+        "status": "global",
+        "reason": "Soft napped tan camel-hair cloth shown across the coat body",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              260,
+              685,
+              362,
+              865
+            ],
+            "marker": [
+              311,
+              775
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              229,
+              658,
+              393,
+              892
+            ],
+            "crop_garment": 0.886
+          }
+        ]
+      },
+      {
+        "id": "turnback-cuffs",
+        "kind": "cuff",
+        "label": "Turnback cuffs",
+        "visible": true,
+        "status": "local",
+        "reason": "Folded-back cuffs visible at both sleeve ends in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              373,
+              519,
+              427,
+              583
+            ],
+            "marker": [
+              400,
+              546
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              305,
+              437,
+              465,
+              665
+            ],
+            "crop_garment": 0.595
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              814,
+              519,
+              868,
+              583
+            ],
+            "marker": [
+              841,
+              552
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              754,
+              427,
+              914,
+              654
+            ],
+            "crop_garment": 0.582,
+            "primary_reason": "anatomy close-up distinct from double-breasted-front, patch-pocket, half-belt, peak-lapels, centre-vent"
+          }
+        ]
+      },
+      {
+        "id": "half-belt",
+        "kind": "hem",
+        "label": "Half belt",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned half-belt spanning the back waist between side seams",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              646,
+              442,
+              795,
+              495
+            ],
+            "marker": [
+              720,
+              469
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              640,
+              355,
+              800,
+              582
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ulster-collar",
+        "kind": "lapel",
+        "label": "Ulster collar",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Coat has sharp peak lapels rather than a broad low-notched Ulster collar",
+        "placements": []
+      },
+      {
+        "id": "peak-lapels",
+        "kind": "lapel",
+        "label": "Peak lapels",
+        "visible": true,
+        "status": "local",
+        "reason": "Wide lapels sweeping up to sharp outward peaks toward the shoulders",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              244,
+              134,
+              352,
+              448
+            ],
+            "marker": [
+              314,
+              208
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              246,
+              132,
+              350,
+              444
+            ],
+            "refined": true,
+            "crop": [
+              158,
+              91,
+              438,
+              491
+            ],
+            "crop_garment": 0.804
+          }
+        ]
+      },
+      {
+        "id": "centre-vent",
+        "kind": "vent",
+        "label": "Centre vent",
+        "visible": true,
+        "status": "local",
+        "reason": "Single overlapping slit running up the middle of the lower back hem",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              699,
+              648,
+              724,
+              935
+            ],
+            "marker": [
+              711,
+              790
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              632,
+              676,
+              792,
+              904
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "chesterfield-coat",
+        "tells": [
+          {
+            "feature": "Double-breasted buttoned front instead of a single-breasted hidden fly front",
+            "component_id": "double-breasted-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              226,
+              325,
+              332,
+              582
+            ],
+            "marker": [
+              281,
+              451
+            ],
+            "crop": [
+              162,
+              286,
+              396,
+              621
+            ],
+            "crop_garment": 0.942
+          },
+          {
+            "feature": "Half-belt across the back waist whereas a Chesterfield has no belt",
+            "component_id": "half-belt",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              646,
+              442,
+              795,
+              495
+            ],
+            "marker": [
+              720,
+              469
+            ],
+            "crop": [
+              640,
+              355,
+              800,
+              582
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "british-warm/Half-belt across the back waist"
+            ]
+          },
+          {
+            "feature": "Open patch pockets on the hips rather than set-in side pockets",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              320,
+              514,
+              371,
+              675
+            ],
+            "marker": [
+              345,
+              595
+            ],
+            "crop": [
+              266,
+              481,
+              426,
+              708
+            ],
+            "crop_garment": 0.788
+          }
+        ]
+      },
+      {
+        "garment_id": "british-warm",
+        "tells": [
+          {
+            "feature": "Plain shoulders with no epaulets",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              330,
+              110,
+              384,
+              175
+            ],
+            "marker": [
+              358,
+              140
+            ],
+            "crop": [
+              270,
+              51,
+              430,
+              278
+            ],
+            "crop_garment": 0.583
+          },
+          {
+            "feature": "Longer below-knee coat length extending far below the cuffs",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              180,
+              680,
+              378,
+              935
+            ],
+            "marker": [
+              279,
+              860
+            ],
+            "crop": [
+              150,
+              625,
+              408,
+              991
+            ],
+            "crop_garment": 0.612
+          },
+          {
+            "feature": "Half-belt across the back waist",
+            "component_id": "half-belt",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              646,
+              442,
+              795,
+              495
+            ],
+            "marker": [
+              720,
+              469
+            ],
+            "crop": [
+              640,
+              355,
+              800,
+              582
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "chesterfield-coat/Half-belt across the back waist whereas a Chesterfield has no belt"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 48.5,
+      "usage": {
+        "prompt": 4397,
+        "output": 1027,
+        "thinking": 6284
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Mid-tan camel hair over the whole coat, neither yellow nor pale: body, sleeves, broad collar and peak lapels, patch pockets, turnback cuffs and the half-belt across the back. Buttons as drawn, neutral. The inside of the coat showing at the neck opening: colour not named. The inside of the garment (lining glimpses at the neck opening, hood inside or vent) has no named colour: leave it uncoloured, pale grey pencil only.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "in tan camel hair"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Camel hair or a camel-wool blend in a mid tan, neither yellow nor pale"
+      },
+      {
+        "field": "variants[2].differences",
+        "quote": "patch pockets and a broad collar, all in tan camel hair"
+      },
+      {
+        "field": "components.json:camel-hair",
+        "quote": "tan in its natural colour"
+      }
+    ]
+  }
+}

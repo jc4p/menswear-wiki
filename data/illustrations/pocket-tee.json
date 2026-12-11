@@ -1,0 +1,405 @@
+{
+  "garment_id": "pocket-tee",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: rib crew neck, 1 open patch pocket on L chest, straight hem, no side seams; taped neck seam is interior so not shown.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9955
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          28,
+          169,
+          491,
+          831
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          509,
+          169,
+          972,
+          831
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "crew-neck",
+        "kind": "collar",
+        "label": "Crew neck",
+        "visible": true,
+        "status": "local",
+        "reason": "Round close-fitting ribbed collar band with coverstitching visible at front and back necklines.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              189,
+              169,
+              331,
+              266
+            ],
+            "marker": [
+              260,
+              249
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              190,
+              169,
+              329,
+              265
+            ],
+            "refined": true,
+            "crop": [
+              168,
+              119,
+              352,
+              316
+            ],
+            "crop_garment": 0.689,
+            "crop_shared_with": [
+              "taped-neck-seam"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              669,
+              169,
+              811,
+              210
+            ],
+            "marker": [
+              740,
+              194
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              670,
+              169,
+              811,
+              211
+            ],
+            "refined": true,
+            "crop": [
+              660,
+              112,
+              820,
+              283
+            ],
+            "crop_garment": 0.609,
+            "primary_reason": "anatomy close-up distinct from patch-pocket, straight-hem, taped-neck-seam"
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Open top-stitched patch pocket with angled bottom sewn onto the left chest.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              287,
+              355,
+              363,
+              473
+            ],
+            "marker": [
+              325,
+              412
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              245,
+              329,
+              405,
+              499
+            ],
+            "crop_garment": 0.989
+          }
+        ]
+      },
+      {
+        "id": "cotton-jersey",
+        "kind": "fabric",
+        "label": "Cotton jersey",
+        "visible": true,
+        "status": "global",
+        "reason": "Smooth knitted cotton jersey drape and texture shown throughout the garment body.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              148,
+              500,
+              280,
+              680
+            ],
+            "marker": [
+              214,
+              590
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              104,
+              473,
+              324,
+              707
+            ],
+            "crop_garment": 0.906
+          }
+        ]
+      },
+      {
+        "id": "straight-hem",
+        "kind": "hem",
+        "label": "Straight hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Flat even bottom hem finished with twin-needle stitching on front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              122,
+              800,
+              397,
+              831
+            ],
+            "marker": [
+              260,
+              815
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              180,
+              730,
+              340,
+              901
+            ],
+            "crop_garment": 0.592
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              800,
+              878,
+              831
+            ],
+            "marker": [
+              740,
+              815
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              660,
+              730,
+              820,
+              901
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "tubular-body",
+        "kind": "detail",
+        "label": "Tubular body",
+        "visible": true,
+        "status": "global",
+        "reason": "Unbroken cylindrical torso body with clean seamless side edges from underarm to hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              345,
+              505,
+              397,
+              725
+            ],
+            "marker": [
+              382,
+              615
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              291,
+              530,
+              451,
+              700
+            ],
+            "crop_garment": 0.648
+          }
+        ]
+      },
+      {
+        "id": "taped-neck-seam",
+        "kind": "detail",
+        "label": "Taped neck seam",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched fabric tape strip visible along the inside back neck seam below the collar rib.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              242,
+              197,
+              278,
+              212
+            ],
+            "marker": [
+              260,
+              204
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              210,
+              191,
+              309,
+              213
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              119,
+              340,
+              290
+            ],
+            "crop_garment": 0.65,
+            "crop_shared_with": [
+              "crew-neck"
+            ]
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "navy-issue-t-shirt",
+        "tells": [
+          {
+            "feature": "sewn-on open patch pocket on the left chest",
+            "component_id": "patch-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              287,
+              355,
+              363,
+              473
+            ],
+            "marker": [
+              325,
+              412
+            ],
+            "crop": [
+              245,
+              329,
+              405,
+              499
+            ],
+            "crop_garment": 0.989
+          }
+        ]
+      },
+      {
+        "garment_id": "henley",
+        "tells": [
+          {
+            "feature": "closed crew neck with no buttoned placket",
+            "component_id": "crew-neck",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              169,
+              329,
+              265
+            ],
+            "marker": [
+              260,
+              249
+            ],
+            "crop": [
+              169,
+              121,
+              350,
+              313
+            ],
+            "crop_garment": 0.692
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 68.8,
+      "usage": {
+        "prompt": 4027,
+        "output": 750,
+        "thinking": 8961
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Heather grey cotton jersey over the whole T-shirt: body, sleeves, chest pocket and the ribbed crew neck all the same heather grey. No print.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with heather grey"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "heather grey is the best first one"
+      },
+      {
+        "field": "editorial.keep[1]",
+        "quote": "A plain crew neck, its rib the same colour as the body."
+      }
+    ]
+  }
+}

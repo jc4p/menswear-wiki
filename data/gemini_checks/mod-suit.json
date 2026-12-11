@@ -1,0 +1,74 @@
+{
+  "garment_id": "mod-suit",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T17:09:53+00:00",
+  "seconds": 46.9,
+  "usage": {
+    "prompt": 905,
+    "output": 1399,
+    "thinking": 2964
+  },
+  "search_queries": [
+    "\"Mods: The New Religion\" \"Paul Anderson\" \"Faces Without Shadows\"",
+    "\"Anthony Corbett\" \"T.178\" \"vam.ac.uk\"",
+    "site:vam.ac.uk \"mods\" \"late 1950s\" suit",
+    "\"Faces Without Shadows\" \"Town\" magazine 1962 mods suit",
+    "\"1979\" \"mod revival\" suit site:museumofyouthculture.com OR site:vam.ac.uk OR site:bbc.co.uk"
+  ],
+  "grounded_pages": [
+    {
+      "title": "vam.ac.uk",
+      "url": "https://www.vam.ac.uk/articles/the-peacock-revolution-1960s-menswear"
+    },
+    {
+      "title": "vam.ac.uk",
+      "url": "https://www.vam.ac.uk/articles/the-peacock-revolution-1960s-menswear"
+    },
+    {
+      "title": "anglozine.london",
+      "url": "https://www.anglozine.london/blogs/fanzine/town-september-1962-the-holy-grail"
+    },
+    {
+      "title": "modshoes.co.uk",
+      "url": "https://www.modshoes.co.uk/strike-on-stamford-hill/"
+    },
+    {
+      "title": "manchesterhive.com",
+      "url": "https://www.manchesterhive.com/display/9781526162458/9781526162458.00014.xml"
+    },
+    {
+      "title": "museumofyouthculture.com",
+      "url": "https://www.museumofyouthculture.com/80s-revivals/"
+    }
+  ],
+  "claims_checked": 1,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "The Victoria and Albert Museum dates the emergence of the Mods and their adoption of slimline Italian 'bumfreezer' suits in London to the late 1950s, noting the mid-1960s shift toward the broader 'modern dandy' Peacock Revolution. Academic and press histories confirm that Peter Barnsley's September 1962 Town magazine feature 'Faces Without Shadows' documented young London mods ordering bespoke suits from East End tailors such as Bilgorri, while the Museum of Youth Culture confirms the 1979 mod revival sparked by The Jam and Quadrophenia brought mod suits back into production.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "The peacock revolution: 1960s UK menswear - V&A",
+          "url": "https://www.vam.ac.uk/articles/the-peacock-revolution-1960s-menswear",
+          "kind": "museum",
+          "says": "Dates the appearance of the Mods ('Modernists') and their adoption of Continental/Italian slimline suits with short 'bumfreezer' jackets in London to the late 1950s, and notes the transition to the 'modern dandy' Peacock Revolution by the mid-1960s."
+        },
+        {
+          "title": "Do I look like a bloody pansy? in: Odd men out - Manchester Hive",
+          "url": "https://www.manchesterhive.com/display/9781526162458/9781526162458.00014.xml",
+          "kind": "book",
+          "says": "Cites Peter Barnsley's 'Faces Without Shadows' in Town (September 1962) alongside Paul Anderson's Mods: The New Religion (2013), Richard Barnes's Mods! (1991), and Richard Weight's Mod! A Very British Style (2013) as key documentation of early-1960s mod sartorial culture."
+        },
+        {
+          "title": "80s Revival - Museum of Youth Culture",
+          "url": "https://www.museumofyouthculture.com/80s-revivals/",
+          "kind": "museum",
+          "says": "Notes that the late-1970s mod revival was kickstarted by The Jam's early LPs and the 1979 release of Quadrophenia, spawning renewed demand and music-press ads for mod suits."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "garment_id": "us-navy-chambray-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:31:39+00:00",
+  "seconds": 88.3,
+  "usage": {
+    "prompt": 1134,
+    "output": 2994,
+    "thinking": 5476
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "contradicted",
+      "finding": "Naval History and Heritage Command (NHHC) records show that the 1901 regulations authorized denim jumpers and trousers, and the 1913 regulations extended that denim dungaree suit (pull-over jumper and trousers, changed to a five-button coat in 1918) to both officers and enlisted men—neither year authorized a chambray shirt. Secondary menswear writeups conflated those dungaree dates with the chambray shirt, which NHHC and Heddels document as part of the dungaree uniform by the 1941 Uniform Regulations, remaining in service until the bell-bottom dungarees were phased out for straight-leg utilities by January 2001.",
+      "suggested_text": "Issued with the Navy's dungaree working uniform until the bell-bottom dungarees were replaced by straight-leg poly-cotton 'utilities' between 1998 and 2001. Although secondary sources often date the chambray shirt to 1901 or 1913, Naval History and Heritage Command records show those regulations authorized denim jumpers and trousers rather than a chambray shirt, which is documented as part of the dungaree uniform by the 1941 Uniform Regulations. Japanese and American makers still reproduce it, mostly in its 1940s form.",
+      "evidence": [
+        {
+          "title": "History of US Navy Uniforms 1776 - 1981 (Naval History and Heritage Command)",
+          "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/h/history-of-us-navy-uniforms-1776-1981.html",
+          "kind": "archive",
+          "says": "The regulations of 1901 authorized the first use of denim jumpers and trousers as a working uniform; the 1913 regulations permitted the dungaree outfit to be used by both officers and enlisted men as a complete outfit."
+        },
+        {
+          "title": "Uniforms of the U.S. Navy 1917-1918 (Naval History and Heritage Command)",
+          "url": "https://www.history.navy.mil/browse-by-topic/heritage/uniforms-and-personal-equipment/uniforms1917-1918.html",
+          "kind": "archive",
+          "says": "Under the original 1913 Uniform Regulations, the dungaree suit consisted of a pull-over jumper of blue denim and trousers of the same material; Change 17 of 18 March 1918 replaced the jumper with a single-breasted, five-button coat."
+        },
+        {
+          "title": "Uniforms of the U.S. Navy 1942-1943 (Naval History and Heritage Command)",
+          "url": "https://www.history.navy.mil/browse-by-topic/heritage/uniforms-and-personal-equipment/uniforms-1942-1943.html",
+          "kind": "archive",
+          "says": "The complete dungaree uniform consisted of a blue denim jumper, trousers of similar material worn with a black belt, a soft-collared blue chambray shirt, and a head cover."
+        }
+      ]
+    },
+    {
+      "field": "variants[3] Poly-cotton utility shirt",
+      "verdict": "supported",
+      "finding": "Federal procurement data for the Navy utility shirt (Purchase Description PD8-98, CAGE 81337, NSN 8405-01-457-2170) confirms it was made of 65% polyester / 35% cotton chambray in U.S. Navy Blue 3372, resolving the newspaper conflict against poplin. The Sea Cadet Corps Uniform Manual (citing U.S. Navy Uniform Regulations Article 3501.48) likewise specifies 'Shirt, Utility (E6 and Below)' as a poly/cotton blend chambray shirt.",
+      "suggested_text": "The replacement issued with straight-leg dark blue 'utilities' under Purchase Description PD8-98. Still light blue chambray, but in a 65/35 polyester/cotton blend, so it is smoother, shinier, and stiffer than 100% cotton chambray and does not fade the same way.",
+      "evidence": [
+        {
+          "title": "NSN 8405-01-457-2170 Utility Shirt (PD8-98, CAGE 81337)",
+          "url": "https://www.nsnlookup.com/fsg-84/fsc-8405/us/8405-01-457-2170-shirt-utility-8405014572170-014572170-pd8-98",
+          "kind": "spec",
+          "says": "Utility Shirt, part number PD8-98 (CAGE 81337): Chambray, 65% Polyester, 35% Cotton, Color: Blue, US Navy, 3372 Overall."
+        },
+        {
+          "title": "Sea Cadet Corps Uniform Manual (citing U.S. Navy Uniform Regulations Art. 3501.48)",
+          "url": "https://www.scribd.com/doc/216542909/Uniform-Manual",
+          "kind": "spec",
+          "says": "Shirt, Utility (E6 and Below): Long sleeve shirt made of poly/cotton blend (chambray), with two breast patch pockets with button flaps, front placket, and six 22-line buttons down right front (3501.48)."
+        }
+      ]
+    }
+  ]
+}

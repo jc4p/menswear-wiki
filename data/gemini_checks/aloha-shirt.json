@@ -1,0 +1,95 @@
+{
+  "garment_id": "aloha-shirt",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T04:25:41+00:00",
+  "seconds": 110.0,
+  "usage": {
+    "prompt": 1284,
+    "output": 3390,
+    "thinking": 6955
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 3,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Academic, museum, and park-service sources—including University of Hawaiʻi fashion historian Linda B. Arthur (in UH's Mālamalama), Honolulu Museum of Art curator Tory Laitila (for the 2024 Fashioning Aloha exhibition), and the National Park Service—place the emergence of printed kimono-cloth shirts in Honolulu in the 1920s or early 1930s and confirm Musa-Shiya's June 28, 1935 Honolulu Advertiser ad as the first documented print appearance of the term 'aloha shirt'.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "Aloha Apparel – Mālamalama (University of Hawaiʻi System)",
+          "url": "https://www.hawaii.edu/malamalama/2001/07/Fashion.html",
+          "kind": "writeup",
+          "says": "Citing UH fashion historian Linda B. Arthur, states that 'Shirt maker Musa-Shiya was first to use the term \"aloha shirts,\" in an advertisement that appeared June 28, 1935.'"
+        },
+        {
+          "title": "History of the Sport Shirt – Harry S Truman National Historic Site (U.S. National Park Service)",
+          "url": "https://www.nps.gov/hstr/learn/historyculture/the-casual-sport-shirt.htm",
+          "kind": "museum",
+          "says": "Notes that Chinese and Japanese immigrant tailors used kimono silks to make the first short-sleeved casual 'Hawaiian' shirts in the early 1930s, and that the name 'Aloha Shirt' was trademarked in 1937."
+        },
+        {
+          "title": "HoMA exhibit captures history of aloha wear in Hawaiʻi – Hawaiʻi Public Radio",
+          "url": "https://www.hawaiipublicradio.org/local-news/2024-05-07/homa-exhibit-captures-history-of-aloha-wear-in-hawaii",
+          "kind": "museum",
+          "says": "Honolulu Museum of Art curator Tory Laitila notes that colorful custom shirts emerged from Hawaiʻi's multiethnic environment and that 'in 1935, aloha got attached to that colorful shirt' via Musa-Shiya Shoten print advertisements."
+        }
+      ]
+    },
+    {
+      "field": "origin",
+      "verdict": "contradicted",
+      "finding": "While the multiethnic Honolulu origins, Musa-Shiya's 1935 ad, and Ellery Chun's 1936/1937 trademarks are supported by Robert C. Schmitt (Hawaiian Journal of History, 1980) and the National Park Service, the claim errs in placing Chun's King-Smith Clothiers 'in Waikiki'. Contemporary obituary records in the Honolulu Star-Bulletin confirm King-Smith Clothiers was at 36 North King Street in Honolulu's Chinatown, named after the King and Smith streets intersection.",
+      "suggested_text": "Made in Honolulu by Japanese and Chinese tailors and merchants. Musa-Shiya the Shirtmaker, a Chinatown shop founded in 1904 by Chōtarō Miyamoto and run from 1915 by his son Kōichirō, is often credited with being first to sell shirts made from kimono fabric, and its June 1935 ad is the first documented printed use of 'aloha shirts'. Ellery Chun of King-Smith Clothiers on North King Street in Honolulu's Chinatown popularized ready-made versions and registered trademarks for 'Aloha' sportswear (1936) and 'Aloha Shirt' (1937), holding the rights for about 20 years.",
+      "evidence": [
+        {
+          "title": "Ellery Chun, creator of aloha shirt, dies at 91 – Honolulu Star-Bulletin (June 6, 2000)",
+          "url": "https://archives.starbulletin.com/2000/06/06/news/story9.html",
+          "kind": "archive",
+          "says": "Reports that Chun sold aloha shirts at his family's store, 'which he renamed King-Smith Clothiers, 36 N. King St.'—named 'after the closest intersection' in Honolulu's Chinatown, not Waikiki."
+        },
+        {
+          "title": "Chinatown Historic District (Honolulu) – U.S. National Park Service",
+          "url": "https://www.nps.gov/places/chinatown-historic-district-honolulu.htm",
+          "kind": "museum",
+          "says": "Documents Musashiya's building in Honolulu's Chinatown Historic District as where Koichiro Miyamoto, son of Musashiya's founder, created early Hawaiian 'aloha' shirts."
+        },
+        {
+          "title": "Robert C. Schmitt, 'Some Firsts in Island Business and Government,' Hawaiian Journal of History 14 (1980), pp. 86–87",
+          "url": "https://evols.library.manoa.hawaii.edu/bitstream/10524/577/2/JL14084.pdf",
+          "kind": "archive",
+          "says": "Records Musa-Shiya's 1935 advertising history and notes that Ellery J. Chun's firm King-Smith registered the name 'Aloha' sportswear in 1936."
+        }
+      ]
+    },
+    {
+      "field": "variants[2] Reverse print",
+      "verdict": "supported",
+      "finding": "Reyn Spooner's own maker archive, Heddels, and Put This On (reviewing Dale Hope's The Aloha Shirt) confirm that Reyn Spooner did not invent the reverse print—Honolulu bartender Pat Dorian inspired it in the 1960s—but did make it its signature house style in 55/45 cotton-polyester Spooner Kloth with a button-down collar. A minor wording polish is warranted because the fabric is cut and sewn inside out rather than 'worn inside out'.",
+      "suggested_text": "The fabric is printed on one side and then cut and sewn inside out, so the pattern shows through in a faded, muted tone. This is the low-key local style rather than the tourist one. Inspired in 1964 by Honolulu bartender Pat Dorian's inside-out shirts, Reyn Spooner made it its house look in cotton-polyester 'Spooner Kloth', typically with a button-down collar instead of a camp collar.",
+      "evidence": [
+        {
+          "title": "Why Buy A Spooner? – Reyn Spooner",
+          "url": "https://www.reynspooner.com/blogs/spooner-stories/why-buy-spooner",
+          "kind": "maker",
+          "says": "States that founder Reyn McCullough felt traditional prints were too loud, was inspired by the subtle inside-out aloha shirt worn by local bartender Pat Dorian, and paired the signature reverse print with Ivy League shirting construction and Spooner Kloth."
+        },
+        {
+          "title": "Reyn Spooner: Behind the Brand and its Iconic Hawaiian Shirts – Heddels",
+          "url": "https://www.heddels.com/2019/07/reyn-spooner-behind-brand-iconic-hawaiian-shirts/",
+          "kind": "writeup",
+          "says": "Confirms bartender Pat Dorian showed Reyn McCullough his inside-out aloha shirts, inspiring Reyn Spooner's signature reverse-print shirts in cotton and spun-polyester Spooner Kloth."
+        },
+        {
+          "title": "A Shirt with a Sense of Place: The Aloha Shirt by Dale Hope – Put This On",
+          "url": "https://putthison.com/a-shirt-with-a-sense-of-place-the-aloha-shirt-by/",
+          "kind": "writeup",
+          "says": "Notes that Dale Hope attributes 1960s reverse prints to bartender Pat Dorian (alongside a competing manufacturing-accident story) and credits Reyn Spooner with popularizing button-down collar aloha shirts."
+        }
+      ]
+    }
+  ]
+}

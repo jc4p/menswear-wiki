@@ -1,0 +1,798 @@
+{
+  "garment_id": "jungle-fatigue-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make the two front hand pockets straight vertical openings that run down along the side seams instead of angled slant pockets. Remove the short horizontal wrinkle strokes on the knees and the small curved strokes at the crotch in both views."
+  ],
+  "status": "approved",
+  "notes": "checked: zip fly w/ waist button, belt loops + buttoned side adjusters, side-seam pockets (fixed from slant), bellows cargo pockets with flaps, 2 button-flap back pockets, hem drawcords, straight leg; removed knee wrinkle strokes.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9951
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          159,
+          56,
+          426,
+          983
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          574,
+          54,
+          840,
+          975
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "button-fly",
+        "kind": "closure",
+        "label": "Button fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              291,
+              96,
+              314,
+              290
+            ],
+            "marker": [
+              302,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              222,
+              79,
+              382,
+              307
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "zip-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "zip-fly"
+        ]
+      },
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "drawing cannot tell button-fly / zip-fly apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              291,
+              96,
+              314,
+              290
+            ],
+            "marker": [
+              302,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              222,
+              79,
+              382,
+              307
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "button-fly"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "button-fly"
+        ]
+      },
+      {
+        "id": "cargo-pocket",
+        "kind": "pocket",
+        "label": "Cargo pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "large flapped and pleated cargo pockets on both outer thighs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              364,
+              323,
+              417,
+              517
+            ],
+            "marker": [
+              391,
+              420
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              310,
+              306,
+              470,
+              534
+            ],
+            "crop_garment": 0.656
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              780,
+              323,
+              831,
+              517
+            ],
+            "marker": [
+              806,
+              420
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              726,
+              306,
+              886,
+              534
+            ],
+            "crop_garment": 0.647
+          }
+        ]
+      },
+      {
+        "id": "side-seam-pocket",
+        "kind": "pocket",
+        "label": "Side-seam pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "straight vertical front pocket openings running along both side seams",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              142,
+              201,
+              279
+            ],
+            "marker": [
+              189,
+              210
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              117,
+              97,
+              277,
+              324
+            ],
+            "crop_garment": 0.598
+          }
+        ]
+      },
+      {
+        "id": "button-flap-back-pocket",
+        "kind": "pocket",
+        "label": "Button-flap back pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "two rear pockets with pointed buttoned flaps",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              611,
+              168,
+              682,
+              227
+            ],
+            "marker": [
+              645,
+              198
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              566,
+              84,
+              726,
+              311
+            ],
+            "crop_garment": 0.805
+          }
+        ]
+      },
+      {
+        "id": "cotton-poplin",
+        "kind": "fabric",
+        "label": "Cotton poplin (broadcloth)",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / cotton-ripstop apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              530,
+              260,
+              690
+            ],
+            "marker": [
+              222,
+              610
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              142,
+              496,
+              302,
+              724
+            ],
+            "crop_garment": 0.671,
+            "crop_shared_with": [
+              "cotton-ripstop"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-ripstop"
+        ]
+      },
+      {
+        "id": "cotton-ripstop",
+        "kind": "fabric",
+        "label": "Cotton ripstop",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-poplin / cotton-ripstop apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              185,
+              530,
+              260,
+              690
+            ],
+            "marker": [
+              222,
+              610
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              142,
+              496,
+              302,
+              724
+            ],
+            "crop_garment": 0.671,
+            "crop_shared_with": [
+              "cotton-poplin"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-poplin"
+        ]
+      },
+      {
+        "id": "erdl-camouflage",
+        "kind": "pattern",
+        "label": "ERDL camouflage",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "trousers are solid olive green with no camouflage pattern",
+        "placements": []
+      },
+      {
+        "id": "ankle-ties",
+        "kind": "hem",
+        "label": "Ankle ties",
+        "visible": true,
+        "status": "local",
+        "reason": "drawcord ties emerging from eyelets at both leg hems",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              223,
+              906,
+              249,
+              969
+            ],
+            "marker": [
+              236,
+              934
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              207,
+              751,
+              367,
+              978
+            ],
+            "crop_garment": 0.579
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              638,
+              924,
+              662,
+              960
+            ],
+            "marker": [
+              650,
+              942
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              621,
+              755,
+              781,
+              983
+            ],
+            "crop_garment": 0.559
+          }
+        ]
+      },
+      {
+        "id": "side-adjusters",
+        "kind": "waistband",
+        "label": "Side adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "buttoned waist-adjuster tabs on both sides of the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              187,
+              85,
+              218,
+              118
+            ],
+            "marker": [
+              201,
+              101
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              152,
+              17,
+              312,
+              245
+            ],
+            "crop_garment": 0.594,
+            "crop_shared_with": [
+              "belt-loops"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              82,
+              637,
+              114
+            ],
+            "marker": [
+              622,
+              98
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              564,
+              16,
+              724,
+              244
+            ],
+            "crop_garment": 0.581
+          }
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "narrow belt loops spaced around the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              240,
+              86,
+              251,
+              148
+            ],
+            "marker": [
+              246,
+              117
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              166,
+              5,
+              326,
+              233
+            ],
+            "crop_garment": 0.612,
+            "crop_shared_with": [
+              "side-adjusters"
+            ]
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              702,
+              70,
+              711,
+              131
+            ],
+            "marker": [
+              707,
+              100
+            ],
+            "primary": false,
+            "count_in_view": 5,
+            "crop": [
+              626,
+              0,
+              786,
+              228
+            ],
+            "crop_garment": 0.679
+          }
+        ]
+      },
+      {
+        "id": "flat-front",
+        "kind": "waistband",
+        "label": "Flat front",
+        "visible": true,
+        "status": "global",
+        "reason": "smooth unpleated trouser front below the waistband",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              198,
+              133,
+              286,
+              275
+            ],
+            "marker": [
+              245,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              162,
+              90,
+              322,
+              318
+            ],
+            "crop_garment": 0.875
+          }
+        ]
+      },
+      {
+        "id": "straight-leg",
+        "kind": "leg",
+        "label": "Straight leg",
+        "visible": true,
+        "status": "global",
+        "reason": "wide straight leg cut running evenly from knee to hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              307,
+              540,
+              415,
+              926
+            ],
+            "marker": [
+              361,
+              730
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              208,
+              533,
+              489,
+              933
+            ],
+            "crop_garment": 0.596
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "baker-pants",
+        "tells": [
+          {
+            "feature": "large flapped cargo pockets on both thighs",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              364,
+              323,
+              417,
+              517
+            ],
+            "marker": [
+              391,
+              420
+            ],
+            "crop": [
+              310,
+              306,
+              470,
+              534
+            ],
+            "crop_garment": 0.656,
+            "crop_shared_with": [
+              "m-1942-paratrooper-trousers/knife-pleated thigh cargo pockets rather than three-sided bellowed box-pleat pockets"
+            ]
+          },
+          {
+            "feature": "drawcord ankle ties at the hems",
+            "component_id": "ankle-ties",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              223,
+              906,
+              249,
+              969
+            ],
+            "marker": [
+              236,
+              934
+            ],
+            "crop": [
+              207,
+              751,
+              367,
+              978
+            ],
+            "crop_garment": 0.579,
+            "crop_shared_with": [
+              "m-1942-paratrooper-trousers/drawcords at the hems"
+            ]
+          },
+          {
+            "feature": "straight side-seam front pockets instead of front patch pockets",
+            "component_id": "side-seam-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              179,
+              142,
+              201,
+              279
+            ],
+            "marker": [
+              189,
+              210
+            ],
+            "crop": [
+              117,
+              97,
+              277,
+              324
+            ],
+            "crop_garment": 0.598
+          }
+        ]
+      },
+      {
+        "garment_id": "bdu-trousers",
+        "tells": [
+          {
+            "feature": "plain knees without reinforcement patches",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              174,
+              575,
+              272,
+              720
+            ],
+            "marker": [
+              223,
+              648
+            ],
+            "crop": [
+              143,
+              534,
+              303,
+              761
+            ],
+            "crop_garment": 0.664
+          },
+          {
+            "feature": "plain seat without reinforcement patch",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              235,
+              804,
+              385
+            ],
+            "marker": [
+              706,
+              310
+            ],
+            "crop": [
+              579,
+              129,
+              833,
+              491
+            ],
+            "crop_garment": 0.907
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-field-trousers",
+        "tells": []
+      },
+      {
+        "garment_id": "m-1942-paratrooper-trousers",
+        "tells": [
+          {
+            "feature": "knife-pleated thigh cargo pockets rather than three-sided bellowed box-pleat pockets",
+            "component_id": "cargo-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              364,
+              323,
+              417,
+              517
+            ],
+            "marker": [
+              391,
+              420
+            ],
+            "crop": [
+              310,
+              306,
+              470,
+              534
+            ],
+            "crop_garment": 0.656,
+            "crop_shared_with": [
+              "baker-pants/large flapped cargo pockets on both thighs"
+            ]
+          },
+          {
+            "feature": "drawcords at the hems",
+            "component_id": "ankle-ties",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              223,
+              906,
+              249,
+              969
+            ],
+            "marker": [
+              236,
+              934
+            ],
+            "crop": [
+              207,
+              751,
+              367,
+              978
+            ],
+            "crop_garment": 0.579,
+            "crop_shared_with": [
+              "baker-pants/drawcord ankle ties at the hems"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 66.8,
+      "usage": {
+        "prompt": 4662,
+        "output": 1889,
+        "thinking": 8164
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Plain washed olive cotton poplin over the whole trouser, faded until it has gone a little grey: waistband, belt loops, side waist adjuster tabs, legs, the bellows cargo pockets and their flaps, and the back pocket flaps. Buttons and the hem drawcords as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "Wear them roomy, in washed olive"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Plain olive, washed until it has gone a little grey, is the pair to own."
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Colour: faded olive first, then khaki."
+      }
+    ]
+  }
+}

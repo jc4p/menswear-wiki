@@ -1,0 +1,735 @@
+{
+  "garment_id": "m-65-field-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "1) Remove all the stray wrinkle squiggles and crease marks at the elbows, waist and sides in both views. 2) In the back view, replace the two long curved vertical seams with a bi-swing back: a short vertical pleat behind each shoulder, running down from the shoulder seam at the back armhole to about shoulder-blade level."
+  ],
+  "status": "approved",
+  "notes": "checked: stand collar with zipped hood compartment, CF zip under snap storm flap, 4 snap-flap patch pockets, epaulets, waist drawcord, hook-and-loop cuff tabs, bi-swing back pleats; removed wrinkle squiggles",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.997
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          38,
+          62,
+          487,
+          938
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          513,
+          62,
+          962,
+          935
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "stand-collar",
+        "kind": "collar",
+        "label": "Stand collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Upright stand collar with front throat latch visible in both views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              199,
+              77,
+              325,
+              227
+            ],
+            "marker": [
+              248,
+              194
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              199,
+              78,
+              326,
+              226
+            ],
+            "refined": true,
+            "crop": [
+              180,
+              33,
+              344,
+              266
+            ],
+            "crop_garment": 0.685
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              675,
+              77,
+              801,
+              162
+            ],
+            "marker": [
+              738,
+              146
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              674,
+              78,
+              801,
+              163
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              11,
+              818,
+              239
+            ],
+            "crop_garment": 0.593,
+            "crop_shared_with": [
+              "stowable-hood-collar"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stowable-hood-collar",
+        "kind": "collar",
+        "label": "Collar with stowed hood",
+        "visible": true,
+        "status": "local",
+        "reason": "Zippered compartment for stowed hood runs around the collar, clearly shown across the back",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              679,
+              104,
+              797,
+              134
+            ],
+            "marker": [
+              738,
+              118
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              678,
+              103,
+              797,
+              132
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              11,
+              818,
+              239
+            ],
+            "crop_garment": 0.593,
+            "crop_shared_with": [
+              "stand-collar"
+            ]
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              289,
+              119,
+              322,
+              196
+            ],
+            "marker": [
+              297,
+              174
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              203,
+              116,
+              322,
+              196
+            ],
+            "refined": true,
+            "crop": [
+              226,
+              42,
+              386,
+              269
+            ],
+            "crop_garment": 0.669
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Hidden beneath the closed snap storm flap",
+        "placements": []
+      },
+      {
+        "id": "snap-storm-flap",
+        "kind": "closure",
+        "label": "Snap storm flap",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length center-front storm flap closed with six exposed snaps",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              223,
+              281,
+              922
+            ],
+            "marker": [
+              258,
+              507
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              456,
+              343,
+              683
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of bellows chest pockets with snap-fastened flaps on the front",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              151,
+              340,
+              232,
+              524
+            ],
+            "marker": [
+              191,
+              425
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              107,
+              312,
+              276,
+              552
+            ],
+            "crop_garment": 0.999
+          }
+        ]
+      },
+      {
+        "id": "snap-flap-slit-pocket",
+        "kind": "pocket",
+        "label": "Snap-flap slit pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Lower pockets are drawn as sewn-on bellows patch pockets rather than slit pockets",
+        "placements": []
+      },
+      {
+        "id": "button-in-liner",
+        "kind": "lining",
+        "label": "Button-in liner",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Removable interior liner is not visible on the closed exterior views",
+        "placements": []
+      },
+      {
+        "id": "nyco-sateen",
+        "kind": "fabric",
+        "label": "Nylon-cotton sateen",
+        "visible": true,
+        "status": "global",
+        "reason": "Matte olive nylon-cotton sateen shell cloth used throughout the jacket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              240,
+              376,
+              330
+            ],
+            "marker": [
+              333,
+              285
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              253,
+              171,
+              413,
+              399
+            ],
+            "crop_garment": 0.969
+          }
+        ]
+      },
+      {
+        "id": "hook-and-loop-cuff-tab",
+        "kind": "cuff",
+        "label": "Hook-and-loop cuff tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Adjustable Velcro cuff tabs visible at both sleeve ends in the back view",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              545,
+              825,
+              586,
+              872
+            ],
+            "marker": [
+              566,
+              849
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              500,
+              717,
+              660,
+              945
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "id": "cuff-gusset",
+        "kind": "cuff",
+        "label": "Cuff gusset / hand shield",
+        "visible": true,
+        "status": "local",
+        "reason": "Triangular cuff gusset set into the back sleeve vent above each cuff",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              912,
+              728,
+              934,
+              825
+            ],
+            "marker": [
+              924,
+              790
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              914,
+              730,
+              934,
+              822
+            ],
+            "refined": true,
+            "crop": [
+              840,
+              663,
+              1000,
+              890
+            ],
+            "crop_garment": 0.605
+          }
+        ]
+      },
+      {
+        "id": "drawcord-waist",
+        "kind": "waistband",
+        "label": "Drawcord waist",
+        "visible": true,
+        "status": "local",
+        "reason": "Internal waist drawcord casing with twin front eyelets visible around the waist",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              139,
+              605,
+              386,
+              642
+            ],
+            "marker": [
+              218,
+              627
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              510,
+              342,
+              737
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              613,
+              605,
+              862,
+              642
+            ],
+            "marker": [
+              738,
+              623
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              658,
+              510,
+              818,
+              737
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "epaulets",
+        "kind": "detail",
+        "label": "Epaulets",
+        "visible": true,
+        "status": "local",
+        "reason": "Buttoned shoulder straps visible on both shoulders in front and back views",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              117,
+              156,
+              189,
+              232
+            ],
+            "marker": [
+              154,
+              188
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              79,
+              91,
+              239,
+              318
+            ],
+            "crop_garment": 0.591
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              592,
+              156,
+              663,
+              230
+            ],
+            "marker": [
+              628,
+              184
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              554,
+              90,
+              714,
+              317
+            ],
+            "crop_garment": 0.586
+          }
+        ]
+      },
+      {
+        "id": "bi-swing-back",
+        "kind": "detail",
+        "label": "Bi-swing back",
+        "visible": true,
+        "status": "local",
+        "reason": "Short vertical action pleats behind each back shoulder down to shoulder-blade level",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              613,
+              205,
+              642,
+              483
+            ],
+            "marker": [
+              631,
+              340
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              548,
+              226,
+              708,
+              454
+            ],
+            "crop_garment": 0.891
+          }
+        ]
+      },
+      {
+        "id": "drawcord-hem",
+        "kind": "hem",
+        "label": "Drawcord hem/waist",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Sources put a second drawcord in the hem; the drawing shows a plain hem with no cord.",
+        "placements": []
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "m-51-field-jacket",
+        "tells": [
+          {
+            "feature": "Thick stand collar with zip pouch on the back holding the hood",
+            "component_id": "stowable-hood-collar",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              674,
+              78,
+              801,
+              163
+            ],
+            "marker": [
+              738,
+              118
+            ],
+            "crop": [
+              658,
+              11,
+              818,
+              239
+            ],
+            "crop_garment": 0.593,
+            "crop_shared_with": [
+              "m-43-field-jacket/Zippered compartment in the collar for a stowed hood"
+            ]
+          },
+          {
+            "feature": "Velcro cuff tabs instead of buttoned cuffs",
+            "component_id": "hook-and-loop-cuff-tab",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              545,
+              825,
+              586,
+              872
+            ],
+            "marker": [
+              566,
+              849
+            ],
+            "crop": [
+              500,
+              717,
+              660,
+              945
+            ],
+            "crop_garment": 0.6
+          }
+        ]
+      },
+      {
+        "garment_id": "m-43-field-jacket",
+        "tells": [
+          {
+            "feature": "Snap storm flap covering the front closure",
+            "component_id": "snap-storm-flap",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              223,
+              281,
+              922
+            ],
+            "marker": [
+              258,
+              507
+            ],
+            "crop": [
+              183,
+              456,
+              343,
+              683
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Zippered compartment in the collar for a stowed hood",
+            "component_id": "stowable-hood-collar",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              678,
+              103,
+              797,
+              132
+            ],
+            "marker": [
+              738,
+              118
+            ],
+            "crop": [
+              658,
+              11,
+              818,
+              238
+            ],
+            "crop_garment": 0.59,
+            "crop_shared_with": [
+              "m-51-field-jacket/Thick stand collar with zip pouch on the back holding the hood"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "m-65-fishtail-parka",
+        "tells": [
+          {
+            "feature": "Hip-length straight back hem with no split fishtail",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              603,
+              850,
+              871,
+              921
+            ],
+            "marker": [
+              738,
+              895
+            ],
+            "crop": [
+              658,
+              772,
+              818,
+              1000
+            ],
+            "crop_garment": 0.643
+          },
+          {
+            "feature": "Four front flap pockets",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              127,
+              340,
+              398,
+              875
+            ],
+            "marker": [
+              191,
+              425
+            ],
+            "crop": [
+              18,
+              260,
+              507,
+              955
+            ],
+            "crop_garment": 0.737
+          }
+        ]
+      }
+    ],
+    "problems": [
+      "markers of stand-collar and stowable-hood-collar within 3% in view 1"
+    ],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 108.7,
+      "usage": {
+        "prompt": 4460,
+        "output": 1524,
+        "thinking": 14866
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Plain faded olive drab cotton-nylon sateen over the whole jacket: body, stand collar, storm flap, four snap-flap pockets, epaulets, cuffs and cuff tabs, all one olive drab. Collar zip, snaps, drawcord and hook-and-loop patches as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with plain olive drab in the original sateen, the more faded the better"
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "plain olive green cotton-nylon with shoulder epaulets"
+      }
+    ]
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "garment_id": "parachute-pants",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the curved wrinkle squiggle lines at the knees and crotch in both views, remove the two front pleats at the waist, and remove the belt loops in both views (plain waistband). Change nothing else."
+  ],
+  "status": "approved",
+  "notes": "checked: zip fly, high rise, plain waistband (no loops, no pleats), 2 zip slash hand pockets, decorative zips on legs and seat, pegged leg, ankle zips in outseam. Removed invented belt loops, front pleats and knee wrinkle squiggles.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9965
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          206,
+          34,
+          478,
+          967
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          522,
+          34,
+          794,
+          967
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "zip-fly",
+        "kind": "closure",
+        "label": "Zip fly",
+        "visible": true,
+        "status": "local",
+        "reason": "Stitched J-fly placket at center front below the waistband button.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              115,
+              365,
+              285
+            ],
+            "marker": [
+              351,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              272,
+              86,
+              432,
+              314
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "zip-slash-pocket",
+        "kind": "pocket",
+        "label": "Zip slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled hand pockets with exposed zippers at the upper front hips.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              125,
+              278,
+              275
+            ],
+            "marker": [
+              256,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              177,
+              86,
+              337,
+              314
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      },
+      {
+        "id": "parachute-nylon",
+        "kind": "fabric",
+        "label": "Parachute nylon",
+        "visible": true,
+        "status": "global",
+        "reason": "Thin, slick fabric rendered with a glossy sheen and crisp creases throughout.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              366,
+              440,
+              458,
+              610
+            ],
+            "marker": [
+              412,
+              525
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              332,
+              411,
+              492,
+              639
+            ],
+            "crop_garment": 0.737
+          }
+        ]
+      },
+      {
+        "id": "pegged-leg",
+        "kind": "leg",
+        "label": "Pegged leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Full, rounded silhouette through the hip and thigh tapering sharply to a narrow ankle.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              214,
+              425,
+              336,
+              940
+            ],
+            "marker": [
+              275,
+              560
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              130,
+              458,
+              448,
+              909
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "ankle-zips",
+        "kind": "hem",
+        "label": "Ankle zips",
+        "visible": true,
+        "status": "local",
+        "reason": "Short exposed zippers with pulls running down the outer seam at each ankle hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              225,
+              777,
+              247,
+              952
+            ],
+            "marker": [
+              236,
+              865
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              207,
+              724,
+              367,
+              952
+            ],
+            "crop_garment": 0.525
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              541,
+              777,
+              563,
+              952
+            ],
+            "marker": [
+              552,
+              865
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              523,
+              724,
+              683,
+              952
+            ],
+            "crop_garment": 0.523
+          }
+        ]
+      },
+      {
+        "id": "decorative-zips",
+        "kind": "detail",
+        "label": "Decorative zips",
+        "visible": true,
+        "status": "local",
+        "reason": "Multiple exposed angled and horizontal zippers across the thighs, lower legs, and rear.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              348,
+              286,
+              415
+            ],
+            "marker": [
+              254,
+              375
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              174,
+              268,
+              334,
+              495
+            ],
+            "crop_garment": 0.698
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              563,
+              174,
+              638,
+              219
+            ],
+            "marker": [
+              601,
+              194
+            ],
+            "primary": false,
+            "count_in_view": 6,
+            "crop": [
+              520,
+              83,
+              680,
+              310
+            ],
+            "crop_garment": 0.801
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "hammer-pants",
+        "tells": [
+          {
+            "feature": "Normal crotch height rather than a knee-length dropped crotch",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              310,
+              325,
+              375,
+              405
+            ],
+            "marker": [
+              342,
+              364
+            ],
+            "crop": [
+              262,
+              251,
+              422,
+              479
+            ],
+            "crop_garment": 0.975
+          },
+          {
+            "feature": "Multiple exposed zippers across the legs",
+            "component_id": "decorative-zips",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              348,
+              286,
+              415
+            ],
+            "marker": [
+              254,
+              375
+            ],
+            "crop": [
+              174,
+              268,
+              334,
+              495
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "adidas-track-pants/Exposed zippers on the thighs without three side stripes",
+              "m-1942-paratrooper-trousers/Exposed leg zippers instead of large flapped cargo thigh pockets"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "adidas-track-pants",
+        "tells": [
+          {
+            "feature": "Fly front closure at center waist",
+            "component_id": "zip-fly",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              338,
+              115,
+              365,
+              285
+            ],
+            "marker": [
+              351,
+              200
+            ],
+            "crop": [
+              272,
+              86,
+              432,
+              314
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Exposed zippers on the thighs without three side stripes",
+            "component_id": "decorative-zips",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              348,
+              286,
+              415
+            ],
+            "marker": [
+              254,
+              375
+            ],
+            "crop": [
+              174,
+              268,
+              334,
+              495
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "hammer-pants/Multiple exposed zippers across the legs",
+              "m-1942-paratrooper-trousers/Exposed leg zippers instead of large flapped cargo thigh pockets"
+            ]
+          },
+          {
+            "feature": "Exposed zippered slash pockets at the hips",
+            "component_id": "zip-slash-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              236,
+              125,
+              278,
+              275
+            ],
+            "marker": [
+              256,
+              200
+            ],
+            "crop": [
+              177,
+              86,
+              337,
+              314
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      },
+      {
+        "garment_id": "m-1942-paratrooper-trousers",
+        "tells": [
+          {
+            "feature": "Exposed leg zippers instead of large flapped cargo thigh pockets",
+            "component_id": "decorative-zips",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              348,
+              286,
+              415
+            ],
+            "marker": [
+              254,
+              375
+            ],
+            "crop": [
+              174,
+              268,
+              334,
+              495
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "hammer-pants/Multiple exposed zippers across the legs",
+              "adidas-track-pants/Exposed zippers on the thighs without three side stripes"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 65.4,
+      "usage": {
+        "prompt": 4263,
+        "output": 989,
+        "thinking": 8325
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Black, low-sheen nylon over the whole trouser: waistband, back yoke and legs. All the zips tonal black, the zip tapes and teeth matching the cloth; the zip pulls as drawn, neutral metal. The waistband button as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "The best pair to start with is black or charcoal, low sheen, tonal zips"
+      },
+      {
+        "field": "summary",
+        "quote": "they look best in black with tonal zips"
+      }
+    ]
+  }
+}

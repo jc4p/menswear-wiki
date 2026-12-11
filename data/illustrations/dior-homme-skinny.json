@@ -1,0 +1,506 @@
+{
+  "garment_id": "dior-homme-skinny",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove all the small rivets (dots) at the front pocket corners and coin pocket. Keep everything else exactly the same."
+  ],
+  "status": "approved",
+  "notes": "checked: five-pocket layout, belt loops, skinny leg, extra-long inseam stacking at ankle, no back-pocket stitching. Removed invented rivets. Fly type not in entry.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1152,
+        864
+      ],
+      "colour_size": [
+        1152,
+        864
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9964
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          155,
+          34,
+          454,
+          968
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          546,
+          32,
+          845,
+          968
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "five-pocket",
+        "kind": "pocket",
+        "label": "Five-pocket layout",
+        "visible": true,
+        "status": "local",
+        "reason": "Two front scoop pockets with a right-side coin pocket and two back patch pockets.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              94,
+              253,
+              164
+            ],
+            "marker": [
+              210,
+              135
+            ],
+            "primary": true,
+            "count_in_view": 3,
+            "crop": [
+              134,
+              47,
+              294,
+              218
+            ],
+            "crop_garment": 0.739
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              156,
+              670,
+              293
+            ],
+            "marker": [
+              622,
+              222
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              540,
+              135,
+              706,
+              314
+            ],
+            "crop_garment": 0.886
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell coated-denim / denim / raw-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              335,
+              205,
+              438,
+              390
+            ],
+            "marker": [
+              388,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              274,
+              177,
+              499,
+              418
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "raw-denim",
+              "coated-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "coated-denim",
+          "raw-denim"
+        ]
+      },
+      {
+        "id": "raw-denim",
+        "kind": "fabric",
+        "label": "Raw denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell coated-denim / denim / raw-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              335,
+              205,
+              438,
+              390
+            ],
+            "marker": [
+              388,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              274,
+              177,
+              499,
+              418
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "denim",
+              "coated-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "coated-denim",
+          "denim"
+        ]
+      },
+      {
+        "id": "coated-denim",
+        "kind": "fabric",
+        "label": "Coated denim",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell coated-denim / denim / raw-denim apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              335,
+              205,
+              438,
+              390
+            ],
+            "marker": [
+              388,
+              295
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              274,
+              177,
+              499,
+              418
+            ],
+            "crop_garment": 0.698,
+            "crop_shared_with": [
+              "denim",
+              "raw-denim"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "denim",
+          "raw-denim"
+        ]
+      },
+      {
+        "id": "belt-loops",
+        "kind": "waistband",
+        "label": "Belt loops",
+        "visible": true,
+        "status": "local",
+        "reason": "Two belt loops drawn on the front waistband and three on the back waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              342,
+              72,
+              355,
+              129
+            ],
+            "marker": [
+              348,
+              100
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              268,
+              15,
+              428,
+              186
+            ],
+            "crop_garment": 0.798
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              689,
+              47,
+              701,
+              105
+            ],
+            "marker": [
+              695,
+              76
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              615,
+              0,
+              775,
+              171
+            ],
+            "crop_garment": 0.721
+          }
+        ]
+      },
+      {
+        "id": "skinny-leg",
+        "kind": "leg",
+        "label": "Skinny leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Narrow leg cut close from thigh through knee and calf to the ankle.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              166,
+              480,
+              268,
+              765
+            ],
+            "marker": [
+              214,
+              620
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              131,
+              453,
+              396,
+              736
+            ],
+            "crop_garment": 0.584
+          }
+        ]
+      },
+      {
+        "id": "long-inseam",
+        "kind": "detail",
+        "label": "Extra-long inseam",
+        "visible": true,
+        "status": "local",
+        "reason": "Extra leg length bunching in stacked horizontal folds above each hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              345,
+              785,
+              443,
+              956
+            ],
+            "marker": [
+              394,
+              875
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              346,
+              790,
+              442,
+              954
+            ],
+            "refined": true,
+            "crop": [
+              283,
+              735,
+              443,
+              906
+            ],
+            "crop_garment": 0.562
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              734,
+              785,
+              833,
+              956
+            ],
+            "marker": [
+              784,
+              875
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "box_first_pass": [
+              735,
+              790,
+              832,
+              954
+            ],
+            "refined": true,
+            "crop": [
+              673,
+              735,
+              833,
+              906
+            ],
+            "crop_garment": 0.563
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "drainpipe-trousers",
+        "tells": [
+          {
+            "feature": "Five-pocket jean construction with front scoop and coin pockets",
+            "component_id": "five-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              175,
+              94,
+              253,
+              164
+            ],
+            "marker": [
+              210,
+              135
+            ],
+            "crop": [
+              134,
+              47,
+              294,
+              218
+            ],
+            "crop_garment": 0.739
+          },
+          {
+            "feature": "Extra-long inseam bunched in stacked folds above the hem",
+            "component_id": "long-inseam",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              790,
+              442,
+              954
+            ],
+            "marker": [
+              394,
+              875
+            ],
+            "crop": [
+              287,
+              783,
+              447,
+              954
+            ],
+            "crop_garment": 0.545,
+            "crop_shared_with": [
+              "selvedge-jeans/Unusually long inseam stacking above the hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "selvedge-jeans",
+        "tells": [
+          {
+            "feature": "Unusually long inseam stacking above the hem",
+            "component_id": "long-inseam",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              346,
+              790,
+              442,
+              954
+            ],
+            "marker": [
+              394,
+              875
+            ],
+            "crop": [
+              287,
+              783,
+              447,
+              954
+            ],
+            "crop_garment": 0.545,
+            "crop_shared_with": [
+              "drainpipe-trousers/Extra-long inseam bunched in stacked folds above the hem"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 51.1,
+      "usage": {
+        "prompt": 4152,
+        "output": 1372,
+        "thinking": 6043
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole jean in solid black rigid denim, matte (not waxed or shiny): both legs, waistband, belt loops, yoke, coin pocket and back patch pockets all the same black, including the soft stacked folds at the ankle. The inside of the waistband and hem openings in the same black. Topstitching, the waist button and rivets as drawn, neutral; no contrast colour added.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black. It makes the shape look deliberate, and it dresses up."
+      },
+      {
+        "field": "summary",
+        "quote": "Wear them in black or dark raw denim"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "Colour and finish: black first, then raw indigo, grey or waxed."
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Five-pocket jean construction in real denim, rigid or close to it."
+      }
+    ]
+  }
+}

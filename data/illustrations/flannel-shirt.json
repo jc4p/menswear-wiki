@@ -1,0 +1,584 @@
+{
+  "garment_id": "flannel-shirt",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Make the chest pocket on the viewer's right identical to the one on the viewer's left: a patch pocket with a pointed-edge buttoned flap and one button. Both chest pockets must match."
+  ],
+  "status": "approved",
+  "notes": "draw_as: classic heavy buffalo-check version. checked: point collar, CF button placket, two matching buttoned-flap chest pockets (entry also lists an open patch pocket; used flap pockets for both), button cuffs with plackets, shirttail hem, plaid shown as light lines",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9974
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          97,
+          495,
+          905
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          505,
+          97,
+          958,
+          905
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt collar with pointed ends visible on front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              212,
+              111,
+              325,
+              260
+            ],
+            "marker": [
+              237,
+              195
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              212,
+              110,
+              325,
+              260
+            ],
+            "refined": true,
+            "crop": [
+              188,
+              72,
+              348,
+              299
+            ],
+            "crop_garment": 0.723
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              675,
+              111,
+              788,
+              167
+            ],
+            "marker": [
+              731,
+              138
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              675,
+              110,
+              788,
+              166
+            ],
+            "refined": true,
+            "crop": [
+              652,
+              42,
+              812,
+              270
+            ],
+            "crop_garment": 0.594
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Full-length buttoned center-front placket on the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              212,
+              279,
+              863
+            ],
+            "marker": [
+              268,
+              469
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              428,
+              348,
+              656
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of matching chest patch pockets with pointed buttoned flaps.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              169,
+              349,
+              242,
+              490
+            ],
+            "marker": [
+              205,
+              381
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              126,
+              306,
+              286,
+              533
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Both chest pockets have buttoned flaps rather than open top edges.",
+        "placements": []
+      },
+      {
+        "id": "wool-shirting",
+        "kind": "fabric",
+        "label": "Wool shirting",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-flannel / wool-shirting apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              530,
+              380,
+              690
+            ],
+            "marker": [
+              338,
+              610
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              258,
+              496,
+              418,
+              724
+            ],
+            "crop_garment": 0.981,
+            "crop_shared_with": [
+              "cotton-flannel"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-flannel"
+        ]
+      },
+      {
+        "id": "cotton-flannel",
+        "kind": "fabric",
+        "label": "Cotton flannel",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-flannel / wool-shirting apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              530,
+              380,
+              690
+            ],
+            "marker": [
+              338,
+              610
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              258,
+              496,
+              418,
+              724
+            ],
+            "crop_garment": 0.981,
+            "crop_shared_with": [
+              "wool-shirting"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "wool-shirting"
+        ]
+      },
+      {
+        "id": "buffalo-check",
+        "kind": "pattern",
+        "label": "Buffalo check",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Drawing shows a multi-line green and blue tartan plaid, not two-colour buffalo check blocks.",
+        "placements": []
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt cuffs with buttoned closure clearly shown on the back sleeves.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              762,
+              577,
+              850
+            ],
+            "marker": [
+              542,
+              805
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              500,
+              662,
+              660,
+              890
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              51,
+              762,
+              114,
+              850
+            ],
+            "marker": [
+              82,
+              805
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              33,
+              652,
+              193,
+              880
+            ],
+            "crop_garment": 0.591
+          }
+        ]
+      },
+      {
+        "id": "shirttail-hem",
+        "kind": "hem",
+        "label": "Shirttail hem",
+        "visible": true,
+        "status": "local",
+        "reason": "Curved hem dipping longer at front and back than at the side seams.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              810,
+              395,
+              889
+            ],
+            "marker": [
+              330,
+              850
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              199,
+              733,
+              359,
+              961
+            ],
+            "crop_garment": 0.657
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              605,
+              810,
+              858,
+              889
+            ],
+            "marker": [
+              731,
+              878
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              651,
+              733,
+              811,
+              961
+            ],
+            "crop_garment": 0.66
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "pendleton-board-shirt",
+        "tells": [
+          {
+            "feature": "Curved shirttail hem instead of a straight hem",
+            "component_id": "shirttail-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              810,
+              395,
+              889
+            ],
+            "marker": [
+              330,
+              850
+            ],
+            "crop": [
+              199,
+              733,
+              359,
+              961
+            ],
+            "crop_garment": 0.657,
+            "crop_shared_with": [
+              "mackinaw-jacket/Curved shirttail hem",
+              "overshirt/Curved shirttail hem meant for tucking rather than a straight hem"
+            ]
+          },
+          {
+            "feature": "Buttoned point collar instead of a loop-closed sport collar",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              212,
+              110,
+              325,
+              260
+            ],
+            "marker": [
+              268,
+              224
+            ],
+            "crop": [
+              188,
+              71,
+              348,
+              299
+            ],
+            "crop_garment": 0.719
+          }
+        ]
+      },
+      {
+        "garment_id": "mackinaw-jacket",
+        "tells": [
+          {
+            "feature": "Single-breasted shirt button placket",
+            "component_id": "button-front",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              258,
+              212,
+              279,
+              863
+            ],
+            "marker": [
+              268,
+              469
+            ],
+            "crop": [
+              188,
+              428,
+              348,
+              656
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Buttoned shirt cuffs",
+            "component_id": "button-cuff",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              514,
+              762,
+              577,
+              850
+            ],
+            "marker": [
+              542,
+              805
+            ],
+            "crop": [
+              500,
+              662,
+              660,
+              890
+            ],
+            "crop_garment": 0.582
+          },
+          {
+            "feature": "Curved shirttail hem",
+            "component_id": "shirttail-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              810,
+              395,
+              889
+            ],
+            "marker": [
+              330,
+              850
+            ],
+            "crop": [
+              199,
+              733,
+              359,
+              961
+            ],
+            "crop_garment": 0.657,
+            "crop_shared_with": [
+              "pendleton-board-shirt/Curved shirttail hem instead of a straight hem",
+              "overshirt/Curved shirttail hem meant for tucking rather than a straight hem"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "overshirt",
+        "tells": [
+          {
+            "feature": "Curved shirttail hem meant for tucking rather than a straight hem",
+            "component_id": "shirttail-hem",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              142,
+              810,
+              395,
+              889
+            ],
+            "marker": [
+              330,
+              850
+            ],
+            "crop": [
+              199,
+              733,
+              359,
+              961
+            ],
+            "crop_garment": 0.657,
+            "crop_shared_with": [
+              "pendleton-board-shirt/Curved shirttail hem instead of a straight hem",
+              "mackinaw-jacket/Curved shirttail hem"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 62.0,
+      "usage": {
+        "prompt": 4242,
+        "output": 1125,
+        "thinking": 8550
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "A dark, muted navy-and-green plaid in heavy brushed cotton over the whole shirt: body, sleeves, collar, cuffs, placket, both flap chest pockets and the back yoke. Navy ground with green crossing bands, the plaid following the check lines already in the drawing, kept even and regular, with a soft brushed nap. Buttons as drawn, neutral. Stitching as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a dark, muted plaid in heavy cotton or wool: navy and green, brown and grey, or a dull red broken up with plenty of black."
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "A brushed nap you can see and feel"
+      }
+    ]
+  }
+}

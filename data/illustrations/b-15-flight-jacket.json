@@ -1,0 +1,624 @@
+{
+  "garment_id": "b-15-flight-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: mouton collar, CF zip, 2 flapped slash pockets, L sleeve zip pen pocket (mirrors in back), oxygen-hose tab on chest, knit cuffs and waistband",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          36,
+          93,
+          490,
+          909
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          510,
+          93,
+          964,
+          909
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "mouton-fur-collar",
+        "kind": "collar",
+        "label": "Mouton fur collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-down dense pile fur collar drawn around the neckline on both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              106,
+              336,
+              302
+            ],
+            "marker": [
+              305,
+              235
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              190,
+              106,
+              335,
+              301
+            ],
+            "refined": true,
+            "crop": [
+              168,
+              69,
+              358,
+              339
+            ],
+            "crop_garment": 0.732
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              663,
+              106,
+              811,
+              198
+            ],
+            "marker": [
+              737,
+              152
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              664,
+              107,
+              810,
+              198
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              38,
+              821,
+              277
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      },
+      {
+        "id": "center-zip",
+        "kind": "closure",
+        "label": "Center-front zip",
+        "visible": true,
+        "status": "local",
+        "reason": "Single full-length metal zipper running straight down the center front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              260,
+              270,
+              841
+            ],
+            "marker": [
+              263,
+              510
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              183,
+              438,
+              343,
+              665
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "snap-flap-slash-pocket",
+        "kind": "pocket",
+        "label": "Flapped slash pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled hand pockets with snap-fastened flaps on the lower front.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              144,
+              526,
+              204,
+              699
+            ],
+            "marker": [
+              178,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              94,
+              499,
+              254,
+              726
+            ],
+            "crop_garment": 0.967
+          }
+        ]
+      },
+      {
+        "id": "sleeve-utility-pocket",
+        "kind": "pocket",
+        "label": "Sleeve utility pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Zippered utility pocket with exterior pen slots mounted on the upper left sleeve.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              395,
+              368,
+              463,
+              523
+            ],
+            "marker": [
+              428,
+              445
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              349,
+              332,
+              509,
+              559
+            ],
+            "crop_garment": 0.647
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              537,
+              368,
+              580,
+              510
+            ],
+            "marker": [
+              558,
+              440
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              486,
+              325,
+              646,
+              553
+            ],
+            "crop_garment": 0.61
+          }
+        ]
+      },
+      {
+        "id": "pile-lining",
+        "kind": "lining",
+        "label": "Pile lining",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Interior pile lining is not visible on these closed exterior views.",
+        "placements": []
+      },
+      {
+        "id": "cotton-sateen",
+        "kind": "fabric",
+        "label": "Cotton sateen",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-sateen / nylon-shell apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              330,
+              240,
+              495
+            ],
+            "marker": [
+              198,
+              412
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              118,
+              299,
+              278,
+              526
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "nylon-shell"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "nylon-shell"
+        ]
+      },
+      {
+        "id": "nylon-shell",
+        "kind": "fabric",
+        "label": "Nylon shell",
+        "visible": true,
+        "status": "global",
+        "reason": "drawing cannot tell cotton-sateen / nylon-shell apart",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              155,
+              330,
+              240,
+              495
+            ],
+            "marker": [
+              198,
+              412
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              118,
+              299,
+              278,
+              526
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "cotton-sateen"
+            ]
+          }
+        ],
+        "ambiguous_with": [
+          "cotton-sateen"
+        ]
+      },
+      {
+        "id": "knit-rib-cuff",
+        "kind": "cuff",
+        "label": "Knit rib cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed stretch-knit cuffs finishing both wrists on front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              49,
+              808,
+              110,
+              892
+            ],
+            "marker": [
+              78,
+              852
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              32,
+              680,
+              192,
+              907
+            ],
+            "crop_garment": 0.593
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              523,
+              812,
+              584,
+              892
+            ],
+            "marker": [
+              553,
+              852
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              445,
+              681,
+              605,
+              908
+            ],
+            "crop_garment": 0.58
+          }
+        ]
+      },
+      {
+        "id": "knit-rib-waistband",
+        "kind": "hem",
+        "label": "Knit rib waistband",
+        "visible": true,
+        "status": "local",
+        "reason": "Ribbed stretch-knit band along the bottom hem on both front and back views.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              296,
+              756,
+              381,
+              842
+            ],
+            "marker": [
+              336,
+              802
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              146,
+              758,
+              380,
+              842
+            ],
+            "refined": true,
+            "crop": [
+              258,
+              675,
+              418,
+              903
+            ],
+            "crop_garment": 0.607
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              697,
+              760,
+              777,
+              841
+            ],
+            "marker": [
+              737,
+              802
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              620,
+              758,
+              854,
+              842
+            ],
+            "refined": true,
+            "crop": [
+              657,
+              687,
+              817,
+              914
+            ],
+            "crop_garment": 0.666
+          }
+        ]
+      },
+      {
+        "id": "oxygen-hose-tab",
+        "kind": "detail",
+        "label": "Oxygen-hose tab",
+        "visible": true,
+        "status": "local",
+        "reason": "Small stitched vertical rectangular tab on the wearer's left chest next to the zipper.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              277,
+              372,
+              300,
+              472
+            ],
+            "marker": [
+              288,
+              422
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              208,
+              308,
+              368,
+              536
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "ma-1",
+        "tells": [
+          {
+            "feature": "Fold-down fur collar instead of a knit rib collar",
+            "component_id": "mouton-fur-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              106,
+              335,
+              301
+            ],
+            "marker": [
+              305,
+              235
+            ],
+            "crop": [
+              168,
+              69,
+              357,
+              338
+            ],
+            "crop_garment": 0.733,
+            "crop_shared_with": [
+              "b-3-shearling-jacket/Fur confined to the fold-down collar without leather throat straps"
+            ]
+          },
+          {
+            "feature": "Vertical oxygen-mask hose tab on the chest",
+            "component_id": "oxygen-hose-tab",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              277,
+              372,
+              300,
+              472
+            ],
+            "marker": [
+              288,
+              422
+            ],
+            "crop": [
+              208,
+              308,
+              368,
+              536
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "garment_id": "b-3-shearling-jacket",
+        "tells": [
+          {
+            "feature": "Fur confined to the fold-down collar without leather throat straps",
+            "component_id": "mouton-fur-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              106,
+              335,
+              301
+            ],
+            "marker": [
+              305,
+              235
+            ],
+            "crop": [
+              168,
+              69,
+              357,
+              338
+            ],
+            "crop_garment": 0.733,
+            "crop_shared_with": [
+              "ma-1/Fold-down fur collar instead of a knit rib collar"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "g-1-flight-jacket",
+        "tells": [
+          {
+            "feature": "Plain smooth back panel without bi-swing shoulder pleats",
+            "component_id": null,
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              605,
+              220,
+              868,
+              580
+            ],
+            "marker": [
+              737,
+              380
+            ],
+            "crop": [
+              566,
+              157,
+              907,
+              643
+            ],
+            "crop_garment": 0.897
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 57.8,
+      "usage": {
+        "prompt": 4431,
+        "output": 1219,
+        "thinking": 6848
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Shell (body, sleeves, slanted pocket flaps, sleeve pen pocket and chest tab) in olive drab, a matte or low-sheen finish. The fold-down mouton fur collar dark brown, front and back. Zip and snaps as drawn, neutral. The knit cuffs and waistband are tonal with the shell: the same olive drab, in a matte rib-knit texture with fine vertical ribs. The pile lining shows only inside the neck opening, tonal with the shell: the same olive drab with a soft pile texture; never on the outside.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with olive drab or sage, a matte or low-sheen shell and a dark brown collar."
+      },
+      {
+        "field": "variants[0].differences",
+        "quote": "Olive drab cotton shell with an alpaca pile lining and a dark mouton collar."
+      }
+    ]
+  }
+}

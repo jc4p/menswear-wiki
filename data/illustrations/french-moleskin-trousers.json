@@ -1,0 +1,682 @@
+{
+  "garment_id": "french-moleskin-trousers",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: suspender buttons, belt loops, back cinch, slant pockets, welt watch pocket on wearer's right, rule pocket on wearer's right leg, hammer loop on wearer's left, single back patch pocket, flat-felled outseams, wide straight leg, plain hem. Combines the bleu de travail and carpenter's features as the entry lists them.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9969
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          113,
+          66,
+          438,
+          953
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          561,
+          65,
+          887,
+          953
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "slant-pocket",
+        "kind": "pocket",
+        "label": "Slant side pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of angled front side pockets along the hips.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              362,
+              132,
+              408,
+              285
+            ],
+            "marker": [
+              386,
+              205
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              305,
+              112,
+              465,
+              304
+            ],
+            "crop_garment": 0.629
+          }
+        ]
+      },
+      {
+        "id": "rule-pocket",
+        "kind": "pocket",
+        "label": "Rule pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Narrow utility rule pocket sewn down the outer right back thigh, with its edge visible in front profile.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              129,
+              366,
+              142,
+              526
+            ],
+            "marker": [
+              135,
+              445
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              70,
+              350,
+              230,
+              542
+            ],
+            "crop_garment": 0.616
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              817,
+              320,
+              870,
+              514
+            ],
+            "marker": [
+              845,
+              445
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              764,
+              323,
+              924,
+              515
+            ],
+            "crop_garment": 0.646
+          }
+        ]
+      },
+      {
+        "id": "watch-pocket",
+        "kind": "pocket",
+        "label": "Watch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Small horizontal welt watch pocket below the right front waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              191,
+              162,
+              238,
+              186
+            ],
+            "marker": [
+              214,
+              174
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              134,
+              78,
+              294,
+              270
+            ],
+            "crop_garment": 0.869
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Single open five-sided patch pocket on the right rear.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              749,
+              197,
+              839,
+              347
+            ],
+            "marker": [
+              793,
+              270
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              713,
+              174,
+              875,
+              370
+            ],
+            "crop_garment": 0.901
+          }
+        ]
+      },
+      {
+        "id": "cotton-moleskin",
+        "kind": "fabric",
+        "label": "Cotton moleskin",
+        "visible": true,
+        "status": "global",
+        "reason": "Dense smooth charcoal cotton moleskin cloth shown with soft sheen shading in the coloured flat.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              305,
+              450,
+              400,
+              620
+            ],
+            "marker": [
+              352,
+              535
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              260,
+              424,
+              445,
+              646
+            ],
+            "crop_garment": 0.756
+          }
+        ]
+      },
+      {
+        "id": "high-rise",
+        "kind": "waistband",
+        "label": "High rise",
+        "visible": true,
+        "status": "global",
+        "reason": "High-waisted cut with a long front rise from waistband to crotch.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              95,
+              310,
+              388
+            ],
+            "marker": [
+              285,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              200,
+              149,
+              360,
+              341
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "suspender-buttons",
+        "kind": "waistband",
+        "label": "Suspender buttons",
+        "visible": true,
+        "status": "local",
+        "reason": "Six exterior waistband buttons for braces, four at the front and two at the back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              327,
+              111,
+              343,
+              132
+            ],
+            "marker": [
+              335,
+              121
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              255,
+              25,
+              415,
+              217
+            ],
+            "crop_garment": 0.622
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              758,
+              93,
+              772,
+              113
+            ],
+            "marker": [
+              765,
+              103
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              685,
+              5,
+              845,
+              197
+            ],
+            "crop_garment": 0.583
+          }
+        ]
+      },
+      {
+        "id": "back-cinch",
+        "kind": "waistband",
+        "label": "Back cinch",
+        "visible": true,
+        "status": "local",
+        "reason": "Buckled cinch strap across the upper center back below the waistband.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              658,
+              144,
+              789,
+              183
+            ],
+            "marker": [
+              724,
+              163
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              644,
+              68,
+              804,
+              260
+            ],
+            "crop_garment": 0.919
+          }
+        ]
+      },
+      {
+        "id": "wide-leg",
+        "kind": "leg",
+        "label": "Wide leg",
+        "visible": true,
+        "status": "global",
+        "reason": "Full straight-wide leg cut that stays generous all the way to the hem.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              670,
+              428,
+              938
+            ],
+            "marker": [
+              362,
+              810
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              260,
+              683,
+              463,
+              927
+            ],
+            "crop_garment": 0.632
+          }
+        ]
+      },
+      {
+        "id": "pegged-leg",
+        "kind": "leg",
+        "label": "Pegged leg",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "Legs stay wide to the hem without sharp ankle tapering.",
+        "placements": []
+      },
+      {
+        "id": "hammer-loop",
+        "kind": "detail",
+        "label": "Hammer loop",
+        "visible": true,
+        "status": "local",
+        "reason": "Fabric hammer loop sewn on the left outer thigh, with its folded edge protruding in the front view.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              409,
+              354,
+              423,
+              389
+            ],
+            "marker": [
+              416,
+              372
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "crop": [
+              321,
+              276,
+              481,
+              468
+            ],
+            "crop_garment": 0.607
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              334,
+              632,
+              390
+            ],
+            "marker": [
+              600,
+              370
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              524,
+              266,
+              684,
+              458
+            ],
+            "crop_garment": 0.631
+          }
+        ]
+      },
+      {
+        "id": "flat-felled-seams",
+        "kind": "detail",
+        "label": "Flat-felled seams",
+        "visible": true,
+        "status": "global",
+        "reason": "Double-stitched flat-felled seam construction visible along outer legs, inseams and seat seam.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              124,
+              540,
+              147,
+              780
+            ],
+            "marker": [
+              135,
+              660
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              63,
+              564,
+              223,
+              756
+            ],
+            "crop_garment": 0.597
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "english-moleskin-trousers",
+        "tells": [
+          {
+            "feature": "High waist",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              95,
+              310,
+              388
+            ],
+            "marker": [
+              285,
+              245
+            ],
+            "crop": [
+              200,
+              149,
+              360,
+              341
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "painter-pants/High waist"
+            ]
+          },
+          {
+            "feature": "Rule pocket",
+            "component_id": "rule-pocket",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              817,
+              320,
+              870,
+              514
+            ],
+            "marker": [
+              845,
+              445
+            ],
+            "crop": [
+              764,
+              323,
+              924,
+              515
+            ],
+            "crop_garment": 0.646
+          },
+          {
+            "feature": "Hammer loop",
+            "component_id": "hammer-loop",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              334,
+              632,
+              390
+            ],
+            "marker": [
+              600,
+              370
+            ],
+            "crop": [
+              524,
+              266,
+              684,
+              458
+            ],
+            "crop_garment": 0.631,
+            "crop_shared_with": [
+              "painter-pants/Hammer loop on the left leg"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "painter-pants",
+        "tells": [
+          {
+            "feature": "Hammer loop on the left leg",
+            "component_id": "hammer-loop",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              576,
+              334,
+              632,
+              390
+            ],
+            "marker": [
+              600,
+              370
+            ],
+            "crop": [
+              524,
+              266,
+              684,
+              458
+            ],
+            "crop_garment": 0.631,
+            "crop_shared_with": [
+              "english-moleskin-trousers/Hammer loop"
+            ]
+          },
+          {
+            "feature": "High waist",
+            "component_id": "high-rise",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              250,
+              95,
+              310,
+              388
+            ],
+            "marker": [
+              285,
+              245
+            ],
+            "crop": [
+              200,
+              149,
+              360,
+              341
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "english-moleskin-trousers/High waist"
+            ]
+          },
+          {
+            "feature": "Full wide leg",
+            "component_id": "wide-leg",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              295,
+              670,
+              428,
+              938
+            ],
+            "marker": [
+              362,
+              810
+            ],
+            "crop": [
+              260,
+              683,
+              463,
+              927
+            ],
+            "crop_garment": 0.632
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 57.6,
+      "usage": {
+        "prompt": 4303,
+        "output": 1409,
+        "thinking": 7705
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Whole trouser in smooth black cotton moleskin with a faint sheen (smooth, not brushed): both legs, waistband, belt loops, back cinch strap, seat patch pocket, rule pocket, watch pocket and hammer loop all the same black. The inside of the waistband visible at the top in the same black. Brace buttons, fly button and the back-cinch buckle as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with black. Smooth black moleskin has enough sheen to look deliberate"
+      },
+      {
+        "field": "summary",
+        "quote": "the wide black largeot is the carpenter's version, and the better pair to own if you only own one"
+      },
+      {
+        "field": "summary",
+        "quote": "a dense cotton left smooth with a faint sheen"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Smooth, dense cotton moleskin, not brushed"
+      }
+    ]
+  }
+}

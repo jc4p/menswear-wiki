@@ -1,0 +1,545 @@
+{
+  "garment_id": "levis-type-iii-trucker",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [],
+  "status": "approved",
+  "notes": "checked: point collar, 4-button front + waistband button, 2 pointed-flap chest pockets, V seams from flaps to waistband, no pleats, button cuffs, back waist tabs, no branding",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1248,
+        832
+      ],
+      "colour_size": [
+        1248,
+        832
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.9971
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          30,
+          131,
+          494,
+          869
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          506,
+          131,
+          970,
+          869
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "Fold-over shirt-style collar with pointed ends visible on front and back.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              190,
+              143,
+              333,
+              316
+            ],
+            "marker": [
+              212,
+              245
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              191,
+              144,
+              333,
+              302
+            ],
+            "refined": true,
+            "crop": [
+              168,
+              117,
+              355,
+              342
+            ],
+            "crop_garment": 0.777
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              667,
+              144,
+              809,
+              201
+            ],
+            "marker": [
+              738,
+              173
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              667,
+              144,
+              809,
+              202
+            ],
+            "refined": true,
+            "crop": [
+              658,
+              85,
+              818,
+              277
+            ],
+            "crop_garment": 0.604
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": true,
+        "status": "local",
+        "reason": "Center-front placket with five metal shank buttons running to the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              245,
+              295,
+              279,
+              798
+            ],
+            "marker": [
+              260,
+              582
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              451,
+              342,
+              643
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "flap-chest-pocket",
+        "kind": "pocket",
+        "label": "Flap chest pocket",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of chest pockets with pointed buttoned flaps below the front yoke.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              381,
+              235,
+              526
+            ],
+            "marker": [
+              190,
+              416
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              111,
+              358,
+              271,
+              550
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "unlined",
+        "kind": "lining",
+        "label": "Unlined",
+        "visible": true,
+        "status": "global",
+        "reason": "Open collar neck reveals the bare reverse face of the single-layer denim shell.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              222,
+              187,
+              302,
+              290
+            ],
+            "marker": [
+              262,
+              230
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              182,
+              142,
+              342,
+              334
+            ],
+            "crop_garment": 0.905
+          }
+        ]
+      },
+      {
+        "id": "denim",
+        "kind": "fabric",
+        "label": "Denim",
+        "visible": true,
+        "status": "global",
+        "reason": "Indigo-dyed cotton denim with characteristic wash, fading, and topstitching throughout.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              56,
+              450,
+              126,
+              650
+            ],
+            "marker": [
+              91,
+              550
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              0,
+              441,
+              182,
+              659
+            ],
+            "crop_garment": 0.676
+          }
+        ]
+      },
+      {
+        "id": "button-cuff",
+        "kind": "cuff",
+        "label": "Button cuff",
+        "visible": true,
+        "status": "local",
+        "reason": "Shirt-style barrel cuffs with buttoned closures visible on the back of the sleeves.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              40,
+              786,
+              108,
+              854
+            ],
+            "marker": [
+              74,
+              820
+            ],
+            "primary": false,
+            "count_in_view": 2,
+            "crop": [
+              23,
+              680,
+              183,
+              872
+            ],
+            "crop_garment": 0.587
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              515,
+              786,
+              584,
+              854
+            ],
+            "marker": [
+              538,
+              820
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              437,
+              689,
+              597,
+              881
+            ],
+            "crop_garment": 0.601
+          }
+        ]
+      },
+      {
+        "id": "button-waist-adjusters",
+        "kind": "hem",
+        "label": "Button waist adjusters",
+        "visible": true,
+        "status": "local",
+        "reason": "Pair of buttoned adjustment tabs on either side of the back waistband.",
+        "placements": [
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              606,
+              745,
+              675,
+              785
+            ],
+            "marker": [
+              638,
+              765
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "crop": [
+              560,
+              669,
+              720,
+              861
+            ],
+            "crop_garment": 0.649
+          }
+        ]
+      },
+      {
+        "id": "v-seams",
+        "kind": "detail",
+        "label": "V seams",
+        "visible": true,
+        "status": "local",
+        "reason": "Pairs of topstitched front seams tapering from the chest pocket flaps to the waistband.",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              308,
+              550,
+              358,
+              650
+            ],
+            "marker": [
+              317,
+              600
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              304,
+              425,
+              364,
+              745
+            ],
+            "refined": true,
+            "crop": [
+              253,
+              504,
+              413,
+              696
+            ],
+            "crop_garment": 0.996
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "levis-type-ii",
+        "tells": [
+          {
+            "feature": "V-shaped seams tapering from the chest pockets to the waistband",
+            "component_id": "v-seams",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              425,
+              364,
+              745
+            ],
+            "marker": [
+              317,
+              600
+            ],
+            "crop": [
+              254,
+              486,
+              414,
+              678
+            ],
+            "crop_garment": 0.999,
+            "crop_shared_with": [
+              "lee-101j/V-shaped seams below the chest pockets"
+            ]
+          },
+          {
+            "feature": "Pointed chest pocket flaps",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              381,
+              235,
+              449
+            ],
+            "marker": [
+              190,
+              435
+            ],
+            "crop": [
+              111,
+              319,
+              271,
+              511
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "lee-101j/Pointed chest pocket flaps"
+            ]
+          }
+        ]
+      },
+      {
+        "garment_id": "lee-101j",
+        "tells": [
+          {
+            "feature": "Level horizontal front yoke seam across the chest",
+            "component_id": null,
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              132,
+              365,
+              391,
+              387
+            ],
+            "marker": [
+              333,
+              376
+            ],
+            "crop": [
+              202,
+              280,
+              362,
+              472
+            ],
+            "crop_garment": 1.0
+          },
+          {
+            "feature": "Pointed chest pocket flaps",
+            "component_id": "flap-chest-pocket",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              147,
+              381,
+              235,
+              449
+            ],
+            "marker": [
+              190,
+              435
+            ],
+            "crop": [
+              111,
+              319,
+              271,
+              511
+            ],
+            "crop_garment": 1.0,
+            "crop_shared_with": [
+              "levis-type-ii/Pointed chest pocket flaps"
+            ]
+          },
+          {
+            "feature": "V-shaped seams below the chest pockets",
+            "component_id": "v-seams",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              304,
+              425,
+              364,
+              745
+            ],
+            "marker": [
+              317,
+              600
+            ],
+            "crop": [
+              254,
+              486,
+              414,
+              678
+            ],
+            "crop_garment": 0.999,
+            "crop_shared_with": [
+              "levis-type-ii/V-shaped seams tapering from the chest pockets to the waistband"
+            ]
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 58.1,
+      "usage": {
+        "prompt": 4142,
+        "output": 1067,
+        "thinking": 7475
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Faded mid-blue denim over the whole jacket: body, collar, yoke, V seams, pointed pocket flaps, waistband with side tabs, and cuffs. Unlined, so the inside of the collar and neck is the same faded blue denim. Buttons as drawn, neutral.",
+    "sources": [
+      {
+        "field": "summary",
+        "quote": "in a faded mid-blue"
+      },
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a faded mid-blue"
+      },
+      {
+        "field": "components.lining[0]",
+        "quote": "unlined"
+      }
+    ]
+  }
+}

@@ -1,0 +1,331 @@
+---
+import Base from "../../layouts/Base.astro";
+import Art from "../../components/Art.astro";
+import { SECTIONS, SECTION_TITLES, garmentUrl, illustration, sectionUrl, type Garment, type Section } from "../../lib/data";
+import { nextSection, primer, sectionCount, typeGroups } from "../../components/browse/browse";
+
+export function getStaticPaths() {
+  return SECTIONS.map((section) => ({ params: { section } }));
+}
+const section = Astro.params.section as Section;
+const title = SECTION_TITLES[section];
+const groups = typeGroups(section);
+const total = sectionCount(section);
+const intro = primer(section);
+const next = nextSection(section);
+const garments = (n: number) => `${n} garment${n === 1 ? "" : "s"}`;
+const list = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}` : xs[0]);
+
+// The wall: a heading cell per type, then its garments. A heading never sits alone at the end of a row,
+// so where it would, an empty cell pushes it down. Worked out for each column count the wall uses.
+const COLS = [2, 4, 6];
+type Cell = { kind: "head"; slug: string; label: string; n: number; gaps: number[] } | { kind: "item"; g: Garment };
+const cells: Cell[] = [];
+const pos = Object.fromEntries(COLS.map((c) => [c, 0]));
+for (const t of groups) {
+  const gaps = COLS.filter((c) => pos[c] % c === c - 1);
+  for (const c of COLS) pos[c] += (gaps.includes(c) ? 1 : 0) + 1 + t.garments.length;
+  cells.push({ kind: "head", slug: t.slug, label: t.label, n: t.garments.length, gaps });
+  for (const g of t.garments) cells.push({ kind: "item", g });
+}
+const pic = (g: Garment) => illustration(g.id).hero;
+---
+
+<Base title={title} description={intro.lead} section={section}>
+  <header class="hero wrap">
+    <p class="crumbs small"><a href="/">menswear.wiki</a><span class="sep" aria-hidden="true">›</span>{title}</p>
+    <h1 class="display big">{title}</h1>
+    <div class="intro">
+      <div class="primer">
+        <p class="ptext">{intro.text}</p>
+      </div>
+      <nav class="types" aria-label={`${title} by type`}>
+        <p class="thead small muted"><span class="label">Types</span><span class="tnum">{garments(total)}</span></p>
+        <ul>
+          {
+            groups.map((t) => (
+              <li>
+                <a href={`#${t.slug}`}>{t.label}</a>
+                <span class="muted tnum">{t.garments.length}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wall wrap">
+    {
+      cells.map((c) =>
+        c.kind === "head" ? (
+          <Fragment>
+            {c.gaps.length > 0 && <div class:list={["spacer", ...c.gaps.map((n) => `sp-${n}`)]} aria-hidden="true" />}
+            <div class="cell head" id={c.slug}>
+              <div class="hbody">
+                <h2 class="display hname">{c.label}</h2>
+                <p class="small muted tnum">{garments(c.n)}</p>
+              </div>
+            </div>
+          </Fragment>
+        ) : (
+          <div class="cell card">
+            <a class="pic" href={garmentUrl(c.g)} tabindex="-1" aria-hidden="true">
+              <Art image={pic(c.g)} alt="" display={184} sizes="(min-width: 1200px) 184px, (min-width: 720px) 21vw, 30vw" />
+            </a>
+            <div class="ctext">
+              <h3 class="cname">
+                <a href={garmentUrl(c.g)}>{c.g.page.short_name}</a>
+              </h3>
+              <p class="cline small muted pretty">{c.g.page.card_line}</p>
+            </div>
+          </div>
+        ),
+      )
+    }
+  </div>
+
+  <nav class="onward wrap" aria-label="More sections">
+    <a href="/" class="all">All sections</a>
+    <p class="next">
+      <span class="small muted">Next section</span>
+      <span class="display nname"><a href={sectionUrl(next)}>{SECTION_TITLES[next]}</a> →</span>
+    </p>
+  </nav>
+</Base>
+
+<style>
+  /* ---------- hero ---------- */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 16px;
+    padding-bottom: 40px;
+  }
+  .sep {
+    color: var(--muted);
+    padding-inline: 0.45em;
+  }
+  .big {
+    font-size: clamp(64px, 13.5vw, 200px);
+    line-height: 0.92;
+    letter-spacing: -0.045em;
+  }
+  .intro {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 12px;
+    border-top: var(--heavy);
+  }
+  .primer {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .ptext {
+    font-size: 18px;
+    line-height: 28px;
+    text-wrap: pretty;
+  }
+  .types {
+    padding-top: 12px;
+  }
+  .thead {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 8px;
+  }
+  .thead .label {
+    color: inherit;
+  }
+  .types li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 10px 0;
+    border-bottom: var(--hair);
+    font-weight: 500;
+  }
+  .types li span {
+    font-weight: 400;
+  }
+
+  /* ---------- wall ---------- */
+  .wall {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+    align-items: start;
+  }
+  .cell {
+    grid-row: span 2;
+    display: grid;
+    grid-template-rows: subgrid;
+    row-gap: 4px;
+    padding: 10px 0 20px;
+    border-top: var(--hair);
+  }
+  .head {
+    border-top: var(--heavy);
+    scroll-margin-top: 16px;
+  }
+  .hbody {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .hname {
+    font-size: 22px;
+    line-height: 26px;
+  }
+  .spacer {
+    display: none;
+    grid-row: span 2;
+  }
+  .ctext {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .pic {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 4px;
+  }
+  .pic :global(img) {
+    width: 70%;
+    height: auto;
+  }
+  .card:has(.pic:hover) .cname a {
+    text-decoration-thickness: 2px;
+  }
+  .cname {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+  }
+
+  /* ---------- onward ---------- */
+  .onward {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 12px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top: var(--heavy);
+    font-weight: 500;
+  }
+  .next {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    font-weight: 400;
+  }
+  .nname {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+  }
+  .nname a {
+    text-decoration-thickness: 1.5px;
+  }
+
+  @media (max-width: 719px) {
+    .sp-2 {
+      display: block;
+    }
+  }
+  @media (min-width: 720px) and (max-width: 1199px) {
+    .wall {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      column-gap: 22px;
+    }
+    .sp-4 {
+      display: block;
+    }
+  }
+  @media (min-width: 1200px) {
+    .wall {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      column-gap: 22px;
+    }
+    .sp-6 {
+      display: block;
+    }
+  }
+
+  @media (min-width: 960px) {
+    .hero {
+      gap: 28px;
+      padding-top: 32px;
+      padding-bottom: 56px;
+    }
+    .big {
+      line-height: 0.9;
+      letter-spacing: -0.05em;
+    }
+    .intro {
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 64px;
+      padding-top: 16px;
+    }
+    .primer {
+      flex: 0 1 760px;
+    }
+    .ptext {
+      font-size: 22px;
+      line-height: 32px;
+    }
+    .types {
+      flex: 0 0 400px;
+      padding-top: 6px;
+    }
+    .cell {
+      row-gap: 6px;
+      padding: 14px 0 36px;
+    }
+    .hbody {
+      gap: 10px;
+    }
+    .ctext {
+      gap: 6px;
+    }
+    .hname {
+      font-size: 28px;
+      line-height: 32px;
+    }
+    .pic {
+      padding-bottom: 6px;
+    }
+    .pic :global(img) {
+      width: 92%;
+    }
+    .cname {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 18px;
+      line-height: 22px;
+      letter-spacing: -0.01em;
+    }
+    .onward {
+      align-items: center;
+      margin-top: 28px;
+      padding-top: 28px;
+      padding-bottom: 28px;
+    }
+    .next {
+      gap: 4px;
+    }
+    .nname {
+      font-size: 28px;
+      line-height: 32px;
+      letter-spacing: -0.02em;
+    }
+  }
+</style>

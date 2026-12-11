@@ -1,0 +1,548 @@
+{
+  "id": "british-battledress-trousers",
+  "name": "British P37 Battledress Trousers",
+  "aka": [
+    "BD trousers",
+    "1937 Pattern battledress trousers",
+    "P37 trousers",
+    "Trousers, Battledress"
+  ],
+  "category": "trousers",
+  "type": "military-trousers",
+  "lineage": [
+    "military",
+    "field"
+  ],
+  "style_tags": [
+    "military",
+    "heritage",
+    "workwear"
+  ],
+  "length": "full",
+  "formality": 2,
+  "summary": "High-waisted, roomy khaki wool serge trousers, the bottom half of British battledress, worn by British and Commonwealth soldiers from 1939 into the 1960s. Buy them for the lopsided pockets: a big flapped map pocket on the front of the left thigh, a small pleated one high on the right hip. Wear them at the waist with a short jacket so both show.",
+  "era": {
+    "start_year": 1938,
+    "end_year": 1961,
+    "text": "The design was finished around 1937, which is why it is often called '1937 Pattern', but it was approved and introduced in 1938 and issued widely from 1939. In December 1938 the War Office told Parliament that 'a new pattern of trouser has been approved', and in April 1939 that the new trousers 'are now being issued' alongside old stock. Revised as the 1940 Pattern, the 1940 'Austerity' Pattern and the 1949 Pattern, battledress left regular service in 1961, when National Service ended and No. 2 Dress was issued instead; the Territorials wore it until 1967 and cadets until 1975. Reproductions and designer versions are still made.",
+    "sources": [
+      "wikipedia-bd",
+      "iwm-p49-trousers",
+      "hansard-1938",
+      "hansard-1939",
+      "militarytimes-cargo"
+    ],
+    "confidence": "secondary",
+    "note": "'Battledress, Serge' was the official name; Wikipedia says it is 'often referred to as 1937 Pattern'. Hansard's 1938-39 answers speak of 'the new pattern of trouser' without naming battledress, so linking them to BD trousers is an inference from the dates. The 1961 end, the Territorials' 1967 and the cadets' 1975 come from the Imperial War Museum's record for the 1949 Pattern trousers; end_year uses the regular Army's 1961."
+  },
+  "origin": {
+    "text": "Designed by the British War Office, which spent the early 1930s testing replacements for the stiff First World War-style Service Dress (trials included deerstalker hats and safari jackets). The result, 'Battledress, Serge', was a two-piece wool uniform: a short blouse that buttoned onto high-waisted trousers. It was modelled on the wool ski suits of the day, which let the wearer move freely, used less cloth and stayed warm when wet. Unlike the plain Service Dress trousers before them, they were built with pockets for specific kit: a large map pocket on the front of the left thigh and a field-dressing pocket on the right hip.",
+    "sources": [
+      "wikipedia-bd",
+      "cabourn-potted-history",
+      "militarytimes-cargo"
+    ],
+    "confidence": "secondary",
+    "note": "Military Times, citing Brian Jewell's British Battledress 1937-61, calls the battledress trouser the earliest form of cargo pant. Nigel Cabourn's journal instead gives that title to the US paratrooper trousers developed from it. No primary source was found that rules out earlier thigh pockets on other armies' trousers."
+  },
+  "spec_id": null,
+  "designed_for": {
+    "text": "Field and everyday wear for a mechanised army: soldiers riding in lorries, crawling in tanks, lying prone with a rifle. The high waist kept the back covered when bending, braces held them up under the weight of webbing, and buttoned tabs at the ankle closed the leg so it could be tucked under short webbing anklets over ankle boots. The map pocket held a folded map; the hip pocket held the soldier's first field dressing. During the war and until the late 1950s the same uniform also served for parades and walking out.",
+    "sources": [
+      "wikipedia-bd",
+      "canadiansoldiers-bd",
+      "onlinemilitaria-p37"
+    ],
+    "confidence": "secondary"
+  },
+  "temp_spec": null,
+  "temp_practical": {
+    "min_f": 25,
+    "max_f": 60,
+    "note": "Thick wool serge is warm even when damp and gets hot and itchy above about 60 °F. On its own it is comfortable from the mid-30s to about 60 °F; down to the mid-20s wear long johns or wool long underwear beneath, as soldiers did. The cotton-linen and canvas designer versions are summer weight, roughly 55-85 °F."
+  },
+  "components": {
+    "closure": [
+      "button-fly"
+    ],
+    "pocket": [
+      "map-pocket",
+      "field-dressing-pocket",
+      "slant-pocket"
+    ],
+    "fabric": [
+      "wool-serge"
+    ],
+    "hem": [
+      "ankle-button-tabs"
+    ],
+    "waistband": [
+      "high-rise",
+      "suspender-buttons",
+      "belt-loops"
+    ],
+    "leg": [
+      "straight-leg"
+    ]
+  },
+  "variants": [
+    {
+      "name": "Battledress, Serge ('1937 Pattern')",
+      "years": "1938-1940",
+      "differences": "The original. Brass buttons hidden under a fly front and under the map-pocket flap, four belt loops that button at the top, buttoned tabs at the ankles, and a small dressing pocket with a single pleat and no flap.",
+      "sources": [
+        "wikipedia-bd",
+        "onlinemilitaria-p37"
+      ],
+      "confidence": "secondary",
+      "short_name": "1937 Pattern",
+      "swatch": []
+    },
+    {
+      "name": "1940 Pattern",
+      "years": "1940-1942",
+      "differences": "Nearly the same to look at, cut a little closer, with a two-pleat dressing pocket and a revolving shank button.",
+      "sources": [
+        "wikipedia-bd"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "1940 'Austerity' Pattern (sometimes '1942 Pattern')",
+      "years": "1942-1945",
+      "differences": "Wartime economy version: no belt loops, no ankle tabs, and the pocket buttons are exposed and made of brown or green plastic instead of hidden brass.",
+      "sources": [
+        "wikipedia-bd"
+      ],
+      "confidence": "secondary",
+      "short_name": "Austerity Pattern",
+      "swatch": []
+    },
+    {
+      "name": "1949 Pattern",
+      "years": "1949-1960s",
+      "differences": "The post-war version and the one most often found in surplus today. The map pocket moves round to the side of the left thigh, pocket buttons are exposed, and there are slanted hip pockets, two rear pockets, three belt loops and buttoned waist adjuster tabs.",
+      "sources": [
+        "iwm-p49-trousers",
+        "wikipedia-bd"
+      ],
+      "confidence": "primary",
+      "swatch": []
+    },
+    {
+      "name": "Denim overalls (denim battledress)",
+      "years": "1939-1950s",
+      "differences": "Same cut in khaki cotton denim, issued a size larger as a work suit worn over the wool one, with removable buttons held by split pins for laundering. In May 1940 they were the first uniform of the Local Defence Volunteers (Home Guard).",
+      "sources": [
+        "wikipedia-bd"
+      ],
+      "confidence": "secondary",
+      "short_name": "Denim battledress",
+      "swatch": []
+    },
+    {
+      "name": "Trousers, Parachutist",
+      "years": "1942-1945",
+      "differences": "Airborne version with an enlarged, chamois-lined map pocket, two pleated rear pockets for shell dressings and a knife pocket in the right leg seam.",
+      "sources": [
+        "wikipedia-bd"
+      ],
+      "confidence": "secondary",
+      "swatch": []
+    },
+    {
+      "name": "Designer versions",
+      "years": "2010s-present",
+      "differences": "Keep the asymmetric pockets (small pleated right-hip pocket, large left-thigh map pocket) but swap wool serge for cotton-linen, twill, canvas or Japanese denim, with a relaxed or loose tapered leg and military-style belt loops for civilian wear.",
+      "sources": [
+        "cabourn-roll-call",
+        "cabourn-styling-007"
+      ],
+      "confidence": "primary",
+      "note": "Maker's own journal pages: the 2021 Roll Call for the cotton-linen version, Styling Story 007 for the twill, canvas and denim iterations and the loose tapered fit.",
+      "swatch": []
+    }
+  ],
+  "fashion_history": [
+    {
+      "decades": "1940s-1950s",
+      "scene": "Demob and surplus: farm and work clothes",
+      "text": "Demobbed soldiers kept their battledress trousers as work clothes: one veteran told Sean Longden the cloth was so strong it took twenty years to wear out two pairs. Surplus dealers advertised 'Grade A reconditioned' Civil Defence battledress trousers in a British farming paper in 1953 and all-wool serge ones to New Zealand dairymen and farmers in 1950.",
+      "sources": [
+        "longden-victor",
+        "farmer-stockbreeder-1953",
+        "nz-farmer-1950"
+      ],
+      "confidence": "secondary",
+      "who": "Demobbed soldiers and farmers",
+      "short": "Kept as work clothes; surplus serge pairs were advertised to British and New Zealand farmers."
+    },
+    {
+      "decades": "1950s",
+      "scene": "National Service barrack-room style",
+      "text": "Conscripts customised what they were issued. Instead of tucking the trouser ends flat into their anklets, many put weighted 'chains', later elastic, inside the hems so the legs bloused over the anklets, to look less like recruits.",
+      "sources": [
+        "iwm-p49-trousers"
+      ],
+      "confidence": "primary",
+      "who": "National Service conscripts",
+      "short": "Weighted chains, later elastic, in the hems so legs bloused over anklets, looking less like recruits."
+    },
+    {
+      "decades": "1950s-1970s",
+      "scene": "Army surplus and prison issue",
+      "text": "When the army moved to cotton combat dress in the 1960s, battledress of all types, mostly unissued 1949 Pattern suits, became prisoners' uniform in British prisons from the mid-1960s. Over the same decades army surplus shops spread across British towns and sold cheap, hard-wearing military clothing to climbers, hikers, campers and anglers.",
+      "sources": [
+        "wikipedia-bd",
+        "cabourn-potted-history"
+      ],
+      "confidence": "secondary",
+      "note": "Cabourn's account of the surplus shops is about military surplus in general, mostly olive cotton, and does not name battledress trousers.",
+      "who": "Prisons and surplus shops",
+      "short": "Mostly unissued 1949 Pattern suits became prison uniform; surplus shops sold to hikers and anglers."
+    },
+    {
+      "decades": "2010s-2020s",
+      "scene": "Heritage menswear and reproductions",
+      "text": "Nigel Cabourn made a 'British Army Pant' a fixture of his Lybro workwear line, keeping the small right-hip pocket and large left-thigh map pocket in cotton-linen, twill, canvas and denim. Wool serge reproductions for re-enactors, such as What Price Glory's early-pattern P-37 trousers with the single-pleat, flapless dressing pocket, keep the original cut.",
+      "sources": [
+        "cabourn-roll-call",
+        "cabourn-styling-007",
+        "onlinemilitaria-p37"
+      ],
+      "confidence": "primary",
+      "note": "Both are the makers describing their own products.",
+      "who": "Nigel Cabourn, re-enactors",
+      "short": "Cabourn's 'British Army Pant' keeps the lopsided pockets; serge reproductions keep the original cut."
+    }
+  ],
+  "related": [
+    {
+      "garment_id": "m-1942-paratrooper-trousers",
+      "relation": "inspired",
+      "note": "US paratrooper trousers scaled the idea up to two big bellows thigh pockets; Cabourn calls them 'a natural development of the British Battle Dress design', and Military Times says US WWII uniforms were modelled on battledress.",
+      "sources": [
+        "cabourn-potted-history",
+        "militarytimes-cargo"
+      ]
+    },
+    {
+      "garment_id": "eisenhower-jacket",
+      "relation": "sibling",
+      "note": "The US M1944 'Ike' jacket was directly influenced by the battledress blouse that these trousers were worn with.",
+      "sources": [
+        "wikipedia-bd"
+      ]
+    },
+    {
+      "garment_id": "french-m47-trousers",
+      "relation": "sibling",
+      "note": "After the war France wore British battledress and made its own copies (Modèles 1945, 1946 and 1949) to replace worn-out British items. Its later cotton M-47 field trousers were based on the US paratrooper trousers rather than on BD.",
+      "sources": [
+        "wikipedia-bd",
+        "heddels-cargo"
+      ]
+    }
+  ],
+  "often_confused_with": [
+    {
+      "garment_id": "m-1942-paratrooper-trousers",
+      "how_to_tell_apart": "Paratrooper trousers are cotton twill with two matching large bellows pockets, one on each thigh. BD trousers are wool serge with one flapped map pocket on the left thigh and a small pleated pocket on the right hip.",
+      "sources": [
+        "cabourn-potted-history",
+        "wikipedia-bd"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Two matching bellows pockets**, one on each thigh, in cotton twill.",
+      "tell_component": "bellows-flap-pocket"
+    },
+    {
+      "garment_id": "french-m47-trousers",
+      "how_to_tell_apart": "M-47s are cotton herringbone twill with deep slash front pockets, a cargo pocket on each thigh and buttoned tabs at the ankle. BD trousers are khaki wool with pockets on one side each: a big one on the left thigh, a small one high on the right hip.",
+      "sources": [
+        "heddels-cargo",
+        "wikipedia-bd"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**A cargo pocket on each thigh**, deep slash front pockets, herringbone twill.",
+      "tell_component": "cargo-pocket"
+    },
+    {
+      "garment_id": "m-65-field-trousers",
+      "how_to_tell_apart": "M-65s are nylon or nylon-cotton cargo trousers cut very roomy to take a quilted liner. BD trousers are khaki wool serge with an asymmetric pocket layout and a high waist with brace buttons.",
+      "sources": [
+        "heddels-cargo",
+        "wikipedia-bd",
+        "canadiansoldiers-bd"
+      ],
+      "confidence": "secondary",
+      "tell_short": "**Nylon-cotton cargo trousers** cut very roomy to take a quilted liner.",
+      "tell_component": "cargo-pocket"
+    }
+  ],
+  "notable_makers": [
+    "What Price Glory (WPG, reproductions)",
+    "Nigel Cabourn"
+  ],
+  "sources": [
+    {
+      "key": "wikipedia-bd",
+      "kind": "writeup",
+      "title": "British Battledress (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Battledress"
+    },
+    {
+      "key": "iwm-p49-trousers",
+      "kind": "museum",
+      "title": "Imperial War Museum UNI 13431: Trousers, Battledress, 1949 pattern",
+      "url": "https://www.iwm.org.uk/collections/item/object/30101216"
+    },
+    {
+      "key": "hansard-1938",
+      "kind": "archive",
+      "title": "Hansard, HC Deb 22 December 1938, Territorial Army uniforms",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1938/dec/22/territorial-army-uniforms"
+    },
+    {
+      "key": "hansard-1939",
+      "kind": "archive",
+      "title": "Hansard, HC Deb 06 April 1939, British Army uniform",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1939/apr/06/uniform"
+    },
+    {
+      "key": "canadiansoldiers-bd",
+      "kind": "writeup",
+      "title": "Battle Dress 1939-Unification (canadiansoldiers.com)",
+      "url": "https://www.canadiansoldiers.com/uniforms/battledress.htm"
+    },
+    {
+      "key": "militarytimes-cargo",
+      "kind": "writeup",
+      "title": "A brief history of cargo pants, the military's greatest fashion contribution (Military Times, 2020)",
+      "url": "https://www.militarytimes.com/off-duty/military-culture/2020/09/12/a-brief-history-of-cargo-pants-the-militarys-greatest-fashion-contribution"
+    },
+    {
+      "key": "cabourn-potted-history",
+      "kind": "maker",
+      "title": "In Depth: A Potted History of Military Trousers and Cargo Pants (Nigel Cabourn journal, 2020)",
+      "url": "https://www.cabourn.com/blogs/journal/a-potted-history-of-military-trousers-and-cargo-pants"
+    },
+    {
+      "key": "cabourn-roll-call",
+      "kind": "maker",
+      "title": "The Roll Call: Military Trousers (Nigel Cabourn journal, SS21)",
+      "url": "https://www.cabourn.com/blogs/journal/the-roll-call-military-trousers"
+    },
+    {
+      "key": "cabourn-styling-007",
+      "kind": "maker",
+      "title": "Styling Story 007 (Nigel Cabourn journal)",
+      "url": "https://www.cabourn.com/blogs/journal/styling-story-007"
+    },
+    {
+      "key": "onlinemilitaria-p37",
+      "kind": "retailer",
+      "title": "UK P-37 Battledress Trousers (What Price Glory / onlinemilitaria.net blog)",
+      "url": "https://onlinemilitaria.net/blogs/uk-p-37-battledress-trousers/"
+    },
+    {
+      "key": "longden-victor",
+      "kind": "book",
+      "title": "Sean Longden, To the Victor the Spoils (2013)",
+      "url": "https://books.google.com/books?id=2CmeBAAAQBAJ&pg=PT156"
+    },
+    {
+      "key": "farmer-stockbreeder-1953",
+      "kind": "book",
+      "title": "The Farmer & Stock-breeder, vol. 67 (1953), p. 108, surplus advertisement",
+      "url": "https://books.google.com/books?id=A-Qt4zTmTqgC&q=%22battledress+trousers%22+fashion"
+    },
+    {
+      "key": "nz-farmer-1950",
+      "kind": "book",
+      "title": "New Zealand Farmer Weekly, vol. 71 (1950), p. 66, army surplus advertisement",
+      "url": "https://books.google.com/books?id=KPt4B9aWI2wC&q=%22battledress+trousers%22+punk+OR+skinheads+OR+%22army+surplus%22"
+    },
+    {
+      "key": "heddels-cargo",
+      "kind": "writeup",
+      "title": "Packing Away the History of Cargo Pants (Heddels, 2023)",
+      "url": "https://www.heddels.com/2023/09/packing-away-the-history-of-cargo-pants/"
+    },
+    {
+      "key": "summers-chartrand-1981",
+      "kind": "book",
+      "title": "Military Uniforms in Canada, 1665-1970 (Jack L. Summers and René Chartrand, Canadian War Museum, 1981), p. 148, snippet",
+      "url": "https://books.google.com/books?id=b5jfAAAAMAAJ&q=%22ammunition+boots%22+%22battledress%22"
+    }
+  ],
+  "new_components": [],
+  "editorial": {
+    "lede": "In the early 1930s the War Office went looking for something better than the stiff Service Dress of the last war.[^wikipedia-bd][^cabourn-potted-history] It settled on a two-piece wool uniform modelled on the ski suits of the day: a short blouse that buttoned onto high-waisted trousers, cut to move freely, use less cloth and stay warm when wet.[^wikipedia-bd] The trousers got pockets for specific kit: a big map pocket on the left thigh and a small field-dressing pocket on the right hip.[^wikipedia-bd][^cabourn-potted-history]\n\nThey were issued from 1939 and revised several times before the regular Army gave them up in 1961.[^wikipedia-bd][^iwm-p49-trousers] The cloth outlasted the war. One veteran said two pairs took twenty years to wear out,[^longden-victor] and surplus dealers sold them to farmers in Britain and New Zealand.[^farmer-stockbreeder-1953][^nz-farmer-1950] From the mid-1960s unissued surplus suits were handed out as British prison uniform.[^wikipedia-bd]\n\nBy one historian's account they were the earliest cargo pants,[^militarytimes-cargo] though others give that title to the American paratrooper trousers that followed.[^cabourn-potted-history] Designers still keep that lopsided pair of pockets, now in cotton-linen, canvas and denim.[^cabourn-roll-call][^cabourn-styling-007]",
+    "fit": "Wear them at the natural waist, on braces or on a belt that actually sits there. The high rise puts the map pocket on the front of the thigh, where the hand drops onto it. The most common mistake is wearing them low on the hips. The seat sags, the rise bunches and the pocket slides toward the knee, and they look like borrowed surplus.\n\nKeep the seat and thigh full and the leg straight. A slight taper is fine; a hard taper into the ankle makes them look like cargo joggers. With ankle tabs, hem them to graze the shoe and cinch the tabs so the leg blouses a little; without, take them to no break. For an oversized take, go wide through the whole leg and let it break once, but keep the rise high, or the extra cloth just looks dropped.",
+    "wearing": "If your winters are cold, buy the original brown-khaki wool serge. Nothing else has that colour and dry, nubbly face, and it keeps them from looking like ordinary cargo pants. Wear them with a tucked-in [[flannel-shirt]] or a [[crewneck-sweater]] that stops at the waist, under a short jacket: the [[eisenhower-jacket]] is the best match, and a [[harrington-jacket]] works too. Long jackets and untucked shirts cover the rise and the pockets. In real cold, put a [[duffle-coat]] or [[british-warm]] over the top. The full leg needs a shoe with weight: an [[ammo-boot]], a [[service-shoe]] or a plain brown [[derby-shoe]]. A slim sneaker looks lost under it.\n\nFor summer, get them in cotton twill or cotton-linen in khaki, olive or ecru, cropped to the ankle. Tuck in a [[khaki-drill-bush-shirt]], [[us-navy-chambray-shirt]] or [[pocket-tee]] and wear [[espadrille]]s or [[plimsoll]]s. Keep them away from tailoring: under a sport coat or blazer the map pocket fights the line of the jacket.",
+    "keep": [
+      "The lopsided pockets: one large flapped map pocket on the front of the left thigh, one small pleated pocket high on the right hip. Without them they are just high-waisted trousers.",
+      "A rise at the natural waist. It is what puts the map pocket where it belongs.",
+      "A full seat and thigh over a straight leg."
+    ],
+    "fine_to_change": [
+      "Cotton-linen, twill, canvas or denim instead of wool serge. Stay with khaki, olive, ecru or faded indigo; in black they look like generic cargo pants.",
+      "Belt loops instead of brace buttons, as long as the belt sits at the waist and not the hips.",
+      "A zip fly instead of buttons.",
+      "Dropping the ankle tabs. Keep them only if you'll cinch them; left flapping they look unfinished.",
+      "A gentle taper or a much wider leg, provided the rise stays high."
+    ],
+    "no_longer": [
+      "Matching bellows pockets on both thighs make it a [[m-1942-paratrooper-trousers]], [[french-m47-trousers]] or [[m-65-field-trousers]].",
+      "Losing the map pocket and dressing pocket leaves a plain military chino, closer to [[army-khaki-chinos]].",
+      "Pleats and a buckled, extended waistband make it a [[gurkha-trousers]]."
+    ],
+    "written_by": "claude-opus-5-5",
+    "written": "2026-12-10",
+    "page": {
+      "short_name": "P37 Battledress Trousers",
+      "card_line": "High-waisted khaki wool serge trousers with lopsided pockets.",
+      "hero_mode": "rings",
+      "origin_short": "The War Office replaced stiff Service Dress with a two-piece wool uniform modelled on ski suits, with a left-thigh map pocket and a right-hip field-dressing pocket. Introduced in 1938.",
+      "wear_short": "Wear them at the waist in khaki wool serge, with a short jacket and a tucked-in shirt so both lopsided pockets show.",
+      "formality_note": "Casual trousers that don't belong with sport coats or blazers.",
+      "weather_note": "Wool serge: alone from the mid-30s to about 60°F; long johns to the mid-20s.",
+      "third_fact_note": "Full seat and thigh over a straight leg; a slight taper is fine.",
+      "era_note": "British Army issue from 1938, now copied by designers and reproduction makers.",
+      "fit_rule": "At the natural waist on braces or a belt that sits there; full seat, straight leg.",
+      "wearing_rule": "Tuck in a shirt or wear a waist-length sweater under a short jacket, so the pockets show.",
+      "buying_rule": "Without the lopsided map and dressing pockets they're just high-waisted trousers; keep the natural rise and full leg.",
+      "signature": "**Lopsided pockets**: a big left-thigh map pocket, a small right-hip one.",
+      "anatomy": [
+        {
+          "component_id": "map-pocket",
+          "label": "Left-thigh map pocket",
+          "note": "Large and flapped, for a folded map. The high rise puts it where the hand drops."
+        },
+        {
+          "component_id": "field-dressing-pocket",
+          "label": "Right-hip dressing pocket",
+          "note": "Small and pleated, high on the hip, for the soldier's first field dressing."
+        },
+        {
+          "component_id": "suspender-buttons",
+          "label": "Brace buttons",
+          "note": "For braces at the natural waist. Belt loops are fine if the belt sits there too."
+        },
+        {
+          "component_id": "ankle-button-tabs",
+          "label": "Buttoned ankle tabs",
+          "note": "Cinch them so the leg blouses a little; left flapping they look unfinished."
+        },
+        {
+          "component_id": "belt-loops",
+          "label": "Buttoned belt loops",
+          "note": "Four loops that button at the top on the 1937 Pattern."
+        },
+        {
+          "component_id": "button-fly",
+          "label": "Hidden button fly",
+          "note": "Brass buttons under a fly front on the original. A zip fly is fine."
+        }
+      ],
+      "inside": [],
+      "fit_points": [
+        {
+          "label": "Rise at the natural waist",
+          "component_id": "belt-loops"
+        },
+        {
+          "label": "Full seat and thigh",
+          "at": {
+            "view": 0,
+            "point": [
+              240,
+              470
+            ]
+          }
+        },
+        {
+          "label": "Hem grazes the shoe",
+          "component_id": "ankle-button-tabs"
+        }
+      ],
+      "wearing_slots": [
+        {
+          "slot": "Up top",
+          "works": "A tucked-in [[flannel-shirt]] or a [[crewneck-sweater]] that stops at the waist, under an [[eisenhower-jacket]] or [[harrington-jacket]].",
+          "avoid": "Long jackets and untucked shirts, which cover the rise and the pockets; a sport coat or blazer."
+        },
+        {
+          "slot": "Shoes",
+          "works": "Something with weight: an [[ammo-boot]], [[service-shoe]] or plain brown [[derby-shoe]]. [[espadrille]]s or [[plimsoll]]s with cotton summer pairs.",
+          "avoid": "A slim sneaker, which looks lost under the full leg."
+        },
+        {
+          "slot": "Length & break",
+          "works": "With ankle tabs, graze the shoe and cinch so the leg blouses a little; without, no break.",
+          "avoid": "A hard taper into the ankle. They end up looking like cargo joggers."
+        },
+        {
+          "slot": "Colour",
+          "works": "Brown-khaki wool serge for cold winters; khaki, olive or ecru cotton for summer, cropped to the ankle.",
+          "avoid": "Black: they pass for generic cargo pants."
+        },
+        {
+          "slot": "Belt or braces",
+          "works": "Braces, or a belt that actually sits at the natural waist.",
+          "avoid": "Wearing them low on the hips: the seat sags and the map pocket slides toward the knee."
+        },
+        {
+          "slot": "Cold weather",
+          "works": "A [[duffle-coat]] or [[british-warm]] over the top."
+        }
+      ],
+      "outfit": [
+        "crewneck-sweater",
+        "eisenhower-jacket",
+        "ammo-boot"
+      ],
+      "variants_tell": "Wartime austerity pairs show their pocket buttons; the 1949 pattern moves the map pocket to the side.",
+      "timeline_origin": {
+        "who": "British War Office",
+        "short": "'Battledress, Serge': a short blouse buttoned onto high-waisted trousers with pockets for kit."
+      },
+      "written_by": "claude-opus-5-5",
+      "written": "2026-12-10",
+      "verdict": "Worn high, so the map pocket lands under your hand."
+    }
+  },
+  "drafted_by": "claude-opus-5-5",
+  "deepened": true,
+  "verified": false,
+  "worn_with": [
+    {
+      "garment_id": "battledress-blouse",
+      "note": "The other half of the uniform: British and Commonwealth soldiers wore the trousers with the short serge blouse buttoned onto them from 1939 until the 1960s, one suit for work and one 'Best BD' for parade.",
+      "sources": [
+        "wikipedia-bd",
+        "iwm-p49-trousers"
+      ],
+      "confidence": "primary"
+    },
+    {
+      "garment_id": "ammo-boot",
+      "note": "Second World War British and Commonwealth soldiers: ankle boots with short webbing anklets closing the gap at the trouser hem. In the Canadian Army hobnailed ammunition boots were standard wear with battledress from 1939.",
+      "sources": [
+        "wikipedia-bd",
+        "summers-chartrand-1981"
+      ],
+      "confidence": "secondary"
+    },
+    {
+      "garment_id": "crewneck-sweater",
+      "note": "Wartime soldiers sometimes wore a sweater under the blouse, because the gap between blouse and trousers opened up in hard movement.",
+      "sources": [
+        "wikipedia-bd"
+      ],
+      "confidence": "secondary"
+    }
+  ]
+}

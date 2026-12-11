@@ -1,0 +1,93 @@
+---
+// "Used on · N": the first few garments as small drawings, then every other one by name. Nothing is hidden.
+import Art from "../Art.astro";
+import type { Chip } from "./guide-page";
+
+interface Props {
+  chips: Chip[];
+  /** how many get a drawing */
+  pictured: number;
+  /** chips per row on desktop */
+  cols: 1 | 2;
+}
+const { chips, pictured, cols } = Astro.props;
+const shown = chips.slice(0, pictured);
+const rest = chips.slice(pictured);
+---
+
+<div class="used">
+  <p class="label">Used on · <span class="tnum">{chips.length}</span></p>
+  <ul class:list={["chips", { two: cols === 2 }]}>
+    {
+      shown.map((c) => (
+        <li>
+          <a class="thumb" href={c.href} tabindex="-1" aria-hidden="true">
+            <Art image={c.image} alt="" display={64} sizes="64px" class="thumb-img" />
+          </a>
+          <a href={c.href}>{c.name}</a>
+        </li>
+      ))
+    }
+  </ul>
+  {
+    rest.length > 0 && (
+      <p class="also small pretty">
+        Also{" "}
+        {rest.map((c, i) => (
+          <>
+            <a href={c.href}>{c.name}</a>
+            {i < rest.length - 1 ? ", " : "."}
+          </>
+        ))}
+      </p>
+    )
+  }
+</div>
+
+<style>
+  .used {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 12px;
+    border-top: var(--hair);
+  }
+  .chips {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px 16px;
+    padding-top: 4px;
+  }
+  .chips li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+  }
+  .thumb {
+    flex: 0 0 64px;
+    height: 44px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .chips li:has(.thumb:hover) > a {
+    text-decoration-thickness: 2px;
+  }
+  .thumb :global(.thumb-img) {
+    width: auto;
+    height: auto;
+    max-width: 64px;
+    max-height: 44px;
+  }
+  .also {
+    padding-top: 4px;
+  }
+  @media (min-width: 960px) {
+    .chips.two {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

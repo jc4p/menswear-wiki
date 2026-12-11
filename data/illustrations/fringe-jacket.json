@@ -1,0 +1,509 @@
+{
+  "garment_id": "fringe-jacket",
+  "model": "gemini-nano-banana-3",
+  "draw_as": "",
+  "edits": [
+    "Remove the stray curved wrinkle lines at the elbows in both the front and back views. Keep everything else unchanged."
+  ],
+  "status": "approved",
+  "notes": "checked: point collar, snap front, western yokes front/back with beadwork, fringe on yokes, sleeves, pockets, hem; unlined. Removed elbow wrinkle squiggles. Note: flap chest pockets are drawn (summary mentions pocket fringe) but no pocket component is listed in the entry.",
+  "positions": {
+    "coords": "normalised 0-1000 of the line flat; box/crop [x0, y0, x1, y1], marker [x, y]",
+    "framing": {
+      "line_size": [
+        1344,
+        756
+      ],
+      "colour_size": [
+        1344,
+        756
+      ],
+      "mapping": "identity",
+      "silhouette_iou": 0.994
+    },
+    "views": [
+      {
+        "index": 0,
+        "name": "front",
+        "box": [
+          42,
+          93,
+          493,
+          909
+        ]
+      },
+      {
+        "index": 1,
+        "name": "back",
+        "box": [
+          507,
+          93,
+          958,
+          909
+        ]
+      }
+    ],
+    "components": [
+      {
+        "id": "point-collar",
+        "kind": "collar",
+        "label": "Point collar",
+        "visible": true,
+        "status": "local",
+        "reason": "shirt-style fold-over collar with pointed tips",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              108,
+              328,
+              275
+            ],
+            "marker": [
+              232,
+              200
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "box_first_pass": [
+              206,
+              106,
+              329,
+              272
+            ],
+            "refined": true,
+            "crop": [
+              187,
+              78,
+              347,
+              305
+            ],
+            "crop_garment": 0.763
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              671,
+              108,
+              795,
+              171
+            ],
+            "marker": [
+              732,
+              138
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              670,
+              106,
+              795,
+              169
+            ],
+            "refined": true,
+            "crop": [
+              653,
+              42,
+              813,
+              270
+            ],
+            "crop_garment": 0.611
+          }
+        ]
+      },
+      {
+        "id": "button-front",
+        "kind": "closure",
+        "label": "Button front",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "center-front placket closes with metal snaps rather than buttons",
+        "placements": []
+      },
+      {
+        "id": "snap-front",
+        "kind": "closure",
+        "label": "Snap front",
+        "visible": true,
+        "status": "local",
+        "reason": "row of metal snaps down the center-front placket",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              256,
+              214,
+              279,
+              813
+            ],
+            "marker": [
+              267,
+              474
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              188,
+              402,
+              348,
+              629
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      },
+      {
+        "id": "patch-pocket",
+        "kind": "pocket",
+        "label": "Open patch pocket",
+        "visible": false,
+        "status": "not_visible",
+        "reason": "chest pockets have pointed snap flaps rather than an open top edge",
+        "placements": []
+      },
+      {
+        "id": "suede-leather",
+        "kind": "fabric",
+        "label": "Suede/buckskin",
+        "visible": true,
+        "status": "global",
+        "reason": "matte napped brown suede leather texture across the garment",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              290,
+              648,
+              378,
+              778
+            ],
+            "marker": [
+              334,
+              713
+            ],
+            "primary": true,
+            "count_in_view": 1,
+            "crop": [
+              254,
+              599,
+              414,
+              827
+            ],
+            "crop_garment": 0.944
+          }
+        ]
+      },
+      {
+        "id": "fringe",
+        "kind": "detail",
+        "label": "Leather fringe",
+        "visible": true,
+        "status": "local",
+        "reason": "rows of narrow leather fringe along yokes, pockets, sleeves, and hem",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              140,
+              787,
+              394,
+              895
+            ],
+            "marker": [
+              267,
+              845
+            ],
+            "primary": false,
+            "count_in_view": 7,
+            "crop": [
+              168,
+              704,
+              366,
+              985
+            ],
+            "crop_garment": 0.64
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              612,
+              308,
+              853,
+              470
+            ],
+            "marker": [
+              732,
+              392
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              584,
+              178,
+              881,
+              600
+            ],
+            "crop_garment": 0.962
+          }
+        ]
+      },
+      {
+        "id": "western-yoke",
+        "kind": "detail",
+        "label": "Western yoke",
+        "visible": true,
+        "status": "local",
+        "reason": "shaped pointed western yoke across front and back shoulders",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              134,
+              158,
+              256,
+              326
+            ],
+            "marker": [
+              178,
+              220
+            ],
+            "primary": true,
+            "count_in_view": 2,
+            "box_first_pass": [
+              134,
+              163,
+              255,
+              323
+            ],
+            "refined": true,
+            "crop": [
+              115,
+              128,
+              275,
+              356
+            ],
+            "crop_garment": 0.796,
+            "primary_reason": "anatomy close-up distinct from point-collar, snap-front, fringe, beadwork"
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              599,
+              161,
+              866,
+              360
+            ],
+            "marker": [
+              732,
+              218
+            ],
+            "primary": false,
+            "count_in_view": 1,
+            "box_first_pass": [
+              600,
+              160,
+              865,
+              356
+            ],
+            "refined": true,
+            "crop": [
+              559,
+              12,
+              906,
+              505
+            ],
+            "crop_garment": 0.635
+          }
+        ]
+      },
+      {
+        "id": "beadwork",
+        "kind": "detail",
+        "label": "Beadwork",
+        "visible": true,
+        "status": "local",
+        "reason": "geometric decorative beaded bands on front yokes, back yoke, and cuffs",
+        "placements": [
+          {
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              302,
+              219,
+              392,
+              305
+            ],
+            "marker": [
+              348,
+              282
+            ],
+            "primary": true,
+            "count_in_view": 4,
+            "crop": [
+              267,
+              148,
+              427,
+              376
+            ],
+            "crop_garment": 0.821,
+            "primary_reason": "anatomy close-up distinct from point-collar, snap-front, fringe, western-yoke"
+          },
+          {
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              608,
+              257,
+              857,
+              340
+            ],
+            "marker": [
+              732,
+              316
+            ],
+            "primary": false,
+            "count_in_view": 3,
+            "crop": [
+              652,
+              185,
+              812,
+              412
+            ],
+            "crop_garment": 1.0
+          }
+        ]
+      }
+    ],
+    "lookalike_tells": [
+      {
+        "garment_id": "rancher-jacket",
+        "tells": [
+          {
+            "feature": "plain suede point collar without wool lining showing",
+            "component_id": "point-collar",
+            "view": 0,
+            "view_name": "front",
+            "box": [
+              206,
+              106,
+              329,
+              272
+            ],
+            "marker": [
+              232,
+              200
+            ],
+            "crop": [
+              188,
+              75,
+              348,
+              303
+            ],
+            "crop_garment": 0.753
+          },
+          {
+            "feature": "leather fringe hanging from the western yoke",
+            "component_id": "fringe",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              612,
+              308,
+              853,
+              470
+            ],
+            "marker": [
+              732,
+              392
+            ],
+            "crop": [
+              584,
+              178,
+              881,
+              600
+            ],
+            "crop_garment": 0.962
+          },
+          {
+            "feature": "leather fringe hanging along the sleeves",
+            "component_id": "fringe",
+            "view": 1,
+            "view_name": "back",
+            "box": [
+              848,
+              320,
+              926,
+              855
+            ],
+            "marker": [
+              886,
+              580
+            ],
+            "crop": [
+              787,
+              449,
+              989,
+              737
+            ],
+            "crop_garment": 0.711
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "run": {
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "seconds": 64.6,
+      "usage": {
+        "prompt": 4160,
+        "output": 912,
+        "thinking": 8328
+      }
+    }
+  },
+  "colour_spec": {
+    "spec": "Dark brown soft suede over the whole jacket: body, sleeves, collar, pointed yokes, flap pockets and cuffs. All the fringe (on the yokes, pocket flaps, backs of the sleeves and hem) is cut from the same dark brown suede. The geometric bands drawn along the front and back yokes and on the cuffs are glass-bead work: the drawn triangles and diamonds in small beads of white, dark blue, red, light blue, orange, black and pink, bright against the dark brown suede. Snaps as drawn, neutral.",
+    "sources": [
+      {
+        "field": "editorial.wearing",
+        "quote": "Start with a mid or dark brown suede"
+      },
+      {
+        "field": "editorial.fine_to_change[0]",
+        "quote": "dark brown is the easiest"
+      },
+      {
+        "field": "editorial.keep[0]",
+        "quote": "Fringe cut from the same soft suede"
+      },
+      {
+        "field": "components.json:beadwork",
+        "quote": "Glass beads sewn on in patterns or panels, typically on the yoke, back or cuffs"
+      },
+      {
+        "field": "coloursrc:csa-whyte-3034",
+        "quote": "The jacket is decorated with simple stepped geometric (triangles and diamond) beadwork in white, dark blue, red, blue orange, black and pink on the front and back yokes.",
+        "source": "csa-whyte-3034",
+        "title": "Beaded Jacket, prior to 1979 (catalogue no. 103.05.3034)",
+        "url": "https://archives.whyte.org/en/permalink/artifact103.05.3034"
+      },
+      {
+        "field": "coloursrc:csa-whyte-1153",
+        "quote": "Beadwork on yoke, cuffs, pockets and along front placket, floral design in red, blue, green, orange and white.",
+        "source": "csa-whyte-1153",
+        "title": "Beaded Jacket, 1965-1970 (catalogue no. 103.05.1153), gift of Andy Russell",
+        "url": "https://archives.whyte.org/en/permalink/artifact103.05.1153"
+      }
+    ]
+  }
+}

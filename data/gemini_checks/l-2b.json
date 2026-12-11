@@ -1,0 +1,69 @@
+{
+  "garment_id": "l-2b",
+  "model": "gemini-4-neon",
+  "thinking_level": "medium",
+  "checked_at": "2026-12-10T03:41:29+00:00",
+  "seconds": 90.4,
+  "usage": {
+    "prompt": 1130,
+    "output": 2862,
+    "thinking": 6160
+  },
+  "search_queries": [],
+  "grounded_pages": [],
+  "claims_checked": 2,
+  "results": [
+    {
+      "field": "era",
+      "verdict": "supported",
+      "finding": "Primary military specification records support the claim's hedged timeline: EverySpec and GlobalSpec confirm MIL-J-7448K was published 15 February 1979 as 'Jacket, Utility L-2B' (following MIL-J-7448J's 1976 cancellation notice), while ASSIST-QuickSearch confirms the Nomex CWU-36/P (MIL-J-83382) took over as the fire-resistant summer flyer's jacket in the mid-to-late 1970s. No digitized early-1950s MIL-J-7448 spec or museum record settles the 1952 spec-date versus 1955 first-contract debate, so 'early-to-mid 1950s' remains the most accurate phrasing.",
+      "suggested_text": null,
+      "evidence": [
+        {
+          "title": "MIL-J-7448 K JACKET FLYERS MAN LIGHT ZONE L-28 - EverySpec",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-7448K_9436/",
+          "kind": "spec",
+          "says": "Dated 15 Feb 1979; scope states 'This specification covers one type of utility jacket designated type L-2B'."
+        },
+        {
+          "title": "AIR FORCE - MIL-J-7448K - JACKET, UTILITY L-2B - Standards | GlobalSpec",
+          "url": "https://standards.globalspec.com/std/817432/mil-j-7448k",
+          "kind": "spec",
+          "says": "Lists Air Force specification MIL-J-7448K (15 February 1979) titled 'JACKET, UTILITY L-2B', following MIL-J-7448J cancellation notice 1 (1 April 1976)."
+        },
+        {
+          "title": "ASSIST-QuickSearch Document Details - MIL-J-83382",
+          "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=33675",
+          "kind": "spec",
+          "says": "MIL-J-83382 covers the fire-resistant summer flyer's jacket designated CWU-36/P."
+        }
+      ]
+    },
+    {
+      "field": "variants[1] Original issue, orange reversible lining",
+      "verdict": "disputed",
+      "finding": "NSN records (8405-00-817-0596) confirm the reversible green/orange MIL-J-7448 L-2B, and MIL-J-7448K (1979) confirms the 'Jacket, Utility L-2B' title and intended use by nonflying personnel (Section 6.1). However, MIL-J-7448K Section 3.1.2.1 sets sage green as the default lining color unless otherwise ordered, making it inaccurate to fold 1979-spec utility jackets into the orange-lined variant without qualification; additionally, epaulets were removed from the mid-1960s onward (MIL-J-7448G/H/J), and no archived 1960 MIL-J-7448D spec PDF was found to verify the exact date the orange lining and oxygen-tab deletion began.",
+      "suggested_text": "Rescue-orange lining so a downed airman could wear it inside out to be seen. The oxygen-mask tab is gone, and epaulets were dropped from the mid-1960s onward. Most surviving vintage L-2Bs look like this. Late jackets under the 1979 MIL-J-7448K spec were redesignated 'Jacket, Utility L-2B' for nonflying personnel and defaulted back to a sage-green lining unless orange was specified.",
+      "evidence": [
+        {
+          "title": "Military Specifications NSN Parts: MIL-J-7448 (NSN 8405-00-817-0596) - PartTarget",
+          "url": "https://www.parttarget.com/Military-Specifications_nsn-parts_MIL-F-20268G_MIL-T-43957D.html",
+          "kind": "spec",
+          "says": "Lists MIL-J-7448 Jacket, Utility with USAF Green 1511 on one side and Orange (CAUS 70072) on the other."
+        },
+        {
+          "title": "MIL-J-7448 K JACKET FLYERS MAN LIGHT ZONE L-28 - EverySpec",
+          "url": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-J/MIL-J-7448K_9436/",
+          "kind": "spec",
+          "says": "MIL-J-7448K (15 Feb 1979) covers one type of utility jacket designated type L-2B."
+        },
+        {
+          "title": "The Ultimate L-2B Flight Jacket Guide: History, Labels, Contracts & Zippers - Rare Gear USA",
+          "url": "https://www.raregearusa.com/blogs/military-guides/l2b-flight-jacket-identification-dating-guide",
+          "kind": "writeup",
+          "says": "Cites MIL-J-7448K Section 6.1 (intended use by nonflying personnel, +50°F to +86°F) and Section 3.1.2.1 (sage-green lining unless otherwise ordered), and documents a FY1968 Alpha MIL-J-7448H jacket lacking shoulder epaulets and the lower zipper tab."
+        }
+      ]
+    }
+  ]
+}
